@@ -1,4 +1,4 @@
-# M1 · Lõi — `m01-v0.1` (bản nháp, chờ duyệt)
+# M1 · Lõi — `m01-v1.0` (đã duyệt, đóng băng 12/12/2026)
 
 Phần móng chạy ngầm cho mọi module. Không cần module nào trước.
 Trang thử: `/beta/lab/m01/` · Mã: `app/core/` · Thử tự động: `tests/core.test.ts`
@@ -17,6 +17,7 @@ Trang thử: `/beta/lab/m01/` · Mã: `app/core/` · Thử tự động: `tests/
 | Phiên bản | `APP_VERSION`, `CORE_VERSION` | |
 
 ## Quy tắc
+- Đã đóng băng: muốn đổi danh sách hàm ở trên thì sửa tài liệu thiết kế, anh duyệt lại rồi mới sửa code.
 - Chỉ Lõi chạm IndexedDB. Bản chính kho `vietkids`, bản thử kho `vietkids-beta`.
 - Đổi cách lưu: thêm một bước vào cuối `MIGRATIONS` (app/core/migrate.ts), không sửa bước cũ, không xóa dữ liệu.
 - Mã sao lưu từ bản app mới hơn bị từ chối (nhắc cập nhật app).
