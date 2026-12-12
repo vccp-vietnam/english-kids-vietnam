@@ -1,0 +1,62 @@
+# Tự build và đăng: nhánh main → bản chính (/), nhánh staging → bản thử (/beta/).
+# Thử tự động hỏng thì không đăng.
+name: Đăng lên GitHub Pages
+
+on:
+  push:
+    branches: [main, staging]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Lấy hai nhánh
+        run: |
+          REPO="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git clone --depth 1 --branch main "$REPO" main
+          git clone --depth 1 --branch staging "$REPO" staging || echo "Chưa có nhánh staging"
+      - name: Thử và build hai bản
+        env:
+          NAME: ${{ github.event.repository.name }}
+        run: |
+          set -e
+          build () { # $1 = thư mục, $2 = đường dẫn gốc
+            if [ -f "$1/package.json" ]; then
+              (cd "$1" && npm ci && npm test && npm run typecheck && VITE_BASE="$2" npm run build)
+            else
+              mkdir -p "$1/dist" && echo '<!doctype html><meta charset="utf-8"><title>VietKids English</title><p>Sắp ra mắt</p>' > "$1/dist/index.html"
+            fi
+          }
+          build main "/$NAME/"
+          mkdir -p site && cp -r main/dist/. site/
+          if [ -d staging ]; then
+            build staging "/$NAME/beta/"
+            mkdir -p site/beta && cp -r staging/dist/. site/beta/
+          fi
+          touch site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
