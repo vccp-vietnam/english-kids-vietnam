@@ -9,7 +9,7 @@ Làm từng module M1–M14, mỗi module có trang thử ở `/beta/lab/mNN/` v
 
 | Module | Trạng thái | Tài liệu |
 |---|---|---|
-| M1 Lõi | m01-v0.1, chờ duyệt | [app/core/MODULE.md](app/core/MODULE.md) |
+| M1 Lõi | m01-v1.0, đã duyệt, đóng băng | [app/core/MODULE.md](app/core/MODULE.md) |
 
 ```
 npm ci && npm test && npm run dev
