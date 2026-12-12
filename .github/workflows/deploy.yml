@@ -11,13 +11,25 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
+  # GitHub chỉ cho nhánh main đăng lên Pages, nên đẩy staging thì nhờ main chạy lại
+  # (bản chạy từ main luôn lấy cả hai nhánh).
+  trigger-from-staging:
+    if: github.ref_name == 'staging'
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh workflow run deploy.yml --ref main -R "${{ github.repository }}"
+        env:
+          GH_TOKEN: ${{ github.token }}
+
   build:
+    if: github.ref_name == 'main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/setup-node@v4
