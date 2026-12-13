@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { playClip, sfx } from '../m02-audio';
+import { emit } from '../../core';
 import * as Speech from '../m03-speech';
 import { shuffle, shuffleDifferent, type Activity, type Media, type PlayLevel } from './types';
 
@@ -14,6 +15,9 @@ export interface Ctx {
   /** Hiện chữ tiếng Anh trên lời đề (lớp 3–5) hay chỉ đọc (Mầm non, lớp 1–2). */
   showText: boolean;
   guide: 'pu' | 'sam';
+  /** Hoạt động đang chạy (để thống kê chỗ con bỏ cuộc). */
+  activityId?: string;
+  activityType?: string;
 }
 
 /** Đường dẫn file khi có đuôi file; còn lại là emoji/chữ vẽ trực tiếp (vd "3 × 4", "0.5"). */
@@ -66,7 +70,7 @@ const GIVE_UP = 6;
 function useTries(ctx: Ctx) {
   const [tries, setTries] = useState(0);
   // Đã có gợi ý mà vẫn sai mãi (bé bấm lung tung, chán): sang câu sau, không kẹt bài. Câu này tính là chưa đạt.
-  const wrong = () => { sfx('sai'); setTries((t) => { if (t + 1 >= GIVE_UP) setTimeout(() => ctx.done(false, t + 1), 900); return t + 1; }); };
+  const wrong = () => { sfx('sai'); setTries((t) => { if (t + 1 === GIVE_UP) setTimeout(() => { emit('activity:giveup', { activity: ctx.activityId ?? '', type: ctx.activityType ?? '' }); ctx.done(false, t + 1); }, 900); return t + 1; }); };
   const right = (missed?: string[]) => { sfx('dung'); ctx.done(tries === 0, tries + 1, missed); };
   const hint = tries >= (ctx.level === 'normal' ? 3 : 2);
   return { tries, wrong, right, hint };

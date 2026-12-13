@@ -1,4 +1,5 @@
 /** Sổ liên lạc (M13): khu phụ huynh, nền sáng, tiếng Việt. Theo dõi từng con, cài đặt, sao lưu, có gì mới. */
+import { ConsentAsk, ConsentSwitch, FeedbackTab } from '../m16-insights';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { updateSettings, setFlag, APP_VERSION } from '../../core';
 import { useSettings, useFlag } from '../../core/preact';
@@ -173,6 +174,7 @@ function SettingsTab() {
         <Switch on={bg} label="Nghe khi tắt màn hình" sub="Bài nghe tiếp tục phát khi khóa máy" onChange={(v) => setFlag('backgroundAudio', v)} />
         <Switch on={s.leaderboard} label="Bảng vinh danh trong nhà" sub="Mặc định tắt; chỉ so các con trong nhà" onChange={(v) => updateSettings({ leaderboard: v })} />
         <Switch on={ai} label="Cô giáo AI (tùy chọn)" sub="Bố mẹ đăng nhập Claude và ngồi cùng con" onChange={(v) => setFlag('aiTutor', v)} />
+        <ConsentSwitch />
         <label class="bk-row">
           <span><b>Giới hạn thời gian mỗi ngày</b><small>Hết giờ, app nhắc con nghỉ</small></span>
           <select value={String(s.screenLimitMin ?? '')} onChange={(e) => { const v = (e.target as HTMLSelectElement).value; updateSettings({ screenLimitMin: v ? Number(v) : null }); }}>
@@ -251,7 +253,7 @@ export function hasNews(seen: string) { return seen !== APP_VERSION; }
 export function ParentBook(p: { onExit: () => void; day?: string }) {
   const kids = useChildren();
   const s = useSettings();
-  const [tab, setTab] = useState<'kids' | 'settings' | 'move' | 'backup' | 'news'>('kids');
+  const [tab, setTab] = useState<'kids' | 'settings' | 'move' | 'backup' | 'news' | 'feedback'>('kids');
   const [kid, setKid] = useState<string | null>(null);
   const cur = kids?.find((c) => c.id === kid) ?? kids?.[0];
   return (
@@ -266,10 +268,12 @@ export function ParentBook(p: { onExit: () => void; day?: string }) {
         <button class={tab === 'move' ? 'on' : ''} onClick={() => setTab('move')}>Chuyển máy</button>
         <button class={tab === 'backup' ? 'on' : ''} onClick={() => setTab('backup')}>Sao lưu{daysSince(s.lastBackupAt) == null && <i class="dot" />}</button>
         <button class={tab === 'news' ? 'on' : ''} onClick={() => setTab('news')}>Có gì mới{hasNews(s.whatsNewSeen) && <i class="dot" />}</button>
+        <button class={tab === 'feedback' ? 'on' : ''} onClick={() => setTab('feedback')}>Góp ý</button>
       </nav>
       <main>
         {tab === 'kids' && (
           <>
+            <ConsentAsk />
             {!kids?.length && <p class="bk-muted">Chưa có hồ sơ con. Thêm ở tab Cài đặt.</p>}
             {kids && kids.length > 1 && (
               <div class="bk-seg">{kids.map((c) => <button class={c.id === cur?.id ? 'on' : ''} onClick={() => setKid(c.id)}>{c.avatar} {c.name}</button>)}</div>
@@ -281,6 +285,7 @@ export function ParentBook(p: { onExit: () => void; day?: string }) {
         {tab === 'move' && <MoveTab />}
         {tab === 'backup' && <BackupTab />}
         {tab === 'news' && <NewsTab />}
+        {tab === 'feedback' && <FeedbackTab />}
       </main>
     </div>
   );

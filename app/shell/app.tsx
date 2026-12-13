@@ -20,6 +20,7 @@ import { Library, StoryReader } from '../modules/m15-library';
 import { VocabBook, DailyReview, startVocab } from '../modules/m12-vocab';
 import { ParentBook, startLog, ReceiveTransfer, restartApp } from '../modules/m13-parent';
 import '../modules/m13-parent/book.css';
+import { startInsights } from '../modules/m16-insights';
 import { Labs } from './labs';
 import { About } from './about';
 import { InstallScreen } from './install-ui';
@@ -173,7 +174,7 @@ function App(p: { info: CoreInfo }) {
   const info = await initCore();
   registerSfx(Object.fromEntries(['dung', 'sai', 'sao', 'cham'].map((k) => [k, `${base}media/test/sfx-${k}.mp3`])));
   setSfxEnabled(true);
-  startRewards(); startVocab(); startLog();
+  startRewards(); startVocab(); startLog(); startInsights();
   if (import.meta.env.PROD) registerOffline();
   render(<App info={info} />, document.getElementById('app')!);
 })();

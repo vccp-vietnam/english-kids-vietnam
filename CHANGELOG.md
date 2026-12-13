@@ -6,6 +6,7 @@
 - Sửa giao diện: hàng nút bị dồn trái, chữ phụ/khung thông báo không màu, thanh lọc Sổ từ vựng.
 - Không kẹt bài: xếp câu sai nhiều thì dắt tay (từ đúng tiếp theo sáng lên); câu nào sai 6 lần tự sang câu sau.
 - Nhà nhiều con: hồ sơ mới tự chọn hình chưa ai dùng. Sổ liên lạc đếm truyện con đọc trong tuần.
+- Sổ liên lạc: tab Góp ý gửi lời nhắn tới đội ngũ VietKids; bố mẹ có thể đồng ý chia sẻ tiến độ học tập của con (không gửi tên, giọng nói) để đội ngũ làm bài hợp với các con hơn. Mở khi chủ app gắn nơi nhận dữ liệu.
 
 ## 13/12 — Thư viện truyện (đảo Story Tree) mở cửa: 18 truyện cổ tích, ngụ ngôn
 - 18 truyện kinh điển VietKids tự viết lại bằng tiếng Anh đơn giản, chia theo cấp độ:

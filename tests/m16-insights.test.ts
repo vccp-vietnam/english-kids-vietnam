@@ -1,0 +1,45 @@
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { emit } from '../app/core';
+import { _resetEvents } from '../app/core/events';
+import * as I from '../app/modules/m16-insights/insights';
+
+const posts: any[] = [];
+beforeEach(() => {
+  localStorage.clear(); posts.length = 0; _resetEvents();
+  I._setUrl('https://script.google.com/macros/s/x/exec');
+  (globalThis as any).fetch = vi.fn(async (_u: string, o: any) => { posts.push(JSON.parse(o.body)); return new Response('ok'); });
+});
+
+describe('Thống kê ẩn danh', () => {
+  it('chưa đồng ý thì không ghi gì', () => {
+    I.track('lesson', { childId: 'cmx1', id: 'g3-u1' });
+    expect(I.load().q).toHaveLength(0);
+  });
+  it('đồng ý: ghi bằng mã ẩn danh, gửi rồi xóa hàng đợi; tắt thì xóa sạch', async () => {
+    I.setConsent(true);
+    I.track('lesson', { childId: 'cmxAAA', id: 'g3-u1', score: 0.8 });
+    I.track('lesson', { childId: 'cmxBBB', id: 'g1-u2', score: 1 });
+    const q = I.load().q;
+    expect(q.map((e) => e.c)).toEqual([undefined, 'c1', 'c2']);
+    expect(JSON.stringify(q)).not.toContain('cmx');
+    await I.flush();
+    expect(posts[0]).toMatchObject({ kind: 'events', events: expect.any(Array) });
+    expect(posts[0].events).toHaveLength(3);
+    expect(I.load().q).toHaveLength(0);
+    I.track('open', {}); I.setConsent(false);
+    expect(I.load().q).toHaveLength(0);
+  });
+  it('nghe sự kiện học của app', () => {
+    I.setConsent(true);
+    const stop = I.startInsights();
+    emit('study:done', { childId: 'k1', lessonId: 'm-g1-add10', strand: 'C', score: 0.5, minutes: 3, missedWords: [] });
+    emit('lesson:quit', { where: '/lesson/g3-u1 Words', index: 2, total: 7 });
+    const t = I.load().q.map((e) => e.t);
+    expect(t).toEqual(expect.arrayContaining(['consent', 'open', 'lesson', 'quit']));
+    stop();
+  });
+  it('góp ý gửi ngay, không cần bật thống kê', async () => {
+    expect(await I.sendFeedback({ rating: 5, text: 'Con rất thích' })).toBe(true);
+    expect(posts[0]).toMatchObject({ kind: 'feedback', rating: 5, text: 'Con rất thích' });
+  });
+});

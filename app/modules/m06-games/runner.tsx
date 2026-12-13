@@ -1,6 +1,7 @@
 /** Chạy một chuỗi hoạt động: thanh tiến độ, khen, màn kết thúc có sao (M6). */
 import { useRef, useState } from 'preact/hooks';
 import { sfx } from '../m02-audio';
+import { emit } from '../../core';
 import { ActivityView, type Ctx } from './activities';
 import { summarize, type Activity, type ActivityResult, type Media, type PlayLevel } from './types';
 import '../../ui/kit.css';
@@ -31,6 +32,8 @@ export function Runner(p: RunnerProps) {
     resolve: p.resolve ?? ((m) => m),
     showText: p.showText ?? p.level === 'normal',
     guide: p.guide ?? 'pu',
+    activityId: a?.id,
+    activityType: a?.type,
     done: (firstTry, tries, missedWords) => {
       if (results.current.some((r) => r.id === a.id)) return; // chạm 2 lần
       results.current.push({ id: a.id, type: a.type, firstTry, tries, missedWords });
@@ -58,7 +61,7 @@ export function Runner(p: RunnerProps) {
   return (
     <div class="play">
       <div class="play-top">
-        {p.onExit && <button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button>}
+        {p.onExit && <button class="xbtn" aria-label="Thoát" onClick={() => { emit('lesson:quit', { where: (location.hash.slice(1) + ' ' + (p.title ?? '')).slice(0, 80), index: i, total: p.activities.length }); p.onExit!(); }}>✕</button>}
         <div class="pbar"><i style={{ width: `${(i / p.activities.length) * 100}%` }} /></div>
         <span class="muted" style={{ fontSize: '14px' }}>{i + 1}/{p.activities.length}</span>
       </div>
@@ -66,4 +69,13 @@ export function Runner(p: RunnerProps) {
       {cheer && <div class="cheer"><div>{cheer}</div></div>}
     </div>
   );
+}
+
+declare module '../../core/events' {
+  interface CoreEvents {
+    /** Con sai nhiều lần, app tự cho qua câu. */
+    'activity:giveup': { activity: string; type: string };
+    /** Con bấm ✕ thoát giữa chừng một lượt chơi: đang ở câu index / total. */
+    'lesson:quit': { where: string; index: number; total: number };
+  }
 }
