@@ -1,0 +1,51 @@
+# Sinh giọng đọc Kokoro cho các câu mới trong gói nội dung, đẩy MP3 về nhánh staging rồi đăng lại /beta/.
+name: Sinh giọng đọc
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [staging]
+    paths: ['content/**/pack.json', 'tools/tts.py']
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: tts
+  cancel-in-progress: false
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface
+          key: kokoro-v1
+      - name: Cài Kokoro
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro>=0.9.4" soundfile numpy
+      - name: Đọc các câu mới
+        run: python tools/tts.py
+      - name: Lưu MP3 và đăng lại bản thử
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "VietKids TTS"
+          git config user.email "actions@users.noreply.github.com"
+          git add content
+          if git diff --cached --quiet; then echo "Không có gì mới"; exit 0; fi
+          git commit -m "Giọng đọc Kokoro cho câu mới"
+          git push origin HEAD:staging
+          gh workflow run deploy.yml --ref main -R "${{ github.repository }}"

@@ -14,6 +14,7 @@ const ROOT = process.env.VK_CONTENT ?? new URL('../content/', import.meta.url).p
 const ALLOWED = ['self', 'public-domain', 'cc0', 'cc-by', 'cc-by-sa', 'apache-2.0', 'suno-pro'];
 const REQUIRED = ['id', 'strand', 'level', 'title', 'version', 'sources'];
 const errors = [];
+const pending = new Set();
 
 const sources = new Map();
 const csv = readFileSync(join(ROOT, 'sources.csv'), 'utf8').trim().split(/\r?\n/);
@@ -45,25 +46,38 @@ for (const file of walk(ROOT).filter((f) => f.endsWith(`${sep}pack.json`))) {
   try { meta = JSON.parse(readFileSync(file, 'utf8')); } catch (e) { errors.push(`${rel}/pack.json hỏng: ${e.message}`); continue; }
   for (const k of REQUIRED) if (meta[k] == null) errors.push(`${rel}: pack.json thiếu "${k}"`);
   for (const s of meta.sources ?? []) if (!sources.has(s)) errors.push(`${rel}: nguồn "${s}" không có trong sources.csv`);
+  const ttsFiles = new Set((meta.tts ?? []).map((t) => t.file));
+  for (const t of meta.tts ?? []) if (!t.file || !t.text || !['pu', 'sam', 'narrator'].includes(t.voice)) errors.push(`${rel}: dòng tts lỗi ${JSON.stringify(t)}`);
   const files = walk(dir)
     .filter((f) => !f.endsWith('manifest.json') && !f.endsWith('pack.json'))
     .map((f) => {
       const buf = readFileSync(f);
       const path = relative(dir, f).split(sep).join('/');
       if (f.endsWith('.json')) {
-        try {
-          const data = JSON.parse(buf.toString('utf8'));
-          // Từ / bài nghe trỏ tới hình, âm thanh phải có thật
-          for (const item of Array.isArray(data) ? data : [])
-            for (const k of ['img', 'audio'])
-              if (item[k] && !existsSync(join(dir, item[k]))) errors.push(`${rel}/${path}: "${item.id}" thiếu file ${item[k]}`);
-        } catch (e) { errors.push(`${rel}/${path} hỏng: ${e.message}`); }
+        let data;
+        try { data = JSON.parse(buf.toString('utf8')); } catch (e) { errors.push(`${rel}/${path} hỏng: ${e.message}`); }
+        // Mọi hình / âm thanh được nhắc tới (kể cả lồng sâu) phải có thật.
+        // Emoji thì bỏ qua; âm thanh chờ máy đọc (khai trong "tts") chỉ cảnh báo.
+        const visit = (o, id) => {
+          if (Array.isArray(o)) return o.forEach((x) => visit(x, id));
+          if (!o || typeof o !== 'object') return;
+          const myId = o.id ?? id;
+          for (const k of ['img', 'audio', 'thing']) {
+            const v = o[k];
+            if (typeof v !== 'string' || !/[./]/.test(v) || existsSync(join(dir, v))) continue;
+            if (ttsFiles.has(v)) pending.add(`${rel}/${v}`);
+            else errors.push(`${rel}/${path}: "${myId}" thiếu file ${v}`);
+          }
+          for (const v of Object.values(o)) if (v && typeof v === 'object') visit(v, myId);
+        };
+        if (data) visit(data);
       }
       return { path, bytes: buf.length, sha: createHash('sha256').update(buf).digest('hex').slice(0, 16) };
     })
     .sort((a, b) => a.path.localeCompare(b.path));
   const bytes = files.reduce((s, f) => s + f.bytes, 0);
-  const manifest = { ...meta, path: rel, bytes, files };
+  const { tts, ...pub } = meta;
+  const manifest = { ...pub, path: rel, bytes, files };
   writeFileSync(join(dir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
   packs.push({ id: meta.id, path: rel, strand: meta.strand, level: meta.level, title: meta.title, titleVi: meta.titleVi, version: meta.version, bytes, files: files.length });
 }
@@ -77,3 +91,4 @@ if (errors.length) {
 packs.sort((a, b) => a.id.localeCompare(b.id));
 writeFileSync(join(ROOT, 'index.json'), JSON.stringify({ generatedBy: 'tools/pack.mjs', packs }, null, 2) + '\n');
 console.log(`✅ Đóng gói ${packs.length} gói nội dung`);
+if (pending.size) console.log(`⏳ ${pending.size} file âm thanh đang chờ máy đọc (chạy quy trình "Sinh giọng đọc")`);

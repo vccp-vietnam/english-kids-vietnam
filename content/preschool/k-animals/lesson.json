@@ -1,0 +1,288 @@
+{
+ "id": "k-animals",
+ "strand": "A",
+ "level": "k",
+ "title": "Animals",
+ "titleVi": "Con vật",
+ "emoji": "🐾",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-cat",
+     "type": "flashcard",
+     "word": "cat",
+     "vi": "con mèo",
+     "img": "🐱",
+     "audio": "audio/w-cat.mp3"
+    },
+    {
+     "id": "fl-dog",
+     "type": "flashcard",
+     "word": "dog",
+     "vi": "con chó",
+     "img": "🐶",
+     "audio": "audio/w-dog.mp3"
+    },
+    {
+     "id": "fl-bird",
+     "type": "flashcard",
+     "word": "bird",
+     "vi": "con chim",
+     "img": "🐦",
+     "audio": "audio/w-bird.mp3"
+    },
+    {
+     "id": "fl-fish",
+     "type": "flashcard",
+     "word": "fish",
+     "vi": "con cá",
+     "img": "🐟",
+     "audio": "audio/w-fish.mp3"
+    },
+    {
+     "id": "fl-duck",
+     "type": "flashcard",
+     "word": "duck",
+     "vi": "con vịt",
+     "img": "🦆",
+     "audio": "audio/w-duck.mp3"
+    },
+    {
+     "id": "fl-chicken",
+     "type": "flashcard",
+     "word": "chicken",
+     "vi": "con gà",
+     "img": "🐔",
+     "audio": "audio/w-chicken.mp3"
+    },
+    {
+     "id": "fl-cow",
+     "type": "flashcard",
+     "word": "cow",
+     "vi": "con bò",
+     "img": "🐄",
+     "audio": "audio/w-cow.mp3"
+    },
+    {
+     "id": "fl-pig",
+     "type": "flashcard",
+     "word": "pig",
+     "vi": "con lợn",
+     "img": "🐷",
+     "audio": "audio/w-pig.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-cat",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A cat.",
+     "audio": "audio/s-cat.mp3",
+     "img": "🐱"
+    },
+    {
+     "id": "sp-dog",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A dog.",
+     "audio": "audio/s-dog.mp3",
+     "img": "🐶"
+    },
+    {
+     "id": "sp-duck",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A duck.",
+     "audio": "audio/s-duck.mp3",
+     "img": "🦆"
+    },
+    {
+     "id": "sp-cow",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A cow.",
+     "audio": "audio/s-cow.mp3",
+     "img": "🐄"
+    },
+    {
+     "id": "sp-snd",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "The dog says woof woof.",
+     "audio": "audio/s-dog-says.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-frog",
+     "emoji": "🐸",
+     "text": "Jump like a frog!",
+     "audio": "audio/t-frog.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-bird",
+     "emoji": "🐦",
+     "text": "Fly like a bird!",
+     "audio": "audio/t-bird.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-fish",
+     "emoji": "🐟",
+     "text": "Swim like a fish!",
+     "audio": "audio/t-fish.mp3",
+     "move": "swim"
+    },
+    {
+     "id": "t-duck",
+     "emoji": "🦆",
+     "text": "Walk like a duck!",
+     "audio": "audio/t-duck.mp3",
+     "move": "waddle"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "listen",
+     "audio": "audio/w-dog.mp3",
+     "choices": [
+      {
+       "img": "🐶"
+      },
+      {
+       "img": "🐱"
+      },
+      {
+       "img": "🐟"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-2",
+     "type": "choice",
+     "prompt": "Where is the cow?",
+     "promptVi": "Con bò đâu?",
+     "audio": "audio/q-cow.mp3",
+     "choices": [
+      {
+       "img": "🐷"
+      },
+      {
+       "img": "🐄"
+      },
+      {
+       "img": "🐔"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-3",
+     "type": "listen",
+     "audio": "audio/w-duck.mp3",
+     "choices": [
+      {
+       "img": "🐦"
+      },
+      {
+       "img": "🦆"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-4",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐱"
+       },
+       "right": "cat"
+      },
+      {
+       "left": {
+        "img": "🐷"
+       },
+       "right": "pig"
+      },
+      {
+       "left": {
+        "img": "🐦"
+       },
+       "right": "bird"
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many ducks?",
+     "promptVi": "Có mấy con vịt?",
+     "audio": "audio/q-count-ducks.mp3",
+     "thing": "🦆",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "id": "pl-6",
+     "type": "sort",
+     "prompt": "Land or water?",
+     "promptVi": "Con vật sống trên cạn hay dưới nước?",
+     "audio": "audio/q-land-water.mp3",
+     "bins": [
+      "🌳 land",
+      "🌊 water"
+     ],
+     "items": [
+      {
+       "img": "🐄",
+       "bin": 0
+      },
+      {
+       "img": "🐟",
+       "bin": 1
+      },
+      {
+       "img": "🐷",
+       "bin": 0
+      },
+      {
+       "img": "🐳",
+       "bin": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "parentTip": "Bố mẹ chơi cùng con: chỉ vào con vật (thật, trong sách hay đồ chơi) và hỏi \"What is it?\" để con đáp \"A cat!\". Cùng bắt chước tiếng kêu: \"The dog says woof woof!\". Chơi \"Walk like a duck\" quanh nhà 2–3 phút."
+}
