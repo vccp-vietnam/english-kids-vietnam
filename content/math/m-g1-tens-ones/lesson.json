@@ -1,0 +1,312 @@
+{
+ "id": "m-g1-tens-ones",
+ "strand": "C",
+ "grade": "g1",
+ "title": "Tens and ones",
+ "titleVi": "Chục và đơn vị",
+ "emoji": "🧮",
+ "region": "number-garden",
+ "words": [
+  {
+   "word": "ten",
+   "vi": "một chục",
+   "img": "🔟",
+   "audio": "audio/w-ten.mp3"
+  },
+  {
+   "word": "tens",
+   "vi": "hàng chục",
+   "img": "📦",
+   "audio": "audio/w-tens.mp3"
+  },
+  {
+   "word": "ones",
+   "vi": "hàng đơn vị",
+   "img": "🔹",
+   "audio": "audio/w-ones.mp3"
+  },
+  {
+   "word": "digit",
+   "vi": "chữ số",
+   "img": "🔢",
+   "audio": "audio/w-digit.mp3"
+  },
+  {
+   "word": "bundle",
+   "vi": "bó",
+   "img": "🥢",
+   "audio": "audio/w-bundle.mp3"
+  }
+ ],
+ "patterns": [
+  "___ tens and ___ ones is ___.",
+  "Ten ones make one ten."
+ ],
+ "review": "Bó que tính hoặc đũa thành bó 10, cùng con đếm \"One ten, two tens…\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Ten ones make one ten!",
+     "Bundle them up, count again!",
+     "One ten and five ones, fifteen!",
+     "Tens and ones, a counting machine!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "ten",
+     "vi": "một chục",
+     "img": "🔟",
+     "audio": "audio/w-ten.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "tens",
+     "vi": "hàng chục",
+     "img": "📦",
+     "audio": "audio/w-tens.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "ones",
+     "vi": "hàng đơn vị",
+     "img": "🔹",
+     "audio": "audio/w-ones.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "digit",
+     "vi": "chữ số",
+     "img": "🔢",
+     "audio": "audio/w-digit.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "bundle",
+     "vi": "bó",
+     "img": "🥢",
+     "audio": "audio/w-bundle.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "10"
+       },
+       "right": "ten"
+      },
+      {
+       "left": {
+        "text": "1 ten 3 ones"
+       },
+       "right": "thirteen"
+      },
+      {
+       "left": {
+        "text": "2 tens"
+       },
+       "right": "twenty"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "How many sticks?",
+     "vi": "Có bao nhiêu que tính?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "One bundle of ten and four ones.",
+     "vi": "Một bó mười que và bốn que lẻ.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "So it's fourteen!",
+     "vi": "Vậy là mười bốn!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "One ten, four ones. Fourteen!",
+     "vi": "Một chục, bốn đơn vị. Mười bốn!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Two",
+      "tens",
+      "and",
+      "three",
+      "ones",
+      "is",
+      "twenty-three."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "🥢×10 + 🥢🥢",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It's ___.",
+     "choices": [
+      "twelve",
+      "twenty"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🔟 ➕ 2"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "1 ten and 7 ones is…",
+     "answer": 17,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🔟 ➕ 7"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "3 tens and 0 ones is…",
+     "answer": 30,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "🔟🔟🔟"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "How many tens in 46?",
+     "choices": [
+      {
+       "text": "4"
+      },
+      {
+       "text": "6"
+      },
+      {
+       "text": "10"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "46"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "How many ones in 58?",
+     "choices": [
+      {
+       "text": "8"
+      },
+      {
+       "text": "5"
+      },
+      {
+       "text": "50"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "58"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Lan has 2 bags of 10 sweets and 5 more sweets.",
+    "vi": "Lan có 2 túi, mỗi túi 10 cái kẹo, và 5 cái kẹo lẻ.",
+    "img": "🛍️🛍️ ➕ 🍬🍬🍬🍬🍬",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many sweets does Lan have?",
+     "answer": 25,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🔟",
+     "say": "Ten ones make one ten.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "10 ones make 1 ten"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "14",
+     "say": "One ten and four ones is fourteen.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "1 ten 4 ones is 14",
+      "fourteen"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -4,6 +4,7 @@
  * kiến thức từng lớp vẫn khớp bài Toán Kết nối tri thức trên lớp. Chỉ dùng khung chủ đề, không chép nội dung sách.
  */
 import type { Grade } from '../m07-profiles';
+import { MATH_PACKS } from './packs.gen';
 
 export type StrandId = 'numbers' | 'calc' | 'fractions' | 'shapes' | 'measures' | 'time' | 'position' | 'data';
 export const STRANDS: Record<StrandId, { en: string; vi: string; icon: string }> = {
@@ -80,6 +81,9 @@ export const CURRICULUM: Record<Grade, Topic[]> = {
     T('data', 'Pie charts', 'Biểu đồ hình quạt tròn'),
   ],
 };
+
+/** Gắn gói bài sinh tự động (tools/gen/math.py) vào chủ đề chưa có gói. */
+for (const [g, list] of Object.entries(CURRICULUM)) for (const t of list) t.pack ??= MATH_PACKS[g]?.[t.en];
 
 export const byStrand = (g: Grade) => {
   const out: [StrandId, Topic[]][] = [];

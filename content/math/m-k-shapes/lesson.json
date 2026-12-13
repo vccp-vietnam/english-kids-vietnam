@@ -1,0 +1,307 @@
+{
+ "id": "m-k-shapes",
+ "strand": "C",
+ "grade": "k",
+ "title": "Circles, squares, triangles",
+ "titleVi": "Hình tròn, vuông, tam giác",
+ "emoji": "🔺",
+ "region": "counting-cove",
+ "words": [
+  {
+   "word": "circle",
+   "vi": "hình tròn",
+   "img": "🔵",
+   "audio": "audio/w-circle.mp3"
+  },
+  {
+   "word": "square",
+   "vi": "hình vuông",
+   "img": "🟥",
+   "audio": "audio/w-square.mp3"
+  },
+  {
+   "word": "triangle",
+   "vi": "hình tam giác",
+   "img": "🔺",
+   "audio": "audio/w-triangle.mp3"
+  },
+  {
+   "word": "rectangle",
+   "vi": "hình chữ nhật",
+   "img": "▭",
+   "audio": "audio/w-rectangle.mp3"
+  },
+  {
+   "word": "shape",
+   "vi": "hình",
+   "img": "🔷",
+   "audio": "audio/w-shape.mp3"
+  }
+ ],
+ "patterns": [
+  "What shape is it? – It's a ___.",
+  "A square has four sides."
+ ],
+ "review": "Tìm hình trong nhà: đồng hồ là \"circle\", cửa sổ là \"square/rectangle\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Circle, circle, round like the sun!",
+     "Square, square, four sides, what fun!",
+     "Triangle, triangle, three sides, see!",
+     "Shapes, shapes, count with me!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "circle",
+     "vi": "hình tròn",
+     "img": "🔵",
+     "audio": "audio/w-circle.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "square",
+     "vi": "hình vuông",
+     "img": "🟥",
+     "audio": "audio/w-square.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "triangle",
+     "vi": "hình tam giác",
+     "img": "🔺",
+     "audio": "audio/w-triangle.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "rectangle",
+     "vi": "hình chữ nhật",
+     "img": "▭",
+     "audio": "audio/w-rectangle.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "shape",
+     "vi": "hình",
+     "img": "🔷",
+     "audio": "audio/w-shape.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "🔵"
+       },
+       "right": "circle"
+      },
+      {
+       "left": {
+        "text": "🟥"
+       },
+       "right": "square"
+      },
+      {
+       "left": {
+        "text": "🔺"
+       },
+       "right": "triangle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "What shape is it?",
+     "vi": "Đây là hình gì?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's a circle. Like a ball!",
+     "vi": "Là hình tròn. Giống quả bóng!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And this one?",
+     "vi": "Còn cái này?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's a triangle. It has three sides.",
+     "vi": "Là hình tam giác. Nó có ba cạnh.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "It",
+      "is",
+      "a",
+      "big",
+      "circle."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "What shape is the pizza slice?",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It's a ___.",
+     "choices": [
+      "triangle",
+      "circle"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🍕"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many sides does a triangle have?",
+     "answer": 3,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🔺"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "How many sides does a square have?",
+     "answer": 4,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "🟥"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which one is a circle?",
+     "choices": [
+      {
+       "text": "🔺"
+      },
+      {
+       "text": "🔵"
+      },
+      {
+       "text": "🟥"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "What shape is the clock?",
+     "choices": [
+      {
+       "text": "circle"
+      },
+      {
+       "text": "square"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "🕐"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Nam draws 2 circles and 3 triangles.",
+    "vi": "Nam vẽ 2 hình tròn và 3 hình tam giác.",
+    "img": "🔵🔵 🔺🔺🔺",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many triangles does Nam draw?",
+     "answer": 3,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🟥",
+     "say": "It's a square.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "square",
+      "a square"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🔺",
+     "say": "A triangle has three sides.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "triangle three sides",
+      "3 sides"
+     ]
+    }
+   ]
+  }
+ ]
+}

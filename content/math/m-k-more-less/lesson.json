@@ -1,0 +1,304 @@
+{
+ "id": "m-k-more-less",
+ "strand": "C",
+ "grade": "k",
+ "title": "One more, one less",
+ "titleVi": "Thêm một, bớt một",
+ "emoji": "➕",
+ "region": "counting-cove",
+ "words": [
+  {
+   "word": "one more",
+   "vi": "thêm một",
+   "img": "➕",
+   "audio": "audio/w-one-more.mp3"
+  },
+  {
+   "word": "one less",
+   "vi": "bớt một",
+   "img": "➖",
+   "audio": "audio/w-one-less.mp3"
+  },
+  {
+   "word": "more",
+   "vi": "nhiều hơn",
+   "img": "🍎🍎🍎",
+   "audio": "audio/w-more.mp3"
+  },
+  {
+   "word": "less",
+   "vi": "ít hơn",
+   "img": "🍎",
+   "audio": "audio/w-less.mp3"
+  },
+  {
+   "word": "same",
+   "vi": "bằng nhau",
+   "img": "🟰",
+   "audio": "audio/w-same.mp3"
+  }
+ ],
+ "patterns": [
+  "One more is ___.",
+  "One less is ___."
+ ],
+ "review": "Khi ăn quả, hỏi con \"One more or one less?\" sau khi thêm hoặc ăn bớt.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "One more, one more, add one more!",
+     "Three becomes four, open the door!",
+     "One less, one less, take one away!",
+     "Four becomes three, hip hip hooray!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "one more",
+     "vi": "thêm một",
+     "img": "➕",
+     "audio": "audio/w-one-more.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "one less",
+     "vi": "bớt một",
+     "img": "➖",
+     "audio": "audio/w-one-less.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "more",
+     "vi": "nhiều hơn",
+     "img": "🍎🍎🍎",
+     "audio": "audio/w-more.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "less",
+     "vi": "ít hơn",
+     "img": "🍎",
+     "audio": "audio/w-less.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "same",
+     "vi": "bằng nhau",
+     "img": "🟰",
+     "audio": "audio/w-same.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "➕"
+       },
+       "right": "one more"
+      },
+      {
+       "left": {
+        "text": "➖"
+       },
+       "right": "one less"
+      },
+      {
+       "left": {
+        "text": "🟰"
+       },
+       "right": "same"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "I have three apples.",
+     "vi": "Mình có ba quả táo.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Here's one more!",
+     "vi": "Thêm một quả nè!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Now I have four apples.",
+     "vi": "Bây giờ mình có bốn quả táo.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I eat one. One less. Three apples!",
+     "vi": "Mình ăn một quả. Bớt một. Còn ba quả!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Four",
+      "and",
+      "one",
+      "more",
+      "is",
+      "five."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "🍎🍎 and one more",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Two and one more is ___.",
+     "choices": [
+      "three",
+      "one"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🍎🍎 ➕ 🍎"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "Five and one more is…",
+     "answer": 6,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "⭐⭐⭐⭐⭐ ➕ ⭐"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "Four and one less is…",
+     "answer": 3,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "🐟🐟🐟🐟 ➖ 🐟"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which has more?",
+     "choices": [
+      {
+       "text": "🍎🍎🍎"
+      },
+      {
+       "text": "🍎"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which has less?",
+     "choices": [
+      {
+       "text": "🐥🐥🐥🐥"
+      },
+      {
+       "text": "🐥🐥"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "There are 5 birds in a tree. One bird flies away.",
+    "vi": "Có 5 con chim trên cây. Một con bay đi.",
+    "img": "🐦🐦🐦🐦🐦 ➖ 🐦",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many birds are in the tree now?",
+     "answer": 4,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🍎🍎🍎➕🍎",
+     "say": "One more is four.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "1 more is 4",
+      "one more four"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🍎🍎🍎➖🍎",
+     "say": "One less is two.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "1 less is 2",
+      "one less two"
+     ]
+    }
+   ]
+  }
+ ]
+}

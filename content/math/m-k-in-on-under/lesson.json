@@ -1,0 +1,330 @@
+{
+ "id": "m-k-in-on-under",
+ "strand": "C",
+ "grade": "k",
+ "title": "In, on, under",
+ "titleVi": "Trong, trên, dưới",
+ "emoji": "📦",
+ "region": "counting-cove",
+ "words": [
+  {
+   "word": "in",
+   "vi": "ở trong",
+   "img": "📥",
+   "audio": "audio/w-in.mp3"
+  },
+  {
+   "word": "on",
+   "vi": "ở trên",
+   "img": "🔝",
+   "audio": "audio/w-on.mp3"
+  },
+  {
+   "word": "under",
+   "vi": "ở dưới",
+   "img": "⬇️",
+   "audio": "audio/w-under.mp3"
+  },
+  {
+   "word": "box",
+   "vi": "cái hộp",
+   "img": "📦",
+   "audio": "audio/w-box.mp3"
+  },
+  {
+   "word": "table",
+   "vi": "cái bàn",
+   "img": "🪑",
+   "audio": "audio/w-table.mp3"
+  }
+ ],
+ "patterns": [
+  "Where is the ___? – It's in / on / under the ___.",
+  "The cat is on the box."
+ ],
+ "review": "Giấu đồ chơi rồi hỏi \"Where's the teddy bear?\"; con đáp \"In / on / under…\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "In, in, the cat is in the box!",
+     "On, on, the cat is on the box!",
+     "Under, under, under the box!",
+     "Where's the cat? Oh, it's a fox!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "in",
+     "vi": "ở trong",
+     "img": "📥",
+     "audio": "audio/w-in.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "on",
+     "vi": "ở trên",
+     "img": "🔝",
+     "audio": "audio/w-on.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "under",
+     "vi": "ở dưới",
+     "img": "⬇️",
+     "audio": "audio/w-under.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "box",
+     "vi": "cái hộp",
+     "img": "📦",
+     "audio": "audio/w-box.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "table",
+     "vi": "cái bàn",
+     "img": "🪑",
+     "audio": "audio/w-table.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "📥"
+       },
+       "right": "in"
+      },
+      {
+       "left": {
+        "text": "🔝"
+       },
+       "right": "on"
+      },
+      {
+       "left": {
+        "text": "⬇️"
+       },
+       "right": "under"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Where's the cat?",
+     "vi": "Con mèo đâu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's in the box.",
+     "vi": "Nó ở trong hộp.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Where's the ball?",
+     "vi": "Quả bóng đâu?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's under the table.",
+     "vi": "Nó ở dưới gầm bàn.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "ball",
+      "is",
+      "under",
+      "the",
+      "table."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "The cat is ___ the box.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The cat is ___ the box.",
+     "choices": [
+      "in",
+      "under"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🐱📦"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Where's the ball?",
+     "choices": [
+      {
+       "text": "under the table"
+      },
+      {
+       "text": "on the table"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "⚽⬇️🪑"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Where's the apple?",
+     "choices": [
+      {
+       "text": "on the box"
+      },
+      {
+       "text": "in the box"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "🍎🔝📦"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "Where's the fish?",
+     "choices": [
+      {
+       "text": "in the bowl"
+      },
+      {
+       "text": "under the bowl"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3",
+     "img": "🐟 in 🥣"
+    },
+    {
+     "id": "ch-4",
+     "type": "choice",
+     "prompt": "Which word means \"ở trên\"?",
+     "choices": [
+      {
+       "text": "on"
+      },
+      {
+       "text": "in"
+      },
+      {
+       "text": "under"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-4.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Pu's teddy bear is on the bed. His ball is under the bed.",
+    "vi": "Gấu bông của Pu ở trên giường. Quả bóng ở dưới gầm giường.",
+    "img": "🧸🛏️⚽",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "Where is the ball?",
+     "choices": [
+      {
+       "text": "under the bed"
+      },
+      {
+       "text": "on the bed"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "📦",
+     "say": "It's in the box.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "in the box"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "⬇️",
+     "say": "It's under the table.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "under the table"
+     ]
+    }
+   ]
+  }
+ ]
+}

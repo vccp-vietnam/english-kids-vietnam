@@ -1,0 +1,303 @@
+{
+ "id": "m-g1-centimetres",
+ "strand": "C",
+ "grade": "g1",
+ "title": "Length: centimetres",
+ "titleVi": "Độ dài: xăng-ti-mét",
+ "emoji": "📏",
+ "region": "number-garden",
+ "words": [
+  {
+   "word": "centimetre",
+   "vi": "xăng-ti-mét",
+   "img": "📏",
+   "audio": "audio/w-centimetre.mp3"
+  },
+  {
+   "word": "ruler",
+   "vi": "thước kẻ",
+   "img": "📐",
+   "audio": "audio/w-ruler.mp3"
+  },
+  {
+   "word": "long",
+   "vi": "dài",
+   "img": "➖",
+   "audio": "audio/w-long.mp3"
+  },
+  {
+   "word": "short",
+   "vi": "ngắn",
+   "img": "▪️",
+   "audio": "audio/w-short.mp3"
+  },
+  {
+   "word": "length",
+   "vi": "độ dài",
+   "img": "↔️",
+   "audio": "audio/w-length.mp3"
+  }
+ ],
+ "patterns": [
+  "How long is the ___? – It's ___ centimetres.",
+  "___ is longer / shorter."
+ ],
+ "review": "Cho con dùng thước đo bút, lá cây và nói \"It's … centimetres\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Get your ruler, measure it right!",
+     "Ten centimetres, a pencil bright!",
+     "Long and short, how long is it?",
+     "Centimetres, centimetres, measure a bit!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "centimetre",
+     "vi": "xăng-ti-mét",
+     "img": "📏",
+     "audio": "audio/w-centimetre.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "ruler",
+     "vi": "thước kẻ",
+     "img": "📐",
+     "audio": "audio/w-ruler.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "long",
+     "vi": "dài",
+     "img": "➖",
+     "audio": "audio/w-long.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "short",
+     "vi": "ngắn",
+     "img": "▪️",
+     "audio": "audio/w-short.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "length",
+     "vi": "độ dài",
+     "img": "↔️",
+     "audio": "audio/w-length.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "cm"
+       },
+       "right": "centimetre"
+      },
+      {
+       "left": {
+        "text": "📏"
+       },
+       "right": "ruler"
+      },
+      {
+       "left": {
+        "text": "↔️"
+       },
+       "right": "length"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "How long is your pencil?",
+     "vi": "Bút chì của bạn dài bao nhiêu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Let me measure. It's 12 centimetres.",
+     "vi": "Để mình đo. Nó dài 12 xăng-ti-mét.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "My pencil is 9 centimetres.",
+     "vi": "Bút của mình dài 9 xăng-ti-mét.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Mine is longer!",
+     "vi": "Bút của mình dài hơn!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "pencil",
+      "is",
+      "ten",
+      "centimetres",
+      "long."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "📏",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We measure with a ___.",
+     "choices": [
+      "ruler",
+      "clock"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "📏"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "The crayon is 8 cm. The pen is 4 cm longer. How long is the pen?",
+     "answer": 12,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🖍️ 8 cm"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "15 cm minus 5 cm equals…",
+     "answer": 10,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "15 cm − 5 cm"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which is longer?",
+     "choices": [
+      {
+       "text": "🐍 20 cm"
+      },
+      {
+       "text": "🐛 5 cm"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "What do we measure in centimetres?",
+     "choices": [
+      {
+       "text": "a pencil"
+      },
+      {
+       "text": "a house"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Nam's ribbon is 10 cm. Mai's ribbon is 7 cm.",
+    "vi": "Ruy băng của Nam dài 10 cm. Ruy băng của Mai dài 7 cm.",
+    "img": "🎀 10 cm  🎀 7 cm",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many centimetres longer is Nam's ribbon?",
+     "answer": 3,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "📏 10 cm",
+     "say": "It's ten centimetres.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "10 centimetres",
+      "ten centimeters"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "✏️",
+     "say": "My pencil is longer.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "longer"
+     ]
+    }
+   ]
+  }
+ ]
+}

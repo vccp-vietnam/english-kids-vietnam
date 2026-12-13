@@ -1,0 +1,330 @@
+{
+ "id": "m-g1-shape-patterns",
+ "strand": "C",
+ "grade": "g1",
+ "title": "Shape patterns",
+ "titleVi": "Quy luật hình",
+ "emoji": "🔷",
+ "region": "number-garden",
+ "words": [
+  {
+   "word": "pattern",
+   "vi": "quy luật",
+   "img": "🔺🔵🔺🔵",
+   "audio": "audio/w-pattern.mp3"
+  },
+  {
+   "word": "next",
+   "vi": "tiếp theo",
+   "img": "➡️",
+   "audio": "audio/w-next.mp3"
+  },
+  {
+   "word": "repeat",
+   "vi": "lặp lại",
+   "img": "🔁",
+   "audio": "audio/w-repeat.mp3"
+  },
+  {
+   "word": "circle",
+   "vi": "hình tròn",
+   "img": "🔵",
+   "audio": "audio/w-circle.mp3"
+  },
+  {
+   "word": "triangle",
+   "vi": "hình tam giác",
+   "img": "🔺",
+   "audio": "audio/w-triangle.mp3"
+  }
+ ],
+ "patterns": [
+  "What comes next? – A ___.",
+  "The pattern repeats."
+ ],
+ "review": "Cùng con xếp hình theo quy luật bằng nắp chai, cúc áo.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Circle, triangle, circle, triangle!",
+     "Square, square, star, let's dangle!",
+     "Find the pattern, what comes next?",
+     "Shape patterns, you're the best!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "pattern",
+     "vi": "quy luật",
+     "img": "🔺🔵🔺🔵",
+     "audio": "audio/w-pattern.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "next",
+     "vi": "tiếp theo",
+     "img": "➡️",
+     "audio": "audio/w-next.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "repeat",
+     "vi": "lặp lại",
+     "img": "🔁",
+     "audio": "audio/w-repeat.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "circle",
+     "vi": "hình tròn",
+     "img": "🔵",
+     "audio": "audio/w-circle.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "triangle",
+     "vi": "hình tam giác",
+     "img": "🔺",
+     "audio": "audio/w-triangle.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "🔁"
+       },
+       "right": "repeat"
+      },
+      {
+       "left": {
+        "text": "➡️"
+       },
+       "right": "next"
+      },
+      {
+       "left": {
+        "text": "🔺"
+       },
+       "right": "triangle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Look: circle, square, circle, square.",
+     "vi": "Nhìn này: tròn, vuông, tròn, vuông.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What comes next?",
+     "vi": "Tiếp theo là gì?",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A circle!",
+     "vi": "Hình tròn!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes! The pattern repeats.",
+     "vi": "Đúng! Quy luật lặp lại.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "pattern",
+      "repeats",
+      "again."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "🔺🔺🔵🔺🔺🔵❓",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Next is a ___.",
+     "choices": [
+      "triangle",
+      "circle"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🔺🔺🔵🔺🔺🔵❓"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "What comes next?",
+     "choices": [
+      {
+       "text": "🟥"
+      },
+      {
+       "text": "🔵"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🟥🔵🟥🔵❓"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "What comes next?",
+     "choices": [
+      {
+       "text": "⭐"
+      },
+      {
+       "text": "🔺"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "⭐⭐🔺⭐⭐🔺⭐❓"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "What comes next?",
+     "choices": [
+      {
+       "text": "🔴"
+      },
+      {
+       "text": "🔵"
+      },
+      {
+       "text": "🟡"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3",
+     "img": "🔵🟡🔴🔵🟡❓"
+    },
+    {
+     "id": "ch-4",
+     "type": "choice",
+     "prompt": "Which shape is missing?",
+     "choices": [
+      {
+       "text": "🔺"
+      },
+      {
+       "text": "🟥"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-4.mp3",
+     "img": "🔺🟥❓🟥"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Lan makes a pattern with buttons: big, small, small, big, small, small.",
+    "vi": "Lan xếp cúc theo quy luật: to, nhỏ, nhỏ, to, nhỏ, nhỏ.",
+    "img": "⚫•••⚫••",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "What comes next?",
+     "choices": [
+      {
+       "text": "big"
+      },
+      {
+       "text": "small"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🔵🟥🔵🟥",
+     "say": "Circle, square, circle, square.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "circle square circle square"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🔺",
+     "say": "The next shape is a triangle.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "triangle",
+      "a triangle"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -40,3 +40,19 @@ describe('Toàn bộ chủ đề Mầm non', () => {
     });
   }
 });
+
+import { CURRICULUM } from '../app/modules/m11-math/curriculum';
+
+describe('Toàn bộ bài Toán tiếng Anh', () => {
+  for (const [g, list] of Object.entries(CURRICULUM)) {
+    for (const t of list) {
+      if (!t.pack) continue;
+      it(`${g} · ${t.en}`, () => {
+        const L = checkPack(`content/math/${t.pack}/`);
+        expect(L.strand).toBe('C');
+        expect(L.grade).toBe(g);
+        expect(L.steps.map((s) => s.kind)).toEqual(['warmup', 'terms', 'patterns', 'practice', 'problem', 'speak']);
+      });
+    }
+  }
+});

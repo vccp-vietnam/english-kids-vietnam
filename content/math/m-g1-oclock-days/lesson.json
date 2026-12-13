@@ -1,0 +1,334 @@
+{
+ "id": "m-g1-oclock-days",
+ "strand": "C",
+ "grade": "g1",
+ "title": "O'clock and days of the week",
+ "titleVi": "Giờ đúng, các ngày trong tuần",
+ "emoji": "🕐",
+ "region": "number-garden",
+ "words": [
+  {
+   "word": "o'clock",
+   "vi": "giờ đúng",
+   "img": "🕐",
+   "audio": "audio/w-o-clock.mp3"
+  },
+  {
+   "word": "clock",
+   "vi": "đồng hồ",
+   "img": "⏰",
+   "audio": "audio/w-clock.mp3"
+  },
+  {
+   "word": "today",
+   "vi": "hôm nay",
+   "img": "📅",
+   "audio": "audio/w-today.mp3"
+  },
+  {
+   "word": "Monday",
+   "vi": "thứ Hai",
+   "img": "1️⃣",
+   "audio": "audio/w-monday.mp3"
+  },
+  {
+   "word": "Sunday",
+   "vi": "Chủ nhật",
+   "img": "☀️",
+   "audio": "audio/w-sunday.mp3"
+  },
+  {
+   "word": "week",
+   "vi": "tuần",
+   "img": "🗓️",
+   "audio": "audio/w-week.mp3"
+  }
+ ],
+ "patterns": [
+  "What time is it? – It's ___ o'clock.",
+  "What day is it today? – It's ___."
+ ],
+ "review": "Mỗi giờ đúng hỏi con \"What time is it?\"; mỗi sáng hỏi \"What day is it today?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Tick tock, tick tock, look at the clock!",
+     "It's seven o'clock, put on your socks!",
+     "Monday, Tuesday, every day!",
+     "Seven days a week, hip hip hooray!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "o'clock",
+     "vi": "giờ đúng",
+     "img": "🕐",
+     "audio": "audio/w-o-clock.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "clock",
+     "vi": "đồng hồ",
+     "img": "⏰",
+     "audio": "audio/w-clock.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "today",
+     "vi": "hôm nay",
+     "img": "📅",
+     "audio": "audio/w-today.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "Monday",
+     "vi": "thứ Hai",
+     "img": "1️⃣",
+     "audio": "audio/w-monday.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "Sunday",
+     "vi": "Chủ nhật",
+     "img": "☀️",
+     "audio": "audio/w-sunday.mp3"
+    },
+    {
+     "id": "fc-5",
+     "type": "flashcard",
+     "word": "week",
+     "vi": "tuần",
+     "img": "🗓️",
+     "audio": "audio/w-week.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "🕒"
+       },
+       "right": "three o'clock"
+      },
+      {
+       "left": {
+        "text": "🕗"
+       },
+       "right": "eight o'clock"
+      },
+      {
+       "left": {
+        "text": "☀️"
+       },
+       "right": "Sunday"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "What time is it?",
+     "vi": "Mấy giờ rồi?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's eight o'clock. Time for school!",
+     "vi": "Tám giờ rồi. Đến giờ học!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What day is it today?",
+     "vi": "Hôm nay là thứ mấy?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's Monday.",
+     "vi": "Thứ Hai.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "It",
+      "is",
+      "nine",
+      "o'clock."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "🕘",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It's nine ___.",
+     "choices": [
+      "o'clock",
+      "Monday"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🕘"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many days are in a week?",
+     "answer": 7,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🗓️"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "What time is it?",
+     "choices": [
+      {
+       "text": "five o'clock"
+      },
+      {
+       "text": "ten o'clock"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🕔"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "What time is it?",
+     "choices": [
+      {
+       "text": "twelve o'clock"
+      },
+      {
+       "text": "six o'clock"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "🕛"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "What day comes after Sunday?",
+     "choices": [
+      {
+       "text": "Monday"
+      },
+      {
+       "text": "Saturday"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Bo goes to bed at 9 o'clock. He gets up 7 hours later.",
+    "vi": "Bo đi ngủ lúc 9 giờ. Bạn ấy dậy sau đó 7 tiếng.",
+    "img": "🛏️🕘",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "What time does Bo get up?",
+     "choices": [
+      {
+       "text": "four o'clock"
+      },
+      {
+       "text": "six o'clock"
+      },
+      {
+       "text": "five o'clock"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🕖",
+     "say": "It's seven o'clock.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "7 o'clock"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "📅",
+     "say": "Today is Monday.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "Monday"
+     ]
+    }
+   ]
+  }
+ ]
+}

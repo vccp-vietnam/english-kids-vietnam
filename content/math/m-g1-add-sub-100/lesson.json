@@ -1,0 +1,298 @@
+{
+ "id": "m-g1-add-sub-100",
+ "strand": "C",
+ "grade": "g1",
+ "title": "Adding and subtracting within 100",
+ "titleVi": "Cộng, trừ trong phạm vi 100",
+ "emoji": "🔢",
+ "region": "number-garden",
+ "words": [
+  {
+   "word": "plus",
+   "vi": "cộng",
+   "img": "➕",
+   "audio": "audio/w-plus.mp3"
+  },
+  {
+   "word": "minus",
+   "vi": "trừ",
+   "img": "➖",
+   "audio": "audio/w-minus.mp3"
+  },
+  {
+   "word": "tens",
+   "vi": "hàng chục",
+   "img": "🔟",
+   "audio": "audio/w-tens.mp3"
+  },
+  {
+   "word": "ones",
+   "vi": "hàng đơn vị",
+   "img": "🔹",
+   "audio": "audio/w-ones.mp3"
+  },
+  {
+   "word": "sum",
+   "vi": "tổng",
+   "img": "Σ",
+   "audio": "audio/w-sum.mp3"
+  }
+ ],
+ "patterns": [
+  "___ plus ___ is ___.",
+  "___ minus ___ is ___."
+ ],
+ "review": "Cộng trừ số tròn chục khi đi chợ: \"Twenty thousand plus ten thousand is…?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Twenty plus thirty, what do we get?",
+     "Fifty, fifty, don't forget!",
+     "Sixty minus twenty, count it through!",
+     "Forty, forty, true, true, true!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "plus",
+     "vi": "cộng",
+     "img": "➕",
+     "audio": "audio/w-plus.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "minus",
+     "vi": "trừ",
+     "img": "➖",
+     "audio": "audio/w-minus.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "tens",
+     "vi": "hàng chục",
+     "img": "🔟",
+     "audio": "audio/w-tens.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "ones",
+     "vi": "hàng đơn vị",
+     "img": "🔹",
+     "audio": "audio/w-ones.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "sum",
+     "vi": "tổng",
+     "img": "Σ",
+     "audio": "audio/w-sum.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "+"
+       },
+       "right": "plus"
+      },
+      {
+       "left": {
+        "text": "−"
+       },
+       "right": "minus"
+      },
+      {
+       "left": {
+        "text": "="
+       },
+       "right": "equals"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "I have 30 stickers.",
+     "vi": "Mình có 30 nhãn dán.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I give you 20 more.",
+     "vi": "Mình cho bạn thêm 20 cái.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Thirty plus twenty is fifty!",
+     "vi": "Ba mươi cộng hai mươi bằng năm mươi!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Great adding!",
+     "vi": "Cộng giỏi lắm!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Forty",
+      "plus",
+      "ten",
+      "is",
+      "fifty."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "34 + 5 = ?",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Thirty-four plus five is ___.",
+     "choices": [
+      "thirty-nine",
+      "eighty-four"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "34 + 5 = ?"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "23 plus 14 equals…",
+     "answer": 37,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "23 + 14 = ?"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "58 minus 25 equals…",
+     "answer": 33,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "58 − 25 = ?"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "70 minus 30 equals…",
+     "answer": 40,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "70 − 30 = ?"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "45 plus 3 equals…",
+     "choices": [
+      {
+       "text": "48"
+      },
+      {
+       "text": "75"
+      },
+      {
+       "text": "42"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "45 + 3 = ?"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A bus has 42 people. 11 people get off.",
+    "vi": "Xe buýt có 42 người. 11 người xuống xe.",
+    "img": "🚌 42 ➖ 11",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many people are on the bus now?",
+     "answer": 31,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "30 + 20 = 50",
+     "say": "Thirty plus twenty is fifty.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "30 plus 20 is 50"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "58 − 25 = 33",
+     "say": "Fifty-eight minus twenty-five is thirty-three.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "58 minus 25 is 33"
+     ]
+    }
+   ]
+  }
+ ]
+}
