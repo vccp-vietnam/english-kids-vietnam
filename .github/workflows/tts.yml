@@ -44,7 +44,8 @@ jobs:
         run: |
           git config user.name "VietKids TTS"
           git config user.email "actions@users.noreply.github.com"
-          git add content tools/qa
+          git add content
+          if [ -d tools/qa ]; then git add tools/qa; fi
           if git diff --cached --quiet; then echo "Không có gì mới"; exit 0; fi
           git commit -m "Giọng đọc Kokoro cho câu mới"
           # Trong lúc máy đọc, nhánh staging có thể đã có bản mới: lấy về, xếp MP3 lên trên rồi đẩy lại.
@@ -59,7 +60,7 @@ jobs:
           QA_MINUTES: '40'
         run: |
           python tools/tts_qa.py
-          git add tools/qa
+          if [ -d tools/qa ]; then git add tools/qa; fi
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Báo cáo máy nghe lại giọng đọc"
           for i in 1 2 3 4 5; do
