@@ -2,8 +2,8 @@
 
 PWA học tiếng Anh và Toán tiếng Anh cho trẻ 5–11 tuổi (Mầm non theo Thông tư 50, Global Success lớp 1–5, Toán theo Kết nối tri thức). Miễn phí, không tài khoản, dữ liệu chỉ lưu trên máy.
 
-- Bản chính: https://tsphuc-lab.github.io/english-kids-vietnam/ (nhánh `main`)
-- Bản thử: https://tsphuc-lab.github.io/english-kids-vietnam/beta/ (nhánh `staging`)
+- Bản chính: https://vccp-vietnam.github.io/english-kids-vietnam/ (nhánh `main`)
+- Bản thử: https://vccp-vietnam.github.io/english-kids-vietnam/beta/ (nhánh `staging`)
 
 Làm từng module M1–M14, mỗi module có trang thử ở `/beta/lab/mNN/` (danh sách: `/beta/#/labs`) và một file `MODULE.md`. App ghép hoàn chỉnh (M14) mở ở `/beta/`.
 
