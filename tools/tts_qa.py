@@ -39,7 +39,9 @@ def main(root='content', out='tools/qa/tts-report.md'):
     rows, bad, seen = 0, [], set()
     for pj in sorted(glob.glob(f'{root}/**/pack.json', recursive=True)):
         d = os.path.dirname(pj)
-        for t in json.load(open(pj, encoding='utf-8')).get('tts', []):
+        meta = json.load(open(pj, encoding='utf-8'))
+        for t in meta.get('tts', []):
+            t = dict(t, level=meta.get('level'))
             f = os.path.join(d, t['file'])
             if not os.path.exists(f):
                 continue

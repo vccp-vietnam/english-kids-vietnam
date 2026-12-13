@@ -104,6 +104,24 @@ def stash_ph(word, ph, keep):
     keep.append(f'[{word}](/{ph}/)' if ph else spell(word))
     return f'\x00{len(keep) - 1}\x00'
 
+# Câu dài (> 3 chữ, không phải chant): đọc chậm, rõ theo cấp để bé nghe kịp và nói theo được.
+# Tốc độ trần theo cấp + tách từng câu (Mầm non–lớp 2 tách cả ở dấu phẩy), chèn khoảng nghỉ giữa các ý.
+LEVEL_SPEED = {'k': 0.7, 'g1': 0.72, 'g2': 0.75, 'g3': 0.78, 'g4': 0.82, 'g5': 0.85}
+LEVEL_GAP = {'k': 0.5, 'g1': 0.45, 'g2': 0.4, 'g3': 0.35, 'g4': 0.3, 'g5': 0.3}
+
+
+def plan(t):
+    """(tốc độ, [các đoạn đọc riêng], khoảng nghỉ giây) cho câu thường."""
+    sp = t.get('speed', VOICES[t['voice']][1])
+    lv = t.get('level')
+    if is_short(t) or lv not in LEVEL_SPEED:
+        return sp, [t['text']], 0
+    parts = [x for x in re.split(r'(?<=[.!?])\s+', t['text'].strip()) if x]
+    if lv in ('k', 'g1', 'g2'):  # bé nhỏ: ngắt cả ở dấu phẩy khi câu dài
+        parts = [y for x in parts for y in (re.split(r'(?<=,)\s+', x) if len(x.split()) > 5 else [x]) if y]
+    return min(sp, LEVEL_SPEED[lv]), parts, LEVEL_GAP[lv]
+
+
 def is_short(t):
     return not t.get('pause') and len(t['text'].split()) <= 3
 
@@ -128,7 +146,10 @@ def fingerprint(t):
     v, sp = VOICES[t['voice']]
     key = [normalize(t['text']), v, t.get('speed', sp)] + ([t['pause']] if t.get('pause') else [])
     if is_short(t):
-        key.append('trim1')  # cách cắt tiếng đệm đầu từ đơn; đổi khi sửa cách cắt để đọc lại
+        key.append('trim1')
+    elif t.get('level') in LEVEL_SPEED and not t.get('pause'):
+        sp2, parts, gap = plan(t)
+        key += ['slow1', sp2, gap, parts]  # cách cắt tiếng đệm đầu từ đơn; đổi khi sửa cách cắt để đọc lại
     return hashlib.sha1(json.dumps(key).encode()).hexdigest()[:12]
 
 def main(root='content'):
@@ -137,7 +158,7 @@ def main(root='content'):
         d = os.path.dirname(pj)
         meta = json.load(open(pj, encoding='utf-8'))
         for t in meta.get('tts', []):
-            jobs.append((d, t))
+            jobs.append((d, dict(t, level=meta.get('level'))))
     todo = []
     for d, t in jobs:
         side = os.path.join(d, os.path.dirname(t['file']), '.tts.json')
@@ -162,8 +183,15 @@ def main(root='content'):
                 parts += [np.asarray(a, dtype=np.float32) for _, _, a in pipe(line, voice=voice, speed=t.get('speed', sp))] + [gap]
             chunks = parts[:-1]
         else:
-            res = list(pipe(normalize(t['text']), voice=voice, speed=t.get('speed', sp)))
-            chunks = [trim_onset(res)] if is_short(t) else [np.asarray(r.audio, dtype=np.float32) for r in res]
+            if is_short(t):
+                chunks = [trim_onset(list(pipe(normalize(t['text']), voice=voice, speed=t.get('speed', sp))))]
+            else:
+                sp2, texts, g = plan(t)
+                gap = np.zeros(int(SR * g), dtype=np.float32)
+                chunks = []
+                for x in texts:
+                    chunks += [np.asarray(r.audio, dtype=np.float32) for r in pipe(normalize(x), voice=voice, speed=sp2)] + [gap]
+                chunks = chunks[:-1]
         audio = np.concatenate([pad, *chunks, pad])
         peak = float(np.abs(audio).max()) or 1.0
         pcm = (audio / peak * 0.9 * 32767).astype(np.int16).tobytes()
