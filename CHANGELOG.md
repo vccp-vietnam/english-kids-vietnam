@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 13/12 — Thư viện: lớp 3–5 đọc truyện dài, ít tranh
+- Truyện lớp 3–5 hiện như sách chữ: mỗi màn gộp 2 trang (lớp 3) hoặc 3 trang (lớp 4–5), chữ chạy thành đoạn văn, chỉ một tranh nhỏ bên cạnh. Câu đang đọc vẫn sáng lên, chạm câu nào nghe câu đó. Mầm non – lớp 2 giữ chữ to, nhiều tranh.
+
 ## 13/12 — Tủ quà 🎁 (M17)
 - Con tích 💎 ngọc chăm chỉ khi học bước mới, được sao mới, đọc truyện, nghe, học đều mỗi ngày (chuỗi ngày nhân thưởng tới ×3).
 - Tủ quà 20 món, 5 bậc Đồng → Huyền thoại; quà đẹp cần Cấp chăm chỉ theo số ngày học. Tủ của con trưng quà đã đổi.

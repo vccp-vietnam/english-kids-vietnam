@@ -105,3 +105,15 @@ describe('M15 kệ theo bộ sách', () => {
     expect(storyOfDay(STORIES, 'g1', (s) => s.id !== unread.id, 7)!.id).toBe(unread.id);
   });
 });
+
+import { compactForLevel } from '../app/modules/m15-library/types';
+describe('M15 truyện dài lớp 3–5', () => {
+  it('lớp 3–5 gộp trang (ít tranh, nhiều chữ), lớp 1–2 giữ nguyên', () => {
+    const g4 = load('ugly-duckling');
+    const c = compactForLevel(g4);
+    expect(c.pages.length).toBe(Math.ceil(g4.pages.length / 3));
+    expect(c.pages.flatMap((p) => p.lines)).toEqual(g4.pages.flatMap((p) => p.lines));
+    const g1 = load('lion-mouse');
+    expect(compactForLevel(g1).pages.length).toBe(g1.pages.length);
+  });
+});

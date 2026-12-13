@@ -8,7 +8,7 @@ import type { Child, Grade } from '../m07-profiles';
 import { addWords } from '../m12-vocab';
 import { STORIES } from './stories.gen';
 import { SceneView } from './scene';
-import { flatten, wordAt, storyOfDay, LEVEL_EN, SERIES, SERIES_VI, type Series, type Story, type StoryMeta, type Item } from './types';
+import { compactForLevel, isLong, flatten, wordAt, storyOfDay, LEVEL_EN, SERIES, SERIES_VI, type Series, type Story, type StoryMeta, type Item } from './types';
 import '../../ui/kit.css';
 import '../../ui/play.css';
 import './library.css';
@@ -123,7 +123,7 @@ export function StoryReader(props: { child: Child; storyId: string; onExit: () =
   useEffect(() => {
     // Đổi sang truyện khác: về bìa, xóa kết quả cũ.
     setD(null); setErr(''); setPage(-1); setMode('read'); setResult(null); follow.current = true; t0.current = Date.now();
-    loadStory(props.storyId).then(setD, (e) => setErr(e.message));
+    loadStory(props.storyId).then((r) => setD({ ...r, story: compactForLevel(r.story) }), (e) => setErr(e.message));
   }, [props.storyId]);
   useEffect(() => Audio.onState(setS), []);
   useEffect(() => { Audio.setListener(props.child.id); }, [props.child.id]);
@@ -215,7 +215,7 @@ export function StoryReader(props: { child: Child; storyId: string; onExit: () =
   const playing = mine && s.playing;
   const curWord = cur?.kind === 'line' ? wordAt(cur.text, pos.t, pos.d) : -1;
   return (
-    <div class={`play lib reader lv-${st.level} ser-${st.series ?? 'tale'}`}>
+    <div class={`play lib reader lv-${st.level} ser-${st.series ?? 'tale'} ${isLong(st.level) ? 'long' : ''} ${vi ? 'with-vi' : ''}`}>
       <Top title={st.title} onBack={props.onExit} right={
         <div class="lib-tools">
           <button class={`tl ${text ? 'on' : ''}`} aria-label="Bật/tắt chữ" aria-pressed={text} onClick={() => setText(!text)}>Aa</button>
@@ -236,7 +236,7 @@ export function StoryReader(props: { child: Child; storyId: string; onExit: () =
 
       {pg && (
         <div class="pg glass">
-          <SceneView scene={pg.scene} art={pg.art} active={playing} />
+          <div class="pic"><SceneView scene={pg.scene} art={pg.art} active={playing} /></div>
           <div class={`lines ${text ? '' : 'hide'}`}>
             {pg.lines.map((l, li) => {
               const idx = items.findIndex((it) => it.page === page && it.line === li);

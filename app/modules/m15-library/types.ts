@@ -80,3 +80,16 @@ export function storyOfDay<T extends { id: string; level: Grade }>(all: T[], lev
   const list = pool.length ? pool : mine.length ? mine : all;
   return list.length ? list[((day % list.length) + list.length) % list.length] : undefined;
 }
+
+/** Lớp 3–5 thích truyện dài, ít tranh: gộp trang (lớp 3: 2 trang, lớp 4–5: 3 trang) thành một màn chữ, chỉ giữ tranh nhỏ của trang đầu. */
+export const isLong = (g: Grade) => g === 'g3' || g === 'g4' || g === 'g5';
+export function compactForLevel(s: Story): Story {
+  if (!isLong(s.level)) return s;
+  const k = s.level === 'g3' ? 2 : 3;
+  const pages: StoryPage[] = [];
+  for (let i = 0; i < s.pages.length; i += k) {
+    const grp = s.pages.slice(i, i + k);
+    pages.push({ scene: grp[0].scene, art: grp[0].art, lines: grp.flatMap((p) => p.lines) });
+  }
+  return { ...s, pages };
+}
