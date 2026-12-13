@@ -83,7 +83,7 @@ export function WorldMap(props: { child: Child; onIsland: (d: IslandDef) => void
         {ISLANDS.map((d) => (
           <>
             <button class="hot" style={{ left: pct(d.x, 390), top: pct(d.y, 844), width: pct(d.w, 390), height: pct(d.w * 0.75, 844) }} aria-label={d.name} onClick={() => tap(d)} />
-            <div class="lab" style={{ left: pct(d.x, 390), top: pct(d.y + d.w * 0.32, 844) }}>{d.name}</div>
+            <div class="lab" style={{ left: pct(d.x, 390), top: pct(d.y + d.w * 0.32, 844) }}>{d.name}<small>{d.vi.includes('·') ? d.vi.split('·')[1].trim() : d.vi}</small></div>
           </>
         ))}
         <div class="start" style={{ left: pct(here.x + here.w * 0.18, 390), top: pct(here.y - 16, 844) }}>Start here!</div>
