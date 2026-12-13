@@ -1,0 +1,537 @@
+{
+ "id": "g3-u16",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 16,
+ "title": "My pets",
+ "titleVi": "Thú cưng của em",
+ "emoji": "🐾",
+ "words": [
+  {
+   "word": "cat",
+   "vi": "con mèo",
+   "img": "🐱",
+   "audio": "audio/w-cat.mp3",
+   "tags": [
+    "final-s"
+   ]
+  },
+  {
+   "word": "dog",
+   "vi": "con chó",
+   "img": "🐶",
+   "audio": "audio/w-dog.mp3",
+   "tags": []
+  },
+  {
+   "word": "rabbit",
+   "vi": "con thỏ",
+   "img": "🐰",
+   "audio": "audio/w-rabbit.mp3",
+   "tags": [
+    "final-s"
+   ]
+  },
+  {
+   "word": "parrot",
+   "vi": "con vẹt",
+   "img": "🦜",
+   "audio": "audio/w-parrot.mp3",
+   "tags": []
+  },
+  {
+   "word": "goldfish",
+   "vi": "con cá vàng",
+   "img": "🐠",
+   "audio": "audio/w-goldfish.mp3",
+   "tags": []
+  },
+  {
+   "word": "hamster",
+   "vi": "con chuột hamster",
+   "img": "🐹",
+   "audio": "audio/w-hamster.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Do you have any ___? – Yes, I do. / No, I don't.",
+  "How many ___ do you have? – I have ___."
+ ],
+ "review": "Nhờ bố mẹ hỏi con \"Do you have any …?\" về đồ vật trong nhà, con trả lời Yes, I do / No, I don't.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant-pets.mp3",
+    "lines": [
+     "Pets, pets, I love my pets!",
+     "Do you have any cats? Yes, I do!",
+     "Do you have any dogs? No, I don't!",
+     "How many fish? One, two, three!",
+     "Pets, pets, come and play with me!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-cat",
+     "type": "flashcard",
+     "word": "cat",
+     "vi": "con mèo",
+     "img": "🐱",
+     "audio": "audio/w-cat.mp3"
+    },
+    {
+     "id": "fc-dog",
+     "type": "flashcard",
+     "word": "dog",
+     "vi": "con chó",
+     "img": "🐶",
+     "audio": "audio/w-dog.mp3"
+    },
+    {
+     "id": "fc-rabbit",
+     "type": "flashcard",
+     "word": "rabbit",
+     "vi": "con thỏ",
+     "img": "🐰",
+     "audio": "audio/w-rabbit.mp3"
+    },
+    {
+     "id": "fc-parrot",
+     "type": "flashcard",
+     "word": "parrot",
+     "vi": "con vẹt",
+     "img": "🦜",
+     "audio": "audio/w-parrot.mp3"
+    },
+    {
+     "id": "fc-goldfish",
+     "type": "flashcard",
+     "word": "goldfish",
+     "vi": "con cá vàng",
+     "img": "🐠",
+     "audio": "audio/w-goldfish.mp3"
+    },
+    {
+     "id": "fc-hamster",
+     "type": "flashcard",
+     "word": "hamster",
+     "vi": "con chuột hamster",
+     "img": "🐹",
+     "audio": "audio/w-hamster.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐱"
+       },
+       "right": "cat"
+      },
+      {
+       "left": {
+        "img": "🐶"
+       },
+       "right": "dog"
+      },
+      {
+       "left": {
+        "img": "🐰"
+       },
+       "right": "rabbit"
+      },
+      {
+       "left": {
+        "img": "🦜"
+       },
+       "right": "parrot"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-goldfish.mp3",
+     "choices": [
+      {
+       "img": "🐹"
+      },
+      {
+       "img": "🐠"
+      },
+      {
+       "img": "🐱"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-parrot.mp3",
+     "choices": [
+      {
+       "img": "🦜"
+      },
+      {
+       "img": "🐶"
+      },
+      {
+       "img": "🐰"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Hi Sam! Do you have any pets?",
+     "vi": "Chào Sam! Bạn có nuôi con vật nào không?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes, I do. I have a parrot.",
+     "vi": "Có chứ. Mình có một con vẹt.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "How many parrots do you have?",
+     "vi": "Bạn có bao nhiêu con vẹt?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I have two parrots.",
+     "vi": "Mình có hai con vẹt.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Do you have any cats, Pu?",
+     "vi": "Pu có nuôi mèo không?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "No, I don't. I have a rabbit!",
+     "vi": "Không. Mình có một con thỏ!",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Do",
+      "you",
+      "have",
+      "any",
+      "cats?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "have",
+      "two",
+      "rabbits."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🐶🐶🐶",
+     "sentence": "I have three ___.",
+     "choices": [
+      "dog",
+      "dogs"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the answer.",
+     "promptVi": "Chọn câu trả lời.",
+     "img": "🙅",
+     "sentence": "Do you have any parrots? No, I ___.",
+     "choices": [
+      "do",
+      "don't"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Phát âm: đuôi s",
+   "note": "Trẻ Việt hay nuốt âm cuối: cat → cats /s/, dog → dogs /z/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "One or many?",
+     "promptVi": "Nghe: một hay nhiều?",
+     "audio": "audio/p-cats.mp3",
+     "choices": [
+      {
+       "img": "🐱",
+       "text": "cat"
+      },
+      {
+       "img": "🐱🐱",
+       "text": "cats"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "One or many?",
+     "promptVi": "Nghe: một hay nhiều?",
+     "audio": "audio/p-dog.mp3",
+     "choices": [
+      {
+       "img": "🐶",
+       "text": "dog"
+      },
+      {
+       "img": "🐶🐶",
+       "text": "dogs"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "One or many?",
+     "promptVi": "Nghe: một hay nhiều?",
+     "audio": "audio/p-rabbits.mp3",
+     "choices": [
+      {
+       "img": "🐰",
+       "text": "rabbit"
+      },
+      {
+       "img": "🐰🐰",
+       "text": "rabbits"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "speak",
+     "prompt": "Say it. Don't forget the s!",
+     "promptVi": "Nói theo, nhớ bật âm s cuối!",
+     "audio": "audio/p-cats.mp3",
+     "say": "cats",
+     "accept": [
+      "cats",
+      "cat's"
+     ]
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Say it. Don't forget the s!",
+     "promptVi": "Nói theo, nhớ bật âm cuối!",
+     "audio": "audio/p-dogs.mp3",
+     "say": "dogs",
+     "accept": [
+      "dogs",
+      "dog's"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🐶",
+     "audio": "audio/s1.mp3",
+     "say": "Do you have any dogs?",
+     "promptVi": "Hỏi: Bạn có nuôi chó không?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s2.mp3",
+     "say": "Yes, I do.",
+     "promptVi": "Trả lời: Có."
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🐰🐰",
+     "audio": "audio/s3.mp3",
+     "say": "I have two rabbits.",
+     "promptVi": "Nói: Mình có hai con thỏ."
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🐠❓",
+     "audio": "audio/s4.mp3",
+     "say": "How many goldfish do you have?",
+     "promptVi": "Hỏi: Bạn có bao nhiêu con cá vàng?"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "count",
+     "prompt": "How many goldfish?",
+     "promptVi": "Có bao nhiêu con cá vàng?",
+     "audio": "audio/g1.mp3",
+     "thing": "🐠",
+     "n": 5,
+     "choices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Do you have any parrots?",
+     "promptVi": "Nhìn hình rồi trả lời.",
+     "audio": "audio/g2.mp3",
+     "img": "🦜",
+     "choices": [
+      {
+       "text": "Yes, I do."
+      },
+      {
+       "text": "No, I don't."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-3",
+     "type": "choice",
+     "prompt": "Do you have any cats?",
+     "promptVi": "Nhìn hình rồi trả lời.",
+     "audio": "audio/g3.mp3",
+     "img": "🐹",
+     "choices": [
+      {
+       "text": "Yes, I do."
+      },
+      {
+       "text": "No, I don't."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ga-4",
+     "type": "sort",
+     "prompt": "Can it fly?",
+     "promptVi": "Con nào biết bay?",
+     "bins": [
+      "🪽 fly",
+      "🚫 no"
+     ],
+     "items": [
+      {
+       "img": "🦜",
+       "bin": 0
+      },
+      {
+       "img": "🐱",
+       "bin": 1
+      },
+      {
+       "img": "🐠",
+       "bin": 1
+      },
+      {
+       "img": "🐦",
+       "bin": 0
+      },
+      {
+       "img": "🐰",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-hamster.mp3",
+     "choices": [
+      {
+       "img": "🐰"
+      },
+      {
+       "img": "🐱"
+      },
+      {
+       "img": "🐹"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

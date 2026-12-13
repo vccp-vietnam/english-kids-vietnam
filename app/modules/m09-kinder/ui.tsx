@@ -7,6 +7,7 @@ import type { Child } from '../m07-profiles';
 import { TOPICS, STEP_ICON, type KLesson, type KStep, type Track, type Tpr } from './data';
 import '../../ui/kit.css';
 import '../../ui/play.css';
+import '../../ui/map.css';
 
 const base = import.meta.env.BASE_URL;
 

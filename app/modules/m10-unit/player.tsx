@@ -1,0 +1,220 @@
+/** Trình chạy bài 7 bước (M10): bảng bước, từng bước (hát nói, hội thoại + nhập vai, đoạn đề, hoạt động M6), phiếu kết quả. */
+import { useEffect, useRef, useState } from 'preact/hooks';
+import * as Audio from '../m02-audio';
+import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
+import { Runner, finishLesson, saveStep, getProgress, summarize, type ActivityResult, type Media } from '../m06-games';
+import { useFlag } from '../../core/preact';
+import type { Child } from '../m07-profiles';
+import { levelOf, showTextOf, PRAISE, weakSteps, rolePlay, type Lesson7, type Step, type Line } from './types';
+import '../../ui/kit.css';
+import '../../ui/play.css';
+import '../../ui/map.css';
+
+const base = import.meta.env.BASE_URL;
+/** Trang "Cô giáo AI" trên claude.ai (làm ở đợt sau); để trống thì nút báo "sắp có". */
+export const AI_TUTOR_URL = '';
+
+export async function loadLesson(packId: string): Promise<{ pack: PackInfo; lesson: Lesson7 }> {
+  const pack = (await listPacks()).find((p) => p.id === packId);
+  if (!pack) throw new Error('Chưa có gói ' + packId);
+  return { pack, lesson: await readJson<Lesson7>(pack, 'lesson.json') };
+}
+
+function ChantView(p: { chant: NonNullable<Step['chant']>; resolve: (m: Media) => string; onDone: () => void; onExit: () => void }) {
+  const [on, setOn] = useState(false);
+  const play = async () => { setOn(true); try { await Audio.playClip(p.resolve(p.chant.audio)); } catch {} setOn(false); };
+  useEffect(() => { play(); }, []);
+  return (
+    <div class="play">
+      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button></div>
+      <div class="glass" style={{ padding: '20px', borderRadius: '28px', textAlign: 'center' }}>
+        <div style={{ fontSize: '64px' }} class={on ? 'mv-waddle' : ''}>🎵</div>
+        {p.chant.lines.map((l, i) => <p class="chant-line" style={on ? { animationDelay: `${i * 0.25}s` } : undefined}>{l}</p>)}
+      </div>
+      <div class="row" style={{ justifyContent: 'center' }}>
+        <button class="btn" onClick={play}>🔁 Again</button>
+        <button class="btn lime" onClick={() => { Audio.sfx('sao'); p.onDone(); }}>Next ➜</button>
+      </div>
+    </div>
+  );
+}
+
+function DialogueView(p: { lines: Line[]; resolve: (m: Media) => string; onRole: (r: 'pu' | 'sam') => void; onExit: () => void }) {
+  const [n, setN] = useState(1);
+  const box = useRef<HTMLDivElement>(null);
+  const hear = (l: Line) => l.audio && Audio.playClip(p.resolve(l.audio)).catch(() => {});
+  useEffect(() => { hear(p.lines[n - 1]); box.current?.lastElementChild?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, [n]);
+  return (
+    <div class="play">
+      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">Chạm câu để nghe lại · nghĩa tiếng Việt ở dưới</span></div>
+      <div class="chat" ref={box}>
+        {p.lines.slice(0, n).map((l) => (
+          <div class={`bub ${l.who}`} onClick={() => hear(l)}>
+            <img src={`${base}img/${l.who}.svg`} alt={l.who === 'pu' ? 'Pu' : 'Sam'} />
+            <div><b>{l.text}</b>{l.vi && <small>{l.vi}</small>}</div>
+          </div>
+        ))}
+      </div>
+      {n < p.lines.length ? (
+        <button class="btn wide" onClick={() => setN(n + 1)}>Next ➜</button>
+      ) : (
+        <>
+          <p style={{ textAlign: 'center', fontWeight: 800 }}>Your turn! Who are you?</p>
+          <div class="row" style={{ justifyContent: 'center' }}>
+            <button class="btn" onClick={() => p.onRole('pu')}><img src={`${base}img/pu.svg`} alt="" style={{ width: '36px', verticalAlign: 'middle' }} /> Pu</button>
+            <button class="btn pink" onClick={() => p.onRole('sam')}><img src={`${base}img/sam.svg`} alt="" style={{ width: '36px', verticalAlign: 'middle' }} /> Sam</button>
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+function StoryView(p: { story: NonNullable<Step['story']>; resolve: (m: Media) => string; onDone: () => void; onExit: () => void }) {
+  const [vi, setVi] = useState(false);
+  const hear = () => p.story.audio && Audio.playClip(p.resolve(p.story.audio)).catch(() => {});
+  useEffect(() => { hear(); }, []);
+  return (
+    <div class="play">
+      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button></div>
+      <div class="glass" style={{ padding: '20px', borderRadius: '28px', textAlign: 'center' }}>
+        {p.story.img && <div style={{ fontSize: '72px', lineHeight: 1.2 }}>{p.story.img}</div>}
+        <p class="sentence" style={{ fontSize: '24px' }}>{p.story.text}</p>
+        {vi && p.story.vi && <p class="muted">{p.story.vi}</p>}
+      </div>
+      <div class="row" style={{ justifyContent: 'center' }}>
+        <button class="btn" onClick={hear}>🔊 Listen</button>
+        {p.story.vi && <button class="btn ghost" onClick={() => setVi(!vi)}>🇻🇳 Nghĩa</button>}
+        <button class="btn lime" onClick={p.onDone}>Let's solve ➜</button>
+      </div>
+    </div>
+  );
+}
+
+/** Chạy một bước: phần mở đầu (chant / hội thoại / đề) rồi các hoạt động. */
+function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Media) => string; onFinish: (r: ActivityResult[], score: number) => void; onExit: () => void }) {
+  const s = p.step;
+  const [stage, setStage] = useState<'intro' | 'acts'>(s.chant || s.dialogue || s.story ? 'intro' : 'acts');
+  const [extra, setExtra] = useState<any[]>([]);
+  const acts = [...extra, ...(s.activities ?? [])];
+  const finish = (r: ActivityResult[], score: number) => p.onFinish(r, score);
+  if (stage === 'intro') {
+    if (s.chant) return <ChantView chant={s.chant} resolve={p.resolve} onExit={p.onExit} onDone={() => (acts.length ? setStage('acts') : finish([], 1))} />;
+    if (s.dialogue) return <DialogueView lines={s.dialogue} resolve={p.resolve} onExit={p.onExit} onRole={(r) => { setExtra(rolePlay(s.dialogue!, r)); setStage('acts'); }} />;
+    if (s.story) return <StoryView story={s.story} resolve={p.resolve} onExit={p.onExit} onDone={() => setStage('acts')} />;
+  }
+  if (!acts.length) { finish([], 1); return null; }
+  return (
+    <Runner activities={acts} level={levelOf(p.lesson.grade)} showText={showTextOf(p.lesson.grade)} resolve={p.resolve} title={s.title}
+      guide={p.lesson.strand === 'C' ? 'sam' : 'pu'} onExit={p.onExit} onFinish={(r) => finish(r.results, r.score)} />
+  );
+}
+
+/** Phiếu kết quả: sao, lời khen, bước còn yếu, từ cần ôn, gợi ý cho bố mẹ, nút cô giáo AI (theo cờ). */
+export function ResultCard(p: { lesson: Lesson7; stars: 1 | 2 | 3; scores: Record<string, number>; missed: string[]; onAgain: (k: string) => void; onExit: () => void }) {
+  const ai = useFlag('aiTutor');
+  const [aiMsg, setAiMsg] = useState('');
+  const praise = PRAISE[p.stars][Math.floor(Math.random() * 3)];
+  const weak = weakSteps(p.scores, p.lesson.steps);
+  return (
+    <div class="play">
+      <div class="done-scr glass" style={{ borderRadius: '28px' }}>
+        <img class="mascot" src={`${base}img/${p.lesson.strand === 'C' ? 'sam' : 'pu'}.svg`} alt="" />
+        <h2 style={{ fontSize: '34px', color: 'var(--glow)' }}>{praise}</h2>
+        <div class="stars">{[1, 2, 3].map((k) => <i class={k <= p.stars ? '' : 'off'} style={{ animationDelay: `${k * 0.2}s` }}>⭐</i>)}</div>
+      </div>
+      <div class="glass" style={{ padding: '14px 16px', borderRadius: '22px' }}>
+        {p.lesson.steps.map((s) => (
+          <div class="srow"><span>{s.icon} {s.title}</span><i class="meter"><b style={{ width: `${Math.round((p.scores[s.kind] ?? 0) * 100)}%` }} /></i></div>
+        ))}
+      </div>
+      {weak.length > 0 && (
+        <div class="row">
+          {weak.map((s) => <button class="btn star" onClick={() => p.onAgain(s.kind)}>🔁 {s.icon} {s.title}</button>)}
+        </div>
+      )}
+      <div class="tip">
+        <h3>📒 Cho bố mẹ</h3>
+        <p>
+          {weak.length ? `Con cần ôn thêm: ${weak.map((s) => s.vi).join(', ')}. ` : 'Con làm tốt tất cả các phần. '}
+          {p.missed.length > 0 && `Từ con nói chưa rõ (đã đưa vào Sổ từ vựng): ${p.missed.join(', ')}. `}
+          {p.lesson.review}
+        </p>
+      </div>
+      {ai && (
+        <button class="btn pink wide" onClick={() => (AI_TUTOR_URL ? window.open(AI_TUTOR_URL, '_blank', 'noopener') : setAiMsg('Trang Cô giáo AI sẽ có ở đợt sau. Bố mẹ đăng nhập Claude và ngồi cùng con.'))}>
+          👩‍🏫 Học Unit này cùng cô giáo AI
+        </button>
+      )}
+      {aiMsg && <p class="note" style={{ textAlign: 'center' }}>{aiMsg}</p>}
+      <button class="btn lime wide" onClick={p.onExit}>Back to map ➜</button>
+    </div>
+  );
+}
+
+/** Bài 7 bước: 6 bước học + phiếu kết quả. Bước xong lưu ngay; đủ bước → sao + phiếu. */
+export function LessonPlayer(p: { child: Child; packId: string; onExit: () => void }) {
+  const [d, setD] = useState<{ pack: PackInfo; lesson: Lesson7 } | null>(null);
+  const [err, setErr] = useState('');
+  const [step, setStep] = useState<number | null>(null);
+  const [scores, setScores] = useState<Record<string, number>>({});
+  const [end, setEnd] = useState<{ stars: 1 | 2 | 3 } | null>(null);
+  const results = useRef<Record<string, ActivityResult[]>>({});
+  const t0 = useRef(Date.now());
+  useEffect(() => {
+    loadLesson(p.packId).then(async (x) => { setD(x); const pr = await getProgress(p.child.id, x.lesson.id); if (pr) setScores(pr.steps); }, (e) => setErr(e.message));
+  }, [p.packId, p.child.id]);
+  if (err) return <div class="play"><p class="msg">Chưa tải được bài: {err}</p><button class="btn" onClick={p.onExit}>←</button></div>;
+  if (!d) return <div class="play"><p class="muted" style={{ textAlign: 'center' }}>Loading…</p></div>;
+  const L = d.lesson;
+  const resolve = (m: Media) => fileUrl(d.pack, m);
+  const all = () => Object.values(results.current).flat();
+  const missed = () => [...new Set(all().flatMap((r) => r.missedWords ?? []))];
+
+  const done = async (s: Step, r: ActivityResult[], score: number) => {
+    results.current[s.kind] = r;
+    const ns = { ...scores, [s.kind]: score };
+    setScores(ns);
+    setStep(null);
+    await saveStep(p.child.id, L.id, L.strand, s.kind, score);
+    if (L.steps.every((x) => ns[x.kind] != null) && Object.keys(results.current).length) {
+      const { stars, score: total } = summarize(all());
+      await finishLesson({ childId: p.child.id, lessonId: L.id, strand: L.strand, stars, score: total, results: all(), minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
+      setEnd({ stars });
+    }
+  };
+
+  if (step != null) return <StepRun step={L.steps[step]} child={p.child} lesson={L} resolve={resolve} onExit={() => setStep(null)} onFinish={(r, sc) => done(L.steps[step], r, sc)} />;
+  if (end) return <ResultCard lesson={L} stars={end.stars} scores={scores} missed={missed()} onExit={p.onExit} onAgain={(k) => { setEnd(null); setStep(L.steps.findIndex((s) => s.kind === k)); }} />;
+
+  const next = L.steps.findIndex((s) => scores[s.kind] == null);
+  return (
+    <div class="play">
+      <div class="play-top">
+        <button class="xbtn" aria-label="Quay lại" onClick={p.onExit}>←</button>
+        <div style={{ flex: 1 }}>
+          <h2 style={{ fontSize: '24px', color: 'var(--glow)', margin: 0 }}>{L.emoji} {L.unit ? `Unit ${L.unit}: ` : ''}{L.title}</h2>
+          <small class="muted">{L.titleVi}</small>
+        </div>
+      </div>
+      <div class="steps7">
+        {L.steps.map((s, i) => (
+          <button class={`step7 ${scores[s.kind] != null ? 'done' : ''} ${i === next ? 'next' : ''}`} onClick={() => { Audio.sfx('cham'); setStep(i); }}>
+            <span class="n">{i + 1}</span><span class="e">{s.icon}</span><b>{s.title}</b><small>{s.vi}</small>{scores[s.kind] != null && <i>✓</i>}
+          </button>
+        ))}
+        <button class={`step7 chest ${next < 0 ? 'next' : 'locked'}`} disabled={next >= 0 && !Object.keys(results.current).length}
+          onClick={() => { const { stars } = summarize(all()); setEnd({ stars }); }}>
+          <span class="n">{L.steps.length + 1}</span><span class="e">{next < 0 ? '🎁' : '🔒'}</span><b>Result</b><small>Phiếu kết quả</small>
+        </button>
+      </div>
+      {next >= 0 && <button class="btn lime wide" style={{ fontSize: '22px' }} onClick={() => setStep(next)}>▶ {L.steps[next].icon} {L.steps[next].title}</button>}
+      {L.patterns && (
+        <div class="glass" style={{ padding: '12px 16px', borderRadius: '20px' }}>
+          <small class="muted">Mẫu câu của bài</small>
+          {L.patterns.map((x) => <p style={{ margin: '4px 0', fontWeight: 700 }}>{x}</p>)}
+        </div>
+      )}
+    </div>
+  );
+}
