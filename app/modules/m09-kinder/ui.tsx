@@ -1,5 +1,6 @@
 /** Giao diện Mầm non (M9): Làng Mầm Non, bài 4 bước nghe – nhại – vận động – chơi, thư viện nghe phát liên tục. */
 import { useEffect, useRef, useState } from 'preact/hooks';
+import { setTutorStep } from '../m18-tutor';
 import * as Audio from '../m02-audio';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
 import { Runner, finishLesson, saveStep, getProgress, summarize, type ActivityResult } from '../m06-games';
@@ -150,6 +151,7 @@ export function KinderLesson(props: { child: Child; packId: string; onExit: () =
 
   if (step != null) {
     const s = L.steps[step];
+    setTutorStep(s.kind);
     if (s.kind === 'move') return <TprView items={s.tpr} resolve={resolve} onDone={() => finishStep(s, 1)} />;
     return (
       <Runner activities={s.activities} level="kinder" resolve={resolve} guide={s.kind === 'play' ? 'sam' : 'pu'} onExit={() => setStep(null)}

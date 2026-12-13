@@ -3,7 +3,6 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import * as Audio from '../m02-audio';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
 import { Runner, finishLesson, saveStep, getProgress, summarize, type ActivityResult, type Media } from '../m06-games';
-import { useFlag } from '../../core/preact';
 import type { Child } from '../m07-profiles';
 import { levelOf, showTextOf, PRAISE, weakSteps, rolePlay, type Lesson7, type Step, type Line } from './types';
 import '../../ui/kit.css';
@@ -11,8 +10,9 @@ import '../../ui/play.css';
 import '../../ui/map.css';
 
 const base = import.meta.env.BASE_URL;
-/** Trang "Cô giáo AI" trên claude.ai (làm ở đợt sau); để trống thì nút báo "sắp có". */
-export const AI_TUTOR_URL = '';
+import { TUTOR_URL, tutorLink, setTutorStep } from '../m18-tutor';
+/** Trang "Cô giáo AI" trên claude.ai (M18). */
+export const AI_TUTOR_URL = TUTOR_URL;
 
 export async function loadLesson(packId: string): Promise<{ pack: PackInfo; lesson: Lesson7 }> {
   const pack = (await listPacks()).find((p) => p.id === packId);
@@ -120,6 +120,7 @@ function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Me
     if (s.dialogue) return <DialogueView lines={s.dialogue} resolve={p.resolve} onExit={p.onExit} onRole={(r) => { setExtra(rolePlay(s.dialogue!, r)); setStage('acts'); }} />;
     if (s.story) return <StoryView story={s.story} resolve={p.resolve} onExit={p.onExit} onDone={() => setStage('acts')} />;
   }
+  setTutorStep(s.kind);
   if (!acts.length) { finish([], 1); return null; }
   return (
     <Runner activities={acts} level={levelOf(p.lesson.grade)} showText={showTextOf(p.lesson.grade)} resolve={p.resolve} title={s.title}
@@ -129,8 +130,6 @@ function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Me
 
 /** Phiếu kết quả: sao, lời khen, bước còn yếu, từ cần ôn, gợi ý cho bố mẹ, nút cô giáo AI (theo cờ). */
 export function ResultCard(p: { lesson: Lesson7; stars: 1 | 2 | 3; scores: Record<string, number>; missed: string[]; onAgain: (k: string) => void; onExit: () => void }) {
-  const ai = useFlag('aiTutor');
-  const [aiMsg, setAiMsg] = useState('');
   const praise = PRAISE[p.stars][Math.floor(Math.random() * 3)];
   const weak = weakSteps(p.scores, p.lesson.steps);
   return (
@@ -158,12 +157,7 @@ export function ResultCard(p: { lesson: Lesson7; stars: 1 | 2 | 3; scores: Recor
           {p.lesson.review}
         </p>
       </div>
-      {ai && (
-        <button class="btn pink wide" onClick={() => (AI_TUTOR_URL ? window.open(AI_TUTOR_URL, '_blank', 'noopener') : setAiMsg('Trang Cô giáo AI sẽ có ở đợt sau. Bố mẹ đăng nhập Claude và ngồi cùng con.'))}>
-          👩‍🏫 Học Unit này cùng cô giáo AI
-        </button>
-      )}
-      {aiMsg && <p class="note" style={{ textAlign: 'center' }}>{aiMsg}</p>}
+      <a class="btn pink wide" href={tutorLink(p.lesson.id, null)} target="_blank" rel="noopener">👩‍🏫 Ôn bài này cùng cô Lucky (AI, bố mẹ ngồi cùng)</a>
       <button class="btn lime wide" onClick={p.onExit}>Back to map ➜</button>
     </div>
   );

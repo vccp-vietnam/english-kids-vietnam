@@ -1,0 +1,46 @@
+/**
+ * M18 · Cô giáo AI "Hỏi Lucky": nút luôn có trong mọi bài học (Unit, bài Toán, Mầm non, truyện).
+ * Bấm → nhắc bố mẹ ngồi cùng → mở trang cô giáo trên claude.ai, đã nạp đúng bài + bước đang học (qua #<pack>--<bước>).
+ * Trang chạy bằng tài khoản Claude của bố mẹ; lời nhắc khóa chặt trong bài, tối đa 12 lượt/buổi.
+ * Mã trang: /mnt/project-files/code/ai-tutor/ (tpl.html + tools/gen/ai_index.py sinh danh mục bài).
+ */
+import { useState } from 'preact/hooks';
+import { on } from '../../core';
+import './tutor.css';
+
+export const TUTOR_URL = 'https://claude.ai/artifact/GezxgckQDRNo8CCyxFkuBL';
+const base = import.meta.env.BASE_URL;
+
+let step: string | null = null;
+/** Bài học báo bước đang làm (warmup, vocab, patterns, listen, repeat, move, play…). */
+export function setTutorStep(s: string | null) { step = s; }
+on('route:changed', () => { step = null; });
+
+export function tutorLink(pack: string, s: string | null = step): string {
+  const id = pack.replace(/[^A-Za-z0-9-]/g, '');
+  return `${TUTOR_URL}#${id}${s && /^[a-z]+$/.test(s) ? '--' + s : ''}`;
+}
+
+/** Nút tròn Lucky ở góc màn bài học. */
+export function AskLucky(p: { pack: string }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <>
+      <button class="ask-lucky" aria-label="Hỏi cô giáo Lucky" onClick={() => setOpen(true)}>
+        <img src={`${base}img/sam.svg`} alt="" /><span>Ask</span>
+      </button>
+      {open && (
+        <div class="sheet" onClick={() => setOpen(false)}>
+          <div onClick={(e) => e.stopPropagation()} style={{ textAlign: 'center' }}>
+            <img src={`${base}img/sam.svg`} alt="" style={{ width: '96px' }} />
+            <h2 style={{ margin: '4px 0' }}>Ask teacher Lucky!</h2>
+            <p>👨‍👩‍👧 <b>Gọi bố mẹ ngồi cùng con nhé.</b> Cô Lucky mở trên claude.ai, đã nạp sẵn đúng bài con đang học. Cô chỉ nói về bài này, mỗi buổi tối đa 12 lượt.</p>
+            <a class="btn lime wide" href={tutorLink(p.pack)} target="_blank" rel="noopener" onClick={() => setOpen(false)}>Mở cô giáo AI ➜</a>
+            <p class="muted" style={{ fontSize: '13px' }}>Lần đầu bố mẹ đăng nhập tài khoản Claude của mình. VietKids English không thu phí.</p>
+            <button class="btn ghost wide" onClick={() => setOpen(false)}>Để sau</button>
+          </div>
+        </div>
+      )}
+    </>
+  );
+}

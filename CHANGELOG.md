@@ -1,5 +1,10 @@
 # Có gì mới
 
+## 13/12 — Cô giáo AI Lucky (M18)
+- Nút tròn Lucky "Ask" ở góc mọi bài (Unit, Toán, Mầm non, truyện) và trên phiếu kết quả. Mở trang cô giáo trên claude.ai đã nạp đúng bài và bước đang học.
+- Cô chỉ nói trong bài, câu ngắn, có nút chọn cho bé nhỏ, đọc to câu hỏi, nghe con nói; tối đa 12 lượt/buổi rồi viết nhận xét cho bố mẹ.
+- Bỏ công tắc Cô giáo AI trong Sổ liên lạc.
+
 ## 13/12 — Thư viện: lớp 3–5 đọc truyện dài, ít tranh
 - Truyện lớp 3–5 hiện như sách chữ: mỗi màn gộp 2 trang (lớp 3) hoặc 3 trang (lớp 4–5), chữ chạy thành đoạn văn, chỉ một tranh nhỏ bên cạnh. Câu đang đọc vẫn sáng lên, chạm câu nào nghe câu đó. Mầm non – lớp 2 giữ chữ to, nhiều tranh.
 

@@ -1,6 +1,7 @@
 /** Sổ liên lạc (M13): khu phụ huynh, nền sáng, tiếng Việt. Theo dõi từng con, cài đặt, sao lưu, có gì mới. */
 import { ConsentAsk, ConsentSwitch, FeedbackTab } from '../m16-insights';
 import { GiftsParent } from '../m17-gifts/parent';
+import { TUTOR_URL } from '../m18-tutor';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { updateSettings, setFlag, APP_VERSION } from '../../core';
 import { useSettings, useFlag } from '../../core/preact';
@@ -155,7 +156,6 @@ function SecurityBox() {
 
 function SettingsTab() {
   const s = useSettings();
-  const ai = useFlag('aiTutor');
   const bg = useFlag('backgroundAudio');
   const kids = useChildren();
   const [edit, setEdit] = useState<Child | 'new' | null>(null);
@@ -174,7 +174,7 @@ function SettingsTab() {
         <Switch on={s.micConsent} label="Cho phép dùng micro" sub="Để con luyện nói; VietKids English không ghi âm, không lưu giọng con (NĐ 13/2023)" onChange={(v) => updateSettings({ micConsent: v })} />
         <Switch on={bg} label="Nghe khi tắt màn hình" sub="Bài nghe tiếp tục phát khi khóa máy" onChange={(v) => setFlag('backgroundAudio', v)} />
         <Switch on={s.leaderboard} label="Bảng vinh danh trong nhà" sub="Mặc định tắt; chỉ so các con trong nhà" onChange={(v) => updateSettings({ leaderboard: v })} />
-        <Switch on={ai} label="Cô giáo AI (tùy chọn)" sub="Bố mẹ đăng nhập Claude và ngồi cùng con" onChange={(v) => setFlag('aiTutor', v)} />
+        <p class="bk-muted">👩‍🏫 <b>Cô giáo AI Lucky</b> luôn có trong mọi bài học: nút tròn "Ask" ở góc màn bài. Bố mẹ ngồi cùng con, đăng nhập Claude một lần; cô chỉ nói về đúng bài đang học. <a class="bk-link" href={TUTOR_URL} target="_blank" rel="noopener">Mở thử trang cô giáo</a></p>
         <ConsentSwitch />
         <label class="bk-row">
           <span><b>Giới hạn thời gian mỗi ngày</b><small>Hết giờ, app nhắc con nghỉ</small></span>
