@@ -283,5 +283,147 @@ export const UNIT_DATA: Record<string, { n: number; title: string; vi: string; e
    "emoji": "⛺",
    "pack": "g4-u20-summer-camp"
   }
+ ],
+ "g5": [
+  {
+   "n": 1,
+   "title": "All about me",
+   "vi": "Tất cả về em",
+   "emoji": "🙋",
+   "pack": "g5-u1-all-about-me"
+  },
+  {
+   "n": 2,
+   "title": "Our homes",
+   "vi": "Nhà của chúng mình",
+   "emoji": "🏢",
+   "pack": "g5-u2-our-homes"
+  },
+  {
+   "n": 3,
+   "title": "My foreign friends",
+   "vi": "Bạn nước ngoài của em",
+   "emoji": "🌍",
+   "pack": "g5-u3-foreign-friends"
+  },
+  {
+   "n": 4,
+   "title": "Our free-time activities",
+   "vi": "Hoạt động lúc rảnh",
+   "emoji": "🎮",
+   "pack": "g5-u4-free-time"
+  },
+  {
+   "n": 5,
+   "title": "My future job",
+   "vi": "Nghề tương lai của em",
+   "emoji": "🚀",
+   "pack": "g5-u5-future-job"
+  },
+  {
+   "n": 6,
+   "title": "Our school rooms",
+   "vi": "Các phòng ở trường",
+   "emoji": "🚪",
+   "pack": "g5-u6-school-rooms"
+  },
+  {
+   "n": 7,
+   "title": "Our favourite school activities",
+   "vi": "Hoạt động yêu thích ở trường",
+   "emoji": "🧪",
+   "pack": "g5-u7-school-activities"
+  },
+  {
+   "n": 8,
+   "title": "In our classroom",
+   "vi": "Trong lớp học",
+   "emoji": "🗺️",
+   "pack": "g5-u8-in-our-classroom"
+  },
+  {
+   "n": 9,
+   "title": "Our outdoor activities",
+   "vi": "Hoạt động ngoài trời",
+   "emoji": "🪁",
+   "pack": "g5-u9-outdoor-activities"
+  },
+  {
+   "n": 10,
+   "title": "Our school trip",
+   "vi": "Chuyến dã ngoại của trường",
+   "emoji": "🚌",
+   "pack": "g5-u10-school-trip"
+  },
+  {
+   "n": 11,
+   "title": "Family time",
+   "vi": "Thời gian bên gia đình",
+   "emoji": "👨‍👩‍👧‍👦",
+   "pack": "g5-u11-family-time"
+  },
+  {
+   "n": 12,
+   "title": "Our Tet Holiday",
+   "vi": "Tết của chúng mình",
+   "emoji": "🧧",
+   "pack": "g5-u12-tet-holiday"
+  },
+  {
+   "n": 13,
+   "title": "Our special days",
+   "vi": "Những ngày đặc biệt",
+   "emoji": "🎉",
+   "pack": "g5-u13-special-days"
+  },
+  {
+   "n": 14,
+   "title": "Staying healthy",
+   "vi": "Giữ gìn sức khỏe",
+   "emoji": "🥦",
+   "pack": "g5-u14-staying-healthy"
+  },
+  {
+   "n": 15,
+   "title": "Our health",
+   "vi": "Sức khỏe của chúng mình",
+   "emoji": "🤒",
+   "pack": "g5-u15-our-health"
+  },
+  {
+   "n": 16,
+   "title": "Seasons and the weather",
+   "vi": "Mùa và thời tiết",
+   "emoji": "🍂",
+   "pack": "g5-u16-seasons"
+  },
+  {
+   "n": 17,
+   "title": "Stories for children",
+   "vi": "Truyện cho thiếu nhi",
+   "emoji": "📖",
+   "pack": "g5-u17-stories"
+  },
+  {
+   "n": 18,
+   "title": "Means of transport",
+   "vi": "Phương tiện đi lại",
+   "emoji": "🚆",
+   "pack": "g5-u18-transport"
+  },
+  {
+   "n": 19,
+   "title": "Places of interest",
+   "vi": "Danh lam thắng cảnh",
+   "emoji": "🏯",
+   "pack": "g5-u19-places-of-interest"
+  },
+  {
+   "n": 20,
+   "title": "Our summer holiday",
+   "vi": "Kỳ nghỉ hè của chúng mình",
+   "emoji": "🏖️",
+   "pack": "g5-u20-summer-holiday"
+  }
  ]
 };

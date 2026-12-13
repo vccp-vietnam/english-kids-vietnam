@@ -1,0 +1,545 @@
+{
+ "id": "g5-u2",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 2,
+ "title": "Our homes",
+ "titleVi": "Nhà của chúng mình",
+ "emoji": "🏢",
+ "words": [
+  {
+   "word": "house",
+   "vi": "ngôi nhà",
+   "img": "🏠",
+   "audio": "audio/w-house.mp3",
+   "tags": []
+  },
+  {
+   "word": "flat",
+   "vi": "căn hộ",
+   "img": "🏬",
+   "audio": "audio/w-flat.mp3",
+   "tags": []
+  },
+  {
+   "word": "tower",
+   "vi": "tòa tháp, chung cư cao tầng",
+   "img": "🏙️",
+   "audio": "audio/w-tower.mp3",
+   "tags": []
+  },
+  {
+   "word": "building",
+   "vi": "tòa nhà",
+   "img": "🏢",
+   "audio": "audio/w-building.mp3",
+   "tags": []
+  },
+  {
+   "word": "address",
+   "vi": "địa chỉ",
+   "img": "📮",
+   "audio": "audio/w-address.mp3",
+   "tags": []
+  },
+  {
+   "word": "street",
+   "vi": "đường phố",
+   "img": "🛣️",
+   "audio": "audio/w-street.mp3",
+   "tags": []
+  },
+  {
+   "word": "floor",
+   "vi": "tầng",
+   "img": "🔢",
+   "audio": "audio/w-floor.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What's your address? – It's ___ Street.",
+  "Do you live in this ___? – Yes, I do. / No, I don't."
+ ],
+ "review": "Tập cho con nói địa chỉ nhà bằng tiếng Anh, phòng khi cần.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What's your address? What's your address?",
+     "It's ten, Hoa Binh Street, the best!",
+     "Do you live in a flat? Yes, I do!",
+     "On the fifth floor, with a view!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-house",
+     "type": "flashcard",
+     "word": "house",
+     "vi": "ngôi nhà",
+     "img": "🏠",
+     "audio": "audio/w-house.mp3"
+    },
+    {
+     "id": "fc-flat",
+     "type": "flashcard",
+     "word": "flat",
+     "vi": "căn hộ",
+     "img": "🏬",
+     "audio": "audio/w-flat.mp3"
+    },
+    {
+     "id": "fc-tower",
+     "type": "flashcard",
+     "word": "tower",
+     "vi": "tòa tháp, chung cư cao tầng",
+     "img": "🏙️",
+     "audio": "audio/w-tower.mp3"
+    },
+    {
+     "id": "fc-building",
+     "type": "flashcard",
+     "word": "building",
+     "vi": "tòa nhà",
+     "img": "🏢",
+     "audio": "audio/w-building.mp3"
+    },
+    {
+     "id": "fc-address",
+     "type": "flashcard",
+     "word": "address",
+     "vi": "địa chỉ",
+     "img": "📮",
+     "audio": "audio/w-address.mp3"
+    },
+    {
+     "id": "fc-street",
+     "type": "flashcard",
+     "word": "street",
+     "vi": "đường phố",
+     "img": "🛣️",
+     "audio": "audio/w-street.mp3"
+    },
+    {
+     "id": "fc-floor",
+     "type": "flashcard",
+     "word": "floor",
+     "vi": "tầng",
+     "img": "🔢",
+     "audio": "audio/w-floor.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏠"
+       },
+       "right": "house"
+      },
+      {
+       "left": {
+        "img": "🏬"
+       },
+       "right": "flat"
+      },
+      {
+       "left": {
+        "img": "🏙️"
+       },
+       "right": "tower"
+      },
+      {
+       "left": {
+        "img": "🏢"
+       },
+       "right": "building"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-address.mp3",
+     "choices": [
+      {
+       "img": "🏬"
+      },
+      {
+       "img": "📮"
+      },
+      {
+       "img": "🔢"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-street.mp3",
+     "choices": [
+      {
+       "img": "🏢"
+      },
+      {
+       "img": "📮"
+      },
+      {
+       "img": "🛣️"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Where do you live, Pu?",
+     "vi": "Pu sống ở đâu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I live in a flat in Sun Tower.",
+     "vi": "Mình sống trong căn hộ ở tòa Sun Tower.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What's your address?",
+     "vi": "Địa chỉ của bạn là gì?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's 25 Le Loi Street.",
+     "vi": "Số 25 phố Lê Lợi.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Which floor is it on?",
+     "vi": "Ở tầng mấy?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's on the tenth floor.",
+     "vi": "Ở tầng mười.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What's",
+      "your",
+      "address?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "live",
+      "on",
+      "the",
+      "second",
+      "floor."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "📮",
+     "sentence": "What's your ___?",
+     "choices": [
+      "address",
+      "floor"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🏬",
+     "sentence": "I live in a ___.",
+     "choices": [
+      "flat",
+      "street"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ɑː/ và /aʊ/",
+   "note": "flat /æ/, tower /aʊ/, house /aʊ/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-tower.mp3",
+     "choices": [
+      {
+       "img": "🏬",
+       "text": "flat"
+      },
+      {
+       "img": "🏙️",
+       "text": "tower"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-house.mp3",
+     "choices": [
+      {
+       "img": "🏠",
+       "text": "house"
+      },
+      {
+       "img": "📮",
+       "text": "address"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-flat.mp3",
+     "choices": [
+      {
+       "img": "🏙️",
+       "text": "tower"
+      },
+      {
+       "img": "🏬",
+       "text": "flat"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-address.mp3",
+     "choices": [
+      {
+       "img": "🏠",
+       "text": "house"
+      },
+      {
+       "img": "📮",
+       "text": "address"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🏘️",
+     "audio": "audio/p-town.mp3",
+     "say": "town"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🗺️",
+     "audio": "audio/p-map.mp3",
+     "say": "map"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "📮",
+     "audio": "audio/s1.mp3",
+     "say": "What's your address?",
+     "promptVi": "Hỏi: Địa chỉ của bạn là gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🛣️",
+     "audio": "audio/s2.mp3",
+     "say": "It's 8 Tran Phu Street.",
+     "promptVi": "Trả lời: Số 8 phố Trần Phú"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🏢",
+     "audio": "audio/s3.mp3",
+     "say": "Do you live in this building?",
+     "promptVi": "Hỏi: Bạn sống ở tòa nhà này à?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "3️⃣",
+     "audio": "audio/s4.mp3",
+     "say": "Yes, I do. It's on the third floor.",
+     "promptVi": "Trả lời: Đúng, ở tầng ba"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Which home is very tall?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🏙️",
+     "choices": [
+      {
+       "text": "A tower."
+      },
+      {
+       "text": "A house."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Do you live in a house?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🏠",
+     "choices": [
+      {
+       "text": "Yes, I do."
+      },
+      {
+       "text": "Yes, I am."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "📮"
+       },
+       "right": "address"
+      },
+      {
+       "left": {
+        "img": "🛣️"
+       },
+       "right": "street"
+      },
+      {
+       "left": {
+        "img": "🔢"
+       },
+       "right": "floor"
+      },
+      {
+       "left": {
+        "img": "🏠"
+       },
+       "right": "house"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-house.mp3",
+     "choices": [
+      {
+       "img": "🏙️"
+      },
+      {
+       "img": "🏠"
+      },
+      {
+       "img": "🔢"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

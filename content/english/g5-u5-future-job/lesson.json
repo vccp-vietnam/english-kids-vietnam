@@ -1,0 +1,548 @@
+{
+ "id": "g5-u5",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 5,
+ "title": "My future job",
+ "titleVi": "Nghề tương lai của em",
+ "emoji": "🚀",
+ "words": [
+  {
+   "word": "firefighter",
+   "vi": "lính cứu hỏa",
+   "img": "🧑‍🚒",
+   "audio": "audio/w-firefighter.mp3",
+   "tags": []
+  },
+  {
+   "word": "gardener",
+   "vi": "người làm vườn",
+   "img": "🧑‍🌾",
+   "audio": "audio/w-gardener.mp3",
+   "tags": []
+  },
+  {
+   "word": "reporter",
+   "vi": "phóng viên",
+   "img": "🎙️",
+   "audio": "audio/w-reporter.mp3",
+   "tags": []
+  },
+  {
+   "word": "writer",
+   "vi": "nhà văn",
+   "img": "✍️",
+   "audio": "audio/w-writer.mp3",
+   "tags": []
+  },
+  {
+   "word": "pilot",
+   "vi": "phi công",
+   "img": "🧑‍✈️",
+   "audio": "audio/w-pilot.mp3",
+   "tags": []
+  },
+  {
+   "word": "artist",
+   "vi": "họa sĩ",
+   "img": "🧑‍🎨",
+   "audio": "audio/w-artist.mp3",
+   "tags": []
+  },
+  {
+   "word": "scientist",
+   "vi": "nhà khoa học",
+   "img": "🧑‍🔬",
+   "audio": "audio/w-scientist.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What would you like to be in the future? – I'd like to be a ___.",
+  "Why would you like to be a ___? – Because I'd like to ___."
+ ],
+ "review": "Hỏi con \"What would you like to be? Why?\" và kể ước mơ hồi nhỏ của bố mẹ.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What would you like to be? Tell me, friend!",
+     "I'd like to be a pilot, flying to the end!",
+     "Why? Why? Because I'd like to fly!",
+     "Up, up, up in the big blue sky!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-firefighter",
+     "type": "flashcard",
+     "word": "firefighter",
+     "vi": "lính cứu hỏa",
+     "img": "🧑‍🚒",
+     "audio": "audio/w-firefighter.mp3"
+    },
+    {
+     "id": "fc-gardener",
+     "type": "flashcard",
+     "word": "gardener",
+     "vi": "người làm vườn",
+     "img": "🧑‍🌾",
+     "audio": "audio/w-gardener.mp3"
+    },
+    {
+     "id": "fc-reporter",
+     "type": "flashcard",
+     "word": "reporter",
+     "vi": "phóng viên",
+     "img": "🎙️",
+     "audio": "audio/w-reporter.mp3"
+    },
+    {
+     "id": "fc-writer",
+     "type": "flashcard",
+     "word": "writer",
+     "vi": "nhà văn",
+     "img": "✍️",
+     "audio": "audio/w-writer.mp3"
+    },
+    {
+     "id": "fc-pilot",
+     "type": "flashcard",
+     "word": "pilot",
+     "vi": "phi công",
+     "img": "🧑‍✈️",
+     "audio": "audio/w-pilot.mp3"
+    },
+    {
+     "id": "fc-artist",
+     "type": "flashcard",
+     "word": "artist",
+     "vi": "họa sĩ",
+     "img": "🧑‍🎨",
+     "audio": "audio/w-artist.mp3"
+    },
+    {
+     "id": "fc-scientist",
+     "type": "flashcard",
+     "word": "scientist",
+     "vi": "nhà khoa học",
+     "img": "🧑‍🔬",
+     "audio": "audio/w-scientist.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧑‍🚒"
+       },
+       "right": "firefighter"
+      },
+      {
+       "left": {
+        "img": "🧑‍🌾"
+       },
+       "right": "gardener"
+      },
+      {
+       "left": {
+        "img": "🎙️"
+       },
+       "right": "reporter"
+      },
+      {
+       "left": {
+        "img": "✍️"
+       },
+       "right": "writer"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-pilot.mp3",
+     "choices": [
+      {
+       "img": "✍️"
+      },
+      {
+       "img": "🧑‍✈️"
+      },
+      {
+       "img": "🎙️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-artist.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🌾"
+      },
+      {
+       "img": "🧑‍🎨"
+      },
+      {
+       "img": "✍️"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What would you like to be in the future, Sam?",
+     "vi": "Sau này Sam muốn làm nghề gì?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'd like to be a writer.",
+     "vi": "Mình muốn làm nhà văn.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Why would you like to be a writer?",
+     "vi": "Sao bạn muốn làm nhà văn?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Because I'd like to write stories for children.",
+     "vi": "Vì mình muốn viết truyện cho thiếu nhi.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And you?",
+     "vi": "Còn bạn?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I'd like to be a firefighter. I'd like to help people.",
+     "vi": "Mình muốn làm lính cứu hỏa. Mình muốn giúp mọi người.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "would",
+      "you",
+      "like",
+      "to",
+      "be?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I'd",
+      "like",
+      "to",
+      "be",
+      "an",
+      "artist."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🧑‍🎨",
+     "sentence": "I'd like to be ___ artist.",
+     "choices": [
+      "an",
+      "a"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🧑‍✈️",
+     "sentence": "I'd like to be a pilot because I'd like to ___.",
+     "choices": [
+      "fly",
+      "write"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /aɪ/ trong \"I'd like\"",
+   "note": "I'd like đọc nối /aɪd laɪk/; writer, pilot cũng có /aɪ/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-i-d-like.mp3",
+     "choices": [
+      {
+       "img": "👍",
+       "text": "I'd like"
+      },
+      {
+       "img": "🧑‍🎨",
+       "text": "artist"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-writer.mp3",
+     "choices": [
+      {
+       "img": "✍️",
+       "text": "writer"
+      },
+      {
+       "img": "🏙️",
+       "text": "city"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-artist.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🎨",
+       "text": "artist"
+      },
+      {
+       "img": "👍",
+       "text": "I'd like"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-city.mp3",
+     "choices": [
+      {
+       "img": "✍️",
+       "text": "writer"
+      },
+      {
+       "img": "🏙️",
+       "text": "city"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🧑‍✈️",
+     "audio": "audio/p-pilot.mp3",
+     "say": "pilot"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐟",
+     "audio": "audio/p-fish.mp3",
+     "say": "fish"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🚀",
+     "audio": "audio/s1.mp3",
+     "say": "What would you like to be?",
+     "promptVi": "Hỏi: Bạn muốn làm nghề gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🧑‍🔬",
+     "audio": "audio/s2.mp3",
+     "say": "I'd like to be a scientist.",
+     "promptVi": "Trả lời: Mình muốn làm nhà khoa học"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s3.mp3",
+     "say": "Why?",
+     "promptVi": "Hỏi: Tại sao?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🤝",
+     "audio": "audio/s4.mp3",
+     "say": "Because I'd like to help people.",
+     "promptVi": "Trả lời: Vì mình muốn giúp mọi người"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "He'd like to grow flowers. What would he like to be?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🌻",
+     "choices": [
+      {
+       "text": "A gardener."
+      },
+      {
+       "text": "A reporter."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "She'd like to draw pictures. What would she like to be?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🖼️",
+     "choices": [
+      {
+       "text": "An artist."
+      },
+      {
+       "text": "A pilot."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧑‍✈️"
+       },
+       "right": "pilot"
+      },
+      {
+       "left": {
+        "img": "🧑‍🎨"
+       },
+       "right": "artist"
+      },
+      {
+       "left": {
+        "img": "🧑‍🔬"
+       },
+       "right": "scientist"
+      },
+      {
+       "left": {
+        "img": "🧑‍🚒"
+       },
+       "right": "firefighter"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-reporter.mp3",
+     "choices": [
+      {
+       "img": "🧑‍✈️"
+      },
+      {
+       "img": "✍️"
+      },
+      {
+       "img": "🎙️"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,544 @@
+{
+ "id": "g5-u10",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 10,
+ "title": "Our school trip",
+ "titleVi": "Chuyến dã ngoại của trường",
+ "emoji": "🚌",
+ "words": [
+  {
+   "word": "school trip",
+   "vi": "chuyến đi của trường",
+   "img": "🚌",
+   "audio": "audio/w-school-trip.mp3",
+   "tags": []
+  },
+  {
+   "word": "museum",
+   "vi": "bảo tàng",
+   "img": "🏛️",
+   "audio": "audio/w-museum.mp3",
+   "tags": []
+  },
+  {
+   "word": "zoo",
+   "vi": "vườn thú",
+   "img": "🦁",
+   "audio": "audio/w-zoo.mp3",
+   "tags": []
+  },
+  {
+   "word": "farm",
+   "vi": "trang trại",
+   "img": "🐄",
+   "audio": "audio/w-farm.mp3",
+   "tags": []
+  },
+  {
+   "word": "pagoda",
+   "vi": "chùa",
+   "img": "🛕",
+   "audio": "audio/w-pagoda.mp3",
+   "tags": []
+  },
+  {
+   "word": "visited",
+   "vi": "đã thăm",
+   "img": "👀",
+   "audio": "audio/w-visited.mp3",
+   "tags": []
+  },
+  {
+   "word": "saw",
+   "vi": "đã nhìn thấy",
+   "img": "🔭",
+   "audio": "audio/w-saw.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Where did you go? – We went to ___.",
+  "What did you do there? – We ___."
+ ],
+ "review": "Sau chuyến đi chơi, hỏi con \"Where did you go? What did you see?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Where did you go on the school trip?",
+     "We went to the zoo, what a trip!",
+     "What did you see? We saw a bear!",
+     "School trip, school trip, fun everywhere!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-school-trip",
+     "type": "flashcard",
+     "word": "school trip",
+     "vi": "chuyến đi của trường",
+     "img": "🚌",
+     "audio": "audio/w-school-trip.mp3"
+    },
+    {
+     "id": "fc-museum",
+     "type": "flashcard",
+     "word": "museum",
+     "vi": "bảo tàng",
+     "img": "🏛️",
+     "audio": "audio/w-museum.mp3"
+    },
+    {
+     "id": "fc-zoo",
+     "type": "flashcard",
+     "word": "zoo",
+     "vi": "vườn thú",
+     "img": "🦁",
+     "audio": "audio/w-zoo.mp3"
+    },
+    {
+     "id": "fc-farm",
+     "type": "flashcard",
+     "word": "farm",
+     "vi": "trang trại",
+     "img": "🐄",
+     "audio": "audio/w-farm.mp3"
+    },
+    {
+     "id": "fc-pagoda",
+     "type": "flashcard",
+     "word": "pagoda",
+     "vi": "chùa",
+     "img": "🛕",
+     "audio": "audio/w-pagoda.mp3"
+    },
+    {
+     "id": "fc-visited",
+     "type": "flashcard",
+     "word": "visited",
+     "vi": "đã thăm",
+     "img": "👀",
+     "audio": "audio/w-visited.mp3"
+    },
+    {
+     "id": "fc-saw",
+     "type": "flashcard",
+     "word": "saw",
+     "vi": "đã nhìn thấy",
+     "img": "🔭",
+     "audio": "audio/w-saw.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚌"
+       },
+       "right": "school trip"
+      },
+      {
+       "left": {
+        "img": "🏛️"
+       },
+       "right": "museum"
+      },
+      {
+       "left": {
+        "img": "🦁"
+       },
+       "right": "zoo"
+      },
+      {
+       "left": {
+        "img": "🐄"
+       },
+       "right": "farm"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-pagoda.mp3",
+     "choices": [
+      {
+       "img": "🔭"
+      },
+      {
+       "img": "🦁"
+      },
+      {
+       "img": "🛕"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-visited.mp3",
+     "choices": [
+      {
+       "img": "👀"
+      },
+      {
+       "img": "🐄"
+      },
+      {
+       "img": "🛕"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Where did you go on your school trip, Pu?",
+     "vi": "Chuyến đi của trường Pu đi đâu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "We went to a farm.",
+     "vi": "Bọn mình đến một trang trại.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What did you do there?",
+     "vi": "Các bạn làm gì ở đó?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "We fed the cows and picked fruit.",
+     "vi": "Bọn mình cho bò ăn và hái quả.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "How was it?",
+     "vi": "Thế nào?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It was great!",
+     "vi": "Tuyệt lắm!",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Where",
+      "did",
+      "you",
+      "go?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "We",
+      "visited",
+      "the",
+      "museum."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🏛️",
+     "sentence": "We went to the ___.",
+     "choices": [
+      "museum",
+      "farm"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🐼",
+     "sentence": "We ___ a panda at the zoo.",
+     "choices": [
+      "saw",
+      "see"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Đuôi \"-ed\" /t/ /d/ /ɪd/",
+   "note": "visited /ɪd/, played /d/, walked /t/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-visited.mp3",
+     "choices": [
+      {
+       "img": "🚶",
+       "text": "walked"
+      },
+      {
+       "img": "🏛️",
+       "text": "visited"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-wanted.mp3",
+     "choices": [
+      {
+       "img": "👀",
+       "text": "watched"
+      },
+      {
+       "img": "💭",
+       "text": "wanted"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-walked.mp3",
+     "choices": [
+      {
+       "img": "🏛️",
+       "text": "visited"
+      },
+      {
+       "img": "🚶",
+       "text": "walked"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-watched.mp3",
+     "choices": [
+      {
+       "img": "💭",
+       "text": "wanted"
+      },
+      {
+       "img": "👀",
+       "text": "watched"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🎨",
+     "audio": "audio/p-painted.mp3",
+     "say": "painted"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🍎",
+     "audio": "audio/p-picked.mp3",
+     "say": "picked"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🚌",
+     "audio": "audio/s1.mp3",
+     "say": "Where did you go?",
+     "promptVi": "Hỏi: Bạn đã đi đâu?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🦁",
+     "audio": "audio/s2.mp3",
+     "say": "We went to the zoo.",
+     "promptVi": "Trả lời: Bọn mình đến vườn thú"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s3.mp3",
+     "say": "What did you do there?",
+     "promptVi": "Hỏi: Các bạn làm gì ở đó?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🐘",
+     "audio": "audio/s4.mp3",
+     "say": "We saw many animals.",
+     "promptVi": "Trả lời: Bọn mình thấy nhiều con vật"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where did they see old things?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🏺",
+     "choices": [
+      {
+       "text": "At the museum."
+      },
+      {
+       "text": "At the farm."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where did they see cows?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🐄",
+     "choices": [
+      {
+       "text": "At the farm."
+      },
+      {
+       "text": "At the pagoda."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🛕"
+       },
+       "right": "pagoda"
+      },
+      {
+       "left": {
+        "img": "👀"
+       },
+       "right": "visited"
+      },
+      {
+       "left": {
+        "img": "🔭"
+       },
+       "right": "saw"
+      },
+      {
+       "left": {
+        "img": "🚌"
+       },
+       "right": "school trip"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-museum.mp3",
+     "choices": [
+      {
+       "img": "🏛️"
+      },
+      {
+       "img": "🦁"
+      },
+      {
+       "img": "👀"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

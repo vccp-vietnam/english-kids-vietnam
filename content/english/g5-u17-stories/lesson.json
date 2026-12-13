@@ -1,0 +1,548 @@
+{
+ "id": "g5-u17",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 17,
+ "title": "Stories for children",
+ "titleVi": "Truyện cho thiếu nhi",
+ "emoji": "📖",
+ "words": [
+  {
+   "word": "fox",
+   "vi": "con cáo",
+   "img": "🦊",
+   "audio": "audio/w-fox.mp3",
+   "tags": []
+  },
+  {
+   "word": "crow",
+   "vi": "con quạ",
+   "img": "🐦‍⬛",
+   "audio": "audio/w-crow.mp3",
+   "tags": []
+  },
+  {
+   "word": "hare",
+   "vi": "con thỏ rừng",
+   "img": "🐇",
+   "audio": "audio/w-hare.mp3",
+   "tags": []
+  },
+  {
+   "word": "tortoise",
+   "vi": "con rùa",
+   "img": "🐢",
+   "audio": "audio/w-tortoise.mp3",
+   "tags": []
+  },
+  {
+   "word": "clever",
+   "vi": "thông minh, khôn",
+   "img": "🧠",
+   "audio": "audio/w-clever.mp3",
+   "tags": []
+  },
+  {
+   "word": "lazy",
+   "vi": "lười biếng",
+   "img": "😴",
+   "audio": "audio/w-lazy.mp3",
+   "tags": []
+  },
+  {
+   "word": "hard-working",
+   "vi": "chăm chỉ",
+   "img": "💪",
+   "audio": "audio/w-hard-working.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What do you think of ___? – I think he / she is ___.",
+  "Who is the main character? – It's ___."
+ ],
+ "review": "Đọc truyện ngụ ngôn cùng con, hỏi \"What do you think of …?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Once upon a time, a story began!",
+     "A hare and a tortoise ran and ran!",
+     "The tortoise was slow but he didn't stop!",
+     "Hard-working tortoise reached the top!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-fox",
+     "type": "flashcard",
+     "word": "fox",
+     "vi": "con cáo",
+     "img": "🦊",
+     "audio": "audio/w-fox.mp3"
+    },
+    {
+     "id": "fc-crow",
+     "type": "flashcard",
+     "word": "crow",
+     "vi": "con quạ",
+     "img": "🐦‍⬛",
+     "audio": "audio/w-crow.mp3"
+    },
+    {
+     "id": "fc-hare",
+     "type": "flashcard",
+     "word": "hare",
+     "vi": "con thỏ rừng",
+     "img": "🐇",
+     "audio": "audio/w-hare.mp3"
+    },
+    {
+     "id": "fc-tortoise",
+     "type": "flashcard",
+     "word": "tortoise",
+     "vi": "con rùa",
+     "img": "🐢",
+     "audio": "audio/w-tortoise.mp3"
+    },
+    {
+     "id": "fc-clever",
+     "type": "flashcard",
+     "word": "clever",
+     "vi": "thông minh, khôn",
+     "img": "🧠",
+     "audio": "audio/w-clever.mp3"
+    },
+    {
+     "id": "fc-lazy",
+     "type": "flashcard",
+     "word": "lazy",
+     "vi": "lười biếng",
+     "img": "😴",
+     "audio": "audio/w-lazy.mp3"
+    },
+    {
+     "id": "fc-hard-working",
+     "type": "flashcard",
+     "word": "hard-working",
+     "vi": "chăm chỉ",
+     "img": "💪",
+     "audio": "audio/w-hard-working.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🦊"
+       },
+       "right": "fox"
+      },
+      {
+       "left": {
+        "img": "🐦‍⬛"
+       },
+       "right": "crow"
+      },
+      {
+       "left": {
+        "img": "🐇"
+       },
+       "right": "hare"
+      },
+      {
+       "left": {
+        "img": "🐢"
+       },
+       "right": "tortoise"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-clever.mp3",
+     "choices": [
+      {
+       "img": "🦊"
+      },
+      {
+       "img": "🧠"
+      },
+      {
+       "img": "💪"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-lazy.mp3",
+     "choices": [
+      {
+       "img": "😴"
+      },
+      {
+       "img": "🦊"
+      },
+      {
+       "img": "💪"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What are you reading, Sam?",
+     "vi": "Sam đang đọc gì thế?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "The Hare and the Tortoise.",
+     "vi": "Truyện Thỏ và Rùa.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What do you think of the hare?",
+     "vi": "Bạn nghĩ gì về con thỏ?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I think he's lazy. He slept in the race.",
+     "vi": "Mình nghĩ nó lười. Nó ngủ quên trong cuộc đua.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And the tortoise?",
+     "vi": "Còn con rùa?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "He's hard-working. He won!",
+     "vi": "Nó chăm chỉ. Nó đã thắng!",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "do",
+      "you",
+      "think",
+      "of",
+      "the",
+      "fox?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "think",
+      "he",
+      "is",
+      "clever."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🐢",
+     "sentence": "The tortoise is ___.",
+     "choices": [
+      "hard-working",
+      "lazy"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🦊",
+     "sentence": "The fox is ___.",
+     "choices": [
+      "clever",
+      "slow"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ɔː/",
+   "note": "tortoise, story, more /ɔː/ dài.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-tortoise.mp3",
+     "choices": [
+      {
+       "img": "🦊",
+       "text": "fox"
+      },
+      {
+       "img": "🐢",
+       "text": "tortoise"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-story.mp3",
+     "choices": [
+      {
+       "img": "🐸",
+       "text": "frog"
+      },
+      {
+       "img": "📖",
+       "text": "story"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-fox.mp3",
+     "choices": [
+      {
+       "img": "🐢",
+       "text": "tortoise"
+      },
+      {
+       "img": "🦊",
+       "text": "fox"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-frog.mp3",
+     "choices": [
+      {
+       "img": "🐸",
+       "text": "frog"
+      },
+      {
+       "img": "📖",
+       "text": "story"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐴",
+     "audio": "audio/p-horse.mp3",
+     "say": "horse"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "⏰",
+     "audio": "audio/p-clock.mp3",
+     "say": "clock"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🐢",
+     "audio": "audio/s1.mp3",
+     "say": "What do you think of the tortoise?",
+     "promptVi": "Hỏi: Bạn nghĩ gì về con rùa?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "💪",
+     "audio": "audio/s2.mp3",
+     "say": "I think he's hard-working.",
+     "promptVi": "Trả lời: Mình nghĩ nó chăm chỉ"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "😴",
+     "audio": "audio/s3.mp3",
+     "say": "The hare is lazy.",
+     "promptVi": "Nói: Con thỏ lười"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "📖",
+     "audio": "audio/s4.mp3",
+     "say": "Once upon a time.",
+     "promptVi": "Mở đầu truyện: Ngày xửa ngày xưa"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Who won the race?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🐇🐢🏁",
+     "choices": [
+      {
+       "text": "The tortoise."
+      },
+      {
+       "text": "The hare."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What do you think of the crow?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🐦‍⬛🧀",
+     "choices": [
+      {
+       "text": "It's silly."
+      },
+      {
+       "text": "It's hard-working."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧠"
+       },
+       "right": "clever"
+      },
+      {
+       "left": {
+        "img": "😴"
+       },
+       "right": "lazy"
+      },
+      {
+       "left": {
+        "img": "💪"
+       },
+       "right": "hard-working"
+      },
+      {
+       "left": {
+        "img": "🦊"
+       },
+       "right": "fox"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-clever.mp3",
+     "choices": [
+      {
+       "img": "🐢"
+      },
+      {
+       "img": "🧠"
+      },
+      {
+       "img": "🐇"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

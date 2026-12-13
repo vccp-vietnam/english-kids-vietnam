@@ -1,0 +1,524 @@
+{
+ "id": "g5-u9",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 9,
+ "title": "Our outdoor activities",
+ "titleVi": "Hoạt động ngoài trời",
+ "emoji": "🪁",
+ "words": [
+  {
+   "word": "flew kites",
+   "vi": "đã thả diều",
+   "img": "🪁",
+   "audio": "audio/w-flew-kites.mp3",
+   "tags": []
+  },
+  {
+   "word": "played football",
+   "vi": "đã đá bóng",
+   "img": "⚽",
+   "audio": "audio/w-played-football.mp3",
+   "tags": []
+  },
+  {
+   "word": "went camping",
+   "vi": "đã đi cắm trại",
+   "img": "⛺",
+   "audio": "audio/w-went-camping.mp3",
+   "tags": []
+  },
+  {
+   "word": "took photos",
+   "vi": "đã chụp ảnh",
+   "img": "📸",
+   "audio": "audio/w-took-photos.mp3",
+   "tags": []
+  },
+  {
+   "word": "had a picnic",
+   "vi": "đã đi dã ngoại",
+   "img": "🧺",
+   "audio": "audio/w-had-a-picnic.mp3",
+   "tags": []
+  },
+  {
+   "word": "yesterday",
+   "vi": "hôm qua",
+   "img": "📆",
+   "audio": "audio/w-yesterday.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What did you do yesterday? – I ___.",
+  "Did you ___? – Yes, I did. / No, I didn't."
+ ],
+ "review": "Tối hỏi con \"What did you do today?\" để con tập kể việc đã làm.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What did you do? What did you do?",
+     "I flew a kite, I took photos too!",
+     "Did you have a picnic? Yes, I did!",
+     "Outdoor fun for every kid!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-flew-kites",
+     "type": "flashcard",
+     "word": "flew kites",
+     "vi": "đã thả diều",
+     "img": "🪁",
+     "audio": "audio/w-flew-kites.mp3"
+    },
+    {
+     "id": "fc-played-football",
+     "type": "flashcard",
+     "word": "played football",
+     "vi": "đã đá bóng",
+     "img": "⚽",
+     "audio": "audio/w-played-football.mp3"
+    },
+    {
+     "id": "fc-went-camping",
+     "type": "flashcard",
+     "word": "went camping",
+     "vi": "đã đi cắm trại",
+     "img": "⛺",
+     "audio": "audio/w-went-camping.mp3"
+    },
+    {
+     "id": "fc-took-photos",
+     "type": "flashcard",
+     "word": "took photos",
+     "vi": "đã chụp ảnh",
+     "img": "📸",
+     "audio": "audio/w-took-photos.mp3"
+    },
+    {
+     "id": "fc-had-a-picnic",
+     "type": "flashcard",
+     "word": "had a picnic",
+     "vi": "đã đi dã ngoại",
+     "img": "🧺",
+     "audio": "audio/w-had-a-picnic.mp3"
+    },
+    {
+     "id": "fc-yesterday",
+     "type": "flashcard",
+     "word": "yesterday",
+     "vi": "hôm qua",
+     "img": "📆",
+     "audio": "audio/w-yesterday.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🪁"
+       },
+       "right": "flew kites"
+      },
+      {
+       "left": {
+        "img": "⚽"
+       },
+       "right": "played football"
+      },
+      {
+       "left": {
+        "img": "⛺"
+       },
+       "right": "went camping"
+      },
+      {
+       "left": {
+        "img": "📸"
+       },
+       "right": "took photos"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-had-a-picnic.mp3",
+     "choices": [
+      {
+       "img": "⚽"
+      },
+      {
+       "img": "🧺"
+      },
+      {
+       "img": "📆"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-yesterday.mp3",
+     "choices": [
+      {
+       "img": "📆"
+      },
+      {
+       "img": "🪁"
+      },
+      {
+       "img": "📸"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What did you do last weekend, Sam?",
+     "vi": "Cuối tuần trước Sam làm gì?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I went camping with my class.",
+     "vi": "Mình đi cắm trại với lớp.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Did you take photos?",
+     "vi": "Bạn có chụp ảnh không?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes, I did. We also flew kites.",
+     "vi": "Có. Bọn mình còn thả diều nữa.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "That sounds fun!",
+     "vi": "Nghe vui quá!",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "did",
+      "you",
+      "do",
+      "yesterday?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "We",
+      "had",
+      "a",
+      "picnic."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🪁",
+     "sentence": "We ___ kites.",
+     "choices": [
+      "flew",
+      "fly"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🙅",
+     "sentence": "Did you play football? No, I ___.",
+     "choices": [
+      "didn't",
+      "did"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Động từ quá khứ bất quy tắc",
+   "note": "went, flew, took, had: không thêm -ed.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-went.mp3",
+     "choices": [
+      {
+       "img": "🏃",
+       "text": "go"
+      },
+      {
+       "img": "🚶",
+       "text": "went"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-flew.mp3",
+     "choices": [
+      {
+       "img": "🪁",
+       "text": "flew"
+      },
+      {
+       "img": "🕊️",
+       "text": "fly"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-go.mp3",
+     "choices": [
+      {
+       "img": "🏃",
+       "text": "go"
+      },
+      {
+       "img": "🚶",
+       "text": "went"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-fly.mp3",
+     "choices": [
+      {
+       "img": "🪁",
+       "text": "flew"
+      },
+      {
+       "img": "🕊️",
+       "text": "fly"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "📸",
+     "audio": "audio/p-took.mp3",
+     "say": "took"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🤲",
+     "audio": "audio/p-take.mp3",
+     "say": "take"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "📆",
+     "audio": "audio/s1.mp3",
+     "say": "What did you do yesterday?",
+     "promptVi": "Hỏi: Hôm qua bạn làm gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "⚽",
+     "audio": "audio/s2.mp3",
+     "say": "I played football.",
+     "promptVi": "Trả lời: Mình đá bóng"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🧺",
+     "audio": "audio/s3.mp3",
+     "say": "Did you have a picnic?",
+     "promptVi": "Hỏi: Bạn đi dã ngoại à?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s4.mp3",
+     "say": "Yes, I did.",
+     "promptVi": "Trả lời: Đúng vậy"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What did they do?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "⛺",
+     "choices": [
+      {
+       "text": "They went camping."
+      },
+      {
+       "text": "They took photos."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What did she do?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "👧📸",
+     "choices": [
+      {
+       "text": "She took photos."
+      },
+      {
+       "text": "She flew kites."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧺"
+       },
+       "right": "had a picnic"
+      },
+      {
+       "left": {
+        "img": "📆"
+       },
+       "right": "yesterday"
+      },
+      {
+       "left": {
+        "img": "🪁"
+       },
+       "right": "flew kites"
+      },
+      {
+       "left": {
+        "img": "⚽"
+       },
+       "right": "played football"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-yesterday.mp3",
+     "choices": [
+      {
+       "img": "🧺"
+      },
+      {
+       "img": "🪁"
+      },
+      {
+       "img": "📆"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

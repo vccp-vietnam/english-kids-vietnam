@@ -1,0 +1,530 @@
+{
+ "id": "g5-u13",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 13,
+ "title": "Our special days",
+ "titleVi": "Những ngày đặc biệt",
+ "emoji": "🎉",
+ "words": [
+  {
+   "word": "Teachers' Day",
+   "vi": "Ngày Nhà giáo",
+   "img": "🧑‍🏫",
+   "audio": "audio/w-teachers-day.mp3",
+   "tags": []
+  },
+  {
+   "word": "Children's Day",
+   "vi": "Ngày Thiếu nhi",
+   "img": "🧒",
+   "audio": "audio/w-children-s-day.mp3",
+   "tags": []
+  },
+  {
+   "word": "Mid-Autumn Festival",
+   "vi": "Tết Trung thu",
+   "img": "🏮",
+   "audio": "audio/w-mid-autumn-festival.mp3",
+   "tags": []
+  },
+  {
+   "word": "New Year",
+   "vi": "Năm mới",
+   "img": "🎊",
+   "audio": "audio/w-new-year.mp3",
+   "tags": []
+  },
+  {
+   "word": "Christmas",
+   "vi": "Giáng sinh",
+   "img": "🎄",
+   "audio": "audio/w-christmas.mp3",
+   "tags": []
+  },
+  {
+   "word": "birthday",
+   "vi": "sinh nhật",
+   "img": "🎂",
+   "audio": "audio/w-birthday.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "When is ___? – It's on ___.",
+  "What will you do on ___? – I'll ___."
+ ],
+ "review": "Trước mỗi ngày lễ, hỏi con \"What will you do on …?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Special days, special days, one by one!",
+     "Children's Day, oh what fun!",
+     "Mid-Autumn Festival, lanterns bright!",
+     "Special days make our hearts light!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-teachers-day",
+     "type": "flashcard",
+     "word": "Teachers' Day",
+     "vi": "Ngày Nhà giáo",
+     "img": "🧑‍🏫",
+     "audio": "audio/w-teachers-day.mp3"
+    },
+    {
+     "id": "fc-children-s-day",
+     "type": "flashcard",
+     "word": "Children's Day",
+     "vi": "Ngày Thiếu nhi",
+     "img": "🧒",
+     "audio": "audio/w-children-s-day.mp3"
+    },
+    {
+     "id": "fc-mid-autumn-festival",
+     "type": "flashcard",
+     "word": "Mid-Autumn Festival",
+     "vi": "Tết Trung thu",
+     "img": "🏮",
+     "audio": "audio/w-mid-autumn-festival.mp3"
+    },
+    {
+     "id": "fc-new-year",
+     "type": "flashcard",
+     "word": "New Year",
+     "vi": "Năm mới",
+     "img": "🎊",
+     "audio": "audio/w-new-year.mp3"
+    },
+    {
+     "id": "fc-christmas",
+     "type": "flashcard",
+     "word": "Christmas",
+     "vi": "Giáng sinh",
+     "img": "🎄",
+     "audio": "audio/w-christmas.mp3"
+    },
+    {
+     "id": "fc-birthday",
+     "type": "flashcard",
+     "word": "birthday",
+     "vi": "sinh nhật",
+     "img": "🎂",
+     "audio": "audio/w-birthday.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧑‍🏫"
+       },
+       "right": "Teachers' Day"
+      },
+      {
+       "left": {
+        "img": "🧒"
+       },
+       "right": "Children's Day"
+      },
+      {
+       "left": {
+        "img": "🏮"
+       },
+       "right": "Mid-Autumn Festival"
+      },
+      {
+       "left": {
+        "img": "🎊"
+       },
+       "right": "New Year"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-christmas.mp3",
+     "choices": [
+      {
+       "img": "🎄"
+      },
+      {
+       "img": "🧑‍🏫"
+      },
+      {
+       "img": "🎂"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-birthday.mp3",
+     "choices": [
+      {
+       "img": "🎂"
+      },
+      {
+       "img": "🎊"
+      },
+      {
+       "img": "🧑‍🏫"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "When is Teachers' Day?",
+     "vi": "Ngày Nhà giáo là khi nào?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's on the twentieth of November.",
+     "vi": "Vào ngày hai mươi tháng Mười một.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What will you do on Teachers' Day?",
+     "vi": "Ngày Nhà giáo bạn sẽ làm gì?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I'll give my teacher some flowers.",
+     "vi": "Mình sẽ tặng hoa cô giáo.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What will you do at the Mid-Autumn Festival?",
+     "vi": "Trung thu bạn sẽ làm gì?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'll carry a lantern and eat mooncakes.",
+     "vi": "Mình sẽ rước đèn và ăn bánh trung thu.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "When",
+      "is",
+      "Children's",
+      "Day?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I'll",
+      "give",
+      "her",
+      "some",
+      "flowers."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🏮",
+     "sentence": "I'll carry a ___.",
+     "choices": [
+      "lantern",
+      "Christmas"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "💐",
+     "sentence": "I'll ___ my teacher some flowers.",
+     "choices": [
+      "give",
+      "gave"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ɜː/",
+   "note": "birthday, first, November có /ɜː/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-birthday.mp3",
+     "choices": [
+      {
+       "img": "🎂",
+       "text": "birthday"
+      },
+      {
+       "img": "💌",
+       "text": "card"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-first.mp3",
+     "choices": [
+      {
+       "img": "1️⃣",
+       "text": "first"
+      },
+      {
+       "img": "🎉",
+       "text": "party"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-card.mp3",
+     "choices": [
+      {
+       "img": "💌",
+       "text": "card"
+      },
+      {
+       "img": "🎂",
+       "text": "birthday"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-party.mp3",
+     "choices": [
+      {
+       "img": "🎉",
+       "text": "party"
+      },
+      {
+       "img": "1️⃣",
+       "text": "first"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👧",
+     "audio": "audio/p-girl.mp3",
+     "say": "girl"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "⭐",
+     "audio": "audio/p-star.mp3",
+     "say": "star"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🧒",
+     "audio": "audio/s1.mp3",
+     "say": "When is Children's Day?",
+     "promptVi": "Hỏi: Ngày Thiếu nhi là khi nào?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "1️⃣",
+     "audio": "audio/s2.mp3",
+     "say": "It's on the first of June.",
+     "promptVi": "Trả lời: Vào ngày một tháng Sáu"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s3.mp3",
+     "say": "What will you do?",
+     "promptVi": "Hỏi: Bạn sẽ làm gì?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🌳",
+     "audio": "audio/s4.mp3",
+     "say": "I'll go to the park with my family.",
+     "promptVi": "Trả lời: Mình sẽ đi công viên với gia đình"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Which day has lanterns and mooncakes?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🏮🥮",
+     "choices": [
+      {
+       "text": "Mid-Autumn Festival."
+      },
+      {
+       "text": "Teachers' Day."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "When is Teachers' Day in Viet Nam?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🧑‍🏫",
+     "choices": [
+      {
+       "text": "On the twentieth of November."
+      },
+      {
+       "text": "On the first of June."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎄"
+       },
+       "right": "Christmas"
+      },
+      {
+       "left": {
+        "img": "🎂"
+       },
+       "right": "birthday"
+      },
+      {
+       "left": {
+        "img": "🧑‍🏫"
+       },
+       "right": "Teachers' Day"
+      },
+      {
+       "left": {
+        "img": "🧒"
+       },
+       "right": "Children's Day"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-teachers-day.mp3",
+     "choices": [
+      {
+       "img": "🎊"
+      },
+      {
+       "img": "🧒"
+      },
+      {
+       "img": "🧑‍🏫"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}
