@@ -1,0 +1,227 @@
+{
+ "id": "hansel-gretel",
+ "pack": "lib-hansel-gretel",
+ "title": "Hansel and Gretel",
+ "titleVi": "Hansel và Gretel",
+ "emoji": "🍬",
+ "level": "g2",
+ "origin": "Brothers Grimm (1812)",
+ "originVi": "Truyện cổ Grimm (1812)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Brothers and sisters help each other. Be clever and brave together.",
+  "vi": "Anh chị em giúp đỡ nhau. Cùng nhau thông minh và dũng cảm.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "brother",
+   "vi": "anh/em trai",
+   "img": "👦",
+   "audio": "audio/w-brother.mp3"
+  },
+  {
+   "word": "sister",
+   "vi": "chị/em gái",
+   "img": "👧",
+   "audio": "audio/w-sister.mp3"
+  },
+  {
+   "word": "bread",
+   "vi": "bánh mì",
+   "img": "🍞",
+   "audio": "audio/w-bread.mp3"
+  },
+  {
+   "word": "witch",
+   "vi": "mụ phù thủy",
+   "img": "🧙‍♀️",
+   "audio": "audio/w-witch.mp3"
+  },
+  {
+   "word": "candy",
+   "vi": "kẹo",
+   "img": "🍬",
+   "audio": "audio/w-candy.mp3"
+  },
+  {
+   "word": "oven",
+   "vi": "cái lò",
+   "img": "🔥",
+   "audio": "audio/w-oven.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "👦 👧 🌳+ 🌳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hansel and Gretel get lost in a big, dark forest.",
+     "vi": "Hansel và Gretel bị lạc trong khu rừng rộng và tối.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Birds eat the bread crumbs they drop on the path.",
+     "vi": "Chim ăn mất những mẩu bánh mì hai anh em rải trên đường.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🏠+ 🍬 🍭 👦 ~😮 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then they see a house made of cake and candy!",
+     "vi": "Rồi hai anh em thấy một ngôi nhà làm bằng bánh và kẹo!",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are so hungry. They eat the windows and the roof.",
+     "vi": "Hai anh em đói quá. Họ ăn cửa sổ và mái nhà.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🧙‍♀️+ ~😈 👦 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An old woman comes out. She is a wicked witch!",
+     "vi": "Một bà lão bước ra. Đó là một mụ phù thủy độc ác!",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She locks Hansel in a cage. She wants to eat him.",
+     "vi": "Mụ nhốt Hansel vào lồng. Mụ muốn ăn thịt cậu bé.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🦴 👦 🧙‍♀️ ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The witch can't see well. Hansel shows her a little bone, not his finger.",
+     "vi": "Mụ không nhìn rõ. Hansel chìa ra một khúc xương nhỏ thay vì ngón tay.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Still too thin!\" says the witch.",
+     "vi": "\"Vẫn còn gầy quá!\" mụ nói.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🔥+ 🧙‍♀️ 👧 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, the witch wants to use the oven. Clever Gretel pushes her in!",
+     "vi": "Một hôm, mụ định dùng lò. Gretel thông minh đẩy mụ vào lò!",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "👦 ~😄 👧 💎 💰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Gretel opens the cage. They find jewels and run home.",
+     "vi": "Gretel mở lồng. Hai anh em tìm được châu báu và chạy về nhà.",
+     "audio": "audio/l10.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👨 ~😭 👦 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Their father is so happy to see them again!",
+     "vi": "Bố vui mừng khôn xiết khi gặp lại hai con!",
+     "audio": "audio/l11.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "hansel-gretel-q1",
+   "type": "choice",
+   "prompt": "What is the house made of?",
+   "promptVi": "Ngôi nhà làm bằng gì?",
+   "img": "🏠",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🧱"
+    },
+    {
+     "img": "🍬"
+    },
+    {
+     "img": "🪵"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "hansel-gretel-q2",
+   "type": "choice",
+   "prompt": "Who is in the cage?",
+   "promptVi": "Ai bị nhốt trong lồng?",
+   "img": "🔒",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🧙‍♀️"
+    },
+    {
+     "img": "👦"
+    },
+    {
+     "img": "👧"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "hansel-gretel-q3",
+   "type": "choice",
+   "prompt": "Who is clever and saves her brother?",
+   "promptVi": "Ai thông minh và cứu anh trai?",
+   "img": "💡",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👧"
+    },
+    {
+     "img": "🧙‍♀️"
+    },
+    {
+     "img": "👨"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "fairy"
+}

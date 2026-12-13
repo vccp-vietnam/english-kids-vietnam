@@ -1,0 +1,227 @@
+{
+ "id": "red-riding-hood",
+ "pack": "lib-red-riding-hood",
+ "title": "Little Red Riding Hood",
+ "titleVi": "Cô bé quàng khăn đỏ",
+ "emoji": "🧣",
+ "level": "g1",
+ "origin": "Brothers Grimm (1812)",
+ "originVi": "Truyện cổ Grimm (1812)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Stay on the path and don't talk to strangers.",
+  "vi": "Đi đúng đường và đừng nói chuyện với người lạ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "red",
+   "vi": "màu đỏ",
+   "img": "🔴",
+   "audio": "audio/w-red.mp3"
+  },
+  {
+   "word": "wolf",
+   "vi": "con sói",
+   "img": "🐺",
+   "audio": "audio/w-wolf.mp3"
+  },
+  {
+   "word": "basket",
+   "vi": "cái giỏ",
+   "img": "🧺",
+   "audio": "audio/w-basket.mp3"
+  },
+  {
+   "word": "path",
+   "vi": "con đường",
+   "img": "🛤️",
+   "audio": "audio/w-path.mp3"
+  },
+  {
+   "word": "grandma",
+   "vi": "bà",
+   "img": "👵",
+   "audio": "audio/w-grandma.mp3"
+  },
+  {
+   "word": "flowers",
+   "vi": "hoa",
+   "img": "🌸",
+   "audio": "audio/w-flowers.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👩 👧 🧣 🧺+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Little Red Riding Hood has a red hood.",
+     "vi": "Cô bé có chiếc mũ trùm màu đỏ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mom says, \"Take this cake to Grandma. Stay on the path!\"",
+     "vi": "Mẹ dặn: \"Mang bánh cho bà nhé. Nhớ đi đúng đường!\"",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "👧 🧺 🌳 🐺+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the forest, she meets a wolf.",
+     "vi": "Trong rừng, cô bé gặp một con sói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look at the pretty flowers,\" says the wolf.",
+     "vi": "\"Nhìn những bông hoa đẹp kia kìa,\" sói nói.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "👧 🌸 🌸 🌸 ^🐺",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She leaves the path to pick flowers.",
+     "vi": "Cô bé rời đường để hái hoa.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The wolf runs to Grandma's house.",
+     "vi": "Sói chạy đến nhà bà.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🛏️+ 🐺 ~😈",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He hides Grandma and gets into her bed.",
+     "vi": "Sói giấu bà đi và chui vào giường của bà.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👧 ~😮 🐺 🛏️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Grandma, what big eyes you have!\" \"All the better to see you!\"",
+     "vi": "\"Bà ơi, sao mắt bà to thế?\" \"Để bà nhìn cháu rõ hơn!\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma, what big teeth you have!\"",
+     "vi": "\"Bà ơi, sao răng bà to thế?\"",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👧 ~😱 🐺+ 🪓 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The wolf jumps up! But a hunter hears her and runs in.",
+     "vi": "Sói nhảy chồm lên! Nhưng bác thợ săn nghe tiếng và chạy vào.",
+     "audio": "audio/l10.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👵 ~😊 👧 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandma is safe. Red Riding Hood says, \"I will stay on the path!\"",
+     "vi": "Bà bình an. Cô bé nói: \"Cháu sẽ luôn đi đúng đường!\"",
+     "audio": "audio/l11.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "red-riding-hood-q1",
+   "type": "choice",
+   "prompt": "What color is her hood?",
+   "promptVi": "Mũ trùm của cô bé màu gì?",
+   "img": "🧣",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🔴"
+    },
+    {
+     "img": "🟢"
+    },
+    {
+     "img": "🔵"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "red-riding-hood-q2",
+   "type": "choice",
+   "prompt": "Who does she meet in the forest?",
+   "promptVi": "Cô bé gặp ai trong rừng?",
+   "img": "🌳",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐰"
+    },
+    {
+     "img": "🐺"
+    },
+    {
+     "img": "🐻"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "red-riding-hood-q3",
+   "type": "choice",
+   "prompt": "Who saves them?",
+   "promptVi": "Ai cứu bà và cô bé?",
+   "img": "👧",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👨"
+    },
+    {
+     "img": "🐱"
+    },
+    {
+     "img": "🐺"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "fairy"
+}

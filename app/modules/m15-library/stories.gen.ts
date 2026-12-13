@@ -309,6 +309,18 @@ export const STORIES: StoryMeta[] = [
   "lines": 7
  },
  {
+  "id": "red-riding-hood",
+  "series": "fairy",
+  "pack": "lib-red-riding-hood",
+  "title": "Little Red Riding Hood",
+  "titleVi": "Cô bé quàng khăn đỏ",
+  "emoji": "🧣",
+  "level": "g1",
+  "originVi": "Truyện cổ Grimm (1812)",
+  "pages": 7,
+  "lines": 11
+ },
+ {
   "id": "r-at-the-zoo",
   "series": "reader",
   "pack": "lib-r-at-the-zoo",
@@ -481,6 +493,30 @@ export const STORIES: StoryMeta[] = [
   "lines": 8
  },
  {
+  "id": "hansel-gretel",
+  "series": "fairy",
+  "pack": "lib-hansel-gretel",
+  "title": "Hansel and Gretel",
+  "titleVi": "Hansel và Gretel",
+  "emoji": "🍬",
+  "level": "g2",
+  "originVi": "Truyện cổ Grimm (1812)",
+  "pages": 7,
+  "lines": 11
+ },
+ {
+  "id": "jack-beanstalk",
+  "series": "fairy",
+  "pack": "lib-jack-beanstalk",
+  "title": "Jack and the Beanstalk",
+  "titleVi": "Jack và cây đậu thần",
+  "emoji": "🌱",
+  "level": "g2",
+  "originVi": "Truyện cổ Anh (Joseph Jacobs, 1890)",
+  "pages": 7,
+  "lines": 8
+ },
+ {
   "id": "r-busy-day",
   "series": "reader",
   "pack": "lib-r-busy-day",
@@ -640,6 +676,30 @@ export const STORIES: StoryMeta[] = [
   "lines": 11
  },
  {
+  "id": "snow-white",
+  "series": "fairy",
+  "pack": "lib-snow-white",
+  "title": "Snow White",
+  "titleVi": "Nàng Bạch Tuyết",
+  "emoji": "🍎",
+  "level": "g3",
+  "originVi": "Truyện cổ Grimm (1812)",
+  "pages": 4,
+  "lines": 18
+ },
+ {
+  "id": "sleeping-beauty",
+  "series": "fairy",
+  "pack": "lib-sleeping-beauty",
+  "title": "Sleeping Beauty",
+  "titleVi": "Người đẹp ngủ trong rừng",
+  "emoji": "🌹",
+  "level": "g3",
+  "originVi": "Truyện cổ Grimm và Perrault",
+  "pages": 4,
+  "lines": 16
+ },
+ {
   "id": "ugly-duckling",
   "series": "fairy",
   "pack": "lib-ugly-duckling",
@@ -724,6 +784,78 @@ export const STORIES: StoryMeta[] = [
   "lines": 10
  },
  {
+  "id": "puss-boots",
+  "series": "fairy",
+  "pack": "lib-puss-boots",
+  "title": "Puss in Boots",
+  "titleVi": "Chú mèo đi hia",
+  "emoji": "👢",
+  "level": "g4",
+  "originVi": "Truyện cổ Perrault (1697)",
+  "pages": 4,
+  "lines": 12
+ },
+ {
+  "id": "rapunzel",
+  "series": "fairy",
+  "pack": "lib-rapunzel",
+  "title": "Rapunzel",
+  "titleVi": "Nàng Rapunzel tóc dài",
+  "emoji": "👱‍♀️",
+  "level": "g4",
+  "originVi": "Truyện cổ Grimm (1812)",
+  "pages": 4,
+  "lines": 12
+ },
+ {
+  "id": "robinson-crusoe",
+  "series": "adventure",
+  "pack": "lib-robinson-crusoe",
+  "title": "Robinson Crusoe",
+  "titleVi": "Rô-bin-xơn Cru-xô",
+  "emoji": "🏝️",
+  "level": "g4",
+  "originVi": "Tiểu thuyết của Daniel Defoe (1719)",
+  "pages": 4,
+  "lines": 11
+ },
+ {
+  "id": "gulliver",
+  "series": "adventure",
+  "pack": "lib-gulliver",
+  "title": "Gulliver in Lilliput",
+  "titleVi": "Gu-li-vơ ở xứ Tí Hon",
+  "emoji": "🧍",
+  "level": "g4",
+  "originVi": "Tiểu thuyết của Jonathan Swift (1726)",
+  "pages": 4,
+  "lines": 10
+ },
+ {
+  "id": "alice",
+  "series": "adventure",
+  "pack": "lib-alice",
+  "title": "Alice in Wonderland",
+  "titleVi": "A-li-xơ ở xứ sở thần tiên",
+  "emoji": "🐇",
+  "level": "g4",
+  "originVi": "Tiểu thuyết của Lewis Carroll (1865)",
+  "pages": 5,
+  "lines": 11
+ },
+ {
+  "id": "wizard-oz",
+  "series": "adventure",
+  "pack": "lib-wizard-oz",
+  "title": "The Wonderful Wizard of Oz",
+  "titleVi": "Phù thủy xứ Oz",
+  "emoji": "🌪️",
+  "level": "g4",
+  "originVi": "Tiểu thuyết của L. Frank Baum (1900)",
+  "pages": 4,
+  "lines": 14
+ },
+ {
   "id": "emperor-clothes",
   "series": "fairy",
   "pack": "lib-emperor-clothes",
@@ -782,5 +914,41 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Truyện khoa học VietKids English tự sáng tác",
   "pages": 4,
   "lines": 9
+ },
+ {
+  "id": "twenty-thousand",
+  "series": "adventure",
+  "pack": "lib-twenty-thousand",
+  "title": "Twenty Thousand Leagues Under the Sea",
+  "titleVi": "Hai vạn dặm dưới đáy biển",
+  "emoji": "🐙",
+  "level": "g5",
+  "originVi": "Tiểu thuyết của Jules Verne (1870)",
+  "pages": 5,
+  "lines": 14
+ },
+ {
+  "id": "treasure-island",
+  "series": "adventure",
+  "pack": "lib-treasure-island",
+  "title": "Treasure Island",
+  "titleVi": "Đảo giấu vàng",
+  "emoji": "🏴‍☠️",
+  "level": "g5",
+  "originVi": "Tiểu thuyết của Robert Louis Stevenson (1883)",
+  "pages": 5,
+  "lines": 13
+ },
+ {
+  "id": "eighty-days",
+  "series": "adventure",
+  "pack": "lib-eighty-days",
+  "title": "Around the World in Eighty Days",
+  "titleVi": "Tám mươi ngày vòng quanh thế giới",
+  "emoji": "🌍",
+  "level": "g5",
+  "originVi": "Tiểu thuyết của Jules Verne (1872)",
+  "pages": 4,
+  "lines": 12
  }
 ];
