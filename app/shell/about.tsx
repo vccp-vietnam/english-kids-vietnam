@@ -9,7 +9,7 @@ const ROWS: [string, string, string][] = [
   ['Toán bằng tiếng Anh', 'Kiến thức theo bài Toán 1–5 bộ "Kết nối tri thức với cuộc sống"', 'Chia theo 8 mạch: Số, Phép tính, Phân số, Hình, Đo lường, Thời gian, Vị trí, Biểu đồ. Con học Toán ở trường bài nào thì làm quen thuật ngữ, mẫu câu tiếng Anh của bài đó.'],
 ];
 
-export function About(p: { onStart?: () => void; onBack?: () => void }) {
+export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?: () => void }) {
   return (
     <div class="book about">
       <header>
@@ -53,6 +53,7 @@ export function About(p: { onStart?: () => void; onBack?: () => void }) {
         </section>
 
         {p.onStart && <button class="bk-btn about-go" onClick={p.onStart}>Bắt đầu cho con học ➜</button>}
+        {p.onReceive && <button class="bk-btn ghost" onClick={p.onReceive}>📲 Đã dùng VietKids ở máy khác? Nhận dữ liệu sang máy này</button>}
       </main>
     </div>
   );

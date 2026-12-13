@@ -31,3 +31,6 @@ Mở `/beta/` → thiết lập (PIN tự chọn) → tạo hồ sơ → chơi x
 
 ## Cài như app (PWA)
 `public/manifest.webmanifest` + biểu tượng Pu (`public/img/icon-*.png`, `apple-touch-icon.png`, sinh bằng Playwright từ `pu.svg`). Bản `/beta/` tự đổi tên thành "VietKids Beta" lúc build để không lẫn với bản chính. Mở từ màn hình chính chạy toàn màn hình, không thanh địa chỉ.
+
+## Chặn trình duyệt nhúng (thêm 13/12)
+Mỗi trình duyệt/ứng dụng có kho dữ liệu riêng, không máy chủ thì không gộp được. Vì vậy trên máy chưa có dữ liệu, nếu mở trong Zalo, Facebook, Messenger, Claude, TikTok… hoặc WebView (`isEmbedded()` trong `install.ts`), app không cho tạo dữ liệu mà hiện `<OpenInBrowser>`: Android tự mở bằng Chrome (`intent://…;package=com.android.chrome`), iPhone hướng dẫn mở Safari, có nút sao chép link. Nơi đã có dữ liệu thì để nguyên. Lỡ học ở hai trình duyệt: chuyển bằng mã sao lưu dạng chữ.

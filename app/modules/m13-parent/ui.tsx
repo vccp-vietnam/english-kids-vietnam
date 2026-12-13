@@ -10,6 +10,7 @@ import { listCards, stats as vstats } from '../m12-vocab';
 import { changePin, changeQuestion, regenerateRecovery, SECURITY_QUESTIONS, isValidPin } from '../m05-setup';
 import { weekReport, skills, weakLessons, tips, SKILL_VI, WHATS_NEW, ymd, type Week, type Skills } from './log';
 import { downloadBackup, restoreFromText, daysSince } from './backup';
+import { SendTransfer, ReceiveTransfer, WipeDevice } from './transfer-ui';
 import './book.css';
 
 const DOW = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
@@ -210,6 +211,22 @@ function BackupTab() {
   );
 }
 
+/** Sau khi nhận/xóa dữ liệu: tải lại app từ màn chọn hồ sơ. */
+export function restartApp(to = '#/who') { location.hash = to; location.reload(); }
+
+function MoveTab() {
+  const [recv, setRecv] = useState(false);
+  return (
+    <>
+      <SendTransfer />
+      {recv ? <ReceiveTransfer replaceWarning onDone={() => restartApp()} />
+        : <section class="bk-card"><h3>📥 Nhận dữ liệu từ máy khác</h3><p>Máy này sẽ nhận dữ liệu của máy khác (thay dữ liệu hiện có).</p><button class="bk-btn ghost" onClick={() => setRecv(true)}>Nhận dữ liệu vào máy này</button></section>}
+      <WipeDevice onDone={() => restartApp('#/')} />
+      <p class="bk-muted" style={{ fontSize: '13px' }}>Đồng bộ tự động qua đám mây sẽ có ở bản sau.</p>
+    </>
+  );
+}
+
 function NewsTab() {
   useEffect(() => { updateSettings({ whatsNewSeen: APP_VERSION }); }, []);
   return (
@@ -230,7 +247,7 @@ export function hasNews(seen: string) { return seen !== APP_VERSION; }
 export function ParentBook(p: { onExit: () => void; day?: string }) {
   const kids = useChildren();
   const s = useSettings();
-  const [tab, setTab] = useState<'kids' | 'settings' | 'backup' | 'news'>('kids');
+  const [tab, setTab] = useState<'kids' | 'settings' | 'move' | 'backup' | 'news'>('kids');
   const [kid, setKid] = useState<string | null>(null);
   const cur = kids?.find((c) => c.id === kid) ?? kids?.[0];
   return (
@@ -242,6 +259,7 @@ export function ParentBook(p: { onExit: () => void; day?: string }) {
       <nav class="bk-tabs">
         <button class={tab === 'kids' ? 'on' : ''} onClick={() => setTab('kids')}>Các con</button>
         <button class={tab === 'settings' ? 'on' : ''} onClick={() => setTab('settings')}>Cài đặt</button>
+        <button class={tab === 'move' ? 'on' : ''} onClick={() => setTab('move')}>Chuyển máy</button>
         <button class={tab === 'backup' ? 'on' : ''} onClick={() => setTab('backup')}>Sao lưu{daysSince(s.lastBackupAt) == null && <i class="dot" />}</button>
         <button class={tab === 'news' ? 'on' : ''} onClick={() => setTab('news')}>Có gì mới{hasNews(s.whatsNewSeen) && <i class="dot" />}</button>
       </nav>
@@ -256,6 +274,7 @@ export function ParentBook(p: { onExit: () => void; day?: string }) {
           </>
         )}
         {tab === 'settings' && <SettingsTab />}
+        {tab === 'move' && <MoveTab />}
         {tab === 'backup' && <BackupTab />}
         {tab === 'news' && <NewsTab />}
       </main>

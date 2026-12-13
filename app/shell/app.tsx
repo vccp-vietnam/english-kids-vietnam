@@ -17,15 +17,17 @@ import { KinderVillage, KinderLesson, KinderListen } from '../modules/m09-kinder
 import { LessonPlayer, UnitList } from '../modules/m10-unit';
 import { MathIsland } from '../modules/m11-math';
 import { VocabBook, DailyReview, startVocab } from '../modules/m12-vocab';
-import { ParentBook, startLog } from '../modules/m13-parent';
+import { ParentBook, startLog, ReceiveTransfer, restartApp } from '../modules/m13-parent';
+import '../modules/m13-parent/book.css';
 import { Labs } from './labs';
 import { About } from './about';
 import { InstallScreen } from './install-ui';
-import { asked as installAsked, platform } from './install';
+import { asked as installAsked, platform, isEmbedded } from './install';
+import { OpenInBrowser } from './open-browser';
 import { usedToday, addUsed, grantExtra, overLimit } from './time';
 
 const base = import.meta.env.BASE_URL;
-const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/math', '/library', '/words', '/words/review', '/parent', '/labs', '/about', '/install'];
+const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/math', '/library', '/words', '/words/review', '/parent', '/labs', '/about', '/install', '/receive'];
 ROUTES.forEach((r) => addRoute(r, null, 'm14'));
 
 /** Cổng PIN mở 5 phút cho mỗi lần vào Sổ liên lạc. */
@@ -74,22 +76,32 @@ function App(p: { info: CoreInfo }) {
   // Điều hướng mặc định.
   useEffect(() => {
     if (setUp === null || child === undefined) return;
-    if (!setUp && path !== '/setup' && path !== '/about') return navigate('/about', true);
+    if (!setUp && !['/setup', '/about', '/receive'].includes(path)) return navigate('/about', true);
+    if (setUp && path === '/receive') return navigate('/parent', true);
     if (setUp && (path === '/' || path === '/setup')) navigate(child ? '/map' : '/who', true);
   }, [setUp, child, path]);
   if (setUp === null || child === undefined) return <div class="scr"><p class="muted">Loading…</p></div>;
 
+  // Máy/trình duyệt chưa có dữ liệu mà đang ở trình duyệt nhúng: không cho tạo dữ liệu ở đây.
+  if (!setUp && isEmbedded()) return <div class="scr"><OpenInBrowser /></div>;
   const go = (to: string) => navigate(to);
   const pick = (c: Child) => { selectChild(c.id); setChild(c); go('/map'); };
   const needChild = (el: (c: Child) => any) => (child ? el(child) : (navigate('/who', true), null));
-  const kidArea = !['/install', '/about', '/setup', '/who', '/add', '/parent', '/labs', '/place/:id'].includes(path);
+  const kidArea = !['/receive', '/install', '/about', '/setup', '/who', '/add', '/parent', '/labs', '/place/:id'].includes(path);
   if (child && kidArea && overLimit(used, s.screenLimitMin)) return <Rest child={child} onMore={() => { grantExtra(child.id, 15, p.info.beta); setUsed(usedToday(child.id, p.info.beta)); }} />;
 
   switch (path) {
     case '/setup':
       return <div class="scr"><SetupWizard onDone={() => { setSetUp(true); navigate('/add', true); }} /></div>;
     case '/about':
-      return setUp ? <About onBack={() => back('/who')} /> : <About onStart={() => go('/setup')} />;
+      return setUp ? <About onBack={() => back('/who')} /> : <About onStart={() => go('/setup')} onReceive={() => go('/receive')} />;
+    case '/receive':
+      return (
+        <div class="book">
+          <header><button class="bk-x" aria-label="Quay lại" onClick={() => back('/about')}>←</button><h2>Chuyển dữ liệu sang máy này</h2></header>
+          <main><ReceiveTransfer onDone={() => restartApp()} /></main>
+        </div>
+      );
     case '/install':
       return <div class="scr"><InstallScreen onDone={() => navigate(child ? '/map' : '/who', true)} /></div>;
     case '/who':

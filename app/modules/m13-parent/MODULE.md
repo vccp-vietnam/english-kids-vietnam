@@ -25,3 +25,8 @@ Cần: M1, M5, M6, M7, M8, M12. Trang thử: `/beta/lab/m13/` (PIN thử 1234) �
 1. Ô 1 "Giả lập 1 tuần học" → tab Các con: số phút, biểu đồ 7 ngày theo màu mảng, kỹ năng, bài cần ôn, gợi ý.
 2. Cài đặt: sửa/thêm hồ sơ, bật tắt micro, giới hạn giờ, đổi PIN (PIN cũ 1234).
 3. Sao lưu: tải file → xóa dữ liệu trang (hoặc máy khác) → chọn file → khôi phục.
+
+## Chuyển máy bằng QR (thêm 13/12)
+Không máy chủ. `transfer.ts`: `exportFamily(mãGhép)` → toàn bộ dữ liệu nén (deflate) + mã hóa AES-GCM (khóa từ mã ghép 6 số, PBKDF2 100k) → chuỗi base64url → `toFrames()` chia khung QR ~600 ký tự `VK1:<phiên>:<i>/<n>:…`. Máy mới dùng `Collector` gom khung (thứ tự nào cũng được), `importFamily(gói, mãGhép)` thay dữ liệu.
+Giao diện (`transfer-ui.tsx`): tab **Chuyển máy** trong Sổ liên lạc = `<SendTransfer>` (QR chạy lần lượt, chỉnh tốc độ, mã ghép, **mã sao lưu dạng chữ** để gửi qua Zalo/email khi máy mới không có camera) + `<ReceiveTransfer>` (camera: BarcodeDetector nếu có, không thì jsQR; hoặc dán mã) + `<WipeDevice>` (xóa sạch dữ liệu khi trả máy mượn). Máy mới chưa có dữ liệu nhận ở `#/receive` (nút trên trang Giới thiệu).
+Thư viện: qrcode-generator (MIT), jsQR (Apache-2.0). Đồng bộ đám mây: đợt sau.

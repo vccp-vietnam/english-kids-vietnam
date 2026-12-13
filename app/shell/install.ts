@@ -7,10 +7,26 @@ if (typeof window !== 'undefined') {
   window.addEventListener('appinstalled', () => { deferred = null; localStorage.setItem(KEY, 'installed'); subs.forEach((f) => f()); });
 }
 
+/** Trình duyệt nhúng trong app khác (Zalo, Facebook, Messenger, Claude, TikTok…): kho dữ liệu riêng, dễ mất → không cho tạo dữ liệu ở đó. */
+export function isEmbedded(ua = navigator.userAgent): boolean {
+  if (/Zalo|FBAN|FBAV|FB_IAB|FBIOS|Instagram|Messenger|Line\/|MicroMessenger|TikTok|musical_ly|Bytedance|Snapchat|Claude|Telegram|KAKAOTALK|GSA\//i.test(ua)) return true;
+  if (/Android/i.test(ua) && /; wv\)/.test(ua)) return true; // Android WebView
+  const ios = /iPhone|iPad|iPod/i.test(ua);
+  if (ios && !/Safari\//.test(ua) && !/CriOS|FxiOS|EdgiOS/.test(ua)) return true; // WKWebView trong app khác
+  return false;
+}
+export const isAndroid = (ua = navigator.userAgent) => /Android/i.test(ua);
+export const isIOS = (ua = navigator.userAgent) => /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+/** Link mở thẳng trang hiện tại bằng Chrome trên Android. */
+export function chromeIntent(href = location.href): string {
+  const u = new URL(href);
+  return `intent://${u.host}${u.pathname}${u.search}${u.hash}#Intent;scheme=${u.protocol.replace(':', '')};package=com.android.chrome;S.browser_fallback_url=${encodeURIComponent(href)};end`;
+}
+
 export type Platform = 'installed' | 'prompt' | 'ios' | 'ios-other' | 'inapp' | 'android' | 'desktop';
 export function platform(ua = navigator.userAgent): Platform {
   if (matchMedia?.('(display-mode: standalone)').matches || (navigator as any).standalone) return 'installed';
-  if (/Zalo|FBAN|FBAV|FB_IAB|Instagram|Messenger|Line\//i.test(ua)) return 'inapp';
+  if (isEmbedded(ua)) return 'inapp';
   const ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
   if (ios) return /CriOS|FxiOS|EdgiOS/i.test(ua) ? 'ios-other' : 'ios';
   if (deferred) return 'prompt';
