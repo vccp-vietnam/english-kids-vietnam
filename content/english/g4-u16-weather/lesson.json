@@ -1,0 +1,554 @@
+{
+ "id": "g4-u16",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 16,
+ "title": "Weather",
+ "titleVi": "Thời tiết",
+ "emoji": "🌦️",
+ "words": [
+  {
+   "word": "sunny",
+   "vi": "nắng",
+   "img": "☀️",
+   "audio": "audio/w-sunny.mp3",
+   "tags": []
+  },
+  {
+   "word": "rainy",
+   "vi": "mưa",
+   "img": "🌧️",
+   "audio": "audio/w-rainy.mp3",
+   "tags": []
+  },
+  {
+   "word": "cloudy",
+   "vi": "nhiều mây",
+   "img": "☁️",
+   "audio": "audio/w-cloudy.mp3",
+   "tags": []
+  },
+  {
+   "word": "windy",
+   "vi": "có gió",
+   "img": "🌬️",
+   "audio": "audio/w-windy.mp3",
+   "tags": []
+  },
+  {
+   "word": "stormy",
+   "vi": "có bão",
+   "img": "⛈️",
+   "audio": "audio/w-stormy.mp3",
+   "tags": []
+  },
+  {
+   "word": "hot",
+   "vi": "nóng",
+   "img": "🥵",
+   "audio": "audio/w-hot.mp3",
+   "tags": []
+  },
+  {
+   "word": "cold",
+   "vi": "lạnh",
+   "img": "🥶",
+   "audio": "audio/w-cold.mp3",
+   "tags": []
+  },
+  {
+   "word": "warm",
+   "vi": "ấm áp",
+   "img": "🌤️",
+   "audio": "audio/w-warm.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What's the weather like today? – It's ___.",
+  "What's the weather like in ___? – It's ___ and ___."
+ ],
+ "review": "Mỗi sáng nhìn trời hỏi con \"What's the weather like today?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What's the weather like? What's the weather like?",
+     "It's sunny, it's sunny, let's ride a bike!",
+     "What's the weather like? Look at the sky!",
+     "It's rainy, it's rainy, stay home and dry!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-sunny",
+     "type": "flashcard",
+     "word": "sunny",
+     "vi": "nắng",
+     "img": "☀️",
+     "audio": "audio/w-sunny.mp3"
+    },
+    {
+     "id": "fc-rainy",
+     "type": "flashcard",
+     "word": "rainy",
+     "vi": "mưa",
+     "img": "🌧️",
+     "audio": "audio/w-rainy.mp3"
+    },
+    {
+     "id": "fc-cloudy",
+     "type": "flashcard",
+     "word": "cloudy",
+     "vi": "nhiều mây",
+     "img": "☁️",
+     "audio": "audio/w-cloudy.mp3"
+    },
+    {
+     "id": "fc-windy",
+     "type": "flashcard",
+     "word": "windy",
+     "vi": "có gió",
+     "img": "🌬️",
+     "audio": "audio/w-windy.mp3"
+    },
+    {
+     "id": "fc-stormy",
+     "type": "flashcard",
+     "word": "stormy",
+     "vi": "có bão",
+     "img": "⛈️",
+     "audio": "audio/w-stormy.mp3"
+    },
+    {
+     "id": "fc-hot",
+     "type": "flashcard",
+     "word": "hot",
+     "vi": "nóng",
+     "img": "🥵",
+     "audio": "audio/w-hot.mp3"
+    },
+    {
+     "id": "fc-cold",
+     "type": "flashcard",
+     "word": "cold",
+     "vi": "lạnh",
+     "img": "🥶",
+     "audio": "audio/w-cold.mp3"
+    },
+    {
+     "id": "fc-warm",
+     "type": "flashcard",
+     "word": "warm",
+     "vi": "ấm áp",
+     "img": "🌤️",
+     "audio": "audio/w-warm.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "☀️"
+       },
+       "right": "sunny"
+      },
+      {
+       "left": {
+        "img": "🌧️"
+       },
+       "right": "rainy"
+      },
+      {
+       "left": {
+        "img": "☁️"
+       },
+       "right": "cloudy"
+      },
+      {
+       "left": {
+        "img": "🌬️"
+       },
+       "right": "windy"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-stormy.mp3",
+     "choices": [
+      {
+       "img": "🌬️"
+      },
+      {
+       "img": "⛈️"
+      },
+      {
+       "img": "🌤️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-hot.mp3",
+     "choices": [
+      {
+       "img": "🥶"
+      },
+      {
+       "img": "🥵"
+      },
+      {
+       "img": "🌤️"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "What's the weather like today, Pu?",
+     "vi": "Hôm nay thời tiết thế nào Pu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's sunny and hot.",
+     "vi": "Trời nắng và nóng.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Let's go swimming!",
+     "vi": "Đi bơi thôi!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Wait! Look, it's cloudy now.",
+     "vi": "Đợi đã! Nhìn kìa, giờ trời nhiều mây.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Oh no! It's rainy!",
+     "vi": "Ôi không! Trời mưa rồi!",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What's",
+      "the",
+      "weather",
+      "like",
+      "today?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "It's",
+      "cold",
+      "and",
+      "windy."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🌧️",
+     "sentence": "It's ___ today.",
+     "choices": [
+      "rainy",
+      "sunny"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🥶",
+     "sentence": "It's ___ in winter.",
+     "choices": [
+      "cold",
+      "hot"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Đuôi \"-y\" /i/",
+   "note": "sunny, rainy, cloudy, windy: đuôi -y đọc /i/ rõ.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sunny.mp3",
+     "choices": [
+      {
+       "img": "🌞",
+       "text": "sun"
+      },
+      {
+       "img": "☀️",
+       "text": "sunny"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-rainy.mp3",
+     "choices": [
+      {
+       "img": "🌧️",
+       "text": "rainy"
+      },
+      {
+       "img": "☔",
+       "text": "rain"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sun.mp3",
+     "choices": [
+      {
+       "img": "🌞",
+       "text": "sun"
+      },
+      {
+       "img": "☀️",
+       "text": "sunny"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-rain.mp3",
+     "choices": [
+      {
+       "img": "☔",
+       "text": "rain"
+      },
+      {
+       "img": "🌧️",
+       "text": "rainy"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🌬️",
+     "audio": "audio/p-windy.mp3",
+     "say": "windy"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "💨",
+     "audio": "audio/p-wind.mp3",
+     "say": "wind"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🌦️",
+     "audio": "audio/s1.mp3",
+     "say": "What's the weather like today?",
+     "promptVi": "Hỏi: Hôm nay thời tiết thế nào?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🌬️",
+     "audio": "audio/s2.mp3",
+     "say": "It's windy.",
+     "promptVi": "Trả lời: Trời có gió"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "☀️",
+     "audio": "audio/s3.mp3",
+     "say": "It's hot and sunny.",
+     "promptVi": "Nói: Trời nóng và nắng"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🥶",
+     "audio": "audio/s4.mp3",
+     "say": "It's cold today.",
+     "promptVi": "Nói: Hôm nay trời lạnh"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What's the weather like?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "⛈️",
+     "choices": [
+      {
+       "text": "It's stormy."
+      },
+      {
+       "text": "It's sunny."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What's the weather like?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "☁️",
+     "choices": [
+      {
+       "text": "It's cloudy."
+      },
+      {
+       "text": "It's hot."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⛈️"
+       },
+       "right": "stormy"
+      },
+      {
+       "left": {
+        "img": "🥵"
+       },
+       "right": "hot"
+      },
+      {
+       "left": {
+        "img": "🥶"
+       },
+       "right": "cold"
+      },
+      {
+       "left": {
+        "img": "🌤️"
+       },
+       "right": "warm"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cloudy.mp3",
+     "choices": [
+      {
+       "img": "☁️"
+      },
+      {
+       "img": "🌬️"
+      },
+      {
+       "img": "⛈️"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

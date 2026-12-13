@@ -1,0 +1,545 @@
+{
+ "id": "g4-u19",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 19,
+ "title": "The animal world",
+ "titleVi": "Thế giới động vật",
+ "emoji": "🦘",
+ "words": [
+  {
+   "word": "crocodile",
+   "vi": "cá sấu",
+   "img": "🐊",
+   "audio": "audio/w-crocodile.mp3",
+   "tags": []
+  },
+  {
+   "word": "giraffe",
+   "vi": "hươu cao cổ",
+   "img": "🦒",
+   "audio": "audio/w-giraffe.mp3",
+   "tags": []
+  },
+  {
+   "word": "hippo",
+   "vi": "hà mã",
+   "img": "🦛",
+   "audio": "audio/w-hippo.mp3",
+   "tags": []
+  },
+  {
+   "word": "kangaroo",
+   "vi": "chuột túi",
+   "img": "🦘",
+   "audio": "audio/w-kangaroo.mp3",
+   "tags": []
+  },
+  {
+   "word": "lion",
+   "vi": "sư tử",
+   "img": "🦁",
+   "audio": "audio/w-lion.mp3",
+   "tags": []
+  },
+  {
+   "word": "zebra",
+   "vi": "ngựa vằn",
+   "img": "🦓",
+   "audio": "audio/w-zebra.mp3",
+   "tags": []
+  },
+  {
+   "word": "elephant",
+   "vi": "con voi",
+   "img": "🐘",
+   "audio": "audio/w-elephant.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What animal do you like? – I like ___s.",
+  "Why do you like them? – Because they can ___."
+ ],
+ "review": "Xem phim tài liệu về động vật, hỏi \"What animal do you like? Why?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What animal do you like? I like kangaroos!",
+     "They can jump, they can jump, look at their shoes!",
+     "What animal do you like? I like crocodiles!",
+     "They can swim, they can swim, for miles and miles!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-crocodile",
+     "type": "flashcard",
+     "word": "crocodile",
+     "vi": "cá sấu",
+     "img": "🐊",
+     "audio": "audio/w-crocodile.mp3"
+    },
+    {
+     "id": "fc-giraffe",
+     "type": "flashcard",
+     "word": "giraffe",
+     "vi": "hươu cao cổ",
+     "img": "🦒",
+     "audio": "audio/w-giraffe.mp3"
+    },
+    {
+     "id": "fc-hippo",
+     "type": "flashcard",
+     "word": "hippo",
+     "vi": "hà mã",
+     "img": "🦛",
+     "audio": "audio/w-hippo.mp3"
+    },
+    {
+     "id": "fc-kangaroo",
+     "type": "flashcard",
+     "word": "kangaroo",
+     "vi": "chuột túi",
+     "img": "🦘",
+     "audio": "audio/w-kangaroo.mp3"
+    },
+    {
+     "id": "fc-lion",
+     "type": "flashcard",
+     "word": "lion",
+     "vi": "sư tử",
+     "img": "🦁",
+     "audio": "audio/w-lion.mp3"
+    },
+    {
+     "id": "fc-zebra",
+     "type": "flashcard",
+     "word": "zebra",
+     "vi": "ngựa vằn",
+     "img": "🦓",
+     "audio": "audio/w-zebra.mp3"
+    },
+    {
+     "id": "fc-elephant",
+     "type": "flashcard",
+     "word": "elephant",
+     "vi": "con voi",
+     "img": "🐘",
+     "audio": "audio/w-elephant.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐊"
+       },
+       "right": "crocodile"
+      },
+      {
+       "left": {
+        "img": "🦒"
+       },
+       "right": "giraffe"
+      },
+      {
+       "left": {
+        "img": "🦛"
+       },
+       "right": "hippo"
+      },
+      {
+       "left": {
+        "img": "🦘"
+       },
+       "right": "kangaroo"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-lion.mp3",
+     "choices": [
+      {
+       "img": "🦁"
+      },
+      {
+       "img": "🐘"
+      },
+      {
+       "img": "🦒"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-zebra.mp3",
+     "choices": [
+      {
+       "img": "🦁"
+      },
+      {
+       "img": "🦓"
+      },
+      {
+       "img": "🦛"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What animal do you like, Sam?",
+     "vi": "Sam thích con vật nào?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I like kangaroos.",
+     "vi": "Mình thích chuột túi.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Why do you like them?",
+     "vi": "Sao bạn thích chúng?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Because they can jump very high.",
+     "vi": "Vì chúng nhảy rất cao.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What about you?",
+     "vi": "Còn bạn?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I like elephants. They're big and friendly.",
+     "vi": "Mình thích voi. Chúng to và thân thiện.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "animal",
+      "do",
+      "you",
+      "like?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "They",
+      "can",
+      "run",
+      "fast."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🦘",
+     "sentence": "Kangaroos can ___.",
+     "choices": [
+      "jump",
+      "fly"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🐊",
+     "sentence": "I like ___.",
+     "choices": [
+      "crocodiles",
+      "zebras"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Số nhiều /z/",
+   "note": "lions, zebras, kangaroos đọc /z/ ở cuối.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-lion.mp3",
+     "choices": [
+      {
+       "img": "🦁",
+       "text": "lion"
+      },
+      {
+       "img": "🦁🦁",
+       "text": "lions"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-zebra.mp3",
+     "choices": [
+      {
+       "img": "🦓🦓",
+       "text": "zebras"
+      },
+      {
+       "img": "🦓",
+       "text": "zebra"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-lions.mp3",
+     "choices": [
+      {
+       "img": "🦁🦁",
+       "text": "lions"
+      },
+      {
+       "img": "🦁",
+       "text": "lion"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-zebras.mp3",
+     "choices": [
+      {
+       "img": "🦓🦓",
+       "text": "zebras"
+      },
+      {
+       "img": "🦓",
+       "text": "zebra"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🦛",
+     "audio": "audio/p-hippo.mp3",
+     "say": "hippo"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🦛🦛",
+     "audio": "audio/p-hippos.mp3",
+     "say": "hippos"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s1.mp3",
+     "say": "What animal do you like?",
+     "promptVi": "Hỏi: Bạn thích con vật nào?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🦒",
+     "audio": "audio/s2.mp3",
+     "say": "I like giraffes.",
+     "promptVi": "Trả lời: Mình thích hươu cao cổ"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "💭",
+     "audio": "audio/s3.mp3",
+     "say": "Why do you like them?",
+     "promptVi": "Hỏi: Sao bạn thích chúng?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🏊",
+     "audio": "audio/s4.mp3",
+     "say": "Because they can swim.",
+     "promptVi": "Trả lời: Vì chúng biết bơi"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What can a crocodile do?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🐊",
+     "choices": [
+      {
+       "text": "It can swim."
+      },
+      {
+       "text": "It can fly."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Which animal is very tall?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🦒",
+     "choices": [
+      {
+       "text": "The giraffe."
+      },
+      {
+       "text": "The hippo."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🦁"
+       },
+       "right": "lion"
+      },
+      {
+       "left": {
+        "img": "🦓"
+       },
+       "right": "zebra"
+      },
+      {
+       "left": {
+        "img": "🐘"
+       },
+       "right": "elephant"
+      },
+      {
+       "left": {
+        "img": "🐊"
+       },
+       "right": "crocodile"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-lion.mp3",
+     "choices": [
+      {
+       "img": "🦛"
+      },
+      {
+       "img": "🦁"
+      },
+      {
+       "img": "🦒"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

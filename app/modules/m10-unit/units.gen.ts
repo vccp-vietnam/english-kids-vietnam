@@ -141,5 +141,147 @@ export const UNIT_DATA: Record<string, { n: number; title: string; vi: string; e
    "emoji": "🦒",
    "pack": "g3-u20-at-the-zoo"
   }
+ ],
+ "g4": [
+  {
+   "n": 1,
+   "title": "My friends",
+   "vi": "Bạn bè của em",
+   "emoji": "🌏",
+   "pack": "g4-u1-my-friends"
+  },
+  {
+   "n": 2,
+   "title": "Time and daily routines",
+   "vi": "Giờ giấc và việc hằng ngày",
+   "emoji": "⏰",
+   "pack": "g4-u2-time-routines"
+  },
+  {
+   "n": 3,
+   "title": "My week",
+   "vi": "Tuần của em",
+   "emoji": "📅",
+   "pack": "g4-u3-my-week"
+  },
+  {
+   "n": 4,
+   "title": "My birthday party",
+   "vi": "Tiệc sinh nhật của em",
+   "emoji": "🎂",
+   "pack": "g4-u4-birthday-party"
+  },
+  {
+   "n": 5,
+   "title": "Things we can do",
+   "vi": "Những việc em có thể làm",
+   "emoji": "🚲",
+   "pack": "g4-u5-things-we-can-do"
+  },
+  {
+   "n": 6,
+   "title": "Our school facilities",
+   "vi": "Cơ sở vật chất của trường",
+   "emoji": "🏫",
+   "pack": "g4-u6-school-facilities"
+  },
+  {
+   "n": 7,
+   "title": "Our timetables",
+   "vi": "Thời khóa biểu",
+   "emoji": "🗓️",
+   "pack": "g4-u7-timetables"
+  },
+  {
+   "n": 8,
+   "title": "My favourite subjects",
+   "vi": "Môn học yêu thích",
+   "emoji": "⭐",
+   "pack": "g4-u8-favourite-subjects"
+  },
+  {
+   "n": 9,
+   "title": "Our sports day",
+   "vi": "Ngày hội thể thao",
+   "emoji": "🏅",
+   "pack": "g4-u9-sports-day"
+  },
+  {
+   "n": 10,
+   "title": "Our summer holiday",
+   "vi": "Kỳ nghỉ hè của chúng mình",
+   "emoji": "🏖️",
+   "pack": "g4-u10-summer-holiday"
+  },
+  {
+   "n": 11,
+   "title": "My home",
+   "vi": "Nhà của em",
+   "emoji": "🏡",
+   "pack": "g4-u11-my-home"
+  },
+  {
+   "n": 12,
+   "title": "Jobs",
+   "vi": "Nghề nghiệp",
+   "emoji": "👷",
+   "pack": "g4-u12-jobs"
+  },
+  {
+   "n": 13,
+   "title": "Appearance",
+   "vi": "Ngoại hình",
+   "emoji": "🧍",
+   "pack": "g4-u13-appearance"
+  },
+  {
+   "n": 14,
+   "title": "Daily activities",
+   "vi": "Hoạt động hằng ngày",
+   "emoji": "🧹",
+   "pack": "g4-u14-daily-activities"
+  },
+  {
+   "n": 15,
+   "title": "My family's weekend",
+   "vi": "Cuối tuần của gia đình em",
+   "emoji": "🎣",
+   "pack": "g4-u15-family-weekend"
+  },
+  {
+   "n": 16,
+   "title": "Weather",
+   "vi": "Thời tiết",
+   "emoji": "🌦️",
+   "pack": "g4-u16-weather"
+  },
+  {
+   "n": 17,
+   "title": "In the city",
+   "vi": "Trong thành phố",
+   "emoji": "🏙️",
+   "pack": "g4-u17-in-the-city"
+  },
+  {
+   "n": 18,
+   "title": "At the shopping centre",
+   "vi": "Ở trung tâm mua sắm",
+   "emoji": "🛍️",
+   "pack": "g4-u18-shopping-centre"
+  },
+  {
+   "n": 19,
+   "title": "The animal world",
+   "vi": "Thế giới động vật",
+   "emoji": "🦘",
+   "pack": "g4-u19-animal-world"
+  },
+  {
+   "n": 20,
+   "title": "At summer camp",
+   "vi": "Ở trại hè",
+   "emoji": "⛺",
+   "pack": "g4-u20-summer-camp"
+  }
  ]
 };

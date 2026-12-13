@@ -1,0 +1,545 @@
+{
+ "id": "g4-u18",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 18,
+ "title": "At the shopping centre",
+ "titleVi": "Ở trung tâm mua sắm",
+ "emoji": "🛍️",
+ "words": [
+  {
+   "word": "T-shirt",
+   "vi": "áo phông",
+   "img": "👕",
+   "audio": "audio/w-t-shirt.mp3",
+   "tags": []
+  },
+  {
+   "word": "jacket",
+   "vi": "áo khoác",
+   "img": "🧥",
+   "audio": "audio/w-jacket.mp3",
+   "tags": []
+  },
+  {
+   "word": "jeans",
+   "vi": "quần bò",
+   "img": "👖",
+   "audio": "audio/w-jeans.mp3",
+   "tags": []
+  },
+  {
+   "word": "skirt",
+   "vi": "chân váy",
+   "img": "👗",
+   "audio": "audio/w-skirt.mp3",
+   "tags": []
+  },
+  {
+   "word": "shoes",
+   "vi": "giày",
+   "img": "👟",
+   "audio": "audio/w-shoes.mp3",
+   "tags": []
+  },
+  {
+   "word": "socks",
+   "vi": "tất",
+   "img": "🧦",
+   "audio": "audio/w-socks.mp3",
+   "tags": []
+  },
+  {
+   "word": "hat",
+   "vi": "mũ",
+   "img": "🧢",
+   "audio": "audio/w-hat.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "How much is the ___? – It's ___ dong.",
+  "How much are the ___? – They're ___ dong."
+ ],
+ "review": "Chơi bán hàng: con làm người bán hỏi \"Can I help you?\", bố mẹ hỏi \"How much is …?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "How much is the T-shirt? Fifty thousand dong!",
+     "How much are the shoes? Let's sing a song!",
+     "A jacket, a skirt, a hat for me!",
+     "Shopping, shopping, one, two, three!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-t-shirt",
+     "type": "flashcard",
+     "word": "T-shirt",
+     "vi": "áo phông",
+     "img": "👕",
+     "audio": "audio/w-t-shirt.mp3"
+    },
+    {
+     "id": "fc-jacket",
+     "type": "flashcard",
+     "word": "jacket",
+     "vi": "áo khoác",
+     "img": "🧥",
+     "audio": "audio/w-jacket.mp3"
+    },
+    {
+     "id": "fc-jeans",
+     "type": "flashcard",
+     "word": "jeans",
+     "vi": "quần bò",
+     "img": "👖",
+     "audio": "audio/w-jeans.mp3"
+    },
+    {
+     "id": "fc-skirt",
+     "type": "flashcard",
+     "word": "skirt",
+     "vi": "chân váy",
+     "img": "👗",
+     "audio": "audio/w-skirt.mp3"
+    },
+    {
+     "id": "fc-shoes",
+     "type": "flashcard",
+     "word": "shoes",
+     "vi": "giày",
+     "img": "👟",
+     "audio": "audio/w-shoes.mp3"
+    },
+    {
+     "id": "fc-socks",
+     "type": "flashcard",
+     "word": "socks",
+     "vi": "tất",
+     "img": "🧦",
+     "audio": "audio/w-socks.mp3"
+    },
+    {
+     "id": "fc-hat",
+     "type": "flashcard",
+     "word": "hat",
+     "vi": "mũ",
+     "img": "🧢",
+     "audio": "audio/w-hat.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👕"
+       },
+       "right": "T-shirt"
+      },
+      {
+       "left": {
+        "img": "🧥"
+       },
+       "right": "jacket"
+      },
+      {
+       "left": {
+        "img": "👖"
+       },
+       "right": "jeans"
+      },
+      {
+       "left": {
+        "img": "👗"
+       },
+       "right": "skirt"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-shoes.mp3",
+     "choices": [
+      {
+       "img": "🧢"
+      },
+      {
+       "img": "👟"
+      },
+      {
+       "img": "👗"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-socks.mp3",
+     "choices": [
+      {
+       "img": "👕"
+      },
+      {
+       "img": "👖"
+      },
+      {
+       "img": "🧦"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Can I help you?",
+     "vi": "Mình giúp gì được bạn?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes. How much is this T-shirt?",
+     "vi": "Vâng. Cái áo phông này bao nhiêu tiền?",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's ninety thousand dong.",
+     "vi": "Chín mươi nghìn đồng.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And how much are these shoes?",
+     "vi": "Còn đôi giày này bao nhiêu?",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "They're two hundred thousand dong.",
+     "vi": "Hai trăm nghìn đồng.",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "OK. I'll take the T-shirt.",
+     "vi": "Được. Mình lấy áo phông.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "How",
+      "much",
+      "is",
+      "the",
+      "jacket?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "They're",
+      "fifty",
+      "thousand",
+      "dong."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "👟",
+     "sentence": "How much ___ the shoes?",
+     "choices": [
+      "are",
+      "is"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🧥",
+     "sentence": "How much is the ___?",
+     "choices": [
+      "jacket",
+      "jeans"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /dʒ/ và /ʃ/",
+   "note": "jacket, jeans /dʒ/ rung; shoes, shirt /ʃ/ không rung.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-jacket.mp3",
+     "choices": [
+      {
+       "img": "🧥",
+       "text": "jacket"
+      },
+      {
+       "img": "👟",
+       "text": "shoes"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-jeans.mp3",
+     "choices": [
+      {
+       "img": "👔",
+       "text": "shirt"
+      },
+      {
+       "img": "👖",
+       "text": "jeans"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-shoes.mp3",
+     "choices": [
+      {
+       "img": "🧥",
+       "text": "jacket"
+      },
+      {
+       "img": "👟",
+       "text": "shoes"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-shirt.mp3",
+     "choices": [
+      {
+       "img": "👖",
+       "text": "jeans"
+      },
+      {
+       "img": "👔",
+       "text": "shirt"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🧃",
+     "audio": "audio/p-juice.mp3",
+     "say": "juice"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🏪",
+     "audio": "audio/p-shop.mp3",
+     "say": "shop"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🧢",
+     "audio": "audio/s1.mp3",
+     "say": "How much is the hat?",
+     "promptVi": "Hỏi: Cái mũ bao nhiêu tiền?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "💵",
+     "audio": "audio/s2.mp3",
+     "say": "It's thirty thousand dong.",
+     "promptVi": "Trả lời: Ba mươi nghìn đồng"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🧦",
+     "audio": "audio/s3.mp3",
+     "say": "How much are the socks?",
+     "promptVi": "Hỏi: Đôi tất bao nhiêu?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🙋",
+     "audio": "audio/s4.mp3",
+     "say": "Can I help you?",
+     "promptVi": "Hỏi khách: Tôi giúp gì được?"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "How much is the skirt?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "👗 50.000đ",
+     "choices": [
+      {
+       "text": "It's fifty thousand dong."
+      },
+      {
+       "text": "It's fifteen thousand dong."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What does she want to buy?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "👧👖",
+     "choices": [
+      {
+       "text": "Jeans."
+      },
+      {
+       "text": "A jacket."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👟"
+       },
+       "right": "shoes"
+      },
+      {
+       "left": {
+        "img": "🧦"
+       },
+       "right": "socks"
+      },
+      {
+       "left": {
+        "img": "🧢"
+       },
+       "right": "hat"
+      },
+      {
+       "left": {
+        "img": "👕"
+       },
+       "right": "T-shirt"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-jeans.mp3",
+     "choices": [
+      {
+       "img": "👖"
+      },
+      {
+       "img": "🧦"
+      },
+      {
+       "img": "👗"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

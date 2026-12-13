@@ -1,0 +1,547 @@
+{
+ "id": "g4-u15",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 15,
+ "title": "My family's weekend",
+ "titleVi": "Cuối tuần của gia đình em",
+ "emoji": "🎣",
+ "words": [
+  {
+   "word": "weekend",
+   "vi": "cuối tuần",
+   "img": "🗓️",
+   "audio": "audio/w-weekend.mp3",
+   "tags": []
+  },
+  {
+   "word": "go shopping",
+   "vi": "đi mua sắm",
+   "img": "🛍️",
+   "audio": "audio/w-go-shopping.mp3",
+   "tags": []
+  },
+  {
+   "word": "go swimming",
+   "vi": "đi bơi",
+   "img": "🏊",
+   "audio": "audio/w-go-swimming.mp3",
+   "tags": []
+  },
+  {
+   "word": "go fishing",
+   "vi": "đi câu cá",
+   "img": "🎣",
+   "audio": "audio/w-go-fishing.mp3",
+   "tags": []
+  },
+  {
+   "word": "go camping",
+   "vi": "đi cắm trại",
+   "img": "⛺",
+   "audio": "audio/w-go-camping.mp3",
+   "tags": []
+  },
+  {
+   "word": "go to the cinema",
+   "vi": "đi xem phim",
+   "img": "🎬",
+   "audio": "audio/w-go-to-the-cinema.mp3",
+   "tags": []
+  },
+  {
+   "word": "cook",
+   "vi": "nấu ăn",
+   "img": "🍳",
+   "audio": "audio/w-cook.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What does your family do at the weekend? – We ___.",
+  "What does your father do on Sundays? – He ___."
+ ],
+ "review": "Chiều Chủ nhật hỏi con \"What does our family do at the weekend?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "At the weekend, what do we do?",
+     "We go fishing, we go camping too!",
+     "Go to the cinema, go shopping, hooray!",
+     "Weekend, weekend, family day!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-weekend",
+     "type": "flashcard",
+     "word": "weekend",
+     "vi": "cuối tuần",
+     "img": "🗓️",
+     "audio": "audio/w-weekend.mp3"
+    },
+    {
+     "id": "fc-go-shopping",
+     "type": "flashcard",
+     "word": "go shopping",
+     "vi": "đi mua sắm",
+     "img": "🛍️",
+     "audio": "audio/w-go-shopping.mp3"
+    },
+    {
+     "id": "fc-go-swimming",
+     "type": "flashcard",
+     "word": "go swimming",
+     "vi": "đi bơi",
+     "img": "🏊",
+     "audio": "audio/w-go-swimming.mp3"
+    },
+    {
+     "id": "fc-go-fishing",
+     "type": "flashcard",
+     "word": "go fishing",
+     "vi": "đi câu cá",
+     "img": "🎣",
+     "audio": "audio/w-go-fishing.mp3"
+    },
+    {
+     "id": "fc-go-camping",
+     "type": "flashcard",
+     "word": "go camping",
+     "vi": "đi cắm trại",
+     "img": "⛺",
+     "audio": "audio/w-go-camping.mp3"
+    },
+    {
+     "id": "fc-go-to-the-cinema",
+     "type": "flashcard",
+     "word": "go to the cinema",
+     "vi": "đi xem phim",
+     "img": "🎬",
+     "audio": "audio/w-go-to-the-cinema.mp3"
+    },
+    {
+     "id": "fc-cook",
+     "type": "flashcard",
+     "word": "cook",
+     "vi": "nấu ăn",
+     "img": "🍳",
+     "audio": "audio/w-cook.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🗓️"
+       },
+       "right": "weekend"
+      },
+      {
+       "left": {
+        "img": "🛍️"
+       },
+       "right": "go shopping"
+      },
+      {
+       "left": {
+        "img": "🏊"
+       },
+       "right": "go swimming"
+      },
+      {
+       "left": {
+        "img": "🎣"
+       },
+       "right": "go fishing"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-go-camping.mp3",
+     "choices": [
+      {
+       "img": "🗓️"
+      },
+      {
+       "img": "⛺"
+      },
+      {
+       "img": "🎣"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-go-to-the-cinema.mp3",
+     "choices": [
+      {
+       "img": "🍳"
+      },
+      {
+       "img": "🎬"
+      },
+      {
+       "img": "🛍️"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What does your family do at the weekend?",
+     "vi": "Cuối tuần gia đình bạn làm gì?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "We go to the cinema.",
+     "vi": "Nhà mình đi xem phim.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What does your father do on Sundays?",
+     "vi": "Chủ nhật bố bạn làm gì?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "He goes fishing.",
+     "vi": "Bố đi câu cá.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What about your family?",
+     "vi": "Còn gia đình bạn?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "We go camping!",
+     "vi": "Nhà mình đi cắm trại!",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "does",
+      "your",
+      "family",
+      "do",
+      "at",
+      "the",
+      "weekend?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "We",
+      "go",
+      "shopping."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🎣",
+     "sentence": "My father goes ___.",
+     "choices": [
+      "fishing",
+      "shopping"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "⛺",
+     "sentence": "We go ___ at the weekend.",
+     "choices": [
+      "camping",
+      "cinema"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ŋ/ \"-ing\"",
+   "note": "fishing, camping, shopping: đuôi /ɪŋ/, không đọc thành \"inh\".",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-fishing.mp3",
+     "choices": [
+      {
+       "img": "📥",
+       "text": "in"
+      },
+      {
+       "img": "🎣",
+       "text": "fishing"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-camping.mp3",
+     "choices": [
+      {
+       "img": "⛺",
+       "text": "camping"
+      },
+      {
+       "img": "📌",
+       "text": "pin"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-in.mp3",
+     "choices": [
+      {
+       "img": "📥",
+       "text": "in"
+      },
+      {
+       "img": "🎣",
+       "text": "fishing"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-pin.mp3",
+     "choices": [
+      {
+       "img": "⛺",
+       "text": "camping"
+      },
+      {
+       "img": "📌",
+       "text": "pin"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🛍️",
+     "audio": "audio/p-shopping.mp3",
+     "say": "shopping"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🏆",
+     "audio": "audio/p-win.mp3",
+     "say": "win"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🗓️",
+     "audio": "audio/s1.mp3",
+     "say": "What does your family do at the weekend?",
+     "promptVi": "Hỏi: Cuối tuần nhà bạn làm gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🏊",
+     "audio": "audio/s2.mp3",
+     "say": "We go swimming.",
+     "promptVi": "Trả lời: Nhà mình đi bơi"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🛍️",
+     "audio": "audio/s3.mp3",
+     "say": "My mother goes shopping.",
+     "promptVi": "Nói: Mẹ mình đi mua sắm"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🎬",
+     "audio": "audio/s4.mp3",
+     "say": "We go to the cinema.",
+     "promptVi": "Nói: Nhà mình đi xem phim"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What does Nam's family do at the weekend?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🎬",
+     "choices": [
+      {
+       "text": "They go to the cinema."
+      },
+      {
+       "text": "They go fishing."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What does Grandpa do on Sundays?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "👴🎣",
+     "choices": [
+      {
+       "text": "He goes fishing."
+      },
+      {
+       "text": "He goes shopping."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⛺"
+       },
+       "right": "go camping"
+      },
+      {
+       "left": {
+        "img": "🎬"
+       },
+       "right": "go to the cinema"
+      },
+      {
+       "left": {
+        "img": "🍳"
+       },
+       "right": "cook"
+      },
+      {
+       "left": {
+        "img": "🗓️"
+       },
+       "right": "weekend"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-weekend.mp3",
+     "choices": [
+      {
+       "img": "🍳"
+      },
+      {
+       "img": "🏊"
+      },
+      {
+       "img": "🗓️"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

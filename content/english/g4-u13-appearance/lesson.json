@@ -1,0 +1,539 @@
+{
+ "id": "g4-u13",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 13,
+ "title": "Appearance",
+ "titleVi": "Ngoại hình",
+ "emoji": "🧍",
+ "words": [
+  {
+   "word": "tall",
+   "vi": "cao",
+   "img": "🦒",
+   "audio": "audio/w-tall.mp3",
+   "tags": []
+  },
+  {
+   "word": "short",
+   "vi": "thấp",
+   "img": "🐿️",
+   "audio": "audio/w-short.mp3",
+   "tags": []
+  },
+  {
+   "word": "big",
+   "vi": "to, mập",
+   "img": "🐘",
+   "audio": "audio/w-big.mp3",
+   "tags": []
+  },
+  {
+   "word": "slim",
+   "vi": "mảnh khảnh",
+   "img": "🧍",
+   "audio": "audio/w-slim.mp3",
+   "tags": []
+  },
+  {
+   "word": "young",
+   "vi": "trẻ",
+   "img": "👶",
+   "audio": "audio/w-young.mp3",
+   "tags": []
+  },
+  {
+   "word": "old",
+   "vi": "già",
+   "img": "👴",
+   "audio": "audio/w-old.mp3",
+   "tags": []
+  },
+  {
+   "word": "long hair",
+   "vi": "tóc dài",
+   "img": "👩‍🦰",
+   "audio": "audio/w-long-hair.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What does he / she look like? – He's / She's ___.",
+  "He / She has ___ hair."
+ ],
+ "review": "Chơi đoán người: bố mẹ tả \"He's tall. He has short hair.\" để con đoán là ai trong nhà.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What does she look like? Tell me, tell me!",
+     "She's tall and slim, can't you see?",
+     "What does he look like? Tell me too!",
+     "He's short and young, just like you!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-tall",
+     "type": "flashcard",
+     "word": "tall",
+     "vi": "cao",
+     "img": "🦒",
+     "audio": "audio/w-tall.mp3"
+    },
+    {
+     "id": "fc-short",
+     "type": "flashcard",
+     "word": "short",
+     "vi": "thấp",
+     "img": "🐿️",
+     "audio": "audio/w-short.mp3"
+    },
+    {
+     "id": "fc-big",
+     "type": "flashcard",
+     "word": "big",
+     "vi": "to, mập",
+     "img": "🐘",
+     "audio": "audio/w-big.mp3"
+    },
+    {
+     "id": "fc-slim",
+     "type": "flashcard",
+     "word": "slim",
+     "vi": "mảnh khảnh",
+     "img": "🧍",
+     "audio": "audio/w-slim.mp3"
+    },
+    {
+     "id": "fc-young",
+     "type": "flashcard",
+     "word": "young",
+     "vi": "trẻ",
+     "img": "👶",
+     "audio": "audio/w-young.mp3"
+    },
+    {
+     "id": "fc-old",
+     "type": "flashcard",
+     "word": "old",
+     "vi": "già",
+     "img": "👴",
+     "audio": "audio/w-old.mp3"
+    },
+    {
+     "id": "fc-long-hair",
+     "type": "flashcard",
+     "word": "long hair",
+     "vi": "tóc dài",
+     "img": "👩‍🦰",
+     "audio": "audio/w-long-hair.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🦒"
+       },
+       "right": "tall"
+      },
+      {
+       "left": {
+        "img": "🐿️"
+       },
+       "right": "short"
+      },
+      {
+       "left": {
+        "img": "🐘"
+       },
+       "right": "big"
+      },
+      {
+       "left": {
+        "img": "🧍"
+       },
+       "right": "slim"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-young.mp3",
+     "choices": [
+      {
+       "img": "👴"
+      },
+      {
+       "img": "👶"
+      },
+      {
+       "img": "🐿️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-old.mp3",
+     "choices": [
+      {
+       "img": "👩‍🦰"
+      },
+      {
+       "img": "🦒"
+      },
+      {
+       "img": "👴"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Who's that girl?",
+     "vi": "Bạn gái kia là ai?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "That's my sister, Lan.",
+     "vi": "Đó là chị Lan của mình.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What does she look like?",
+     "vi": "Chị ấy trông thế nào?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "She's tall and slim. She has long hair.",
+     "vi": "Chị ấy cao và mảnh khảnh. Chị ấy có tóc dài.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "She's beautiful!",
+     "vi": "Chị ấy xinh quá!",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "does",
+      "he",
+      "look",
+      "like?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "She",
+      "has",
+      "long",
+      "hair."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🦒",
+     "sentence": "My father is ___.",
+     "choices": [
+      "tall",
+      "short"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "👶",
+     "sentence": "My brother is ___.",
+     "choices": [
+      "young",
+      "old"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ɔː/ và /ɒ/",
+   "note": "tall, short /ɔː/ dài; long /ɒ/ ngắn.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-tall.mp3",
+     "choices": [
+      {
+       "img": "🦒",
+       "text": "tall"
+      },
+      {
+       "img": "📏",
+       "text": "long"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-short.mp3",
+     "choices": [
+      {
+       "img": "🐿️",
+       "text": "short"
+      },
+      {
+       "img": "🔥",
+       "text": "hot"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-long.mp3",
+     "choices": [
+      {
+       "img": "📏",
+       "text": "long"
+      },
+      {
+       "img": "🦒",
+       "text": "tall"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-hot.mp3",
+     "choices": [
+      {
+       "img": "🔥",
+       "text": "hot"
+      },
+      {
+       "img": "🐿️",
+       "text": "short"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐜",
+     "audio": "audio/p-small.mp3",
+     "say": "small"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "⏰",
+     "audio": "audio/p-clock.mp3",
+     "say": "clock"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s1.mp3",
+     "say": "What does she look like?",
+     "promptVi": "Hỏi: Cô ấy trông thế nào?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🧍‍♀️",
+     "audio": "audio/s2.mp3",
+     "say": "She's tall and slim.",
+     "promptVi": "Trả lời: Cô ấy cao và mảnh khảnh"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🧔",
+     "audio": "audio/s3.mp3",
+     "say": "He's short and big.",
+     "promptVi": "Nói: Ông ấy thấp và to"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "👩‍🦰",
+     "audio": "audio/s4.mp3",
+     "say": "She has long hair.",
+     "promptVi": "Nói: Cô ấy có tóc dài"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What does Grandpa look like?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "👴",
+     "choices": [
+      {
+       "text": "He's old."
+      },
+      {
+       "text": "He's young."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What does the giraffe look like?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🦒",
+     "choices": [
+      {
+       "text": "It's tall."
+      },
+      {
+       "text": "It's short."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👶"
+       },
+       "right": "young"
+      },
+      {
+       "left": {
+        "img": "👴"
+       },
+       "right": "old"
+      },
+      {
+       "left": {
+        "img": "👩‍🦰"
+       },
+       "right": "long hair"
+      },
+      {
+       "left": {
+        "img": "🦒"
+       },
+       "right": "tall"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-short.mp3",
+     "choices": [
+      {
+       "img": "🦒"
+      },
+      {
+       "img": "👶"
+      },
+      {
+       "img": "🐿️"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

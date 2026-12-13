@@ -1,0 +1,546 @@
+{
+ "id": "g4-u8",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 8,
+ "title": "My favourite subjects",
+ "titleVi": "Môn học yêu thích",
+ "emoji": "⭐",
+ "words": [
+  {
+   "word": "favourite",
+   "vi": "yêu thích nhất",
+   "img": "⭐",
+   "audio": "audio/w-favourite.mp3",
+   "tags": []
+  },
+  {
+   "word": "Maths",
+   "vi": "môn Toán",
+   "img": "➗",
+   "audio": "audio/w-maths.mp3",
+   "tags": []
+  },
+  {
+   "word": "English",
+   "vi": "môn Tiếng Anh",
+   "img": "🔤",
+   "audio": "audio/w-english.mp3",
+   "tags": []
+  },
+  {
+   "word": "Science",
+   "vi": "môn Khoa học",
+   "img": "🔬",
+   "audio": "audio/w-science.mp3",
+   "tags": []
+  },
+  {
+   "word": "Art",
+   "vi": "môn Mĩ thuật",
+   "img": "🎨",
+   "audio": "audio/w-art.mp3",
+   "tags": []
+  },
+  {
+   "word": "Music",
+   "vi": "môn Âm nhạc",
+   "img": "🎵",
+   "audio": "audio/w-music.mp3",
+   "tags": []
+  },
+  {
+   "word": "because",
+   "vi": "bởi vì",
+   "img": "💡",
+   "audio": "audio/w-because.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What's your favourite subject? – It's ___.",
+  "Why do you like ___? – Because I want to be a ___."
+ ],
+ "review": "Hỏi con \"What's your favourite subject? Why?\" và kể môn bố mẹ thích ngày xưa.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What's your favourite subject? Tell me why!",
+     "It's Art, it's Art, I can paint the sky!",
+     "What's your favourite subject? Tell me true!",
+     "It's English, it's English, I love it, do you?"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-favourite",
+     "type": "flashcard",
+     "word": "favourite",
+     "vi": "yêu thích nhất",
+     "img": "⭐",
+     "audio": "audio/w-favourite.mp3"
+    },
+    {
+     "id": "fc-maths",
+     "type": "flashcard",
+     "word": "Maths",
+     "vi": "môn Toán",
+     "img": "➗",
+     "audio": "audio/w-maths.mp3"
+    },
+    {
+     "id": "fc-english",
+     "type": "flashcard",
+     "word": "English",
+     "vi": "môn Tiếng Anh",
+     "img": "🔤",
+     "audio": "audio/w-english.mp3"
+    },
+    {
+     "id": "fc-science",
+     "type": "flashcard",
+     "word": "Science",
+     "vi": "môn Khoa học",
+     "img": "🔬",
+     "audio": "audio/w-science.mp3"
+    },
+    {
+     "id": "fc-art",
+     "type": "flashcard",
+     "word": "Art",
+     "vi": "môn Mĩ thuật",
+     "img": "🎨",
+     "audio": "audio/w-art.mp3"
+    },
+    {
+     "id": "fc-music",
+     "type": "flashcard",
+     "word": "Music",
+     "vi": "môn Âm nhạc",
+     "img": "🎵",
+     "audio": "audio/w-music.mp3"
+    },
+    {
+     "id": "fc-because",
+     "type": "flashcard",
+     "word": "because",
+     "vi": "bởi vì",
+     "img": "💡",
+     "audio": "audio/w-because.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⭐"
+       },
+       "right": "favourite"
+      },
+      {
+       "left": {
+        "img": "➗"
+       },
+       "right": "Maths"
+      },
+      {
+       "left": {
+        "img": "🔤"
+       },
+       "right": "English"
+      },
+      {
+       "left": {
+        "img": "🔬"
+       },
+       "right": "Science"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-art.mp3",
+     "choices": [
+      {
+       "img": "⭐"
+      },
+      {
+       "img": "🎵"
+      },
+      {
+       "img": "🎨"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-music.mp3",
+     "choices": [
+      {
+       "img": "🎵"
+      },
+      {
+       "img": "🔬"
+      },
+      {
+       "img": "⭐"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "What's your favourite subject, Pu?",
+     "vi": "Môn học yêu thích của Pu là gì?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's Science.",
+     "vi": "Là Khoa học.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Why do you like Science?",
+     "vi": "Sao bạn thích Khoa học?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Because I want to be a scientist.",
+     "vi": "Vì mình muốn trở thành nhà khoa học.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What about you?",
+     "vi": "Còn bạn thì sao?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "My favourite subject is Music. I want to be a singer.",
+     "vi": "Môn yêu thích của mình là Âm nhạc. Mình muốn làm ca sĩ.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What's",
+      "your",
+      "favourite",
+      "subject?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "want",
+      "to",
+      "be",
+      "a",
+      "teacher."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🎨",
+     "sentence": "My favourite subject is ___.",
+     "choices": [
+      "Art",
+      "Maths"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "💡",
+     "sentence": "I like Maths ___ I want to be a teacher.",
+     "choices": [
+      "because",
+      "and"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /eɪ/ và /æ/",
+   "note": "favourite /eɪ/ khác maths /æ/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-favourite.mp3",
+     "choices": [
+      {
+       "img": "⭐",
+       "text": "favourite"
+      },
+      {
+       "img": "➗",
+       "text": "maths"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-play.mp3",
+     "choices": [
+      {
+       "img": "🍎",
+       "text": "apple"
+      },
+      {
+       "img": "🎮",
+       "text": "play"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-maths.mp3",
+     "choices": [
+      {
+       "img": "⭐",
+       "text": "favourite"
+      },
+      {
+       "img": "➗",
+       "text": "maths"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-apple.mp3",
+     "choices": [
+      {
+       "img": "🎮",
+       "text": "play"
+      },
+      {
+       "img": "🍎",
+       "text": "apple"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "📅",
+     "audio": "audio/p-day.mp3",
+     "say": "day"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐱",
+     "audio": "audio/p-cat.mp3",
+     "say": "cat"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "⭐",
+     "audio": "audio/s1.mp3",
+     "say": "What's your favourite subject?",
+     "promptVi": "Hỏi: Môn yêu thích của bạn là gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🔤",
+     "audio": "audio/s2.mp3",
+     "say": "It's English.",
+     "promptVi": "Trả lời: Là Tiếng Anh"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "💡",
+     "audio": "audio/s3.mp3",
+     "say": "Why do you like it?",
+     "promptVi": "Hỏi: Sao bạn thích nó?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🧑‍🏫",
+     "audio": "audio/s4.mp3",
+     "say": "Because I want to be a teacher.",
+     "promptVi": "Trả lời: Vì mình muốn làm giáo viên"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "She wants to be a singer. What's her favourite subject?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🎤",
+     "choices": [
+      {
+       "text": "Music."
+      },
+      {
+       "text": "Maths."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "He wants to be a painter. What's his favourite subject?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🖌️",
+     "choices": [
+      {
+       "text": "Art."
+      },
+      {
+       "text": "Science."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎨"
+       },
+       "right": "Art"
+      },
+      {
+       "left": {
+        "img": "🎵"
+       },
+       "right": "Music"
+      },
+      {
+       "left": {
+        "img": "💡"
+       },
+       "right": "because"
+      },
+      {
+       "left": {
+        "img": "⭐"
+       },
+       "right": "favourite"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-english.mp3",
+     "choices": [
+      {
+       "img": "🔤"
+      },
+      {
+       "img": "➗"
+      },
+      {
+       "img": "🔬"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

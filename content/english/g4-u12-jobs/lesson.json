@@ -1,0 +1,546 @@
+{
+ "id": "g4-u12",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 12,
+ "title": "Jobs",
+ "titleVi": "Nghề nghiệp",
+ "emoji": "👷",
+ "words": [
+  {
+   "word": "actor",
+   "vi": "diễn viên",
+   "img": "🎭",
+   "audio": "audio/w-actor.mp3",
+   "tags": []
+  },
+  {
+   "word": "farmer",
+   "vi": "nông dân",
+   "img": "🧑‍🌾",
+   "audio": "audio/w-farmer.mp3",
+   "tags": []
+  },
+  {
+   "word": "nurse",
+   "vi": "y tá",
+   "img": "👩‍⚕️",
+   "audio": "audio/w-nurse.mp3",
+   "tags": []
+  },
+  {
+   "word": "office worker",
+   "vi": "nhân viên văn phòng",
+   "img": "🧑‍💼",
+   "audio": "audio/w-office-worker.mp3",
+   "tags": []
+  },
+  {
+   "word": "police officer",
+   "vi": "cảnh sát",
+   "img": "👮",
+   "audio": "audio/w-police-officer.mp3",
+   "tags": []
+  },
+  {
+   "word": "firefighter",
+   "vi": "lính cứu hỏa",
+   "img": "🧑‍🚒",
+   "audio": "audio/w-firefighter.mp3",
+   "tags": []
+  },
+  {
+   "word": "pilot",
+   "vi": "phi công",
+   "img": "🧑‍✈️",
+   "audio": "audio/w-pilot.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What does your father / mother do? – He's / She's a ___.",
+  "Where does he / she work? – He / She works in / at ___."
+ ],
+ "review": "Hỏi con \"What does your father/mother do? Where does he/she work?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What does he do? What does he do?",
+     "He's a pilot, flying high!",
+     "What does she do? What does she do?",
+     "She's a nurse, she helps you, hi!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-actor",
+     "type": "flashcard",
+     "word": "actor",
+     "vi": "diễn viên",
+     "img": "🎭",
+     "audio": "audio/w-actor.mp3"
+    },
+    {
+     "id": "fc-farmer",
+     "type": "flashcard",
+     "word": "farmer",
+     "vi": "nông dân",
+     "img": "🧑‍🌾",
+     "audio": "audio/w-farmer.mp3"
+    },
+    {
+     "id": "fc-nurse",
+     "type": "flashcard",
+     "word": "nurse",
+     "vi": "y tá",
+     "img": "👩‍⚕️",
+     "audio": "audio/w-nurse.mp3"
+    },
+    {
+     "id": "fc-office-worker",
+     "type": "flashcard",
+     "word": "office worker",
+     "vi": "nhân viên văn phòng",
+     "img": "🧑‍💼",
+     "audio": "audio/w-office-worker.mp3"
+    },
+    {
+     "id": "fc-police-officer",
+     "type": "flashcard",
+     "word": "police officer",
+     "vi": "cảnh sát",
+     "img": "👮",
+     "audio": "audio/w-police-officer.mp3"
+    },
+    {
+     "id": "fc-firefighter",
+     "type": "flashcard",
+     "word": "firefighter",
+     "vi": "lính cứu hỏa",
+     "img": "🧑‍🚒",
+     "audio": "audio/w-firefighter.mp3"
+    },
+    {
+     "id": "fc-pilot",
+     "type": "flashcard",
+     "word": "pilot",
+     "vi": "phi công",
+     "img": "🧑‍✈️",
+     "audio": "audio/w-pilot.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎭"
+       },
+       "right": "actor"
+      },
+      {
+       "left": {
+        "img": "🧑‍🌾"
+       },
+       "right": "farmer"
+      },
+      {
+       "left": {
+        "img": "👩‍⚕️"
+       },
+       "right": "nurse"
+      },
+      {
+       "left": {
+        "img": "🧑‍💼"
+       },
+       "right": "office worker"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-police-officer.mp3",
+     "choices": [
+      {
+       "img": "👮"
+      },
+      {
+       "img": "🎭"
+      },
+      {
+       "img": "👩‍⚕️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-firefighter.mp3",
+     "choices": [
+      {
+       "img": "🧑‍✈️"
+      },
+      {
+       "img": "🧑‍🚒"
+      },
+      {
+       "img": "🧑‍💼"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What does your mother do, Sam?",
+     "vi": "Mẹ Sam làm nghề gì?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "She's a nurse.",
+     "vi": "Mẹ mình là y tá.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Where does she work?",
+     "vi": "Mẹ bạn làm việc ở đâu?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "She works at a hospital.",
+     "vi": "Mẹ mình làm ở bệnh viện.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What does your father do?",
+     "vi": "Bố bạn làm nghề gì?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "He's a farmer. He works on a farm.",
+     "vi": "Bố mình là nông dân. Bố làm ở trang trại.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "does",
+      "your",
+      "father",
+      "do?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "She",
+      "works",
+      "in",
+      "an",
+      "office."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🧑‍🚒",
+     "sentence": "He's a ___.",
+     "choices": [
+      "firefighter",
+      "farmer"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🏥",
+     "sentence": "She works ___ a hospital.",
+     "choices": [
+      "at",
+      "on"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /s/ cuối động từ",
+   "note": "works /s/, does /z/: nhớ bật âm cuối khi nói về he/she.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-works.mp3",
+     "choices": [
+      {
+       "img": "💼",
+       "text": "works"
+      },
+      {
+       "img": "❓",
+       "text": "does"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-helps.mp3",
+     "choices": [
+      {
+       "img": "⚽",
+       "text": "plays"
+      },
+      {
+       "img": "🤝",
+       "text": "helps"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-does.mp3",
+     "choices": [
+      {
+       "img": "💼",
+       "text": "works"
+      },
+      {
+       "img": "❓",
+       "text": "does"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-plays.mp3",
+     "choices": [
+      {
+       "img": "🤝",
+       "text": "helps"
+      },
+      {
+       "img": "⚽",
+       "text": "plays"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🍳",
+     "audio": "audio/p-cooks.mp3",
+     "say": "cooks"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🏠",
+     "audio": "audio/p-lives.mp3",
+     "say": "lives"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "👨",
+     "audio": "audio/s1.mp3",
+     "say": "What does your father do?",
+     "promptVi": "Hỏi: Bố bạn làm nghề gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "👮",
+     "audio": "audio/s2.mp3",
+     "say": "He's a police officer.",
+     "promptVi": "Trả lời: Bố mình là cảnh sát"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🏢",
+     "audio": "audio/s3.mp3",
+     "say": "Where does she work?",
+     "promptVi": "Hỏi: Cô ấy làm ở đâu?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🧑‍💼",
+     "audio": "audio/s4.mp3",
+     "say": "She works in an office.",
+     "promptVi": "Trả lời: Cô ấy làm ở văn phòng"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where does a farmer work?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🧑‍🌾",
+     "choices": [
+      {
+       "text": "On a farm."
+      },
+      {
+       "text": "In a hospital."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What does she do?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "👩‍✈️",
+     "choices": [
+      {
+       "text": "She's a pilot."
+      },
+      {
+       "text": "She's an actor."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👮"
+       },
+       "right": "police officer"
+      },
+      {
+       "left": {
+        "img": "🧑‍🚒"
+       },
+       "right": "firefighter"
+      },
+      {
+       "left": {
+        "img": "🧑‍✈️"
+       },
+       "right": "pilot"
+      },
+      {
+       "left": {
+        "img": "🎭"
+       },
+       "right": "actor"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-office-worker.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🚒"
+      },
+      {
+       "img": "🧑‍💼"
+      },
+      {
+       "img": "👩‍⚕️"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}
