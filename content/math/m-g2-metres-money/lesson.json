@@ -1,0 +1,307 @@
+{
+ "id": "m-g2-metres-money",
+ "strand": "C",
+ "grade": "g2",
+ "title": "Metres and money",
+ "titleVi": "Mét, tiền Việt Nam",
+ "emoji": "💵",
+ "region": "clock-tower-town",
+ "words": [
+  {
+   "word": "metre",
+   "vi": "mét",
+   "img": "📏",
+   "audio": "audio/w-metre.mp3"
+  },
+  {
+   "word": "dong",
+   "vi": "đồng (tiền Việt Nam)",
+   "img": "💵",
+   "audio": "audio/w-dong.mp3"
+  },
+  {
+   "word": "note",
+   "vi": "tờ tiền",
+   "img": "💴",
+   "audio": "audio/w-note.mp3"
+  },
+  {
+   "word": "coin",
+   "vi": "đồng xu",
+   "img": "🪙",
+   "audio": "audio/w-coin.mp3"
+  },
+  {
+   "word": "price",
+   "vi": "giá",
+   "img": "🏷️",
+   "audio": "audio/w-price.mp3"
+  }
+ ],
+ "patterns": [
+  "It costs ___ thousand dong.",
+  "The ___ is ___ metres long."
+ ],
+ "review": "Cho con trả tiền khi mua đồ nhỏ và nói giá bằng tiếng Anh.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "One metre, two metres, how long is the room?",
+     "Ten thousand dong, buy a broom!",
+     "Money, money, count it right!",
+     "Metres and money, day and night!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "metre",
+     "vi": "mét",
+     "img": "📏",
+     "audio": "audio/w-metre.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "dong",
+     "vi": "đồng (tiền Việt Nam)",
+     "img": "💵",
+     "audio": "audio/w-dong.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "note",
+     "vi": "tờ tiền",
+     "img": "💴",
+     "audio": "audio/w-note.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "coin",
+     "vi": "đồng xu",
+     "img": "🪙",
+     "audio": "audio/w-coin.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "price",
+     "vi": "giá",
+     "img": "🏷️",
+     "audio": "audio/w-price.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "m"
+       },
+       "right": "metre"
+      },
+      {
+       "left": {
+        "text": "💵"
+       },
+       "right": "dong"
+      },
+      {
+       "left": {
+        "text": "🏷️"
+       },
+       "right": "price"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "How much is this pencil?",
+     "vi": "Cái bút chì này bao nhiêu tiền?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's five thousand dong.",
+     "vi": "Năm nghìn đồng.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I have ten thousand dong.",
+     "vi": "Mình có mười nghìn đồng.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "You get five thousand dong back.",
+     "vi": "Bạn được trả lại năm nghìn đồng.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "pencil",
+      "costs",
+      "five",
+      "thousand",
+      "dong."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "📏 1 m",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "One ___ is one hundred centimetres.",
+     "choices": [
+      "metre",
+      "dong"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "📏"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "10 thousand plus 5 thousand dong is… thousand",
+     "answer": 15,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "💵10.000 + 💵5.000"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "20 thousand minus 7 thousand dong is… thousand",
+     "answer": 13,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "💵20.000 − 7.000"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "How many centimetres in 1 metre?",
+     "choices": [
+      {
+       "text": "100"
+      },
+      {
+       "text": "10"
+      },
+      {
+       "text": "1000"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "📏"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which is longer?",
+     "choices": [
+      {
+       "text": "2 metres"
+      },
+      {
+       "text": "50 centimetres"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A notebook costs 8 thousand dong. A ruler costs 4 thousand dong.",
+    "vi": "Một quyển vở giá 8 nghìn đồng. Một cái thước giá 4 nghìn đồng.",
+    "img": "📓 8.000đ 📏 4.000đ",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many thousand dong for both?",
+     "answer": 12,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "💵10.000",
+     "say": "It costs ten thousand dong.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "ten thousand dong",
+      "10000 dong"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "📏",
+     "say": "One metre is one hundred centimetres.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "1 metre is 100 centimetres"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -29,6 +29,14 @@ def slug(s):
     return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')[:36] or 'x'
 
 
+def speakable(t):
+    """Câu cho máy đọc: đổi dấu toán thành chữ, bỏ emoji/ký hiệu máy không đọc được."""
+    for a, b in (('−', ' minus '), ('×', ' times '), ('÷', ' divided by '), ('+', ' plus '), ('=', ' equals '), ('…', '...'), ('’', "'")):
+        t = t.replace(a, b)
+    t = ''.join(ch for ch in t if ord(ch) < 128)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
 def parse(path):
     out, cur = [], None
     for raw in open(path, encoding='utf-8'):
@@ -55,6 +63,9 @@ def build(g, u, vi):
 
     def say(text, voice='sam', speed=0.85, name=None):
         f = 'audio/' + (name or slug(text)) + '.mp3'
+        text = speakable(text)
+        if not text:
+            raise SystemExit(f'{pid}: câu đọc rỗng ({name})')
         for t in tts:
             if t['file'] == f:
                 if t['text'] != text:
@@ -82,7 +93,9 @@ def build(g, u, vi):
     talk = [{'id': 'or-1', 'type': 'order', 'prompt': 'Make the sentence.', 'promptVi': 'Xếp thành câu.', 'words': u['O'].split()}]
     for i, f in enumerate(u['F']):
         pr, im, sent, ch, ans = [x.strip() for x in f.split('|')]
-        a = {'id': f'fi-{i + 1}', 'type': 'fill', 'prompt': pr, 'promptVi': 'Chọn từ đúng.', 'sentence': sent, 'choices': [c.strip() for c in ch.split('/')], 'answer': int(ans), 'audio': say(pr, name=f'q-fi-{i + 1}')}
+        if not speakable(pr):
+            pr = 'Choose the word.'
+        a = {'id': f'fi-{i + 1}', 'type': 'fill', 'prompt': pr, 'promptVi': 'Chọn từ đúng.', 'sentence': sent, 'choices': [c.strip() for c in ch.split('/')], 'answer': int(ans), 'audio': say(sent.replace('___', 'blank') if pr == 'Choose the word.' else pr, name=f'q-fi-{i + 1}')}
         if im:
             a['img'] = im
         talk.append(a)

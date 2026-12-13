@@ -1,0 +1,319 @@
+{
+ "id": "m-g2-lines-quads",
+ "strand": "C",
+ "grade": "g2",
+ "title": "Lines, quadrilaterals",
+ "titleVi": "Đường thẳng, tứ giác",
+ "emoji": "📐",
+ "region": "clock-tower-town",
+ "words": [
+  {
+   "word": "line",
+   "vi": "đường thẳng",
+   "img": "➖",
+   "audio": "audio/w-line.mp3"
+  },
+  {
+   "word": "straight line",
+   "vi": "đường thẳng",
+   "img": "📏",
+   "audio": "audio/w-straight-line.mp3"
+  },
+  {
+   "word": "curve",
+   "vi": "đường cong",
+   "img": "〰️",
+   "audio": "audio/w-curve.mp3"
+  },
+  {
+   "word": "quadrilateral",
+   "vi": "hình tứ giác",
+   "img": "▱",
+   "audio": "audio/w-quadrilateral.mp3"
+  },
+  {
+   "word": "point",
+   "vi": "điểm",
+   "img": "•",
+   "audio": "audio/w-point.mp3"
+  },
+  {
+   "word": "side",
+   "vi": "cạnh",
+   "img": "📐",
+   "audio": "audio/w-side.mp3"
+  }
+ ],
+ "patterns": [
+  "A quadrilateral has ___ sides.",
+  "Join point ___ and point ___."
+ ],
+ "review": "Tìm hình tứ giác trong nhà: cửa, sách, bàn.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Straight line, curvy line, draw them all!",
+     "Four sides make a quadrilateral!",
+     "Point A, point B, join them with a line!",
+     "Shapes and lines, they look so fine!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "line",
+     "vi": "đường thẳng",
+     "img": "➖",
+     "audio": "audio/w-line.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "straight line",
+     "vi": "đường thẳng",
+     "img": "📏",
+     "audio": "audio/w-straight-line.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "curve",
+     "vi": "đường cong",
+     "img": "〰️",
+     "audio": "audio/w-curve.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "quadrilateral",
+     "vi": "hình tứ giác",
+     "img": "▱",
+     "audio": "audio/w-quadrilateral.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "point",
+     "vi": "điểm",
+     "img": "•",
+     "audio": "audio/w-point.mp3"
+    },
+    {
+     "id": "fc-5",
+     "type": "flashcard",
+     "word": "side",
+     "vi": "cạnh",
+     "img": "📐",
+     "audio": "audio/w-side.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "➖"
+       },
+       "right": "straight line"
+      },
+      {
+       "left": {
+        "text": "〰️"
+       },
+       "right": "curve"
+      },
+      {
+       "left": {
+        "text": "▱"
+       },
+       "right": "quadrilateral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "How many sides does this shape have?",
+     "vi": "Hình này có mấy cạnh?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "One, two, three, four. Four sides.",
+     "vi": "Một, hai, ba, bốn. Bốn cạnh.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "So it's a quadrilateral.",
+     "vi": "Vậy nó là hình tứ giác.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Squares and rectangles are quadrilaterals too!",
+     "vi": "Hình vuông và hình chữ nhật cũng là tứ giác!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "A",
+      "quadrilateral",
+      "has",
+      "four",
+      "sides."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It has ___ sides.",
+     "choices": [
+      "four",
+      "three"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "▱"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many points do you need to draw a line?",
+     "answer": 2,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "•—•"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "How many sides do 2 quadrilaterals have in all?",
+     "answer": 8,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "▱▱"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which one is a curve?",
+     "choices": [
+      {
+       "text": "〰️"
+      },
+      {
+       "text": "➖"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which shape is a quadrilateral?",
+     "choices": [
+      {
+       "text": "🔺"
+      },
+      {
+       "text": "🟥"
+      },
+      {
+       "text": "🔵"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Nam draws 3 quadrilaterals and 1 triangle.",
+    "vi": "Nam vẽ 3 hình tứ giác và 1 hình tam giác.",
+    "img": "▱▱▱🔺",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many sides are there in all?",
+     "answer": 15,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "▱",
+     "say": "A quadrilateral has four sides.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "quadrilateral four sides",
+      "4 sides"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "➖",
+     "say": "This is a straight line.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "straight line"
+     ]
+    }
+   ]
+  }
+ ]
+}

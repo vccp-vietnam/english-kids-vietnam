@@ -1,0 +1,331 @@
+{
+ "id": "m-g2-odd-even",
+ "strand": "C",
+ "grade": "g2",
+ "title": "Odd and even",
+ "titleVi": "Số chẵn, số lẻ",
+ "emoji": "⚫",
+ "region": "clock-tower-town",
+ "words": [
+  {
+   "word": "odd",
+   "vi": "số lẻ",
+   "img": "1️⃣",
+   "audio": "audio/w-odd.mp3"
+  },
+  {
+   "word": "even",
+   "vi": "số chẵn",
+   "img": "2️⃣",
+   "audio": "audio/w-even.mp3"
+  },
+  {
+   "word": "pair",
+   "vi": "cặp, đôi",
+   "img": "🧦",
+   "audio": "audio/w-pair.mp3"
+  },
+  {
+   "word": "number",
+   "vi": "số",
+   "img": "🔢",
+   "audio": "audio/w-number.mp3"
+  },
+  {
+   "word": "every other",
+   "vi": "cách một",
+   "img": "⏭️",
+   "audio": "audio/w-every-other.mp3"
+  }
+ ],
+ "patterns": [
+  "___ is an odd / even number.",
+  "Even numbers end in 0, 2, 4, 6, 8."
+ ],
+ "review": "Khi xếp giày dép thành đôi, hỏi con \"Odd or even?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Two, four, six, eight, ten!",
+     "Even numbers, count again!",
+     "One, three, five, seven, nine!",
+     "Odd numbers, they're just fine!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "odd",
+     "vi": "số lẻ",
+     "img": "1️⃣",
+     "audio": "audio/w-odd.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "even",
+     "vi": "số chẵn",
+     "img": "2️⃣",
+     "audio": "audio/w-even.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "pair",
+     "vi": "cặp, đôi",
+     "img": "🧦",
+     "audio": "audio/w-pair.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "number",
+     "vi": "số",
+     "img": "🔢",
+     "audio": "audio/w-number.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "every other",
+     "vi": "cách một",
+     "img": "⏭️",
+     "audio": "audio/w-every-other.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "2"
+       },
+       "right": "even"
+      },
+      {
+       "left": {
+        "text": "7"
+       },
+       "right": "odd"
+      },
+      {
+       "left": {
+        "text": "🧦🧦"
+       },
+       "right": "pair"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Is 8 odd or even?",
+     "vi": "Số 8 là số lẻ hay chẵn?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's even. Eight socks make four pairs.",
+     "vi": "Số chẵn. Tám chiếc tất ghép được bốn đôi.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And 5?",
+     "vi": "Còn số 5?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Five is odd. One sock is alone!",
+     "vi": "Năm là số lẻ. Một chiếc tất bị lẻ!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Eight",
+      "is",
+      "an",
+      "even",
+      "number."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "6",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Six is an ___ number.",
+     "choices": [
+      "even",
+      "odd"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "6"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Is 9 odd or even?",
+     "choices": [
+      {
+       "text": "odd"
+      },
+      {
+       "text": "even"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "9"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Is 14 odd or even?",
+     "choices": [
+      {
+       "text": "odd"
+      },
+      {
+       "text": "even"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "14"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "Which number is even?",
+     "choices": [
+      {
+       "text": "21"
+      },
+      {
+       "text": "30"
+      },
+      {
+       "text": "17"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-3.mp3"
+    },
+    {
+     "id": "ch-4",
+     "type": "choice",
+     "prompt": "Which number is odd?",
+     "choices": [
+      {
+       "text": "45"
+      },
+      {
+       "text": "52"
+      },
+      {
+       "text": "68"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-4.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Mai has 11 sweets. She wants to share them with Lan equally.",
+    "vi": "Mai có 11 cái kẹo, muốn chia đều cho Lan và mình.",
+    "img": "🍬×11",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "Can they share equally?",
+     "choices": [
+      {
+       "text": "No, 11 is odd."
+      },
+      {
+       "text": "Yes, 11 is even."
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "8",
+     "say": "Eight is an even number.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "8 is even"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "7",
+     "say": "Seven is an odd number.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "7 is odd"
+     ]
+    }
+   ]
+  }
+ ]
+}

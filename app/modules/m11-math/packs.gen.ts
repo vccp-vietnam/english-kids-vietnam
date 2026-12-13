@@ -24,5 +24,18 @@ export const MATH_PACKS: Record<string, Record<string, string>> = {
   "O'clock and days of the week": "m-g1-oclock-days",
   "Left, right, above, below": "m-g1-left-right",
   "Pictograms": "m-g1-pictograms"
+ },
+ "g2": {
+  "Numbers to 1000": "m-g2-numbers-1000",
+  "Odd and even": "m-g2-odd-even",
+  "Adding and subtracting to 100 with regrouping": "m-g2-regrouping",
+  "Multiplication: 2 and 5": "m-g2-times-2-5",
+  "Division: 2 and 5": "m-g2-divide-2-5",
+  "Lines, quadrilaterals": "m-g2-lines-quads",
+  "Kilograms and litres": "m-g2-kg-litres",
+  "Metres and money": "m-g2-metres-money",
+  "Calendar": "m-g2-calendar",
+  "Paths and directions": "m-g2-paths",
+  "Tally charts": "m-g2-tally"
  }
 };

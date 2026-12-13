@@ -1,0 +1,298 @@
+{
+ "id": "m-g2-times-2-5",
+ "strand": "C",
+ "grade": "g2",
+ "title": "Multiplication: 2 and 5",
+ "titleVi": "Phép nhân: bảng 2, bảng 5",
+ "emoji": "✖️",
+ "region": "clock-tower-town",
+ "words": [
+  {
+   "word": "times",
+   "vi": "nhân",
+   "img": "✖️",
+   "audio": "audio/w-times.mp3"
+  },
+  {
+   "word": "multiply",
+   "vi": "phép nhân",
+   "img": "✖️",
+   "audio": "audio/w-multiply.mp3"
+  },
+  {
+   "word": "groups of",
+   "vi": "nhóm gồm",
+   "img": "⭕",
+   "audio": "audio/w-groups-of.mp3"
+  },
+  {
+   "word": "twice",
+   "vi": "gấp đôi",
+   "img": "2️⃣",
+   "audio": "audio/w-twice.mp3"
+  },
+  {
+   "word": "equals",
+   "vi": "bằng",
+   "img": "🟰",
+   "audio": "audio/w-equals.mp3"
+  }
+ ],
+ "patterns": [
+  "___ times ___ is ___.",
+  "___ groups of ___."
+ ],
+ "review": "Đọc bảng nhân 2, 5 bằng tiếng Anh như bài chant mỗi tối.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Two, four, six, eight, ten!",
+     "Two times table, sing it again!",
+     "Five, ten, fifteen, twenty, twenty-five!",
+     "Five times table makes us feel alive!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "times",
+     "vi": "nhân",
+     "img": "✖️",
+     "audio": "audio/w-times.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "multiply",
+     "vi": "phép nhân",
+     "img": "✖️",
+     "audio": "audio/w-multiply.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "groups of",
+     "vi": "nhóm gồm",
+     "img": "⭕",
+     "audio": "audio/w-groups-of.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "twice",
+     "vi": "gấp đôi",
+     "img": "2️⃣",
+     "audio": "audio/w-twice.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "equals",
+     "vi": "bằng",
+     "img": "🟰",
+     "audio": "audio/w-equals.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "×"
+       },
+       "right": "times"
+      },
+      {
+       "left": {
+        "text": "2 × 5"
+       },
+       "right": "ten"
+      },
+      {
+       "left": {
+        "text": "5 × 3"
+       },
+       "right": "fifteen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "How many legs do three birds have?",
+     "vi": "Ba con chim có bao nhiêu cái chân?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Each bird has two legs. Three times two is six.",
+     "vi": "Mỗi con có hai chân. Ba nhân hai bằng sáu.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "How many fingers on four hands?",
+     "vi": "Bốn bàn tay có mấy ngón?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Four times five is twenty!",
+     "vi": "Bốn nhân năm bằng hai mươi!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Four",
+      "times",
+      "five",
+      "is",
+      "twenty."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Three times five is ___.",
+     "choices": [
+      "fifteen",
+      "eight"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🖐️🖐️🖐️"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "2 times 7 equals…",
+     "answer": 14,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "2 × 7 = ?"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "5 times 6 equals…",
+     "answer": 30,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "5 × 6 = ?"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "2 times 9 equals…",
+     "answer": 18,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "2 × 9 = ?"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "5 times 8 equals…",
+     "choices": [
+      {
+       "text": "40"
+      },
+      {
+       "text": "13"
+      },
+      {
+       "text": "45"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "5 × 8 = ?"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "There are 5 boxes. Each box has 5 cakes.",
+    "vi": "Có 5 hộp. Mỗi hộp có 5 cái bánh.",
+    "img": "📦📦📦📦📦 (🍰×5)",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many cakes are there?",
+     "answer": 25,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "3 × 2 = 6",
+     "say": "Three times two is six.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "3 times 2 is 6"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "4 × 5 = 20",
+     "say": "Four times five is twenty.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "4 times 5 is 20"
+     ]
+    }
+   ]
+  }
+ ]
+}
