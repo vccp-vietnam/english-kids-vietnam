@@ -1,0 +1,32 @@
+/* Thành phần giao diện dùng chung của app (không phải trang thử) */
+.scr { min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: calc(16px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom)); }
+.panel { width: 100%; max-width: 440px; padding: 22px 20px; text-align: center; }
+.panel h1 { font-size: 30px; color: var(--glow); text-shadow: 0 0 14px rgba(125,249,255,.5); margin-bottom: 6px; }
+.panel h2 { font-size: 24px; margin-bottom: 6px; }
+.panel p { color: var(--muted); line-height: 1.5; margin: 6px 0 14px; }
+.kick { font: 700 12px var(--font-body); letter-spacing: .12em; text-transform: uppercase; color: var(--pink); margin: 0 0 4px; }
+.stepn { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+.dots { display: flex; justify-content: center; gap: 14px; margin: 14px 0 18px; }
+.dots i { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--glow); transition: background .15s, transform .15s; }
+.dots i.on { background: var(--glow); box-shadow: 0 0 12px var(--glow); transform: scale(1.1); }
+.dots.shake { animation: shake .4s; }
+@keyframes shake { 20%, 60% { transform: translateX(-10px); } 40%, 80% { transform: translateX(10px); } }
+.keypad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 300px; margin: 0 auto; }
+.keypad button { height: 64px; border-radius: 20px; border: 1px solid var(--glass-line); background: rgba(255,255,255,.07); color: var(--text); font: 800 26px var(--font-title); cursor: pointer; }
+.keypad button:active { background: rgba(125,249,255,.25); }
+.keypad button:disabled { opacity: .35; }
+.wide { width: 100%; margin-top: 14px; }
+.field { width: 100%; padding: 14px; border-radius: 14px; border: 1px solid var(--glass-line); background: rgba(3,8,32,.6); color: var(--text); font: 16px var(--font-body); margin: 6px 0; }
+select.field { appearance: none; }
+.code { font: 800 34px var(--font-title); letter-spacing: .12em; color: var(--star); text-shadow: 0 0 16px rgba(255,214,107,.5); padding: 14px; border-radius: 18px; border: 2px dashed rgba(255,214,107,.6); margin: 8px 0; user-select: all; }
+.check { display: flex; gap: 10px; align-items: flex-start; text-align: left; margin: 12px 0; cursor: pointer; }
+.check input { width: 24px; height: 24px; accent-color: var(--lime); flex: none; }
+.note { font-size: 13px; color: var(--muted); }
+.err { color: var(--pink); font-weight: 700; min-height: 1.4em; margin: 6px 0; }
+.link { background: none; border: 0; color: var(--glow); font: 700 15px var(--font-body); padding: 10px; cursor: pointer; text-decoration: underline; min-height: 44px; }
+.choice { display: flex; gap: 12px; align-items: center; width: 100%; text-align: left; padding: 14px; border-radius: 16px; border: 1px solid var(--glass-line); background: rgba(255,255,255,.05); color: var(--text); font: inherit; margin: 8px 0; cursor: pointer; }
+.choice b { display: block; }
+.choice small { color: var(--muted); }
+.choice .ic { font-size: 28px; }
+.big-timer { font: 800 52px var(--font-title); color: var(--star); }
+.mascot { width: 110px; height: 110px; filter: drop-shadow(0 8px 18px rgba(125,249,255,.35)); }
