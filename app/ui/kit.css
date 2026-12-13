@@ -30,3 +30,21 @@ select.field { appearance: none; }
 .choice .ic { font-size: 28px; }
 .big-timer { font: 800 52px var(--font-title); color: var(--star); }
 .mascot { width: 110px; height: 110px; filter: drop-shadow(0 8px 18px rgba(125,249,255,.35)); }
+.islands { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 10px; width: 100%; max-width: 480px; margin: 10px auto; }
+.isl { position: relative; background: none; border: 0; color: var(--text); cursor: pointer; padding: 0; display: flex; flex-direction: column; align-items: center; animation: float 4s ease-in-out infinite; }
+.isl:nth-child(2n) { animation-delay: -2s; }
+.isl svg { width: 100%; max-width: 180px; height: auto; display: block; }
+.isl .av { position: absolute; top: 2px; font-size: 64px; filter: drop-shadow(0 6px 10px rgba(0,0,0,.4)); }
+.isl b { font: 800 24px var(--font-title); margin-top: -6px; text-shadow: 0 0 12px rgba(125,249,255,.5); }
+.isl small { color: var(--muted); font-size: 13px; }
+.isl.add .av { font-size: 48px; opacity: .8; top: 14px; }
+@keyframes float { 50% { transform: translateY(-8px); } }
+.avatars { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; margin: 8px 0; }
+.avatars button { aspect-ratio: 1; font-size: 30px; border-radius: 14px; border: 2px solid transparent; background: rgba(255,255,255,.06); cursor: pointer; }
+.avatars button.on { border-color: var(--glow); box-shadow: 0 0 12px rgba(125,249,255,.5); }
+.grades { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 8px 0; }
+.grades button { min-height: 48px; border-radius: 14px; border: 1px solid var(--glass-line); background: none; color: var(--text); font: 700 16px var(--font-body); cursor: pointer; }
+.grades button.on { background: var(--glow); color: #062033; }
+.lbl { text-align: left; font-size: 14px; color: var(--muted); margin: 12px 0 2px; }
+.title-kid { font: 800 34px var(--font-title); color: var(--glow); text-shadow: 0 0 18px rgba(125,249,255,.6); text-align: center; margin: 0; }
+@media (prefers-reduced-motion: reduce) { .isl { animation: none; } }
