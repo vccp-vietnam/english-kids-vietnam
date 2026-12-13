@@ -1,0 +1,197 @@
+{
+ "id": "s-wind",
+ "pack": "lib-s-wind",
+ "title": "What Is Wind?",
+ "titleVi": "Gió là gì?",
+ "emoji": "🌬️",
+ "level": "g2",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "We can't see wind, but we can feel it and see what it does.",
+  "vi": "Ta không nhìn thấy gió, nhưng cảm nhận được và thấy gió làm gì.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "wind",
+   "vi": "gió",
+   "img": "🌬️",
+   "audio": "audio/w-wind.mp3"
+  },
+  {
+   "word": "air",
+   "vi": "không khí",
+   "img": "💨",
+   "audio": "audio/w-air.mp3"
+  },
+  {
+   "word": "kite",
+   "vi": "con diều",
+   "img": "🪁",
+   "audio": "audio/w-kite.mp3"
+  },
+  {
+   "word": "feel",
+   "vi": "cảm nhận",
+   "img": "🤲",
+   "audio": "audio/w-feel.mp3"
+  },
+  {
+   "word": "strong",
+   "vi": "mạnh",
+   "img": "💪",
+   "audio": "audio/w-strong.mp3"
+  },
+  {
+   "word": "storm",
+   "vi": "bão",
+   "img": "⛈️",
+   "audio": "audio/w-storm.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "@pu 🪁+ @lucky ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu flies a kite on the hill. It goes up high.",
+     "vi": "Pu thả diều trên đồi. Diều bay lên cao.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "sam",
+     "en": "What pushes the kite? I can't see anything!",
+     "vi": "Cái gì đẩy con diều? Tớ có thấy gì đâu!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "^💨 🌳+ @pu",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "It's the wind! Wind is air that moves.",
+     "vi": "Đó là gió! Gió là không khí chuyển động.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "^💨 🌳 🍃 🍃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "We can't see the wind. But we see leaves dance and trees move.",
+     "vi": "Mình không nhìn thấy gió. Nhưng thấy lá nhảy múa và cây đung đưa.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sea",
+   "art": "⛵+ ^💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Wind pushes boats on the sea.",
+     "vi": "Gió đẩy thuyền trên biển.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "🌀+ ^⛈️ 🏠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A very strong wind is a storm. Stay inside when there is a storm!",
+     "vi": "Gió rất mạnh là bão. Có bão thì ở trong nhà nhé!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "@lucky 🪁 ~😄 @pu",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky feels the wind on his face. \"Hello, wind!\"",
+     "vi": "Lucky cảm nhận gió trên mặt. \"Chào gió nhé!\"",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-wind-q1",
+   "type": "choice",
+   "prompt": "What is wind?",
+   "promptVi": "Gió là gì?",
+   "img": "🌬️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "💨"
+    },
+    {
+     "img": "💧"
+    },
+    {
+     "img": "🔥"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-wind-q2",
+   "type": "choice",
+   "prompt": "What does the wind push?",
+   "promptVi": "Gió đẩy cái gì?",
+   "img": "💨",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🪁"
+    },
+    {
+     "img": "🏠"
+    },
+    {
+     "img": "🪨"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-wind-q3",
+   "type": "choice",
+   "prompt": "What do we do in a storm?",
+   "promptVi": "Khi có bão mình làm gì?",
+   "img": "⛈️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🏊"
+    },
+    {
+     "img": "🏠"
+    },
+    {
+     "img": "🪁"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "science"
+}

@@ -1,0 +1,203 @@
+{
+ "id": "s-food-groups",
+ "pack": "lib-s-food-groups",
+ "title": "A Rainbow Plate",
+ "titleVi": "Đĩa cơm cầu vồng",
+ "emoji": "🥗",
+ "level": "g2",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Eat many kinds of food every day to grow healthy and strong.",
+  "vi": "Ăn nhiều loại thức ăn mỗi ngày để lớn lên khỏe mạnh.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rice",
+   "vi": "cơm",
+   "img": "🍚",
+   "audio": "audio/w-rice.mp3"
+  },
+  {
+   "word": "meat",
+   "vi": "thịt",
+   "img": "🍗",
+   "audio": "audio/w-meat.mp3"
+  },
+  {
+   "word": "vegetables",
+   "vi": "rau",
+   "img": "🥬",
+   "audio": "audio/w-vegetables.mp3"
+  },
+  {
+   "word": "fruit",
+   "vi": "hoa quả",
+   "img": "🍎",
+   "audio": "audio/w-fruit.mp3"
+  },
+  {
+   "word": "milk",
+   "vi": "sữa",
+   "img": "🥛",
+   "audio": "audio/w-milk.mp3"
+  },
+  {
+   "word": "healthy",
+   "vi": "khỏe mạnh",
+   "img": "💪",
+   "audio": "audio/w-healthy.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "@lucky 🍟+ 🍟 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky wants to eat only chips.",
+     "vi": "Lucky chỉ muốn ăn khoai chiên.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "👩 🍽️+ @lucky",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Let's make a rainbow plate,\" says Mom.",
+     "vi": "\"Mình làm đĩa cơm cầu vồng nhé,\" mẹ nói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🍚+ 🍞 @pu ~⚡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Rice and bread give us energy to run and play.",
+     "vi": "Cơm và bánh mì cho ta năng lượng để chạy nhảy.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🍗 🐟 🥚 🫘 @pu ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Meat, fish, eggs and beans help us grow strong.",
+     "vi": "Thịt, cá, trứng và đậu giúp ta lớn khỏe.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🥬 🥕 🍎 🍌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Vegetables and fruit keep us healthy.",
+     "vi": "Rau và hoa quả giữ cho ta khỏe mạnh.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🥛+ 🦴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Milk helps our bones and teeth.",
+     "vi": "Sữa tốt cho xương và răng.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky 🍽️+ ~😋 @pu",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "My plate has every color! Yum!",
+     "vi": "Đĩa của tớ có đủ màu! Ngon quá!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-food-groups-q1",
+   "type": "choice",
+   "prompt": "What gives us energy?",
+   "promptVi": "Cái gì cho ta năng lượng?",
+   "img": "⚡",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🥤"
+    },
+    {
+     "img": "🍬"
+    },
+    {
+     "img": "🍚"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-food-groups-q2",
+   "type": "choice",
+   "prompt": "What helps our bones?",
+   "promptVi": "Cái gì tốt cho xương?",
+   "img": "🦴",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🍭"
+    },
+    {
+     "img": "🥛"
+    },
+    {
+     "img": "🍟"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-food-groups-q3",
+   "type": "choice",
+   "prompt": "What does Lucky want at first?",
+   "promptVi": "Lúc đầu Lucky muốn ăn gì?",
+   "img": "🐲",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🍟"
+    },
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🥬"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

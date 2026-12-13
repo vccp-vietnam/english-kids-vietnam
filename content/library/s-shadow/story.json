@@ -1,0 +1,182 @@
+{
+ "id": "s-shadow",
+ "pack": "lib-s-shadow",
+ "title": "My Shadow",
+ "titleVi": "Cái bóng của tớ",
+ "emoji": "👤",
+ "level": "k",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When something blocks the light, it makes a shadow.",
+  "vi": "Khi có vật chắn ánh sáng, nó tạo ra cái bóng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "shadow",
+   "vi": "cái bóng",
+   "img": "👤",
+   "audio": "audio/w-shadow.mp3"
+  },
+  {
+   "word": "light",
+   "vi": "ánh sáng",
+   "img": "💡",
+   "audio": "audio/w-light.mp3"
+  },
+  {
+   "word": "sun",
+   "vi": "mặt trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3"
+  },
+  {
+   "word": "dark",
+   "vi": "tối",
+   "img": "🌑",
+   "audio": "audio/w-dark.mp3"
+  },
+  {
+   "word": "follow",
+   "vi": "đi theo",
+   "img": "👣",
+   "audio": "audio/w-follow.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "^☀️+ @pu ~😮 👤",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Who is that? It follows me!",
+     "vi": "Ai thế? Nó cứ đi theo tớ!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^☀️ @lucky ~😆 @pu",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "It is your shadow, Pu!",
+     "vi": "Đó là cái bóng của cậu đấy, Pu!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^☀️+ @pu 👤 ^⬆️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu jumps. The shadow jumps too.",
+     "vi": "Pu nhảy. Cái bóng cũng nhảy.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^☀️+ @pu 🌳+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun is up. Pu blocks the light. That makes a shadow.",
+     "vi": "Mặt trời chiếu. Pu chắn ánh sáng. Thế là có cái bóng.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^☁️+ @pu ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A cloud covers the sun. Where is the shadow?",
+     "vi": "Một đám mây che mặt trời. Cái bóng đâu rồi?",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "💡+ ✋ 🐰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At night, Lucky makes a rabbit shadow with his hands!",
+     "vi": "Buổi tối, Lucky dùng tay làm bóng con thỏ!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-shadow-q1",
+   "type": "choice",
+   "prompt": "What makes a shadow?",
+   "promptVi": "Cái gì tạo ra cái bóng?",
+   "img": "👤",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "💧"
+    },
+    {
+     "img": "🌧️"
+    },
+    {
+     "img": "☀️"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-shadow-q2",
+   "type": "choice",
+   "prompt": "Does the shadow jump?",
+   "promptVi": "Cái bóng có nhảy không?",
+   "img": "⬆️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "👍"
+    },
+    {
+     "img": "👎"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-shadow-q3",
+   "type": "choice",
+   "prompt": "What shadow does Lucky make?",
+   "promptVi": "Lucky làm bóng con gì?",
+   "img": "✋",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐰"
+    },
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🐘"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}
