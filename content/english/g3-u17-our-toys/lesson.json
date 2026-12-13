@@ -1,0 +1,554 @@
+{
+ "id": "g3-u17",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 17,
+ "title": "Our toys",
+ "titleVi": "Đồ chơi của chúng mình",
+ "emoji": "🧸",
+ "words": [
+  {
+   "word": "doll",
+   "vi": "búp bê",
+   "img": "🪆",
+   "audio": "audio/w-doll.mp3",
+   "tags": []
+  },
+  {
+   "word": "car",
+   "vi": "ô tô",
+   "img": "🚗",
+   "audio": "audio/w-car.mp3",
+   "tags": []
+  },
+  {
+   "word": "ball",
+   "vi": "quả bóng",
+   "img": "⚽",
+   "audio": "audio/w-ball.mp3",
+   "tags": []
+  },
+  {
+   "word": "kite",
+   "vi": "con diều",
+   "img": "🪁",
+   "audio": "audio/w-kite.mp3",
+   "tags": []
+  },
+  {
+   "word": "robot",
+   "vi": "người máy",
+   "img": "🤖",
+   "audio": "audio/w-robot.mp3",
+   "tags": []
+  },
+  {
+   "word": "teddy bear",
+   "vi": "gấu bông",
+   "img": "🧸",
+   "audio": "audio/w-teddy-bear.mp3",
+   "tags": []
+  },
+  {
+   "word": "ship",
+   "vi": "con tàu",
+   "img": "🚢",
+   "audio": "audio/w-ship.mp3",
+   "tags": []
+  },
+  {
+   "word": "plane",
+   "vi": "máy bay",
+   "img": "✈️",
+   "audio": "audio/w-plane.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Does he / she have a ___? – Yes, he / she does.",
+  "I have ___ ___s."
+ ],
+ "review": "Cùng con xếp đồ chơi, đếm và nói \"I have three cars\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Toys, toys, I love my toys!",
+     "A doll, a car, for girls and boys!",
+     "Does she have a kite? Yes, she does!",
+     "Does he have a robot? Yes, he does!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-doll",
+     "type": "flashcard",
+     "word": "doll",
+     "vi": "búp bê",
+     "img": "🪆",
+     "audio": "audio/w-doll.mp3"
+    },
+    {
+     "id": "fc-car",
+     "type": "flashcard",
+     "word": "car",
+     "vi": "ô tô",
+     "img": "🚗",
+     "audio": "audio/w-car.mp3"
+    },
+    {
+     "id": "fc-ball",
+     "type": "flashcard",
+     "word": "ball",
+     "vi": "quả bóng",
+     "img": "⚽",
+     "audio": "audio/w-ball.mp3"
+    },
+    {
+     "id": "fc-kite",
+     "type": "flashcard",
+     "word": "kite",
+     "vi": "con diều",
+     "img": "🪁",
+     "audio": "audio/w-kite.mp3"
+    },
+    {
+     "id": "fc-robot",
+     "type": "flashcard",
+     "word": "robot",
+     "vi": "người máy",
+     "img": "🤖",
+     "audio": "audio/w-robot.mp3"
+    },
+    {
+     "id": "fc-teddy-bear",
+     "type": "flashcard",
+     "word": "teddy bear",
+     "vi": "gấu bông",
+     "img": "🧸",
+     "audio": "audio/w-teddy-bear.mp3"
+    },
+    {
+     "id": "fc-ship",
+     "type": "flashcard",
+     "word": "ship",
+     "vi": "con tàu",
+     "img": "🚢",
+     "audio": "audio/w-ship.mp3"
+    },
+    {
+     "id": "fc-plane",
+     "type": "flashcard",
+     "word": "plane",
+     "vi": "máy bay",
+     "img": "✈️",
+     "audio": "audio/w-plane.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🪆"
+       },
+       "right": "doll"
+      },
+      {
+       "left": {
+        "img": "🚗"
+       },
+       "right": "car"
+      },
+      {
+       "left": {
+        "img": "⚽"
+       },
+       "right": "ball"
+      },
+      {
+       "left": {
+        "img": "🪁"
+       },
+       "right": "kite"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-robot.mp3",
+     "choices": [
+      {
+       "img": "🤖"
+      },
+      {
+       "img": "🧸"
+      },
+      {
+       "img": "🪆"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-teddy-bear.mp3",
+     "choices": [
+      {
+       "img": "🪁"
+      },
+      {
+       "img": "✈️"
+      },
+      {
+       "img": "🧸"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Look at my toys, Pu!",
+     "vi": "Nhìn đồ chơi của mình này Pu!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Wow! You have three dolls.",
+     "vi": "Ồ! Bạn có ba con búp bê.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Does your brother have a robot?",
+     "vi": "Anh trai bạn có người máy không?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes, he does. He has two robots.",
+     "vi": "Có. Anh ấy có hai người máy.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Cool!",
+     "vi": "Tuyệt quá!",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Does",
+      "she",
+      "have",
+      "a",
+      "kite?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "have",
+      "two",
+      "cars."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🚗🚗🚗",
+     "sentence": "I have three ___.",
+     "choices": [
+      "cars",
+      "car"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "👧🪁",
+     "sentence": "Does she have a kite? Yes, she ___.",
+     "choices": [
+      "does",
+      "is"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /aɪ/ và /eɪ/",
+   "note": "kite /aɪ/ khác plane /eɪ/; kéo dài nguyên âm đôi.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-kite.mp3",
+     "choices": [
+      {
+       "img": "🪁",
+       "text": "kite"
+      },
+      {
+       "img": "✈️",
+       "text": "plane"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-bike.mp3",
+     "choices": [
+      {
+       "img": "🚆",
+       "text": "train"
+      },
+      {
+       "img": "🚲",
+       "text": "bike"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-plane.mp3",
+     "choices": [
+      {
+       "img": "🪁",
+       "text": "kite"
+      },
+      {
+       "img": "✈️",
+       "text": "plane"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-train.mp3",
+     "choices": [
+      {
+       "img": "🚲",
+       "text": "bike"
+      },
+      {
+       "img": "🚆",
+       "text": "train"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "5️⃣",
+     "audio": "audio/p-five.mp3",
+     "say": "five"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🎂",
+     "audio": "audio/p-cake.mp3",
+     "say": "cake"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🧸",
+     "audio": "audio/s1.mp3",
+     "say": "I have a teddy bear.",
+     "promptVi": "Nói: Mình có gấu bông"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "⚽",
+     "audio": "audio/s2.mp3",
+     "say": "Does he have a ball?",
+     "promptVi": "Hỏi: Bạn ấy có bóng không?"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s3.mp3",
+     "say": "Yes, he does.",
+     "promptVi": "Trả lời: Có"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "✈️✈️",
+     "audio": "audio/s4.mp3",
+     "say": "I have two planes.",
+     "promptVi": "Nói: Mình có hai máy bay"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Does she have a doll?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "👧🪆",
+     "choices": [
+      {
+       "text": "Yes, she does."
+      },
+      {
+       "text": "No, she doesn't."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "How many ships do you have?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🚢🚢",
+     "choices": [
+      {
+       "text": "I have two ships."
+      },
+      {
+       "text": "I have a ship."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🤖"
+       },
+       "right": "robot"
+      },
+      {
+       "left": {
+        "img": "🧸"
+       },
+       "right": "teddy bear"
+      },
+      {
+       "left": {
+        "img": "🚢"
+       },
+       "right": "ship"
+      },
+      {
+       "left": {
+        "img": "✈️"
+       },
+       "right": "plane"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-car.mp3",
+     "choices": [
+      {
+       "img": "🚗"
+      },
+      {
+       "img": "🧸"
+      },
+      {
+       "img": "⚽"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

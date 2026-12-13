@@ -1,0 +1,540 @@
+{
+ "id": "g3-u14",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 14,
+ "title": "My bedroom",
+ "titleVi": "Phòng ngủ của em",
+ "emoji": "🛏️",
+ "words": [
+  {
+   "word": "bed",
+   "vi": "giường",
+   "img": "🛏️",
+   "audio": "audio/w-bed.mp3",
+   "tags": []
+  },
+  {
+   "word": "chair",
+   "vi": "ghế",
+   "img": "🪑",
+   "audio": "audio/w-chair.mp3",
+   "tags": []
+  },
+  {
+   "word": "desk",
+   "vi": "bàn học",
+   "img": "🗄️",
+   "audio": "audio/w-desk.mp3",
+   "tags": []
+  },
+  {
+   "word": "door",
+   "vi": "cửa ra vào",
+   "img": "🚪",
+   "audio": "audio/w-door.mp3",
+   "tags": []
+  },
+  {
+   "word": "window",
+   "vi": "cửa sổ",
+   "img": "🪟",
+   "audio": "audio/w-window.mp3",
+   "tags": []
+  },
+  {
+   "word": "lamp",
+   "vi": "đèn bàn",
+   "img": "💡",
+   "audio": "audio/w-lamp.mp3",
+   "tags": []
+  },
+  {
+   "word": "picture",
+   "vi": "bức tranh",
+   "img": "🖼️",
+   "audio": "audio/w-picture.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "There's a ___ in the room.",
+  "There are ___ ___s."
+ ],
+ "review": "Cùng con dọn phòng, nói \"There's a bed. There are two pillows.\" để con đếm và nói theo.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "In my bedroom, what can I see?",
+     "There's a bed, a desk for me!",
+     "There are two windows, one big door!",
+     "There's a lamp and a picture more!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-bed",
+     "type": "flashcard",
+     "word": "bed",
+     "vi": "giường",
+     "img": "🛏️",
+     "audio": "audio/w-bed.mp3"
+    },
+    {
+     "id": "fc-chair",
+     "type": "flashcard",
+     "word": "chair",
+     "vi": "ghế",
+     "img": "🪑",
+     "audio": "audio/w-chair.mp3"
+    },
+    {
+     "id": "fc-desk",
+     "type": "flashcard",
+     "word": "desk",
+     "vi": "bàn học",
+     "img": "🗄️",
+     "audio": "audio/w-desk.mp3"
+    },
+    {
+     "id": "fc-door",
+     "type": "flashcard",
+     "word": "door",
+     "vi": "cửa ra vào",
+     "img": "🚪",
+     "audio": "audio/w-door.mp3"
+    },
+    {
+     "id": "fc-window",
+     "type": "flashcard",
+     "word": "window",
+     "vi": "cửa sổ",
+     "img": "🪟",
+     "audio": "audio/w-window.mp3"
+    },
+    {
+     "id": "fc-lamp",
+     "type": "flashcard",
+     "word": "lamp",
+     "vi": "đèn bàn",
+     "img": "💡",
+     "audio": "audio/w-lamp.mp3"
+    },
+    {
+     "id": "fc-picture",
+     "type": "flashcard",
+     "word": "picture",
+     "vi": "bức tranh",
+     "img": "🖼️",
+     "audio": "audio/w-picture.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🛏️"
+       },
+       "right": "bed"
+      },
+      {
+       "left": {
+        "img": "🪑"
+       },
+       "right": "chair"
+      },
+      {
+       "left": {
+        "img": "🗄️"
+       },
+       "right": "desk"
+      },
+      {
+       "left": {
+        "img": "🚪"
+       },
+       "right": "door"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-window.mp3",
+     "choices": [
+      {
+       "img": "🪑"
+      },
+      {
+       "img": "🗄️"
+      },
+      {
+       "img": "🪟"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-lamp.mp3",
+     "choices": [
+      {
+       "img": "💡"
+      },
+      {
+       "img": "🖼️"
+      },
+      {
+       "img": "🪑"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Is this your bedroom, Pu?",
+     "vi": "Đây là phòng ngủ của Pu à?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes, it is. There's a big bed.",
+     "vi": "Đúng vậy. Có một cái giường to.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "There's a lamp on the desk.",
+     "vi": "Có cái đèn trên bàn học.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And there are two windows.",
+     "vi": "Và có hai cửa sổ.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I like your room!",
+     "vi": "Mình thích phòng của bạn!",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "There's",
+      "a",
+      "desk",
+      "in",
+      "the",
+      "room."
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "There",
+      "are",
+      "two",
+      "chairs."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🪑🪑",
+     "sentence": "There ___ two chairs.",
+     "choices": [
+      "are",
+      "is"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "💡",
+     "sentence": "There's a ___ on the desk.",
+     "choices": [
+      "lamp",
+      "door"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm cuối /z/ và /s/",
+   "note": "Số nhiều: beds /z/, lamps /s/; nhớ bật âm cuối.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-beds.mp3",
+     "choices": [
+      {
+       "img": "💡💡",
+       "text": "lamps"
+      },
+      {
+       "img": "🛏️🛏️",
+       "text": "beds"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-doors.mp3",
+     "choices": [
+      {
+       "img": "🚪🚪",
+       "text": "doors"
+      },
+      {
+       "img": "🗄️🗄️",
+       "text": "desks"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-lamps.mp3",
+     "choices": [
+      {
+       "img": "🛏️🛏️",
+       "text": "beds"
+      },
+      {
+       "img": "💡💡",
+       "text": "lamps"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-desks.mp3",
+     "choices": [
+      {
+       "img": "🗄️🗄️",
+       "text": "desks"
+      },
+      {
+       "img": "🚪🚪",
+       "text": "doors"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🪑🪑",
+     "audio": "audio/p-chairs.mp3",
+     "say": "chairs"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "📚",
+     "audio": "audio/p-books.mp3",
+     "say": "books"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🛏️",
+     "audio": "audio/s1.mp3",
+     "say": "There's a bed.",
+     "promptVi": "Nói: Có một cái giường"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🪟🪟",
+     "audio": "audio/s2.mp3",
+     "say": "There are two windows.",
+     "promptVi": "Nói: Có hai cửa sổ"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🖼️",
+     "audio": "audio/s3.mp3",
+     "say": "There's a picture.",
+     "promptVi": "Nói: Có một bức tranh"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "💖",
+     "audio": "audio/s4.mp3",
+     "say": "I like my bedroom.",
+     "promptVi": "Nói: Mình thích phòng ngủ của mình"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "How many chairs are there?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🪑🪑🪑",
+     "choices": [
+      {
+       "text": "There are three chairs."
+      },
+      {
+       "text": "There's a chair."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What's in the room?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🖼️",
+     "choices": [
+      {
+       "text": "There's a picture."
+      },
+      {
+       "text": "There's a lamp."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🪟"
+       },
+       "right": "window"
+      },
+      {
+       "left": {
+        "img": "💡"
+       },
+       "right": "lamp"
+      },
+      {
+       "left": {
+        "img": "🖼️"
+       },
+       "right": "picture"
+      },
+      {
+       "left": {
+        "img": "🛏️"
+       },
+       "right": "bed"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-lamp.mp3",
+     "choices": [
+      {
+       "img": "🖼️"
+      },
+      {
+       "img": "💡"
+      },
+      {
+       "img": "🪟"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,521 @@
+{
+ "id": "g3-u5",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 5,
+ "title": "My hobbies",
+ "titleVi": "Sở thích của em",
+ "emoji": "🎨",
+ "words": [
+  {
+   "word": "dancing",
+   "vi": "nhảy múa",
+   "img": "💃",
+   "audio": "audio/w-dancing.mp3",
+   "tags": []
+  },
+  {
+   "word": "drawing",
+   "vi": "vẽ",
+   "img": "✏️",
+   "audio": "audio/w-drawing.mp3",
+   "tags": []
+  },
+  {
+   "word": "painting",
+   "vi": "tô màu, vẽ tranh",
+   "img": "🎨",
+   "audio": "audio/w-painting.mp3",
+   "tags": []
+  },
+  {
+   "word": "running",
+   "vi": "chạy",
+   "img": "🏃",
+   "audio": "audio/w-running.mp3",
+   "tags": []
+  },
+  {
+   "word": "singing",
+   "vi": "hát",
+   "img": "🎤",
+   "audio": "audio/w-singing.mp3",
+   "tags": []
+  },
+  {
+   "word": "swimming",
+   "vi": "bơi",
+   "img": "🏊",
+   "audio": "audio/w-swimming.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What's your hobby? – It's ___.",
+  "I like ___."
+ ],
+ "review": "Hỏi con \"What's your hobby?\" và kể sở thích của bố mẹ: \"I like cooking!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What's your hobby? Tell me, tell me!",
+     "I like singing, la la la!",
+     "I like dancing, one, two, three!",
+     "Hobbies, hobbies, fun for me!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-dancing",
+     "type": "flashcard",
+     "word": "dancing",
+     "vi": "nhảy múa",
+     "img": "💃",
+     "audio": "audio/w-dancing.mp3"
+    },
+    {
+     "id": "fc-drawing",
+     "type": "flashcard",
+     "word": "drawing",
+     "vi": "vẽ",
+     "img": "✏️",
+     "audio": "audio/w-drawing.mp3"
+    },
+    {
+     "id": "fc-painting",
+     "type": "flashcard",
+     "word": "painting",
+     "vi": "tô màu, vẽ tranh",
+     "img": "🎨",
+     "audio": "audio/w-painting.mp3"
+    },
+    {
+     "id": "fc-running",
+     "type": "flashcard",
+     "word": "running",
+     "vi": "chạy",
+     "img": "🏃",
+     "audio": "audio/w-running.mp3"
+    },
+    {
+     "id": "fc-singing",
+     "type": "flashcard",
+     "word": "singing",
+     "vi": "hát",
+     "img": "🎤",
+     "audio": "audio/w-singing.mp3"
+    },
+    {
+     "id": "fc-swimming",
+     "type": "flashcard",
+     "word": "swimming",
+     "vi": "bơi",
+     "img": "🏊",
+     "audio": "audio/w-swimming.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "💃"
+       },
+       "right": "dancing"
+      },
+      {
+       "left": {
+        "img": "✏️"
+       },
+       "right": "drawing"
+      },
+      {
+       "left": {
+        "img": "🎨"
+       },
+       "right": "painting"
+      },
+      {
+       "left": {
+        "img": "🏃"
+       },
+       "right": "running"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-singing.mp3",
+     "choices": [
+      {
+       "img": "🎤"
+      },
+      {
+       "img": "🏃"
+      },
+      {
+       "img": "💃"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-swimming.mp3",
+     "choices": [
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "🎨"
+      },
+      {
+       "img": "🏊"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "What's your hobby, Pu?",
+     "vi": "Sở thích của bạn là gì, Pu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's running. I like running.",
+     "vi": "Là chạy. Mình thích chạy.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What's your hobby?",
+     "vi": "Còn sở thích của bạn?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I like singing and dancing.",
+     "vi": "Mình thích hát và nhảy.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Wow! Let's dance!",
+     "vi": "Ồ! Cùng nhảy nào!",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What's",
+      "your",
+      "hobby?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "like",
+      "swimming."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🎤",
+     "sentence": "I like ___.",
+     "choices": [
+      "singing",
+      "swimming"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🎨",
+     "sentence": "My hobby is ___.",
+     "choices": [
+      "painting",
+      "running"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ŋ/ cuối \"-ing\"",
+   "note": "Đuôi -ing đọc /ɪŋ/, lưỡi chạm cuối vòm họng, không đọc thành \"inh\".",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-singing.mp3",
+     "choices": [
+      {
+       "img": "🏃‍♂️",
+       "text": "run"
+      },
+      {
+       "img": "🎤",
+       "text": "singing"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-dancing.mp3",
+     "choices": [
+      {
+       "img": "💃",
+       "text": "dancing"
+      },
+      {
+       "img": "☀️",
+       "text": "sun"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-run.mp3",
+     "choices": [
+      {
+       "img": "🏃‍♂️",
+       "text": "run"
+      },
+      {
+       "img": "🎤",
+       "text": "singing"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sun.mp3",
+     "choices": [
+      {
+       "img": "💃",
+       "text": "dancing"
+      },
+      {
+       "img": "☀️",
+       "text": "sun"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🏃",
+     "audio": "audio/p-running.mp3",
+     "say": "running"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🥳",
+     "audio": "audio/p-fun.mp3",
+     "say": "fun"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s1.mp3",
+     "say": "What's your hobby?",
+     "promptVi": "Hỏi: Sở thích của bạn là gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "💃",
+     "audio": "audio/s2.mp3",
+     "say": "I like dancing.",
+     "promptVi": "Nói: Mình thích nhảy"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🏊",
+     "audio": "audio/s3.mp3",
+     "say": "It's swimming.",
+     "promptVi": "Nói: Là bơi"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "✏️",
+     "audio": "audio/s4.mp3",
+     "say": "I like drawing.",
+     "promptVi": "Nói: Mình thích vẽ"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What's her hobby?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "👧🎤",
+     "choices": [
+      {
+       "text": "She likes singing."
+      },
+      {
+       "text": "She likes running."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What's his hobby?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "👦🏊",
+     "choices": [
+      {
+       "text": "Swimming."
+      },
+      {
+       "text": "Dancing."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎤"
+       },
+       "right": "singing"
+      },
+      {
+       "left": {
+        "img": "🏊"
+       },
+       "right": "swimming"
+      },
+      {
+       "left": {
+        "img": "💃"
+       },
+       "right": "dancing"
+      },
+      {
+       "left": {
+        "img": "✏️"
+       },
+       "right": "drawing"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-painting.mp3",
+     "choices": [
+      {
+       "img": "🎤"
+      },
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "🎨"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

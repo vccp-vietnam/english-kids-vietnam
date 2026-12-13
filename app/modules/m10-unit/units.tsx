@@ -4,14 +4,11 @@ import { listProgress } from '../m06-games';
 import { GRADE_EN, type Child, type Grade } from '../m07-profiles';
 import * as Audio from '../m02-audio';
 
-/** Tên Unit lớp 3 (Global Success). Lớp khác điền khi làm tới. `pack` có giá trị khi đã làm nội dung. */
-export const UNITS: Partial<Record<Grade, { n: number; title: string; pack?: string }[]>> = {
-  g3: [
-    'Hello', 'Our names', 'Our friends', 'Our bodies', 'My hobbies', 'Our school', 'Classroom instructions', 'My school things', 'Colours', 'Break time activities',
-    'My family', "My friends' jobs", 'My house', 'My bedroom', 'At the dining table', 'My pets', 'Our toys', 'Playing and doing', 'Outdoor activities', 'At the zoo',
-  ].map((title, i) => ({ n: i + 1, title, pack: i + 1 === 16 ? 'g3-u16-pets' : undefined })),
-};
-/** Lớp chưa đối chiếu tên Unit: hiện số Unit (lớp 1–2: 16 Unit, lớp 3–5: 20 Unit), chờ nội dung. */
+import { UNIT_DATA } from './units.gen';
+
+/** Tên Unit Global Success từng lớp (sinh từ tools/gen/english/gN.txt). `pack` có giá trị khi đã làm nội dung. */
+export const UNITS: Partial<Record<Grade, { n: number; title: string; pack?: string }[]>> = UNIT_DATA as Partial<Record<Grade, { n: number; title: string; pack?: string }[]>>;
+/** Lớp chưa có danh sách: hiện số Unit (lớp 1–2: 16 Unit, lớp 3–5: 20 Unit), chờ nội dung. */
 const COUNT: Record<Grade, number> = { k: 0, g1: 16, g2: 16, g3: 20, g4: 20, g5: 20 };
 export function unitsOf(g: Grade): { n: number; title: string; pack?: string }[] {
   return UNITS[g] ?? Array.from({ length: COUNT[g] }, (_, i) => ({ n: i + 1, title: `Unit ${i + 1}` }));

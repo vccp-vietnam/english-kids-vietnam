@@ -1,0 +1,527 @@
+{
+ "id": "g3-u1",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 1,
+ "title": "Hello",
+ "titleVi": "Xin chào",
+ "emoji": "👋",
+ "words": [
+  {
+   "word": "hello",
+   "vi": "xin chào",
+   "img": "👋",
+   "audio": "audio/w-hello.mp3",
+   "tags": []
+  },
+  {
+   "word": "hi",
+   "vi": "chào (thân mật)",
+   "img": "🙋",
+   "audio": "audio/w-hi.mp3",
+   "tags": []
+  },
+  {
+   "word": "goodbye",
+   "vi": "tạm biệt",
+   "img": "🫡",
+   "audio": "audio/w-goodbye.mp3",
+   "tags": []
+  },
+  {
+   "word": "bye",
+   "vi": "chào tạm biệt",
+   "img": "🤚",
+   "audio": "audio/w-bye.mp3",
+   "tags": []
+  },
+  {
+   "word": "fine",
+   "vi": "khỏe",
+   "img": "😊",
+   "audio": "audio/w-fine.mp3",
+   "tags": []
+  },
+  {
+   "word": "thank you",
+   "vi": "cảm ơn",
+   "img": "🙏",
+   "audio": "audio/w-thank-you.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Hello. I'm ___.",
+  "How are you? – Fine, thank you."
+ ],
+ "review": "Mỗi sáng bố mẹ chào con \"Hello! How are you?\", con đáp \"Fine, thank you!\". Lúc đi học nói \"Goodbye!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Hello, hello, how are you?",
+     "I'm fine, I'm fine, thank you!",
+     "Goodbye, goodbye, see you soon!",
+     "Bye, bye, bye, see you soon!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-hello",
+     "type": "flashcard",
+     "word": "hello",
+     "vi": "xin chào",
+     "img": "👋",
+     "audio": "audio/w-hello.mp3"
+    },
+    {
+     "id": "fc-hi",
+     "type": "flashcard",
+     "word": "hi",
+     "vi": "chào (thân mật)",
+     "img": "🙋",
+     "audio": "audio/w-hi.mp3"
+    },
+    {
+     "id": "fc-goodbye",
+     "type": "flashcard",
+     "word": "goodbye",
+     "vi": "tạm biệt",
+     "img": "🫡",
+     "audio": "audio/w-goodbye.mp3"
+    },
+    {
+     "id": "fc-bye",
+     "type": "flashcard",
+     "word": "bye",
+     "vi": "chào tạm biệt",
+     "img": "🤚",
+     "audio": "audio/w-bye.mp3"
+    },
+    {
+     "id": "fc-fine",
+     "type": "flashcard",
+     "word": "fine",
+     "vi": "khỏe",
+     "img": "😊",
+     "audio": "audio/w-fine.mp3"
+    },
+    {
+     "id": "fc-thank-you",
+     "type": "flashcard",
+     "word": "thank you",
+     "vi": "cảm ơn",
+     "img": "🙏",
+     "audio": "audio/w-thank-you.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👋"
+       },
+       "right": "hello"
+      },
+      {
+       "left": {
+        "img": "🙋"
+       },
+       "right": "hi"
+      },
+      {
+       "left": {
+        "img": "🫡"
+       },
+       "right": "goodbye"
+      },
+      {
+       "left": {
+        "img": "🤚"
+       },
+       "right": "bye"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-fine.mp3",
+     "choices": [
+      {
+       "img": "😊"
+      },
+      {
+       "img": "🫡"
+      },
+      {
+       "img": "👋"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-thank-you.mp3",
+     "choices": [
+      {
+       "img": "🙋"
+      },
+      {
+       "img": "🙏"
+      },
+      {
+       "img": "😊"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Hello! I'm Pu.",
+     "vi": "Xin chào! Mình là Pu.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Hi, Pu! I'm Sam.",
+     "vi": "Chào Pu! Mình là Sam.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "How are you, Sam?",
+     "vi": "Bạn khỏe không, Sam?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Fine, thank you. And you?",
+     "vi": "Mình khỏe, cảm ơn. Còn bạn?",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I'm fine, thanks.",
+     "vi": "Mình khỏe, cảm ơn.",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Goodbye, Pu!",
+     "vi": "Tạm biệt Pu!",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Hello,",
+      "I'm",
+      "Mai."
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "How",
+      "are",
+      "you?"
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "😊",
+     "sentence": "I'm ___, thank you.",
+     "choices": [
+      "fine",
+      "five"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🤚",
+     "sentence": "___, Nam! See you.",
+     "choices": [
+      "Hello",
+      "Goodbye"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /b/ và /h/",
+   "note": "Trẻ hay đọc /h/ thành /k/ hoặc nuốt mất. Bật hơi nhẹ khi nói hello.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-bye.mp3",
+     "choices": [
+      {
+       "img": "👋",
+       "text": "hello"
+      },
+      {
+       "img": "🤚",
+       "text": "bye"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-ball.mp3",
+     "choices": [
+      {
+       "img": "🙋",
+       "text": "hi"
+      },
+      {
+       "img": "⚽",
+       "text": "ball"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-hello.mp3",
+     "choices": [
+      {
+       "img": "🤚",
+       "text": "bye"
+      },
+      {
+       "img": "👋",
+       "text": "hello"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-hi.mp3",
+     "choices": [
+      {
+       "img": "🙋",
+       "text": "hi"
+      },
+      {
+       "img": "⚽",
+       "text": "ball"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🎒",
+     "audio": "audio/p-bag.mp3",
+     "say": "bag"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👒",
+     "audio": "audio/p-hat.mp3",
+     "say": "hat"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "👋",
+     "audio": "audio/s1.mp3",
+     "say": "Hello. I'm Pu.",
+     "promptVi": "Chào và giới thiệu tên"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s2.mp3",
+     "say": "How are you?",
+     "promptVi": "Hỏi: Bạn khỏe không?"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "😊",
+     "audio": "audio/s3.mp3",
+     "say": "Fine, thank you.",
+     "promptVi": "Trả lời: Mình khỏe, cảm ơn."
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🤚",
+     "audio": "audio/s4.mp3",
+     "say": "Goodbye.",
+     "promptVi": "Nói: Tạm biệt."
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "How are you?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "😊",
+     "choices": [
+      {
+       "text": "Fine, thank you."
+      },
+      {
+       "text": "Goodbye."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Your friend is going home. What do you say?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🏠",
+     "choices": [
+      {
+       "text": "Hello!"
+      },
+      {
+       "text": "Goodbye!"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "😊"
+       },
+       "right": "fine"
+      },
+      {
+       "left": {
+        "img": "🙏"
+       },
+       "right": "thank you"
+      },
+      {
+       "left": {
+        "img": "👋"
+       },
+       "right": "hello"
+      },
+      {
+       "left": {
+        "img": "🙋"
+       },
+       "right": "hi"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-thank-you.mp3",
+     "choices": [
+      {
+       "img": "🙋"
+      },
+      {
+       "img": "🙏"
+      },
+      {
+       "img": "👋"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

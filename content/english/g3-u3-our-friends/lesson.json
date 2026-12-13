@@ -1,0 +1,521 @@
+{
+ "id": "g3-u3",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 3,
+ "title": "Our friends",
+ "titleVi": "Bạn của chúng mình",
+ "emoji": "🧑‍🤝‍🧑",
+ "words": [
+  {
+   "word": "friend",
+   "vi": "bạn",
+   "img": "🧑‍🤝‍🧑",
+   "audio": "audio/w-friend.mp3",
+   "tags": []
+  },
+  {
+   "word": "this",
+   "vi": "đây, cái này",
+   "img": "👇",
+   "audio": "audio/w-this.mp3",
+   "tags": []
+  },
+  {
+   "word": "that",
+   "vi": "kia, cái kia",
+   "img": "👉",
+   "audio": "audio/w-that.mp3",
+   "tags": []
+  },
+  {
+   "word": "boy",
+   "vi": "bạn trai",
+   "img": "👦",
+   "audio": "audio/w-boy.mp3",
+   "tags": []
+  },
+  {
+   "word": "girl",
+   "vi": "bạn gái",
+   "img": "👧",
+   "audio": "audio/w-girl.mp3",
+   "tags": []
+  },
+  {
+   "word": "teacher",
+   "vi": "thầy cô giáo",
+   "img": "🧑‍🏫",
+   "audio": "audio/w-teacher.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Who's this? – It's ___.",
+  "Is this ___? – Yes, it is. / No, it isn't."
+ ],
+ "review": "Xem ảnh lớp của con, chỉ từng bạn hỏi \"Who's this?\" để con trả lời \"It's my friend …\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Who's this? Who's this?",
+     "It's my friend Ben!",
+     "Who's that? Who's that?",
+     "It's my friend Mai again!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-friend",
+     "type": "flashcard",
+     "word": "friend",
+     "vi": "bạn",
+     "img": "🧑‍🤝‍🧑",
+     "audio": "audio/w-friend.mp3"
+    },
+    {
+     "id": "fc-this",
+     "type": "flashcard",
+     "word": "this",
+     "vi": "đây, cái này",
+     "img": "👇",
+     "audio": "audio/w-this.mp3"
+    },
+    {
+     "id": "fc-that",
+     "type": "flashcard",
+     "word": "that",
+     "vi": "kia, cái kia",
+     "img": "👉",
+     "audio": "audio/w-that.mp3"
+    },
+    {
+     "id": "fc-boy",
+     "type": "flashcard",
+     "word": "boy",
+     "vi": "bạn trai",
+     "img": "👦",
+     "audio": "audio/w-boy.mp3"
+    },
+    {
+     "id": "fc-girl",
+     "type": "flashcard",
+     "word": "girl",
+     "vi": "bạn gái",
+     "img": "👧",
+     "audio": "audio/w-girl.mp3"
+    },
+    {
+     "id": "fc-teacher",
+     "type": "flashcard",
+     "word": "teacher",
+     "vi": "thầy cô giáo",
+     "img": "🧑‍🏫",
+     "audio": "audio/w-teacher.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧑‍🤝‍🧑"
+       },
+       "right": "friend"
+      },
+      {
+       "left": {
+        "img": "👇"
+       },
+       "right": "this"
+      },
+      {
+       "left": {
+        "img": "👉"
+       },
+       "right": "that"
+      },
+      {
+       "left": {
+        "img": "👦"
+       },
+       "right": "boy"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-girl.mp3",
+     "choices": [
+      {
+       "img": "👇"
+      },
+      {
+       "img": "👦"
+      },
+      {
+       "img": "👧"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-teacher.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🏫"
+      },
+      {
+       "img": "👦"
+      },
+      {
+       "img": "🧑‍🤝‍🧑"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Who's this, Pu?",
+     "vi": "Đây là ai vậy Pu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's my friend Ben.",
+     "vi": "Đó là bạn Ben của mình.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Is that Ben too?",
+     "vi": "Kia cũng là Ben à?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "No, it isn't. It's Nam.",
+     "vi": "Không phải. Đó là Nam.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Hi, Nam!",
+     "vi": "Chào Nam!",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Who's",
+      "this?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Is",
+      "that",
+      "your",
+      "friend?"
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "👦",
+     "sentence": "___ this Nam? Yes, it is.",
+     "choices": [
+      "Is",
+      "Are"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "👉👧",
+     "sentence": "___ is Mai. She's my friend.",
+     "choices": [
+      "That",
+      "Name"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ð/ và /d/",
+   "note": "\"this, that\" đặt đầu lưỡi giữa hai hàm răng, khác với /d/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-this.mp3",
+     "choices": [
+      {
+       "img": "👇",
+       "text": "this"
+      },
+      {
+       "img": "🐶",
+       "text": "dog"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-that.mp3",
+     "choices": [
+      {
+       "img": "👨",
+       "text": "dad"
+      },
+      {
+       "img": "👉",
+       "text": "that"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-dog.mp3",
+     "choices": [
+      {
+       "img": "👇",
+       "text": "this"
+      },
+      {
+       "img": "🐶",
+       "text": "dog"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-dad.mp3",
+     "choices": [
+      {
+       "img": "👨",
+       "text": "dad"
+      },
+      {
+       "img": "👉",
+       "text": "that"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👫",
+     "audio": "audio/p-they.mp3",
+     "say": "they"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🪆",
+     "audio": "audio/p-doll.mp3",
+     "say": "doll"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "👇",
+     "audio": "audio/s1.mp3",
+     "say": "Who's this?",
+     "promptVi": "Hỏi: Đây là ai?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🧑‍🤝‍🧑",
+     "audio": "audio/s2.mp3",
+     "say": "It's my friend Ben.",
+     "promptVi": "Trả lời: Đó là bạn Ben"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "👉👧",
+     "audio": "audio/s3.mp3",
+     "say": "Is that Mai?",
+     "promptVi": "Hỏi: Kia là Mai phải không?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s4.mp3",
+     "say": "Yes, it is.",
+     "promptVi": "Trả lời: Đúng vậy"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Is this a boy?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "👧",
+     "choices": [
+      {
+       "text": "Yes, it is."
+      },
+      {
+       "text": "No, it isn't."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Is this a teacher?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🧑‍🏫",
+     "choices": [
+      {
+       "text": "Yes, it is."
+      },
+      {
+       "text": "No, it isn't."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👧"
+       },
+       "right": "girl"
+      },
+      {
+       "left": {
+        "img": "🧑‍🏫"
+       },
+       "right": "teacher"
+      },
+      {
+       "left": {
+        "img": "🧑‍🤝‍🧑"
+       },
+       "right": "friend"
+      },
+      {
+       "left": {
+        "img": "👇"
+       },
+       "right": "this"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-girl.mp3",
+     "choices": [
+      {
+       "img": "👇"
+      },
+      {
+       "img": "👉"
+      },
+      {
+       "img": "👧"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

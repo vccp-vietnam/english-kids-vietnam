@@ -1,0 +1,526 @@
+{
+ "id": "g3-u4",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 4,
+ "title": "Our bodies",
+ "titleVi": "Cơ thể chúng mình",
+ "emoji": "🙆",
+ "words": [
+  {
+   "word": "ear",
+   "vi": "tai",
+   "img": "👂",
+   "audio": "audio/w-ear.mp3",
+   "tags": []
+  },
+  {
+   "word": "eye",
+   "vi": "mắt",
+   "img": "👁️",
+   "audio": "audio/w-eye.mp3",
+   "tags": []
+  },
+  {
+   "word": "face",
+   "vi": "khuôn mặt",
+   "img": "🙂",
+   "audio": "audio/w-face.mp3",
+   "tags": []
+  },
+  {
+   "word": "hand",
+   "vi": "bàn tay",
+   "img": "✋",
+   "audio": "audio/w-hand.mp3",
+   "tags": []
+  },
+  {
+   "word": "mouth",
+   "vi": "miệng",
+   "img": "👄",
+   "audio": "audio/w-mouth.mp3",
+   "tags": []
+  },
+  {
+   "word": "nose",
+   "vi": "mũi",
+   "img": "👃",
+   "audio": "audio/w-nose.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What's this? – It's a ___. / It's an ___.",
+  "Touch your ___!"
+ ],
+ "review": "Chơi \"Simon says\" ở nhà: bố mẹ nói \"Touch your nose!\", con làm theo, rồi đổi vai.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Touch your nose, touch your nose!",
+     "Touch your ears, one, two!",
+     "Open your mouth, close your eyes!",
+     "Clap your hands, I love you!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-ear",
+     "type": "flashcard",
+     "word": "ear",
+     "vi": "tai",
+     "img": "👂",
+     "audio": "audio/w-ear.mp3"
+    },
+    {
+     "id": "fc-eye",
+     "type": "flashcard",
+     "word": "eye",
+     "vi": "mắt",
+     "img": "👁️",
+     "audio": "audio/w-eye.mp3"
+    },
+    {
+     "id": "fc-face",
+     "type": "flashcard",
+     "word": "face",
+     "vi": "khuôn mặt",
+     "img": "🙂",
+     "audio": "audio/w-face.mp3"
+    },
+    {
+     "id": "fc-hand",
+     "type": "flashcard",
+     "word": "hand",
+     "vi": "bàn tay",
+     "img": "✋",
+     "audio": "audio/w-hand.mp3"
+    },
+    {
+     "id": "fc-mouth",
+     "type": "flashcard",
+     "word": "mouth",
+     "vi": "miệng",
+     "img": "👄",
+     "audio": "audio/w-mouth.mp3"
+    },
+    {
+     "id": "fc-nose",
+     "type": "flashcard",
+     "word": "nose",
+     "vi": "mũi",
+     "img": "👃",
+     "audio": "audio/w-nose.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👂"
+       },
+       "right": "ear"
+      },
+      {
+       "left": {
+        "img": "👁️"
+       },
+       "right": "eye"
+      },
+      {
+       "left": {
+        "img": "🙂"
+       },
+       "right": "face"
+      },
+      {
+       "left": {
+        "img": "✋"
+       },
+       "right": "hand"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-mouth.mp3",
+     "choices": [
+      {
+       "img": "👁️"
+      },
+      {
+       "img": "👃"
+      },
+      {
+       "img": "👄"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-nose.mp3",
+     "choices": [
+      {
+       "img": "✋"
+      },
+      {
+       "img": "👃"
+      },
+      {
+       "img": "👁️"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What's this, Sam?",
+     "vi": "Đây là gì vậy Sam?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's a nose.",
+     "vi": "Đó là cái mũi.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And what's this?",
+     "vi": "Còn đây là gì?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's an ear.",
+     "vi": "Đó là cái tai.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Touch your face, Pu!",
+     "vi": "Pu chạm vào mặt đi!",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "OK!",
+     "vi": "Được thôi!",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What's",
+      "this?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "It's",
+      "an",
+      "eye."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "👂",
+     "sentence": "It's ___ ear.",
+     "choices": [
+      "a",
+      "an"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "👃",
+     "sentence": "It's ___ nose.",
+     "choices": [
+      "a",
+      "an"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /s/ cuối từ",
+   "note": "Nhiều tai, nhiều mắt phải bật âm cuối: ears, eyes, hands.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-ear.mp3",
+     "choices": [
+      {
+       "img": "👂",
+       "text": "ear"
+      },
+      {
+       "img": "👂👂",
+       "text": "ears"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-eye.mp3",
+     "choices": [
+      {
+       "img": "👀",
+       "text": "eyes"
+      },
+      {
+       "img": "👁️",
+       "text": "eye"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-ears.mp3",
+     "choices": [
+      {
+       "img": "👂👂",
+       "text": "ears"
+      },
+      {
+       "img": "👂",
+       "text": "ear"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-eyes.mp3",
+     "choices": [
+      {
+       "img": "👀",
+       "text": "eyes"
+      },
+      {
+       "img": "👁️",
+       "text": "eye"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "✋",
+     "audio": "audio/p-hand.mp3",
+     "say": "hand"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🙌",
+     "audio": "audio/p-hands.mp3",
+     "say": "hands"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s1.mp3",
+     "say": "What's this?",
+     "promptVi": "Hỏi: Đây là gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "👄",
+     "audio": "audio/s2.mp3",
+     "say": "It's a mouth.",
+     "promptVi": "Trả lời: Đó là cái miệng"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "👁️",
+     "audio": "audio/s3.mp3",
+     "say": "It's an eye.",
+     "promptVi": "Nói: Đó là con mắt"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "👃",
+     "audio": "audio/s4.mp3",
+     "say": "Touch your nose!",
+     "promptVi": "Ra lệnh: Chạm vào mũi!"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What's this?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "✋",
+     "choices": [
+      {
+       "text": "It's a hand."
+      },
+      {
+       "text": "It's a face."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What's this?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "👂",
+     "choices": [
+      {
+       "text": "It's an eye."
+      },
+      {
+       "text": "It's an ear."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👄"
+       },
+       "right": "mouth"
+      },
+      {
+       "left": {
+        "img": "👃"
+       },
+       "right": "nose"
+      },
+      {
+       "left": {
+        "img": "👂"
+       },
+       "right": "ear"
+      },
+      {
+       "left": {
+        "img": "👁️"
+       },
+       "right": "eye"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-hand.mp3",
+     "choices": [
+      {
+       "img": "🙂"
+      },
+      {
+       "img": "✋"
+      },
+      {
+       "img": "👄"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

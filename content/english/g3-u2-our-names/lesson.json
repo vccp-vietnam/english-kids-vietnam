@@ -1,0 +1,528 @@
+{
+ "id": "g3-u2",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 2,
+ "title": "Our names",
+ "titleVi": "Tên của chúng mình",
+ "emoji": "🏷️",
+ "words": [
+  {
+   "word": "name",
+   "vi": "tên",
+   "img": "🏷️",
+   "audio": "audio/w-name.mp3",
+   "tags": []
+  },
+  {
+   "word": "what",
+   "vi": "cái gì",
+   "img": "❓",
+   "audio": "audio/w-what.mp3",
+   "tags": []
+  },
+  {
+   "word": "how old",
+   "vi": "bao nhiêu tuổi",
+   "img": "🎂",
+   "audio": "audio/w-how-old.mp3",
+   "tags": []
+  },
+  {
+   "word": "seven",
+   "vi": "bảy",
+   "img": "7️⃣",
+   "audio": "audio/w-seven.mp3",
+   "tags": []
+  },
+  {
+   "word": "eight",
+   "vi": "tám",
+   "img": "8️⃣",
+   "audio": "audio/w-eight.mp3",
+   "tags": []
+  },
+  {
+   "word": "nine",
+   "vi": "chín",
+   "img": "9️⃣",
+   "audio": "audio/w-nine.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What's your name? – My name's ___.",
+  "How old are you? – I'm ___ years old."
+ ],
+ "review": "Bố mẹ đóng vai bạn mới, hỏi con \"What's your name? How old are you?\". Đổi vai cho con hỏi lại.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What's your name? What's your name?",
+     "My name's Mai, my name's Mai!",
+     "How old are you? How old are you?",
+     "I'm eight, I'm eight, I'm eight!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-name",
+     "type": "flashcard",
+     "word": "name",
+     "vi": "tên",
+     "img": "🏷️",
+     "audio": "audio/w-name.mp3"
+    },
+    {
+     "id": "fc-what",
+     "type": "flashcard",
+     "word": "what",
+     "vi": "cái gì",
+     "img": "❓",
+     "audio": "audio/w-what.mp3"
+    },
+    {
+     "id": "fc-how-old",
+     "type": "flashcard",
+     "word": "how old",
+     "vi": "bao nhiêu tuổi",
+     "img": "🎂",
+     "audio": "audio/w-how-old.mp3"
+    },
+    {
+     "id": "fc-seven",
+     "type": "flashcard",
+     "word": "seven",
+     "vi": "bảy",
+     "img": "7️⃣",
+     "audio": "audio/w-seven.mp3"
+    },
+    {
+     "id": "fc-eight",
+     "type": "flashcard",
+     "word": "eight",
+     "vi": "tám",
+     "img": "8️⃣",
+     "audio": "audio/w-eight.mp3"
+    },
+    {
+     "id": "fc-nine",
+     "type": "flashcard",
+     "word": "nine",
+     "vi": "chín",
+     "img": "9️⃣",
+     "audio": "audio/w-nine.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏷️"
+       },
+       "right": "name"
+      },
+      {
+       "left": {
+        "img": "❓"
+       },
+       "right": "what"
+      },
+      {
+       "left": {
+        "img": "🎂"
+       },
+       "right": "how old"
+      },
+      {
+       "left": {
+        "img": "7️⃣"
+       },
+       "right": "seven"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-eight.mp3",
+     "choices": [
+      {
+       "img": "🎂"
+      },
+      {
+       "img": "7️⃣"
+      },
+      {
+       "img": "8️⃣"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-nine.mp3",
+     "choices": [
+      {
+       "img": "9️⃣"
+      },
+      {
+       "img": "❓"
+      },
+      {
+       "img": "7️⃣"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Hi! What's your name?",
+     "vi": "Chào bạn! Bạn tên là gì?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "My name's Sam.",
+     "vi": "Mình tên là Sam.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "How old are you, Sam?",
+     "vi": "Sam bao nhiêu tuổi?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'm eight years old.",
+     "vi": "Mình tám tuổi.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And you? How old are you?",
+     "vi": "Còn bạn? Bạn bao nhiêu tuổi?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I'm eight too!",
+     "vi": "Mình cũng tám tuổi!",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What's",
+      "your",
+      "name?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I'm",
+      "eight",
+      "years",
+      "old."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🏷️",
+     "sentence": "My ___ is Nam.",
+     "choices": [
+      "name",
+      "old"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🎂",
+     "sentence": "How ___ are you?",
+     "choices": [
+      "old",
+      "name"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /n/ và /m/",
+   "note": "Trẻ Việt hay nuốt âm cuối: name /neɪm/ phải ngậm môi ở cuối.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-nine.mp3",
+     "choices": [
+      {
+       "img": "9️⃣",
+       "text": "nine"
+      },
+      {
+       "img": "👧",
+       "text": "Mai"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-name.mp3",
+     "choices": [
+      {
+       "img": "🏷️",
+       "text": "name"
+      },
+      {
+       "img": "🙋",
+       "text": "my"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-mai.mp3",
+     "choices": [
+      {
+       "img": "👧",
+       "text": "Mai"
+      },
+      {
+       "img": "9️⃣",
+       "text": "nine"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-my.mp3",
+     "choices": [
+      {
+       "img": "🏷️",
+       "text": "name"
+      },
+      {
+       "img": "🙋",
+       "text": "my"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👃",
+     "audio": "audio/p-nose.mp3",
+     "say": "nose"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👩",
+     "audio": "audio/p-mum.mp3",
+     "say": "mum"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s1.mp3",
+     "say": "What's your name?",
+     "promptVi": "Hỏi tên bạn"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🏷️",
+     "audio": "audio/s2.mp3",
+     "say": "My name's Sam.",
+     "promptVi": "Nói tên mình"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🎂",
+     "audio": "audio/s3.mp3",
+     "say": "How old are you?",
+     "promptVi": "Hỏi tuổi"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "8️⃣",
+     "audio": "audio/s4.mp3",
+     "say": "I'm eight years old.",
+     "promptVi": "Nói: Mình tám tuổi"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "How old is Nam?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🎂9️⃣",
+     "choices": [
+      {
+       "text": "He's nine."
+      },
+      {
+       "text": "He's seven."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What's your name?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "👧",
+     "choices": [
+      {
+       "text": "My name's Mai."
+      },
+      {
+       "text": "I'm fine."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "8️⃣"
+       },
+       "right": "eight"
+      },
+      {
+       "left": {
+        "img": "9️⃣"
+       },
+       "right": "nine"
+      },
+      {
+       "left": {
+        "img": "🏷️"
+       },
+       "right": "name"
+      },
+      {
+       "left": {
+        "img": "❓"
+       },
+       "right": "what"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-eight.mp3",
+     "choices": [
+      {
+       "img": "❓"
+      },
+      {
+       "img": "7️⃣"
+      },
+      {
+       "img": "8️⃣"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

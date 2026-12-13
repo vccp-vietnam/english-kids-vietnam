@@ -1,0 +1,536 @@
+{
+ "id": "g3-u9",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 9,
+ "title": "Colours",
+ "titleVi": "Màu sắc",
+ "emoji": "🎨",
+ "words": [
+  {
+   "word": "red",
+   "vi": "màu đỏ",
+   "img": "🔴",
+   "audio": "audio/w-red.mp3",
+   "tags": []
+  },
+  {
+   "word": "blue",
+   "vi": "màu xanh dương",
+   "img": "🔵",
+   "audio": "audio/w-blue.mp3",
+   "tags": []
+  },
+  {
+   "word": "green",
+   "vi": "màu xanh lá",
+   "img": "🟢",
+   "audio": "audio/w-green.mp3",
+   "tags": []
+  },
+  {
+   "word": "yellow",
+   "vi": "màu vàng",
+   "img": "🟡",
+   "audio": "audio/w-yellow.mp3",
+   "tags": []
+  },
+  {
+   "word": "orange",
+   "vi": "màu cam",
+   "img": "🟠",
+   "audio": "audio/w-orange.mp3",
+   "tags": []
+  },
+  {
+   "word": "black",
+   "vi": "màu đen",
+   "img": "⚫",
+   "audio": "audio/w-black.mp3",
+   "tags": []
+  },
+  {
+   "word": "white",
+   "vi": "màu trắng",
+   "img": "⚪",
+   "audio": "audio/w-white.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What colour is it? – It's ___.",
+  "What colour are they? – They're ___."
+ ],
+ "review": "Ra đường, bố mẹ chỉ xe, áo, hoa và hỏi \"What colour is it?\" để con trả lời.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Red and yellow, green and blue!",
+     "What colour is it? Tell me, do!",
+     "It's orange, it's orange, like the sun!",
+     "Colours, colours, so much fun!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-red",
+     "type": "flashcard",
+     "word": "red",
+     "vi": "màu đỏ",
+     "img": "🔴",
+     "audio": "audio/w-red.mp3"
+    },
+    {
+     "id": "fc-blue",
+     "type": "flashcard",
+     "word": "blue",
+     "vi": "màu xanh dương",
+     "img": "🔵",
+     "audio": "audio/w-blue.mp3"
+    },
+    {
+     "id": "fc-green",
+     "type": "flashcard",
+     "word": "green",
+     "vi": "màu xanh lá",
+     "img": "🟢",
+     "audio": "audio/w-green.mp3"
+    },
+    {
+     "id": "fc-yellow",
+     "type": "flashcard",
+     "word": "yellow",
+     "vi": "màu vàng",
+     "img": "🟡",
+     "audio": "audio/w-yellow.mp3"
+    },
+    {
+     "id": "fc-orange",
+     "type": "flashcard",
+     "word": "orange",
+     "vi": "màu cam",
+     "img": "🟠",
+     "audio": "audio/w-orange.mp3"
+    },
+    {
+     "id": "fc-black",
+     "type": "flashcard",
+     "word": "black",
+     "vi": "màu đen",
+     "img": "⚫",
+     "audio": "audio/w-black.mp3"
+    },
+    {
+     "id": "fc-white",
+     "type": "flashcard",
+     "word": "white",
+     "vi": "màu trắng",
+     "img": "⚪",
+     "audio": "audio/w-white.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🔴"
+       },
+       "right": "red"
+      },
+      {
+       "left": {
+        "img": "🔵"
+       },
+       "right": "blue"
+      },
+      {
+       "left": {
+        "img": "🟢"
+       },
+       "right": "green"
+      },
+      {
+       "left": {
+        "img": "🟡"
+       },
+       "right": "yellow"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-orange.mp3",
+     "choices": [
+      {
+       "img": "🔵"
+      },
+      {
+       "img": "🟠"
+      },
+      {
+       "img": "⚫"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-black.mp3",
+     "choices": [
+      {
+       "img": "⚫"
+      },
+      {
+       "img": "🟡"
+      },
+      {
+       "img": "🟠"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "What colour is your pen, Pu?",
+     "vi": "Bút của Pu màu gì?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's blue.",
+     "vi": "Nó màu xanh dương.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What colour are your books?",
+     "vi": "Sách của bạn màu gì?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "They're red and yellow.",
+     "vi": "Chúng màu đỏ và vàng.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I like yellow!",
+     "vi": "Mình thích màu vàng!",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "colour",
+      "is",
+      "it?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "They're",
+      "green."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🟢",
+     "sentence": "It's ___.",
+     "choices": [
+      "green",
+      "red"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "📘📘",
+     "sentence": "What colour ___ they?",
+     "choices": [
+      "are",
+      "is"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /bl/ và /gr/",
+   "note": "Hai phụ âm đứng liền phải đọc liền, không chèn \"ơ\": blue không đọc \"bơ-lu\".",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-blue.mp3",
+     "choices": [
+      {
+       "img": "🟢",
+       "text": "green"
+      },
+      {
+       "img": "🔵",
+       "text": "blue"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-black.mp3",
+     "choices": [
+      {
+       "img": "🩶",
+       "text": "grey"
+      },
+      {
+       "img": "⚫",
+       "text": "black"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-green.mp3",
+     "choices": [
+      {
+       "img": "🔵",
+       "text": "blue"
+      },
+      {
+       "img": "🟢",
+       "text": "green"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-grey.mp3",
+     "choices": [
+      {
+       "img": "⚫",
+       "text": "black"
+      },
+      {
+       "img": "🩶",
+       "text": "grey"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🧱",
+     "audio": "audio/p-block.mp3",
+     "say": "block"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🍇",
+     "audio": "audio/p-grape.mp3",
+     "say": "grape"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s1.mp3",
+     "say": "What colour is it?",
+     "promptVi": "Hỏi: Nó màu gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🟡",
+     "audio": "audio/s2.mp3",
+     "say": "It's yellow.",
+     "promptVi": "Trả lời: Màu vàng"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🟠🟠",
+     "audio": "audio/s3.mp3",
+     "say": "They're orange.",
+     "promptVi": "Nói: Chúng màu cam"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🔵",
+     "audio": "audio/s4.mp3",
+     "say": "I like blue.",
+     "promptVi": "Nói: Mình thích màu xanh dương"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What colour is it?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🍎",
+     "choices": [
+      {
+       "text": "It's red."
+      },
+      {
+       "text": "It's blue."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What colour are they?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🐸🐸",
+     "choices": [
+      {
+       "text": "They're green."
+      },
+      {
+       "text": "They're white."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🟠"
+       },
+       "right": "orange"
+      },
+      {
+       "left": {
+        "img": "⚫"
+       },
+       "right": "black"
+      },
+      {
+       "left": {
+        "img": "⚪"
+       },
+       "right": "white"
+      },
+      {
+       "left": {
+        "img": "🔴"
+       },
+       "right": "red"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-green.mp3",
+     "choices": [
+      {
+       "img": "🔴"
+      },
+      {
+       "img": "🟡"
+      },
+      {
+       "img": "🟢"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

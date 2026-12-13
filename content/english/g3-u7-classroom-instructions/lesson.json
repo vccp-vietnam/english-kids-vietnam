@@ -1,0 +1,523 @@
+{
+ "id": "g3-u7",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 7,
+ "title": "Classroom instructions",
+ "titleVi": "Hiệu lệnh trong lớp",
+ "emoji": "✋",
+ "words": [
+  {
+   "word": "stand up",
+   "vi": "đứng lên",
+   "img": "🧍",
+   "audio": "audio/w-stand-up.mp3",
+   "tags": []
+  },
+  {
+   "word": "sit down",
+   "vi": "ngồi xuống",
+   "img": "🪑",
+   "audio": "audio/w-sit-down.mp3",
+   "tags": []
+  },
+  {
+   "word": "open your book",
+   "vi": "mở sách ra",
+   "img": "📖",
+   "audio": "audio/w-open-your-book.mp3",
+   "tags": []
+  },
+  {
+   "word": "close your book",
+   "vi": "gấp sách lại",
+   "img": "📕",
+   "audio": "audio/w-close-your-book.mp3",
+   "tags": []
+  },
+  {
+   "word": "come here",
+   "vi": "lại đây",
+   "img": "👋",
+   "audio": "audio/w-come-here.mp3",
+   "tags": []
+  },
+  {
+   "word": "be quiet",
+   "vi": "giữ trật tự",
+   "img": "🤫",
+   "audio": "audio/w-be-quiet.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "___, please!",
+  "May I ___? – Yes, you can. / No, you can't."
+ ],
+ "review": "Chơi làm cô giáo: con ra lệnh \"Stand up! Sit down! Open your book!\" cho bố mẹ làm theo.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Stand up, stand up, sit down, sit down!",
+     "Open your book, look around!",
+     "Close your book, be quiet now!",
+     "Come here, come here, take a bow!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-stand-up",
+     "type": "flashcard",
+     "word": "stand up",
+     "vi": "đứng lên",
+     "img": "🧍",
+     "audio": "audio/w-stand-up.mp3"
+    },
+    {
+     "id": "fc-sit-down",
+     "type": "flashcard",
+     "word": "sit down",
+     "vi": "ngồi xuống",
+     "img": "🪑",
+     "audio": "audio/w-sit-down.mp3"
+    },
+    {
+     "id": "fc-open-your-book",
+     "type": "flashcard",
+     "word": "open your book",
+     "vi": "mở sách ra",
+     "img": "📖",
+     "audio": "audio/w-open-your-book.mp3"
+    },
+    {
+     "id": "fc-close-your-book",
+     "type": "flashcard",
+     "word": "close your book",
+     "vi": "gấp sách lại",
+     "img": "📕",
+     "audio": "audio/w-close-your-book.mp3"
+    },
+    {
+     "id": "fc-come-here",
+     "type": "flashcard",
+     "word": "come here",
+     "vi": "lại đây",
+     "img": "👋",
+     "audio": "audio/w-come-here.mp3"
+    },
+    {
+     "id": "fc-be-quiet",
+     "type": "flashcard",
+     "word": "be quiet",
+     "vi": "giữ trật tự",
+     "img": "🤫",
+     "audio": "audio/w-be-quiet.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧍"
+       },
+       "right": "stand up"
+      },
+      {
+       "left": {
+        "img": "🪑"
+       },
+       "right": "sit down"
+      },
+      {
+       "left": {
+        "img": "📖"
+       },
+       "right": "open your book"
+      },
+      {
+       "left": {
+        "img": "📕"
+       },
+       "right": "close your book"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-come-here.mp3",
+     "choices": [
+      {
+       "img": "👋"
+      },
+      {
+       "img": "📕"
+      },
+      {
+       "img": "🤫"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-be-quiet.mp3",
+     "choices": [
+      {
+       "img": "🪑"
+      },
+      {
+       "img": "🤫"
+      },
+      {
+       "img": "👋"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Stand up, please!",
+     "vi": "Mời các bạn đứng lên!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "OK!",
+     "vi": "Vâng ạ!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Sit down, please. Open your book.",
+     "vi": "Mời ngồi xuống. Mở sách ra.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "May I go out?",
+     "vi": "Em xin phép ra ngoài được không ạ?",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes, you can.",
+     "vi": "Được, em đi đi.",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Open",
+      "your",
+      "book,",
+      "please."
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "May",
+      "I",
+      "come",
+      "in?"
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🧍",
+     "sentence": "Stand ___, please.",
+     "choices": [
+      "up",
+      "down"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🪑",
+     "sentence": "Sit ___, please.",
+     "choices": [
+      "down",
+      "up"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /k/ và /g/",
+   "note": "come, close bật hơi /k/; go, good rung cổ /g/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-come.mp3",
+     "choices": [
+      {
+       "img": "👋",
+       "text": "come"
+      },
+      {
+       "img": "🚶",
+       "text": "go"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-close.mp3",
+     "choices": [
+      {
+       "img": "👍",
+       "text": "good"
+      },
+      {
+       "img": "📕",
+       "text": "close"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-go.mp3",
+     "choices": [
+      {
+       "img": "👋",
+       "text": "come"
+      },
+      {
+       "img": "🚶",
+       "text": "go"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-good.mp3",
+     "choices": [
+      {
+       "img": "📕",
+       "text": "close"
+      },
+      {
+       "img": "👍",
+       "text": "good"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐱",
+     "audio": "audio/p-cat.mp3",
+     "say": "cat"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👧",
+     "audio": "audio/p-girl.mp3",
+     "say": "girl"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🧍",
+     "audio": "audio/s1.mp3",
+     "say": "Stand up, please.",
+     "promptVi": "Ra lệnh: Mời đứng lên"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "📖",
+     "audio": "audio/s2.mp3",
+     "say": "Open your book.",
+     "promptVi": "Ra lệnh: Mở sách ra"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🚪",
+     "audio": "audio/s3.mp3",
+     "say": "May I go out?",
+     "promptVi": "Xin phép ra ngoài"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s4.mp3",
+     "say": "Yes, you can.",
+     "promptVi": "Cho phép: Được"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "The teacher says \"Be quiet!\". What do you do?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🧑‍🏫",
+     "choices": [
+      {
+       "text": "🤫 I am quiet."
+      },
+      {
+       "text": "🎤 I sing."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "May I come in?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🚪",
+     "choices": [
+      {
+       "text": "Yes, you can."
+      },
+      {
+       "text": "I'm eight."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👋"
+       },
+       "right": "come here"
+      },
+      {
+       "left": {
+        "img": "🤫"
+       },
+       "right": "be quiet"
+      },
+      {
+       "left": {
+        "img": "🧍"
+       },
+       "right": "stand up"
+      },
+      {
+       "left": {
+        "img": "🪑"
+       },
+       "right": "sit down"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-open-your-book.mp3",
+     "choices": [
+      {
+       "img": "👋"
+      },
+      {
+       "img": "📕"
+      },
+      {
+       "img": "📖"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}
