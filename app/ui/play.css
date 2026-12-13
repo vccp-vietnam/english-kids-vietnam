@@ -145,3 +145,17 @@
 .boxes { display: flex; gap: 3px; margin-top: 4px; }
 .boxes i { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,.18); }
 .boxes i.on { background: var(--lime); box-shadow: 0 0 6px var(--lime); }
+.rtabs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
+.rtabs button { display: flex; flex-direction: column; align-items: center; padding: 6px 2px; border-radius: 16px; border: 2px solid var(--glass-line); background: rgba(255,255,255,.05); color: var(--text); cursor: pointer; }
+.rtabs button span { font-size: 26px; }
+.rtabs button small { font-size: 10px; color: var(--muted); }
+.rtabs button.on { border-color: var(--rc); background: color-mix(in srgb, var(--rc) 22%, transparent); }
+.rtabs button.mine { box-shadow: 0 0 0 2px var(--star); }
+.strand { margin-top: 10px; display: flex; flex-direction: column; gap: 6px; }
+.strand h4 { margin: 0; font: 800 15px var(--font-title); color: var(--rc, var(--glow)); }
+.strand h4 small { color: var(--muted); font-weight: 600; }
+.rles small { color: var(--muted); font-size: 12px; }
+.rles.soon { opacity: .5; cursor: default; }
+.rles.soon .st { color: var(--muted); font-size: 12px; }
+.rles { text-align: left; gap: 10px; align-items: center; font-size: 15px; }
+.rles .st { flex: none; }

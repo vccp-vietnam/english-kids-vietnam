@@ -6,7 +6,7 @@ const base = import.meta.env.BASE_URL;
 const ROWS: [string, string, string][] = [
   ['Mầm non (5–6 tuổi)', 'Làm quen tiếng Anh theo Thông tư 50/2020/TT-BGDĐT', 'Chủ đề gần gũi: con vật, gia đình, màu sắc, số đếm… Nghe – nhại – vận động – chơi, không bắt đọc chữ.'],
   ['Tiếng Anh lớp 1–5', 'Chương trình GDPT 2018, bám sách Tiếng Anh Global Success (NXB Giáo dục Việt Nam)', 'Đúng thứ tự Unit, từ vựng, mẫu câu, âm của từng Unit; có ôn giữa kỳ, cuối kỳ.'],
-  ['Toán bằng tiếng Anh', 'Bám mạch bài Toán 1–5 bộ "Kết nối tri thức với cuộc sống"', 'Con học Toán ở trường bài nào thì làm quen thuật ngữ và mẫu câu tiếng Anh của bài đó.'],
+  ['Toán bằng tiếng Anh', 'Kiến thức theo bài Toán 1–5 bộ "Kết nối tri thức với cuộc sống"', 'Chia theo 8 mạch: Số, Phép tính, Phân số, Hình, Đo lường, Thời gian, Vị trí, Biểu đồ. Con học Toán ở trường bài nào thì làm quen thuật ngữ, mẫu câu tiếng Anh của bài đó.'],
 ];
 
 export function About(p: { onStart?: () => void; onBack?: () => void }) {

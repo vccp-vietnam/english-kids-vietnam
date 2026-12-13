@@ -1,14 +1,18 @@
-# M11 · Toán tiếng Anh (Mảng C) — `m11-v0.1` (chờ duyệt)
+# M11 · Toán tiếng Anh (Mảng C) — `m11-v0.2` (chờ duyệt)
 
 Đảo Toán 6 vùng, Mầm non → lớp 5, mỗi vùng một bài mẫu. Bài chạy bằng **trình 7 bước của M10** (`LessonPlayer`), nội dung là gói M4 (`content/math/`).
 Cần: M1, M2, M4, M6, M7, M10. Trang thử: `/beta/lab/m11/` · Mã: `app/modules/m11-math/` · Thử tự động: `tests/m11-math.test.ts`
+
+## Khung chương trình (v0.2, anh yêu cầu 13/12)
+Dựng lại theo khung mạch chủ đề của bộ sách Toán – Tiếng Anh "I learn Maths" anh chọn: **Numbers · Calculations · Fractions & decimals · Shapes & patterns · Measures · Time · Position & movement · Graphs & data**. Mỗi lớp (Mầm non → lớp 5) có danh sách chủ đề theo từng mạch (`CURRICULUM` trong `curriculum.ts`); kiến thức từng chủ đề vẫn khớp bài Toán Kết nối tri thức trên lớp. Chỉ dùng khung chủ đề, không chép nội dung sách. Chủ đề chưa có bài hiện "soon".
 
 ## Danh sách hàm cố định
 | Hàm | Ghi chú |
 |---|---|
 | `REGIONS` | 6 vùng: Counting Cove (MN), Number Garden (L1), Clock Tower Town (L2), Multiplication Mountain (L3), Fraction Falls (L4), Decimal Space Station (L5); mỗi vùng có danh sách bài `{pack, id, title, vi}` |
 | `regionFor(grade)` | Vùng gợi ý cho mức của con |
-| `<MathIsland child onOpen(packId) onBack>` | Mọi vùng đều mở; vùng của con có "Start here!"; sao từng bài |
+| `<MathIsland child onOpen(packId) onBack>` | Hàng 6 vùng (mỗi lớp một vùng, vùng của con viền vàng) → mạch chủ đề → bài; sao từng bài |
+| `STRANDS`, `CURRICULUM`, `byStrand(lớp)`, `lessonsOf(lớp)` | Khung mạch chủ đề; thêm bài = gắn `pack` vào chủ đề |
 
 ## Bài mẫu (bám mạch bài Toán Kết nối tri thức, lời và đề tự soạn)
 | Cấp | Bài | Gói |

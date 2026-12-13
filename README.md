@@ -19,7 +19,7 @@ Làm từng module M1–M14, mỗi module có trang thử ở `/beta/lab/mNN/` (
 | M8 Bản đồ + thưởng | m08-v0.1, chờ duyệt | [MODULE.md](app/modules/m08-map/MODULE.md) |
 | M9 Mầm non | m09-v0.1, chờ duyệt | [MODULE.md](app/modules/m09-kinder/MODULE.md) |
 | M10 Unit tiếng Anh | m10-v0.1, chờ duyệt | [MODULE.md](app/modules/m10-unit/MODULE.md) |
-| M11 Toán tiếng Anh | m11-v0.1, chờ duyệt | [MODULE.md](app/modules/m11-math/MODULE.md) |
+| M11 Toán tiếng Anh | m11-v0.2, chờ duyệt | [MODULE.md](app/modules/m11-math/MODULE.md) |
 | M12 Sổ từ vựng | m12-v0.1, chờ duyệt | [MODULE.md](app/modules/m12-vocab/MODULE.md) |
 | M13 Sổ liên lạc | m13-v0.1, chờ duyệt | [MODULE.md](app/modules/m13-parent/MODULE.md) |
 | M14 Ghép thành app | m14-v0.1, chờ duyệt | [MODULE.md](app/shell/MODULE.md) |
