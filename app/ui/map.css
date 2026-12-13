@@ -1,0 +1,29 @@
+.map-wrap { position: relative; width: 100%; max-width: 520px; margin: 0 auto; }
+.map { position: relative; width: 100%; aspect-ratio: 390 / 844; overflow: hidden; border-radius: 0; }
+.map > img, .map > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.map .hot { position: absolute; transform: translate(-50%, -50%); background: none; border: 0; cursor: pointer; border-radius: 50%; }
+.map .lab { position: absolute; transform: translate(-50%, 0); white-space: nowrap; font: 800 15px var(--font-title); color: #fff; text-shadow: 0 0 10px rgba(0,0,0,.8), 0 0 14px rgba(125,249,255,.6); pointer-events: none; text-align: center; line-height: 1.1; }
+.map .lab small { display: block; font: 700 11px var(--font-body); color: var(--muted); }
+.map .me { position: absolute; transform: translate(-50%, -100%); font-size: 40px; pointer-events: none; animation: bounce 1.4s ease-in-out infinite; filter: drop-shadow(0 6px 8px rgba(0,0,0,.5)); }
+.map .start { position: absolute; transform: translate(-50%, -100%); pointer-events: none; font: 800 13px var(--font-title); background: var(--star); color: #3a2200; padding: 3px 10px; border-radius: 99px; box-shadow: 0 0 14px rgba(255,214,107,.8); white-space: nowrap; }
+@keyframes bounce { 50% { transform: translate(-50%, calc(-100% - 10px)); } }
+.mapbar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 8px; padding: calc(8px + env(safe-area-inset-top)) 10px 8px; background: linear-gradient(180deg, rgba(3,8,32,.95), rgba(3,8,32,.6) 80%, transparent); }
+.mapbar .who { display: flex; align-items: center; gap: 6px; font: 800 18px var(--font-title); flex: 1; min-width: 0; background: none; border: 0; color: var(--text); cursor: pointer; }
+.mapbar .who span:first-child { font-size: 30px; }
+.pill { display: flex; align-items: center; gap: 4px; padding: 6px 10px; border-radius: 99px; background: rgba(255,255,255,.1); border: 1px solid var(--glass-line); font: 800 16px var(--font-title); color: var(--text); cursor: pointer; min-height: 40px; }
+.sheet { position: fixed; inset: 0; z-index: 30; background: rgba(3,8,32,.7); display: flex; align-items: flex-end; justify-content: center; }
+.sheet > div { width: 100%; max-width: 520px; max-height: 85dvh; overflow: auto; padding: 20px 18px calc(20px + env(safe-area-inset-bottom)); border-radius: 28px 28px 0 0; background: #0a1d3f; border: 1px solid var(--glass-line); }
+.badges { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 12px 0; }
+.badge { text-align: center; padding: 10px 6px; border-radius: 18px; background: rgba(255,255,255,.05); border: 1px solid var(--glass-line); }
+.badge .i { font-size: 40px; display: block; }
+.badge b { font: 800 14px var(--font-title); display: block; }
+.badge small { font-size: 11px; color: var(--muted); }
+.badge.off .i { filter: grayscale(1) opacity(.3); }
+.badge.off b { color: var(--muted); }
+.celebrate { position: fixed; inset: 0; z-index: 40; display: grid; place-items: center; background: rgba(3,8,32,.75); }
+.celebrate > div { text-align: center; padding: 26px; border-radius: 28px; animation: pop2 .5s; }
+.celebrate .i { font-size: 96px; display: block; animation: spin 1.2s; }
+@keyframes pop2 { from { transform: scale(.5); opacity: 0; } }
+@keyframes spin { from { transform: rotate(-30deg) scale(.4); } }
+.rank { display: flex; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid rgba(125,249,255,.12); }
+@media (prefers-reduced-motion: reduce) { .map .me, .celebrate > div, .celebrate .i { animation: none; } }

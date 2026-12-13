@@ -16,6 +16,7 @@ Làm từng module M1–M14, mỗi module có trang thử ở `/beta/lab/mNN/` v
 | M5 Thiết lập + PIN | m05-v0.1, chờ duyệt | [MODULE.md](app/modules/m05-setup/MODULE.md) |
 | M6 Bộ trò chơi | m06-v0.1, chờ duyệt | [MODULE.md](app/modules/m06-games/MODULE.md) |
 | M7 Hồ sơ con | m07-v0.1, chờ duyệt | [MODULE.md](app/modules/m07-profiles/MODULE.md) |
+| M8 Bản đồ + thưởng | m08-v0.1, chờ duyệt | [MODULE.md](app/modules/m08-map/MODULE.md) |
 
 ```
 npm ci && npm test && npm run dev
