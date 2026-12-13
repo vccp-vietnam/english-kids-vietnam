@@ -14,7 +14,7 @@ import { isSetUp, SetupWizard, PinGate } from '../modules/m05-setup';
 import { ProfilePicker, ProfileEditor, Placement, getChild, currentChildId, selectChild, type Child } from '../modules/m07-profiles';
 import { WorldMap, startRewards } from '../modules/m08-map';
 import { KinderVillage, KinderLesson, KinderListen } from '../modules/m09-kinder';
-import { LessonPlayer, UnitList } from '../modules/m10-unit';
+import { LessonPlayer, UnitList, ReviewPlayer } from '../modules/m10-unit';
 import { MathIsland } from '../modules/m11-math';
 import { Library, StoryReader } from '../modules/m15-library';
 import { VocabBook, DailyReview, startVocab } from '../modules/m12-vocab';
@@ -28,7 +28,7 @@ import { OpenInBrowser } from './open-browser';
 import { usedToday, addUsed, grantExtra, overLimit } from './time';
 
 const base = import.meta.env.BASE_URL;
-const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/math', '/library', '/library/:id', '/words', '/words/review', '/parent', '/labs', '/about', '/install', '/receive'];
+const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/review/:grade/:k', '/math', '/library', '/library/:id', '/words', '/words/review', '/parent', '/labs', '/about', '/install', '/receive'];
 ROUTES.forEach((r) => addRoute(r, null, 'm14'));
 
 /** Cổng PIN mở 5 phút cho mỗi lần vào Sổ liên lạc. */
@@ -146,6 +146,8 @@ function App(p: { info: CoreInfo }) {
       return needChild((c) => <UnitList child={c} grade={prm.grade as any} onBack={() => go('/map')} onOpen={(pack) => go(`/lesson/${pack}`)} />);
     case '/lesson/:pack':
       return needChild((c) => <LessonPlayer child={c} packId={prm.pack} onExit={() => back('/map')} />);
+    case '/review/:grade/:k':
+      return needChild((c) => <ReviewPlayer child={c} grade={prm.grade as any} k={+prm.k} onExit={() => back(`/english/${prm.grade}`)} />);
     case '/math':
       return needChild((c) => <MathIsland child={c} onBack={() => go('/map')} onOpen={(pack) => go(`/lesson/${pack}`)} />);
     case '/library':

@@ -1,5 +1,12 @@
 # Có gì mới
 
+## 13/12 — Kiểm thử theo vai người dùng (đợt 2) + bài Review
+- Rương báu 🎁 Review trong danh sách Unit: lớp 1–2 sau Unit 4/8/12/16, lớp 3–5 sau Unit 5/10/15/20 (như sách Global Success). Mỗi lượt trộn ~12 câu từ vựng, âm, mẫu câu của các Unit trong cụm, có sao và ghi vào Sổ liên lạc.
+- Bé mầm non chưa biết chữ: chạm chủ đề Pu đọc tên chủ đề, vào bước Pu nói "Let's listen!", "Let's move!"…, học xong Pu khen.
+- Sửa giao diện: hàng nút bị dồn trái, chữ phụ/khung thông báo không màu, thanh lọc Sổ từ vựng.
+- Không kẹt bài: xếp câu sai nhiều thì dắt tay (từ đúng tiếp theo sáng lên); câu nào sai 6 lần tự sang câu sau.
+- Nhà nhiều con: hồ sơ mới tự chọn hình chưa ai dùng. Sổ liên lạc đếm truyện con đọc trong tuần.
+
 ## 13/12 — Thư viện truyện (đảo Story Tree) mở cửa: 18 truyện cổ tích, ngụ ngôn
 - 18 truyện kinh điển VietKids tự viết lại bằng tiếng Anh đơn giản, chia theo cấp độ:
   - Mầm non: Củ cà rốt khổng lồ (dân gian Nga), Chú bé Bánh Gừng (dân gian Anh).

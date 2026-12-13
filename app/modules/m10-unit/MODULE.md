@@ -7,7 +7,8 @@ Cần: M1, M2, M3, M4, M6, M7. Trang thử: `/beta/lab/m10/` · Mã: `app/module
 | Hàm | Ghi chú |
 |---|---|
 | `<LessonPlayer child packId onExit>` | Bảng 7 ô: 6 bước + Phiếu kết quả (rương). Bước tiếp theo nhấp nháy |
-| `<UnitList child grade onOpen onBack>`, `UNITS`, `REVIEW_AFTER` | 20 Unit lớp 3, Review sau Unit 5/10/15/20 (đợt sau) |
+| `<UnitList child grade onOpen onBack>`, `UNITS`, `REVIEW_AFTER` | Danh sách Unit; rương Review sau Unit 4/8/12/16 (lớp 1–2) hoặc 5/10/15/20 (lớp 3–5) |
+| `<ReviewPlayer child grade k onExit>`, `reviewAfter`, `reviewUnits`, `pickReview` | Bài Review: trộn ~12 câu từ hoạt động có sẵn của các Unit trong cụm (không cần gói riêng), lưu tiến độ `gN-reviewK` |
 | `<ResultCard>` | Sao, lời khen, thanh điểm từng bước, nút ôn bước yếu, ô "Cho bố mẹ", nút Cô giáo AI (cờ `aiTutor`) |
 | `loadLesson(packId)`, kiểu `Lesson7`, `Step`, `Line`, `Word` | `lesson.json` trong gói |
 | `levelOf(grade)`, `showTextOf(grade)`, `rolePlay(lines, vai)`, `weakSteps(điểm, bước)`, `validateLesson` | |
@@ -28,4 +29,4 @@ Một bước có thể có phần mở đầu `chant` / `dialogue` / `story` (�
 3. Xong → Phiếu kết quả; bật Cô giáo AI ở ô 2 thì thấy nút học cùng cô giáo AI.
 
 ## Nội dung đầy đủ (13/12)
-Đủ 92 Unit: lớp 1–2 mỗi lớp 16 Unit, lớp 3–5 mỗi lớp 20 Unit. Sinh từ đặc tả `tools/gen/english/gN.txt` bằng `python3 tools/gen/english.py` (ghi `content/english/` + `units.gen.ts`). Lớp 1–2 dùng nghe – chọn hình thay cho xếp câu/điền từ. Tên Unit đã đối chiếu trên mạng; từ vựng, mẫu câu và âm từng Unit (nhất là lớp 2) cần đối chiếu sách. Review sau Unit 5/10/15/20 vẫn để đợt sau.
+Đủ 92 Unit: lớp 1–2 mỗi lớp 16 Unit, lớp 3–5 mỗi lớp 20 Unit. Sinh từ đặc tả `tools/gen/english/gN.txt` bằng `python3 tools/gen/english.py` (ghi `content/english/` + `units.gen.ts`). Lớp 1–2 dùng nghe – chọn hình thay cho xếp câu/điền từ. Tên Unit đã đối chiếu trên mạng; từ vựng, mẫu câu và âm từng Unit (nhất là lớp 2) cần đối chiếu sách. Đã có bài Review (rương báu 🎁) sau mỗi cụm Unit, xem `review.tsx`.

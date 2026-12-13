@@ -2,4 +2,5 @@
 export * from './types';
 export { LessonPlayer, ResultCard, loadLesson, AI_TUTOR_URL } from './player';
 export { UNITS, REVIEW_AFTER, UnitList, unitsOf } from './units';
+export { ReviewPlayer, reviewAfter, reviewUnits, reviewId, pickReview, absolutize } from './review';
 export const M10_VERSION = 'm10-v0.1';

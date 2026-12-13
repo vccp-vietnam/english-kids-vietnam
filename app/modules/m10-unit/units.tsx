@@ -29,6 +29,8 @@ export function UnitList(p: { child: Child; grade: Grade; onOpen: (packId: strin
   // Đổi tab thì đổi luôn địa chỉ (#/english/g4), để vào bài rồi quay lại vẫn đúng lớp đang xem.
   const setG = (x: Grade) => { setG0(x); navigate(`/english/${x}`, true); };
   const list = unitsOf(g);
+  // Lớp 1–2 (16 Unit): Review sau Unit 4/8/12/16; lớp 3–5 (20 Unit): sau Unit 5/10/15/20.
+  const revAt = list.length === 16 ? [4, 8, 12, 16] : REVIEW_AFTER;
   return (
     <div class="play">
       <div class="play-top">
@@ -51,7 +53,16 @@ export function UnitList(p: { child: Child; grade: Grade; onOpen: (packId: strin
               <span><b>{UNITS[g] ? `Unit ${u.n} · ` : ''}{u.title}</b></span>
               <span class="st">{u.pack ? (stars[`${g}-u${u.n}`] ? '⭐'.repeat(stars[`${g}-u${u.n}`]) : '▶ Play') : '🔒 soon'}</span>
             </button>
-            {REVIEW_AFTER.includes(u.n) && <div class="unit review soon"><span class="num">🎁</span><span><b>Review {REVIEW_AFTER.indexOf(u.n) + 1}</b><small class="muted"> · soon</small></span></div>}
+            {revAt.includes(u.n) && (() => {
+              const k = revAt.indexOf(u.n) + 1;
+              const st = stars[`${g}-review${k}`];
+              return list.some((x) => x.pack && x.n <= u.n) ? (
+                <button class="unit review open" onClick={() => { Audio.sfx('cham'); navigate(`/review/${g}/${k}`); }}>
+                  <span class="num">🎁</span><span><b>Review {k}</b><small class="muted"> · Ôn tập Unit {(revAt[k - 2] ?? 0) + 1}–{u.n}</small></span>
+                  <span class="st">{st ? '⭐'.repeat(st) : '▶ Play'}</span>
+                </button>
+              ) : <div class="unit review soon"><span class="num">🎁</span><span><b>Review {k}</b><small class="muted"> · soon</small></span></div>;
+            })()}
           </>
         ))}
       </div>

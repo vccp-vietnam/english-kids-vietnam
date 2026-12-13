@@ -18,6 +18,7 @@ const DOW = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
 /** Tên bài dễ đọc từ mã bài. */
 export function lessonName(id: string): string {
   let m;
+  if ((m = id.match(/^g(\d)-review(\d)/))) return `Tiếng Anh lớp ${m[1]} · Review ${m[2]}`;
   if ((m = id.match(/^g(\d)-u(\d+)/))) return `Tiếng Anh lớp ${m[1]} · Unit ${m[2]}`;
   if ((m = id.match(/^m-(k|g\d)-(.+)/))) return `Toán ${m[1] === 'k' ? 'Mầm non' : 'lớp ' + m[1].slice(1)} · ${m[2]}`;
   if ((m = id.match(/^k-(.+)/))) return `Mầm non · ${m[1]}`;

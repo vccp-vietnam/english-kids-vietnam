@@ -108,6 +108,7 @@ export function tips(w: Week, sk: Skills, due: number): string[] {
 /** Danh sách "Có gì mới" hiện cho bố mẹ sau mỗi bản cập nhật. */
 export const WHATS_NEW: { version: string; date: string; items: string[] }[] = [
   { version: APP_VERSION, date: '13/12/2026', items: [
+    'Bài ôn tập Review (rương báu 🎁) sau mỗi cụm Unit, như sách Global Success.',
     'Làng Mầm Non đủ 12 chủ đề; Tiếng Anh lớp 1–5 đủ 92 Unit theo Global Success; Đảo Toán tiếng Anh Mầm non – lớp 5 bám Kết nối tri thức.',
     'Cây truyện: truyện cổ tích, ngụ ngôn, sách tập đọc phân cấp và truyện nề nếp Pu & Lucky, có "Truyện hôm nay".',
     'Linh vật mới Lucky (rồng-mèo xanh) cùng chó Pu. Giọng đọc chuẩn Mỹ, chant đọc chậm từng dòng.',
