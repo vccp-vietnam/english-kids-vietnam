@@ -20,10 +20,12 @@ import { VocabBook, DailyReview, startVocab } from '../modules/m12-vocab';
 import { ParentBook, startLog } from '../modules/m13-parent';
 import { Labs } from './labs';
 import { About } from './about';
+import { InstallScreen } from './install-ui';
+import { asked as installAsked, platform } from './install';
 import { usedToday, addUsed, grantExtra, overLimit } from './time';
 
 const base = import.meta.env.BASE_URL;
-const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/math', '/library', '/words', '/words/review', '/parent', '/labs', '/about'];
+const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/math', '/library', '/words', '/words/review', '/parent', '/labs', '/about', '/install'];
 ROUTES.forEach((r) => addRoute(r, null, 'm14'));
 
 /** Cổng PIN mở 5 phút cho mỗi lần vào Sổ liên lạc. */
@@ -80,7 +82,7 @@ function App(p: { info: CoreInfo }) {
   const go = (to: string) => navigate(to);
   const pick = (c: Child) => { selectChild(c.id); setChild(c); go('/map'); };
   const needChild = (el: (c: Child) => any) => (child ? el(child) : (navigate('/who', true), null));
-  const kidArea = !['/about', '/setup', '/who', '/add', '/parent', '/labs', '/place/:id'].includes(path);
+  const kidArea = !['/install', '/about', '/setup', '/who', '/add', '/parent', '/labs', '/place/:id'].includes(path);
   if (child && kidArea && overLimit(used, s.screenLimitMin)) return <Rest child={child} onMore={() => { grantExtra(child.id, 15, p.info.beta); setUsed(usedToday(child.id, p.info.beta)); }} />;
 
   switch (path) {
@@ -88,6 +90,8 @@ function App(p: { info: CoreInfo }) {
       return <div class="scr"><SetupWizard onDone={() => { setSetUp(true); navigate('/add', true); }} /></div>;
     case '/about':
       return setUp ? <About onBack={() => back('/who')} /> : <About onStart={() => go('/setup')} />;
+    case '/install':
+      return <div class="scr"><InstallScreen onDone={() => navigate(child ? '/map' : '/who', true)} /></div>;
     case '/who':
       return (
         <div class="scr" style={{ flexDirection: 'column' }}>
@@ -106,7 +110,7 @@ function App(p: { info: CoreInfo }) {
         </div>
       );
     case '/place/:id':
-      return needChild((c) => <div class="scr"><Placement child={c} onDone={async () => { setChild((await getChild(c.id)) ?? c); navigate('/map', true); }} /></div>);
+      return needChild((c) => <div class="scr"><Placement child={c} onDone={async () => { setChild((await getChild(c.id)) ?? c); navigate(!installAsked() && platform() !== 'installed' ? '/install' : '/map', true); }} /></div>);
     case '/map':
       return needChild((c) => (
         <div class="map-scr">

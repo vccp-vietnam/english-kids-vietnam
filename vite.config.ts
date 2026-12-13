@@ -1,7 +1,7 @@
 import { defineConfig, type Plugin } from 'vite';
 import preact from '@preact/preset-vite';
 import { resolve, join, extname } from 'node:path';
-import { readFileSync, readdirSync, existsSync, cpSync, createReadStream } from 'node:fs';
+import { readFileSync, readdirSync, existsSync, cpSync, createReadStream, writeFileSync } from 'node:fs';
 
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8'));
 const root = import.meta.dirname;
@@ -35,6 +35,19 @@ const content = (): Plugin => ({
   },
 });
 
+/** Bản thử /beta/ cài ra màn hình với tên riêng để không lẫn với bản chính. */
+const manifest = (): Plugin => ({
+  name: 'vietkids-manifest',
+  apply: 'build',
+  closeBundle() {
+    const f = join(root, 'dist', 'manifest.webmanifest');
+    if (!existsSync(f) || !/\/beta\/?$/.test(process.env.VITE_BASE ?? '')) return;
+    const m = JSON.parse(readFileSync(f, 'utf8'));
+    m.name = 'VietKids Beta'; m.short_name = 'VietKids β';
+    writeFileSync(f, JSON.stringify(m));
+  },
+});
+
 // Mỗi thư mục lab/mNN là một trang thử.
 const labs = Object.fromEntries(
   readdirSync(join(root, 'lab'))
@@ -44,7 +57,7 @@ const labs = Object.fromEntries(
 
 export default defineConfig({
   base: process.env.VITE_BASE ?? '/',
-  plugins: [preact(), csp(), content()],
+  plugins: [preact(), csp(), content(), manifest()],
   define: { 'import.meta.env.VITE_APP_VERSION': JSON.stringify(pkg.version) },
   build: { rollupOptions: { input: { main: resolve(root, 'index.html'), ...labs } } },
   test: { environment: 'happy-dom', include: ['tests/**/*.test.ts'] },

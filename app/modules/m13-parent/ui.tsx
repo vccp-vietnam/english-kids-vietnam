@@ -176,6 +176,11 @@ function SettingsTab() {
         </label>
       </section>
       <SecurityBox />
+      <section class="bk-card">
+        <h3>📲 Lối tắt trên màn hình chính</h3>
+        <p class="bk-muted">Thêm biểu tượng VietKids ra màn hình điện thoại để con mở học nhanh, không cần gõ địa chỉ.</p>
+        <a class="bk-btn ghost" style={{ display: 'inline-block', textDecoration: 'none' }} href="#/install">Hướng dẫn thêm ra màn hình chính</a>
+      </section>
     </>
   );
 }
