@@ -4,7 +4,7 @@ Chạy trong quy trình "Sinh giọng đọc" ngay sau khi đọc; chỉ nghe fi
 tools/qa/scores.json), rồi viết lại báo cáo tổng tools/qa/tts-report.md.
 Điểm khớp < 0.75 → đưa vào danh sách cần nghe lại. File phonics (âm đơn /b/...) chỉ so phần từ.
 """
-import difflib, glob, json, os, re, sys
+import difflib, glob, json, os, re, sys, time
 from num2words import num2words
 
 def norm(s):
@@ -21,6 +21,8 @@ def main(root='content', out='tools/qa/tts-report.md'):
     cache_f = os.path.join(os.path.dirname(out), 'scores.json')
     cache = json.load(open(cache_f)) if os.path.exists(cache_f) else {}
     model = None
+    stop_at = time.time() + 60 * float(os.environ.get('QA_MINUTES', '1e9'))
+    pending = 0
     rows, bad, seen = 0, [], set()
     for pj in sorted(glob.glob(f'{root}/**/pack.json', recursive=True)):
         d = os.path.dirname(pj)
@@ -38,10 +40,13 @@ def main(root='content', out='tools/qa/tts-report.md'):
             seen.add(f)
             if f in cache and cache[f][0] == fp:
                 score, got = cache[f][1], cache[f][2]
+            elif time.time() > stop_at:
+                pending += 1
+                continue
             else:
                 if model is None:
                     from faster_whisper import WhisperModel
-                    model = WhisperModel(os.environ.get('QA_MODEL', 'small.en'), device='cpu', compute_type='int8')
+                    model = WhisperModel(os.environ.get('QA_MODEL', 'base.en'), device='cpu', compute_type='int8')
                 segs, _ = model.transcribe(f, language='en', beam_size=5, vad_filter=False, condition_on_previous_text=False)
                 got = norm(' '.join(s.text for s in segs))
                 score = round(difflib.SequenceMatcher(None, w, got).ratio(), 3)
@@ -50,12 +55,13 @@ def main(root='content', out='tools/qa/tts-report.md'):
             rows += 1
             if score < 0.75:
                 bad.append((score, f, w, got))
-    cache = {k: v for k, v in cache.items() if k in seen}
+    if not pending:
+        cache = {k: v for k, v in cache.items() if k in seen}
     json.dump(cache, open(cache_f, 'w'), indent=0, sort_keys=True)
     bad.sort()
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, 'w', encoding='utf-8') as o:
-        o.write(f'# Báo cáo máy nghe lại giọng đọc\n\nĐã nghe {rows} file, {len(bad)} file khớp dưới 0.75 (cần nghe lại).\n\n')
+        o.write(f'# Báo cáo máy nghe lại giọng đọc\n\nĐã nghe {rows} file, {len(bad)} file khớp dưới 0.75 (cần nghe lại). Còn {pending} file chưa nghe (lượt sau).\n\n')
         o.write('| Điểm | File | Câu gốc | Máy nghe được |\n|---|---|---|---|\n')
         for s, f, w, g in bad:
             o.write(f'| {s:.2f} | {f} | {w} | {g} |\n')
