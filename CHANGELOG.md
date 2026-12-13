@@ -1,5 +1,10 @@
 # Có gì mới
 
+## 14/12 — Thư viện: 10 truyện dài cho lớp 3–5
+- Truyện Việt Nam: Con Rồng cháu Tiên, Thánh Gióng (lớp 3); Sơn Tinh Thủy Tinh, Bánh chưng bánh giầy (lớp 4); Tấm Cám, Sự tích Hồ Gươm (lớp 5). Tên riêng tiếng Việt được ép giọng đọc cho gần đúng.
+- Truyện nề nếp VietKids English tự sáng tác: Bãi biển đầy rác nhựa, Lời hứa của Pu (lớp 4); Lucky và chiếc máy tính bảng, Cậu bạn mới (lớp 5).
+- Mỗi truyện 25–40 câu, có tranh nhỏ, bài học và 3 câu hỏi.
+
 ## 13/12 — Cô giáo AI Lucky (M18)
 - Nút tròn Lucky "Ask" ở góc mọi bài (Unit, Toán, Mầm non, truyện) và trên phiếu kết quả. Mở trang cô giáo trên claude.ai đã nạp đúng bài và bước đang học.
 - Cô chỉ nói trong bài, câu ngắn, có nút chọn cho bé nhỏ, đọc to câu hỏi, nghe con nói; mỗi buổi 6 câu ôn (khoảng 5 phút), con bấm chọn đáp án, không có ô trò chuyện tự do; xong cô viết nhận xét cho bố mẹ.

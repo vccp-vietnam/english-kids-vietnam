@@ -111,30 +111,6 @@ export const STORIES: StoryMeta[] = [
   "lines": 6
  },
  {
-  "id": "s-five-senses",
-  "series": "science",
-  "pack": "lib-s-five-senses",
-  "title": "My Five Senses",
-  "titleVi": "Năm giác quan",
-  "emoji": "👀",
-  "level": "k",
-  "originVi": "Truyện khoa học VietKids English tự sáng tác",
-  "pages": 6,
-  "lines": 6
- },
- {
-  "id": "s-shadow",
-  "series": "science",
-  "pack": "lib-s-shadow",
-  "title": "My Shadow",
-  "titleVi": "Cái bóng của tớ",
-  "emoji": "👤",
-  "level": "k",
-  "originVi": "Truyện khoa học VietKids English tự sáng tác",
-  "pages": 6,
-  "lines": 6
- },
- {
   "id": "r-i-see",
   "series": "reader",
   "pack": "lib-r-i-see",
@@ -345,30 +321,6 @@ export const STORIES: StoryMeta[] = [
   "lines": 11
  },
  {
-  "id": "s-seasons",
-  "series": "science",
-  "pack": "lib-s-seasons",
-  "title": "Four Seasons",
-  "titleVi": "Bốn mùa",
-  "emoji": "🍂",
-  "level": "g1",
-  "originVi": "Truyện khoa học VietKids English tự sáng tác",
-  "pages": 5,
-  "lines": 6
- },
- {
-  "id": "s-bugs",
-  "series": "science",
-  "pack": "lib-s-bugs",
-  "title": "Tiny Bugs",
-  "titleVi": "Những con bọ nhỏ",
-  "emoji": "🐞",
-  "level": "g1",
-  "originVi": "Truyện khoa học VietKids English tự sáng tác",
-  "pages": 6,
-  "lines": 7
- },
- {
   "id": "r-at-the-zoo",
   "series": "reader",
   "pack": "lib-r-at-the-zoo",
@@ -565,30 +517,6 @@ export const STORIES: StoryMeta[] = [
   "lines": 8
  },
  {
-  "id": "s-wind",
-  "series": "science",
-  "pack": "lib-s-wind",
-  "title": "What Is Wind?",
-  "titleVi": "Gió là gì?",
-  "emoji": "🌬️",
-  "level": "g2",
-  "originVi": "Truyện khoa học VietKids English tự sáng tác",
-  "pages": 6,
-  "lines": 7
- },
- {
-  "id": "s-food-groups",
-  "series": "science",
-  "pack": "lib-s-food-groups",
-  "title": "A Rainbow Plate",
-  "titleVi": "Đĩa cơm cầu vồng",
-  "emoji": "🥗",
-  "level": "g2",
-  "originVi": "Truyện khoa học VietKids English tự sáng tác",
-  "pages": 7,
-  "lines": 7
- },
- {
   "id": "r-busy-day",
   "series": "reader",
   "pack": "lib-r-busy-day",
@@ -772,40 +700,28 @@ export const STORIES: StoryMeta[] = [
   "lines": 16
  },
  {
-  "id": "s-matter",
-  "series": "science",
-  "pack": "lib-s-matter",
-  "title": "Solid, Liquid, Gas",
-  "titleVi": "Rắn, lỏng, khí",
-  "emoji": "🧊",
+  "id": "dragon-fairy",
+  "series": "vn",
+  "pack": "lib-dragon-fairy",
+  "title": "Children of the Dragon and the Fairy",
+  "titleVi": "Con Rồng cháu Tiên",
+  "emoji": "🐉",
   "level": "g3",
-  "originVi": "Truyện khoa học VietKids English tự sáng tác",
-  "pages": 4,
-  "lines": 12
+  "originVi": "Truyền thuyết Việt Nam",
+  "pages": 9,
+  "lines": 22
  },
  {
-  "id": "s-bees",
-  "series": "science",
-  "pack": "lib-s-bees",
-  "title": "Busy Bees",
-  "titleVi": "Những chú ong chăm chỉ",
-  "emoji": "🐝",
+  "id": "thanh-giong",
+  "series": "vn",
+  "pack": "lib-thanh-giong",
+  "title": "Saint Giong",
+  "titleVi": "Thánh Gióng",
+  "emoji": "🐎",
   "level": "g3",
-  "originVi": "Truyện khoa học VietKids English tự sáng tác",
-  "pages": 4,
-  "lines": 11
- },
- {
-  "id": "s-germs",
-  "series": "science",
-  "pack": "lib-s-germs",
-  "title": "Tiny Germs",
-  "titleVi": "Vi khuẩn tí hon",
-  "emoji": "🦠",
-  "level": "g3",
-  "originVi": "Truyện khoa học VietKids English tự sáng tác",
-  "pages": 4,
-  "lines": 11
+  "originVi": "Truyền thuyết Việt Nam",
+  "pages": 8,
+  "lines": 20
  },
  {
   "id": "ugly-duckling",
@@ -964,40 +880,52 @@ export const STORIES: StoryMeta[] = [
   "lines": 14
  },
  {
-  "id": "s-earth-spin",
-  "series": "science",
-  "pack": "lib-s-earth-spin",
-  "title": "Why Do We Have Day and Night?",
-  "titleVi": "Vì sao có ngày và đêm?",
-  "emoji": "🌍",
+  "id": "son-tinh",
+  "series": "vn",
+  "pack": "lib-son-tinh",
+  "title": "The Mountain God and the Water God",
+  "titleVi": "Sơn Tinh, Thủy Tinh",
+  "emoji": "⛰️",
   "level": "g4",
-  "originVi": "Truyện khoa học VietKids English tự sáng tác",
-  "pages": 4,
-  "lines": 11
+  "originVi": "Truyền thuyết Việt Nam",
+  "pages": 8,
+  "lines": 21
  },
  {
-  "id": "s-electricity",
-  "series": "science",
-  "pack": "lib-s-electricity",
-  "title": "Where Does Electricity Come From?",
-  "titleVi": "Điện từ đâu đến?",
-  "emoji": "⚡",
+  "id": "banh-chung",
+  "series": "vn",
+  "pack": "lib-banh-chung",
+  "title": "The Story of Banh Chung",
+  "titleVi": "Sự tích bánh chưng, bánh giầy",
+  "emoji": "🍱",
   "level": "g4",
-  "originVi": "Truyện khoa học VietKids English tự sáng tác",
-  "pages": 4,
-  "lines": 11
+  "originVi": "Truyền thuyết Việt Nam",
+  "pages": 8,
+  "lines": 20
  },
  {
-  "id": "s-deep-sea",
-  "series": "science",
-  "pack": "lib-s-deep-sea",
-  "title": "The Deep, Dark Sea",
-  "titleVi": "Biển sâu tăm tối",
-  "emoji": "🐋",
+  "id": "h-clean-beach",
+  "series": "values",
+  "pack": "lib-h-clean-beach",
+  "title": "The Plastic Beach",
+  "titleVi": "Bãi biển đầy rác nhựa",
+  "emoji": "🏖️",
   "level": "g4",
-  "originVi": "Truyện khoa học VietKids English tự sáng tác",
-  "pages": 4,
-  "lines": 10
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+  "pages": 8,
+  "lines": 19
+ },
+ {
+  "id": "h-promise",
+  "series": "values",
+  "pack": "lib-h-promise",
+  "title": "Pu's Promise",
+  "titleVi": "Lời hứa của Pu",
+  "emoji": "🤝",
+  "level": "g4",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 18
  },
  {
   "id": "emperor-clothes",
@@ -1096,27 +1024,51 @@ export const STORIES: StoryMeta[] = [
   "lines": 12
  },
  {
-  "id": "s-photosynthesis",
-  "series": "science",
-  "pack": "lib-s-photosynthesis",
-  "title": "How Plants Make Food",
-  "titleVi": "Cây làm ra thức ăn thế nào?",
-  "emoji": "🍃",
+  "id": "tam-cam",
+  "series": "vn",
+  "pack": "lib-tam-cam",
+  "title": "Tam and Cam",
+  "titleVi": "Tấm Cám",
+  "emoji": "👘",
   "level": "g5",
-  "originVi": "Truyện khoa học VietKids English tự sáng tác",
-  "pages": 4,
-  "lines": 11
+  "originVi": "Truyện cổ tích Việt Nam",
+  "pages": 11,
+  "lines": 28
  },
  {
-  "id": "s-gravity",
-  "series": "science",
-  "pack": "lib-s-gravity",
-  "title": "The Invisible Pull",
-  "titleVi": "Lực hút vô hình",
-  "emoji": "🍎",
+  "id": "sword-lake",
+  "series": "vn",
+  "pack": "lib-sword-lake",
+  "title": "The Lake of the Returned Sword",
+  "titleVi": "Sự tích Hồ Gươm",
+  "emoji": "🗡️",
   "level": "g5",
-  "originVi": "Truyện khoa học VietKids English tự sáng tác",
-  "pages": 4,
-  "lines": 12
+  "originVi": "Truyền thuyết Việt Nam",
+  "pages": 8,
+  "lines": 22
+ },
+ {
+  "id": "h-screen-time",
+  "series": "values",
+  "pack": "lib-h-screen-time",
+  "title": "Lucky and the Tablet",
+  "titleVi": "Lucky và chiếc máy tính bảng",
+  "emoji": "📱",
+  "level": "g5",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+  "pages": 8,
+  "lines": 19
+ },
+ {
+  "id": "h-bully",
+  "series": "values",
+  "pack": "lib-h-bully",
+  "title": "The New Boy",
+  "titleVi": "Cậu bạn mới",
+  "emoji": "🫂",
+  "level": "g5",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+  "pages": 8,
+  "lines": 21
  }
 ];
