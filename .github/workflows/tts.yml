@@ -47,5 +47,9 @@ jobs:
           git add content
           if git diff --cached --quiet; then echo "Không có gì mới"; exit 0; fi
           git commit -m "Giọng đọc Kokoro cho câu mới"
-          git push origin HEAD:staging
+          # Trong lúc máy đọc, nhánh staging có thể đã có bản mới: lấy về, xếp MP3 lên trên rồi đẩy lại.
+          for i in 1 2 3 4 5; do
+            git fetch --depth=50 origin staging && git rebase FETCH_HEAD && git push origin HEAD:staging && break
+            echo "Đẩy lỗi, thử lại lần $i"; sleep $((i * 5))
+          done
           gh workflow run deploy.yml --ref main -R "${{ github.repository }}"
