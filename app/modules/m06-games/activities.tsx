@@ -18,11 +18,22 @@ export interface Ctx {
 
 /** Đường dẫn file khi có đuôi file; còn lại là emoji/chữ vẽ trực tiếp (vd "3 × 4", "0.5"). */
 export const isEmoji = (m?: Media) => !!m && !/\.(svg|png|jpe?g|webp|gif|mp3|m4a|ogg)$/i.test(m);
+/** Cỡ chữ cho chuỗi nhiều emoji (vd 🍓🍓🍓🍓🍓🍓): xếp thành lưới gọn trong ô, không tràn. 0 = giữ cỡ CSS. */
+function emojiSize(m: string, size?: number): number {
+  const seg = typeof Intl !== 'undefined' && 'Segmenter' in Intl ? [...new (Intl as any).Segmenter().segment(m)].map((x: any) => x.segment) : [...m];
+  const n = seg.filter((g: string) => g.trim()).length;
+  if (n <= 1) return size ?? 0;
+  const base = size ?? 110;
+  const cols = n <= 4 ? n : Math.ceil(Math.sqrt(n) * 1.3);
+  const rows = Math.ceil(n / cols);
+  return Math.round(Math.min(base, (base * 2.2) / cols, (base * 1.6) / rows));
+}
 export function Pic({ m, ctx, size }: { m?: Media; ctx: Ctx; size?: number }) {
   if (!m) return null;
   if (isEmoji(m)) {
     const txt = /[0-9a-z=+×÷?]/i.test(m);
-    return <span class={txt ? 'emo mtxt' : 'emo'} style={size && !txt ? { fontSize: `${Math.min(size, Math.round((size * 2.4) / Math.max(1, [...m].length)))}px` } : undefined}>{m}</span>;
+    const fs = txt ? 0 : emojiSize(m, size);
+    return <span class={txt ? 'emo mtxt' : 'emo'} style={fs ? { fontSize: `${fs}px`, lineHeight: '1.1' } : undefined}>{m}</span>;
   }
   return <img src={ctx.resolve(m)} alt="" style={size ? { width: `${size}px`, height: `${size}px` } : undefined} />;
 }
@@ -63,7 +74,7 @@ function FlashcardV({ a, ctx }: { a: Extract<Activity, { type: 'flashcard' }>; c
     <>
       <div class="card3d">
         <div class={`flip ${on ? 'on' : ''}`} onClick={() => { setOn(!on); if (on) say(ctx, a.audio); }}>
-          <div class="face glass"><Pic m={a.img} ctx={ctx} /><b>{a.word}</b></div>
+          <div class="face glass"><Pic m={a.img} ctx={ctx} size={120} /><b>{a.word}</b></div>
           <div class="face back glass"><Pic m={a.img} ctx={ctx} size={90} /><b>{a.word}</b><span>{a.vi}</span></div>
         </div>
       </div>

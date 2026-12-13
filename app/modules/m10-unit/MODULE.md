@@ -26,3 +26,6 @@ Một bước có thể có phần mở đầu `chant` / `dialogue` / `story` (�
 1. Ô 1 → Unit 16 → làm lần lượt 6 bước. Bước Talk: nghe hết hội thoại, chọn Pu hoặc Sam rồi nói lời của vai đó.
 2. Ô 2 bật micro → bước Speak dùng micro (Chrome Android / Safari iPhone); tắt → nút "I said it!".
 3. Xong → Phiếu kết quả; bật Cô giáo AI ở ô 2 thì thấy nút học cùng cô giáo AI.
+
+## Nội dung đầy đủ (13/12)
+Đủ 92 Unit: lớp 1–2 mỗi lớp 16 Unit, lớp 3–5 mỗi lớp 20 Unit. Sinh từ đặc tả `tools/gen/english/gN.txt` bằng `python3 tools/gen/english.py` (ghi `content/english/` + `units.gen.ts`). Lớp 1–2 dùng nghe – chọn hình thay cho xếp câu/điền từ. Tên Unit đã đối chiếu trên mạng; từ vựng, mẫu câu và âm từng Unit (nhất là lớp 2) cần đối chiếu sách. Review sau Unit 5/10/15/20 vẫn để đợt sau.

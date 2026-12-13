@@ -33,3 +33,6 @@ Tạo gói `content/math/m-<cấp>-<tên>/` (pack.json có `region`, lesson.json
 ## Cách thử trên điện thoại
 1. Đổi lớp ở thanh trên → "Start here!" chuyển vùng.
 2. Vào từng bài, làm 6 bước; bước Story nghe đề rồi giải; Say it nói đáp án (micro) hoặc nhại theo.
+
+## Nội dung đầy đủ (13/12)
+Đủ 69 chủ đề (63 bài mới). Sinh từ `tools/gen/math/<lớp>.txt` bằng `python3 tools/gen/math.py` (ghi `content/math/m-*` + `packs.gen.ts`, tự gắn vào `CURRICULUM` theo tên chủ đề). Câu máy đọc tự đổi dấu toán, phân số, đơn vị thành chữ.

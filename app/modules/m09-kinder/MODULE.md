@@ -29,3 +29,6 @@ Cần: M1, M2, M4, M6, M7. Trang thử: `/beta/lab/m09/` · Mã: `app/modules/m0
 2. Bước 🤸: con vật nhún/bay/bơi, nghe lệnh "Jump like a frog!", bấm Done!
 3. Xong 4 bước → sao + ô gợi ý cho bố mẹ. Ô 2 hiện kết quả lưu.
 4. Listen → bấm ▶, tắt màn hình: nhạc vẫn phát, chuyển bài tự động.
+
+## Nội dung đầy đủ (13/12)
+Đủ 12 chủ đề. Sinh từ `tools/gen/preschool/topics.txt` bằng `python3 tools/gen/preschool.py` (ghi `content/preschool/k-*/` + `topics.gen.ts`). Animals giữ bài mẫu cũ.
