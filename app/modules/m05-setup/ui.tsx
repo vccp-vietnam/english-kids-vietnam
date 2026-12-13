@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { updateSettings } from '../../core';
 import * as P from './pin';
+import * as Share from '../m16-insights/insights';
 import '../../ui/kit.css';
 
 const base = import.meta.env.BASE_URL;
@@ -51,9 +52,11 @@ function NewPin(props: { step?: string; title?: string; onDone: (pin: string) =>
   );
 }
 
-/** Thiết lập lần đầu: chào mừng → PIN → câu hỏi bảo mật → mã khôi phục → micro. */
+/** Thiết lập lần đầu: chào mừng → PIN → câu hỏi bảo mật → mã khôi phục → micro → (chia sẻ tiến độ học tập, khi đã có nơi nhận). */
 export function SetupWizard(props: { onDone: () => void }) {
-  const [step, setStep] = useState<'welcome' | 'pin' | 'question' | 'code' | 'mic'>('welcome');
+  const [step, setStep] = useState<'welcome' | 'pin' | 'question' | 'code' | 'mic' | 'share'>('welcome');
+  // Có nơi nhận tiến độ học tập thì thêm bước 5: hỏi bố mẹ có chia sẻ không.
+  const N = Share.enabled() ? 5 : 4;
   const [pin, setPin] = useState('');
   const [q, setQ] = useState(P.SECURITY_QUESTIONS[0]);
   const [ans, setAns] = useState('');
@@ -73,11 +76,11 @@ export function SetupWizard(props: { onDone: () => void }) {
         <p class="note">Không cần tài khoản · Miễn phí đầy đủ</p>
       </div>
     );
-  if (step === 'pin') return <NewPin step="Bước 1 / 4" onDone={(p) => { setPin(p); setStep('question'); }} />;
+  if (step === 'pin') return <NewPin step={`Bước 1 / ${N}`} onDone={(p) => { setPin(p); setStep('question'); }} />;
   if (step === 'question')
     return (
       <div class="panel glass">
-        <div class="stepn">Bước 2 / 4</div>
+        <div class="stepn">Bước 2 / {N}</div>
         <h2>Câu hỏi bảo mật</h2>
         <p>Dùng khi bố mẹ quên PIN. Viết có dấu hay không dấu đều được.</p>
         <select class="field" value={q} onChange={(e) => setQ((e.target as HTMLSelectElement).value)}>
@@ -95,7 +98,7 @@ export function SetupWizard(props: { onDone: () => void }) {
   if (step === 'code')
     return (
       <div class="panel glass">
-        <div class="stepn">Bước 3 / 4</div>
+        <div class="stepn">Bước 3 / {N}</div>
         <h2>Mã khôi phục</h2>
         <p>Nếu quên PIN, nhập mã này để đặt PIN mới. Bố mẹ chép ra giấy hoặc chụp màn hình và cất kỹ.</p>
         <p class="kick" style={{ color: 'var(--star)' }}>Mã của gia đình</p>
@@ -106,13 +109,24 @@ export function SetupWizard(props: { onDone: () => void }) {
         <button class="btn wide" disabled={!saved} onClick={() => setStep('mic')}>Tiếp tục</button>
       </div>
     );
+  const afterMic = () => (N === 5 ? setStep('share') : props.onDone());
+  if (step === 'share')
+    return (
+      <div class="panel glass">
+        <div class="stepn">Bước 5 / 5</div>
+        <h2>Chia sẻ tiến độ học tập với VietKids?</h2>
+        <p>Khi bố mẹ đồng ý, app gửi tiến độ học tập của con (bài đã học, điểm, số phút, chỗ con còn khó hoặc bỏ dở, lớp của con) về đội ngũ VietKids để làm các bài tiếp theo hợp với các con hơn. Không gửi tên, ảnh, giọng nói của con. Bố mẹ tắt lúc nào cũng được trong Sổ liên lạc.</p>
+        <button class="btn lime wide" onClick={() => { Share.setConsent(true); props.onDone(); }}>Đồng ý chia sẻ tiến độ học tập</button>
+        <button class="btn ghost wide" onClick={() => { Share.setConsent(false); props.onDone(); }}>Chưa, để sau</button>
+      </div>
+    );
   return (
     <div class="panel glass">
-      <div class="stepn">Bước 4 / 4</div>
+      <div class="stepn">Bước 4 / {N}</div>
       <h2>Cho con luyện nói bằng micro?</h2>
       <p>Khi con bấm micro, giọng nói được trình duyệt gửi tới dịch vụ nhận dạng của Google (Android) hoặc Apple (iPhone) để chuyển thành chữ. VietKids không ghi âm và không lưu giọng của con. Bố mẹ đổi được trong Sổ liên lạc.</p>
-      <button class="btn lime wide" onClick={async () => { await updateSettings({ micConsent: true }); props.onDone(); }}>Đồng ý cho dùng micro</button>
-      <button class="btn ghost wide" onClick={async () => { await updateSettings({ micConsent: false }); props.onDone(); }}>Chưa, để sau</button>
+      <button class="btn lime wide" onClick={async () => { await updateSettings({ micConsent: true }); afterMic(); }}>Đồng ý cho dùng micro</button>
+      <button class="btn ghost wide" onClick={async () => { await updateSettings({ micConsent: false }); afterMic(); }}>Chưa, để sau</button>
     </div>
   );
 }
