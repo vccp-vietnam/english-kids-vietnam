@@ -26,6 +26,11 @@ LEX = {  # từ/cụm → âm chuẩn
 LETTER = dict(zip('ABCDEFGHIJKLMNOPQRSTUVWXYZ',
                   ['ˈA', 'bˈi', 'sˈi', 'dˈi', 'ˈi', 'ˈɛf', 'ʤˈi', 'ˈAʧ', 'ˈI', 'ʤˈA', 'kˈA', 'ˈɛl', 'ˈɛm', 'ˈɛn', 'ˈO',
                    'pˈi', 'kjˈu', 'ˈɑɹ', 'ˈɛs', 'tˈi', 'jˈu', 'vˈi', 'dˈʌbᵊlju', 'ˈɛks', 'wˈI', 'zˈi']))
+WORDS = {  # từ máy không có trong từ điển (tên nhân vật, từ ghép, tiếng động) → âm Mỹ; tự nhận số nhiều/sở hữu
+    'Pu': 'pˈu', 'Mai': 'mˈI', 'Tet': 'tˈɛt', 'Akio': 'ɑkˈiO', 'mooncake': 'mˈunkˌAk', 'starfruit': 'stˈɑɹfɹˌut',
+    'sandcastle': 'sˈændkˌæsᵊl', 'pictogram': 'pˈɪktəɡɹˌæm', 'decimetre': 'dˈɛsəmˌiTəɹ', 'café': 'kæfˈA',
+    'tock': 'tˈɑk', 'choo': 'ʧˈu', 'blub': 'blˈʌb', 'plip': 'plˈɪp', 'wheee': 'wˈiː',
+}
 KEEP_CAPS = {'OK', 'ROAR', 'I'}
 UNIT = {'cm': 'centimetre', 'mm': 'millimetre', 'dm': 'decimetre', 'km': 'kilometre', 'm': 'metre',
         'kg': 'kilogram', 'g': 'gram', 'ml': 'millilitre', 'l': 'litre'}
@@ -51,6 +56,13 @@ def normalize(text):
     t = re.sub(r'(?<![\d.,])\d{4}(?![\d.,])', thousands, t)
     t = re.sub(r'\b(\d+(?:\.\d+)?) ?(cm|mm|dm|km|kg|ml|m|g|l)\b(?![²³/])',
                lambda m: m.group(1) + ' ' + UNIT[m.group(2)] + ('' if m.group(1) == '1' else 's'), t)
+    t = re.sub(r'(?<=\d) : (?=\d)', ' to ', t)                                # tỉ số 3 : 4 → 3 to 4
+    t = re.sub(r'\b(\d{1,2}):(\d\d)\b', lambda m: m.group(1) + (" o'clock" if m.group(2) == '00'
+               else ' oh ' + m.group(2)[1] if m.group(2)[0] == '0' else ' ' + m.group(2)), t)   # 7:15 → 7 15
+    t = re.sub(r' ?\(((?:square|cubic) )?(cm|mm|dm|km|kg|ml|m|g|l)\)',
+               lambda m: ' in ' + (m.group(1) or '') + UNIT[m.group(2)] + 's', t)   # (cm) → in centimetres
+    t = re.sub(r"(?<![\w\[])(" + '|'.join(sorted(WORDS, key=len, reverse=True)) + r")(s|'s)?(?![\w\]])",
+               lambda m: stash_ph(m.group(0), word_ph(m), keep), t, flags=re.I)
     for k in sorted(LEX, key=len, reverse=True):
         t = re.sub(r'(?<![\w\[])' + re.escape(k) + r'(?![\w\]])', lambda m: stash_ph(m.group(0), LEX[k], keep), t)
     if not re.search(r'\b(yesterday|last|ago)\b', t):    # "read" hiện tại /riːd/
@@ -64,6 +76,13 @@ def normalize(text):
     if t and len(t.split()) <= 3 and t[-1] not in '.!?':   # từ đơn: thêm dấu chấm cho ngữ điệu tự nhiên, không bị cụt
         t += '.'
     return re.sub(r'\x00(\d+)\x00', lambda m: keep[int(m.group(1))], t)
+
+
+def word_ph(m):
+    base = next(v for k, v in WORDS.items() if k.lower() == m.group(1).lower())
+    if not m.group(2):
+        return base
+    return base + ('s' if base[-1] in 'ptkfθ' else 'z')
 
 
 def stash_ph(word, ph, keep):
