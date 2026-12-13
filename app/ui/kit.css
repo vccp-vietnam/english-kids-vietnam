@@ -48,3 +48,11 @@ select.field { appearance: none; }
 .lbl { text-align: left; font-size: 14px; color: var(--muted); margin: 12px 0 2px; }
 .title-kid { font: 800 34px var(--font-title); color: var(--glow); text-shadow: 0 0 18px rgba(125,249,255,.6); text-align: center; margin: 0; }
 @media (prefers-reduced-motion: reduce) { .isl { animation: none; } }
+
+/* Hàng nút dùng chung (trước chỉ có trong trang thử lab nên trong app bị lệch trái) */
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.muted { color: var(--muted); }
+.msg { margin: 12px 0 0; padding: 10px 12px; border-radius: 12px; background: rgba(3,8,32,.55); }
+.ctrls { display: flex; align-items: center; gap: 14px; }
+.tracks { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-direction: column; gap: 8px; }
+.tracks li.on .choice { border-color: var(--glow); background: rgba(125,249,255,.08); }

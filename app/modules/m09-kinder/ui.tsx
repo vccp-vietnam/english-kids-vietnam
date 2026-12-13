@@ -19,6 +19,15 @@ export async function loadTopic(packId: string): Promise<{ pack: PackInfo; lesso
   return { pack, lesson, tracks };
 }
 
+/** Lời gọi cho bé chưa biết đọc (tên chủ đề, tên bước); thiếu file thì im lặng. */
+let packList: Promise<PackInfo[]> | null = null;
+export async function cue(packId: string, name: string): Promise<void> {
+  try {
+    const pack = (await (packList ??= listPacks())).find((p) => p.id === packId);
+    if (pack) await Audio.playClip(fileUrl(pack, `audio/${name}.mp3`));
+  } catch { /* chưa có giọng đọc */ }
+}
+
 function useTopic(packId: string) {
   const [d, setD] = useState<Awaited<ReturnType<typeof loadTopic>> | null>(null);
   const [err, setErr] = useState('');
@@ -48,7 +57,7 @@ export function KinderVillage(props: { child: Child; onBack: () => void; onOpen:
       <Top title="🏡 Kinder Village" onBack={props.onBack} />
       <div class="topics">
         {TOPICS.map((t) => (
-          <button class={`topic ${t.pack ? 'on' : 'soon'}`} onClick={() => { Audio.sfx('cham'); setPick(t); }}>
+          <button class={`topic ${t.pack ? 'on' : 'soon'}`} onClick={() => { setPick(t); t.pack ? cue(t.pack, 'title') : Audio.sfx('cham'); }}>
             <span class="e">{t.emoji}</span>{t.en}
             {t.pack && done[t.pack] > 0 && <span class="st">{'⭐'.repeat(done[t.pack])}</span>}
           </button>
@@ -103,6 +112,7 @@ export function KinderLesson(props: { child: Child; packId: string; onExit: () =
   const [end, setEnd] = useState<{ stars: number } | null>(null);
   const results = useRef<ActivityResult[]>([]);
   const t0 = useRef(Date.now());
+  const starting = useRef(false);
   useEffect(() => { getProgress(props.child.id, props.packId).then((p) => p && setDone(p.steps)); }, [props.packId]);
   if (err) return <div class="play"><Top title="Oops" onBack={props.onExit} /><p class="msg">Chưa tải được bài: {err}</p></div>;
   if (!d) return <div class="play"><p class="muted" style={{ textAlign: 'center' }}>Loading… 🐾</p></div>;
@@ -117,6 +127,7 @@ export function KinderLesson(props: { child: Child; packId: string; onExit: () =
       const { stars, score: total } = summarize(results.current);
       await finishLesson({ childId: props.child.id, lessonId: L.id, strand: 'A', stars, score: total, results: results.current, minutes: Math.round((Date.now() - t0.current) / 60000) });
       setEnd({ stars });
+      setTimeout(() => cue(props.packId, 'done'), 700);
     }
   };
 
@@ -146,18 +157,26 @@ export function KinderLesson(props: { child: Child; packId: string; onExit: () =
   }
 
   const next = L.steps.findIndex((s) => done[s.kind] == null);
+  // Pu đọc tên bước ("Let's listen!") rồi mới vào bước, để lời gọi không bị lời bài đầu tiên cắt ngang.
+  const go = async (i: number) => {
+    if (starting.current) return;
+    starting.current = true;
+    await Promise.race([cue(props.packId, 'step-' + L.steps[i].kind), new Promise((r) => setTimeout(r, 2200))]);
+    starting.current = false;
+    setStep(i);
+  };
   return (
     <div class="play">
       <Top title={`${L.emoji} ${L.title}`} onBack={props.onExit} />
       <div style={{ textAlign: 'center' }}><img class="mascot" src={`${base}img/pu.svg`} alt="" /></div>
       <div class="steps4">
         {L.steps.map((s, i) => (
-          <button class={`step4 ${done[s.kind] != null ? 'done' : ''} ${i === next ? 'next' : ''}`} onClick={() => { Audio.sfx('cham'); setStep(i); }}>
+          <button class={`step4 ${done[s.kind] != null ? 'done' : ''} ${i === next ? 'next' : ''}`} onClick={() => go(i)}>
             <span class="e">{STEP_ICON[s.kind]}</span>{s.title}{done[s.kind] != null && ' ✓'}
           </button>
         ))}
       </div>
-      {next >= 0 && <button class="btn lime wide" style={{ fontSize: '24px' }} onClick={() => setStep(next)}>▶ {L.steps[next].title}</button>}
+      {next >= 0 && <button class="btn lime wide" style={{ fontSize: '24px' }} onClick={() => go(next)}>▶ {L.steps[next].title}</button>}
       {next < 0 && <button class="btn star wide" onClick={() => { results.current = []; t0.current = Date.now(); setDone({}); }}>🔁 Play again</button>}
     </div>
   );

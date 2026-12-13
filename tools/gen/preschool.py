@@ -37,6 +37,9 @@ def parse(path):
     return out
 
 
+STEP_CUES = {'listen': "Let's listen!", 'repeat': 'Say it with me!', 'move': "Let's move!", 'play': "Let's play!"}
+
+
 def build(t):
     pid = 'k-' + t['slug']
     rnd = random.Random(pid)
@@ -52,6 +55,12 @@ def build(t):
                 d['pause'] = pause
             tts.append(d)
         return f
+
+    # Lời gọi cho bé chưa biết đọc: chạm chủ đề nghe tên, chạm bước nghe tên bước.
+    say(t['en'] + '!', voice='pu', speed=0.8, name='title')
+    for k, cue in STEP_CUES.items():
+        say(cue, voice='pu', speed=0.8, name='step-' + k)
+    say('Super! You did it!', voice='pu', speed=0.8, name='done')
 
     W = []
     for it in t['W'].split(';'):

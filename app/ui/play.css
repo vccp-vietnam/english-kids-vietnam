@@ -18,7 +18,7 @@
 .opt.bad { border-color: var(--pink); animation: shake .4s; }
 .opt.sel { border-color: var(--glow); box-shadow: 0 0 18px rgba(125,249,255,.5); }
 .opt.done { opacity: .35; pointer-events: none; }
-.opt.hint { animation: hintglow 1s ease-in-out infinite; }
+.opt.hint, .chip.hint { animation: hintglow 1s ease-in-out infinite; }
 @keyframes hintglow { 50% { box-shadow: 0 0 26px rgba(255,214,107,.8); border-color: var(--star); } }
 @keyframes shake { 20%, 60% { transform: translateX(-8px); } 40%, 80% { transform: translateX(8px); } }
 .card3d { perspective: 900px; }
@@ -161,3 +161,7 @@
 .rles.soon .st { color: var(--muted); font-size: 12px; }
 .rles { text-align: left; gap: 10px; align-items: center; font-size: 15px; }
 .rles .st { flex: none; }
+/* Thanh chọn nhóm (Sổ từ vựng…) */
+.seg { display: flex; gap: 6px; flex-wrap: wrap; }
+.seg button { flex: 1 1 auto; min-height: 44px; padding: 8px 12px; border-radius: 999px; border: 2px solid var(--glass-line); background: rgba(255,255,255,.06); color: var(--text); font: 800 15px var(--font-title); cursor: pointer; }
+.seg button.on { border-color: var(--glow); background: color-mix(in srgb, var(--glow) 22%, transparent); }

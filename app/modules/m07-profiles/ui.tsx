@@ -73,6 +73,11 @@ export function ProfileEditor(props: { child?: Pr.Child; onDone: (c: Pr.Child | 
   const [level, setLevel] = useState<Pr.Grade>(c?.level ?? 'k');
   const [err, setErr] = useState('');
   const [del, setDel] = useState(false);
+  // Con mới: chọn sẵn hình chưa anh chị em nào dùng, để bé chưa biết chữ nhận ra hồ sơ của mình.
+  useEffect(() => {
+    if (c) return;
+    Pr.listChildren().then((l) => { const used = new Set(l.map((x) => x.avatar)); const free = Pr.AVATARS.find((a) => !used.has(a)); if (free) setAvatar(free); });
+  }, []);
   const save = async () => {
     try {
       const r = c ? await Pr.updateChild(c.id, { name, avatar, grade, level }) : await Pr.addChild({ name, avatar, grade });

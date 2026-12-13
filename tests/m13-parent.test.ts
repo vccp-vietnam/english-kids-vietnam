@@ -22,6 +22,14 @@ describe('Sổ liên lạc', () => {
     expect(w).toMatchObject({ study: 8, listen: 1, lessons: 2, activeDays: 1, avgScore: 0.65 });
     expect(w.days).toHaveLength(7);
   });
+  it('ghi truyện con đọc vào báo cáo tuần', async () => {
+    emit('story:read', { childId: 'c', storyId: 'h-brush' });
+    emit('story:read', { childId: 'c', storyId: 'lion-mouse' });
+    const d = await L.logDay('c', () => {});
+    expect(d.stories).toEqual(['h-brush', 'lion-mouse']);
+    const w = await L.weekReport('c');
+    expect(w).toMatchObject({ stories: 2, activeDays: 1, lessons: 0 });
+  });
   it('kỹ năng và bài yếu', () => {
     const p = (strand: any, steps: any, bestScore = 0.8) => ({ childId: 'c', lessonId: 'x', strand, stars: 2, bestScore, tries: 1, steps, missedWords: [], firstDoneAt: '', lastDoneAt: '' });
     const sk = L.skills([p('B', { vocab: 1, speak: 0.4, patterns: 0.6, phonics: 0.5 }), p('C', { warmup: 1, practice: 0.5, problem: 1 })]);

@@ -9,7 +9,7 @@ import { listCards, dueCards, saveReview, stats, ymd, MASTERED, type Card } from
 import '../../ui/kit.css';
 import '../../ui/play.css';
 
-const STRAND = { A: '🏡', B: '📘', C: '🔢' } as const;
+const STRAND = { A: '🏡 Kinder', B: '📘 English', C: '🔢 Math' } as const;
 
 /** Đổi đường dẫn trong gói thành địa chỉ đầy đủ (thẻ có thể đến từ nhiều gói). */
 async function resolveCards(cards: Card[]): Promise<Card[]> {
@@ -122,7 +122,7 @@ export function VocabBook(p: { child: Child; onReview: () => void; onBack?: () =
         </> : <p style={{ margin: 0, fontWeight: 800 }}>🎉 No review today. See you tomorrow!</p>}
       </div>
       <div class="seg">
-        {(['all', 'A', 'B', 'C'] as const).map((t) => <button class={tab === t ? 'on' : ''} onClick={() => setTab(t)}>{t === 'all' ? 'All' : STRAND[t]}</button>)}
+        {(['all', 'A', 'B', 'C'] as const).map((t) => <button class={tab === t ? 'on' : ''} onClick={() => setTab(t)}>{t === 'all' ? '⭐ All' : STRAND[t]}</button>)}
       </div>
       {!list.length && <p class="muted" style={{ textAlign: 'center' }}>Học xong một bài, từ mới sẽ vào đây.</p>}
       <div class="wordgrid">

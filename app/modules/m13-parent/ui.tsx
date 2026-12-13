@@ -55,6 +55,7 @@ export function ChildReport(p: { child: Child; day?: string }) {
           <div><b>{d.w.study}</b><span>phút học</span></div>
           <div><b>{d.w.listen}</b><span>phút nghe</span></div>
           <div><b>{d.w.lessons}</b><span>bài xong</span></div>
+          <div><b>{d.w.stories}</b><span>truyện</span></div>
           <div><b>{d.w.activeDays}/7</b><span>ngày học</span></div>
         </div>
         <div class="bk-week">
@@ -71,7 +72,7 @@ export function ChildReport(p: { child: Child; day?: string }) {
       </section>
       <section class="bk-card">
         <h3>Thành tích</h3>
-        <p>⭐ {d.r.stars} sao · 🔥 chuỗi {d.r.streak} ngày (dài nhất {d.r.bestStreak}) · 📒 {d.v.total} từ, đã thuộc {d.v.mastered}</p>
+        <p>⭐ {d.r.stars} sao · 🔥 chuỗi {d.r.streak} ngày (dài nhất {d.r.bestStreak}) · 📒 {d.v.total} từ, đã thuộc {d.v.mastered} · 📚 {d.r.stories} truyện đã đọc</p>
         <div class="bk-badges">{d.r.badges.length ? d.r.badges.map((b) => <span title={BADGES[b.id].vi}>{BADGES[b.id].icon} {BADGES[b.id].vi}</span>) : <span class="bk-muted">Chưa có huy hiệu</span>}</div>
       </section>
       <section class="bk-card">

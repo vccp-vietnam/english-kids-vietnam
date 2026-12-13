@@ -8,6 +8,8 @@ export interface DayLog {
   /** Phút theo mảng: A Mầm non, B Tiếng Anh, C Toán, listen nghe nền. */
   min: { A: number; B: number; C: number; listen: number };
   lessons: { id: string; strand: 'A' | 'B' | 'C'; score: number }[];
+  /** Truyện đọc xong lần đầu trong ngày (Thư viện truyện). */
+  stories?: string[];
 }
 export const ymd = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 export function addDays(day: string, n: number) { const d = new Date(day + 'T12:00:00'); d.setDate(d.getDate() + n); return ymd(d); }
@@ -30,7 +32,8 @@ export function logDay(childId: string, fn: (d: DayLog) => void, date = ymd()): 
 export function startLog(): () => void {
   const a = on('study:done', (e) => logDay(e.childId, (d) => { d.min[e.strand] += Math.max(1, e.minutes); d.lessons.push({ id: e.lessonId, strand: e.strand, score: Math.round(e.score * 100) / 100 }); }));
   const b = on('listen:minutes', (e) => logDay(e.childId, (d) => { d.min.listen += e.minutes; }));
-  return () => { a(); b(); };
+  const c = on('story:read', (e) => logDay(e.childId, (d) => { d.stories = [...(d.stories ?? []), e.storyId]; }));
+  return () => { a(); b(); c(); };
 }
 
 export interface Week {
@@ -39,6 +42,7 @@ export interface Week {
   study: number;
   listen: number;
   lessons: number;
+  stories: number;
   activeDays: number;
   avgScore: number | null;
 }
@@ -56,7 +60,8 @@ export async function weekReport(childId: string, end = ymd()): Promise<Week> {
     study: days.reduce((s, d) => s + d.A + d.B + d.C, 0),
     listen: days.reduce((s, d) => s + d.listen, 0),
     lessons: lessons.length,
-    activeDays: days.filter((d) => d.total > 0).length,
+    stories: days.reduce((s, d) => s + (logs.get(d.date)?.stories?.length ?? 0), 0),
+    activeDays: days.filter((d) => d.total > 0 || (logs.get(d.date)?.stories?.length ?? 0) > 0).length,
     avgScore: lessons.length ? lessons.reduce((s, l) => s + l.score, 0) / lessons.length : null,
   };
 }
@@ -92,6 +97,7 @@ export function tips(w: Week, sk: Skills, due: number): string[] {
   if (w.activeDays === 0) t.push('Tuần này con chưa học. Bắt đầu nhẹ nhàng 10 phút mỗi ngày, cùng con chọn một chủ đề con thích.');
   else if (w.activeDays < 4) t.push(`Con học ${w.activeDays}/7 ngày. Học đều 10–15 phút mỗi ngày hiệu quả hơn học dồn.`);
   else t.push(`Con học đều ${w.activeDays}/7 ngày, rất tốt! Hãy khen con cụ thể: "Con nói tiếng Anh to và rõ lắm."`);
+  if (w.activeDays > 0 && w.stories === 0) t.push('Tuần này con chưa đọc truyện. Mở Cây truyện (Story Tree) trên bản đồ, cùng con đọc "Truyện hôm nay" trước giờ ngủ.');
   if (w.listen < 30) t.push('Bật bài nghe khi con chơi hoặc trên xe (tắt màn hình vẫn phát) để con quen tai, mục tiêu 15 phút/ngày.');
   if (sk.speak != null && sk.speak < 0.6) t.push('Phần Nói còn yếu: cùng con nhập vai hội thoại trong bài, bố mẹ hỏi, con trả lời.');
   if (sk.math != null && sk.math < 0.6) t.push('Toán tiếng Anh còn yếu: đếm và cộng đồ vật trong nhà bằng tiếng Anh.');
@@ -102,8 +108,9 @@ export function tips(w: Week, sk: Skills, due: number): string[] {
 /** Danh sách "Có gì mới" hiện cho bố mẹ sau mỗi bản cập nhật. */
 export const WHATS_NEW: { version: string; date: string; items: string[] }[] = [
   { version: APP_VERSION, date: '13/12/2026', items: [
-    'Bản thử đầu tiên: Làng Mầm Non (Animals), Lớp 3 Unit 16 My pets, Đảo Toán 6 vùng.',
-    'Sổ từ vựng tự ôn ngắt quãng, Sổ liên lạc có báo cáo tuần và báo cáo quá trình.',
-    'Giọng đọc mới tự nhiên hơn (Kokoro).',
+    'Làng Mầm Non đủ 12 chủ đề; Tiếng Anh lớp 1–5 đủ 92 Unit theo Global Success; Đảo Toán tiếng Anh Mầm non – lớp 5 bám Kết nối tri thức.',
+    'Cây truyện: truyện cổ tích, ngụ ngôn, sách tập đọc phân cấp và truyện nề nếp Pu & Lucky, có "Truyện hôm nay".',
+    'Linh vật mới Lucky (rồng-mèo xanh) cùng chó Pu. Giọng đọc chuẩn Mỹ, chant đọc chậm từng dòng.',
+    'Sổ từ vựng tự ôn ngắt quãng; Sổ liên lạc có báo cáo tuần (kể cả truyện con đã đọc), chuyển máy bằng QR.',
   ] },
 ];

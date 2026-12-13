@@ -62,9 +62,11 @@ export function Ask({ a, ctx, children }: { a: Activity; ctx: Ctx; children?: Co
 }
 
 /** Theo dõi số lần thử của một hoạt động; Mầm non sai 2 lần thì gợi ý đáp án. */
+const GIVE_UP = 6;
 function useTries(ctx: Ctx) {
   const [tries, setTries] = useState(0);
-  const wrong = () => { sfx('sai'); setTries((t) => t + 1); };
+  // Đã có gợi ý mà vẫn sai mãi (bé bấm lung tung, chán): sang câu sau, không kẹt bài. Câu này tính là chưa đạt.
+  const wrong = () => { sfx('sai'); setTries((t) => { if (t + 1 >= GIVE_UP) setTimeout(() => ctx.done(false, t + 1), 900); return t + 1; }); };
   const right = (missed?: string[]) => { sfx('dung'); ctx.done(tries === 0, tries + 1, missed); };
   const hint = tries >= (ctx.level === 'normal' ? 3 : 2);
   return { tries, wrong, right, hint };
@@ -157,6 +159,8 @@ function OrderV({ a, ctx }: { a: Extract<Activity, { type: 'order' }>; ctx: Ctx 
   const [shake, setShake] = useState(false);
   const left = pool0.filter((p) => !built.includes(p));
   const add = (p: { w: string; i: number }) => {
+    // Sai nhiều lần: chuyển sang dắt tay — chỉ nhận đúng từ tiếp theo (từ đó sáng lên), con không bị kẹt mãi.
+    if (t.hint && p.w !== a.words[built.length]) { sfx('sai'); return; }
     const b = [...built, p];
     setBuilt(b);
     if (b.length === a.words.length) {
@@ -171,7 +175,7 @@ function OrderV({ a, ctx }: { a: Extract<Activity, { type: 'order' }>; ctx: Ctx 
         {built.map((p) => <button class="chip ok" onClick={() => setBuilt(built.filter((x) => x !== p))}>{p.w}</button>)}
         {t.hint && built.length === 0 && <span class="muted">{a.words[0]} …</span>}
       </div>
-      <div class="pool">{left.map((p) => <button class="chip" onClick={() => add(p)}>{p.w}</button>)}</div>
+      <div class="pool">{left.map((p) => <button class={`chip ${t.hint && p.w === a.words[built.length] ? 'hint' : ''}`} onClick={() => add(p)}>{p.w}</button>)}</div>
     </>
   );
 }
