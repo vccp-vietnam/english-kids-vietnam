@@ -85,6 +85,7 @@ export function KinderVillage(props: { child: Child; onBack: () => void; onOpen:
 
 /** Vận động theo lệnh (TPR): hình to chuyển động + lời đọc, con làm theo rồi bấm Done. */
 export function TprView(props: { items: Tpr[]; resolve: (m: string) => string; onDone: () => void }) {
+  useEffect(() => () => Audio.stopClip(), []); // rời bước/màn hình: ngắt tiếng đang đọc
   const [i, setI] = useState(0);
   const t = props.items[i];
   useEffect(() => { if (t?.audio) Audio.playClip(props.resolve(t.audio)); }, [i]);

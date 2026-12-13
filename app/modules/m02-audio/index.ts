@@ -208,17 +208,33 @@ export function playClip(src: string): Promise<void> {
   c.src = src;
   const ducked = el && !el.paused;
   if (ducked) el!.volume = volume * 0.25;
+  clipDone?.();
   return new Promise<void>((resolve) => {
     const done = () => {
+      if (clipDone === done) clipDone = null;
       c.removeEventListener('ended', done);
       c.removeEventListener('error', done);
       if (ducked && el) el.volume = volume;
       resolve();
     };
+    clipDone = done;
     c.addEventListener('ended', done);
     c.addEventListener('error', done);
     c.play().catch(done);
   });
+}
+
+let clipDone: (() => void) | null = null;
+/** Ngắt đoạn đọc ngắn đang phát (rời màn hình, thoát bước). */
+export function stopClip() {
+  if (clipEl && !clipEl.paused) clipEl.pause();
+  clipDone?.();
+}
+/** Ngắt mọi tiếng: đoạn đọc ngắn + danh sách nghe. Gọi khi chuyển màn hình trong app. */
+export function stopAll() {
+  stopClip();
+  if (el && !el.paused) el.pause();
+  push();
 }
 
 // --- Tiếng động (đúng, sai, sao, chạm) ---

@@ -1,6 +1,6 @@
 /** Chạy một chuỗi hoạt động: thanh tiến độ, khen, màn kết thúc có sao (M6). */
-import { useRef, useState } from 'preact/hooks';
-import { sfx } from '../m02-audio';
+import { useEffect, useRef, useState } from 'preact/hooks';
+import { sfx, stopClip } from '../m02-audio';
 import { emit } from '../../core';
 import { ActivityView, type Ctx } from './activities';
 import { summarize, type Activity, type ActivityResult, type Media, type PlayLevel } from './types';
@@ -22,6 +22,7 @@ export interface RunnerProps {
 }
 
 export function Runner(p: RunnerProps) {
+  useEffect(() => () => stopClip(), []); // rời bước/màn hình: ngắt tiếng đang đọc
   const [i, setI] = useState(0);
   const [cheer, setCheer] = useState<string | null>(null);
   const [end, setEnd] = useState<ReturnType<typeof summarize> | null>(null);

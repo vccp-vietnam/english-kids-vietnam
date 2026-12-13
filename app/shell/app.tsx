@@ -6,9 +6,9 @@ import '../ui/kit.css';
 import '../ui/play.css';
 import '../ui/map.css';
 import './shell.css';
-import { initCore, navigate, back, addRoute, type CoreInfo } from '../core';
+import { initCore, navigate, back, addRoute, on, type CoreInfo } from '../core';
 import { useRoute, useSettings } from '../core/preact';
-import { registerSfx, setSfxEnabled } from '../modules/m02-audio';
+import { registerSfx, setSfxEnabled, stopAll } from '../modules/m02-audio';
 import { registerOffline } from '../modules/m04-packs';
 import { isSetUp, SetupWizard, PinGate } from '../modules/m05-setup';
 import { ProfilePicker, ProfileEditor, Placement, getChild, currentChildId, selectChild, type Child } from '../modules/m07-profiles';
@@ -45,6 +45,7 @@ function useChild(): [Child | null | undefined, (c: Child | null) => void] {
 
 function Rest(p: { child: Child; onMore: () => void }) {
   const [gate, setGate] = useState(false);
+  useEffect(() => { stopAll(); }, []); // hết giờ: tắt mọi tiếng (kể cả bài nghe)
   if (gate) return <div class="scr"><PinGate onUnlock={p.onMore} onCancel={() => setGate(false)} /></div>;
   return (
     <div class="scr rest">
@@ -175,6 +176,9 @@ function App(p: { info: CoreInfo }) {
   registerSfx(Object.fromEntries(['dung', 'sai', 'sao', 'cham'].map((k) => [k, `${base}media/test/sfx-${k}.mp3`])));
   setSfxEnabled(true);
   startRewards(); startVocab(); startLog(); startInsights();
+  // Chuyển sang màn hình khác (kể cả bấm ← hay nút Back của máy): ngắt mọi tiếng đang phát, trước khi màn mới kịp đọc.
+  // Tắt màn hình không đổi màn hình nên bài nghe nền vẫn phát tiếp.
+  on('route:changed', () => stopAll());
   if (import.meta.env.PROD) registerOffline();
   render(<App info={info} />, document.getElementById('app')!);
 })();

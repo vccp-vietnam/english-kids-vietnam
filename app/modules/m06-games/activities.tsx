@@ -227,6 +227,7 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
   const [live, setLive] = useState(false);
   const [res, setRes] = useState<Speech.ListenResult | null>(null);
   useEffect(() => { setTries(0); setRes(null); }, [a.id]);
+  useEffect(() => () => Speech.stop(), []); // thoát giữa chừng: tắt micro ngay
   // Mầm non: không chấm, chỉ nhại rồi khen. Máy không có micro / chưa đồng ý: cũng vậy.
   const scored = ctx.level !== 'kinder' && Speech.canUse();
   const go = async () => {

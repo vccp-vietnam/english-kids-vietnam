@@ -109,6 +109,7 @@ function StoryView(p: { story: NonNullable<Step['story']>; resolve: (m: Media) =
 
 /** Chạy một bước: phần mở đầu (chant / hội thoại / đề) rồi các hoạt động. */
 function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Media) => string; onFinish: (r: ActivityResult[], score: number) => void; onExit: () => void }) {
+  useEffect(() => () => Audio.stopClip(), []); // rời bước/màn hình: ngắt tiếng đang đọc
   const s = p.step;
   const [stage, setStage] = useState<'intro' | 'acts'>(s.chant || s.dialogue || s.story ? 'intro' : 'acts');
   const [extra, setExtra] = useState<any[]>([]);
