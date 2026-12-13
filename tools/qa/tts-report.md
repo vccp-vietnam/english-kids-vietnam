@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 5560 file, 160 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 5840 file, 166 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -11,6 +11,7 @@
 | 0.22 | content/english/g2-u7-kitchen/audio/ps-juice.mp3 | juice | juh juh juhus |
 | 0.22 | content/library/h-wait-turn/audio/w-fair.mp3 | fair | there |
 | 0.25 | content/library/s-plants-need/audio/w-air.mp3 | air | there |
+| 0.25 | content/library/s-wind/audio/w-air.mp3 | air | there |
 | 0.25 | content/math/m-g2-kg-litres/audio/w-weigh.mp3 | weigh | way |
 | 0.33 | content/english/g1-u3-street-market/audio/ps-bag.mp3 | bag | huh huh the bag |
 | 0.33 | content/english/g3-u6-our-school/audio/w-gym.mp3 | gym | jim |
@@ -33,6 +34,7 @@
 | 0.44 | content/english/g3-u13-my-house/audio/p-the.mp3 | the | though |
 | 0.44 | content/english/g4-u14-daily-activities/audio/p-sock.mp3 | sock | snark |
 | 0.44 | content/english/g5-u8-in-our-classroom/audio/w-wall.mp3 | wall | while |
+| 0.44 | content/library/s-bugs/audio/w-bee.mp3 | bee | abideh |
 | 0.44 | content/library/s-hot-cold/audio/w-melt.mp3 | melt | mount |
 | 0.44 | content/math/m-g2-time/audio/w-hour.mp3 | hour | tower |
 | 0.44 | content/math/m-g3-minutes-months/audio/w-hour.mp3 | hour | tower |
@@ -90,7 +92,9 @@
 | 0.60 | content/english/g5-u20-summer-holiday/audio/p-we-ll.mp3 | we'll | wheel |
 | 0.60 | content/library/r-little-seed/audio/w-seed.mp3 | seed | see ya |
 | 0.60 | content/library/r-my-face/audio/w-mouth.mp3 | mouth | mouse |
+| 0.60 | content/library/s-bees/audio/w-bee.mp3 | bee | bye bye |
 | 0.60 | content/library/s-butterfly/audio/w-leaf.mp3 | leaf | belief |
+| 0.60 | content/library/s-gravity/audio/w-weight.mp3 | weight | wait |
 | 0.60 | content/preschool/k-body/audio/w-mouth.mp3 | mouth | mouse |
 | 0.61 | content/math/m-g1-pictograms/audio/w-fewest.mp3 | fewest | viewist |
 | 0.67 | content/english/g1-u10-zoo/audio/p-nut.mp3 | nut | not |
@@ -132,7 +136,9 @@
 | 0.67 | content/library/r-where-pu/audio/w-bed.mp3 | bed | bad |
 | 0.67 | content/library/s-animal-homes/audio/w-den.mp3 | den | dan |
 | 0.67 | content/library/s-day-night/audio/w-sun.mp3 | sun | son |
+| 0.67 | content/library/s-earth-spin/audio/w-sun.mp3 | sun | son |
 | 0.67 | content/library/s-egg-chicken/audio/w-egg.mp3 | egg | zeg |
+| 0.67 | content/library/s-shadow/audio/w-shadow.mp3 | shadow | shadda |
 | 0.67 | content/library/s-water-cycle/audio/w-sea.mp3 | sea | see |
 | 0.67 | content/math/m-g1-add10/audio/w-add.mp3 | add | dad |
 | 0.67 | content/math/m-g2-odd-even/audio/w-odd.mp3 | odd | nod |
