@@ -28,6 +28,7 @@ Mọi dạng có chung: `id, prompt?, promptVi? (chạm để xem), audio?, img?
 | `ActivityResult = {id, type, firstTry, tries, missedWords?}` | `missedWords` cho M12 |
 
 ## Quy tắc
+- `img`: có đuôi file (.svg .png .jpg .webp) là hình trong gói; còn lại vẽ trực tiếp (emoji, hoặc chữ toán như "3 × 5 = ?", "0.5"). Đề choice/number/speak/fill có `img` thì hiện hình dưới lời đề. Tiến độ bài: `progress.ts` (saveStep, finishLesson → `lesson:done` + `study:done`).
 - Sai thì rung nhẹ + tiếng "sai" vui, chọn lại; sai 2 lần (lớp 3–5: 3 lần) thì đáp án phát sáng gợi ý.
 - Lời đề luôn có giọng đọc nếu có `audio`; chỉ lớp 3–5 hiện chữ tiếng Anh; chạm lời đề xem nghĩa tiếng Việt.
 - Khen bằng tiếng Anh đơn giản (Great job!, Super!…). Giao diện con không có chữ Việt trừ nghĩa khi chạm.

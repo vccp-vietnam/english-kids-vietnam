@@ -1,0 +1,316 @@
+{
+ "region": "counting-cove",
+ "words": [
+  {
+   "word": "one",
+   "vi": "số 1",
+   "img": "🐟",
+   "audio": "audio/w-one.mp3"
+  },
+  {
+   "word": "two",
+   "vi": "số 2",
+   "img": "🐟🐟",
+   "audio": "audio/w-two.mp3"
+  },
+  {
+   "word": "three",
+   "vi": "số 3",
+   "img": "🐟🐟🐟",
+   "audio": "audio/w-three.mp3"
+  },
+  {
+   "word": "four",
+   "vi": "số 4",
+   "img": "🐟🐟🐟🐟",
+   "audio": "audio/w-four.mp3"
+  },
+  {
+   "word": "five",
+   "vi": "số 5",
+   "img": "🐟🐟🐟🐟🐟",
+   "audio": "audio/w-five.mp3"
+  }
+ ],
+ "patterns": [
+  "How many …? – Three fish!"
+ ],
+ "review": "Đếm cùng con mọi thứ trong nhà bằng tiếng Anh: one, two, three…",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "One, two, three, four, five,",
+     "Little fish swim and dive!",
+     "Count with me, one by one,",
+     "Counting fish is so much fun!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "🔢",
+   "title": "Numbers",
+   "vi": "Số 1–5",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "one",
+     "vi": "số 1",
+     "img": "🐟",
+     "audio": "audio/w-one.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "two",
+     "vi": "số 2",
+     "img": "🐟🐟",
+     "audio": "audio/w-two.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "three",
+     "vi": "số 3",
+     "img": "🐟🐟🐟",
+     "audio": "audio/w-three.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "four",
+     "vi": "số 4",
+     "img": "🐟🐟🐟🐟",
+     "audio": "audio/w-four.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "five",
+     "vi": "số 5",
+     "img": "🐟🐟🐟🐟🐟",
+     "audio": "audio/w-five.mp3"
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "audio": "audio/w-three.mp3",
+     "choices": [
+      {
+       "img": "🐟🐟"
+      },
+      {
+       "img": "🐟🐟🐟"
+      },
+      {
+       "img": "🐟🐟🐟🐟🐟"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "audio": "audio/w-five.mp3",
+     "choices": [
+      {
+       "img": "🐟🐟🐟🐟🐟"
+      },
+      {
+       "img": "🐟"
+      },
+      {
+       "img": "🐟🐟🐟🐟"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "How many fish?",
+     "vi": "Có bao nhiêu con cá?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "One, two, three. Three fish!",
+     "vi": "Một, hai, ba. Ba con cá!",
+     "audio": "audio/d2.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "co-1",
+     "type": "count",
+     "prompt": "How many fish?",
+     "thing": "🐟",
+     "n": 3,
+     "choices": [
+      2,
+      3,
+      4
+     ],
+     "audio": "audio/q-co-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Trò chơi",
+   "activities": [
+    {
+     "id": "co-2",
+     "type": "count",
+     "prompt": "How many shells?",
+     "thing": "🐚",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ],
+     "audio": "audio/q-co-2.mp3"
+    },
+    {
+     "id": "co-3",
+     "type": "count",
+     "prompt": "How many crabs?",
+     "thing": "🦀",
+     "n": 2,
+     "choices": [
+      1,
+      2,
+      3
+     ],
+     "audio": "audio/q-co-3.mp3"
+    },
+    {
+     "id": "co-4",
+     "type": "count",
+     "prompt": "How many stars?",
+     "thing": "⭐",
+     "n": 5,
+     "choices": [
+      4,
+      5
+     ],
+     "audio": "audio/q-co-4.mp3"
+    },
+    {
+     "id": "so-1",
+     "type": "sort",
+     "prompt": "One or many?",
+     "promptVi": "Một hay nhiều?",
+     "audio": "audio/q-so-1.mp3",
+     "bins": [
+      "1",
+      "🔢"
+     ],
+     "items": [
+      {
+       "img": "🐳",
+       "bin": 0
+      },
+      {
+       "img": "🐟🐟🐟",
+       "bin": 1
+      },
+      {
+       "img": "🦀",
+       "bin": 0
+      },
+      {
+       "img": "🐚🐚",
+       "bin": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Bài toán vui",
+   "story": {
+    "text": "Two ducks swim. One more duck comes.",
+    "vi": "Hai con vịt đang bơi. Một con vịt nữa tới.",
+    "img": "🦆🦆 ➕ 🦆",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "How many ducks now?",
+     "choices": [
+      {
+       "img": "🦆🦆"
+      },
+      {
+       "img": "🦆🦆🦆"
+      },
+      {
+       "img": "🦆🦆🦆🦆"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🦆🦆🦆",
+     "say": "Three ducks!",
+     "accept": [
+      "three",
+      "3 ducks",
+      "three duck"
+     ],
+     "audio": "audio/s1.mp3"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🖐️",
+     "say": "One, two, three, four, five!",
+     "accept": [
+      "1 2 3 4 5"
+     ],
+     "audio": "audio/s2.mp3"
+    }
+   ]
+  }
+ ],
+ "id": "m-k-count5",
+ "strand": "C",
+ "grade": "k",
+ "title": "Count to 5",
+ "titleVi": "Đếm đến 5",
+ "emoji": "🐟"
+}

@@ -19,6 +19,7 @@ Làm từng module M1–M14, mỗi module có trang thử ở `/beta/lab/mNN/` v
 | M8 Bản đồ + thưởng | m08-v0.1, chờ duyệt | [MODULE.md](app/modules/m08-map/MODULE.md) |
 | M9 Mầm non | m09-v0.1, chờ duyệt | [MODULE.md](app/modules/m09-kinder/MODULE.md) |
 | M10 Unit tiếng Anh | m10-v0.1, chờ duyệt | [MODULE.md](app/modules/m10-unit/MODULE.md) |
+| M11 Toán tiếng Anh | m11-v0.1, chờ duyệt | [MODULE.md](app/modules/m11-math/MODULE.md) |
 
 ```
 npm ci && npm test && npm run dev

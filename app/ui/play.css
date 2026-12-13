@@ -120,3 +120,17 @@
 .unit.soon { opacity: .45; }
 .unit.review .num { background: rgba(255,214,107,.25); }
 .unit .st { margin-left: auto; color: var(--star); }
+.emo.mtxt { font: 800 44px var(--font-title); color: var(--star); text-shadow: 0 0 18px rgba(255,214,107,.45); white-space: nowrap; }
+.chip { padding: 6px 12px; border-radius: 99px; background: rgba(255,214,107,.18); font-weight: 800; }
+.regions { display: flex; flex-direction: column; gap: 14px; }
+.region { position: relative; padding: 12px 14px; border-radius: 26px; background: radial-gradient(circle at 20% 0%, color-mix(in srgb, var(--rc) 28%, transparent), rgba(255,255,255,.05) 70%); border: 2px solid color-mix(in srgb, var(--rc) 55%, transparent); }
+.region.here { border-color: var(--star); box-shadow: 0 0 24px rgba(255,214,107,.45); }
+.here-tag { position: absolute; top: -12px; right: 14px; padding: 2px 10px; border-radius: 99px; background: var(--star); color: #3a2a00; font: 800 13px var(--font-title); }
+.rhead { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; }
+.rhead .re { font-size: 38px; }
+.rhead b { display: block; font: 800 18px var(--font-title); }
+.rhead small { color: var(--muted); font-size: 12px; }
+.rles { width: 100%; display: flex; justify-content: space-between; padding: 10px 14px; border-radius: 16px; border: 1px solid var(--glass-line); background: rgba(3,8,32,.35); color: var(--text); font: 700 16px var(--font-body); cursor: pointer; }
+.rles .st { color: var(--star); }
+.fig { text-align: center; line-height: 1.15; }
+.fig img { max-width: 70%; height: auto; }

@@ -1,0 +1,299 @@
+{
+ "region": "decimal-space-station",
+ "words": [
+  {
+   "word": "decimal",
+   "vi": "số thập phân",
+   "img": "0.5",
+   "audio": "audio/w-decimal.mp3"
+  },
+  {
+   "word": "decimal point",
+   "vi": "dấu phẩy thập phân",
+   "img": "•",
+   "audio": "audio/w-decimal-point.mp3"
+  },
+  {
+   "word": "tenth",
+   "vi": "một phần mười",
+   "img": "img/bar1.svg",
+   "audio": "audio/w-tenth.mp3"
+  },
+  {
+   "word": "zero point five",
+   "vi": "không phẩy năm",
+   "img": "img/bar5.svg",
+   "audio": "audio/w-zero-point-five.mp3"
+  }
+ ],
+ "patterns": [
+  "Three tenths is zero point three.",
+  "In English: 0.3 (point), not 0,3 (comma)."
+ ],
+ "review": "Lưu ý con: tiếng Anh viết 0.5 (dấu chấm), tiếng Việt viết 0,5 (dấu phẩy). Đọc \"zero point five\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Ten little parts make one whole,",
+     "Zero point one is where we go!",
+     "Zero point five is half the way,",
+     "Decimals help us every day!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "decimal",
+     "vi": "số thập phân",
+     "img": "0.5",
+     "audio": "audio/w-decimal.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "decimal point",
+     "vi": "dấu phẩy thập phân",
+     "img": "•",
+     "audio": "audio/w-decimal-point.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "tenth",
+     "vi": "một phần mười",
+     "img": "img/bar1.svg",
+     "audio": "audio/w-tenth.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "zero point five",
+     "vi": "không phẩy năm",
+     "img": "img/bar5.svg",
+     "audio": "audio/w-zero-point-five.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Our rocket path has ten equal parts.",
+     "vi": "Đường bay tên lửa có 10 phần bằng nhau.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "We flew three parts.",
+     "vi": "Mình đã bay 3 phần.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "That is three tenths. Zero point three.",
+     "vi": "Đó là ba phần mười. Không phẩy ba.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "In English, we write a point, not a comma!",
+     "vi": "Tiếng Anh viết dấu chấm, không viết dấu phẩy!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Seven tenths is zero point seven.",
+     "img": "img/bar7.svg",
+     "sentence": "7 tenths = ___",
+     "choices": [
+      "0.7",
+      "7.0",
+      "0.07"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3"
+    },
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Five",
+      "tenths",
+      "is",
+      "zero",
+      "point",
+      "five."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "What decimal is coloured?",
+     "img": "img/bar3.svg",
+     "choices": [
+      {
+       "text": "0.3"
+      },
+      {
+       "text": "3.0"
+      },
+      {
+       "text": "0.03"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "audio": "audio/q-li-1.mp3",
+     "choices": [
+      {
+       "text": "0.5"
+      },
+      {
+       "text": "5.0"
+      },
+      {
+       "text": "0.15"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which is bigger?",
+     "choices": [
+      {
+       "text": "0.7"
+      },
+      {
+       "text": "0.5"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "How do we write it in English?",
+     "promptVi": "Viết kiểu tiếng Anh thế nào?",
+     "choices": [
+      {
+       "text": "0.5"
+      },
+      {
+       "text": "0,5"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A rocket path has 10 equal parts. The rocket flies 6 parts.",
+    "vi": "Đường bay có 10 phần bằng nhau. Tên lửa đã bay 6 phần.",
+    "img": "🚀 ▰▰▰▰▰▰▱▱▱▱",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "Write it as a decimal.",
+     "img": "img/bar6.svg",
+     "choices": [
+      {
+       "text": "0.6"
+      },
+      {
+       "text": "6.0"
+      },
+      {
+       "text": "0.06"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "0.6",
+     "say": "Zero point six.",
+     "accept": [
+      "0.6",
+      "point six",
+      "zero point 6"
+     ],
+     "audio": "audio/s1.mp3"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "img/bar3.svg",
+     "say": "Three tenths is zero point three.",
+     "accept": [
+      "3 tenths is 0.3",
+      "three tenths is 0.3",
+      "three tenths equals zero point three"
+     ],
+     "audio": "audio/s2.mp3"
+    }
+   ]
+  }
+ ],
+ "id": "m-g5-decimals",
+ "strand": "C",
+ "grade": "g5",
+ "title": "Decimals: tenths",
+ "titleVi": "Số thập phân: phần mười",
+ "emoji": "🚀"
+}

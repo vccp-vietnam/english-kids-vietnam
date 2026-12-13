@@ -16,10 +16,14 @@ export interface Ctx {
   guide: 'pu' | 'sam';
 }
 
-const isEmoji = (m?: Media) => !!m && !/[./]/.test(m);
+/** Đường dẫn file khi có đuôi file; còn lại là emoji/chữ vẽ trực tiếp (vd "3 × 4", "0.5"). */
+export const isEmoji = (m?: Media) => !!m && !/\.(svg|png|jpe?g|webp|gif|mp3|m4a|ogg)$/i.test(m);
 export function Pic({ m, ctx, size }: { m?: Media; ctx: Ctx; size?: number }) {
   if (!m) return null;
-  if (isEmoji(m)) return <span class="emo" style={size ? { fontSize: `${size}px` } : undefined}>{m}</span>;
+  if (isEmoji(m)) {
+    const txt = /[0-9a-z=+×÷?]/i.test(m);
+    return <span class={txt ? 'emo mtxt' : 'emo'} style={size && !txt ? { fontSize: `${Math.min(size, Math.round((size * 2.4) / Math.max(1, [...m].length)))}px` } : undefined}>{m}</span>;
+  }
   return <img src={ctx.resolve(m)} alt="" style={size ? { width: `${size}px`, height: `${size}px` } : undefined} />;
 }
 export const say = (ctx: Ctx, m?: Media) => (m ? playClip(ctx.resolve(m)) : Promise.resolve());
@@ -85,6 +89,7 @@ function ChoiceV({ a, ctx }: { a: Extract<Activity, { type: 'choice' | 'listen' 
   return (
     <>
       <Ask a={a} ctx={ctx}>{a.type === 'listen' && !a.prompt && <span>Listen and choose 👂</span>}</Ask>
+      {a.img && <div class="fig"><Pic m={a.img} ctx={ctx} size={110} /></div>}
       <div class="opts">
         {order.map((i) => {
           const c = a.choices[i];
@@ -215,6 +220,7 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
   return (
     <>
       <Ask a={a} ctx={ctx} />
+      {a.img && <div class="fig"><Pic m={a.img} ctx={ctx} size={110} /></div>}
       <div class="glass" style={{ padding: '18px', borderRadius: '22px', textAlign: 'center' }}>
         <div class="sentence">{a.say}</div>
         {res && !res.reason && (
@@ -274,6 +280,7 @@ function NumberV({ a, ctx }: { a: Extract<Activity, { type: 'number' }>; ctx: Ct
   return (
     <>
       <Ask a={a} ctx={ctx} />
+      {a.img && <div class="fig"><Pic m={a.img} ctx={ctx} size={110} /></div>}
       <div class="numshow" style={bad ? { color: 'var(--pink)', animation: 'shake .4s' } : undefined}>{v || '?'}</div>
       {t.hint && <p class="muted" style={{ textAlign: 'center' }}>💡 {a.answer}</p>}
       <div class="keypad">
@@ -296,7 +303,7 @@ function FillV({ a, ctx }: { a: Extract<Activity, { type: 'fill' }>; ctx: Ctx })
   return (
     <>
       <Ask a={a} ctx={ctx}>{!a.prompt && <span>Fill in the blank ✏️</span>}</Ask>
-      {a.img && <div style={{ textAlign: 'center' }}><Pic m={a.img} ctx={ctx} size={110} /></div>}
+      {a.img && <div class="fig"><Pic m={a.img} ctx={ctx} size={110} /></div>}
       <div class="sentence glass" style={{ padding: '16px', borderRadius: '22px' }}>{pre}<u>{ok ? a.choices[a.answer] : '     '}</u>{post}</div>
       <div class="pool">
         {order.map((i) => (

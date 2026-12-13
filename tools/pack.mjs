@@ -64,7 +64,7 @@ for (const file of walk(ROOT).filter((f) => f.endsWith(`${sep}pack.json`))) {
           const myId = o.id ?? id;
           for (const k of ['img', 'audio', 'thing']) {
             const v = o[k];
-            if (typeof v !== 'string' || !/[./]/.test(v) || existsSync(join(dir, v))) continue;
+            if (typeof v !== 'string' || !/\.(svg|png|jpe?g|webp|gif|mp3|m4a|ogg)$/i.test(v) || existsSync(join(dir, v))) continue;
             if (ttsFiles.has(v)) pending.add(`${rel}/${v}`);
             else errors.push(`${rel}/${path}: "${myId}" thiếu file ${v}`);
           }
