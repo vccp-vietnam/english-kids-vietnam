@@ -126,6 +126,10 @@ def is_short(t):
     return not t.get('pause') and len(t['text'].split()) <= 3
 
 
+def voiceless_start(t):
+    return bool(re.match(r"[\[]?[sfctkpqSFCTKPQ]", t['text'].strip()))
+
+
 def trim_onset(results):
     """Từ đơn/cụm ngắn: Kokoro hay "đệm" một tiếng ơ ngắn trước phụ âm vô thanh ("ơ-sunny", "ơ-face").
     Tiếng đệm nằm trước mốc bắt đầu của chữ đầu tiên → cắt bỏ phần trước mốc (chừa 25 ms), vuốt nhẹ 10 ms."""
@@ -137,6 +141,22 @@ def trim_onset(results):
     cut = max(0, int((toks[0].start_ts - 0.025) * SR))
     print(f'  cắt đầu {cut / SR:.3f}s', flush=True)
     audio = audio[cut:].copy()
+    # Còn sót tiếng "ơ" trước phụ âm vô thanh (s, f, sh, th / k, t, p, ch): tìm chỗ phụ âm bắt đầu trong 150 ms đầu.
+    ph = (getattr(results[0], 'phonemes', '') or '').lstrip('ˈˌ ')
+    w = int(0.01 * SR)
+    fr = [audio[i:i + w] for i in range(0, min(len(audio) - w, int(0.15 * SR)), w)]
+    en = [float(np.sqrt((x ** 2).mean())) for x in fr]
+    zc = [float((np.diff(np.sign(x)) != 0).mean()) for x in fr]
+    on = next((i for i, e in enumerate(en) if e > 0.02 * max(en + [1e-9]) and e > 1e-4), 0)
+    more = None
+    if ph[:1] in ('s', 'f', 'ʃ', 'θ'):
+        more = next((i for i in range(on, len(fr)) if zc[i] > 0.2), None)
+    elif ph[:1] in ('k', 't', 'p', 'ʧ'):
+        # tiếng "ơ" rồi mới đến chỗ tắc của phụ âm: cắt ở chỗ năng lượng tụt đầu tiên (giữ nguyên tiếng bật)
+        more = next((i for i in range(on + 2, min(len(fr), on + 10)) if en[i] < 0.5 * max(en[on:i])), None)
+    if more and more > on:
+        print(f'  cắt thêm {(more - on) * 10} ms', flush=True)
+        audio = audio[max(0, more * w - int(0.005 * SR)):].copy()
     n = min(len(audio), int(0.01 * SR))
     audio[:n] *= np.linspace(0, 1, n, dtype=np.float32)
     return audio
@@ -146,7 +166,7 @@ def fingerprint(t):
     v, sp = VOICES[t['voice']]
     key = [normalize(t['text']), v, t.get('speed', sp)] + ([t['pause']] if t.get('pause') else [])
     if is_short(t):
-        key.append('trim1')
+        key.append('trim2' if voiceless_start(t) else 'trim1')
     elif t.get('level') in LEVEL_SPEED and not t.get('pause'):
         sp2, parts, gap = plan(t)
         key += ['slow1', sp2, gap, parts]  # cách cắt tiếng đệm đầu từ đơn; đổi khi sửa cách cắt để đọc lại
