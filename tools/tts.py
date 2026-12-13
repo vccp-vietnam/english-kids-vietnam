@@ -31,6 +31,11 @@ WORDS = {  # từ máy không có trong từ điển (tên nhân vật, từ gh�
     'sandcastle': 'sˈændkˌæsᵊl', 'pictogram': 'pˈɪktəɡɹˌæm', 'decimetre': 'dˈɛsəmˌiTəɹ', 'café': 'kæfˈA',
     'tock': 'tˈɑk', 'choo': 'ʧˈu', 'blub': 'blˈʌb', 'plip': 'plˈɪp', 'wheee': 'wˈiː',
 }
+SOLO = {  # từ chức năng đứng một mình (thẻ từ, câu một chữ): máy đọc nhẹ, lướt → ép nhấn rõ
+    'go': 'ɡˈO', 'up': 'ˈʌp', 'on': 'ˈɔn', 'she': 'ʃˈi', "i'll": 'ˈIl', "we'll": 'wˈil', "she'll": 'ʃˈil', 'near': 'nˈɪɹ',
+    'the': 'ðˈə', 'what': 'wˈʌt', 'not': 'nˈɑt', 'they': 'ðˈA', 'me': 'mˈi', 'why': 'wˈI', 'where': 'wˈɛɹ',
+}
+PHRASE = [(r'^get up(?=\.?$)', 'get [up](/ˈʌp/)'), (r'\bAnd you(?=\?)', 'And [you](/jˈu/)'), (r'\bMe(?=!)', '[Me](/mˈi/)')]
 KEEP_CAPS = {'OK', 'ROAR', 'I'}
 UNIT = {'cm': 'centimetre', 'mm': 'millimetre', 'dm': 'decimetre', 'km': 'kilometre', 'm': 'metre',
         'kg': 'kilogram', 'g': 'gram', 'ml': 'millilitre', 'l': 'litre'}
@@ -73,6 +78,11 @@ def normalize(text):
     t = re.sub(r'\b(point|from|and|to|line|side|angle|corner|vertex|segment) A\b', lambda m: m.group(1) + ' ' + stash_ph('A', None, keep), t, flags=re.I)
     t = re.sub(r'\bA(?=[,.!?]| (?:to|and|is)\b)', lambda m: stash_ph('A', None, keep), t)
     t = t.strip()
+    m = re.fullmatch(r"([A-Za-z']+)([.!?]?)", t)
+    if m and m.group(1).lower() in SOLO:
+        t = stash_ph(m.group(1), SOLO[m.group(1).lower()], keep) + m.group(2)
+    for k, v in PHRASE:
+        t = re.sub(k, lambda _m: stash_ph_raw(v, keep), t)
     if t and len(t.split()) <= 3 and t[-1] not in '.!?':   # từ đơn: thêm dấu chấm cho ngữ điệu tự nhiên, không bị cụt
         t += '.'
     return re.sub(r'\x00(\d+)\x00', lambda m: keep[int(m.group(1))], t)
@@ -83,6 +93,11 @@ def word_ph(m):
     if not m.group(2):
         return base
     return base + ('s' if base[-1] in 'ptkfθ' else 'z')
+
+
+def stash_ph_raw(v, keep):
+    keep.append(v)
+    return f'\x00{len(keep) - 1}\x00'
 
 
 def stash_ph(word, ph, keep):

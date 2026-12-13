@@ -15,12 +15,25 @@ def norm(s):
     s = re.sub(r"[^a-z' ]+", ' ', s)
     return ' '.join(s.split())
 
+FILLER = {'a', 'an', 'the', 'and', 'it', "it's", 'is', 'in', 'hey', 'oh', 'at', 'as', 'to', 'of', 'be', 'i', "i'm", 'you', "you're", 'e'}
+
+
+def match(w, got):
+    """Điểm khớp. Whisper hay bịa thêm một chữ đệm ở đầu file rất ngắn ("and cat", "the door") → bỏ chữ đệm đó rồi so lại."""
+    best = difflib.SequenceMatcher(None, w, got).ratio()
+    g, first = got.split(), (w.split() or [''])[0]
+    while len(g) > 1 and g[0] in FILLER and g[0] != first:
+        g = g[1:]
+        best = max(best, difflib.SequenceMatcher(None, w, ' '.join(g)).ratio())
+    return round(best, 3)
+
+
 def main(root='content', out='tools/qa/tts-report.md'):
     sys.path.insert(0, os.path.dirname(__file__))
     from tts import fingerprint
     cache_f = os.path.join(os.path.dirname(out), 'scores.json')
     cache = json.load(open(cache_f)) if os.path.exists(cache_f) else {}
-    model = None
+    model = model2 = None
     stop_at = time.time() + 60 * float(os.environ.get('QA_MINUTES', '1e9'))
     pending = 0
     rows, bad, seen = 0, [], set()
@@ -49,7 +62,15 @@ def main(root='content', out='tools/qa/tts-report.md'):
                     model = WhisperModel(os.environ.get('QA_MODEL', 'base.en'), device='cpu', compute_type='int8')
                 segs, _ = model.transcribe(f, language='en', beam_size=5, vad_filter=False, condition_on_previous_text=False)
                 got = norm(' '.join(s.text for s in segs))
-                score = round(difflib.SequenceMatcher(None, w, got).ratio(), 3)
+                score = match(w, got)
+                if score < 0.75:  # nghe lần hai bằng mô hình lớn hơn, cắt khoảng lặng, lấy kết quả tốt hơn
+                    if model2 is None:
+                        from faster_whisper import WhisperModel
+                        model2 = WhisperModel(os.environ.get('QA_MODEL2', 'small.en'), device='cpu', compute_type='int8')
+                    segs, _ = model2.transcribe(f, language='en', beam_size=5, vad_filter=True, condition_on_previous_text=False)
+                    got2 = norm(' '.join(s.text for s in segs))
+                    if match(w, got2) > score:
+                        score, got = match(w, got2), got2
                 cache[f] = [fp, score, got]
                 print(f'{score:.2f}', f, '|', got[:60], flush=True)
             rows += 1
@@ -57,9 +78,9 @@ def main(root='content', out='tools/qa/tts-report.md'):
                 bad.append((score, f, w, got))
     if not pending:
         cache = {k: v for k, v in cache.items() if k in seen}
+    os.makedirs(os.path.dirname(out), exist_ok=True)
     json.dump(cache, open(cache_f, 'w'), indent=0, sort_keys=True)
     bad.sort()
-    os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, 'w', encoding='utf-8') as o:
         o.write(f'# Báo cáo máy nghe lại giọng đọc\n\nĐã nghe {rows} file, {len(bad)} file khớp dưới 0.75 (cần nghe lại). Còn {pending} file chưa nghe (lượt sau).\n\n')
         o.write('| Điểm | File | Câu gốc | Máy nghe được |\n|---|---|---|---|\n')
