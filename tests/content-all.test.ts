@@ -56,3 +56,26 @@ describe('Toàn bộ bài Toán tiếng Anh', () => {
     }
   }
 });
+
+describe('chant đọc chậm, ngắt nhịp từng dòng', () => {
+  it('mọi chant có pause và mỗi dòng một câu', async () => {
+    const fs = await import('node:fs');
+    const glob = (d: string): string[] => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? glob(`${d}/${e.name}`) : e.name === 'pack.json' ? [`${d}/${e.name}`] : []);
+    for (const f of glob('content')) {
+      for (const t of JSON.parse(fs.readFileSync(f, 'utf8')).tts ?? []) {
+        if (!/chant/.test(t.file)) continue;
+        expect(t.pause, f).toBeGreaterThan(0);
+        expect(t.speed, f).toBeLessThanOrEqual(0.8);
+        expect(t.text.split('\n').length, f).toBeGreaterThanOrEqual(3);
+      }
+    }
+  });
+  it('tô sáng dòng theo thời gian', async () => {
+    const { chantLineAt } = await import('../app/modules/m10-unit/player');
+    const L = ['aaaa', 'bbbb', 'cccc', 'dddd'];
+    expect(chantLineAt(L, 0, 0)).toBe(-1);
+    expect(chantLineAt(L, 0.1, 8)).toBe(0);
+    expect(chantLineAt(L, 5, 8)).toBe(2);
+    expect(chantLineAt(L, 8, 8)).toBe(3);
+  });
+});

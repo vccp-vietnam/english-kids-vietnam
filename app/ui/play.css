@@ -89,7 +89,8 @@
 .nowplay .art { font-size: 110px; display: inline-block; }
 .nowplay .art.on { animation: float 3s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { .mv-jump, .mv-fly, .mv-swim, .mv-waddle, .topic.on, .nowplay .art.on { animation: none; } }
-.chant-line { font: 800 20px var(--font-title); margin: 6px 0; }
+.chant-line { font: 800 20px var(--font-title); margin: 6px 0; opacity: .75; transition: transform .2s, color .2s, opacity .2s; }
+.chant-line.now { opacity: 1; color: var(--glow, #7DF9FF); transform: scale(1.08); text-shadow: 0 0 14px rgba(125,249,255,.6); }
 .chat { display: flex; flex-direction: column; gap: 10px; max-height: 58dvh; overflow: auto; }
 .bub { display: flex; gap: 8px; align-items: flex-end; cursor: pointer; animation: bubin .3s ease-out; }
 .bub img { width: 46px; height: 46px; flex: none; }

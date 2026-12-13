@@ -20,16 +20,32 @@ export async function loadLesson(packId: string): Promise<{ pack: PackInfo; less
   return { pack, lesson: await readJson<Lesson7>(pack, 'lesson.json') };
 }
 
+/** Dòng đang đọc: chia thời lượng clip theo độ dài từng dòng (mỗi dòng còn có quãng nghỉ cố định). */
+export function chantLineAt(lines: string[], t: number, d: number): number {
+  if (!d) return -1;
+  const w = lines.map((l) => l.length + 12);
+  const total = w.reduce((a, b) => a + b, 0);
+  let acc = 0;
+  for (let i = 0; i < w.length; i++) { acc += w[i]; if (t / d <= acc / total) return i; }
+  return lines.length - 1;
+}
+
 function ChantView(p: { chant: NonNullable<Step['chant']>; resolve: (m: Media) => string; onDone: () => void; onExit: () => void }) {
   const [on, setOn] = useState(false);
-  const play = async () => { setOn(true); try { await Audio.playClip(p.resolve(p.chant.audio)); } catch {} setOn(false); };
+  const [cur, setCur] = useState(-1);
+  const play = async () => { setOn(true); try { await Audio.playClip(p.resolve(p.chant.audio)); } catch {} setOn(false); setCur(-1); };
   useEffect(() => { play(); }, []);
+  useEffect(() => {
+    if (!on) return;
+    const id = setInterval(() => { const { t, d } = Audio.clipProgress(); setCur(chantLineAt(p.chant.lines, t, d)); }, 150);
+    return () => clearInterval(id);
+  }, [on]);
   return (
     <div class="play">
-      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button></div>
+      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">Đọc theo từng dòng nhé!</span></div>
       <div class="glass" style={{ padding: '20px', borderRadius: '28px', textAlign: 'center' }}>
         <div style={{ fontSize: '64px' }} class={on ? 'mv-waddle' : ''}>🎵</div>
-        {p.chant.lines.map((l, i) => <p class="chant-line" style={on ? { animationDelay: `${i * 0.25}s` } : undefined}>{l}</p>)}
+        {p.chant.lines.map((l, i) => <p class={`chant-line${i === cur ? ' now' : ''}`}>{l}</p>)}
       </div>
       <div class="row" style={{ justifyContent: 'center' }}>
         <button class="btn" onClick={play}>🔁 Again</button>

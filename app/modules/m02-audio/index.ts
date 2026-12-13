@@ -195,6 +195,12 @@ export function setRate(r: number) { rate = Math.min(1.25, Math.max(0.75, r)); i
  * Phát một đoạn ngắn (đọc một từ, lời đề bài) mà không mất danh sách phát:
  * nhạc đang phát được vặn nhỏ rồi trả lại khi đọc xong.
  */
+/** Tiến độ clip đang phát (giây) — dùng để tô sáng từng dòng chant. */
+export function clipProgress(): { t: number; d: number } {
+  const c = clipEl;
+  return c && isFinite(c.duration) ? { t: c.currentTime, d: c.duration } : { t: 0, d: 0 };
+}
+
 export function playClip(src: string): Promise<void> {
   clipEl ??= new Audio();
   const c = clipEl;

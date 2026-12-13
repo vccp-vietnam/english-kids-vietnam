@@ -1,5 +1,12 @@
 # Có gì mới
 
+## 13/12 — Chant đọc chậm, ngắt nhịp, sửa vần
+- Mọi chant/bài thơ (Mầm non → lớp 5, Tiếng Anh + Toán) đọc chậm hơn: Mầm non/lớp 1 tốc độ 0.72, lớp 2 0.75, lớp 3 0.78, lớp 4–5 0.8; mỗi dòng đọc riêng, nghỉ 0.6–0.8 giây giữa các dòng để bé đọc theo.
+- tools/tts.py: khai "pause" (giây) → đọc từng dòng (ngắt bằng \n), chèn quãng lặng giữa dòng.
+- Thư viện nghe Mầm non: chant, từ, vận động (nghỉ 1.5 giây để bé làm theo), truyện đọc từng câu.
+- Viết lại lời ~80 chant cho đều nhịp (4 phách/dòng) và có vần cặp AABB; bỏ các câu mượn bài hát quen thuộc.
+- Màn chant tô sáng dòng đang đọc (karaoke).
+
 ## 0.1.0 · 12/12/2026
 - M1 Lõi (m01-v1.0): phần móng lưu dữ liệu trên máy, chuyển màn hình, cài đặt, công tắc tính năng, nâng cấp dữ liệu không mất, kênh báo sự kiện.
 

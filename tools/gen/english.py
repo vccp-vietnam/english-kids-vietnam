@@ -22,6 +22,10 @@ import json, os, random, re, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SPEC = os.path.join(os.path.dirname(__file__), 'english')
 GRADES = ['g1', 'g2', 'g3', 'g4', 'g5']
+# Chant/bài thơ: mỗi dòng đọc riêng, nghỉ giữa các dòng cho bé kịp đọc theo; lớp nhỏ chậm hơn.
+CHANT_SPEED = {'k': 0.72, 'g1': 0.72, 'g2': 0.75, 'g3': 0.78, 'g4': 0.8, 'g5': 0.8}
+CHANT_PAUSE = {'k': 0.8, 'g1': 0.8, 'g2': 0.75, 'g3': 0.7, 'g4': 0.6, 'g5': 0.6}
+
 NOTE = ('Bám tên Unit và từ vựng cơ bản của Tiếng Anh {g} Global Success; lời, hội thoại, chant, bài tập tự soạn '
         '(không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.')
 
@@ -55,14 +59,14 @@ def build(g, u):
     rnd = random.Random(pid)
     tts = []
 
-    def say(text, voice='narrator', speed=0.85, name=None):
+    def say(text, voice='narrator', speed=0.85, name=None, pause=None):
         f = 'audio/' + (name or slug(text)) + '.mp3'
         for t in tts:
             if t['file'] == f:
                 if t['text'] != text:
                     raise SystemExit(f'{pid}: trùng tên audio {f}')
                 return f
-        tts.append({'file': f, 'text': text, 'voice': voice, 'speed': speed})
+        tts.append({'file': f, 'text': text, 'voice': voice, 'speed': speed, **({'pause': pause} if pause else {})})
         return f
 
     W = []
@@ -151,7 +155,7 @@ def build(g, u):
 
     steps = [
         {'kind': 'warmup', 'icon': '🎵', 'title': 'Chant', 'vi': 'Khởi động: hát nói',
-         'chant': {'audio': say(' '.join(chant), speed=0.9, name='chant'), 'lines': chant}},
+         'chant': {'audio': say('\n'.join(chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g]), 'lines': chant}},
         {'kind': 'vocab', 'icon': '🃏', 'title': 'Words', 'vi': 'Từ vựng', 'activities': vocab},
         {'kind': 'patterns', 'icon': '💬', 'title': 'Talk', 'vi': 'Mẫu câu', 'dialogue': dialog, 'activities': talk},
         {'kind': 'phonics', 'icon': '🔤', 'title': 'Sounds', 'vi': ptitle, 'note': pnote, 'activities': phon},

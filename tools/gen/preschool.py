@@ -42,12 +42,14 @@ def build(t):
     rnd = random.Random(pid)
     tts = []
 
-    def say(text, voice='narrator', speed=None, name=None):
+    def say(text, voice='narrator', speed=None, name=None, pause=None):
         f = 'audio/' + (name or slug(text)) + '.mp3'
         if not any(x['file'] == f for x in tts):
             d = {'file': f, 'text': text, 'voice': voice}
             if speed:
                 d['speed'] = speed
+            if pause:
+                d['pause'] = pause
             tts.append(d)
         return f
 
@@ -99,13 +101,13 @@ def build(t):
                   {'kind': 'repeat', 'title': 'Say it', 'vi': 'Nhại theo', 'activities': repeat},
                   {'kind': 'move', 'title': 'Move', 'vi': 'Vận động', 'tpr': tpr},
                   {'kind': 'play', 'title': 'Play', 'vi': 'Chơi', 'activities': play}]}
-    chant = ' '.join(x.strip() for x in t['C'].split('/'))
+    chant = '\n'.join(x.strip() for x in t['C'].split('/'))
     ytitle, ytext = [x.strip() for x in t['Y'].split('|', 1)]
     tracks = [
-        {'id': 'ch-song', 'title': f"{t['en']} Chant", 'titleVi': f"Chant {t['vi'].lower()}", 'audio': say(chant, speed=0.85, name='l-chant'), 'level': 1},
-        {'id': 'ch-words', 'title': f"{t['en']} Words", 'titleVi': f"Từ chủ đề {t['vi'].lower()}", 'audio': say(' ... '.join(f'{x}. {x}.' for x in names), speed=0.75, name='l-words'), 'level': 1},
-        {'id': 'ch-move', 'title': "Let's Move", 'titleVi': 'Vận động theo lệnh', 'audio': say(' '.join(x['text'] for x in tpr) + ' Well done!', voice='pu', speed=0.85, name='l-move'), 'level': 1},
-        {'id': 'st-story', 'title': f'{ytitle} (story)', 'titleVi': 'Truyện ngắn', 'audio': say(ytitle + '. ' + ytext, speed=0.8, name='l-story'), 'level': 2},
+        {'id': 'ch-song', 'title': f"{t['en']} Chant", 'titleVi': f"Chant {t['vi'].lower()}", 'audio': say(chant, speed=0.72, name='l-chant', pause=0.8), 'level': 1},
+        {'id': 'ch-words', 'title': f"{t['en']} Words", 'titleVi': f"Từ chủ đề {t['vi'].lower()}", 'audio': say('\n'.join(f'{x}. {x}.' for x in names), speed=0.75, name='l-words', pause=0.9), 'level': 1},
+        {'id': 'ch-move', 'title': "Let's Move", 'titleVi': 'Vận động theo lệnh', 'audio': say('\n'.join([x['text'] for x in tpr] + ['Well done!']), voice='pu', speed=0.8, name='l-move', pause=1.5), 'level': 1},
+        {'id': 'st-story', 'title': f'{ytitle} (story)', 'titleVi': 'Truyện ngắn', 'audio': say(ytitle + '.\n' + '\n'.join(re.split(r'(?<=[.!?])\s+', ytext.strip())), speed=0.75, name='l-story', pause=0.6), 'level': 2},
     ]
     pack = {'id': pid, 'strand': 'A', 'level': 'k', 'title': t['en'], 'titleVi': t['vi'], 'version': '0.1.0', 'sources': ['vk-self-001', 'kokoro-82m'],
             'note': f"Chủ đề {t['vi']} theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",

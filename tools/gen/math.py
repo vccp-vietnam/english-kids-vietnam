@@ -76,13 +76,17 @@ def parse(path):
     return out
 
 
+# Chant/bài thơ: mỗi dòng đọc riêng, nghỉ giữa các dòng cho bé kịp đọc theo; lớp nhỏ chậm hơn.
+CHANT_SPEED = {'k': 0.72, 'g1': 0.72, 'g2': 0.75, 'g3': 0.78, 'g4': 0.8, 'g5': 0.8}
+CHANT_PAUSE = {'k': 0.8, 'g1': 0.8, 'g2': 0.75, 'g3': 0.7, 'g4': 0.6, 'g5': 0.6}
+
 def build(g, u, vi):
     pid = f"m-{g}-{u['slug']}"
     tts = []
 
-    def say(text, voice='sam', speed=0.85, name=None):
+    def say(text, voice='sam', speed=0.85, name=None, pause=None):
         f = 'audio/' + (name or slug(text)) + '.mp3'
-        text = speakable(text)
+        text = '\n'.join(speakable(x) for x in text.split('\n'))
         if not text:
             raise SystemExit(f'{pid}: câu đọc rỗng ({name})')
         for t in tts:
@@ -90,7 +94,7 @@ def build(g, u, vi):
                 if t['text'] != text:
                     raise SystemExit(f'{pid}: trùng tên audio {f}')
                 return f
-        tts.append({'file': f, 'text': text, 'voice': voice, 'speed': speed})
+        tts.append({'file': f, 'text': text, 'voice': voice, 'speed': speed, **({'pause': pause} if pause else {})})
         return f
 
     W = []
@@ -153,7 +157,7 @@ def build(g, u, vi):
             a['accept'] = [x.strip() for x in acc.split('/')]
         speak.append(a)
     steps = [
-        {'kind': 'warmup', 'icon': '🎵', 'title': 'Chant', 'vi': 'Khởi động: chant toán', 'chant': {'audio': say(' '.join(chant), 'narrator', 0.9, 'chant'), 'lines': chant}},
+        {'kind': 'warmup', 'icon': '🎵', 'title': 'Chant', 'vi': 'Khởi động: chant toán', 'chant': {'audio': say('\n'.join(chant), 'narrator', CHANT_SPEED[g], 'chant', CHANT_PAUSE[g]), 'lines': chant}},
         {'kind': 'terms', 'icon': '📖', 'title': 'Math words', 'vi': 'Thuật ngữ', 'activities': terms},
         {'kind': 'patterns', 'icon': '💬', 'title': 'Talk', 'vi': 'Mẫu câu', 'dialogue': dialog, 'activities': talk},
         {'kind': 'practice', 'icon': '🎲', 'title': 'Play', 'vi': 'Luyện tập', 'activities': practice},

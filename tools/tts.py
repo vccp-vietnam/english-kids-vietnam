@@ -1,7 +1,8 @@
 """
 Sinh giọng đọc cho gói nội dung bằng Kokoro-82M (Apache 2.0).
 Chạy trên GitHub Actions (quy trình "Sinh giọng đọc"). Mỗi gói khai các câu cần đọc trong pack.json → "tts":
-  {"file": "audio/w-cat.mp3", "text": "cat", "voice": "pu" | "sam" | "narrator", "speed"?: 0.8}
+  {"file": "audio/w-cat.mp3", "text": "cat", "voice": "pu" | "sam" | "narrator", "speed"?: 0.8, "pause"?: 0.9}
+Chant/bài thơ: viết mỗi câu một dòng ("\n") và khai "pause" (giây) → mỗi dòng đọc riêng, nghỉ đúng nhịp giữa các dòng.
 Chỉ đọc câu mới hoặc câu đã sửa (so dấu vân tay trong audio/.tts.json).
 """
 import glob, hashlib, json, os, subprocess, sys
@@ -15,7 +16,8 @@ SR = 24000
 
 def fingerprint(t):
     v, sp = VOICES[t['voice']]
-    return hashlib.sha1(json.dumps([t['text'], v, t.get('speed', sp)]).encode()).hexdigest()[:12]
+    key = [t['text'], v, t.get('speed', sp)] + ([t['pause']] if t.get('pause') else [])
+    return hashlib.sha1(json.dumps(key).encode()).hexdigest()[:12]
 
 def main(root='content'):
     jobs = []
@@ -40,8 +42,15 @@ def main(root='content'):
     pipe = KPipeline(lang_code='a')
     for d, t, side, out in todo:
         voice, sp = VOICES[t['voice']]
-        chunks = [np.asarray(a, dtype=np.float32) for _, _, a in pipe(t['text'], voice=voice, speed=t.get('speed', sp))]
         pad = np.zeros(int(SR * 0.2), dtype=np.float32)
+        if t.get('pause'):
+            gap = np.zeros(int(SR * float(t['pause'])), dtype=np.float32)
+            parts = []
+            for line in [x.strip() for x in t['text'].split('\n') if x.strip()]:
+                parts += [np.asarray(a, dtype=np.float32) for _, _, a in pipe(line, voice=voice, speed=t.get('speed', sp))] + [gap]
+            chunks = parts[:-1]
+        else:
+            chunks = [np.asarray(a, dtype=np.float32) for _, _, a in pipe(t['text'], voice=voice, speed=t.get('speed', sp))]
         audio = np.concatenate([pad, *chunks, pad])
         peak = float(np.abs(audio).max()) or 1.0
         pcm = (audio / peak * 0.9 * 32767).astype(np.int16).tobytes()
