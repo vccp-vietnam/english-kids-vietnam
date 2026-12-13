@@ -2,7 +2,7 @@
 
 ## 13/12 — Cô giáo AI Lucky (M18)
 - Nút tròn Lucky "Ask" ở góc mọi bài (Unit, Toán, Mầm non, truyện) và trên phiếu kết quả. Mở trang cô giáo trên claude.ai đã nạp đúng bài và bước đang học.
-- Cô chỉ nói trong bài, câu ngắn, có nút chọn cho bé nhỏ, đọc to câu hỏi, nghe con nói; tối đa 12 lượt/buổi rồi viết nhận xét cho bố mẹ.
+- Cô chỉ nói trong bài, câu ngắn, có nút chọn cho bé nhỏ, đọc to câu hỏi, nghe con nói; mỗi buổi 6 câu ôn (khoảng 5 phút), con bấm chọn đáp án, không có ô trò chuyện tự do; xong cô viết nhận xét cho bố mẹ.
 - Bỏ công tắc Cô giáo AI trong Sổ liên lạc.
 
 ## 13/12 — Thư viện: lớp 3–5 đọc truyện dài, ít tranh

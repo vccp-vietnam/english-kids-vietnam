@@ -34,7 +34,7 @@ export function AskLucky(p: { pack: string }) {
           <div onClick={(e) => e.stopPropagation()} style={{ textAlign: 'center' }}>
             <img src={`${base}img/sam.svg`} alt="" style={{ width: '96px' }} />
             <h2 style={{ margin: '4px 0' }}>Ask teacher Lucky!</h2>
-            <p>👨‍👩‍👧 <b>Gọi bố mẹ ngồi cùng con nhé.</b> Cô Lucky mở trên claude.ai, đã nạp sẵn đúng bài con đang học. Cô chỉ nói về bài này, mỗi buổi tối đa 12 lượt.</p>
+            <p>👨‍👩‍👧 <b>Gọi bố mẹ ngồi cùng con nhé.</b> Cô Lucky mở trên claude.ai, đã nạp sẵn đúng bài con đang học. Cô ra 6 câu ôn đúng bài này (khoảng 5 phút), con bấm chọn hoặc nói, không trò chuyện tự do.</p>
             <a class="btn lime wide" href={tutorLink(p.pack)} target="_blank" rel="noopener" onClick={() => setOpen(false)}>Mở cô giáo AI ➜</a>
             <p class="muted" style={{ fontSize: '13px' }}>Lần đầu bố mẹ đăng nhập tài khoản Claude của mình. VietKids English không thu phí.</p>
             <button class="btn ghost wide" onClick={() => setOpen(false)}>Để sau</button>
