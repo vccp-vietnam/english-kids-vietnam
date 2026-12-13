@@ -3,7 +3,7 @@ import './ui/theme.css';
 import { APP_VERSION } from './core/version';
 
 const base = import.meta.env.BASE_URL;
-const LABS = [['m01', 'Lõi'], ['m02', 'Âm thanh'], ['m03', 'Giọng nói'], ['m04', 'Gói nội dung'], ['m05', 'Thiết lập + PIN'], ['m06', 'Bộ trò chơi'], ['m07', 'Hồ sơ con'], ['m08', 'Bản đồ + thưởng'], ['m09', 'Mầm non'], ['m10', 'Unit tiếng Anh'], ['m11', 'Toán tiếng Anh'], ['m12', 'Sổ từ vựng']];
+const LABS = [['m01', 'Lõi'], ['m02', 'Âm thanh'], ['m03', 'Giọng nói'], ['m04', 'Gói nội dung'], ['m05', 'Thiết lập + PIN'], ['m06', 'Bộ trò chơi'], ['m07', 'Hồ sơ con'], ['m08', 'Bản đồ + thưởng'], ['m09', 'Mầm non'], ['m10', 'Unit tiếng Anh'], ['m11', 'Toán tiếng Anh'], ['m12', 'Sổ từ vựng'], ['m13', 'Sổ liên lạc']];
 
 function Home() {
   return (
