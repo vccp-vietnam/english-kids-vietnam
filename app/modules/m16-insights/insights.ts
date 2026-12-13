@@ -18,7 +18,7 @@ let url = INSIGHTS_URL;
 export function _setUrl(u: string) { url = u; }
 
 export interface Ev { t: string; ts: string; [k: string]: string | number | boolean | null | undefined }
-interface Store { consent: boolean; asked: boolean; inst: string; kids: Record<string, string>; q: Ev[]; sent: number }
+interface Store { consent: boolean; asked: boolean; inst: string; kids: Record<string, string>; q: Ev[]; sent: number; prov?: string; first?: string; pinged?: string }
 
 const MAX_Q = 400;
 const beta = () => coreInfo()?.beta ?? /\/beta\//.test(location.pathname);
@@ -30,7 +30,7 @@ export function load(): Store {
     const s = JSON.parse(localStorage.getItem(KEY()) ?? 'null');
     if (s && typeof s.inst === 'string') return { consent: false, asked: false, kids: {}, q: [], sent: 0, ...s };
   } catch { /* hỏng thì làm lại */ }
-  return { consent: false, asked: false, inst: rid(), kids: {}, q: [], sent: 0 };
+  return { consent: false, asked: false, inst: rid(), kids: {}, q: [], sent: 0, first: new Date().toISOString().slice(0, 10) };
 }
 function save(s: Store) { try { localStorage.setItem(KEY(), JSON.stringify(s)); } catch { /* đầy bộ nhớ */ } }
 
@@ -88,7 +88,7 @@ export async function flush(): Promise<void> {
   if (flushing || !s.consent || !enabled() || !s.q.length || !navigator.onLine) return;
   flushing = true;
   const batch = s.q.slice(0, 100);
-  const ok = await post({ kind: 'events', inst: s.inst, v: APP_VERSION, beta: beta() ? 1 : 0, ...device(), events: batch });
+  const ok = await post({ kind: 'events', inst: s.inst, prov: s.prov ?? '', v: APP_VERSION, beta: beta() ? 1 : 0, ...device(), events: batch });
   if (ok) { const n = load(); n.q = n.q.slice(batch.length); n.sent += batch.length; save(n); }
   flushing = false;
 }
@@ -96,13 +96,36 @@ export async function flush(): Promise<void> {
 /** Góp ý của bố mẹ: gửi ngay, không cần bật thống kê. */
 export async function sendFeedback(f: { rating: number; text: string; contact?: string; kids?: string }): Promise<boolean> {
   const s = load();
-  return post({ kind: 'feedback', inst: s.inst, v: APP_VERSION, beta: beta() ? 1 : 0, ...device(), ts: new Date().toISOString(), ...f });
+  return post({ kind: 'feedback', inst: s.inst, prov: s.prov ?? '', v: APP_VERSION, beta: beta() ? 1 : 0, ...device(), ts: new Date().toISOString(), ...f });
 }
 
 /** Xem trước những gì sẽ gửi (minh bạch cho bố mẹ). */
 export function preview(): Ev[] { return load().q.slice(-20); }
 
 const seen = new Set<string>();
+/** 34 tỉnh, thành phố (sau sáp nhập 1/7/2025) + nước ngoài. Bố mẹ chọn, không bắt buộc. */
+export const PROVINCES = ['Hà Nội', 'TP. Hồ Chí Minh', 'Hải Phòng', 'Đà Nẵng', 'Cần Thơ', 'Huế',
+  'An Giang', 'Bắc Ninh', 'Cà Mau', 'Cao Bằng', 'Đắk Lắk', 'Điện Biên', 'Đồng Nai', 'Đồng Tháp', 'Gia Lai', 'Hà Tĩnh', 'Hưng Yên',
+  'Khánh Hòa', 'Lai Châu', 'Lâm Đồng', 'Lạng Sơn', 'Lào Cai', 'Nghệ An', 'Ninh Bình', 'Phú Thọ', 'Quảng Ngãi', 'Quảng Ninh',
+  'Quảng Trị', 'Sơn La', 'Tây Ninh', 'Thái Nguyên', 'Thanh Hóa', 'Tuyên Quang', 'Vĩnh Long', 'Nước ngoài'];
+export const province = () => load().prov ?? '';
+export function setProvince(p: string) { const s = load(); s.prov = p || undefined; s.pinged = undefined; save(s); void ping(); }
+
+/**
+ * Đếm số máy dùng app (mỗi máy tối đa 1 lần/ngày): chỉ mã máy ngẫu nhiên, ngày cài, tỉnh (nếu bố mẹ chọn),
+ * loại máy, phiên bản. Không có thông tin gì của con, nên gửi cả khi bố mẹ chưa bật chia sẻ tiến độ.
+ */
+let pinging = false;
+export async function ping(): Promise<void> {
+  const s = load();
+  const day = new Date().toISOString().slice(0, 10);
+  if (pinging || !enabled() || s.pinged === day || !navigator.onLine) return;
+  pinging = true;
+  const ok = await post({ kind: 'ping', inst: s.inst, v: APP_VERSION, beta: beta() ? 1 : 0, ...device(), first: s.first ?? day, prov: s.prov ?? '', share: s.consent ? 1 : 0, day });
+  if (ok) { const n = load(); n.pinged = day; n.first ??= day; save(n); }
+  pinging = false;
+}
+
 let started = false;
 /** App gọi một lần khi mở: nghe sự kiện học, gửi định kỳ. */
 export function startInsights(): () => void {
@@ -120,6 +143,7 @@ export function startInsights(): () => void {
     on('lesson:quit', (e) => track('quit', { at: e.where, i: e.index, n: e.total })),
   ];
   track('open', {});
+  setTimeout(ping, 3000);
   setTimeout(flush, 5000);
   const t = setInterval(flush, 5 * 60_000);
   const vis = () => document.visibilityState === 'hidden' && flush();

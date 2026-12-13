@@ -56,3 +56,5 @@ select.field { appearance: none; }
 .ctrls { display: flex; align-items: center; gap: 14px; }
 .tracks { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-direction: column; gap: 8px; }
 .tracks li.on .choice { border-color: var(--glow); background: rgba(125,249,255,.08); }
+select.prov { width: 100%; padding: 10px 12px; border-radius: 12px; font: 16px var(--font-body, inherit); }
+select.prov.dark { background: rgba(3,8,32,.55); color: var(--text); border: 2px solid var(--glass-line); }

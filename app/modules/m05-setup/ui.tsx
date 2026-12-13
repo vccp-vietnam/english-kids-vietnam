@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { updateSettings } from '../../core';
 import * as P from './pin';
 import * as Share from '../m16-insights/insights';
+import { ProvincePick } from '../m16-insights/ui';
 import '../../ui/kit.css';
 
 const base = import.meta.env.BASE_URL;
@@ -116,6 +117,7 @@ export function SetupWizard(props: { onDone: () => void }) {
         <div class="stepn">Bước 5 / 5</div>
         <h2>Chia sẻ tiến độ học tập với VietKids?</h2>
         <p>Khi bố mẹ đồng ý, app gửi tiến độ học tập của con (bài đã học, điểm, số phút, chỗ con còn khó hoặc bỏ dở, lớp của con) về đội ngũ VietKids để làm các bài tiếp theo hợp với các con hơn. Không gửi tên, ảnh, giọng nói của con. Bố mẹ tắt lúc nào cũng được trong Sổ liên lạc.</p>
+        <ProvincePick dark />
         <button class="btn lime wide" onClick={() => { Share.setConsent(true); props.onDone(); }}>Đồng ý chia sẻ tiến độ học tập</button>
         <button class="btn ghost wide" onClick={() => { Share.setConsent(false); props.onDone(); }}>Chưa, để sau</button>
       </div>

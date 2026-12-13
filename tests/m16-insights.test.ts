@@ -43,3 +43,15 @@ describe('Thống kê ẩn danh', () => {
     expect(posts[0]).toMatchObject({ kind: 'feedback', rating: 5, text: 'Con rất thích' });
   });
 });
+
+describe('Đếm máy dùng', () => {
+  it('gửi mỗi ngày một lần kể cả khi chưa bật chia sẻ, kèm tỉnh, không kèm dữ liệu con', async () => {
+    I.setProvince('Thái Nguyên');
+    await new Promise((r) => setTimeout(r, 10));
+    await I.ping(); await I.ping();
+    expect(posts).toHaveLength(1);
+    expect(posts[0]).toMatchObject({ kind: 'ping', prov: 'Thái Nguyên', share: 0 });
+    expect(posts[0].events).toBeUndefined();
+    expect(I.PROVINCES).toHaveLength(35);
+  });
+});

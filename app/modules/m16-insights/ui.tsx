@@ -2,7 +2,7 @@
 import { useState } from 'preact/hooks';
 import * as I from './insights';
 
-const WHAT = 'Gửi tiến độ học tập của con: bài đã học, điểm, số phút, chỗ con còn khó hoặc bỏ dở, lớp của con. Không gửi tên, ảnh, giọng nói của con. Bố mẹ tắt lúc nào cũng được.';
+const WHAT = 'Gửi tiến độ học tập của con: bài đã học, điểm, số phút, chỗ con còn khó hoặc bỏ dở, lớp của con. Không gửi tên, ảnh, giọng nói của con. Bố mẹ tắt lúc nào cũng được. (App luôn đếm số máy đang dùng bằng một mã ngẫu nhiên, không kèm thông tin của con.)';
 
 /** Thẻ hỏi một lần ở đầu Sổ liên lạc (chỉ khi đã mở nơi nhận dữ liệu và bố mẹ chưa trả lời). */
 export function ConsentAsk() {
@@ -14,6 +14,7 @@ export function ConsentAsk() {
       <h3>📈 Chia sẻ tiến độ học tập với VietKids?</h3>
       <p>Khi bố mẹ đồng ý, app gửi <b>tiến độ học tập</b> của con về đội ngũ VietKids. Nhờ đó đội ngũ biết bài nào con thích, bài nào còn khó, để làm các bài tiếp theo hợp với các con hơn.</p>
       <p class="bk-muted">{WHAT}</p>
+      <ProvincePick />
       <div class="bk-row2">
         <button class="bk-btn" onClick={() => pick(true)}>Đồng ý</button>
         <button class="bk-btn ghost" onClick={() => pick(false)}>Không, cảm ơn</button>
@@ -33,6 +34,7 @@ export function ConsentSwitch() {
         <span><b>Chia sẻ tiến độ học tập</b><small>{WHAT}</small></span>
         <input type="checkbox" role="switch" checked={on} onChange={(e) => { const v = (e.target as HTMLInputElement).checked; I.setConsent(v); setOn(v); }} />
       </label>
+      <ProvincePick />
       {on && <button class="bk-link" onClick={() => setPeek(!peek)}>{peek ? 'Ẩn' : 'Xem'} dữ liệu sắp gửi</button>}
       {peek && <pre class="bk-pre">{JSON.stringify(I.preview(), null, 1) || '[]'}</pre>}
     </>
@@ -64,5 +66,19 @@ export function FeedbackTab() {
       <button class="bk-btn" disabled={state === 'sending' || (!rating && text.trim().length < 3)} onClick={send}>{state === 'sending' ? 'Đang gửi…' : 'Gửi góp ý'}</button>
       {state === 'err' && <p class="bk-msg" style={{ background: '#fdecea', color: '#8a1c1c' }}>Chưa gửi được (mất mạng?). Bố mẹ thử lại sau nhé.</p>}
     </section>
+  );
+}
+
+/** Chọn tỉnh/thành (không bắt buộc) để biết app đến được vùng nào. */
+export function ProvincePick(p: { dark?: boolean }) {
+  const [v, setV] = useState(I.province());
+  return (
+    <label style={{ display: 'block', margin: '8px 0', textAlign: 'left' }}>
+      <span style={{ display: 'block', fontWeight: 700, marginBottom: '4px' }}>Gia đình ở tỉnh, thành phố nào? <small style={{ fontWeight: 400, opacity: 0.75 }}>(không bắt buộc)</small></span>
+      <select class={p.dark ? 'prov dark' : 'prov'} value={v} onChange={(e) => { const x = (e.target as HTMLSelectElement).value; I.setProvince(x); setV(x); }}>
+        <option value="">— Chọn —</option>
+        {I.PROVINCES.map((x) => <option value={x}>{x}</option>)}
+      </select>
+    </label>
   );
 }
