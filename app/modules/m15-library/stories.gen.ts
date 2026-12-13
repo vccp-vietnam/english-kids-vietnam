@@ -111,6 +111,30 @@ export const STORIES: StoryMeta[] = [
   "lines": 6
  },
  {
+  "id": "s-five-senses",
+  "series": "science",
+  "pack": "lib-s-five-senses",
+  "title": "My Five Senses",
+  "titleVi": "Năm giác quan",
+  "emoji": "👀",
+  "level": "k",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "s-shadow",
+  "series": "science",
+  "pack": "lib-s-shadow",
+  "title": "My Shadow",
+  "titleVi": "Cái bóng của tớ",
+  "emoji": "👤",
+  "level": "k",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
   "id": "r-i-see",
   "series": "reader",
   "pack": "lib-r-i-see",
@@ -321,6 +345,30 @@ export const STORIES: StoryMeta[] = [
   "lines": 11
  },
  {
+  "id": "s-seasons",
+  "series": "science",
+  "pack": "lib-s-seasons",
+  "title": "Four Seasons",
+  "titleVi": "Bốn mùa",
+  "emoji": "🍂",
+  "level": "g1",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 6
+ },
+ {
+  "id": "s-bugs",
+  "series": "science",
+  "pack": "lib-s-bugs",
+  "title": "Tiny Bugs",
+  "titleVi": "Những con bọ nhỏ",
+  "emoji": "🐞",
+  "level": "g1",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 7
+ },
+ {
   "id": "r-at-the-zoo",
   "series": "reader",
   "pack": "lib-r-at-the-zoo",
@@ -517,6 +565,30 @@ export const STORIES: StoryMeta[] = [
   "lines": 8
  },
  {
+  "id": "s-wind",
+  "series": "science",
+  "pack": "lib-s-wind",
+  "title": "What Is Wind?",
+  "titleVi": "Gió là gì?",
+  "emoji": "🌬️",
+  "level": "g2",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 7
+ },
+ {
+  "id": "s-food-groups",
+  "series": "science",
+  "pack": "lib-s-food-groups",
+  "title": "A Rainbow Plate",
+  "titleVi": "Đĩa cơm cầu vồng",
+  "emoji": "🥗",
+  "level": "g2",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 7
+ },
+ {
   "id": "r-busy-day",
   "series": "reader",
   "pack": "lib-r-busy-day",
@@ -700,6 +772,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 16
  },
  {
+  "id": "s-matter",
+  "series": "science",
+  "pack": "lib-s-matter",
+  "title": "Solid, Liquid, Gas",
+  "titleVi": "Rắn, lỏng, khí",
+  "emoji": "🧊",
+  "level": "g3",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 12
+ },
+ {
+  "id": "s-bees",
+  "series": "science",
+  "pack": "lib-s-bees",
+  "title": "Busy Bees",
+  "titleVi": "Những chú ong chăm chỉ",
+  "emoji": "🐝",
+  "level": "g3",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 11
+ },
+ {
+  "id": "s-germs",
+  "series": "science",
+  "pack": "lib-s-germs",
+  "title": "Tiny Germs",
+  "titleVi": "Vi khuẩn tí hon",
+  "emoji": "🦠",
+  "level": "g3",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 11
+ },
+ {
   "id": "dragon-fairy",
   "series": "vn",
   "pack": "lib-dragon-fairy",
@@ -880,6 +988,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 14
  },
  {
+  "id": "s-earth-spin",
+  "series": "science",
+  "pack": "lib-s-earth-spin",
+  "title": "Why Do We Have Day and Night?",
+  "titleVi": "Vì sao có ngày và đêm?",
+  "emoji": "🌍",
+  "level": "g4",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 11
+ },
+ {
+  "id": "s-electricity",
+  "series": "science",
+  "pack": "lib-s-electricity",
+  "title": "Where Does Electricity Come From?",
+  "titleVi": "Điện từ đâu đến?",
+  "emoji": "⚡",
+  "level": "g4",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 11
+ },
+ {
+  "id": "s-deep-sea",
+  "series": "science",
+  "pack": "lib-s-deep-sea",
+  "title": "The Deep, Dark Sea",
+  "titleVi": "Biển sâu tăm tối",
+  "emoji": "🐋",
+  "level": "g4",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 10
+ },
+ {
   "id": "son-tinh",
   "series": "vn",
   "pack": "lib-son-tinh",
@@ -1020,6 +1164,30 @@ export const STORIES: StoryMeta[] = [
   "emoji": "🌍",
   "level": "g5",
   "originVi": "Tiểu thuyết của Jules Verne (1872)",
+  "pages": 4,
+  "lines": 12
+ },
+ {
+  "id": "s-photosynthesis",
+  "series": "science",
+  "pack": "lib-s-photosynthesis",
+  "title": "How Plants Make Food",
+  "titleVi": "Cây làm ra thức ăn thế nào?",
+  "emoji": "🍃",
+  "level": "g5",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 11
+ },
+ {
+  "id": "s-gravity",
+  "series": "science",
+  "pack": "lib-s-gravity",
+  "title": "The Invisible Pull",
+  "titleVi": "Lực hút vô hình",
+  "emoji": "🍎",
+  "level": "g5",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
   "pages": 4,
   "lines": 12
  },
