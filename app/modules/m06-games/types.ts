@@ -15,7 +15,8 @@ export interface Flashcard extends Base { type: 'flashcard'; word: string; vi?: 
 export interface Choice extends Base { type: 'choice'; choices: { text?: string; img?: Media }[]; answer: number }
 /** Nghe audio rồi chọn hình đúng. */
 export interface Listen extends Base { type: 'listen'; audio: Media; choices: { img?: Media; text?: string }[]; answer: number }
-export interface Match extends Base { type: 'match'; pairs: { left: { img?: Media; text?: string }; right: string }[] }
+/** `audio` của từng cặp: đọc từ khi chạm (cho bé chưa biết đọc). */
+export interface Match extends Base { type: 'match'; pairs: { left: { img?: Media; text?: string }; right: string; audio?: Media }[] }
 /** Xếp từ thành câu. */
 export interface Order extends Base { type: 'order'; words: string[] }
 /** Kéo/chạm đưa vật vào đúng nhóm. */

@@ -1,6 +1,7 @@
 /** Danh sách Unit Global Success từng lớp + màn chọn Unit (M10). */
 import { useEffect, useState } from 'preact/hooks';
 import { listProgress } from '../m06-games';
+import { navigate } from '../../core';
 import { GRADE_EN, type Child, type Grade } from '../m07-profiles';
 
 const TABS: Grade[] = ['g1', 'g2', 'g3', 'g4', 'g5'];
@@ -21,9 +22,12 @@ export const REVIEW_AFTER = [5, 10, 15, 20];
 export function UnitList(p: { child: Child; grade: Grade; onOpen: (packId: string) => void; onBack: () => void }) {
   const [stars, setStars] = useState<Record<string, number>>({});
   useEffect(() => { listProgress(p.child.id).then((l) => setStars(Object.fromEntries(l.map((x) => [x.lessonId, x.stars])))); }, [p.child.id]);
-  const mine = p.child.level ?? p.child.grade;
-  const [g, setG] = useState<Grade>(p.grade);
-  useEffect(() => setG(p.grade), [p.grade]);
+  // ⭐ = lớp con đang học trên trường (Unit bám sách giáo khoa của lớp đó).
+  const mine = p.child.grade ?? p.child.level;
+  const [g, setG0] = useState<Grade>(p.grade);
+  useEffect(() => setG0(p.grade), [p.grade]);
+  // Đổi tab thì đổi luôn địa chỉ (#/english/g4), để vào bài rồi quay lại vẫn đúng lớp đang xem.
+  const setG = (x: Grade) => { setG0(x); navigate(`/english/${x}`, true); };
   const list = unitsOf(g);
   return (
     <div class="play">

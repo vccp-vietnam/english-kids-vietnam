@@ -25,6 +25,11 @@ GRADES = ['k', 'g1', 'g2', 'g3', 'g4', 'g5']
 REGION = {'k': 'counting-cove', 'g1': 'number-garden', 'g2': 'clock-tower-town', 'g3': 'multiplication-mountain', 'g4': 'fraction-falls', 'g5': 'decimal-space-station'}
 
 
+def opts(ch):
+    """Tách phương án "a / b / c". Có dấu cách quanh "/" thì chỉ tách ở đó (giữ nguyên phân số 5/7, km/h)."""
+    return [c.strip() for c in (re.split(r'\s+/\s+', ch) if ' / ' in ch else ch.split('/'))]
+
+
 def slug(s):
     return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')[:36] or 'x'
 
@@ -120,7 +125,7 @@ def build(g, u, vi):
         pr, im, sent, ch, ans = [x.strip() for x in f.split('|')]
         if not speakable(pr):
             pr = 'Choose the word.'
-        a = {'id': f'fi-{i + 1}', 'type': 'fill', 'prompt': pr, 'promptVi': 'Chọn từ đúng.', 'sentence': sent, 'choices': [c.strip() for c in ch.split('/')], 'answer': int(ans), 'audio': say(sent.replace('___', 'blank') if pr == 'Choose the word.' else pr, name=f'q-fi-{i + 1}')}
+        a = {'id': f'fi-{i + 1}', 'type': 'fill', 'prompt': pr, 'promptVi': 'Chọn từ đúng.', 'sentence': sent, 'choices': opts(ch), 'answer': int(ans), 'audio': say(sent.replace('___', 'blank') if pr == 'Choose the word.' else pr, name=f'q-fi-{i + 1}')}
         if im:
             a['img'] = im
         talk.append(a)
@@ -134,7 +139,7 @@ def build(g, u, vi):
         return a
 
     def choice(i, pr, im, ch, ans, pre):
-        cs = [c.strip() for c in ch.split('/')]
+        cs = opts(ch)
         assert 0 <= int(ans) < len(cs), pid
         a = {'id': f'{pre}-{i}', 'type': 'choice', 'prompt': pr, 'choices': [{'text': c} for c in cs], 'answer': int(ans), 'audio': say(pr, name=f'q-{pre}-{i}')}
         if im:

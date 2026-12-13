@@ -12,7 +12,7 @@ import { registerSfx, setSfxEnabled } from '../modules/m02-audio';
 import { registerOffline } from '../modules/m04-packs';
 import { isSetUp, SetupWizard, PinGate } from '../modules/m05-setup';
 import { ProfilePicker, ProfileEditor, Placement, getChild, currentChildId, selectChild, type Child } from '../modules/m07-profiles';
-import { WorldMap, BadgeCelebration, startRewards } from '../modules/m08-map';
+import { WorldMap, startRewards } from '../modules/m08-map';
 import { KinderVillage, KinderLesson, KinderListen } from '../modules/m09-kinder';
 import { LessonPlayer, UnitList } from '../modules/m10-unit';
 import { MathIsland } from '../modules/m11-math';
@@ -135,7 +135,6 @@ function App(p: { info: CoreInfo }) {
           <div class="dock">
             <button class="btn star round" aria-label="Sổ từ vựng" onClick={() => go('/words')}>📒</button>
           </div>
-          <BadgeCelebration childId={c.id} />
         </div>
       ));
     case '/kinder':

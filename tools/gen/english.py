@@ -97,6 +97,7 @@ def build(g, u):
         w, vi, e = [x.strip() for x in item.split('=')]
         W.append({'word': w, 'vi': vi, 'img': e, 'audio': say(w, speed=0.8, name='w-' + slug(w)), 'tags': []})
     E = {w['word']: w['img'] for w in W}
+    A = {w['word']: w['audio'] for w in W}
 
     def listen(i, w, pool):
         others = [x for x in pool if x != w]
@@ -109,7 +110,7 @@ def build(g, u):
     names = [w['word'] for w in W]
     vocab = [{'id': 'fc-' + slug(w['word']), 'type': 'flashcard', 'word': w['word'], 'vi': w['vi'], 'img': w['img'], 'audio': w['audio']} for w in W]
     vocab.append({'id': 'ma-1', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
-                  'pairs': [{'left': {'img': E[w]}, 'right': w} for w in names[:4]]})
+                  'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in names[:4]]})
     vocab += [listen(1, names[4 % len(names)], names), listen(2, names[5 % len(names)], names)]
 
     chant = [x.strip() for x in u['C'].split('/')]
@@ -176,7 +177,7 @@ def build(g, u):
             del a['img']
         game.append(a)
     rest = names[4:] + names[:max(0, 4 - len(names[4:]))]
-    game.append({'id': 'ma-2', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.', 'pairs': [{'left': {'img': E[w]}, 'right': w} for w in rest[:4]]})
+    game.append({'id': 'ma-2', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.', 'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in rest[:4]]})
     game.append(listen(3, names[rnd.randrange(len(names))], names))
 
     steps = [

@@ -85,7 +85,7 @@ def build(t):
     q = f'Where is the {w}?'
     play.append({'id': f'pl-{len(play) + 1}', 'type': 'choice', 'prompt': q, 'promptVi': f'{W[2]["vi"].capitalize()} đâu?', 'audio': say(q, voice='pu', name='q-where'),
                  'choices': [{'img': E[o]} for o in opts], 'answer': opts.index(w)})
-    play.append({'id': f'pl-{len(play) + 1}', 'type': 'match', 'prompt': 'Match!', 'pairs': [{'left': {'img': E[x]}, 'right': x} for x in names[3:6]]})
+    play.append({'id': f'pl-{len(play) + 1}', 'type': 'match', 'prompt': 'Match!', 'pairs': [{'left': {'img': E[x]}, 'right': x, 'audio': 'audio/w-' + slug(x) + '.mp3'} for x in names[3:6]]})
     e, n, cq = [x.strip() for x in t['N'].split('|')]
     n = int(n)
     play.append({'id': f'pl-{len(play) + 1}', 'type': 'count', 'prompt': cq, 'promptVi': 'Đếm xem có mấy?', 'audio': say(cq, voice='sam', name='q-count'),

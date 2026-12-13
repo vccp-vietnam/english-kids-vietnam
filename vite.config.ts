@@ -48,6 +48,18 @@ const manifest = (): Plugin => ({
   },
 });
 
+/** Danh sách file khung app để service worker lưu sẵn ngay lần mở đầu (mở lại khi mất mạng vẫn chạy). */
+const precache = (): Plugin => ({
+  name: 'vietkids-precache',
+  apply: 'build',
+  closeBundle() {
+    const dist = join(root, 'dist');
+    const walk = (d: string): string[] => readdirSync(join(dist, d), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)]));
+    const files = ['', 'index.html', 'manifest.webmanifest', ...walk('assets'), ...walk('img'), ...walk('media/test').filter((f) => /sfx-/.test(f))];
+    writeFileSync(join(dist, 'precache.json'), JSON.stringify({ v: Date.now(), files: files.map((f) => f.split('\\').join('/')) }));
+  },
+});
+
 // Mỗi thư mục lab/mNN là một trang thử.
 const labs = Object.fromEntries(
   readdirSync(join(root, 'lab'))
@@ -57,7 +69,7 @@ const labs = Object.fromEntries(
 
 export default defineConfig({
   base: process.env.VITE_BASE ?? '/',
-  plugins: [preact(), csp(), content(), manifest()],
+  plugins: [preact(), csp(), content(), manifest(), precache()],
   define: { 'import.meta.env.VITE_APP_VERSION': JSON.stringify(pkg.version) },
   build: { rollupOptions: { input: { main: resolve(root, 'index.html'), ...labs } } },
   test: { environment: 'happy-dom', include: ['tests/**/*.test.ts'] },

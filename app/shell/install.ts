@@ -1,5 +1,6 @@
 /** Thêm app ra màn hình chính (M14): bắt lời mời cài của Chrome/Android, nhận biết iPhone và trình duyệt trong Zalo/Facebook. */
-export const KEY = 'vk-install';
+/** Bản thử /beta/ nhớ riêng, không lẫn với bản chính (cùng tên miền). */
+export const KEY = (import.meta.env?.BASE_URL ?? '/').includes('/beta/') ? 'vk-beta-install' : 'vk-install';
 let deferred: any = null;
 const subs = new Set<() => void>();
 if (typeof window !== 'undefined') {

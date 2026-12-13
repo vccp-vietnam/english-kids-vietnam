@@ -1,5 +1,19 @@
 # Có gì mới
 
+## 13/12 — Kiểm thử theo vai người dùng, sửa lỗi
+Đóng vai bé Mầm non, bé lớp 1–2 chưa biết đọc, bé lớp 3–5, phụ huynh (thiết lập, PIN, quên PIN, chuyển máy), người mở link từ Zalo, màn nhỏ 320px, mất mạng; soát tự động 173 bài.
+- Danh sách Unit: chọn tab lớp 4/5 rồi vào bài, quay lại không còn nhảy về lớp 3 (địa chỉ đổi theo tab). ⭐ đánh dấu lớp con học trên trường.
+- Bước "Say it" không còn kẹt: micro lỗi / máy không nghe được thì tự dừng sau ~9 giây và luôn có nút "Skip ➜ · Bỏ qua câu này".
+- Bé chưa biết đọc (Mầm non, lớp 1–2): trò nối hình–từ có tiếng (chạm hình hoặc chữ đều nghe đọc từ); lời đề không có tiếng thì hiện nghĩa tiếng Việt để bố mẹ đọc giúp; phương án là emoji vẽ to như hình.
+- Bài xếp trình độ: hạ tối đa một bậc; lớp 1 không bị hạ xuống Mầm non.
+- Toán lớp 4 "Cộng trừ phân số", lớp 5 "Vận tốc": phương án bị tách sai (5/7 thành "5", "7"; km/h thành "km", "h") đã sửa; bỏ phương án vô lý 3/0.
+- Lớp 2 Unit 14: "living room" và "sofa" cùng một hình 🛋️ → living room đổi sang 📺.
+- Chúc mừng huy hiệu không còn hiện hai lần chồng nhau trên bản đồ.
+- Mở lại phiếu kết quả của bài đã xong: hiện đúng số sao đã đạt (trước luôn hiện 3 sao).
+- Mất mạng: app lưu sẵn toàn bộ khung app ngay lần mở đầu, mở lại khi không có mạng vẫn vào được.
+- Xóa dữ liệu máy mượn ở bản thử không còn xóa nhầm cài đặt của bản chính (và ngược lại).
+- Màn thêm ra màn hình chính và trang giới thiệu: nói rõ dữ liệu nằm trong từng trình duyệt, đổi trình duyệt thì dùng Chuyển máy.
+
 ## 13/12 — Soát và sửa phát âm toàn bộ câu đọc mẫu
 - Soát máy chuyển chữ → âm (misaki G2P) cho toàn bộ 4.684 dòng đọc; sửa các lỗi tìm thấy:
   - Chant phonics lớp 1–2 đọc ÂM của chữ (/b/, /æ/, /k/...) thay vì tên chữ cái ("bee", "see"); "A, a" trước đây máy đọc thành mạo từ /ə/.

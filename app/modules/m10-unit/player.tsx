@@ -220,7 +220,11 @@ export function LessonPlayer(p: { child: Child; packId: string; onExit: () => vo
           </button>
         ))}
         <button class={`step7 chest ${next < 0 ? 'next' : 'locked'}`} disabled={next >= 0 && !Object.keys(results.current).length}
-          onClick={() => { const { stars } = summarize(all()); setEnd({ stars }); }}>
+          onClick={async () => {
+            // Bài đã xong từ lần trước (lần này chưa làm bước nào): hiện số sao đã lưu, không tự cho 3 sao.
+            if (!all().length) { const pr = await getProgress(p.child.id, L.id); setEnd({ stars: (Math.min(3, Math.max(1, pr?.stars ?? 1)) as 1 | 2 | 3) }); return; }
+            const { stars } = summarize(all()); setEnd({ stars });
+          }}>
           <span class="n">{L.steps.length + 1}</span><span class="e">{next < 0 ? '🎁' : '🔒'}</span><b>Result</b><small>Phiếu kết quả</small>
         </button>
       </div>

@@ -4,7 +4,20 @@ const BETA = /\/beta\/$/.test(SCOPE);
 const PACKS = BETA ? 'vk-beta-packs-v1' : 'vk-packs-v1';
 const SHELL = BETA ? 'vk-beta-shell-v1' : 'vk-shell-v1';
 
-self.addEventListener('install', () => self.skipWaiting());
+// Lưu sẵn khung app (danh sách precache.json do bản build sinh ra) để mở lại khi mất mạng vẫn chạy, kể cả màn chưa mở lần nào.
+self.addEventListener('install', (e) => {
+  self.skipWaiting();
+  e.waitUntil(
+    fetch(SCOPE + 'precache.json', { cache: 'no-store' })
+      .then((r) => r.json())
+      .then(async ({ files }) => {
+        const c = await caches.open(SHELL);
+        // Từng file một: thiếu một file không làm hỏng cả lần cài.
+        await Promise.all(files.map((f) => fetch(SCOPE + f, { cache: 'no-cache' }).then((res) => res.ok && c.put(SCOPE + f, res)).catch(() => {})));
+      })
+      .catch(() => {}),
+  );
+});
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
 
 self.addEventListener('fetch', (e) => {
@@ -33,7 +46,14 @@ self.addEventListener('fetch', (e) => {
         }
         return res;
       })
-      .catch(() => caches.open(SHELL).then((c) => c.match(req, { ignoreSearch: true })).then((r) => r || Response.error())),
+      .catch(() =>
+        caches.open(SHELL).then(async (c) =>
+          (await c.match(req, { ignoreSearch: true })) ||
+          // Mở trang (địa chỉ có #/... hay index.html) khi mất mạng: trả khung app đã lưu.
+          (req.mode === 'navigate' ? (await c.match(SCOPE)) || (await c.match(SCOPE + 'index.html')) : null) ||
+          Response.error(),
+        ),
+      ),
   );
 });
 

@@ -37,6 +37,8 @@ export function Pic({ m, ctx, size }: { m?: Media; ctx: Ctx; size?: number }) {
   }
   return <img src={ctx.resolve(m)} alt="" style={size ? { width: `${size}px`, height: `${size}px` } : undefined} />;
 }
+/** Chuỗi chỉ gồm emoji (không chữ, không số): vẽ to như hình. */
+export const onlyEmoji = (t?: string) => !!t && !/[0-9A-Za-zÀ-ỹ=+×÷?<>.,/%-]/.test(t) && /\p{Extended_Pictographic}/u.test(t);
 export const say = (ctx: Ctx, m?: Media) => (m ? playClip(ctx.resolve(m)) : Promise.resolve());
 
 /** Lời đề: linh vật + chữ (tùy lớp) + nút nghe lại + chạm xem nghĩa tiếng Việt. */
@@ -51,7 +53,8 @@ export function Ask({ a, ctx, children }: { a: Activity; ctx: Ctx; children?: Co
         {(ctx.showText || !a.audio) && a.prompt}
         {!ctx.showText && a.audio && a.prompt && !children && <span>👂 Listen!</span>}
         {children}
-        {a.promptVi && (vi || !a.prompt) && <span class="vi">{a.promptVi}</span>}
+        {/* Bé chưa đọc được (Mầm non, lớp 1–2) mà lời đề không có tiếng: hiện luôn nghĩa tiếng Việt để bố mẹ đọc giúp. */}
+        {a.promptVi && (vi || !a.prompt || (!ctx.showText && !a.audio)) && <span class="vi">{a.promptVi}</span>}
       </div>
       {a.audio && <button class="btn spk" aria-label="Nghe lại" onClick={() => say(ctx, a.audio)}>🔊</button>}
     </div>
@@ -106,8 +109,8 @@ function ChoiceV({ a, ctx }: { a: Extract<Activity, { type: 'choice' | 'listen' 
           const c = a.choices[i];
           return (
             <button class={`opt ${ok === i ? 'ok' : ''} ${bad.includes(i) ? 'bad done' : ''} ${t.hint && i === a.answer && ok < 0 ? 'hint' : ''}`} onClick={() => pick(i)}>
-              <Pic m={c.img} ctx={ctx} />
-              {c.text && <span>{c.text}</span>}
+              <Pic m={c.img ?? (onlyEmoji(c.text) ? c.text : undefined)} ctx={ctx} />
+              {c.text && !(!c.img && onlyEmoji(c.text)) && <span>{c.text}</span>}
             </button>
           );
         })}
@@ -122,7 +125,9 @@ function MatchV({ a, ctx }: { a: Extract<Activity, { type: 'match' }>; ctx: Ctx 
   const [sel, setSel] = useState<number | null>(null);
   const [done, setDone] = useState<number[]>([]);
   const [bad, setBad] = useState(-1);
+  const hear = (i: number) => { const au = a.pairs[i].audio; if (au) say(ctx, au).catch(() => {}); };
   const tapRight = (i: number) => {
+    hear(i);
     if (sel == null) return;
     if (sel === i) {
       const d = [...done, i];
@@ -135,10 +140,10 @@ function MatchV({ a, ctx }: { a: Extract<Activity, { type: 'match' }>; ctx: Ctx 
       <Ask a={a} ctx={ctx}>{!a.prompt && <span>Match! 🔗</span>}</Ask>
       <div class="matchgrid">
         <div class="col">{a.pairs.map((p, i) => (
-          <button class={`opt ${done.includes(i) ? 'ok done' : ''} ${sel === i ? 'sel' : ''}`} onClick={() => setSel(i)}><Pic m={p.left.img} ctx={ctx} size={56} />{p.left.text && <span>{p.left.text}</span>}</button>
+          <button class={`opt ${done.includes(i) ? 'ok done' : ''} ${sel === i ? 'sel' : ''}`} onClick={() => { setSel(i); hear(i); }}><Pic m={p.left.img} ctx={ctx} size={56} />{p.left.text && <span>{p.left.text}</span>}</button>
         ))}</div>
         <div class="col">{right.map((i) => (
-          <button class={`opt ${done.includes(i) ? 'ok done' : ''} ${bad === i ? 'bad' : ''} ${t.hint && sel === i ? 'hint' : ''}`} onClick={() => tapRight(i)}>{a.pairs[i].right}</button>
+          <button class={`opt ${done.includes(i) ? 'ok done' : ''} ${bad === i ? 'bad' : ''} ${t.hint && sel === i ? 'hint' : ''}`} onClick={() => tapRight(i)}>{a.pairs[i].audio && !ctx.showText ? '🔊 ' : ''}{a.pairs[i].right}</button>
         ))}</div>
       </div>
     </>
@@ -239,6 +244,10 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
         )}
         {res?.reason && <p class="muted">{Speech.REASON_VI[res.reason]}</p>}
       </div>
+      {/* Micro lỗi / máy không nghe được / con nói mãi chưa được: luôn có lối đi tiếp, không kẹt bài. */}
+      {scored && !live && (res?.reason || tries > 0) && (
+        <button class="link" style={{ alignSelf: 'center' }} onClick={() => { sfx('cham'); ctx.done(false, Math.max(1, tries), res && !res.reason ? res.words.filter((w) => !w.ok).map((w) => w.word) : undefined); }}>Skip ➜ · Bỏ qua câu này</button>
+      )}
       <div class="row" style={{ justifyContent: 'center' }}>
         <button class="btn" onClick={() => say(ctx, a.audio)}>🔊 Listen</button>
         {scored ? (

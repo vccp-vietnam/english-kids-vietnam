@@ -30,8 +30,8 @@ describe('Hồ sơ con', () => {
   it('xếp trình độ: làm được lớp mình thì học đúng lớp, không thì học lại mức thấp hơn', () => {
     expect(Pr.placeFrom('g3', [true, false], [true, true])).toBe('g3');
     expect(Pr.placeFrom('g3', [false, false], [true, false])).toBe('g2');
-    expect(Pr.placeFrom('g3', [false, false], [false, false])).toBe('g1');
-    expect(Pr.placeFrom('g1', [false, false], [false, false])).toBe('k');
+    expect(Pr.placeFrom('g3', [false, false], [false, false])).toBe('g2'); // hạ tối đa một bậc
+    expect(Pr.placeFrom('g1', [false, false], [false, false])).toBe('g1'); // lớp 1 không hạ xuống Mầm non
     expect(Pr.placeFrom('k', [], [])).toBe('k');
   });
   it('câu xếp trình độ hợp lệ', () => {

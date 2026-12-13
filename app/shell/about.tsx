@@ -53,7 +53,7 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
         </section>
 
         {p.onStart && <button class="bk-btn about-go" onClick={p.onStart}>Bắt đầu cho con học ➜</button>}
-        {p.onReceive && <button class="bk-btn ghost" onClick={p.onReceive}>📲 Đã dùng VietKids ở máy khác? Nhận dữ liệu sang máy này</button>}
+        {p.onReceive && <button class="bk-btn ghost" onClick={p.onReceive}>📲 Đã dùng VietKids ở máy hoặc trình duyệt khác? Nhận dữ liệu sang đây</button>}
       </main>
     </div>
   );

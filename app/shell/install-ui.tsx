@@ -38,6 +38,7 @@ export function InstallScreen(p: { onDone: () => void; light?: boolean }) {
       )}
       {pf === 'desktop' && <p>Trên máy tính: bấm biểu tượng <b>Cài đặt ⊕</b> ở cuối thanh địa chỉ Chrome/Edge để tạo lối tắt.</p>}
       {msg && <p class="ok">{msg}</p>}
+      <p class="muted" style={{ fontSize: '13px' }}>Lưu ý: dữ liệu học của con nằm trong <b>trình duyệt này</b>. Mở bằng trình duyệt khác (Chrome ↔ Safari, Zalo) sẽ như một máy mới, chưa có hồ sơ. Muốn mang sang: Sổ liên lạc → <b>Chuyển máy</b>.</p>
       <button class="btn ghost wide" onClick={p.onDone}>{pf === 'installed' ? 'Tiếp tục ➜' : 'Để sau ➜'}</button>
     </div>
   );

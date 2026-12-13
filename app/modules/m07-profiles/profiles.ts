@@ -83,13 +83,15 @@ export const below = (g: Grade): Grade => GRADES[Math.max(0, GRADES.indexOf(g) -
 
 /**
  * Kết luận bài xếp trình độ: làm đúng ≥ 1/2 câu ở mức lớp mình → học đúng lớp;
- * không thì học lại mức thấp hơn một bậc (chỉ khi câu mức thấp hơn làm được), nếu không thấp hơn nữa.
+ * không thì học lại mức thấp hơn một bậc (tối đa một bậc; lớp 1 giữ nguyên). atBelow giữ lại để ghi nhận, chưa dùng.
  */
 export function placeFrom(grade: Grade, atGrade: boolean[], atBelow: boolean[]): Grade {
   if (grade === 'k') return 'k';
   if (atGrade.filter(Boolean).length * 2 >= atGrade.length && atGrade.length) return grade;
-  if (atBelow.filter(Boolean).length * 2 >= atBelow.length && atBelow.length) return below(grade);
-  return below(below(grade));
+  // Bài xếp chỉ có vài câu, dễ chạm nhầm: hạ tối đa một bậc. Lớp 1 không hạ xuống Mầm non
+  // (bài lớp 1 vốn làm cho bé chưa biết đọc, nghe rồi chọn hình).
+  if (grade === 'g1') return 'g1';
+  return below(grade);
 }
 
 export async function savePlacement(id: string, level: Grade): Promise<void> {

@@ -68,7 +68,11 @@ export function listen(opts: { expected: string | string[]; level?: Level; lang?
     rec.maxAlternatives = 5;
     let alts: string[] = [];
     let reason: Reason | undefined;
+    let settled = false;
+    const finish = (r: ListenResult) => { if (settled) return; settled = true; clearTimeout(timer); clearTimeout(hard); current = null; resolve(r); };
     const timer = setTimeout(() => { try { rec.stop(); } catch {} }, opts.timeoutMs ?? 7000);
+    // Một số máy (iPhone, trình duyệt nhúng) gọi stop() mà không bao giờ báo onend: tự kết thúc để con không bị kẹt ở nút micro.
+    const hard = setTimeout(() => { try { rec.abort(); } catch {} finish(fail(reason ?? 'error')); }, (opts.timeoutMs ?? 7000) + 2500);
     rec.onstart = () => opts.onStart?.();
     rec.onresult = (ev: any) => {
       for (let i = ev.resultIndex ?? 0; i < ev.results.length; i++)
@@ -78,18 +82,14 @@ export function listen(opts: { expected: string | string[]; level?: Level; lang?
       reason = ev.error === 'not-allowed' || ev.error === 'service-not-allowed' ? 'denied' : ev.error === 'no-speech' ? 'no-speech' : ev.error === 'aborted' ? reason : 'error';
     };
     rec.onend = () => {
-      clearTimeout(timer);
-      current = null;
       alts = [...new Set(alts.map((a) => a.trim()).filter(Boolean))];
-      if (!alts.length) return resolve(fail(reason ?? 'no-speech'));
-      resolve({ ...bestMatch(alts, opts.expected, level), alternatives: alts });
+      if (!alts.length) return finish(fail(reason ?? 'no-speech'));
+      finish({ ...bestMatch(alts, opts.expected, level), alternatives: alts });
     };
     try {
       rec.start();
     } catch {
-      clearTimeout(timer);
-      current = null;
-      resolve(fail('error'));
+      finish(fail('error'));
     }
   });
 }
