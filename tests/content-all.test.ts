@@ -18,3 +18,25 @@ describe('Toàn bộ Unit tiếng Anh', () => {
     }
   }
 });
+
+import { readFileSync } from 'node:fs';
+import { validateActivity } from '../app/modules/m06-games/types';
+import { TOPICS, type KLesson } from '../app/modules/m09-kinder/data';
+
+describe('Toàn bộ chủ đề Mầm non', () => {
+  for (const t of TOPICS) {
+    if (!t.pack) continue;
+    it(`${t.en}`, () => {
+      const dir = `content/preschool/${t.pack}/`;
+      const read = (f: string) => JSON.parse(readFileSync(dir + f, 'utf8'));
+      const L: KLesson = read('lesson.json');
+      const tts = new Set((read('pack.json').tts ?? []).map((x: any) => x.file));
+      expect(L.steps.map((s) => s.kind)).toEqual(['listen', 'repeat', 'move', 'play']);
+      for (const s of L.steps) if (s.kind !== 'move') for (const a of s.activities) expect(validateActivity(a), a.id).toEqual([]);
+      const files: string[] = [];
+      const walk = (x: any) => { if (Array.isArray(x)) x.forEach(walk); else if (x && typeof x === 'object') for (const [k, v] of Object.entries(x)) k === 'audio' && typeof v === 'string' ? files.push(v) : walk(v); };
+      walk(L); walk(read('listening.json'));
+      for (const f of files) expect(tts.has(f), f).toBe(true);
+    });
+  }
+});

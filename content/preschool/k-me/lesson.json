@@ -1,0 +1,281 @@
+{
+ "id": "k-me",
+ "strand": "A",
+ "level": "k",
+ "title": "Me",
+ "titleVi": "Bản thân",
+ "emoji": "🙂",
+ "parentTip": "Bố mẹ chơi cùng con: chào con mỗi sáng \"Hello!\", hỏi \"Are you happy?\" để con trả lời \"I'm happy!\". Chơi đoán cảm xúc qua nét mặt bố mẹ.",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-boy",
+     "type": "flashcard",
+     "word": "boy",
+     "vi": "bạn trai",
+     "img": "👦",
+     "audio": "audio/w-boy.mp3"
+    },
+    {
+     "id": "fl-girl",
+     "type": "flashcard",
+     "word": "girl",
+     "vi": "bạn gái",
+     "img": "👧",
+     "audio": "audio/w-girl.mp3"
+    },
+    {
+     "id": "fl-happy",
+     "type": "flashcard",
+     "word": "happy",
+     "vi": "vui",
+     "img": "😀",
+     "audio": "audio/w-happy.mp3"
+    },
+    {
+     "id": "fl-sad",
+     "type": "flashcard",
+     "word": "sad",
+     "vi": "buồn",
+     "img": "😢",
+     "audio": "audio/w-sad.mp3"
+    },
+    {
+     "id": "fl-big",
+     "type": "flashcard",
+     "word": "big",
+     "vi": "to",
+     "img": "🐘",
+     "audio": "audio/w-big.mp3"
+    },
+    {
+     "id": "fl-small",
+     "type": "flashcard",
+     "word": "small",
+     "vi": "nhỏ",
+     "img": "🐭",
+     "audio": "audio/w-small.mp3"
+    },
+    {
+     "id": "fl-hello",
+     "type": "flashcard",
+     "word": "hello",
+     "vi": "xin chào",
+     "img": "👋",
+     "audio": "audio/w-hello.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Hello!",
+     "audio": "audio/s1.mp3",
+     "img": "👋"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I'm a boy.",
+     "audio": "audio/s2.mp3",
+     "img": "👦"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I'm a girl.",
+     "audio": "audio/s3.mp3",
+     "img": "👧"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I'm happy!",
+     "audio": "audio/s4.mp3",
+     "img": "😀"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Goodbye!",
+     "audio": "audio/s5.mp3",
+     "img": "🤚"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "😀",
+     "text": "Clap if you're happy! Clap, clap, clap!",
+     "audio": "audio/t1.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🐘",
+     "text": "Be big like an elephant!",
+     "audio": "audio/t2.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🐭",
+     "text": "Be small like a mouse!",
+     "audio": "audio/t3.mp3",
+     "move": "waddle"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🌀",
+     "text": "Turn around! Turn, turn, turn!",
+     "audio": "audio/t4.mp3",
+     "move": "spin"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "listen",
+     "audio": "audio/w-girl.mp3",
+     "choices": [
+      {
+       "img": "👦"
+      },
+      {
+       "img": "🐭"
+      },
+      {
+       "img": "👧"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "pl-2",
+     "type": "listen",
+     "audio": "audio/w-hello.mp3",
+     "choices": [
+      {
+       "img": "😀"
+      },
+      {
+       "img": "👋"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-3",
+     "type": "choice",
+     "prompt": "Where is the happy?",
+     "promptVi": "Vui đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "😀"
+      },
+      {
+       "img": "😢"
+      },
+      {
+       "img": "🐭"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-4",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "😢"
+       },
+       "right": "sad"
+      },
+      {
+       "left": {
+        "img": "🐘"
+       },
+       "right": "big"
+      },
+      {
+       "left": {
+        "img": "🐭"
+       },
+       "right": "small"
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many happy faces?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "😀",
+     "n": 3,
+     "choices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "pl-6",
+     "type": "sort",
+     "prompt": "Happy or sad?",
+     "promptVi": "Mặt vui hay mặt buồn?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "😀 happy",
+      "😢 sad"
+     ],
+     "items": [
+      {
+       "img": "😀",
+       "bin": 0
+      },
+      {
+       "img": "😢",
+       "bin": 1
+      },
+      {
+       "img": "😄",
+       "bin": 0
+      },
+      {
+       "img": "😭",
+       "bin": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

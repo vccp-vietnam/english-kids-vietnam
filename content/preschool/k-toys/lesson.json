@@ -1,0 +1,281 @@
+{
+ "id": "k-toys",
+ "strand": "A",
+ "level": "k",
+ "title": "Toys",
+ "titleVi": "Đồ chơi",
+ "emoji": "🧸",
+ "parentTip": "Bố mẹ chơi cùng con: khi dọn đồ chơi, nói tên từng món \"Ball! Car! Doll!\" và để con cất vào hộp. Hỏi \"Where's your teddy bear?\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-ball",
+     "type": "flashcard",
+     "word": "ball",
+     "vi": "quả bóng",
+     "img": "⚽",
+     "audio": "audio/w-ball.mp3"
+    },
+    {
+     "id": "fl-doll",
+     "type": "flashcard",
+     "word": "doll",
+     "vi": "búp bê",
+     "img": "🪆",
+     "audio": "audio/w-doll.mp3"
+    },
+    {
+     "id": "fl-car",
+     "type": "flashcard",
+     "word": "car",
+     "vi": "ô tô",
+     "img": "🚗",
+     "audio": "audio/w-car.mp3"
+    },
+    {
+     "id": "fl-teddy-bear",
+     "type": "flashcard",
+     "word": "teddy bear",
+     "vi": "gấu bông",
+     "img": "🧸",
+     "audio": "audio/w-teddy-bear.mp3"
+    },
+    {
+     "id": "fl-kite",
+     "type": "flashcard",
+     "word": "kite",
+     "vi": "con diều",
+     "img": "🪁",
+     "audio": "audio/w-kite.mp3"
+    },
+    {
+     "id": "fl-train",
+     "type": "flashcard",
+     "word": "train",
+     "vi": "tàu hỏa",
+     "img": "🚂",
+     "audio": "audio/w-train.mp3"
+    },
+    {
+     "id": "fl-blocks",
+     "type": "flashcard",
+     "word": "blocks",
+     "vi": "đồ xếp hình",
+     "img": "🧱",
+     "audio": "audio/w-blocks.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A ball!",
+     "audio": "audio/s1.mp3",
+     "img": "⚽"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A doll!",
+     "audio": "audio/s2.mp3",
+     "img": "🪆"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "My car!",
+     "audio": "audio/s3.mp3",
+     "img": "🚗"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I like my teddy bear.",
+     "audio": "audio/s4.mp3",
+     "img": "🧸"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Let's play!",
+     "audio": "audio/s5.mp3",
+     "img": "🎉"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "⚽",
+     "text": "Bounce like a ball! Bounce, bounce!",
+     "audio": "audio/t1.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🪁",
+     "text": "Fly like a kite!",
+     "audio": "audio/t2.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🚂",
+     "text": "Choo choo! Move like a train!",
+     "audio": "audio/t3.mp3",
+     "move": "waddle"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🧸",
+     "text": "Hug your teddy bear!",
+     "audio": "audio/t4.mp3",
+     "move": "clap"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "listen",
+     "audio": "audio/w-doll.mp3",
+     "choices": [
+      {
+       "img": "🪁"
+      },
+      {
+       "img": "🪆"
+      },
+      {
+       "img": "🧸"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-2",
+     "type": "listen",
+     "audio": "audio/w-blocks.mp3",
+     "choices": [
+      {
+       "img": "🧱"
+      },
+      {
+       "img": "🧸"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-3",
+     "type": "choice",
+     "prompt": "Where is the car?",
+     "promptVi": "Ô tô đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "🧱"
+      },
+      {
+       "img": "🚗"
+      },
+      {
+       "img": "🪆"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-4",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧸"
+       },
+       "right": "teddy bear"
+      },
+      {
+       "left": {
+        "img": "🪁"
+       },
+       "right": "kite"
+      },
+      {
+       "left": {
+        "img": "🚂"
+       },
+       "right": "train"
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many blocks?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "🧱",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "id": "pl-6",
+     "type": "sort",
+     "prompt": "Can it fly?",
+     "promptVi": "Đồ chơi nào bay được?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🪁 fly",
+      "🚫 no"
+     ],
+     "items": [
+      {
+       "img": "🪁",
+       "bin": 0
+      },
+      {
+       "img": "🚗",
+       "bin": 1
+      },
+      {
+       "img": "✈️",
+       "bin": 0
+      },
+      {
+       "img": "🧸",
+       "bin": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
