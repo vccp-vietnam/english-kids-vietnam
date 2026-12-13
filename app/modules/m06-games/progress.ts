@@ -28,8 +28,10 @@ export async function listProgress(childId: string): Promise<Progress[]> {
 export async function saveStep(childId: string, lessonId: string, strand: Progress['strand'], step: string, score: number): Promise<void> {
   const now = new Date().toISOString();
   const p = (await getProgress(childId, lessonId)) ?? { childId, lessonId, strand, stars: 0, bestScore: 0, tries: 0, steps: {}, missedWords: [], firstDoneAt: '', lastDoneAt: '' };
+  const first = p.steps[step] == null;
   p.steps[step] = Math.max(p.steps[step] ?? 0, score);
   await db.put('progress', { ...p, lastDoneAt: p.lastDoneAt || now });
+  emit('step:done', { childId, lessonId, step, first });
 }
 
 /** Xong cả bài: lưu, báo lesson:done (M8 trao sao, M13 ghi sổ), báo study:done kèm thời gian và từ chưa chuẩn (M12, M13). */
@@ -57,6 +59,8 @@ export async function finishLesson(o: {
 declare module '../../core/events' {
   interface CoreEvents {
     /** Xong một bài, kèm điểm, số phút và từ phát âm chưa chuẩn. */
+    /** Xong một bước trong bài (first = lần đầu xong bước này). */
+    'step:done': { childId: string; lessonId: string; step: string; first: boolean };
     'study:done': { childId: string; lessonId: string; strand: 'A' | 'B' | 'C'; score: number; minutes: number; missedWords: string[] };
   }
 }

@@ -1,5 +1,10 @@
 # Có gì mới
 
+## 13/12 — Tủ quà 🎁 (M17)
+- Con tích 💎 ngọc chăm chỉ khi học bước mới, được sao mới, đọc truyện, nghe, học đều mỗi ngày (chuỗi ngày nhân thưởng tới ×3).
+- Tủ quà 20 món, 5 bậc Đồng → Huyền thoại; quà đẹp cần Cấp chăm chỉ theo số ngày học. Tủ của con trưng quà đã đổi.
+- Bố mẹ thêm quà thật (kem, đi công viên…) trong Sổ liên lạc → Tủ quà, bấm "Đã trao" khi trao tận tay.
+
 ## 13/12 — Kiểm thử theo vai người dùng (đợt 2) + bài Review
 - Rương báu 🎁 Review trong danh sách Unit: lớp 1–2 sau Unit 4/8/12/16, lớp 3–5 sau Unit 5/10/15/20 (như sách Global Success). Mỗi lượt trộn ~12 câu từ vựng, âm, mẫu câu của các Unit trong cụm, có sao và ghi vào Sổ liên lạc.
 - Bé mầm non chưa biết chữ: chạm chủ đề Pu đọc tên chủ đề, vào bước Pu nói "Let's listen!", "Let's move!"…, học xong Pu khen.

@@ -1,5 +1,6 @@
 /** Sổ liên lạc (M13): khu phụ huynh, nền sáng, tiếng Việt. Theo dõi từng con, cài đặt, sao lưu, có gì mới. */
 import { ConsentAsk, ConsentSwitch, FeedbackTab } from '../m16-insights';
+import { GiftsParent } from '../m17-gifts/parent';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { updateSettings, setFlag, APP_VERSION } from '../../core';
 import { useSettings, useFlag } from '../../core/preact';
@@ -253,7 +254,7 @@ export function hasNews(seen: string) { return seen !== APP_VERSION; }
 export function ParentBook(p: { onExit: () => void; day?: string }) {
   const kids = useChildren();
   const s = useSettings();
-  const [tab, setTab] = useState<'kids' | 'settings' | 'move' | 'backup' | 'news' | 'feedback'>('kids');
+  const [tab, setTab] = useState<'kids' | 'settings' | 'move' | 'backup' | 'news' | 'feedback' | 'gifts'>('kids');
   const [kid, setKid] = useState<string | null>(null);
   const cur = kids?.find((c) => c.id === kid) ?? kids?.[0];
   return (
@@ -264,6 +265,7 @@ export function ParentBook(p: { onExit: () => void; day?: string }) {
       </header>
       <nav class="bk-tabs">
         <button class={tab === 'kids' ? 'on' : ''} onClick={() => setTab('kids')}>Các con</button>
+        <button class={tab === 'gifts' ? 'on' : ''} onClick={() => setTab('gifts')}>Tủ quà</button>
         <button class={tab === 'settings' ? 'on' : ''} onClick={() => setTab('settings')}>Cài đặt</button>
         <button class={tab === 'move' ? 'on' : ''} onClick={() => setTab('move')}>Chuyển máy</button>
         <button class={tab === 'backup' ? 'on' : ''} onClick={() => setTab('backup')}>Sao lưu{daysSince(s.lastBackupAt) == null && <i class="dot" />}</button>
@@ -281,6 +283,7 @@ export function ParentBook(p: { onExit: () => void; day?: string }) {
             {cur && <ChildReport key={cur.id} child={cur} day={p.day} />}
           </>
         )}
+        {tab === 'gifts' && <GiftsParent />}
         {tab === 'settings' && <SettingsTab />}
         {tab === 'move' && <MoveTab />}
         {tab === 'backup' && <BackupTab />}

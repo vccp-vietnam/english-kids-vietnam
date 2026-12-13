@@ -21,6 +21,7 @@ import { VocabBook, DailyReview, startVocab } from '../modules/m12-vocab';
 import { ParentBook, startLog, ReceiveTransfer, restartApp } from '../modules/m13-parent';
 import '../modules/m13-parent/book.css';
 import { startInsights } from '../modules/m16-insights';
+import { GiftRoom, GiftButton, startGifts } from '../modules/m17-gifts';
 import { Labs } from './labs';
 import { About } from './about';
 import { InstallScreen } from './install-ui';
@@ -29,7 +30,7 @@ import { OpenInBrowser } from './open-browser';
 import { usedToday, addUsed, grantExtra, overLimit } from './time';
 
 const base = import.meta.env.BASE_URL;
-const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/review/:grade/:k', '/math', '/library', '/library/:id', '/words', '/words/review', '/parent', '/labs', '/about', '/install', '/receive'];
+const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/review/:grade/:k', '/math', '/library', '/library/:id', '/words', '/words/review', '/gifts', '/parent', '/labs', '/about', '/install', '/receive'];
 ROUTES.forEach((r) => addRoute(r, null, 'm14'));
 
 /** Cổng PIN mở 5 phút cho mỗi lần vào Sổ liên lạc. */
@@ -137,6 +138,7 @@ function App(p: { info: CoreInfo }) {
           <WorldMap child={c} onIsland={(d) => go(d.route)} onSwitch={() => go('/who')} />
           <div class="dock">
             <button class="btn star round" aria-label="Sổ từ vựng" onClick={() => go('/words')}>📒</button>
+            <GiftButton child={c} onOpen={() => go('/gifts')} />
           </div>
         </div>
       ));
@@ -158,6 +160,8 @@ function App(p: { info: CoreInfo }) {
       return needChild((c) => <StoryReader child={c} storyId={prm.id} onExit={() => back('/library')} onMore={() => back('/library')} />);
     case '/words':
       return needChild((c) => <VocabBook child={c} onBack={() => go('/map')} onReview={() => go('/words/review')} />);
+    case '/gifts':
+      return needChild((c) => <GiftRoom child={c} onBack={() => go('/map')} />);
     case '/words/review':
       return needChild((c) => <DailyReview child={c} onExit={() => go('/words')} />);
     case '/parent':
@@ -175,7 +179,7 @@ function App(p: { info: CoreInfo }) {
   const info = await initCore();
   registerSfx(Object.fromEntries(['dung', 'sai', 'sao', 'cham'].map((k) => [k, `${base}media/test/sfx-${k}.mp3`])));
   setSfxEnabled(true);
-  startRewards(); startVocab(); startLog(); startInsights();
+  startRewards(); startVocab(); startLog(); startInsights(); startGifts();
   // Chuyển sang màn hình khác (kể cả bấm ← hay nút Back của máy): ngắt mọi tiếng đang phát, trước khi màn mới kịp đọc.
   // Tắt màn hình không đổi màn hình nên bài nghe nền vẫn phát tiếp.
   on('route:changed', () => stopAll());
