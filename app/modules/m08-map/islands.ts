@@ -24,6 +24,6 @@ export function islandState(id: IslandId, level: Grade, libraryOn: boolean): 'he
   if (id === 'lib') return libraryOn ? 'open' : 'soon';
   if (id === 'math') return 'open';
   if (level === 'k' && id === 'k') return 'here';
-  const d = ORDER.indexOf(id) - ORDER.indexOf(level);
-  return d === 0 ? 'here' : d < 0 ? 'open' : 'misty';
+  // 13/12 anh Phúc: mọi lớp đều vào học được (ôn lớp dưới, học vượt lớp trên); lớp của con chỉ được đánh dấu "here".
+  return ORDER.indexOf(id) === ORDER.indexOf(level) ? 'here' : 'open';
 }

@@ -51,7 +51,7 @@ describe('Đảo trên bản đồ', () => {
   it('đảo của con, đảo đã qua, đảo phủ sương, thư viện chưa mở', () => {
     expect(islandState('g3', 'g3', false)).toBe('here');
     expect(islandState('g1', 'g3', false)).toBe('open');
-    expect(islandState('g5', 'g3', false)).toBe('misty');
+    expect(islandState('g5', 'g3', false)).toBe('open');
     expect(islandState('math', 'k', false)).toBe('open');
     expect(islandState('lib', 'g3', false)).toBe('soon');
     expect(islandState('lib', 'g3', true)).toBe('open');

@@ -2,6 +2,8 @@
 import { useEffect, useState } from 'preact/hooks';
 import { listProgress } from '../m06-games';
 import { GRADE_EN, type Child, type Grade } from '../m07-profiles';
+
+const TABS: Grade[] = ['g1', 'g2', 'g3', 'g4', 'g5'];
 import * as Audio from '../m02-audio';
 
 import { UNIT_DATA } from './units.gen';
@@ -19,21 +21,31 @@ export const REVIEW_AFTER = [5, 10, 15, 20];
 export function UnitList(p: { child: Child; grade: Grade; onOpen: (packId: string) => void; onBack: () => void }) {
   const [stars, setStars] = useState<Record<string, number>>({});
   useEffect(() => { listProgress(p.child.id).then((l) => setStars(Object.fromEntries(l.map((x) => [x.lessonId, x.stars])))); }, [p.child.id]);
-  const list = unitsOf(p.grade);
+  const mine = p.child.level ?? p.child.grade;
+  const [g, setG] = useState<Grade>(p.grade);
+  useEffect(() => setG(p.grade), [p.grade]);
+  const list = unitsOf(g);
   return (
     <div class="play">
       <div class="play-top">
         <button class="xbtn" aria-label="Quay lại" onClick={p.onBack}>←</button>
-        <h2 style={{ flex: 1, fontSize: '24px', color: 'var(--glow)' }}>📘 {GRADE_EN[p.grade]} · Units</h2>
+        <h2 style={{ flex: 1, fontSize: '24px', color: 'var(--glow)' }}>📘 {GRADE_EN[g]} · Units</h2>
       </div>
-      <p class="muted" style={{ textAlign: 'center', margin: 0 }}>Choose a unit! · Chọn bài con đang học trên lớp</p>
+      <div class="rtabs" style={{ gridTemplateColumns: 'repeat(5, minmax(0, 1fr))' }}>
+        {TABS.map((x) => (
+          <button class={`${x === g ? 'on' : ''} ${x === mine ? 'mine' : ''}`} style={{ '--rc': 'var(--glow)' } as any} onClick={() => { Audio.sfx('cham'); setG(x); }}>
+            <span>{x === mine ? '⭐' : '📘'}</span><small>{GRADE_EN[x]}</small>
+          </button>
+        ))}
+      </div>
+      <p class="muted" style={{ textAlign: 'center', margin: 0 }}>Choose a unit! · Chọn bài con đang học trên lớp{g !== mine && mine !== 'k' ? (TABS.indexOf(g) > TABS.indexOf(mine) ? ' · Lớp trên: học vượt, có thể hơi khó' : ' · Lớp dưới: ôn lại bài cũ') : ''}</p>
       <div class="units">
         {list.map((u) => (
           <>
             <button class={`unit ${u.pack ? 'open' : 'soon'}`} onClick={() => { if (u.pack) { Audio.sfx('cham'); p.onOpen(u.pack); } }}>
               <span class="num">{u.n}</span>
-              <span><b>{UNITS[p.grade] ? `Unit ${u.n} · ` : ''}{u.title}</b></span>
-              <span class="st">{u.pack ? (stars[`${p.grade}-u${u.n}`] ? '⭐'.repeat(stars[`${p.grade}-u${u.n}`]) : '▶ Play') : '🔒 soon'}</span>
+              <span><b>{UNITS[g] ? `Unit ${u.n} · ` : ''}{u.title}</b></span>
+              <span class="st">{u.pack ? (stars[`${g}-u${u.n}`] ? '⭐'.repeat(stars[`${g}-u${u.n}`]) : '▶ Play') : '🔒 soon'}</span>
             </button>
             {REVIEW_AFTER.includes(u.n) && <div class="unit review soon"><span class="num">🎁</span><span><b>Review {REVIEW_AFTER.indexOf(u.n) + 1}</b><small class="muted"> · soon</small></span></div>}
           </>
