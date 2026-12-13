@@ -29,7 +29,7 @@ function Lab() {
   if (!child) return null;
   return (
     <>
-      <Card n={1} title="Unit tiếng Anh (lớp 3, thêm ?g=g1 … g5 để xem lớp khác)" hint="Danh sách Unit của lớp; mọi Unit đã có bài. Bài 7 bước: Chant → Words → Talk (hội thoại, rồi con nhập vai Pu hoặc Sam) → Sounds (đuôi s) → Speak (nói vào micro) → Game → Phiếu kết quả.">
+      <Card n={1} title="Unit tiếng Anh (lớp 3, thêm ?g=g1 … g5 để xem lớp khác)" hint="Danh sách Unit của lớp; mọi Unit đã có bài. Bài 7 bước: Chant → Words → Talk (hội thoại, rồi con nhập vai Pu hoặc Lucky) → Sounds (đuôi s) → Speak (nói vào micro) → Game → Phiếu kết quả.">
         <div style={{ margin: '0 -16px', borderRadius: '18px', overflow: 'hidden', background: 'linear-gradient(#030820,#0B4A66)', minHeight: '600px' }}>
           {open ? <M10.LessonPlayer child={child} packId={open} onExit={() => setOpen(null)} /> : <M10.UnitList child={child} grade={((new URLSearchParams(location.search).get('g')) || 'g3') as Pr.Grade} onOpen={setOpen} onBack={() => setLog((x) => x)} />}
         </div>

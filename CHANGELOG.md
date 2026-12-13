@@ -1,8 +1,8 @@
 # Có gì mới
 
-## 13/12 — Sam có hình mới: rồng con do con trai anh Phúc vẽ
-- Thay chim chích bông bằng rồng con dạng mèo theo tranh của bé: thân xanh lá, tai to hồng có vân, sừng nhỏ trên đầu, mắt tím long lanh, mũi hồng, râu mèo, bụng có vân hình tim, đuôi có gai, móng vàng. Vẫn tên Sam, vẫn giọng bạn gái.
-- Áp dụng ở mọi chỗ có Sam: hội thoại Talk và nút chọn vai, hướng dẫn trò chơi/Toán, phiếu kết quả bài Toán, các trang thử. Hình sinh bằng `tools/art/sam.py`.
+## 13/12 — Bạn Sam thành Lucky: rồng con do con trai anh Phúc vẽ
+- Thay chim chích bông bằng rồng con dạng mèo theo tranh của bé: thân xanh lá, tai to hồng có vân, sừng nhỏ trên đầu, mắt tím long lanh, mũi hồng, râu mèo, bụng có vân hình tim, đuôi có gai, móng vàng. Đổi tên thành Lucky (mọi lời thoại, nghĩa tiếng Việt và giọng đọc có tên đều đổi theo), vẫn giọng bạn gái. Mã nội bộ vẫn là "sam" để không vỡ dữ liệu cũ.
+- Áp dụng ở mọi chỗ có bạn ấy: hội thoại Talk và nút chọn vai, hướng dẫn trò chơi/Toán, phiếu kết quả bài Toán, các trang thử. Hình sinh bằng `tools/art/sam.py`.
 
 ## 13/12 — Kiểm thử theo vai người dùng, sửa lỗi
 Đóng vai bé Mầm non, bé lớp 1–2 chưa biết đọc, bé lớp 3–5, phụ huynh (thiết lập, PIN, quên PIN, chuyển máy), người mở link từ Zalo, màn nhỏ 320px, mất mạng; soát tự động 173 bài.

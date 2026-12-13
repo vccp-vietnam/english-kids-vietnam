@@ -1,4 +1,4 @@
-# Sam - rồng con dạng mèo, theo tranh con trai anh Phúc vẽ (13/12/2026). Chạy: python3 tools/art/sam.py public/img/sam.svg
+# Lucky (mã nội bộ vẫn là "sam") - rồng con dạng mèo, theo tranh con trai anh Phúc vẽ (13/12/2026). Chạy: python3 tools/art/sam.py public/img/sam.svg
 import sys
 P='sm'
 def defs():

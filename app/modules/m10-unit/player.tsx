@@ -66,7 +66,7 @@ function DialogueView(p: { lines: Line[]; resolve: (m: Media) => string; onRole:
       <div class="chat" ref={box}>
         {p.lines.slice(0, n).map((l) => (
           <div class={`bub ${l.who}`} onClick={() => hear(l)}>
-            <img src={`${base}img/${l.who}.svg`} alt={l.who === 'pu' ? 'Pu' : 'Sam'} />
+            <img src={`${base}img/${l.who}.svg`} alt={l.who === 'pu' ? 'Pu' : 'Lucky'} />
             <div><b>{l.text}</b>{l.vi && <small>{l.vi}</small>}</div>
           </div>
         ))}
@@ -78,7 +78,7 @@ function DialogueView(p: { lines: Line[]; resolve: (m: Media) => string; onRole:
           <p style={{ textAlign: 'center', fontWeight: 800 }}>Your turn! Who are you?</p>
           <div class="row" style={{ justifyContent: 'center' }}>
             <button class="btn" onClick={() => p.onRole('pu')}><img src={`${base}img/pu.svg`} alt="" style={{ width: '36px', verticalAlign: 'middle' }} /> Pu</button>
-            <button class="btn pink" onClick={() => p.onRole('sam')}><img src={`${base}img/sam.svg`} alt="" style={{ width: '36px', verticalAlign: 'middle' }} /> Sam</button>
+            <button class="btn pink" onClick={() => p.onRole('sam')}><img src={`${base}img/sam.svg`} alt="" style={{ width: '36px', verticalAlign: 'middle' }} /> Lucky</button>
           </div>
         </>
       )}

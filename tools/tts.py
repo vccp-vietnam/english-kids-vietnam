@@ -9,7 +9,7 @@ import glob, hashlib, json, os, re, subprocess, sys
 
 VOICES = {  # giọng Kokoro (Anh-Mỹ) cho từng nhân vật, tốc độ mặc định
     'pu': ('am_puck', 0.95),        # Pu: bạn trai
-    'sam': ('af_bella', 0.95),      # Sam: bạn gái
+    'sam': ('af_bella', 0.95),      # Lucky: bạn gái
     'narrator': ('af_heart', 0.9),  # Người kể: giọng nữ ấm
 }
 SR = 24000

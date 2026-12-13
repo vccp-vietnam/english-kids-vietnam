@@ -287,7 +287,7 @@ function Lab() {
           <h1>M1 · Lõi</h1>
           <p class="hint">Phần móng chạy ngầm: con không thấy, nhưng mọi module sau đều đứng trên nó.</p>
         </div>
-        <img src={`${base}img/sam.svg`} alt="Sam" class="m sam" />
+        <img src={`${base}img/sam.svg`} alt="Lucky" class="m sam" />
       </header>
 
       {err && <div class="glass card msg">❌ Không mở được kho dữ liệu: {err}. Nếu anh đang ở chế độ ẩn danh của Safari, hãy mở tab thường.</div>}

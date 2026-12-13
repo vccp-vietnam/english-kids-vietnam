@@ -46,7 +46,7 @@ export function LabShell(props: { code: string; title: string; version: string; 
           <h1>{props.code} · {props.title}</h1>
           <p class="hint">{props.intro}</p>
         </div>
-        <img src={`${base}img/sam.svg`} alt="Sam" class="m sam" />
+        <img src={`${base}img/sam.svg`} alt="Lucky" class="m sam" />
       </header>
       {err && <div class="glass card msg">❌ Không mở được kho dữ liệu: {err}</div>}
       {info && (

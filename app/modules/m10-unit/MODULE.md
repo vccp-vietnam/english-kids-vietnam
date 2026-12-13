@@ -14,7 +14,7 @@ Cần: M1, M2, M3, M4, M6, M7. Trang thử: `/beta/lab/m10/` · Mã: `app/module
 | `AI_TUTOR_URL` | Trang cô giáo AI trên claude.ai (đợt sau); trống thì nút báo "sắp có" |
 
 ## Bước của bài (theo prompt 4.1)
-1. 🎵 Chant tự sáng tác · 2. 🃏 Words: thẻ từ + nối + nghe chọn · 3. 💬 Talk: hội thoại Pu–Sam, rồi con chọn vai và nói lời của vai đó, xếp câu, điền từ · 4. 🔤 Sounds: âm của Unit + lỗi hay gặp của trẻ Việt (Unit 16: đuôi s/z) · 5. 🎤 Speak: nói vào micro, so khớp bằng M3 (không chấm từng âm; chưa cho micro → nghe mẫu và nhại) · 6. 🎲 Game ôn · 7. 🎁 Phiếu kết quả.
+1. 🎵 Chant tự sáng tác · 2. 🃏 Words: thẻ từ + nối + nghe chọn · 3. 💬 Talk: hội thoại Pu–Lucky, rồi con chọn vai và nói lời của vai đó, xếp câu, điền từ · 4. 🔤 Sounds: âm của Unit + lỗi hay gặp của trẻ Việt (Unit 16: đuôi s/z) · 5. 🎤 Speak: nói vào micro, so khớp bằng M3 (không chấm từng âm; chưa cho micro → nghe mẫu và nhại) · 6. 🎲 Game ôn · 7. 🎁 Phiếu kết quả.
 Một bước có thể có phần mở đầu `chant` / `dialogue` / `story` (đề toán) rồi `activities` (M6).
 
 ## Quy tắc
@@ -23,7 +23,7 @@ Một bước có thể có phần mở đầu `chant` / `dialogue` / `story` (�
 - Lời, hội thoại, chant tự soạn, không chép sách. **Từ vựng, mẫu câu Unit 16 cần anh đối chiếu sách.**
 
 ## Cách thử trên điện thoại
-1. Ô 1 → Unit 16 → làm lần lượt 6 bước. Bước Talk: nghe hết hội thoại, chọn Pu hoặc Sam rồi nói lời của vai đó.
+1. Ô 1 → Unit 16 → làm lần lượt 6 bước. Bước Talk: nghe hết hội thoại, chọn Pu hoặc Lucky rồi nói lời của vai đó.
 2. Ô 2 bật micro → bước Speak dùng micro (Chrome Android / Safari iPhone); tắt → nút "I said it!".
 3. Xong → Phiếu kết quả; bật Cô giáo AI ở ô 2 thì thấy nút học cùng cô giáo AI.
 
