@@ -19,10 +19,11 @@ import { MathIsland } from '../modules/m11-math';
 import { VocabBook, DailyReview, startVocab } from '../modules/m12-vocab';
 import { ParentBook, startLog } from '../modules/m13-parent';
 import { Labs } from './labs';
+import { About } from './about';
 import { usedToday, addUsed, grantExtra, overLimit } from './time';
 
 const base = import.meta.env.BASE_URL;
-const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/math', '/library', '/words', '/words/review', '/parent', '/labs'];
+const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/math', '/library', '/words', '/words/review', '/parent', '/labs', '/about'];
 ROUTES.forEach((r) => addRoute(r, null, 'm14'));
 
 /** Cổng PIN mở 5 phút cho mỗi lần vào Sổ liên lạc. */
@@ -71,7 +72,7 @@ function App(p: { info: CoreInfo }) {
   // Điều hướng mặc định.
   useEffect(() => {
     if (setUp === null || child === undefined) return;
-    if (!setUp && path !== '/setup') return navigate('/setup', true);
+    if (!setUp && path !== '/setup' && path !== '/about') return navigate('/about', true);
     if (setUp && (path === '/' || path === '/setup')) navigate(child ? '/map' : '/who', true);
   }, [setUp, child, path]);
   if (setUp === null || child === undefined) return <div class="scr"><p class="muted">Loading…</p></div>;
@@ -79,14 +80,21 @@ function App(p: { info: CoreInfo }) {
   const go = (to: string) => navigate(to);
   const pick = (c: Child) => { selectChild(c.id); setChild(c); go('/map'); };
   const needChild = (el: (c: Child) => any) => (child ? el(child) : (navigate('/who', true), null));
-  const kidArea = !['/setup', '/who', '/add', '/parent', '/labs', '/place/:id'].includes(path);
+  const kidArea = !['/about', '/setup', '/who', '/add', '/parent', '/labs', '/place/:id'].includes(path);
   if (child && kidArea && overLimit(used, s.screenLimitMin)) return <Rest child={child} onMore={() => { grantExtra(child.id, 15, p.info.beta); setUsed(usedToday(child.id, p.info.beta)); }} />;
 
   switch (path) {
     case '/setup':
       return <div class="scr"><SetupWizard onDone={() => { setSetUp(true); navigate('/add', true); }} /></div>;
+    case '/about':
+      return setUp ? <About onBack={() => back('/who')} /> : <About onStart={() => go('/setup')} />;
     case '/who':
-      return <div class="scr"><ProfilePicker onPick={pick} onParent={() => go('/parent')} onAdd={() => { parentUntil = 0; go('/add'); }} /></div>;
+      return (
+        <div class="scr" style={{ flexDirection: 'column' }}>
+          <ProfilePicker onPick={pick} onParent={() => go('/parent')} onAdd={() => { parentUntil = 0; go('/add'); }} />
+          <button class="about-link" onClick={() => go('/about')}>Giới thiệu: bám sát chương trình Bộ GD&amp;ĐT</button>
+        </div>
+      );
     case '/add':
       return (
         <div class="scr">

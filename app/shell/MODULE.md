@@ -6,6 +6,7 @@ Mã: `app/shell/` (`app.tsx` điều hướng, `time.ts` giới hạn giờ, `la
 ## Luồng màn hình
 | Đường dẫn | Màn | Module |
 |---|---|---|
+| `#/about` | Giới thiệu cho phụ huynh, giáo viên: bám chương trình Bộ GD&ĐT (hiện đầu tiên khi mở lần đầu; link ở màn chọn hồ sơ) | — |
 | `#/setup` | Lần đầu: chào mừng → PIN → câu hỏi bảo mật → mã khôi phục → micro | M5 |
 | `#/add` → `#/place/:id` | Tạo hồ sơ con → trò chơi xếp trình độ (từ con thứ 2 cần PIN) | M7 |
 | `#/who` | "Who's playing today?" mỗi con một đảo; nút Sổ liên lạc | M7 |
