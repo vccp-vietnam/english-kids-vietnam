@@ -26,12 +26,12 @@ GRADES = ['g1', 'g2', 'g3', 'g4', 'g5']
 CHANT_SPEED = {'k': 0.72, 'g1': 0.72, 'g2': 0.75, 'g3': 0.78, 'g4': 0.8, 'g5': 0.8}
 CHANT_PAUSE = {'k': 0.8, 'g1': 0.8, 'g2': 0.75, 'g3': 0.7, 'g4': 0.6, 'g5': 0.6}
 
-# Âm phonics (ký hiệu IPA ở dòng H) → cách máy đọc âm đó (ký hiệu Kokoro/misaki, giọng Anh-Mỹ).
+# Âm phonics (ký hiệu IPA ở dòng H) → cách máy đọc âm đó (ký hiệu Kokoro/misaki). Ký hiệu IPA trên màn hình theo giọng Anh-Mỹ cho khớp tiếng (ɑ, oʊ, i, u, ɝ).
 # Phụ âm bật (b, d, g...) thêm /ə/ rất ngắn để nghe được; âm kéo dài (m, s, f...) đọc kéo.
 SOUND = {'b': 'bə', 'd': 'də', 'g': 'ɡə', 'p': 'pə', 't': 'tə', 'k': 'kə', 'dʒ': 'ʤə', 'tʃ': 'ʧə', 'h': 'hə',
          'w': 'wə', 'j': 'jə', 'r': 'ɹə', 'kw': 'kwə', 'ks': 'ks', 'm': 'mm', 'n': 'nn', 'l': 'll', 's': 'ss',
-         'z': 'zz', 'f': 'ff', 'v': 'vv', 'ʃ': 'ʃʃ', 'æ': 'æ', 'e': 'ɛ', 'ɪ': 'ɪ', 'ɒ': 'ɑ', 'ʌ': 'ʌ',
-         'eɪ': 'A', 'aɪ': 'I', 'iː': 'i', 'uː': 'u'}
+         'z': 'zz', 'f': 'ff', 'v': 'vv', 'ʃ': 'ʃʃ', 'æ': 'æ', 'ɛ': 'ɛ', 'ɪ': 'ɪ', 'ɑ': 'ɑ', 'ʌ': 'ʌ',
+         'eɪ': 'A', 'aɪ': 'I', 'i': 'i', 'u': 'u'}
 
 
 def unit_sound(h):
