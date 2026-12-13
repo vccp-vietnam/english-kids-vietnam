@@ -17,7 +17,7 @@ SPEED = {'k': 0.74, 'g1': 0.76, 'g2': 0.78, 'g3': 0.8, 'g4': 0.84, 'g5': 0.86}
 # Tên riêng tiếng Việt: ép máy đọc gần đúng (ký hiệu misaki, Anh-Mỹ).
 NAMES = {'Mai An Tiem': 'mˈI ˈɑn tˈiəm', 'An Tiem': 'ˈɑn tˈiəm', 'King Hung': 'kˈɪŋ hˈʊŋ', 'Viet Nam': 'vjˈɛt nˈɑm'}
 VERSION = '0.1.0'
-SCENES = {'field', 'forest', 'home', 'river', 'night', 'snow', 'sea', 'island', 'palace', 'hill', 'sky'}
+SCENES = {'field', 'forest', 'home', 'river', 'night', 'snow', 'sea', 'island', 'palace', 'hill', 'sky', 'school', 'town', 'bath', 'kitchen', 'beach', 'zoo'}
 EMOJI = re.compile(r'^[^\w\s"\'.,!?]+$')
 
 
@@ -59,10 +59,10 @@ def parse(path):
             continue
         if line.startswith('## '):
             f = [x.strip() for x in line[3:].split('|')]
-            if len(f) != 7 or f[4] not in LEVELS:
-                raise SystemExit(f'{where}: dòng tiêu đề cần 7 phần, mức k/g1..g5')
+            if len(f) not in (7, 8) or f[4] not in LEVELS:
+                raise SystemExit(f'{where}: dòng tiêu đề cần 7 phần (+ bậc đọc tùy chọn), mức k/g1..g5')
             cur = {'id': f[0], 'title': f[1], 'titleVi': f[2], 'emoji': f[3], 'level': f[4], 'origin': f[5], 'originVi': f[6],
-                   'moral': None, 'words': [], 'pages': [], 'quiz': []}
+                   'step': int(f[7]) if len(f) == 8 else 0, 'moral': None, 'words': [], 'pages': [], 'quiz': []}
             stories.append(cur)
             page = None
             continue
@@ -86,6 +86,9 @@ def parse(path):
             scene, art = (m.group(1), m.group(2)) if m else (cur.get('scene', 'field'), val)
             if scene not in SCENES:
                 raise SystemExit(f'{where}: cảnh lạ {scene}')
+            for t in art.split():
+                if t.lstrip('~^').rstrip('+-').startswith('@') and t.lstrip('~^').rstrip('+-') not in ('@pu', '@lucky'):
+                    raise SystemExit(f'{where}: linh vật lạ {t} (chỉ @pu, @lucky)')
             page = {'scene': scene, 'art': art, 'lines': []}
             cur['pages'].append(page)
         elif key == 'M':
@@ -147,15 +150,19 @@ def build(s):
     story = {'id': s['id'], 'pack': pid, 'title': s['title'], 'titleVi': s['titleVi'], 'emoji': s['emoji'], 'level': s['level'],
              'origin': s['origin'], 'originVi': s['originVi'], 'titleAudio': title_audio, 'moral': moral, 'words': words,
              'pages': pages, 'quiz': quiz}
+    own = 'VietKids' in s['origin']
     pack = {'id': pid, 'strand': 'A' if s['level'] == 'k' else 'B', 'level': s['level'], 'title': s['title'], 'titleVi': s['titleVi'],
             'version': VERSION, 'sources': ['vk-self-001', 'kokoro-82m'],
-            'note': f'Thư viện truyện. Cốt truyện: {s["originVi"]} (phạm vi công cộng). Lời tiếng Anh VietKids tự viết lại. Giọng: Kokoro-82M.',
+            'note': (f'Thư viện truyện. {s["originVi"]}: VietKids tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.' if own else
+                     f'Thư viện truyện. Cốt truyện: {s["originVi"]} (phạm vi công cộng). Lời tiếng Anh VietKids tự viết lại. Giọng: Kokoro-82M.'),
             'tts': tts}
     o = s['origin']
-    series = 'vn' if 'Vietnam' in o else 'fable' if 'Aesop' in o else 'fairy' if re.search(r'Grimm|Andersen|Perrault|Southey', o) else 'folk'
+    series = 'reader' if 'Easy Reader' in o else 'values' if 'Good Habits' in o else 'vn' if 'Vietnam' in o else 'fable' if 'Aesop' in o else 'fairy' if re.search(r'Grimm|Andersen|Perrault|Southey', o) else 'folk'
     story['series'] = series
     meta = {'id': s['id'], 'series': series, 'pack': pid, 'title': s['title'], 'titleVi': s['titleVi'], 'emoji': s['emoji'], 'level': s['level'],
             'originVi': s['originVi'], 'pages': len(pages), 'lines': n_lines}
+    if s['step']:
+        meta['step'] = s['step']
     return pack, story, meta
 
 
@@ -179,7 +186,7 @@ def main():
     stale = sorted(set(os.listdir(OUT)) - set(ids))
     if stale:
         print('Cảnh báo: thư mục không còn trong stories.txt:', ', '.join(stale))
-    metas.sort(key=lambda m: (LEVELS.index(m['level']), ids.index(m['id'])))
+    metas.sort(key=lambda m: (LEVELS.index(m['level']), m.get('step', 0), ids.index(m['id'])))
     os.makedirs(os.path.dirname(TS), exist_ok=True)
     with open(TS, 'w', encoding='utf-8') as f:
         f.write('/** Danh mục truyện — SINH TỰ ĐỘNG bởi tools/gen/library.py từ tools/gen/library/stories.txt. Đừng sửa tay. */\n')

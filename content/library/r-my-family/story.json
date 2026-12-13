@@ -1,0 +1,203 @@
+{
+ "id": "r-my-family",
+ "pack": "lib-r-my-family",
+ "title": "My Family",
+ "titleVi": "Gia đình tớ",
+ "emoji": "👨‍👩‍👧",
+ "level": "g1",
+ "origin": "VietKids Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "I love my family, and my family loves me.",
+  "vi": "Con yêu gia đình, và gia đình yêu con.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "father",
+   "vi": "bố",
+   "img": "👨",
+   "audio": "audio/w-father.mp3"
+  },
+  {
+   "word": "mother",
+   "vi": "mẹ",
+   "img": "👩",
+   "audio": "audio/w-mother.mp3"
+  },
+  {
+   "word": "sister",
+   "vi": "chị/em gái",
+   "img": "👧",
+   "audio": "audio/w-sister.mp3"
+  },
+  {
+   "word": "brother",
+   "vi": "anh/em trai",
+   "img": "👦",
+   "audio": "audio/w-brother.mp3"
+  },
+  {
+   "word": "grandma",
+   "vi": "bà",
+   "img": "👵",
+   "audio": "audio/w-grandma.mp3"
+  },
+  {
+   "word": "family",
+   "vi": "gia đình",
+   "img": "👨‍👩‍👧",
+   "audio": "audio/w-family.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👨+ 🍳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my father. He can cook.",
+     "vi": "Đây là bố tớ. Bố biết nấu ăn.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👩+ 🎸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my mother. She can play the guitar.",
+     "vi": "Đây là mẹ tớ. Mẹ biết chơi đàn ghi-ta.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👧+ 📖",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my sister. She can read.",
+     "vi": "Đây là chị tớ. Chị biết đọc sách.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👶+ ~💤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my baby brother. He can sleep!",
+     "vi": "Đây là em trai tớ. Em biết… ngủ!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👵+ 🧶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my grandma. She can knit.",
+     "vi": "Đây là bà tớ. Bà biết đan len.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu+ ~❤️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my dog, Pu. He can hug!",
+     "vi": "Đây là chú chó Pu. Pu biết ôm!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👨 👩 👧 👶 👵 @pu",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my family. I love them!",
+     "vi": "Đây là gia đình tớ. Tớ yêu mọi người!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "r-my-family-q1",
+   "type": "choice",
+   "prompt": "Who can cook?",
+   "promptVi": "Ai biết nấu ăn?",
+   "img": "🍳",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "👨"
+    },
+    {
+     "img": "👵"
+    },
+    {
+     "img": "👶"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "r-my-family-q2",
+   "type": "choice",
+   "prompt": "What can the baby do?",
+   "promptVi": "Em bé biết làm gì?",
+   "img": "👶",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🍳"
+    },
+    {
+     "img": "📖"
+    },
+    {
+     "img": "💤"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "r-my-family-q3",
+   "type": "choice",
+   "prompt": "Who can knit?",
+   "promptVi": "Ai biết đan len?",
+   "img": "🧶",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👨"
+    },
+    {
+     "img": "👵"
+    },
+    {
+     "img": "👧"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "reader"
+}

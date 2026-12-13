@@ -1,0 +1,215 @@
+{
+ "id": "r-busy-day",
+ "pack": "lib-r-busy-day",
+ "title": "Pu's Busy Day",
+ "titleVi": "Một ngày bận rộn của Pu",
+ "emoji": "⏰",
+ "level": "g2",
+ "origin": "VietKids Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A good day has time to learn, time to play and time to rest.",
+  "vi": "Một ngày tốt có giờ học, giờ chơi và giờ nghỉ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "get up",
+   "vi": "thức dậy",
+   "img": "⏰",
+   "audio": "audio/w-get-up.mp3"
+  },
+  {
+   "word": "breakfast",
+   "vi": "bữa sáng",
+   "img": "🥣",
+   "audio": "audio/w-breakfast.mp3"
+  },
+  {
+   "word": "school",
+   "vi": "trường học",
+   "img": "🏫",
+   "audio": "audio/w-school.mp3"
+  },
+  {
+   "word": "homework",
+   "vi": "bài tập về nhà",
+   "img": "📝",
+   "audio": "audio/w-homework.mp3"
+  },
+  {
+   "word": "dinner",
+   "vi": "bữa tối",
+   "img": "🍲",
+   "audio": "audio/w-dinner.mp3"
+  },
+  {
+   "word": "bed",
+   "vi": "giường ngủ",
+   "img": "🛏️",
+   "audio": "audio/w-bed.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "^⏰ @pu+ 🛏️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At six o'clock, Pu gets up.",
+     "vi": "Lúc sáu giờ, Pu thức dậy.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "@pu 🪥+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He brushes his teeth and washes his face.",
+     "vi": "Pu đánh răng và rửa mặt.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@pu 🥣+ 🥛",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At half past six, he has breakfast.",
+     "vi": "Lúc sáu rưỡi, Pu ăn sáng.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "@pu 👩‍🏫 📚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At seven o'clock, he goes to school.",
+     "vi": "Lúc bảy giờ, Pu đi học.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@pu ⚽+ @lucky",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the afternoon, he plays football with Lucky.",
+     "vi": "Buổi chiều, Pu đá bóng với Lucky.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu 📝+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At five o'clock, he does his homework.",
+     "vi": "Lúc năm giờ, Pu làm bài tập.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "👨 👩 @pu 🍲+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At seven o'clock, he has dinner with his family.",
+     "vi": "Lúc bảy giờ, Pu ăn tối cùng gia đình.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^🌙 @pu+ ~💤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At nine o'clock, Pu goes to bed. Good night, Pu!",
+     "vi": "Lúc chín giờ, Pu đi ngủ. Chúc Pu ngủ ngon!",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "r-busy-day-q1",
+   "type": "choice",
+   "prompt": "When does Pu get up?",
+   "promptVi": "Pu thức dậy lúc mấy giờ?",
+   "img": "⏰",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "7️⃣"
+    },
+    {
+     "text": "9️⃣"
+    },
+    {
+     "text": "6️⃣"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "r-busy-day-q2",
+   "type": "choice",
+   "prompt": "What does Pu do in the afternoon?",
+   "promptVi": "Buổi chiều Pu làm gì?",
+   "img": "🐶",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "⚽"
+    },
+    {
+     "img": "🍲"
+    },
+    {
+     "img": "💤"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "r-busy-day-q3",
+   "type": "choice",
+   "prompt": "What does Pu do at nine o'clock?",
+   "promptVi": "Lúc chín giờ Pu làm gì?",
+   "img": "🌙",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🥣"
+    },
+    {
+     "img": "💤"
+    },
+    {
+     "img": "📝"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "reader"
+}

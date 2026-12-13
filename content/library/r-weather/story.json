@@ -1,0 +1,191 @@
+{
+ "id": "r-weather",
+ "pack": "lib-r-weather",
+ "title": "What's the Weather?",
+ "titleVi": "Trời hôm nay thế nào?",
+ "emoji": "🌦️",
+ "level": "g1",
+ "origin": "VietKids Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Every kind of weather can be fun. Just wear the right clothes!",
+  "vi": "Thời tiết nào cũng vui, chỉ cần mặc đồ phù hợp!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "sunny",
+   "vi": "nắng",
+   "img": "☀️",
+   "audio": "audio/w-sunny.mp3"
+  },
+  {
+   "word": "rainy",
+   "vi": "mưa",
+   "img": "🌧️",
+   "audio": "audio/w-rainy.mp3"
+  },
+  {
+   "word": "windy",
+   "vi": "có gió",
+   "img": "🌬️",
+   "audio": "audio/w-windy.mp3"
+  },
+  {
+   "word": "snowy",
+   "vi": "có tuyết",
+   "img": "❄️",
+   "audio": "audio/w-snowy.mp3"
+  },
+  {
+   "word": "hat",
+   "vi": "cái mũ",
+   "img": "👒",
+   "audio": "audio/w-hat.mp3"
+  },
+  {
+   "word": "coat",
+   "vi": "áo khoác",
+   "img": "🧥",
+   "audio": "audio/w-coat.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "^☀️+ @pu 👒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is sunny. Pu wears a hat.",
+     "vi": "Trời nắng. Pu đội mũ.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^🌧️+ @pu ☂️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is rainy. Pu has an umbrella.",
+     "vi": "Trời mưa. Pu cầm ô.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^🌬️+ @pu 🪁+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is windy. Pu flies a kite.",
+     "vi": "Trời có gió. Pu thả diều.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "^❄️ @pu 🧥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is snowy. Pu wears a coat.",
+     "vi": "Trời có tuyết. Pu mặc áo khoác.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "@pu ⛄+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu makes a snowman.",
+     "vi": "Pu đắp người tuyết.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "^🌈+ @pu ~😄 @lucky",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Look! A rainbow!",
+     "vi": "Nhìn kìa! Cầu vồng!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "r-weather-q1",
+   "type": "choice",
+   "prompt": "It is rainy. What does Pu need?",
+   "promptVi": "Trời mưa. Pu cần gì?",
+   "img": "🌧️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "☂️"
+    },
+    {
+     "img": "🪁"
+    },
+    {
+     "img": "👒"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "r-weather-q2",
+   "type": "choice",
+   "prompt": "It is windy. What can Pu do?",
+   "promptVi": "Trời có gió. Pu làm gì được?",
+   "img": "🌬️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "☂️"
+    },
+    {
+     "img": "🪁"
+    },
+    {
+     "img": "⛄"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "r-weather-q3",
+   "type": "choice",
+   "prompt": "What does Pu make in the snow?",
+   "promptVi": "Pu làm gì trên tuyết?",
+   "img": "❄️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👒"
+    },
+    {
+     "img": "🪁"
+    },
+    {
+     "img": "⛄"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "reader"
+}

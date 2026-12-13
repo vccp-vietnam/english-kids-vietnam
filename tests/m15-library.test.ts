@@ -87,3 +87,21 @@ describe('M15 tranh minh họa', () => {
     }
   });
 });
+
+import { storyOfDay } from '../app/modules/m15-library/types';
+describe('M15 kệ theo bộ sách', () => {
+  it('có sách tập đọc (bậc đọc) cho Mầm non – lớp 2 và truyện nề nếp tự sáng tác', () => {
+    for (const g of ['k', 'g1', 'g2']) expect(STORIES.some((s) => s.level === g && s.series === 'reader' && s.step)).toBe(true);
+    expect(STORIES.filter((s) => s.series === 'values').length).toBeGreaterThanOrEqual(12);
+    // Sách tập đọc: mỗi trang đúng một câu.
+    for (const m of STORIES.filter((s) => s.series === 'reader')) for (const p of load(m.id).pages) expect(p.lines.length, m.id).toBe(1);
+  });
+  it('truyện hôm nay: đúng cấp, ưu tiên truyện chưa đọc, đổi theo ngày', () => {
+    const a = storyOfDay(STORIES, 'k', () => false, 1)!;
+    expect(a.level).toBe('k');
+    const b = storyOfDay(STORIES, 'k', () => false, 2)!;
+    expect(b.id).not.toBe(a.id);
+    const unread = STORIES.find((s) => s.level === 'g1')!;
+    expect(storyOfDay(STORIES, 'g1', (s) => s.id !== unread.id, 7)!.id).toBe(unread.id);
+  });
+});

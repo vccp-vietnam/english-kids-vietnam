@@ -4,8 +4,9 @@ import type { Grade } from '../m07-profiles';
 
 export type Voice = 'narrator' | 'pu' | 'sam';
 export interface StoryLine { who: Voice; en: string; vi: string; audio: string }
-export type Scene = 'field' | 'forest' | 'home' | 'river' | 'night' | 'snow' | 'sea' | 'island' | 'palace' | 'hill' | 'sky';
-/** art: hình cách nhau dấu cách; hậu tố + to, - nhỏ; tiền tố ^ bay trên trời, ~ bong bóng trên đầu hình trước. */
+export type Scene = 'field' | 'forest' | 'home' | 'river' | 'night' | 'snow' | 'sea' | 'island' | 'palace' | 'hill' | 'sky'
+  | 'school' | 'town' | 'bath' | 'kitchen' | 'beach' | 'zoo';
+/** art: hình cách nhau dấu cách; hậu tố + to, - nhỏ; tiền tố ^ bay trên trời, ~ bong bóng trên đầu hình trước. @pu, @lucky = tranh linh vật thật. */
 export interface StoryPage { scene: Scene; art: string; lines: StoryLine[] }
 export interface StoryWord { word: string; vi: string; img: string; audio: string }
 export interface Story {
@@ -22,11 +23,16 @@ export interface Story {
   words: StoryWord[];
   pages: StoryPage[];
   quiz: Activity[];
+  series?: Series;
 }
 /** Dòng danh mục (sinh sẵn trong stories.gen.ts để hiện kệ sách mà không phải tải từng gói). */
-export type Series = 'fable' | 'fairy' | 'folk' | 'vn' | 'values';
-export const SERIES: Record<Series, string> = { fable: '🦊 Fable', fairy: '🏰 Fairy tale', folk: '🌏 Folk tale', vn: '🇻🇳 Viet Nam', values: '🌱 Good habits' };
-export interface StoryMeta { id: string; series: Series; pack: string; title: string; titleVi: string; emoji: string; level: Grade; originVi: string; pages: number; lines: number }
+export type Series = 'reader' | 'values' | 'fable' | 'fairy' | 'folk' | 'vn';
+export const SERIES: Record<Series, string> = { reader: '📗 First reader', values: '🌱 Good habits', fable: '🦊 Fable', fairy: '🏰 Fairy tale', folk: '🌏 Folk tale', vn: '🇻🇳 Viet Nam' };
+/** Tên nhóm trên kệ (tiếng Việt cho bố mẹ) — kệ xếp theo thứ tự này. */
+export const SERIES_VI: Record<Series, string> = {
+  reader: 'Sách tập đọc — mỗi trang một câu, tranh to', values: 'Nề nếp & đạo đức — Pu và Lucky', fable: 'Ngụ ngôn', fairy: 'Cổ tích thế giới', folk: 'Truyện dân gian', vn: 'Truyện Việt Nam',
+};
+export interface StoryMeta { id: string; series: Series; pack: string; title: string; titleVi: string; emoji: string; level: Grade; originVi: string; pages: number; lines: number; step?: number }
 
 /** Một mục trong hàng phát: 0 = tên truyện, 1..n = các câu, n+1 = bài học. */
 export interface Item { page: number; line: number; kind: 'title' | 'line' | 'moral'; audio: string; text: string }
@@ -65,4 +71,12 @@ export function validateStory(s: Story): string[] {
   if (s.quiz.length < 3) e.push(`${s.id}: cần ít nhất 3 câu hỏi`);
   if (!s.moral?.en || !s.moral?.vi) e.push(`${s.id}: thiếu bài học`);
   return e;
+}
+
+/** Truyện hôm nay (kiểu "mỗi ngày một truyện"): ưu tiên truyện chưa đọc đúng cấp của con, đổi theo ngày. */
+export function storyOfDay<T extends { id: string; level: Grade }>(all: T[], level: Grade, isRead: (s: T) => boolean, day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000)): T | undefined {
+  const mine = all.filter((s) => s.level === level);
+  const pool = mine.filter((s) => !isRead(s));
+  const list = pool.length ? pool : mine.length ? mine : all;
+  return list.length ? list[((day % list.length) + list.length) % list.length] : undefined;
 }

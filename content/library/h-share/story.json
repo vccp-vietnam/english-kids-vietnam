@@ -1,0 +1,185 @@
+{
+ "id": "h-share",
+ "pack": "lib-h-share",
+ "title": "Let's Share",
+ "titleVi": "Cùng chia sẻ",
+ "emoji": "🍪",
+ "level": "g1",
+ "origin": "VietKids Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When we share, everyone is happy.",
+  "vi": "Khi biết chia sẻ, ai cũng vui.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "share",
+   "vi": "chia sẻ",
+   "img": "🤲",
+   "audio": "audio/w-share.mp3"
+  },
+  {
+   "word": "cookies",
+   "vi": "bánh quy",
+   "img": "🍪",
+   "audio": "audio/w-cookies.mp3"
+  },
+  {
+   "word": "friend",
+   "vi": "bạn",
+   "img": "🤝",
+   "audio": "audio/w-friend.mp3"
+  },
+  {
+   "word": "one",
+   "vi": "một",
+   "img": "1️⃣",
+   "audio": "audio/w-one.mp3"
+  },
+  {
+   "word": "happy",
+   "vi": "vui",
+   "img": "😊",
+   "audio": "audio/w-happy.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "@lucky 🍪 🍪 🍪 🍪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky has four cookies.",
+     "vi": "Lucky có bốn chiếc bánh quy.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky ~🤔 🍪 🍪 🍪 🍪",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "They are all mine!",
+     "vi": "Tất cả là của tớ!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@pu ~😢 🐰 ~😢 🐱 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu, Bunny and Kitty have no cookies.",
+     "vi": "Pu, Thỏ và Mèo không có bánh.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky thinks. Then he has an idea.",
+     "vi": "Lucky nghĩ. Rồi bạn ấy nảy ra một ý.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky 🍪 @pu 🍪 🐰 🍪 🐱 🍪",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "One for you, one for you, one for you, and one for me!",
+     "vi": "Một cái cho cậu, cho cậu, cho cậu, và một cái cho tớ!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky ~😊 @pu ~😊 🐰 ~😊 🐱 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now everyone has a cookie. Everyone is happy!",
+     "vi": "Giờ ai cũng có bánh. Ai cũng vui!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-share-q1",
+   "type": "choice",
+   "prompt": "How many cookies does Lucky have?",
+   "promptVi": "Lucky có mấy chiếc bánh?",
+   "img": "🍪",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "2️⃣"
+    },
+    {
+     "text": "4️⃣"
+    },
+    {
+     "text": "1️⃣"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-share-q2",
+   "type": "choice",
+   "prompt": "What does Lucky do?",
+   "promptVi": "Lucky làm gì?",
+   "img": "🐲",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🤲"
+    },
+    {
+     "img": "🏃"
+    },
+    {
+     "img": "😡"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "h-share-q3",
+   "type": "choice",
+   "prompt": "How are the friends at the end?",
+   "promptVi": "Cuối truyện các bạn thế nào?",
+   "img": "🤝",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "😡"
+    },
+    {
+     "img": "😊"
+    },
+    {
+     "img": "😢"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "values"
+}

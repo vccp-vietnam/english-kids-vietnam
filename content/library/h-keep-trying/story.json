@@ -1,0 +1,221 @@
+{
+ "id": "h-keep-trying",
+ "pack": "lib-h-keep-trying",
+ "title": "Lucky Learns to Fly",
+ "titleVi": "Lucky tập bay",
+ "emoji": "🪽",
+ "level": "g3",
+ "origin": "VietKids Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Don't give up. Practice a little every day and you will get better.",
+  "vi": "Đừng bỏ cuộc. Luyện tập một chút mỗi ngày, con sẽ giỏi hơn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "practice",
+   "vi": "luyện tập",
+   "img": "🔁",
+   "audio": "audio/w-practice.mp3"
+  },
+  {
+   "word": "give up",
+   "vi": "bỏ cuộc",
+   "img": "🏳️",
+   "audio": "audio/w-give-up.mp3"
+  },
+  {
+   "word": "wings",
+   "vi": "đôi cánh",
+   "img": "🪽",
+   "audio": "audio/w-wings.mp3"
+  },
+  {
+   "word": "try",
+   "vi": "cố gắng",
+   "img": "💪",
+   "audio": "audio/w-try.mp3"
+  },
+  {
+   "word": "fall",
+   "vi": "ngã",
+   "img": "🤕",
+   "audio": "audio/w-fall.mp3"
+  },
+  {
+   "word": "proud",
+   "vi": "tự hào",
+   "img": "🏅",
+   "audio": "audio/w-proud.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "sky",
+   "art": "^🐦 ^🐦 @lucky ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky is a little dragon. He has wings, but he can't fly yet.",
+     "vi": "Lucky là một chú rồng nhỏ. Lucky có cánh nhưng chưa biết bay.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "@lucky ^💨 🌳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Monday, he flaps his wings and jumps. Bump! He falls down.",
+     "vi": "Thứ Hai, Lucky vỗ cánh và nhảy. Bịch! Lucky ngã.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "@lucky ~🤕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Tuesday, he tries again. Bump! He falls again.",
+     "vi": "Thứ Ba, Lucky thử lại. Bịch! Lại ngã.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "@lucky ~😢 🏳️",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "I give up. I'm not a good dragon.",
+     "vi": "Tớ bỏ cuộc. Tớ không phải chú rồng giỏi.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "@pu @lucky",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Remember, I couldn't swim at first. I practiced every day.",
+     "vi": "Nhớ không, lúc đầu tớ cũng không biết bơi. Tớ tập mỗi ngày đấy.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Don't give up. Try a little more each day!",
+     "vi": "Đừng bỏ cuộc. Mỗi ngày cố thêm một chút nhé!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "@lucky ~💪 ^⬆️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Wednesday, he flies one second. On Thursday, he flies five seconds.",
+     "vi": "Thứ Tư, Lucky bay được một giây. Thứ Năm, bay được năm giây.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "^@lucky+ ^☁️ ^🐦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Sunday, Lucky flies over the hill and the clouds!",
+     "vi": "Chủ Nhật, Lucky bay qua ngọn đồi và cả những đám mây!",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "@pu ~🏅 ^@lucky",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Thank you, Pu! Practice really works!",
+     "vi": "Cảm ơn Pu! Luyện tập thật sự có hiệu quả!",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-keep-trying-q1",
+   "type": "choice",
+   "prompt": "What can't Lucky do at first?",
+   "promptVi": "Lúc đầu Lucky chưa làm được gì?",
+   "img": "🪽",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Swim."
+    },
+    {
+     "text": "Run."
+    },
+    {
+     "text": "Fly."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-keep-trying-q2",
+   "type": "choice",
+   "prompt": "What does Pu tell Lucky?",
+   "promptVi": "Pu nói gì với Lucky?",
+   "img": "🐶",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Eat more."
+    },
+    {
+     "text": "Go home."
+    },
+    {
+     "text": "Don't give up."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-keep-trying-q3",
+   "type": "choice",
+   "prompt": "When can Lucky fly over the hill?",
+   "promptVi": "Khi nào Lucky bay qua được ngọn đồi?",
+   "img": "⛰️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "On Tuesday."
+    },
+    {
+     "text": "On Monday."
+    },
+    {
+     "text": "On Sunday."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "values"
+}

@@ -1,0 +1,191 @@
+{
+ "id": "h-hello",
+ "pack": "lib-h-hello",
+ "title": "Say Hello!",
+ "titleVi": "Chào hỏi nào!",
+ "emoji": "👋",
+ "level": "k",
+ "origin": "VietKids Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Say hello with a smile. It makes everyone happy!",
+  "vi": "Chào hỏi bằng nụ cười, ai cũng vui!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "hello",
+   "vi": "xin chào",
+   "img": "👋",
+   "audio": "audio/w-hello.mp3"
+  },
+  {
+   "word": "good morning",
+   "vi": "chào buổi sáng",
+   "img": "🌅",
+   "audio": "audio/w-good-morning.mp3"
+  },
+  {
+   "word": "goodbye",
+   "vi": "tạm biệt",
+   "img": "👋",
+   "audio": "audio/w-goodbye.mp3"
+  },
+  {
+   "word": "smile",
+   "vi": "mỉm cười",
+   "img": "😊",
+   "audio": "audio/w-smile.mp3"
+  },
+  {
+   "word": "teacher",
+   "vi": "cô giáo",
+   "img": "👩‍🏫",
+   "audio": "audio/w-teacher.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "^🌅 @pu+ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is morning. Pu is happy.",
+     "vi": "Trời sáng rồi. Pu thật vui.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👵 @pu ~👋",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Good morning, Grandma!",
+     "vi": "Cháu chào bà buổi sáng ạ!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "👮 @pu ~👋",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Hello, Mr. Policeman!",
+     "vi": "Cháu chào chú công an ạ!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👩‍🏫+ @pu ~👋",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Good morning, teacher!",
+     "vi": "Em chào cô buổi sáng ạ!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "@lucky @pu ~👋",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Hi, Lucky!",
+     "vi": "Chào Lucky!",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "sam",
+     "en": "Hi, Pu!",
+     "vi": "Chào Pu!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👩‍🏫 ~😊 @pu ~😊 @lucky ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Everyone smiles. Hello makes a happy day!",
+     "vi": "Ai cũng mỉm cười. Lời chào làm ngày thêm vui!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-hello-q1",
+   "type": "choice",
+   "prompt": "What does Pu say to Grandma?",
+   "promptVi": "Pu nói gì với bà?",
+   "img": "👵",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "😡"
+    },
+    {
+     "img": "👋"
+    },
+    {
+     "img": "😴"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-hello-q2",
+   "type": "choice",
+   "prompt": "Who does Pu see at school?",
+   "promptVi": "Pu gặp ai ở trường?",
+   "img": "🏫",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "👮"
+    },
+    {
+     "img": "👵"
+    },
+    {
+     "img": "👩‍🏫"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-hello-q3",
+   "type": "choice",
+   "prompt": "How does everyone feel?",
+   "promptVi": "Mọi người thấy thế nào?",
+   "img": "👋",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "😊"
+    },
+    {
+     "img": "😢"
+    },
+    {
+     "img": "😡"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "values"
+}

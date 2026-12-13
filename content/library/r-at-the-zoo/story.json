@@ -1,0 +1,203 @@
+{
+ "id": "r-at-the-zoo",
+ "pack": "lib-r-at-the-zoo",
+ "title": "At the Zoo",
+ "titleVi": "Ở sở thú",
+ "emoji": "🦁",
+ "level": "g1",
+ "origin": "VietKids Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Look at animals, but do not feed them or touch them.",
+  "vi": "Ngắm thú thôi, đừng cho ăn hay chạm vào chúng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "zoo",
+   "vi": "sở thú",
+   "img": "🦁",
+   "audio": "audio/w-zoo.mp3"
+  },
+  {
+   "word": "elephant",
+   "vi": "con voi",
+   "img": "🐘",
+   "audio": "audio/w-elephant.mp3"
+  },
+  {
+   "word": "monkey",
+   "vi": "con khỉ",
+   "img": "🐒",
+   "audio": "audio/w-monkey.mp3"
+  },
+  {
+   "word": "giraffe",
+   "vi": "hươu cao cổ",
+   "img": "🦒",
+   "audio": "audio/w-giraffe.mp3"
+  },
+  {
+   "word": "tiger",
+   "vi": "con hổ",
+   "img": "🐯",
+   "audio": "audio/w-tiger.mp3"
+  },
+  {
+   "word": "long",
+   "vi": "dài",
+   "img": "📏",
+   "audio": "audio/w-long.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "zoo",
+   "art": "@pu @lucky 🎫+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu and Lucky go to the zoo.",
+     "vi": "Pu và Lucky đi sở thú.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🐘+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Look at the elephant. It is big.",
+     "vi": "Nhìn con voi kìa. Nó to quá.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🦒+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Look at the giraffe. Its neck is long.",
+     "vi": "Nhìn hươu cao cổ kìa. Cổ nó dài quá.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🐒+ 🍌-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Look at the monkey. It is funny.",
+     "vi": "Nhìn con khỉ kìa. Nó buồn cười quá.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🐯+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Look at the tiger. It is strong.",
+     "vi": "Nhìn con hổ kìa. Nó khỏe quá.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🦜+ @lucky ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Look at the parrot. It can talk!",
+     "vi": "Nhìn con vẹt kìa. Nó biết nói!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🦜+ ~💬 @pu",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Hello, Pu! Hello, Lucky!\" says the parrot.",
+     "vi": "\"Chào Pu! Chào Lucky!\" con vẹt nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "r-at-the-zoo-q1",
+   "type": "choice",
+   "prompt": "Who has a long neck?",
+   "promptVi": "Con nào cổ dài?",
+   "img": "📏",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🐘"
+    },
+    {
+     "img": "🦒"
+    },
+    {
+     "img": "🐯"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "r-at-the-zoo-q2",
+   "type": "choice",
+   "prompt": "Who can talk?",
+   "promptVi": "Con nào biết nói?",
+   "img": "💬",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐒"
+    },
+    {
+     "img": "🐘"
+    },
+    {
+     "img": "🦜"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "r-at-the-zoo-q3",
+   "type": "choice",
+   "prompt": "Which animal is big?",
+   "promptVi": "Con nào to?",
+   "img": "🐘",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐭"
+    },
+    {
+     "img": "🐥"
+    },
+    {
+     "img": "🐘"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "reader"
+}

@@ -3,6 +3,12 @@
 Truyện cổ tích, ngụ ngôn kinh điển (Aesop, Grimm, Andersen, Perrault, dân gian Anh/Nga/Mỹ/Việt Nam) VietKids tự viết lại lời tiếng Anh theo cấp độ Mầm non → lớp 5, bám từ vựng Global Success. Mỗi câu một giọng đọc chậm, tô sáng câu và từng từ, chạm câu nào nghe câu đó, có bài học rút ra và 3 câu hỏi sau truyện.
 Cần: M2, M4, M6, M7, M12 (M8 nghe `story:read`). Màn: `/#/library`, `/#/library/<id>` · Mã: `app/modules/m15-library/` · Thử tự động: `tests/m15-library.test.ts`
 
+## Bộ sách trên kệ (mỗi cấp xếp theo thứ tự này)
+- 📗 **First reader** — sách tập đọc VietKids tự sáng tác (học cách làm của sách phân cấp, không chép): mỗi trang 1 câu mẫu lặp đổi 1 từ, trang cuối bất ngờ, tranh to, chữ to nhất (Mầm non 36px). Có bậc đọc Step 1/2/3 trong mỗi cấp. 13 cuốn Mầm non – lớp 2.
+- 🌱 **Good habits** — truyện nề nếp, đạo đức VietKids tự sáng tác, Pu và Lucky + bạn bè (chào hỏi, đánh răng, rửa tay, ăn rau, xin lỗi, lời kỳ diệu, chia sẻ, dọn đồ chơi, xếp hàng, trung thực, giúp việc nhà, an toàn giao thông, bạn mới, kiên trì, trả của rơi). 15 truyện Mầm non – lớp 3.
+- 🦊 Fable · 🏰 Fairy tale · 🌏 Folk tale · 🇻🇳 Viet Nam — truyện kinh điển kể lại (18 truyện).
+- 📅 **Story of the day** đầu kệ (`storyOfDay`): mỗi ngày một truyện đúng cấp của con, ưu tiên truyện chưa đọc.
+
 ## Nội dung
 - Viết truyện trong `tools/gen/library/stories.txt` (định dạng ở đầu file), chạy `python3 tools/gen/library.py` → `content/library/<id>/{pack,story}.json` (gói `lib-<id>`) + `app/modules/m15-library/stories.gen.ts` (danh mục kệ sách).
 - Mỗi câu khai trong `tts` của pack.json → workflow "Sinh giọng đọc" (Kokoro) tạo `audio/lNN.mp3`. Câu trùng (điệp khúc) dùng chung file. Lời nhân vật: giọng Pu / Lucky (`pu` / `sam`), còn lại người kể (`narrator`). Tốc độ: Mầm non 0.74 → lớp 5 0.86.
@@ -10,7 +16,7 @@ Cần: M2, M4, M6, M7, M12 (M8 nghe `story:read`). Màn: `/#/library`, `/#/libra
 - Chỉ dùng cốt truyện thuộc phạm vi công cộng; không chép lời bản dịch / phim (không dùng chi tiết riêng của Disney). Tên riêng Việt ép âm trong `NAMES` của library.py.
 
 ## Tranh và chữ
-- Tranh: `scene.tsx` vẽ SVG cảnh nền (`S:` / `P: [cảnh]` trong stories.txt) + emoji nhân vật xếp tự động (`layoutArt`): hậu tố `+` to, `-` nhỏ; `^` bay trên trời; `~` bong bóng cảm xúc trên đầu hình trước.
+- Tranh: `scene.tsx` vẽ SVG cảnh nền (thêm school, town, bath, kitchen, beach, zoo); `@pu`, `@lucky` = tranh linh vật thật (`S:` / `P: [cảnh]` trong stories.txt) + emoji nhân vật xếp tự động (`layoutArt`): hậu tố `+` to, `-` nhỏ; `^` bay trên trời; `~` bong bóng cảm xúc trên đầu hình trước.
 - Cỡ chữ theo cấp: Mầm non 30px, lớp 1 28, lớp 2 25, lớp 3 22, lớp 4 20, lớp 5 19.
 
 ## Danh sách hàm cố định

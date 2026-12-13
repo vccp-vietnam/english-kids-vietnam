@@ -8,7 +8,7 @@ import type { Child, Grade } from '../m07-profiles';
 import { addWords } from '../m12-vocab';
 import { STORIES } from './stories.gen';
 import { SceneView } from './scene';
-import { flatten, wordAt, LEVEL_EN, SERIES, type Story, type Item } from './types';
+import { flatten, wordAt, storyOfDay, LEVEL_EN, SERIES, SERIES_VI, type Series, type Story, type StoryMeta, type Item } from './types';
 import '../../ui/kit.css';
 import '../../ui/play.css';
 import './library.css';
@@ -44,30 +44,46 @@ export function Library(props: { child: Child; onBack: () => void; onOpen: (id: 
   }, [props.child.id]);
   const list = STORIES.filter((s) => s.level === lv);
   const read = STORIES.filter((s) => stars[s.pack]).length;
+  const myLv = props.child.level ?? props.child.grade ?? 'k';
+  const today = storyOfDay(STORIES, myLv, (s) => !!stars[s.pack]);
+  const order: Series[] = ['reader', 'values', 'fable', 'fairy', 'folk', 'vn'];
+  const groups = order.map((g) => [g, list.filter((s) => s.series === g)] as const).filter(([, l]) => l.length);
+  const open = (id: string) => { Audio.sfx('cham'); props.onOpen(id); };
+  const Book = ({ s }: { s: StoryMeta }) => (
+    <button class={`lib-book ${stars[s.pack] ? 'read' : ''}`} onClick={() => open(s.id)}>
+      <span class="cover">{s.emoji}</span>
+      <b>{s.title}</b>
+      <small>{s.titleVi}</small>
+      {s.step ? <span class="tag step">Step {s.step}</span> : <span class="tag">{SERIES[s.series]}</span>}
+      <span class="meta">{stars[s.pack] ? '⭐'.repeat(stars[s.pack]) : `${s.pages} pages`}</span>
+    </button>
+  );
   return (
     <div class="play lib">
       <Top title="🌳 Story Tree" onBack={props.onBack} right={<span class="lib-count" title="Truyện đã đọc">📚 {read}/{STORIES.length}</span>} />
+      {today && (
+        <button class="lib-today glass" onClick={() => open(today.id)}>
+          <span class="cover">{today.emoji}</span>
+          <span class="txt"><small>📅 Story of the day · Truyện hôm nay</small><b>{today.title}</b><i>{today.titleVi}</i></span>
+          <span class="go">▶</span>
+        </button>
+      )}
       <div class="lib-tabs" role="tablist">
         {LEVELS.map((g) => (
           <button role="tab" aria-selected={g === lv} class={g === lv ? 'on' : ''} onClick={() => { Audio.sfx('cham'); setLv(g); }}>
             {LEVEL_EN[g]}
-            {g === (props.child.level ?? props.child.grade) && <i>★</i>}
+            {g === myLv && <i>★</i>}
           </button>
         ))}
       </div>
-      <div class="shelf">
-        {list.map((s) => (
-          <button class={`lib-book ${stars[s.pack] ? 'read' : ''}`} onClick={() => { Audio.sfx('cham'); props.onOpen(s.id); }}>
-            <span class="cover">{s.emoji}</span>
-            <b>{s.title}</b>
-            <small>{s.titleVi}</small>
-            <span class="tag">{SERIES[s.series]}</span>
-            <span class="meta">{stars[s.pack] ? '⭐'.repeat(stars[s.pack]) : `${s.pages} pages`}</span>
-          </button>
-        ))}
-      </div>
+      {groups.map(([g, l]) => (
+        <section class="lib-group">
+          <h3><span>{SERIES[g]}</span><small>{SERIES_VI[g]}</small></h3>
+          <div class="shelf">{l.map((s) => <Book s={s} />)}</div>
+        </section>
+      ))}
       {!list.length && <p class="muted" style={{ textAlign: 'center' }}>More stories coming soon! 📚</p>}
-      <p class="note" style={{ textAlign: 'center' }}>Bố mẹ: truyện kể lại từ cổ tích, ngụ ngôn kinh điển (Aesop, Grimm, Andersen, Perrault, dân gian). Chạm câu nào nghe câu đó; nút 🇻🇳 hiện nghĩa tiếng Việt.</p>
+      <p class="note" style={{ textAlign: 'center' }}>Bố mẹ: sách tập đọc và truyện nề nếp do VietKids tự sáng tác; truyện cổ tích, ngụ ngôn kể lại từ bản kinh điển (Aesop, Grimm, Andersen, Perrault, dân gian). Mỗi ngày một truyện hôm nay đúng cấp của con. Chạm câu nào nghe câu đó; nút 🇻🇳 hiện nghĩa tiếng Việt.</p>
     </div>
   );
 }
@@ -104,7 +120,11 @@ export function StoryReader(props: { child: Child; storyId: string; onExit: () =
   const follow = useRef(true);
   const t0 = useRef(Date.now());
 
-  useEffect(() => { loadStory(props.storyId).then(setD, (e) => setErr(e.message)); }, [props.storyId]);
+  useEffect(() => {
+    // Đổi sang truyện khác: về bìa, xóa kết quả cũ.
+    setD(null); setErr(''); setPage(-1); setMode('read'); setResult(null); follow.current = true; t0.current = Date.now();
+    loadStory(props.storyId).then(setD, (e) => setErr(e.message));
+  }, [props.storyId]);
   useEffect(() => Audio.onState(setS), []);
   useEffect(() => { Audio.setListener(props.child.id); }, [props.child.id]);
 
@@ -195,7 +215,7 @@ export function StoryReader(props: { child: Child; storyId: string; onExit: () =
   const playing = mine && s.playing;
   const curWord = cur?.kind === 'line' ? wordAt(cur.text, pos.t, pos.d) : -1;
   return (
-    <div class={`play lib reader lv-${st.level}`}>
+    <div class={`play lib reader lv-${st.level} ser-${st.series ?? 'tale'}`}>
       <Top title={st.title} onBack={props.onExit} right={
         <div class="lib-tools">
           <button class={`tl ${text ? 'on' : ''}`} aria-label="Bật/tắt chữ" aria-pressed={text} onClick={() => setText(!text)}>Aa</button>

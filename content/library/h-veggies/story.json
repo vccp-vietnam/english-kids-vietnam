@@ -1,0 +1,185 @@
+{
+ "id": "h-veggies",
+ "pack": "lib-h-veggies",
+ "title": "Green Power",
+ "titleVi": "Sức mạnh rau xanh",
+ "emoji": "🥦",
+ "level": "k",
+ "origin": "VietKids Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Eat your vegetables. They make you strong!",
+  "vi": "Ăn rau nhé, rau giúp con khỏe mạnh!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "vegetables",
+   "vi": "rau củ",
+   "img": "🥦",
+   "audio": "audio/w-vegetables.mp3"
+  },
+  {
+   "word": "strong",
+   "vi": "khỏe",
+   "img": "💪",
+   "audio": "audio/w-strong.mp3"
+  },
+  {
+   "word": "carrot",
+   "vi": "cà rốt",
+   "img": "🥕",
+   "audio": "audio/w-carrot.mp3"
+  },
+  {
+   "word": "corn",
+   "vi": "ngô",
+   "img": "🌽",
+   "audio": "audio/w-corn.mp3"
+  },
+  {
+   "word": "eat",
+   "vi": "ăn",
+   "img": "🍽️",
+   "audio": "audio/w-eat.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "@pu 🥦+ ~😖",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "I don't like vegetables.",
+     "vi": "Tớ không thích rau.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky 🥦 🥕 🌽",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Look! I eat green, orange and yellow.",
+     "vi": "Nhìn này! Tớ ăn màu xanh, màu cam và màu vàng.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky+ ~💪 🪨+",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Vegetables make me strong!",
+     "vi": "Rau làm tớ khỏe!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@pu ~🤔 🥦+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu tries one little bite.",
+     "vi": "Pu thử một miếng nhỏ.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@pu ~😋 🥦",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Hmm, it's yummy!",
+     "vi": "Ừm, ngon ghê!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@pu+ ~💪 @lucky ⚽",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now Pu is strong too. He can kick the ball far!",
+     "vi": "Giờ Pu cũng khỏe. Pu sút bóng thật xa!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-veggies-q1",
+   "type": "choice",
+   "prompt": "What doesn't Pu like at first?",
+   "promptVi": "Lúc đầu Pu không thích gì?",
+   "img": "😖",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🍰"
+    },
+    {
+     "img": "🥦"
+    },
+    {
+     "img": "🍬"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-veggies-q2",
+   "type": "choice",
+   "prompt": "Vegetables make you...",
+   "promptVi": "Rau làm con…",
+   "img": "🥦",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "😢"
+    },
+    {
+     "img": "💪"
+    },
+    {
+     "img": "😴"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-veggies-q3",
+   "type": "choice",
+   "prompt": "Which one is a vegetable?",
+   "promptVi": "Cái nào là rau củ?",
+   "img": "🍽️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🍩"
+    },
+    {
+     "img": "🥕"
+    },
+    {
+     "img": "🍭"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "values"
+}

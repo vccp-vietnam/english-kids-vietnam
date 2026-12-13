@@ -1,0 +1,185 @@
+{
+ "id": "h-tidy",
+ "pack": "lib-h-tidy",
+ "title": "Toys Away!",
+ "titleVi": "Cất đồ chơi nào!",
+ "emoji": "🧸",
+ "level": "g1",
+ "origin": "VietKids Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "After you play, put your things back.",
+  "vi": "Chơi xong, hãy cất đồ về chỗ cũ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "toys",
+   "vi": "đồ chơi",
+   "img": "🧸",
+   "audio": "audio/w-toys.mp3"
+  },
+  {
+   "word": "tidy up",
+   "vi": "dọn dẹp",
+   "img": "🧹",
+   "audio": "audio/w-tidy-up.mp3"
+  },
+  {
+   "word": "box",
+   "vi": "cái hộp",
+   "img": "📦",
+   "audio": "audio/w-box.mp3"
+  },
+  {
+   "word": "floor",
+   "vi": "sàn nhà",
+   "img": "🟫",
+   "audio": "audio/w-floor.mp3"
+  },
+  {
+   "word": "messy",
+   "vi": "bừa bộn",
+   "img": "🌀",
+   "audio": "audio/w-messy.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "@pu 🧸 🚗 🧱 🪀 ⚽",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu plays with his toys. Cars, blocks, a teddy bear and a ball.",
+     "vi": "Pu chơi đồ chơi. Ô tô, khối xếp hình, gấu bông và quả bóng.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧸- 🚗- 🧱- 🪀- ⚽- 🌀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then he goes to eat. The toys are all on the floor.",
+     "vi": "Rồi Pu đi ăn. Đồ chơi vương đầy sàn nhà.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👴+ ~😫 🚗-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa comes in. Oops! He steps on a car.",
+     "vi": "Ông đi vào. Ối! Ông giẫm phải ô tô.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu ~😟 👴",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Grandpa, are you OK? I'm sorry!",
+     "vi": "Ông ơi, ông có sao không ạ? Cháu xin lỗi!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu 🧸 🚗 📦+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu puts the toys in the box, one by one.",
+     "vi": "Pu cất từng món đồ chơi vào hộp.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu ~😊 📦+ 👴 ~👍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The floor is clean. \"Good boy, Pu!\" says Grandpa.",
+     "vi": "Sàn nhà sạch sẽ. \"Cháu ngoan lắm Pu!\" ông khen.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-tidy-q1",
+   "type": "choice",
+   "prompt": "Where are the toys?",
+   "promptVi": "Đồ chơi ở đâu?",
+   "img": "🧸",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🛏️"
+    },
+    {
+     "img": "🌳"
+    },
+    {
+     "img": "🟫"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-tidy-q2",
+   "type": "choice",
+   "prompt": "Who steps on a car?",
+   "promptVi": "Ai giẫm phải ô tô?",
+   "img": "🚗",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐶"
+    },
+    {
+     "img": "👴"
+    },
+    {
+     "img": "🐱"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-tidy-q3",
+   "type": "choice",
+   "prompt": "Where does Pu put the toys?",
+   "promptVi": "Pu cất đồ chơi vào đâu?",
+   "img": "🧹",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🚪"
+    },
+    {
+     "img": "📦"
+    },
+    {
+     "img": "🛏️"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "values"
+}

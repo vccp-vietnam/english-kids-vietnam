@@ -1,0 +1,194 @@
+{
+ "id": "r-i-like",
+ "pack": "lib-r-i-like",
+ "title": "I Like Fruit",
+ "titleVi": "Tớ thích hoa quả",
+ "emoji": "🍉",
+ "level": "k",
+ "origin": "VietKids Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Fruit is yummy and good for you!",
+  "vi": "Hoa quả ngon và tốt cho sức khỏe!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "mango",
+   "vi": "quả xoài",
+   "img": "🥭",
+   "audio": "audio/w-mango.mp3"
+  },
+  {
+   "word": "grapes",
+   "vi": "quả nho",
+   "img": "🍇",
+   "audio": "audio/w-grapes.mp3"
+  },
+  {
+   "word": "watermelon",
+   "vi": "dưa hấu",
+   "img": "🍉",
+   "audio": "audio/w-watermelon.mp3"
+  },
+  {
+   "word": "like",
+   "vi": "thích",
+   "img": "❤️",
+   "audio": "audio/w-like.mp3"
+  },
+  {
+   "word": "fruit",
+   "vi": "hoa quả",
+   "img": "🍓",
+   "audio": "audio/w-fruit.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "@lucky 🥭+",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "I like mangoes.",
+     "vi": "Tớ thích xoài.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky 🍇+",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "I like grapes.",
+     "vi": "Tớ thích nho.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky 🍌+",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "I like bananas.",
+     "vi": "Tớ thích chuối.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky 🍉+",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "I like watermelon.",
+     "vi": "Tớ thích dưa hấu.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@pu 🥕+ ~🤔",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Do you like carrots?",
+     "vi": "Cậu có thích cà rốt không?",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky ~🤢 🥕-",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "No! Carrots are not fruit!",
+     "vi": "Không! Cà rốt đâu phải hoa quả!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@pu ~😆 @lucky ~😆 🍓 🍇 🍉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They laugh and eat fruit together.",
+     "vi": "Hai bạn cười vang và cùng ăn hoa quả.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "r-i-like-q1",
+   "type": "choice",
+   "prompt": "What does Lucky like?",
+   "promptVi": "Lucky thích gì?",
+   "img": "❤️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🍉"
+    },
+    {
+     "img": "🧅"
+    },
+    {
+     "img": "🥕"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "r-i-like-q2",
+   "type": "choice",
+   "prompt": "Is a carrot a fruit?",
+   "promptVi": "Cà rốt có phải hoa quả không?",
+   "img": "🥕",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "👎"
+    },
+    {
+     "img": "👍"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "r-i-like-q3",
+   "type": "choice",
+   "prompt": "Which one is grapes?",
+   "promptVi": "Đâu là quả nho?",
+   "img": "🍇",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🍌"
+    },
+    {
+     "img": "🍇"
+    },
+    {
+     "img": "🥭"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "reader"
+}
