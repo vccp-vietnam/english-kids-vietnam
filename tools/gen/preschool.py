@@ -63,7 +63,7 @@ def build(t):
     repeat = []
     for i, it in enumerate(t['R'].split(';')):
         s, e = [x.strip() for x in it.split('=')]
-        repeat.append({'id': f'sp-{i + 1}', 'type': 'speak', 'prompt': 'Say it!', 'say': s, 'audio': say(s, voice='pu' if i % 2 == 0 else 'sam', name=f's{i + 1}'), 'img': e})
+        repeat.append({'id': f'sp-{i + 1}', 'type': 'speak', 'prompt': 'Say it!', 'say': s, 'audio': say(s, voice='narrator' if i % 2 == 0 else 'sam', name=f's{i + 1}'), 'img': e})
     tpr = []
     for i, it in enumerate(t['T'].split(';')):
         e, text, mv = [x.strip() for x in it.split('|')]

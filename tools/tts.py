@@ -5,7 +5,7 @@ Chạy trên GitHub Actions (quy trình "Sinh giọng đọc"). Mỗi gói khai 
 Chant/bài thơ: viết mỗi câu một dòng ("\n") và khai "pause" (giây) → mỗi dòng đọc riêng, nghỉ đúng nhịp giữa các dòng.
 Chỉ đọc câu mới hoặc câu đã sửa (so dấu vân tay trong audio/.tts.json).
 """
-import glob, hashlib, json, os, subprocess, sys
+import glob, hashlib, json, os, re, subprocess, sys
 
 VOICES = {  # giọng Kokoro (Anh-Mỹ) cho từng nhân vật, tốc độ mặc định
     'pu': ('am_puck', 0.95),        # Pu: bạn trai
@@ -14,9 +14,65 @@ VOICES = {  # giọng Kokoro (Anh-Mỹ) cho từng nhân vật, tốc độ mặ
 }
 SR = 24000
 
+# ---- Chuẩn hóa phát âm (đã soát bằng misaki G2P cho toàn bộ câu) ----
+# Cú pháp [chữ](/âm/) = ép máy đọc đúng âm (ký hiệu misaki, Anh-Mỹ).
+LEX = {  # từ/cụm → âm chuẩn
+    'live': 'lˈɪv', 'lives': 'lˈɪvz',            # động từ "sống" (máy hay đọc /laɪv/)
+    'close': 'klˈOz',                            # "đóng" (máy đọc /kloʊs/ khi đứng một mình)
+    'Shh': 'ʃʃʃ',
+    'Hoi An': 'hˈY ˈɑn', 'Hoa Binh': 'hwˈɑ bˈɪŋ', 'Le Loi': 'lˈA lˈY', 'Tran Phu': 'ʧˈɑn fˈu',
+    'Hue': 'hwˈA', 'banh chung': 'bˈæn ʧˈʊŋ', 'Viet Nam': 'vjˈɛt nˈɑm', 'Ha Noi': 'hˈɑ nˈY',
+}
+LETTER = dict(zip('ABCDEFGHIJKLMNOPQRSTUVWXYZ',
+                  ['ˈA', 'bˈi', 'sˈi', 'dˈi', 'ˈi', 'ˈɛf', 'ʤˈi', 'ˈAʧ', 'ˈI', 'ʤˈA', 'kˈA', 'ˈɛl', 'ˈɛm', 'ˈɛn', 'ˈO',
+                   'pˈi', 'kjˈu', 'ˈɑɹ', 'ˈɛs', 'tˈi', 'jˈu', 'vˈi', 'dˈʌbᵊlju', 'ˈɛks', 'wˈI', 'zˈi']))
+KEEP_CAPS = {'OK', 'ROAR', 'I'}
+UNIT = {'cm': 'centimetre', 'mm': 'millimetre', 'dm': 'decimetre', 'km': 'kilometre', 'm': 'metre',
+        'kg': 'kilogram', 'g': 'gram', 'ml': 'millilitre', 'l': 'litre'}
+
+
+def spell(word):
+    return f'[{word}](/' + ' '.join(LETTER[c] for c in word) + '/)'
+
+
+def normalize(text):
+    """Câu đưa vào máy đọc: sửa số, đơn vị, chữ viết tắt, tên riêng, từ đồng hình."""
+    keep = []
+    def stash(m):  # giữ nguyên phần [..](/../) đã ép âm
+        keep.append(m.group(0)); return f'\x00{len(keep) - 1}\x00'
+    t = re.sub(r'\[[^\]]+\]\(/[^)]+/\)', stash, text)
+    while re.search(r'(?<=\d) (?=\d{3}\b)', t):          # 45 300 → 45300 (cách nhóm số kiểu Việt)
+        t = re.sub(r'(?<=\d) (?=\d{3}\b)', '', t)
+    def thousands(m):  # 1500 → "1 thousand 500" (máy hay đọc "fifteen hundred"); năm 1900–2099 giữ nguyên
+        n = int(m.group(0))
+        if 1900 <= n <= 2099 and not re.match(r' ?(kg|g|m|km|cm|ml|l|dong|people|students)\b', t[m.end():]):
+            return m.group(0)
+        return f'{n // 1000} thousand' + (f' {n % 1000}' if n % 1000 else '')
+    t = re.sub(r'(?<![\d.,])\d{4}(?![\d.,])', thousands, t)
+    t = re.sub(r'\b(\d+(?:\.\d+)?) ?(cm|mm|dm|km|kg|ml|m|g|l)\b(?![²³/])',
+               lambda m: m.group(1) + ' ' + UNIT[m.group(2)] + ('' if m.group(1) == '1' else 's'), t)
+    for k in sorted(LEX, key=len, reverse=True):
+        t = re.sub(r'(?<![\w\[])' + re.escape(k) + r'(?![\w\]])', lambda m: stash_ph(m.group(0), LEX[k], keep), t)
+    if not re.search(r'\b(yesterday|last|ago)\b', t):    # "read" hiện tại /riːd/
+        t = re.sub(r'\bread\b', lambda m: stash_ph('read', 'ɹˈid', keep), t)
+    # Chữ viết tắt, số La Mã, tên điểm (AB, IT, PE, VII) → đọc từng chữ cái
+    t = re.sub(r'\b[A-Z]{2,4}\b', lambda m: m.group(0) if m.group(0) in KEEP_CAPS else stash_ph(m.group(0), None, keep), t)
+    # Chữ "A" là tên điểm/đỉnh (point A, from A to B) — không phải mạo từ
+    t = re.sub(r'\b(point|from|and|to|line|side|angle|corner|vertex|segment) A\b', lambda m: m.group(1) + ' ' + stash_ph('A', None, keep), t, flags=re.I)
+    t = re.sub(r'\bA(?=[,.!?]| (?:to|and|is)\b)', lambda m: stash_ph('A', None, keep), t)
+    t = t.strip()
+    if t and len(t.split()) <= 3 and t[-1] not in '.!?':   # từ đơn: thêm dấu chấm cho ngữ điệu tự nhiên, không bị cụt
+        t += '.'
+    return re.sub(r'\x00(\d+)\x00', lambda m: keep[int(m.group(1))], t)
+
+
+def stash_ph(word, ph, keep):
+    keep.append(f'[{word}](/{ph}/)' if ph else spell(word))
+    return f'\x00{len(keep) - 1}\x00'
+
 def fingerprint(t):
     v, sp = VOICES[t['voice']]
-    key = [t['text'], v, t.get('speed', sp)] + ([t['pause']] if t.get('pause') else [])
+    key = [normalize(t['text']), v, t.get('speed', sp)] + ([t['pause']] if t.get('pause') else [])
     return hashlib.sha1(json.dumps(key).encode()).hexdigest()[:12]
 
 def main(root='content'):
@@ -46,11 +102,11 @@ def main(root='content'):
         if t.get('pause'):
             gap = np.zeros(int(SR * float(t['pause'])), dtype=np.float32)
             parts = []
-            for line in [x.strip() for x in t['text'].split('\n') if x.strip()]:
+            for line in [normalize(x) for x in t['text'].split('\n') if x.strip()]:
                 parts += [np.asarray(a, dtype=np.float32) for _, _, a in pipe(line, voice=voice, speed=t.get('speed', sp))] + [gap]
             chunks = parts[:-1]
         else:
-            chunks = [np.asarray(a, dtype=np.float32) for _, _, a in pipe(t['text'], voice=voice, speed=t.get('speed', sp))]
+            chunks = [np.asarray(a, dtype=np.float32) for _, _, a in pipe(normalize(t['text']), voice=voice, speed=t.get('speed', sp))]
         audio = np.concatenate([pad, *chunks, pad])
         peak = float(np.abs(audio).max()) or 1.0
         pcm = (audio / peak * 0.9 * 32767).astype(np.int16).tobytes()

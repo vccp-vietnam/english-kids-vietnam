@@ -26,6 +26,29 @@ GRADES = ['g1', 'g2', 'g3', 'g4', 'g5']
 CHANT_SPEED = {'k': 0.72, 'g1': 0.72, 'g2': 0.75, 'g3': 0.78, 'g4': 0.8, 'g5': 0.8}
 CHANT_PAUSE = {'k': 0.8, 'g1': 0.8, 'g2': 0.75, 'g3': 0.7, 'g4': 0.6, 'g5': 0.6}
 
+# Âm phonics (ký hiệu IPA ở dòng H) → cách máy đọc âm đó (ký hiệu Kokoro/misaki, giọng Anh-Mỹ).
+# Phụ âm bật (b, d, g...) thêm /ə/ rất ngắn để nghe được; âm kéo dài (m, s, f...) đọc kéo.
+SOUND = {'b': 'bə', 'd': 'də', 'g': 'ɡə', 'p': 'pə', 't': 'tə', 'k': 'kə', 'dʒ': 'ʤə', 'tʃ': 'ʧə', 'h': 'hə',
+         'w': 'wə', 'j': 'jə', 'r': 'ɹə', 'kw': 'kwə', 'ks': 'ks', 'm': 'mm', 'n': 'nn', 'l': 'll', 's': 'ss',
+         'z': 'zz', 'f': 'ff', 'v': 'vv', 'ʃ': 'ʃʃ', 'æ': 'æ', 'e': 'ɛ', 'ɪ': 'ɪ', 'ɒ': 'ɑ', 'ʌ': 'ʌ',
+         'eɪ': 'A', 'aɪ': 'I', 'iː': 'i', 'uː': 'u'}
+
+
+def unit_sound(h):
+    """'Âm /b/ – chữ b | ...' → ('b', 'bə'); chỉ các bài một âm – một chữ."""
+    m = re.match(r'Âm /([^/]+)/ – chữ (\w+)', h)
+    return (m.group(2), SOUND[m.group(1)]) if m and m.group(1) in SOUND else None
+
+
+def sound_line(line, snd):
+    """Trong chant, chữ cái đứng riêng ('B, b, ball!') đọc thành ÂM, không đọc tên chữ cái."""
+    if not snd:
+        return line
+    letters, ph = snd
+    alt = re.escape(letters) + ('|' + re.escape(letters[0]) if len(letters) > 1 else '')
+    return re.sub(r'\b(%s)\b(?=[,!.])' % alt, lambda m: f'[{m.group(1)}](/{ph}/)', line, flags=re.I)
+
+
 NOTE = ('Bám tên Unit và từ vựng cơ bản của Tiếng Anh {g} Global Success; lời, hội thoại, chant, bài tập tự soạn '
         '(không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.')
 
@@ -111,6 +134,7 @@ def build(g, u):
                      'sentence': sent, 'choices': [c.strip() for c in ch.split('/')], 'answer': int(ans)})
 
     ptitle, pnote, plist = [x.strip() for x in u['H'].split('|')]
+    snd = unit_sound(ptitle)
     groups = {}
     for it in plist.split(','):
         grp, w, e = [x.strip() for x in it.split(':')]
@@ -131,14 +155,16 @@ def build(g, u):
     for key in keys:
         w, e = groups[key][-1]
         k += 1
+        model = say(f'[{snd[0]}](/{snd[1]}/).\n[{snd[0]}](/{snd[1]}/).\n{w}.', speed=0.72, name='ps-' + slug(w), pause=0.45) \
+            if snd and key == keys[0] else say(w, speed=0.75, name='p-' + slug(w))
         phon.append({'id': f'ph-{k}', 'type': 'speak', 'prompt': 'Listen and say.', 'promptVi': 'Nghe rồi nói theo.', 'img': e,
-                     'audio': say(w, speed=0.75, name='p-' + slug(w)), 'say': w})
+                     'audio': model, 'say': w})
 
     speak = []
     for i, s in enumerate(u['S']):
         who, _, rest = s.partition(':')
         en, vi, img = [x.strip() for x in rest.split('=')]
-        speak.append({'id': f'sp-{i + 1}', 'type': 'speak', 'img': img, 'audio': say(en, voice=who.strip(), name=f's{i + 1}'), 'say': en, 'promptVi': vi})
+        speak.append({'id': f'sp-{i + 1}', 'type': 'speak', 'img': img, 'audio': say(en, voice='narrator', name=f's{i + 1}'), 'say': en, 'promptVi': vi})
 
     game = []
     for i, q in enumerate(u['G']):
@@ -155,7 +181,7 @@ def build(g, u):
 
     steps = [
         {'kind': 'warmup', 'icon': '🎵', 'title': 'Chant', 'vi': 'Khởi động: hát nói',
-         'chant': {'audio': say('\n'.join(chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g]), 'lines': chant}},
+         'chant': {'audio': say('\n'.join(sound_line(x, snd) for x in chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g]), 'lines': chant}},
         {'kind': 'vocab', 'icon': '🃏', 'title': 'Words', 'vi': 'Từ vựng', 'activities': vocab},
         {'kind': 'patterns', 'icon': '💬', 'title': 'Talk', 'vi': 'Mẫu câu', 'dialogue': dialog, 'activities': talk},
         {'kind': 'phonics', 'icon': '🔤', 'title': 'Sounds', 'vi': ptitle, 'note': pnote, 'activities': phon},

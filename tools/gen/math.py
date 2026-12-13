@@ -52,7 +52,9 @@ def speakable(t):
     t = re.sub(r'(\d) ?l\b', r'\1 litres', t)
     for a, b in (('−', ' minus '), ('×', ' times '), ('÷', ' divided by '), ('+', ' plus '), ('=', ' equals '), ('…', '...'), ('’', "'")):
         t = t.replace(a, b)
+    t = re.sub(r'"[^"]*[^\x00-\x7f][^"]*"', 'this', t)      # nghĩa tiếng Việt trong ngoặc: máy Anh không đọc được
     t = ''.join(ch for ch in t if ord(ch) < 128)
+    t = re.sub(r'\?[\s\d]+$', '?', t)                        # số liệu biểu đồ còn sót sau câu hỏi
     return re.sub(r'\s+', ' ', t).strip()
 
 
@@ -152,7 +154,7 @@ def build(g, u, vi):
     for i, s in enumerate(u['S']):
         parts = s.split(' = ')
         sy, im, acc = parts[0].strip(), ' = '.join(parts[1:-1]).strip(), parts[-1].strip()
-        a = {'id': f'sp-{i + 1}', 'type': 'speak', 'img': im, 'say': sy, 'audio': say(sy, 'pu', 0.85, f's{i + 1}')}
+        a = {'id': f'sp-{i + 1}', 'type': 'speak', 'img': im, 'say': sy, 'audio': say(sy, 'sam', 0.85, f's{i + 1}')}
         if acc:
             a['accept'] = [x.strip() for x in acc.split('/')]
         speak.append(a)
