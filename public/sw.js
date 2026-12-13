@@ -1,4 +1,4 @@
-/* VietKids service worker (M4). Bản chính và bản thử mỗi bản một worker, một bộ nhớ đệm riêng. */
+/* VietKids English service worker (M4). Bản chính và bản thử mỗi bản một worker, một bộ nhớ đệm riêng. */
 const SCOPE = new URL(self.registration.scope).pathname; // ví dụ /english-kids-vietnam/ hoặc .../beta/
 const BETA = /\/beta\/$/.test(SCOPE);
 const PACKS = BETA ? 'vk-beta-packs-v1' : 'vk-packs-v1';

@@ -11,8 +11,8 @@ export function ConsentAsk() {
   const pick = (v: boolean) => { I.setConsent(v); setShow(false); };
   return (
     <section class="bk-card bk-tip">
-      <h3>📈 Chia sẻ tiến độ học tập với VietKids?</h3>
-      <p>Khi bố mẹ đồng ý, app gửi <b>tiến độ học tập</b> của con về đội ngũ VietKids. Nhờ đó đội ngũ biết bài nào con thích, bài nào còn khó, để làm các bài tiếp theo hợp với các con hơn.</p>
+      <h3>📈 Chia sẻ tiến độ học tập với VietKids English?</h3>
+      <p>Khi bố mẹ đồng ý, app gửi <b>tiến độ học tập</b> của con về đội ngũ VietKids English. Nhờ đó đội ngũ biết bài nào con thích, bài nào còn khó, để làm các bài tiếp theo hợp với các con hơn.</p>
       <p class="bk-muted">{WHAT}</p>
       <ProvincePick />
       <div class="bk-row2">
@@ -41,14 +41,14 @@ export function ConsentSwitch() {
   );
 }
 
-/** Tab Góp ý: chấm điểm + viết vài dòng, gửi thẳng về đội ngũ VietKids. */
+/** Tab Góp ý: chấm điểm + viết vài dòng, gửi thẳng về đội ngũ VietKids English. */
 export function FeedbackTab() {
   const [rating, setRating] = useState(0);
   const [text, setText] = useState('');
   const [contact, setContact] = useState('');
   const [state, setState] = useState<'' | 'sending' | 'ok' | 'err'>('');
   if (!I.enabled()) return <section class="bk-card"><h3>💬 Góp ý</h3><p class="bk-muted">Phần góp ý sẽ mở trong bản cập nhật tới.</p></section>;
-  if (state === 'ok') return <section class="bk-card"><h3>💚 Cảm ơn bố mẹ!</h3><p>Góp ý đã gửi tới đội ngũ VietKids. {contact ? 'Chúng tôi sẽ liên hệ lại khi cần.' : ''}</p><button class="bk-btn ghost" onClick={() => { setText(''); setRating(0); setState(''); }}>Gửi góp ý khác</button></section>;
+  if (state === 'ok') return <section class="bk-card"><h3>💚 Cảm ơn bố mẹ!</h3><p>Góp ý đã gửi tới đội ngũ VietKids English. {contact ? 'Chúng tôi sẽ liên hệ lại khi cần.' : ''}</p><button class="bk-btn ghost" onClick={() => { setText(''); setRating(0); setState(''); }}>Gửi góp ý khác</button></section>;
   const send = async () => {
     if (!rating && text.trim().length < 3) return;
     setState('sending');
@@ -56,7 +56,7 @@ export function FeedbackTab() {
   };
   return (
     <section class="bk-card">
-      <h3>💬 Góp ý cho VietKids</h3>
+      <h3>💬 Góp ý cho VietKids English</h3>
       <p class="bk-muted">Con thích gì, chỗ nào khó, bài nào lỗi, bố mẹ muốn có thêm gì… Mỗi góp ý đều được đọc.</p>
       <p style={{ margin: '8px 0 4px' }}><b>Con và bố mẹ thấy app thế nào?</b></p>
       <div class="bk-stars">{[1, 2, 3, 4, 5].map((k) => <button aria-label={`${k} sao`} class={k <= rating ? 'on' : ''} onClick={() => setRating(k)}>{['😣', '😕', '🙂', '😀', '🤩'][k - 1]}</button>)}</div>

@@ -34,7 +34,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Chào hỏi nào!",
   "emoji": "👋",
   "level": "k",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 6,
   "lines": 7
  },
@@ -46,7 +46,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Đánh răng nào!",
   "emoji": "🪥",
   "level": "k",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 6,
   "lines": 6
  },
@@ -58,7 +58,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Rửa tay thôi!",
   "emoji": "🧼",
   "level": "k",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 6,
   "lines": 6
  },
@@ -70,7 +70,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Sức mạnh rau xanh",
   "emoji": "🥦",
   "level": "k",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 6,
   "lines": 6
  },
@@ -82,7 +82,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Con thấy màu sắc",
   "emoji": "🌈",
   "level": "k",
-  "originVi": "Sách tập đọc VietKids tự sáng tác",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7,
   "step": 1
@@ -95,7 +95,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Tớ làm được!",
   "emoji": "💪",
   "level": "k",
-  "originVi": "Sách tập đọc VietKids tự sáng tác",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7,
   "step": 1
@@ -108,7 +108,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Khuôn mặt của tớ",
   "emoji": "😊",
   "level": "k",
-  "originVi": "Sách tập đọc VietKids tự sáng tác",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 6,
   "lines": 6,
   "step": 1
@@ -121,7 +121,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Một, hai, ba",
   "emoji": "🔢",
   "level": "k",
-  "originVi": "Sách tập đọc VietKids tự sáng tác",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7,
   "step": 2
@@ -134,7 +134,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Pu đâu rồi?",
   "emoji": "🙈",
   "level": "k",
-  "originVi": "Sách tập đọc VietKids tự sáng tác",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7,
   "step": 2
@@ -147,7 +147,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Tớ thích hoa quả",
   "emoji": "🍉",
   "level": "k",
-  "originVi": "Sách tập đọc VietKids tự sáng tác",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7,
   "step": 2
@@ -196,7 +196,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Tớ xin lỗi",
   "emoji": "🙏",
   "level": "g1",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 7,
   "lines": 8
  },
@@ -208,7 +208,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Những lời kỳ diệu",
   "emoji": "💖",
   "level": "g1",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7
  },
@@ -220,7 +220,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Cùng chia sẻ",
   "emoji": "🍪",
   "level": "g1",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 6,
   "lines": 6
  },
@@ -232,7 +232,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Cất đồ chơi nào!",
   "emoji": "🧸",
   "level": "g1",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 6,
   "lines": 6
  },
@@ -244,7 +244,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Ở sở thú",
   "emoji": "🦁",
   "level": "g1",
-  "originVi": "Sách tập đọc VietKids tự sáng tác",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7,
   "step": 1
@@ -257,7 +257,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Gia đình tớ",
   "emoji": "👨‍👩‍👧",
   "level": "g1",
-  "originVi": "Sách tập đọc VietKids tự sáng tác",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7,
   "step": 1
@@ -270,7 +270,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Trời hôm nay thế nào?",
   "emoji": "🌦️",
   "level": "g1",
-  "originVi": "Sách tập đọc VietKids tự sáng tác",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 6,
   "lines": 6,
   "step": 2
@@ -283,7 +283,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Lucky đói bụng",
   "emoji": "😋",
   "level": "g1",
-  "originVi": "Sách tập đọc VietKids tự sáng tác",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7,
   "step": 3
@@ -332,7 +332,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Chờ đến lượt",
   "emoji": "🛝",
   "level": "g2",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7
  },
@@ -344,7 +344,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Chiếc bình vỡ",
   "emoji": "🏺",
   "level": "g2",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 8,
   "lines": 8
  },
@@ -356,7 +356,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Những người giúp việc nhỏ",
   "emoji": "🧹",
   "level": "g2",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7
  },
@@ -368,7 +368,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Dừng lại, nhìn, nghe",
   "emoji": "🚦",
   "level": "g2",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7
  },
@@ -380,7 +380,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Một ngày bận rộn của Pu",
   "emoji": "⏰",
   "level": "g2",
-  "originVi": "Sách tập đọc VietKids tự sáng tác",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 8,
   "lines": 8,
   "step": 1
@@ -393,7 +393,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Một ngày ở biển",
   "emoji": "🏖️",
   "level": "g2",
-  "originVi": "Sách tập đọc VietKids tự sáng tác",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7,
   "step": 2
@@ -406,7 +406,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Hạt mầm bé nhỏ",
   "emoji": "🌱",
   "level": "g2",
-  "originVi": "Sách tập đọc VietKids tự sáng tác",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 8,
   "lines": 8,
   "step": 3
@@ -467,7 +467,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Bạn mới",
   "emoji": "🤝",
   "level": "g3",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 7,
   "lines": 8
  },
@@ -479,7 +479,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Lucky tập bay",
   "emoji": "🪽",
   "level": "g3",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 8,
   "lines": 9
  },
@@ -491,7 +491,7 @@ export const STORIES: StoryMeta[] = [
   "titleVi": "Chiếc ví bị đánh rơi",
   "emoji": "👛",
   "level": "g3",
-  "originVi": "Truyện nề nếp VietKids tự sáng tác",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 8,
   "lines": 8
  },

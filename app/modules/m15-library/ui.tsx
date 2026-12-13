@@ -83,7 +83,7 @@ export function Library(props: { child: Child; onBack: () => void; onOpen: (id: 
         </section>
       ))}
       {!list.length && <p class="muted" style={{ textAlign: 'center' }}>More stories coming soon! 📚</p>}
-      <p class="note" style={{ textAlign: 'center' }}>Bố mẹ: sách tập đọc và truyện nề nếp do VietKids tự sáng tác; truyện cổ tích, ngụ ngôn kể lại từ bản kinh điển (Aesop, Grimm, Andersen, Perrault, dân gian). Mỗi ngày một truyện hôm nay đúng cấp của con. Chạm câu nào nghe câu đó; nút 🇻🇳 hiện nghĩa tiếng Việt.</p>
+      <p class="note" style={{ textAlign: 'center' }}>Bố mẹ: sách tập đọc và truyện nề nếp do VietKids English tự sáng tác; truyện cổ tích, ngụ ngôn kể lại từ bản kinh điển (Aesop, Grimm, Andersen, Perrault, dân gian). Mỗi ngày một truyện hôm nay đúng cấp của con. Chạm câu nào nghe câu đó; nút 🇻🇳 hiện nghĩa tiếng Việt.</p>
     </div>
   );
 }
@@ -133,7 +133,7 @@ export function StoryReader(props: { child: Child; storyId: string; onExit: () =
     id: `${d.story.id}-${i}`,
     title: it.kind === 'line' ? `${d.story.title} · ${it.page + 1}/${d.story.pages.length}` : d.story.title,
     src: fileUrl(d.pack, it.audio),
-    artist: 'VietKids · Story Tree',
+    artist: 'VietKids English · Story Tree',
     artwork: `${base}img/pu.svg`,
   })) : []), [d, items]);
   const mine = !!tracks.length && s.queue.length === tracks.length && s.queue[0]?.src === tracks[0]?.src;

@@ -191,7 +191,7 @@ export function KinderListen(props: { child: Child; packId: string; onExit: () =
   useEffect(() => { Audio.setListener(props.child.id); }, [props.child.id]);
   if (err) return <div class="play"><Top title="Oops" onBack={props.onExit} /><p class="msg">Chưa tải được bài: {err}</p></div>;
   if (!d) return <div class="play"><p class="muted" style={{ textAlign: 'center' }}>Loading… 🎧</p></div>;
-  const tracks: Audio.Track[] = d.tracks.map((t) => ({ id: t.id, title: t.title, src: fileUrl(d.pack, t.audio), artist: `VietKids · ${d.lesson.title}`, artwork: `${base}img/pu.svg` }));
+  const tracks: Audio.Track[] = d.tracks.map((t) => ({ id: t.id, title: t.title, src: fileUrl(d.pack, t.audio), artist: `VietKids English · ${d.lesson.title}`, artwork: `${base}img/pu.svg` }));
   const mine = s.queue.length && s.queue[0]?.src === tracks[0]?.src;
   const start = (i: number) => { Audio.setRepeat('all'); Audio.setQueue(tracks, i); };
   return (

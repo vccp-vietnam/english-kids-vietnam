@@ -43,7 +43,7 @@ const manifest = (): Plugin => ({
     const f = join(root, 'dist', 'manifest.webmanifest');
     if (!existsSync(f) || !/\/beta\/?$/.test(process.env.VITE_BASE ?? '')) return;
     const m = JSON.parse(readFileSync(f, 'utf8'));
-    m.name = 'VietKids Beta'; m.short_name = 'VietKids β';
+    m.name = 'VietKids English Beta'; m.short_name = 'VietKids English β';
     writeFileSync(f, JSON.stringify(m));
   },
 });

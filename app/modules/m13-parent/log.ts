@@ -110,7 +110,7 @@ export const WHATS_NEW: { version: string; date: string; items: string[] }[] = [
   { version: APP_VERSION, date: '13/12/2026', items: [
     'Tủ quà 🎁: con tích ngọc chăm chỉ để đổi quà, quà đẹp cần học đều nhiều ngày; bố mẹ thêm được quà thật trong Sổ liên lạc → Tủ quà.',
     'Bài ôn tập Review (rương báu 🎁) sau mỗi cụm Unit, như sách Global Success.',
-    'Tab Góp ý trong Sổ liên lạc; bố mẹ có thể đồng ý chia sẻ tiến độ học tập của con với đội ngũ VietKids.',
+    'Tab Góp ý trong Sổ liên lạc; bố mẹ có thể đồng ý chia sẻ tiến độ học tập của con với đội ngũ VietKids English.',
     'Làng Mầm Non đủ 12 chủ đề; Tiếng Anh lớp 1–5 đủ 92 Unit theo Global Success; Đảo Toán tiếng Anh Mầm non – lớp 5 bám Kết nối tri thức.',
     'Cây truyện: truyện cổ tích, ngụ ngôn, sách tập đọc phân cấp và truyện nề nếp Pu & Lucky, có "Truyện hôm nay".',
     'Linh vật mới Lucky (rồng-mèo xanh) cùng chó Pu. Giọng đọc chuẩn Mỹ, chant đọc chậm từng dòng.',

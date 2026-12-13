@@ -1,4 +1,4 @@
-/** Màn "Thêm VietKids ra màn hình chính": hướng dẫn theo từng loại máy. */
+/** Màn "Thêm VietKids English ra màn hình chính": hướng dẫn theo từng loại máy. */
 import { useEffect, useState } from 'preact/hooks';
 import { platform, promptInstall, onInstallChange, markAsked, type Platform } from './install';
 
@@ -12,9 +12,9 @@ export function InstallScreen(p: { onDone: () => void; light?: boolean }) {
   return (
     <div class={`panel glass install ${p.light ? 'light' : ''}`}>
       <img src={`${base}img/icon-192.png`} alt="" width={96} height={96} style={{ borderRadius: '22px', boxShadow: '0 0 30px rgba(125,249,255,.45)' }} />
-      <h1 class="title-kid" style={{ fontSize: '26px' }}>Thêm VietKids ra màn hình chính</h1>
+      <h1 class="title-kid" style={{ fontSize: '26px' }}>Thêm VietKids English ra màn hình chính</h1>
       <p>Lần sau con và bố mẹ chỉ cần chạm biểu tượng Pu để vào học, không phải mở trình duyệt gõ địa chỉ. Học được cả khi không có mạng.</p>
-      {pf === 'installed' && <p class="ok">✅ VietKids đã có trên màn hình chính.</p>}
+      {pf === 'installed' && <p class="ok">✅ VietKids English đã có trên màn hình chính.</p>}
       {pf === 'prompt' && (
         <button class="btn lime wide" style={{ fontSize: '20px' }} onClick={async () => { const ok = await promptInstall(); setMsg(ok ? '✅ Đã thêm! Biểu tượng Pu ở màn hình chính.' : 'Chưa thêm. Bố mẹ có thể thêm sau trong Sổ liên lạc.'); if (ok) setTimeout(p.onDone, 1200); }}>
           📲 Thêm ra màn hình chính

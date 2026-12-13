@@ -31,7 +31,7 @@ export function SendTransfer() {
         <h3>📤 Gửi dữ liệu sang máy khác</h3>
         <p>Dùng khi đi du lịch, đổi điện thoại, hoặc cho con học trên máy tính bảng. Không cần mạng, không qua máy chủ.</p>
         <ol>
-          <li>Trên máy mới: mở VietKids, chọn <b>Nhận dữ liệu từ máy khác</b>.</li>
+          <li>Trên máy mới: mở VietKids English, chọn <b>Nhận dữ liệu từ máy khác</b>.</li>
           <li>Trên máy này: bấm nút bên dưới, đưa màn hình cho máy mới quét.</li>
           <li>Nhập <b>mã ghép 6 số</b> trên máy mới.</li>
         </ol>
@@ -39,8 +39,8 @@ export function SendTransfer() {
       </section>
     );
   const share = async () => {
-    const text = `Mã sao lưu VietKids (mã ghép gửi riêng):\n${d.packed}`;
-    try { if ((navigator as any).share) await (navigator as any).share({ title: 'Mã sao lưu VietKids', text }); else { await navigator.clipboard.writeText(d.packed); setCopied('Đã sao chép mã sao lưu.'); } } catch {}
+    const text = `Mã sao lưu VietKids English (mã ghép gửi riêng):\n${d.packed}`;
+    try { if ((navigator as any).share) await (navigator as any).share({ title: 'Mã sao lưu VietKids English', text }); else { await navigator.clipboard.writeText(d.packed); setCopied('Đã sao chép mã sao lưu.'); } } catch {}
   };
   return (
     <>
@@ -165,14 +165,14 @@ export function WipeDevice(p: { onDone: () => void }) {
   return (
     <section class="bk-card">
       <h3>🧹 Dùng máy mượn xong?</h3>
-      <p>Trước khi trả máy (khách sạn, máy của bạn bè), xóa toàn bộ dữ liệu VietKids khỏi máy này. Nhớ chuyển dữ liệu về máy của mình trước nếu con đã học thêm.</p>
+      <p>Trước khi trả máy (khách sạn, máy của bạn bè), xóa toàn bộ dữ liệu VietKids English khỏi máy này. Nhớ chuyển dữ liệu về máy của mình trước nếu con đã học thêm.</p>
       {!sure ? <button class="bk-btn ghost" onClick={() => setSure(true)}>Xóa dữ liệu khỏi máy này</button>
         : <button class="bk-btn danger" onClick={async () => { await db.clearAll(); clearLocal(); p.onDone(); }}>Chắc chắn xóa hết</button>}
     </section>
   );
 }
 
-/** Xóa các mục VietKids của đúng bản này (bản chính và bản thử /beta/ chung tên miền, không xóa lẫn nhau). */
+/** Xóa các mục VietKids English của đúng bản này (bản chính và bản thử /beta/ chung tên miền, không xóa lẫn nhau). */
 function clearLocal() {
   const beta = import.meta.env.BASE_URL.includes('/beta/');
   for (const k of Object.keys(localStorage)) if (k.startsWith('vk-') && k.startsWith('vk-beta-') === beta) localStorage.removeItem(k);

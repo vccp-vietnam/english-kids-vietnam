@@ -1,4 +1,4 @@
-/** Trang giới thiệu cho phụ huynh và giáo viên: VietKids bám sát chương trình của Bộ GD&ĐT. */
+/** Trang giới thiệu cho phụ huynh và giáo viên: VietKids English bám sát chương trình của Bộ GD&ĐT. */
 import '../modules/m13-parent/book.css';
 
 const base = import.meta.env.BASE_URL;
@@ -27,7 +27,7 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
 
         <section class="bk-card">
           <h3>📚 Bám sát chương trình chính thức</h3>
-          <p>Từ năm học 2026–2027, cả nước dùng thống nhất bộ sách giáo khoa <b>"Kết nối tri thức với cuộc sống"</b> (NXB Giáo dục Việt Nam), theo Quyết định 3588/QĐ-BGDĐT ngày 26/12/2025 của Bộ GD&amp;ĐT. VietKids xây dựng nội dung theo đúng phạm vi đó:</p>
+          <p>Từ năm học 2026–2027, cả nước dùng thống nhất bộ sách giáo khoa <b>"Kết nối tri thức với cuộc sống"</b> (NXB Giáo dục Việt Nam), theo Quyết định 3588/QĐ-BGDĐT ngày 26/12/2025 của Bộ GD&amp;ĐT. VietKids English xây dựng nội dung theo đúng phạm vi đó:</p>
           <div class="about-rows">
             {ROWS.map(([lv, prog, how]) => (
               <div><b>{lv}</b><span class="prog">{prog}</span><small>{how}</small></div>
@@ -49,11 +49,11 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
 
         <section class="bk-card bk-tip">
           <h3>ℹ️ Lưu ý</h3>
-          <p>VietKids là học liệu bổ trợ độc lập, không thay thế sách giáo khoa và không phải sản phẩm của Bộ GD&amp;ĐT hay NXB Giáo dục Việt Nam. Chúng tôi bám phạm vi kiến thức của chương trình; bài hát, hội thoại, hình và đề bài đều tự soạn, không sao chép sách. Tên sách được nêu chỉ để phụ huynh, giáo viên đối chiếu.</p>
+          <p>VietKids English là học liệu bổ trợ độc lập, không thay thế sách giáo khoa và không phải sản phẩm của Bộ GD&amp;ĐT hay NXB Giáo dục Việt Nam. Chúng tôi bám phạm vi kiến thức của chương trình; bài hát, hội thoại, hình và đề bài đều tự soạn, không sao chép sách. Tên sách được nêu chỉ để phụ huynh, giáo viên đối chiếu.</p>
         </section>
 
         {p.onStart && <button class="bk-btn about-go" onClick={p.onStart}>Bắt đầu cho con học ➜</button>}
-        {p.onReceive && <button class="bk-btn ghost" onClick={p.onReceive}>📲 Đã dùng VietKids ở máy hoặc trình duyệt khác? Nhận dữ liệu sang đây</button>}
+        {p.onReceive && <button class="bk-btn ghost" onClick={p.onReceive}>📲 Đã dùng VietKids English ở máy hoặc trình duyệt khác? Nhận dữ liệu sang đây</button>}
       </main>
     </div>
   );

@@ -71,7 +71,7 @@ export function SetupWizard(props: { onDone: () => void }) {
       <div class="panel glass">
         <img class="mascot" src={`${base}img/pu.svg`} alt="" />
         <p class="kick">Dành cho phụ huynh</p>
-        <h1>Chào mừng đến VietKids</h1>
+        <h1>Chào mừng đến VietKids English</h1>
         <p>Bố mẹ dành 2 phút thiết lập: đặt mã PIN cho Sổ liên lạc và tạo hồ sơ cho con. Mọi dữ liệu chỉ lưu trên máy này.</p>
         <button class="btn wide" onClick={() => setStep('pin')}>Bắt đầu thiết lập</button>
         <p class="note">Không cần tài khoản · Miễn phí đầy đủ</p>
@@ -115,8 +115,8 @@ export function SetupWizard(props: { onDone: () => void }) {
     return (
       <div class="panel glass">
         <div class="stepn">Bước 5 / 5</div>
-        <h2>Chia sẻ tiến độ học tập với VietKids?</h2>
-        <p>Khi bố mẹ đồng ý, app gửi tiến độ học tập của con (bài đã học, điểm, số phút, chỗ con còn khó hoặc bỏ dở, lớp của con) về đội ngũ VietKids để làm các bài tiếp theo hợp với các con hơn. Không gửi tên, ảnh, giọng nói của con. Bố mẹ tắt lúc nào cũng được trong Sổ liên lạc.</p>
+        <h2>Chia sẻ tiến độ học tập với VietKids English?</h2>
+        <p>Khi bố mẹ đồng ý, app gửi tiến độ học tập của con (bài đã học, điểm, số phút, chỗ con còn khó hoặc bỏ dở, lớp của con) về đội ngũ VietKids English để làm các bài tiếp theo hợp với các con hơn. Không gửi tên, ảnh, giọng nói của con. Bố mẹ tắt lúc nào cũng được trong Sổ liên lạc.</p>
         <ProvincePick dark />
         <button class="btn lime wide" onClick={() => { Share.setConsent(true); props.onDone(); }}>Đồng ý chia sẻ tiến độ học tập</button>
         <button class="btn ghost wide" onClick={() => { Share.setConsent(false); props.onDone(); }}>Chưa, để sau</button>
@@ -126,7 +126,7 @@ export function SetupWizard(props: { onDone: () => void }) {
     <div class="panel glass">
       <div class="stepn">Bước 4 / {N}</div>
       <h2>Cho con luyện nói bằng micro?</h2>
-      <p>Khi con bấm micro, giọng nói được trình duyệt gửi tới dịch vụ nhận dạng của Google (Android) hoặc Apple (iPhone) để chuyển thành chữ. VietKids không ghi âm và không lưu giọng của con. Bố mẹ đổi được trong Sổ liên lạc.</p>
+      <p>Khi con bấm micro, giọng nói được trình duyệt gửi tới dịch vụ nhận dạng của Google (Android) hoặc Apple (iPhone) để chuyển thành chữ. VietKids English không ghi âm và không lưu giọng của con. Bố mẹ đổi được trong Sổ liên lạc.</p>
       <button class="btn lime wide" onClick={async () => { await updateSettings({ micConsent: true }); afterMic(); }}>Đồng ý cho dùng micro</button>
       <button class="btn ghost wide" onClick={async () => { await updateSettings({ micConsent: false }); afterMic(); }}>Chưa, để sau</button>
     </div>

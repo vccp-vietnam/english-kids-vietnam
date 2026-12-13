@@ -171,7 +171,7 @@ function SettingsTab() {
       </section>
       <section class="bk-card">
         <h3>⚙️ Học tập</h3>
-        <Switch on={s.micConsent} label="Cho phép dùng micro" sub="Để con luyện nói; VietKids không ghi âm, không lưu giọng con (NĐ 13/2023)" onChange={(v) => updateSettings({ micConsent: v })} />
+        <Switch on={s.micConsent} label="Cho phép dùng micro" sub="Để con luyện nói; VietKids English không ghi âm, không lưu giọng con (NĐ 13/2023)" onChange={(v) => updateSettings({ micConsent: v })} />
         <Switch on={bg} label="Nghe khi tắt màn hình" sub="Bài nghe tiếp tục phát khi khóa máy" onChange={(v) => setFlag('backgroundAudio', v)} />
         <Switch on={s.leaderboard} label="Bảng vinh danh trong nhà" sub="Mặc định tắt; chỉ so các con trong nhà" onChange={(v) => updateSettings({ leaderboard: v })} />
         <Switch on={ai} label="Cô giáo AI (tùy chọn)" sub="Bố mẹ đăng nhập Claude và ngồi cùng con" onChange={(v) => setFlag('aiTutor', v)} />
@@ -186,7 +186,7 @@ function SettingsTab() {
       <SecurityBox />
       <section class="bk-card">
         <h3>📲 Lối tắt trên màn hình chính</h3>
-        <p class="bk-muted">Thêm biểu tượng VietKids ra màn hình điện thoại để con mở học nhanh, không cần gõ địa chỉ.</p>
+        <p class="bk-muted">Thêm biểu tượng VietKids English ra màn hình điện thoại để con mở học nhanh, không cần gõ địa chỉ.</p>
         <a class="bk-btn ghost" style={{ display: 'inline-block', textDecoration: 'none' }} href="#/install">Hướng dẫn thêm ra màn hình chính</a>
       </section>
     </>

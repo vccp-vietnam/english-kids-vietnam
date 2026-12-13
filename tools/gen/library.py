@@ -1,7 +1,7 @@
 """
 Sinh gói truyện cho Thư viện (M15) từ file đặc tả gọn tools/gen/library/stories.txt.
 Chạy: python3 tools/gen/library.py  → ghi content/library/<id>/{pack,story}.json + app/modules/m15-library/stories.gen.ts
-Truyện kinh điển thuộc phạm vi công cộng (Aesop, Grimm, Andersen, Perrault, dân gian); lời tiếng Anh do VietKids tự viết lại.
+Truyện kinh điển thuộc phạm vi công cộng (Aesop, Grimm, Andersen, Perrault, dân gian); lời tiếng Anh do VietKids English tự viết lại.
 Mỗi câu một file MP3 riêng (đọc chậm, tô sáng từng câu/từng từ, chạm câu nào nghe câu đó); câu trùng (điệp khúc) dùng chung file.
 Định dạng: xem đầu file stories.txt.
 """
@@ -150,11 +150,11 @@ def build(s):
     story = {'id': s['id'], 'pack': pid, 'title': s['title'], 'titleVi': s['titleVi'], 'emoji': s['emoji'], 'level': s['level'],
              'origin': s['origin'], 'originVi': s['originVi'], 'titleAudio': title_audio, 'moral': moral, 'words': words,
              'pages': pages, 'quiz': quiz}
-    own = 'VietKids' in s['origin']
+    own = 'VietKids English' in s['origin']
     pack = {'id': pid, 'strand': 'A' if s['level'] == 'k' else 'B', 'level': s['level'], 'title': s['title'], 'titleVi': s['titleVi'],
             'version': VERSION, 'sources': ['vk-self-001', 'kokoro-82m'],
-            'note': (f'Thư viện truyện. {s["originVi"]}: VietKids tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.' if own else
-                     f'Thư viện truyện. Cốt truyện: {s["originVi"]} (phạm vi công cộng). Lời tiếng Anh VietKids tự viết lại. Giọng: Kokoro-82M.'),
+            'note': (f'Thư viện truyện. {s["originVi"]}: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.' if own else
+                     f'Thư viện truyện. Cốt truyện: {s["originVi"]} (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.'),
             'tts': tts}
     o = s['origin']
     series = 'reader' if 'Easy Reader' in o else 'values' if 'Good Habits' in o else 'vn' if 'Vietnam' in o else 'fable' if 'Aesop' in o else 'fairy' if re.search(r'Grimm|Andersen|Perrault|Southey', o) else 'folk'

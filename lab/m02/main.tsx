@@ -9,10 +9,10 @@ import * as A from '../../app/modules/m02-audio';
 
 const m = (f: string) => `${base}media/test/${f}.mp3`;
 const TRACKS: A.Track[] = [
-  { id: 't1', title: 'Sao đêm', src: m('sao-dem'), artist: 'Nhạc thử VietKids', artwork: `${base}img/pu.svg` },
-  { id: 't2', title: 'Đom đóm', src: m('dom-dom'), artist: 'Nhạc thử VietKids', artwork: `${base}img/sam.svg` },
-  { id: 'bad', title: 'Bài lỗi (thử bỏ qua)', src: m('khong-co-file'), artist: 'Nhạc thử VietKids' },
-  { id: 't3', title: 'Mùa xuân', src: m('mua-xuan'), artist: 'Nhạc thử VietKids', artwork: `${base}img/pu.svg` },
+  { id: 't1', title: 'Sao đêm', src: m('sao-dem'), artist: 'Nhạc thử VietKids English', artwork: `${base}img/pu.svg` },
+  { id: 't2', title: 'Đom đóm', src: m('dom-dom'), artist: 'Nhạc thử VietKids English', artwork: `${base}img/sam.svg` },
+  { id: 'bad', title: 'Bài lỗi (thử bỏ qua)', src: m('khong-co-file'), artist: 'Nhạc thử VietKids English' },
+  { id: 't3', title: 'Mùa xuân', src: m('mua-xuan'), artist: 'Nhạc thử VietKids English', artwork: `${base}img/pu.svg` },
 ];
 A.registerSfx({ dung: m('sfx-dung'), sai: m('sfx-sai'), sao: m('sfx-sao'), cham: m('sfx-cham') });
 A.setListener('demo');

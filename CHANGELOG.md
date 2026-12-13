@@ -11,10 +11,10 @@
 - Sửa giao diện: hàng nút bị dồn trái, chữ phụ/khung thông báo không màu, thanh lọc Sổ từ vựng.
 - Không kẹt bài: xếp câu sai nhiều thì dắt tay (từ đúng tiếp theo sáng lên); câu nào sai 6 lần tự sang câu sau.
 - Nhà nhiều con: hồ sơ mới tự chọn hình chưa ai dùng. Sổ liên lạc đếm truyện con đọc trong tuần.
-- Sổ liên lạc: tab Góp ý gửi lời nhắn tới đội ngũ VietKids; bố mẹ có thể đồng ý chia sẻ tiến độ học tập của con (không gửi tên, giọng nói) để đội ngũ làm bài hợp với các con hơn. Mở khi chủ app gắn nơi nhận dữ liệu.
+- Sổ liên lạc: tab Góp ý gửi lời nhắn tới đội ngũ VietKids English; bố mẹ có thể đồng ý chia sẻ tiến độ học tập của con (không gửi tên, giọng nói) để đội ngũ làm bài hợp với các con hơn. Mở khi chủ app gắn nơi nhận dữ liệu.
 
 ## 13/12 — Thư viện truyện (đảo Story Tree) mở cửa: 18 truyện cổ tích, ngụ ngôn
-- 18 truyện kinh điển VietKids tự viết lại bằng tiếng Anh đơn giản, chia theo cấp độ:
+- 18 truyện kinh điển VietKids English tự viết lại bằng tiếng Anh đơn giản, chia theo cấp độ:
   - Mầm non: Củ cà rốt khổng lồ (dân gian Nga), Chú bé Bánh Gừng (dân gian Anh).
   - Lớp 1: Cô bé Tóc Vàng và ba chú gấu, Sư tử và chuột nhắt, Rùa và Thỏ.
   - Lớp 2: Ba chú heo con, Cô Gà Mái Đỏ, Cáo và chùm nho.

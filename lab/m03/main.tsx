@@ -22,7 +22,7 @@ function ConsentCard() {
   return (
     <Card n={1} title="Điều kiện để hiện nút micro" hint="Nút micro chỉ hiện khi máy hỗ trợ, phụ huynh đồng ý và tính năng đang bật. Thiếu một trong ba thì nút ẩn, phần học khác vẫn chạy bình thường.">
       <div class="glass" style={{ padding: '12px', fontSize: '14px', lineHeight: 1.5 }}>
-        Khi con bấm micro, giọng nói được trình duyệt gửi tới dịch vụ nhận dạng của <b>Google</b> (Android/Chrome) hoặc <b>Apple</b> (iPhone/Safari) để chuyển thành chữ. VietKids không ghi âm và không lưu giọng của con.
+        Khi con bấm micro, giọng nói được trình duyệt gửi tới dịch vụ nhận dạng của <b>Google</b> (Android/Chrome) hoặc <b>Apple</b> (iPhone/Safari) để chuyển thành chữ. VietKids English không ghi âm và không lưu giọng của con.
       </div>
       <Toggle on={s.micConsent} label="Phụ huynh đồng ý dùng micro" sub="Lưu trong cài đặt (M1)" onChange={(v) => updateSettings({ micConsent: v })} />
       <Toggle on={speech} label="Tính năng luyện nói" sub="Cờ speech" onChange={(v) => setFlag('speech', v)} />

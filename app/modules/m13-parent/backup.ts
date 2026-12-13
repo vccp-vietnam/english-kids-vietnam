@@ -15,7 +15,7 @@ export async function downloadBackup(): Promise<string> {
   const file = new File([b.blob], b.name, { type: 'application/json' });
   const nav = navigator as any;
   if (nav.canShare?.({ files: [file] })) {
-    try { await nav.share({ files: [file], title: 'Sao lưu VietKids' }); } catch (e: any) { if (e?.name === 'AbortError') throw e; }
+    try { await nav.share({ files: [file], title: 'Sao lưu VietKids English' }); } catch (e: any) { if (e?.name === 'AbortError') throw e; }
   } else {
     const url = URL.createObjectURL(b.blob);
     const a = Object.assign(document.createElement('a'), { href: url, download: b.name });
@@ -29,7 +29,7 @@ export async function downloadBackup(): Promise<string> {
 /** Đọc file sao lưu, kiểm tra, rồi thay toàn bộ dữ liệu trong máy. */
 export async function restoreFromText(text: string): Promise<{ children: number }> {
   let dump: db.Dump;
-  try { dump = JSON.parse(text); } catch { throw new Error('File không đọc được, hãy chọn đúng file sao lưu VietKids (.json).'); }
+  try { dump = JSON.parse(text); } catch { throw new Error('File không đọc được, hãy chọn đúng file sao lưu VietKids English (.json).'); }
   await db.restoreAll(dump);
   return { children: (dump.stores?.children ?? []).length };
 }
