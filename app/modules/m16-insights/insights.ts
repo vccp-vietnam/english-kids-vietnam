@@ -12,7 +12,7 @@ import { on, coreInfo, APP_VERSION } from '../../core';
 import { getChild } from '../m07-profiles';
 
 /** Địa chỉ nhận dữ liệu (Apps Script web app). Trống = chưa mở, app không gửi gì. */
-export const INSIGHTS_URL = '';
+export const INSIGHTS_URL = 'https://script.google.com/macros/s/AKfycbwWEppMKUj25wkWY6EMyoYsrvBkdWfBQbH22BL6QdAW06FVs-TJvldjmTHmiy2uTQ98/exec';
 let url = INSIGHTS_URL;
 /** Chỉ dùng khi thử. */
 export function _setUrl(u: string) { url = u; }
