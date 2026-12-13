@@ -9,7 +9,8 @@ Lời, hội thoại, chant, bài tập đều tự soạn (không chép sách);
   P: mẫu câu 1 | mẫu câu 2
   C: dòng chant / dòng chant / ...
   D: pu|sam: câu = nghĩa            hội thoại (nhiều dòng D)
-  O: câu xếp 1 | câu xếp 2
+  O: câu xếp 1 | câu xếp 2          (tùy chọn; lớp 1–2 nên dùng L thay vì O/F vì trẻ chưa đọc)
+  L: câu nghe | hình đúng | hình sai / hình sai                   (nghe câu chọn hình, nhiều dòng L)
   F: hình | câu có ___ | lựa chọn / lựa chọn | số thứ tự đáp án   (nhiều dòng F)
   H: tên bước | ghi chú cho bố mẹ | nhóm:từ:emoji, ...            (phát âm, 2 nhóm âm)
   S: pu|sam: câu = lời nhắc tiếng Việt = hình                      (nói, nhiều dòng S)
@@ -37,12 +38,12 @@ def parse(path):
             continue
         if line.startswith('## '):
             n, title, vi, emoji, sl = [x.strip() for x in line[3:].split('|')]
-            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': []}
+            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': [], 'L': []}
             units.append(cur)
             continue
         k, _, v = line.partition(':')
         k, v = k.strip(), v.strip()
-        if k in ('D', 'F', 'S', 'G'):
+        if k in ('D', 'F', 'S', 'G', 'L'):
             cur[k].append(v)
         else:
             cur[k] = v
@@ -92,7 +93,13 @@ def build(g, u):
         who, en = who.strip(), en.strip()
         dialog.append({'who': who, 'text': en, 'vi': vi.strip(), 'audio': say(en, voice=who, name=f'd{i + 1}')})
     talk = []
-    for i, s in enumerate([x.strip() for x in u['O'].split('|')]):
+    for i, l in enumerate(u['L']):
+        sent, right, wrong = [x.strip() for x in l.split('|')]
+        opts = [right] + [w.strip() for w in wrong.split('/')]
+        rnd.shuffle(opts)
+        talk.append({'id': f'ls-{i + 1}', 'type': 'listen', 'prompt': 'Listen and choose.', 'promptVi': 'Nghe câu rồi chọn hình đúng.',
+                     'audio': say(sent, voice='sam' if i % 2 else 'pu', name=f'l{i + 1}'), 'choices': [{'img': o} for o in opts], 'answer': opts.index(right)})
+    for i, s in enumerate([x.strip() for x in u.get('O', '').split('|') if x.strip()]):
         talk.append({'id': f'or-{i + 1}', 'type': 'order', 'prompt': 'Put the words in order.', 'promptVi': 'Xếp từ thành câu.', 'words': s.split()})
     for i, f in enumerate(u['F']):
         img, sent, ch, ans = [x.strip() for x in f.split('|')]

@@ -1,0 +1,471 @@
+{
+ "id": "g1-u4",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 4,
+ "title": "In the bedroom",
+ "titleVi": "Trong phòng ngủ",
+ "emoji": "🛏️",
+ "words": [
+  {
+   "word": "desk",
+   "vi": "bàn học",
+   "img": "🗄️",
+   "audio": "audio/w-desk.mp3",
+   "tags": []
+  },
+  {
+   "word": "dog",
+   "vi": "con chó",
+   "img": "🐶",
+   "audio": "audio/w-dog.mp3",
+   "tags": []
+  },
+  {
+   "word": "door",
+   "vi": "cửa ra vào",
+   "img": "🚪",
+   "audio": "audio/w-door.mp3",
+   "tags": []
+  },
+  {
+   "word": "duck",
+   "vi": "con vịt",
+   "img": "🦆",
+   "audio": "audio/w-duck.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "I see a ___.",
+  "The ___ is near the ___."
+ ],
+ "review": "Chơi \"I see a …\" trong phòng ngủ: con tìm và chỉ đồ vật.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "D, d, dog! D, d, dog!",
+     "D, d, duck! D, d, duck!",
+     "D, d, door! D, d, desk!",
+     "Dog and duck, they need a rest!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-desk",
+     "type": "flashcard",
+     "word": "desk",
+     "vi": "bàn học",
+     "img": "🗄️",
+     "audio": "audio/w-desk.mp3"
+    },
+    {
+     "id": "fc-dog",
+     "type": "flashcard",
+     "word": "dog",
+     "vi": "con chó",
+     "img": "🐶",
+     "audio": "audio/w-dog.mp3"
+    },
+    {
+     "id": "fc-door",
+     "type": "flashcard",
+     "word": "door",
+     "vi": "cửa ra vào",
+     "img": "🚪",
+     "audio": "audio/w-door.mp3"
+    },
+    {
+     "id": "fc-duck",
+     "type": "flashcard",
+     "word": "duck",
+     "vi": "con vịt",
+     "img": "🦆",
+     "audio": "audio/w-duck.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🗄️"
+       },
+       "right": "desk"
+      },
+      {
+       "left": {
+        "img": "🐶"
+       },
+       "right": "dog"
+      },
+      {
+       "left": {
+        "img": "🚪"
+       },
+       "right": "door"
+      },
+      {
+       "left": {
+        "img": "🦆"
+       },
+       "right": "duck"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-desk.mp3",
+     "choices": [
+      {
+       "img": "🗄️"
+      },
+      {
+       "img": "🦆"
+      },
+      {
+       "img": "🚪"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-dog.mp3",
+     "choices": [
+      {
+       "img": "🐶"
+      },
+      {
+       "img": "🚪"
+      },
+      {
+       "img": "🦆"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "I see a dog.",
+     "vi": "Mình thấy một con chó.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Where?",
+     "vi": "Ở đâu?",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Near the door!",
+     "vi": "Gần cái cửa!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And a duck near the desk!",
+     "vi": "Và một con vịt gần bàn học!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🚪"
+      },
+      {
+       "img": "🦆"
+      },
+      {
+       "img": "🐶"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🗄️"
+      },
+      {
+       "img": "🐶"
+      },
+      {
+       "img": "🦆"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /d/ – chữ d",
+   "note": "Đầu lưỡi chạm lợi trên rồi bật /d/: dog, duck, door.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-dog.mp3",
+     "choices": [
+      {
+       "img": "🐶",
+       "text": "dog"
+      },
+      {
+       "img": "⚽",
+       "text": "ball"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-duck.mp3",
+     "choices": [
+      {
+       "img": "🎒",
+       "text": "bag"
+      },
+      {
+       "img": "🦆",
+       "text": "duck"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-ball.mp3",
+     "choices": [
+      {
+       "img": "⚽",
+       "text": "ball"
+      },
+      {
+       "img": "🐶",
+       "text": "dog"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-bag.mp3",
+     "choices": [
+      {
+       "img": "🎒",
+       "text": "bag"
+      },
+      {
+       "img": "🦆",
+       "text": "duck"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🚪",
+     "audio": "audio/p-door.mp3",
+     "say": "door"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🛏️",
+     "audio": "audio/p-bed.mp3",
+     "say": "bed"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🐶",
+     "audio": "audio/s1.mp3",
+     "say": "A dog.",
+     "promptVi": "Nói: Con chó"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🦆",
+     "audio": "audio/s2.mp3",
+     "say": "A duck.",
+     "promptVi": "Nói: Con vịt"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🚪",
+     "audio": "audio/s3.mp3",
+     "say": "I see a door.",
+     "promptVi": "Nói: Mình thấy cái cửa"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the duck?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🦆"
+      },
+      {
+       "text": "🐶"
+      },
+      {
+       "text": "🚪"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the desk?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🚪"
+      },
+      {
+       "text": "🐶"
+      },
+      {
+       "text": "🗄️"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🗄️"
+       },
+       "right": "desk"
+      },
+      {
+       "left": {
+        "img": "🐶"
+       },
+       "right": "dog"
+      },
+      {
+       "left": {
+        "img": "🚪"
+       },
+       "right": "door"
+      },
+      {
+       "left": {
+        "img": "🦆"
+       },
+       "right": "duck"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-door.mp3",
+     "choices": [
+      {
+       "img": "🗄️"
+      },
+      {
+       "img": "🦆"
+      },
+      {
+       "img": "🚪"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

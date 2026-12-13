@@ -1,0 +1,486 @@
+{
+ "id": "g2-u1",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 1,
+ "title": "At my birthday party",
+ "titleVi": "Ở tiệc sinh nhật",
+ "emoji": "🎂",
+ "words": [
+  {
+   "word": "pasta",
+   "vi": "mì Ý",
+   "img": "🍝",
+   "audio": "audio/w-pasta.mp3",
+   "tags": []
+  },
+  {
+   "word": "pizza",
+   "vi": "bánh pizza",
+   "img": "🍕",
+   "audio": "audio/w-pizza.mp3",
+   "tags": []
+  },
+  {
+   "word": "popcorn",
+   "vi": "bỏng ngô",
+   "img": "🍿",
+   "audio": "audio/w-popcorn.mp3",
+   "tags": []
+  },
+  {
+   "word": "cake",
+   "vi": "bánh kem",
+   "img": "🎂",
+   "audio": "audio/w-cake.mp3",
+   "tags": []
+  },
+  {
+   "word": "balloon",
+   "vi": "bóng bay",
+   "img": "🎈",
+   "audio": "audio/w-balloon.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "I want some ___.",
+  "Happy birthday!"
+ ],
+ "review": "Dịp sinh nhật người thân, cùng con chúc \"Happy birthday!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "P, p, pizza! P, p, pasta!",
+     "P, p, popcorn! Pop, pop, pop!",
+     "Happy birthday, happy birthday!",
+     "Party, party, never stop!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-pasta",
+     "type": "flashcard",
+     "word": "pasta",
+     "vi": "mì Ý",
+     "img": "🍝",
+     "audio": "audio/w-pasta.mp3"
+    },
+    {
+     "id": "fc-pizza",
+     "type": "flashcard",
+     "word": "pizza",
+     "vi": "bánh pizza",
+     "img": "🍕",
+     "audio": "audio/w-pizza.mp3"
+    },
+    {
+     "id": "fc-popcorn",
+     "type": "flashcard",
+     "word": "popcorn",
+     "vi": "bỏng ngô",
+     "img": "🍿",
+     "audio": "audio/w-popcorn.mp3"
+    },
+    {
+     "id": "fc-cake",
+     "type": "flashcard",
+     "word": "cake",
+     "vi": "bánh kem",
+     "img": "🎂",
+     "audio": "audio/w-cake.mp3"
+    },
+    {
+     "id": "fc-balloon",
+     "type": "flashcard",
+     "word": "balloon",
+     "vi": "bóng bay",
+     "img": "🎈",
+     "audio": "audio/w-balloon.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍝"
+       },
+       "right": "pasta"
+      },
+      {
+       "left": {
+        "img": "🍕"
+       },
+       "right": "pizza"
+      },
+      {
+       "left": {
+        "img": "🍿"
+       },
+       "right": "popcorn"
+      },
+      {
+       "left": {
+        "img": "🎂"
+       },
+       "right": "cake"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-balloon.mp3",
+     "choices": [
+      {
+       "img": "🎈"
+      },
+      {
+       "img": "🍝"
+      },
+      {
+       "img": "🍿"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-pasta.mp3",
+     "choices": [
+      {
+       "img": "🎈"
+      },
+      {
+       "img": "🍕"
+      },
+      {
+       "img": "🍝"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Happy birthday, Pu!",
+     "vi": "Chúc mừng sinh nhật Pu!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Thank you, Sam!",
+     "vi": "Cảm ơn Sam!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I want some pizza.",
+     "vi": "Mình muốn ăn pizza.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Here you are. I want some popcorn!",
+     "vi": "Của bạn đây. Mình muốn ăn bỏng ngô!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🍝"
+      },
+      {
+       "img": "🍕"
+      },
+      {
+       "img": "🍿"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🎂"
+      },
+      {
+       "img": "🍿"
+      },
+      {
+       "img": "🍕"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /p/ – chữ p",
+   "note": "Mím môi bật hơi mạnh /p/: pizza, pasta, popcorn.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-pizza.mp3",
+     "choices": [
+      {
+       "img": "🎈",
+       "text": "balloon"
+      },
+      {
+       "img": "🍕",
+       "text": "pizza"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-pasta.mp3",
+     "choices": [
+      {
+       "img": "⚽",
+       "text": "ball"
+      },
+      {
+       "img": "🍝",
+       "text": "pasta"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-balloon.mp3",
+     "choices": [
+      {
+       "img": "🍕",
+       "text": "pizza"
+      },
+      {
+       "img": "🎈",
+       "text": "balloon"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-ball.mp3",
+     "choices": [
+      {
+       "img": "⚽",
+       "text": "ball"
+      },
+      {
+       "img": "🍝",
+       "text": "pasta"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🍿",
+     "audio": "audio/p-popcorn.mp3",
+     "say": "popcorn"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🍌",
+     "audio": "audio/p-banana.mp3",
+     "say": "banana"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🎂",
+     "audio": "audio/s1.mp3",
+     "say": "Happy birthday!",
+     "promptVi": "Chúc: Chúc mừng sinh nhật!"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🍝",
+     "audio": "audio/s2.mp3",
+     "say": "I want some pasta.",
+     "promptVi": "Nói: Mình muốn ăn mì Ý"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🙏",
+     "audio": "audio/s3.mp3",
+     "say": "Thank you.",
+     "promptVi": "Nói: Cảm ơn"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the pizza?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🍝"
+      },
+      {
+       "text": "🍕"
+      },
+      {
+       "text": "🍿"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the balloon?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🎈"
+      },
+      {
+       "text": "🎂"
+      },
+      {
+       "text": "🍿"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎈"
+       },
+       "right": "balloon"
+      },
+      {
+       "left": {
+        "img": "🍝"
+       },
+       "right": "pasta"
+      },
+      {
+       "left": {
+        "img": "🍕"
+       },
+       "right": "pizza"
+      },
+      {
+       "left": {
+        "img": "🍿"
+       },
+       "right": "popcorn"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-popcorn.mp3",
+     "choices": [
+      {
+       "img": "🍿"
+      },
+      {
+       "img": "🍝"
+      },
+      {
+       "img": "🎂"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

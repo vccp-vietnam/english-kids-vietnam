@@ -1,0 +1,471 @@
+{
+ "id": "g1-u15",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 15,
+ "title": "At the football match",
+ "titleVi": "Ở trận bóng đá",
+ "emoji": "⚽",
+ "words": [
+  {
+   "word": "face",
+   "vi": "khuôn mặt",
+   "img": "🙂",
+   "audio": "audio/w-face.mp3",
+   "tags": []
+  },
+  {
+   "word": "father",
+   "vi": "bố",
+   "img": "👨",
+   "audio": "audio/w-father.mp3",
+   "tags": []
+  },
+  {
+   "word": "foot",
+   "vi": "bàn chân",
+   "img": "🦶",
+   "audio": "audio/w-foot.mp3",
+   "tags": []
+  },
+  {
+   "word": "football",
+   "vi": "quả bóng đá",
+   "img": "⚽",
+   "audio": "audio/w-football.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Point to your ___.",
+  "Kick the ball!"
+ ],
+ "review": "Chơi \"Point to your face / foot\" và đá bóng cùng con, hô \"Kick the ball!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "F, f, face! F, f, foot!",
+     "F, f, father! F, f, football!",
+     "Kick, kick, kick the ball!",
+     "Football, football, fun for all!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-face",
+     "type": "flashcard",
+     "word": "face",
+     "vi": "khuôn mặt",
+     "img": "🙂",
+     "audio": "audio/w-face.mp3"
+    },
+    {
+     "id": "fc-father",
+     "type": "flashcard",
+     "word": "father",
+     "vi": "bố",
+     "img": "👨",
+     "audio": "audio/w-father.mp3"
+    },
+    {
+     "id": "fc-foot",
+     "type": "flashcard",
+     "word": "foot",
+     "vi": "bàn chân",
+     "img": "🦶",
+     "audio": "audio/w-foot.mp3"
+    },
+    {
+     "id": "fc-football",
+     "type": "flashcard",
+     "word": "football",
+     "vi": "quả bóng đá",
+     "img": "⚽",
+     "audio": "audio/w-football.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🙂"
+       },
+       "right": "face"
+      },
+      {
+       "left": {
+        "img": "👨"
+       },
+       "right": "father"
+      },
+      {
+       "left": {
+        "img": "🦶"
+       },
+       "right": "foot"
+      },
+      {
+       "left": {
+        "img": "⚽"
+       },
+       "right": "football"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-face.mp3",
+     "choices": [
+      {
+       "img": "🙂"
+      },
+      {
+       "img": "👨"
+      },
+      {
+       "img": "⚽"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-father.mp3",
+     "choices": [
+      {
+       "img": "🙂"
+      },
+      {
+       "img": "⚽"
+      },
+      {
+       "img": "👨"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Look! Father is playing football.",
+     "vi": "Nhìn kìa! Bố đang đá bóng.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Kick the ball!",
+     "vi": "Sút bóng đi!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Goal!",
+     "vi": "Vào rồi!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Hooray!",
+     "vi": "Hoan hô!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🦶"
+      },
+      {
+       "img": "🙂"
+      },
+      {
+       "img": "⚽"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "👨"
+      },
+      {
+       "img": "🙂"
+      },
+      {
+       "img": "🦶"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /f/ – chữ f",
+   "note": "Răng trên chạm môi dưới, thổi /f/: face, foot, father.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-face.mp3",
+     "choices": [
+      {
+       "img": "🙂",
+       "text": "face"
+      },
+      {
+       "img": "🖊️",
+       "text": "pen"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-foot.mp3",
+     "choices": [
+      {
+       "img": "🍲",
+       "text": "pot"
+      },
+      {
+       "img": "🦶",
+       "text": "foot"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-pen.mp3",
+     "choices": [
+      {
+       "img": "🖊️",
+       "text": "pen"
+      },
+      {
+       "img": "🙂",
+       "text": "face"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-pot.mp3",
+     "choices": [
+      {
+       "img": "🦶",
+       "text": "foot"
+      },
+      {
+       "img": "🍲",
+       "text": "pot"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👨",
+     "audio": "audio/p-father.mp3",
+     "say": "father"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐷",
+     "audio": "audio/p-pig.mp3",
+     "say": "pig"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "⚽",
+     "audio": "audio/s1.mp3",
+     "say": "A football.",
+     "promptVi": "Nói: Quả bóng đá"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🙂",
+     "audio": "audio/s2.mp3",
+     "say": "Point to your face.",
+     "promptVi": "Ra lệnh: Chỉ vào mặt"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🦵",
+     "audio": "audio/s3.mp3",
+     "say": "Kick the ball!",
+     "promptVi": "Nói: Sút bóng!"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the football?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🏀"
+      },
+      {
+       "text": "⚽"
+      },
+      {
+       "text": "🎾"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the father?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "👨"
+      },
+      {
+       "text": "👩"
+      },
+      {
+       "text": "👧"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🙂"
+       },
+       "right": "face"
+      },
+      {
+       "left": {
+        "img": "👨"
+       },
+       "right": "father"
+      },
+      {
+       "left": {
+        "img": "🦶"
+       },
+       "right": "foot"
+      },
+      {
+       "left": {
+        "img": "⚽"
+       },
+       "right": "football"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-face.mp3",
+     "choices": [
+      {
+       "img": "🙂"
+      },
+      {
+       "img": "🦶"
+      },
+      {
+       "img": "👨"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

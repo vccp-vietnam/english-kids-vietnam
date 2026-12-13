@@ -1,0 +1,487 @@
+{
+ "id": "g2-u13",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 13,
+ "title": "In the maths class",
+ "titleVi": "Trong giờ toán",
+ "emoji": "🔢",
+ "words": [
+  {
+   "word": "eleven",
+   "vi": "mười một",
+   "img": "1️⃣1️⃣",
+   "audio": "audio/w-eleven.mp3",
+   "tags": []
+  },
+  {
+   "word": "twelve",
+   "vi": "mười hai",
+   "img": "1️⃣2️⃣",
+   "audio": "audio/w-twelve.mp3",
+   "tags": []
+  },
+  {
+   "word": "thirteen",
+   "vi": "mười ba",
+   "img": "1️⃣3️⃣",
+   "audio": "audio/w-thirteen.mp3",
+   "tags": []
+  },
+  {
+   "word": "fifteen",
+   "vi": "mười lăm",
+   "img": "1️⃣5️⃣",
+   "audio": "audio/w-fifteen.mp3",
+   "tags": []
+  },
+  {
+   "word": "twenty",
+   "vi": "hai mươi",
+   "img": "2️⃣0️⃣",
+   "audio": "audio/w-twenty.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "How many ___? – ___.",
+  "Let's count!"
+ ],
+ "review": "Đếm bậc cầu thang hay đồ vật từ 11 đến 20 bằng tiếng Anh.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Eleven, twelve, thirteen, fourteen!",
+     "Fifteen, sixteen, seventeen, eighteen!",
+     "Nineteen, twenty, let's count again!",
+     "In the maths class, I love numbers, my friend!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-eleven",
+     "type": "flashcard",
+     "word": "eleven",
+     "vi": "mười một",
+     "img": "1️⃣1️⃣",
+     "audio": "audio/w-eleven.mp3"
+    },
+    {
+     "id": "fc-twelve",
+     "type": "flashcard",
+     "word": "twelve",
+     "vi": "mười hai",
+     "img": "1️⃣2️⃣",
+     "audio": "audio/w-twelve.mp3"
+    },
+    {
+     "id": "fc-thirteen",
+     "type": "flashcard",
+     "word": "thirteen",
+     "vi": "mười ba",
+     "img": "1️⃣3️⃣",
+     "audio": "audio/w-thirteen.mp3"
+    },
+    {
+     "id": "fc-fifteen",
+     "type": "flashcard",
+     "word": "fifteen",
+     "vi": "mười lăm",
+     "img": "1️⃣5️⃣",
+     "audio": "audio/w-fifteen.mp3"
+    },
+    {
+     "id": "fc-twenty",
+     "type": "flashcard",
+     "word": "twenty",
+     "vi": "hai mươi",
+     "img": "2️⃣0️⃣",
+     "audio": "audio/w-twenty.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "1️⃣1️⃣"
+       },
+       "right": "eleven"
+      },
+      {
+       "left": {
+        "img": "1️⃣2️⃣"
+       },
+       "right": "twelve"
+      },
+      {
+       "left": {
+        "img": "1️⃣3️⃣"
+       },
+       "right": "thirteen"
+      },
+      {
+       "left": {
+        "img": "1️⃣5️⃣"
+       },
+       "right": "fifteen"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-twenty.mp3",
+     "choices": [
+      {
+       "img": "1️⃣2️⃣"
+      },
+      {
+       "img": "2️⃣0️⃣"
+      },
+      {
+       "img": "1️⃣3️⃣"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-eleven.mp3",
+     "choices": [
+      {
+       "img": "1️⃣3️⃣"
+      },
+      {
+       "img": "1️⃣5️⃣"
+      },
+      {
+       "img": "1️⃣1️⃣"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Let's count the pencils!",
+     "vi": "Cùng đếm bút chì nào!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "How many pencils?",
+     "vi": "Có bao nhiêu bút chì?",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Eleven, twelve. Twelve pencils!",
+     "vi": "Mười một, mười hai. Mười hai bút chì!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Great!",
+     "vi": "Giỏi quá!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "1️⃣2️⃣"
+      },
+      {
+       "img": "2️⃣0️⃣"
+      },
+      {
+       "img": "1️⃣1️⃣"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "1️⃣2️⃣"
+      },
+      {
+       "img": "2️⃣0️⃣"
+      },
+      {
+       "img": "1️⃣5️⃣"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "\"-teen\" và \"-ty\"",
+   "note": "thirteen nhấn cuối \"TEEN\", thirty nhấn đầu \"THIR\".",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-thirteen.mp3",
+     "choices": [
+      {
+       "img": "3️⃣0️⃣",
+       "text": "thirty"
+      },
+      {
+       "img": "1️⃣3️⃣",
+       "text": "thirteen"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-fifteen.mp3",
+     "choices": [
+      {
+       "img": "1️⃣5️⃣",
+       "text": "fifteen"
+      },
+      {
+       "img": "5️⃣0️⃣",
+       "text": "fifty"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-thirty.mp3",
+     "choices": [
+      {
+       "img": "1️⃣3️⃣",
+       "text": "thirteen"
+      },
+      {
+       "img": "3️⃣0️⃣",
+       "text": "thirty"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-fifty.mp3",
+     "choices": [
+      {
+       "img": "5️⃣0️⃣",
+       "text": "fifty"
+      },
+      {
+       "img": "1️⃣5️⃣",
+       "text": "fifteen"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "1️⃣4️⃣",
+     "audio": "audio/p-fourteen.mp3",
+     "say": "fourteen"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "4️⃣0️⃣",
+     "audio": "audio/p-forty.mp3",
+     "say": "forty"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "1️⃣1️⃣",
+     "audio": "audio/s1.mp3",
+     "say": "Eleven.",
+     "promptVi": "Nói: Mười một"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🔢",
+     "audio": "audio/s2.mp3",
+     "say": "Let's count!",
+     "promptVi": "Rủ: Cùng đếm nào"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "2️⃣0️⃣",
+     "audio": "audio/s3.mp3",
+     "say": "Twenty.",
+     "promptVi": "Nói: Hai mươi"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "How many?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐",
+     "choices": [
+      {
+       "text": "11"
+      },
+      {
+       "text": "12"
+      },
+      {
+       "text": "13"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Which number is fifteen?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "15"
+      },
+      {
+       "text": "50"
+      },
+      {
+       "text": "5"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "2️⃣0️⃣"
+       },
+       "right": "twenty"
+      },
+      {
+       "left": {
+        "img": "1️⃣1️⃣"
+       },
+       "right": "eleven"
+      },
+      {
+       "left": {
+        "img": "1️⃣2️⃣"
+       },
+       "right": "twelve"
+      },
+      {
+       "left": {
+        "img": "1️⃣3️⃣"
+       },
+       "right": "thirteen"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-fifteen.mp3",
+     "choices": [
+      {
+       "img": "1️⃣5️⃣"
+      },
+      {
+       "img": "2️⃣0️⃣"
+      },
+      {
+       "img": "1️⃣1️⃣"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "id": "g2-u12",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 12,
+ "title": "At the café",
+ "titleVi": "Ở quán cà phê",
+ "emoji": "☕",
+ "words": [
+  {
+   "word": "cake",
+   "vi": "bánh ngọt",
+   "img": "🍰",
+   "audio": "audio/w-cake.mp3",
+   "tags": []
+  },
+  {
+   "word": "grapes",
+   "vi": "chùm nho",
+   "img": "🍇",
+   "audio": "audio/w-grapes.mp3",
+   "tags": []
+  },
+  {
+   "word": "table",
+   "vi": "cái bàn",
+   "img": "🪑",
+   "audio": "audio/w-table.mp3",
+   "tags": []
+  },
+  {
+   "word": "tea",
+   "vi": "trà",
+   "img": "🍵",
+   "audio": "audio/w-tea.mp3",
+   "tags": []
+  },
+  {
+   "word": "milk",
+   "vi": "sữa",
+   "img": "🥛",
+   "audio": "audio/w-milk.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Would you like some ___? – Yes, please.",
+  "I'd like some ___."
+ ],
+ "review": "Chơi bán quán: con mời \"Would you like some cake?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "A, a, cake! A, a, grapes!",
+     "A, a, table! Take your place!",
+     "Would you like some cake? Yes, please!",
+     "At the café, sit with ease!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-cake",
+     "type": "flashcard",
+     "word": "cake",
+     "vi": "bánh ngọt",
+     "img": "🍰",
+     "audio": "audio/w-cake.mp3"
+    },
+    {
+     "id": "fc-grapes",
+     "type": "flashcard",
+     "word": "grapes",
+     "vi": "chùm nho",
+     "img": "🍇",
+     "audio": "audio/w-grapes.mp3"
+    },
+    {
+     "id": "fc-table",
+     "type": "flashcard",
+     "word": "table",
+     "vi": "cái bàn",
+     "img": "🪑",
+     "audio": "audio/w-table.mp3"
+    },
+    {
+     "id": "fc-tea",
+     "type": "flashcard",
+     "word": "tea",
+     "vi": "trà",
+     "img": "🍵",
+     "audio": "audio/w-tea.mp3"
+    },
+    {
+     "id": "fc-milk",
+     "type": "flashcard",
+     "word": "milk",
+     "vi": "sữa",
+     "img": "🥛",
+     "audio": "audio/w-milk.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍰"
+       },
+       "right": "cake"
+      },
+      {
+       "left": {
+        "img": "🍇"
+       },
+       "right": "grapes"
+      },
+      {
+       "left": {
+        "img": "🪑"
+       },
+       "right": "table"
+      },
+      {
+       "left": {
+        "img": "🍵"
+       },
+       "right": "tea"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-milk.mp3",
+     "choices": [
+      {
+       "img": "🍵"
+      },
+      {
+       "img": "🥛"
+      },
+      {
+       "img": "🍰"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cake.mp3",
+     "choices": [
+      {
+       "img": "🪑"
+      },
+      {
+       "img": "🍰"
+      },
+      {
+       "img": "🍵"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Would you like some cake, Pu?",
+     "vi": "Pu ăn bánh ngọt không?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes, please.",
+     "vi": "Có, cảm ơn.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Would you like some grapes?",
+     "vi": "Ăn nho không?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "No, thanks. I'd like some milk.",
+     "vi": "Không, cảm ơn. Mình muốn uống sữa.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🍰"
+      },
+      {
+       "img": "🍵"
+      },
+      {
+       "img": "🍇"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🍵"
+      },
+      {
+       "img": "🍇"
+      },
+      {
+       "img": "🥛"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /eɪ/ – chữ a",
+   "note": "Chữ a trong cake, grapes, table đọc /eɪ/ (tên chữ a), khác /æ/ trong apple.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-cake.mp3",
+     "choices": [
+      {
+       "img": "🍎",
+       "text": "apple"
+      },
+      {
+       "img": "🍰",
+       "text": "cake"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-grapes.mp3",
+     "choices": [
+      {
+       "img": "🐱",
+       "text": "cat"
+      },
+      {
+       "img": "🍇",
+       "text": "grapes"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-apple.mp3",
+     "choices": [
+      {
+       "img": "🍰",
+       "text": "cake"
+      },
+      {
+       "img": "🍎",
+       "text": "apple"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-cat.mp3",
+     "choices": [
+      {
+       "img": "🐱",
+       "text": "cat"
+      },
+      {
+       "img": "🍇",
+       "text": "grapes"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🪑",
+     "audio": "audio/p-table.mp3",
+     "say": "table"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👒",
+     "audio": "audio/p-hat.mp3",
+     "say": "hat"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🍰",
+     "audio": "audio/s1.mp3",
+     "say": "Would you like some cake?",
+     "promptVi": "Mời: Ăn bánh không?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s2.mp3",
+     "say": "Yes, please.",
+     "promptVi": "Đáp: Có, cảm ơn"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🍵",
+     "audio": "audio/s3.mp3",
+     "say": "I'd like some tea.",
+     "promptVi": "Nói: Mình muốn uống trà"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where are the grapes?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🍇"
+      },
+      {
+       "text": "🍰"
+      },
+      {
+       "text": "🥛"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the table?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🍵"
+      },
+      {
+       "text": "🪑"
+      },
+      {
+       "text": "🍰"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🥛"
+       },
+       "right": "milk"
+      },
+      {
+       "left": {
+        "img": "🍰"
+       },
+       "right": "cake"
+      },
+      {
+       "left": {
+        "img": "🍇"
+       },
+       "right": "grapes"
+      },
+      {
+       "left": {
+        "img": "🪑"
+       },
+       "right": "table"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cake.mp3",
+     "choices": [
+      {
+       "img": "🥛"
+      },
+      {
+       "img": "🪑"
+      },
+      {
+       "img": "🍰"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

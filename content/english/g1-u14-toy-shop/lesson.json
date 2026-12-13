@@ -1,0 +1,471 @@
+{
+ "id": "g1-u14",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 14,
+ "title": "In the toy shop",
+ "titleVi": "Ở cửa hàng đồ chơi",
+ "emoji": "🧸",
+ "words": [
+  {
+   "word": "teddy bear",
+   "vi": "gấu bông",
+   "img": "🧸",
+   "audio": "audio/w-teddy-bear.mp3",
+   "tags": []
+  },
+  {
+   "word": "tiger",
+   "vi": "con hổ",
+   "img": "🐯",
+   "audio": "audio/w-tiger.mp3",
+   "tags": []
+  },
+  {
+   "word": "top",
+   "vi": "con quay",
+   "img": "🪀",
+   "audio": "audio/w-top.mp3",
+   "tags": []
+  },
+  {
+   "word": "turtle",
+   "vi": "con rùa",
+   "img": "🐢",
+   "audio": "audio/w-turtle.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "I see a ___ on the shelf.",
+  "I like the ___."
+ ],
+ "review": "Xếp đồ chơi lên kệ, hỏi \"What do you see?\" để con nói \"I see a teddy bear\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "T, t, teddy! T, t, tiger!",
+     "T, t, top! T, t, turtle!",
+     "Toys on the shelf, look and see!",
+     "A teddy bear for you and me!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-teddy-bear",
+     "type": "flashcard",
+     "word": "teddy bear",
+     "vi": "gấu bông",
+     "img": "🧸",
+     "audio": "audio/w-teddy-bear.mp3"
+    },
+    {
+     "id": "fc-tiger",
+     "type": "flashcard",
+     "word": "tiger",
+     "vi": "con hổ",
+     "img": "🐯",
+     "audio": "audio/w-tiger.mp3"
+    },
+    {
+     "id": "fc-top",
+     "type": "flashcard",
+     "word": "top",
+     "vi": "con quay",
+     "img": "🪀",
+     "audio": "audio/w-top.mp3"
+    },
+    {
+     "id": "fc-turtle",
+     "type": "flashcard",
+     "word": "turtle",
+     "vi": "con rùa",
+     "img": "🐢",
+     "audio": "audio/w-turtle.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧸"
+       },
+       "right": "teddy bear"
+      },
+      {
+       "left": {
+        "img": "🐯"
+       },
+       "right": "tiger"
+      },
+      {
+       "left": {
+        "img": "🪀"
+       },
+       "right": "top"
+      },
+      {
+       "left": {
+        "img": "🐢"
+       },
+       "right": "turtle"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-teddy-bear.mp3",
+     "choices": [
+      {
+       "img": "🐢"
+      },
+      {
+       "img": "🐯"
+      },
+      {
+       "img": "🧸"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-tiger.mp3",
+     "choices": [
+      {
+       "img": "🪀"
+      },
+      {
+       "img": "🐯"
+      },
+      {
+       "img": "🧸"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look! A teddy bear!",
+     "vi": "Nhìn kìa! Gấu bông!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's on the shelf.",
+     "vi": "Nó ở trên kệ.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I see a turtle too.",
+     "vi": "Mình còn thấy con rùa.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I like the tiger!",
+     "vi": "Mình thích con hổ!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🧸"
+      },
+      {
+       "img": "🐯"
+      },
+      {
+       "img": "🐢"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🪀"
+      },
+      {
+       "img": "🐢"
+      },
+      {
+       "img": "🧸"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /t/ – chữ t",
+   "note": "Đầu lưỡi chạm lợi bật hơi /t/: teddy, tiger, top.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-teddy-bear.mp3",
+     "choices": [
+      {
+       "img": "🧸",
+       "text": "teddy bear"
+      },
+      {
+       "img": "🐶",
+       "text": "dog"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-tiger.mp3",
+     "choices": [
+      {
+       "img": "🐯",
+       "text": "tiger"
+      },
+      {
+       "img": "🦆",
+       "text": "duck"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-dog.mp3",
+     "choices": [
+      {
+       "img": "🐶",
+       "text": "dog"
+      },
+      {
+       "img": "🧸",
+       "text": "teddy bear"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-duck.mp3",
+     "choices": [
+      {
+       "img": "🦆",
+       "text": "duck"
+      },
+      {
+       "img": "🐯",
+       "text": "tiger"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐢",
+     "audio": "audio/p-turtle.mp3",
+     "say": "turtle"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🚪",
+     "audio": "audio/p-door.mp3",
+     "say": "door"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🧸",
+     "audio": "audio/s1.mp3",
+     "say": "A teddy bear.",
+     "promptVi": "Nói: Gấu bông"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🐯",
+     "audio": "audio/s2.mp3",
+     "say": "A tiger.",
+     "promptVi": "Nói: Con hổ"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🐢",
+     "audio": "audio/s3.mp3",
+     "say": "I like the turtle.",
+     "promptVi": "Nói: Mình thích con rùa"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the tiger?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🐢"
+      },
+      {
+       "text": "🐯"
+      },
+      {
+       "text": "🧸"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the top?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🪀"
+      },
+      {
+       "text": "🐢"
+      },
+      {
+       "text": "🐯"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧸"
+       },
+       "right": "teddy bear"
+      },
+      {
+       "left": {
+        "img": "🐯"
+       },
+       "right": "tiger"
+      },
+      {
+       "left": {
+        "img": "🪀"
+       },
+       "right": "top"
+      },
+      {
+       "left": {
+        "img": "🐢"
+       },
+       "right": "turtle"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-tiger.mp3",
+     "choices": [
+      {
+       "img": "🧸"
+      },
+      {
+       "img": "🪀"
+      },
+      {
+       "img": "🐯"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

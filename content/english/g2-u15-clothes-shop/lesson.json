@@ -1,0 +1,486 @@
+{
+ "id": "g2-u15",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 15,
+ "title": "In the clothes shop",
+ "titleVi": "Ở cửa hàng quần áo",
+ "emoji": "👕",
+ "words": [
+  {
+   "word": "shirt",
+   "vi": "áo sơ mi",
+   "img": "👔",
+   "audio": "audio/w-shirt.mp3",
+   "tags": []
+  },
+  {
+   "word": "shorts",
+   "vi": "quần soóc",
+   "img": "🩳",
+   "audio": "audio/w-shorts.mp3",
+   "tags": []
+  },
+  {
+   "word": "shoes",
+   "vi": "đôi giày",
+   "img": "👟",
+   "audio": "audio/w-shoes.mp3",
+   "tags": []
+  },
+  {
+   "word": "socks",
+   "vi": "đôi tất",
+   "img": "🧦",
+   "audio": "audio/w-socks.mp3",
+   "tags": []
+  },
+  {
+   "word": "dress",
+   "vi": "váy liền",
+   "img": "👗",
+   "audio": "audio/w-dress.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "I like this ___.",
+  "These ___ are nice."
+ ],
+ "review": "Lúc thay đồ, cho con chọn và nói \"I like this shirt\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Sh, sh, shirt! Sh, sh, shoes!",
+     "Sh, sh, shorts! Which ones will you choose?",
+     "Socks and dress, red and blue!",
+     "In the clothes shop, something new!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-shirt",
+     "type": "flashcard",
+     "word": "shirt",
+     "vi": "áo sơ mi",
+     "img": "👔",
+     "audio": "audio/w-shirt.mp3"
+    },
+    {
+     "id": "fc-shorts",
+     "type": "flashcard",
+     "word": "shorts",
+     "vi": "quần soóc",
+     "img": "🩳",
+     "audio": "audio/w-shorts.mp3"
+    },
+    {
+     "id": "fc-shoes",
+     "type": "flashcard",
+     "word": "shoes",
+     "vi": "đôi giày",
+     "img": "👟",
+     "audio": "audio/w-shoes.mp3"
+    },
+    {
+     "id": "fc-socks",
+     "type": "flashcard",
+     "word": "socks",
+     "vi": "đôi tất",
+     "img": "🧦",
+     "audio": "audio/w-socks.mp3"
+    },
+    {
+     "id": "fc-dress",
+     "type": "flashcard",
+     "word": "dress",
+     "vi": "váy liền",
+     "img": "👗",
+     "audio": "audio/w-dress.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👔"
+       },
+       "right": "shirt"
+      },
+      {
+       "left": {
+        "img": "🩳"
+       },
+       "right": "shorts"
+      },
+      {
+       "left": {
+        "img": "👟"
+       },
+       "right": "shoes"
+      },
+      {
+       "left": {
+        "img": "🧦"
+       },
+       "right": "socks"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-dress.mp3",
+     "choices": [
+      {
+       "img": "🧦"
+      },
+      {
+       "img": "👔"
+      },
+      {
+       "img": "👗"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-shirt.mp3",
+     "choices": [
+      {
+       "img": "👔"
+      },
+      {
+       "img": "👗"
+      },
+      {
+       "img": "🩳"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "I like this dress.",
+     "vi": "Mình thích cái váy này.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's nice!",
+     "vi": "Đẹp đấy!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I like these shoes.",
+     "vi": "Mình thích đôi giày này.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And these socks!",
+     "vi": "Và đôi tất này nữa!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "👗"
+      },
+      {
+       "img": "🩳"
+      },
+      {
+       "img": "👔"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🧦"
+      },
+      {
+       "img": "👗"
+      },
+      {
+       "img": "👟"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ʃ/ – chữ sh",
+   "note": "Chu môi thổi /ʃ/: shirt, shoes, shorts.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-shirt.mp3",
+     "choices": [
+      {
+       "img": "👔",
+       "text": "shirt"
+      },
+      {
+       "img": "🧦",
+       "text": "socks"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-shoes.mp3",
+     "choices": [
+      {
+       "img": "👟",
+       "text": "shoes"
+      },
+      {
+       "img": "☀️",
+       "text": "sun"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-socks.mp3",
+     "choices": [
+      {
+       "img": "👔",
+       "text": "shirt"
+      },
+      {
+       "img": "🧦",
+       "text": "socks"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sun.mp3",
+     "choices": [
+      {
+       "img": "👟",
+       "text": "shoes"
+      },
+      {
+       "img": "☀️",
+       "text": "sun"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🩳",
+     "audio": "audio/p-shorts.mp3",
+     "say": "shorts"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "6️⃣",
+     "audio": "audio/p-six.mp3",
+     "say": "six"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "👔",
+     "audio": "audio/s1.mp3",
+     "say": "A shirt.",
+     "promptVi": "Nói: Áo sơ mi"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "👗",
+     "audio": "audio/s2.mp3",
+     "say": "I like this dress.",
+     "promptVi": "Nói: Mình thích cái váy này"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "👟",
+     "audio": "audio/s3.mp3",
+     "say": "These shoes are nice.",
+     "promptVi": "Nói: Đôi giày này đẹp"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where are the socks?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🧦"
+      },
+      {
+       "text": "👟"
+      },
+      {
+       "text": "🩳"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where are the shorts?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "👗"
+      },
+      {
+       "text": "🩳"
+      },
+      {
+       "text": "👔"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👗"
+       },
+       "right": "dress"
+      },
+      {
+       "left": {
+        "img": "👔"
+       },
+       "right": "shirt"
+      },
+      {
+       "left": {
+        "img": "🩳"
+       },
+       "right": "shorts"
+      },
+      {
+       "left": {
+        "img": "👟"
+       },
+       "right": "shoes"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-dress.mp3",
+     "choices": [
+      {
+       "img": "👟"
+      },
+      {
+       "img": "🧦"
+      },
+      {
+       "img": "👗"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

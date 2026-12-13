@@ -1,0 +1,471 @@
+{
+ "id": "g1-u2",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 2,
+ "title": "In the dining room",
+ "titleVi": "Ở phòng ăn",
+ "emoji": "🍰",
+ "words": [
+  {
+   "word": "cake",
+   "vi": "bánh ngọt",
+   "img": "🍰",
+   "audio": "audio/w-cake.mp3",
+   "tags": []
+  },
+  {
+   "word": "car",
+   "vi": "ô tô",
+   "img": "🚗",
+   "audio": "audio/w-car.mp3",
+   "tags": []
+  },
+  {
+   "word": "cat",
+   "vi": "con mèo",
+   "img": "🐱",
+   "audio": "audio/w-cat.mp3",
+   "tags": []
+  },
+  {
+   "word": "cup",
+   "vi": "cái cốc",
+   "img": "☕",
+   "audio": "audio/w-cup.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "I have a ___.",
+  "Here you are."
+ ],
+ "review": "Bữa ăn, đưa con cốc/bánh và nói \"Here you are\", con đáp \"Thank you\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "C, c, cake! C, c, cake!",
+     "C, c, cat! C, c, cat!",
+     "C, c, cup! C, c, car!",
+     "Cake, cat, cup, car!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-cake",
+     "type": "flashcard",
+     "word": "cake",
+     "vi": "bánh ngọt",
+     "img": "🍰",
+     "audio": "audio/w-cake.mp3"
+    },
+    {
+     "id": "fc-car",
+     "type": "flashcard",
+     "word": "car",
+     "vi": "ô tô",
+     "img": "🚗",
+     "audio": "audio/w-car.mp3"
+    },
+    {
+     "id": "fc-cat",
+     "type": "flashcard",
+     "word": "cat",
+     "vi": "con mèo",
+     "img": "🐱",
+     "audio": "audio/w-cat.mp3"
+    },
+    {
+     "id": "fc-cup",
+     "type": "flashcard",
+     "word": "cup",
+     "vi": "cái cốc",
+     "img": "☕",
+     "audio": "audio/w-cup.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍰"
+       },
+       "right": "cake"
+      },
+      {
+       "left": {
+        "img": "🚗"
+       },
+       "right": "car"
+      },
+      {
+       "left": {
+        "img": "🐱"
+       },
+       "right": "cat"
+      },
+      {
+       "left": {
+        "img": "☕"
+       },
+       "right": "cup"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cake.mp3",
+     "choices": [
+      {
+       "img": "🐱"
+      },
+      {
+       "img": "🍰"
+      },
+      {
+       "img": "☕"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-car.mp3",
+     "choices": [
+      {
+       "img": "☕"
+      },
+      {
+       "img": "🐱"
+      },
+      {
+       "img": "🚗"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "I have a cake.",
+     "vi": "Mình có cái bánh.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yummy!",
+     "vi": "Ngon quá!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Here you are, Pu.",
+     "vi": "Của bạn đây Pu.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Thank you!",
+     "vi": "Cảm ơn bạn!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🚗"
+      },
+      {
+       "img": "🍰"
+      },
+      {
+       "img": "🐱"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🐱"
+      },
+      {
+       "img": "🍰"
+      },
+      {
+       "img": "☕"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /k/ – chữ c",
+   "note": "Chữ c trong cake, cat, cup đọc /k/, bật hơi nhẹ.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-cake.mp3",
+     "choices": [
+      {
+       "img": "👧",
+       "text": "girl"
+      },
+      {
+       "img": "🍰",
+       "text": "cake"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-cat.mp3",
+     "choices": [
+      {
+       "img": "🐱",
+       "text": "cat"
+      },
+      {
+       "img": "🐐",
+       "text": "goat"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-girl.mp3",
+     "choices": [
+      {
+       "img": "🍰",
+       "text": "cake"
+      },
+      {
+       "img": "👧",
+       "text": "girl"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-goat.mp3",
+     "choices": [
+      {
+       "img": "🐐",
+       "text": "goat"
+      },
+      {
+       "img": "🐱",
+       "text": "cat"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "☕",
+     "audio": "audio/p-cup.mp3",
+     "say": "cup"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🚪",
+     "audio": "audio/p-gate.mp3",
+     "say": "gate"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🍰",
+     "audio": "audio/s1.mp3",
+     "say": "A cake.",
+     "promptVi": "Nói: Cái bánh"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🐱",
+     "audio": "audio/s2.mp3",
+     "say": "A cat.",
+     "promptVi": "Nói: Con mèo"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🤲",
+     "audio": "audio/s3.mp3",
+     "say": "Here you are.",
+     "promptVi": "Nói khi đưa: Của bạn đây"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the car?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🚗"
+      },
+      {
+       "text": "☕"
+      },
+      {
+       "text": "🐱"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the cake?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🐱"
+      },
+      {
+       "text": "🍰"
+      },
+      {
+       "text": "🚗"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍰"
+       },
+       "right": "cake"
+      },
+      {
+       "left": {
+        "img": "🚗"
+       },
+       "right": "car"
+      },
+      {
+       "left": {
+        "img": "🐱"
+       },
+       "right": "cat"
+      },
+      {
+       "left": {
+        "img": "☕"
+       },
+       "right": "cup"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cup.mp3",
+     "choices": [
+      {
+       "img": "☕"
+      },
+      {
+       "img": "🍰"
+      },
+      {
+       "img": "🐱"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

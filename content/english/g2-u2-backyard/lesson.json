@@ -1,0 +1,486 @@
+{
+ "id": "g2-u2",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 2,
+ "title": "In the backyard",
+ "titleVi": "Ở sân sau",
+ "emoji": "🪁",
+ "words": [
+  {
+   "word": "kite",
+   "vi": "con diều",
+   "img": "🪁",
+   "audio": "audio/w-kite.mp3",
+   "tags": []
+  },
+  {
+   "word": "kitten",
+   "vi": "mèo con",
+   "img": "🐱",
+   "audio": "audio/w-kitten.mp3",
+   "tags": []
+  },
+  {
+   "word": "key",
+   "vi": "chìa khóa",
+   "img": "🔑",
+   "audio": "audio/w-key.mp3",
+   "tags": []
+  },
+  {
+   "word": "kick",
+   "vi": "đá",
+   "img": "🦵",
+   "audio": "audio/w-kick.mp3",
+   "tags": []
+  },
+  {
+   "word": "tree",
+   "vi": "cái cây",
+   "img": "🌳",
+   "audio": "audio/w-tree.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "I'm flying a kite.",
+  "Look at the ___."
+ ],
+ "review": "Ra sân chơi cùng con, nói \"Look at the tree / kite\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "K, k, kite! Fly my kite!",
+     "K, k, kitten! Cute and white!",
+     "K, k, key! K, k, kick!",
+     "In the backyard, quick, quick, quick!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-kite",
+     "type": "flashcard",
+     "word": "kite",
+     "vi": "con diều",
+     "img": "🪁",
+     "audio": "audio/w-kite.mp3"
+    },
+    {
+     "id": "fc-kitten",
+     "type": "flashcard",
+     "word": "kitten",
+     "vi": "mèo con",
+     "img": "🐱",
+     "audio": "audio/w-kitten.mp3"
+    },
+    {
+     "id": "fc-key",
+     "type": "flashcard",
+     "word": "key",
+     "vi": "chìa khóa",
+     "img": "🔑",
+     "audio": "audio/w-key.mp3"
+    },
+    {
+     "id": "fc-kick",
+     "type": "flashcard",
+     "word": "kick",
+     "vi": "đá",
+     "img": "🦵",
+     "audio": "audio/w-kick.mp3"
+    },
+    {
+     "id": "fc-tree",
+     "type": "flashcard",
+     "word": "tree",
+     "vi": "cái cây",
+     "img": "🌳",
+     "audio": "audio/w-tree.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🪁"
+       },
+       "right": "kite"
+      },
+      {
+       "left": {
+        "img": "🐱"
+       },
+       "right": "kitten"
+      },
+      {
+       "left": {
+        "img": "🔑"
+       },
+       "right": "key"
+      },
+      {
+       "left": {
+        "img": "🦵"
+       },
+       "right": "kick"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-tree.mp3",
+     "choices": [
+      {
+       "img": "🔑"
+      },
+      {
+       "img": "🐱"
+      },
+      {
+       "img": "🌳"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-kite.mp3",
+     "choices": [
+      {
+       "img": "🔑"
+      },
+      {
+       "img": "🪁"
+      },
+      {
+       "img": "🌳"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look, Sam! I'm flying a kite.",
+     "vi": "Nhìn này Sam! Mình đang thả diều.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Wow! It's high!",
+     "vi": "Ồ! Cao quá!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Look at the kitten!",
+     "vi": "Nhìn con mèo con kìa!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's under the tree.",
+     "vi": "Nó ở dưới gốc cây.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🪁"
+      },
+      {
+       "img": "🔑"
+      },
+      {
+       "img": "🐱"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🌳"
+      },
+      {
+       "img": "🐱"
+      },
+      {
+       "img": "🪁"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /k/ – chữ k",
+   "note": "Bật hơi /k/: kite, kitten, key.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-kite.mp3",
+     "choices": [
+      {
+       "img": "🪁",
+       "text": "kite"
+      },
+      {
+       "img": "🐐",
+       "text": "goat"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-kitten.mp3",
+     "choices": [
+      {
+       "img": "👧",
+       "text": "girl"
+      },
+      {
+       "img": "🐱",
+       "text": "kitten"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-goat.mp3",
+     "choices": [
+      {
+       "img": "🪁",
+       "text": "kite"
+      },
+      {
+       "img": "🐐",
+       "text": "goat"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-girl.mp3",
+     "choices": [
+      {
+       "img": "🐱",
+       "text": "kitten"
+      },
+      {
+       "img": "👧",
+       "text": "girl"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🔑",
+     "audio": "audio/p-key.mp3",
+     "say": "key"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🚧",
+     "audio": "audio/p-gate.mp3",
+     "say": "gate"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🪁",
+     "audio": "audio/s1.mp3",
+     "say": "A kite.",
+     "promptVi": "Nói: Con diều"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🐱",
+     "audio": "audio/s2.mp3",
+     "say": "A kitten.",
+     "promptVi": "Nói: Mèo con"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🪁",
+     "audio": "audio/s3.mp3",
+     "say": "I'm flying a kite.",
+     "promptVi": "Nói: Mình đang thả diều"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the key?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🔑"
+      },
+      {
+       "text": "🪁"
+      },
+      {
+       "text": "🌳"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the kitten?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🐶"
+      },
+      {
+       "text": "🐱"
+      },
+      {
+       "text": "🐰"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌳"
+       },
+       "right": "tree"
+      },
+      {
+       "left": {
+        "img": "🪁"
+       },
+       "right": "kite"
+      },
+      {
+       "left": {
+        "img": "🐱"
+       },
+       "right": "kitten"
+      },
+      {
+       "left": {
+        "img": "🔑"
+       },
+       "right": "key"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-kite.mp3",
+     "choices": [
+      {
+       "img": "🪁"
+      },
+      {
+       "img": "🔑"
+      },
+      {
+       "img": "🐱"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

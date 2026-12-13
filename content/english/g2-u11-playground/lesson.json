@@ -1,0 +1,487 @@
+{
+ "id": "g2-u11",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 11,
+ "title": "In the playground",
+ "titleVi": "Ở sân chơi",
+ "emoji": "🛝",
+ "words": [
+  {
+   "word": "slide",
+   "vi": "cầu trượt",
+   "img": "🛝",
+   "audio": "audio/w-slide.mp3",
+   "tags": []
+  },
+  {
+   "word": "swing",
+   "vi": "xích đu",
+   "img": "🎠",
+   "audio": "audio/w-swing.mp3",
+   "tags": []
+  },
+  {
+   "word": "ride",
+   "vi": "đạp, cưỡi",
+   "img": "🚲",
+   "audio": "audio/w-ride.mp3",
+   "tags": []
+  },
+  {
+   "word": "drive",
+   "vi": "lái",
+   "img": "🚗",
+   "audio": "audio/w-drive.mp3",
+   "tags": []
+  },
+  {
+   "word": "kite",
+   "vi": "con diều",
+   "img": "🪁",
+   "audio": "audio/w-kite.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "I'm ___ing.",
+  "Let's play on the ___."
+ ],
+ "review": "Ra sân chơi, hỏi con \"What are you doing?\" để con nói \"I'm sliding!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "I, i, slide! Slide, slide, slide!",
+     "I, i, ride! Ride, ride, ride!",
+     "On the swing, up so high!",
+     "In the playground, touch the sky!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-slide",
+     "type": "flashcard",
+     "word": "slide",
+     "vi": "cầu trượt",
+     "img": "🛝",
+     "audio": "audio/w-slide.mp3"
+    },
+    {
+     "id": "fc-swing",
+     "type": "flashcard",
+     "word": "swing",
+     "vi": "xích đu",
+     "img": "🎠",
+     "audio": "audio/w-swing.mp3"
+    },
+    {
+     "id": "fc-ride",
+     "type": "flashcard",
+     "word": "ride",
+     "vi": "đạp, cưỡi",
+     "img": "🚲",
+     "audio": "audio/w-ride.mp3"
+    },
+    {
+     "id": "fc-drive",
+     "type": "flashcard",
+     "word": "drive",
+     "vi": "lái",
+     "img": "🚗",
+     "audio": "audio/w-drive.mp3"
+    },
+    {
+     "id": "fc-kite",
+     "type": "flashcard",
+     "word": "kite",
+     "vi": "con diều",
+     "img": "🪁",
+     "audio": "audio/w-kite.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🛝"
+       },
+       "right": "slide"
+      },
+      {
+       "left": {
+        "img": "🎠"
+       },
+       "right": "swing"
+      },
+      {
+       "left": {
+        "img": "🚲"
+       },
+       "right": "ride"
+      },
+      {
+       "left": {
+        "img": "🚗"
+       },
+       "right": "drive"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-kite.mp3",
+     "choices": [
+      {
+       "img": "🛝"
+      },
+      {
+       "img": "🎠"
+      },
+      {
+       "img": "🪁"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-slide.mp3",
+     "choices": [
+      {
+       "img": "🎠"
+      },
+      {
+       "img": "🚗"
+      },
+      {
+       "img": "🛝"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Let's play on the slide!",
+     "vi": "Cùng chơi cầu trượt nào!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "OK! Wheee! I'm sliding!",
+     "vi": "Được! Uiii! Mình đang trượt!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I'm riding my bike.",
+     "vi": "Mình đang đạp xe.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Look! I'm on the swing!",
+     "vi": "Nhìn này! Mình đang đu xích đu!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🚲"
+      },
+      {
+       "img": "🎠"
+      },
+      {
+       "img": "🛝"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🚗"
+      },
+      {
+       "img": "🚲"
+      },
+      {
+       "img": "🛝"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /aɪ/ – chữ i",
+   "note": "Chữ i trong slide, ride, drive đọc /aɪ/ (tên chữ i).",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-slide.mp3",
+     "choices": [
+      {
+       "img": "🎠",
+       "text": "swing"
+      },
+      {
+       "img": "🛝",
+       "text": "slide"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-ride.mp3",
+     "choices": [
+      {
+       "img": "🐟",
+       "text": "fish"
+      },
+      {
+       "img": "🚲",
+       "text": "ride"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-swing.mp3",
+     "choices": [
+      {
+       "img": "🎠",
+       "text": "swing"
+      },
+      {
+       "img": "🛝",
+       "text": "slide"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-fish.mp3",
+     "choices": [
+      {
+       "img": "🚲",
+       "text": "ride"
+      },
+      {
+       "img": "🐟",
+       "text": "fish"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🪁",
+     "audio": "audio/p-kite.mp3",
+     "say": "kite"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "6️⃣",
+     "audio": "audio/p-six.mp3",
+     "say": "six"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🛝",
+     "audio": "audio/s1.mp3",
+     "say": "A slide.",
+     "promptVi": "Nói: Cầu trượt"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🚲",
+     "audio": "audio/s2.mp3",
+     "say": "I'm riding.",
+     "promptVi": "Nói: Mình đang đạp xe"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🎠",
+     "audio": "audio/s3.mp3",
+     "say": "Let's play on the swing.",
+     "promptVi": "Rủ: Chơi xích đu nào"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the slide?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🛝"
+      },
+      {
+       "text": "🎠"
+      },
+      {
+       "text": "🚲"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What is he driving?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "👦",
+     "choices": [
+      {
+       "text": "🚗"
+      },
+      {
+       "text": "🪁"
+      },
+      {
+       "text": "🛝"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🪁"
+       },
+       "right": "kite"
+      },
+      {
+       "left": {
+        "img": "🛝"
+       },
+       "right": "slide"
+      },
+      {
+       "left": {
+        "img": "🎠"
+       },
+       "right": "swing"
+      },
+      {
+       "left": {
+        "img": "🚲"
+       },
+       "right": "ride"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-kite.mp3",
+     "choices": [
+      {
+       "img": "🛝"
+      },
+      {
+       "img": "🚲"
+      },
+      {
+       "img": "🪁"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

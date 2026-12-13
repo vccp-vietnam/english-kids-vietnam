@@ -1,0 +1,518 @@
+{
+ "id": "g1-u16",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 16,
+ "title": "At home",
+ "titleVi": "Ở nhà",
+ "emoji": "🏠",
+ "words": [
+  {
+   "word": "window",
+   "vi": "cửa sổ",
+   "img": "🪟",
+   "audio": "audio/w-window.mp3",
+   "tags": []
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3",
+   "tags": []
+  },
+  {
+   "word": "wash",
+   "vi": "rửa",
+   "img": "🧼",
+   "audio": "audio/w-wash.mp3",
+   "tags": []
+  },
+  {
+   "word": "six",
+   "vi": "sáu",
+   "img": "6️⃣",
+   "audio": "audio/w-six.mp3",
+   "tags": []
+  },
+  {
+   "word": "seven",
+   "vi": "bảy",
+   "img": "7️⃣",
+   "audio": "audio/w-seven.mp3",
+   "tags": []
+  },
+  {
+   "word": "eight",
+   "vi": "tám",
+   "img": "8️⃣",
+   "audio": "audio/w-eight.mp3",
+   "tags": []
+  },
+  {
+   "word": "ten",
+   "vi": "mười",
+   "img": "🔟",
+   "audio": "audio/w-ten.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Wash your hands.",
+  "I can see ___ windows."
+ ],
+ "review": "Trước bữa ăn nhắc con \"Wash your hands!\"; đếm cửa sổ trong nhà từ 6 đến 10.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "W, w, window! W, w, water!",
+     "Wash, wash, wash your hands!",
+     "Six, seven, eight, nine, ten!",
+     "Wash your hands again and again!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-window",
+     "type": "flashcard",
+     "word": "window",
+     "vi": "cửa sổ",
+     "img": "🪟",
+     "audio": "audio/w-window.mp3"
+    },
+    {
+     "id": "fc-water",
+     "type": "flashcard",
+     "word": "water",
+     "vi": "nước",
+     "img": "💧",
+     "audio": "audio/w-water.mp3"
+    },
+    {
+     "id": "fc-wash",
+     "type": "flashcard",
+     "word": "wash",
+     "vi": "rửa",
+     "img": "🧼",
+     "audio": "audio/w-wash.mp3"
+    },
+    {
+     "id": "fc-six",
+     "type": "flashcard",
+     "word": "six",
+     "vi": "sáu",
+     "img": "6️⃣",
+     "audio": "audio/w-six.mp3"
+    },
+    {
+     "id": "fc-seven",
+     "type": "flashcard",
+     "word": "seven",
+     "vi": "bảy",
+     "img": "7️⃣",
+     "audio": "audio/w-seven.mp3"
+    },
+    {
+     "id": "fc-eight",
+     "type": "flashcard",
+     "word": "eight",
+     "vi": "tám",
+     "img": "8️⃣",
+     "audio": "audio/w-eight.mp3"
+    },
+    {
+     "id": "fc-ten",
+     "type": "flashcard",
+     "word": "ten",
+     "vi": "mười",
+     "img": "🔟",
+     "audio": "audio/w-ten.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🪟"
+       },
+       "right": "window"
+      },
+      {
+       "left": {
+        "img": "💧"
+       },
+       "right": "water"
+      },
+      {
+       "left": {
+        "img": "🧼"
+       },
+       "right": "wash"
+      },
+      {
+       "left": {
+        "img": "6️⃣"
+       },
+       "right": "six"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-seven.mp3",
+     "choices": [
+      {
+       "img": "7️⃣"
+      },
+      {
+       "img": "8️⃣"
+      },
+      {
+       "img": "💧"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-eight.mp3",
+     "choices": [
+      {
+       "img": "🧼"
+      },
+      {
+       "img": "🪟"
+      },
+      {
+       "img": "8️⃣"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Wash your hands, Sam!",
+     "vi": "Rửa tay đi Sam!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "OK! Water, please.",
+     "vi": "Được! Cho mình nước nhé.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "How many windows?",
+     "vi": "Có bao nhiêu cửa sổ?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Six windows!",
+     "vi": "Sáu cửa sổ!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "💧"
+      },
+      {
+       "img": "🧼"
+      },
+      {
+       "img": "🪟"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "7️⃣"
+      },
+      {
+       "img": "6️⃣"
+      },
+      {
+       "img": "🔟"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /w/ – chữ w",
+   "note": "Chu tròn môi rồi mở ra /w/: window, water, wash.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-window.mp3",
+     "choices": [
+      {
+       "img": "🪟",
+       "text": "window"
+      },
+      {
+       "img": "🚐",
+       "text": "van"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-water.mp3",
+     "choices": [
+      {
+       "img": "💧",
+       "text": "water"
+      },
+      {
+       "img": "🦺",
+       "text": "vest"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-van.mp3",
+     "choices": [
+      {
+       "img": "🚐",
+       "text": "van"
+      },
+      {
+       "img": "🪟",
+       "text": "window"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-vest.mp3",
+     "choices": [
+      {
+       "img": "💧",
+       "text": "water"
+      },
+      {
+       "img": "🦺",
+       "text": "vest"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🧼",
+     "audio": "audio/p-wash.mp3",
+     "say": "wash"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🎻",
+     "audio": "audio/p-violin.mp3",
+     "say": "violin"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🧼",
+     "audio": "audio/s1.mp3",
+     "say": "Wash your hands.",
+     "promptVi": "Nhắc: Rửa tay đi"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🪟",
+     "audio": "audio/s2.mp3",
+     "say": "A window.",
+     "promptVi": "Nói: Cửa sổ"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🔢",
+     "audio": "audio/s3.mp3",
+     "say": "Six, seven, eight.",
+     "promptVi": "Đếm: Sáu, bảy, tám"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "How many windows?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🪟🪟🪟🪟🪟🪟",
+     "choices": [
+      {
+       "text": "6"
+      },
+      {
+       "text": "7"
+      },
+      {
+       "text": "8"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "How many?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "💧💧💧💧💧💧💧💧💧💧",
+     "choices": [
+      {
+       "text": "8"
+      },
+      {
+       "text": "9"
+      },
+      {
+       "text": "10"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "7️⃣"
+       },
+       "right": "seven"
+      },
+      {
+       "left": {
+        "img": "8️⃣"
+       },
+       "right": "eight"
+      },
+      {
+       "left": {
+        "img": "🔟"
+       },
+       "right": "ten"
+      },
+      {
+       "left": {
+        "img": "🪟"
+       },
+       "right": "window"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-window.mp3",
+     "choices": [
+      {
+       "img": "6️⃣"
+      },
+      {
+       "img": "🔟"
+      },
+      {
+       "img": "🪟"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "id": "g2-u8",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 8,
+ "title": "In the village",
+ "titleVi": "Ở làng",
+ "emoji": "🏘️",
+ "words": [
+  {
+   "word": "village",
+   "vi": "ngôi làng",
+   "img": "🏘️",
+   "audio": "audio/w-village.mp3",
+   "tags": []
+  },
+  {
+   "word": "van",
+   "vi": "xe tải nhỏ",
+   "img": "🚐",
+   "audio": "audio/w-van.mp3",
+   "tags": []
+  },
+  {
+   "word": "vegetables",
+   "vi": "rau củ",
+   "img": "🥕",
+   "audio": "audio/w-vegetables.mp3",
+   "tags": []
+  },
+  {
+   "word": "volleyball",
+   "vi": "bóng chuyền",
+   "img": "🏐",
+   "audio": "audio/w-volleyball.mp3",
+   "tags": []
+  },
+  {
+   "word": "vase",
+   "vi": "bình hoa",
+   "img": "🏺",
+   "audio": "audio/w-vase.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "I see a ___.",
+  "They're playing volleyball."
+ ],
+ "review": "Đi chợ, chỉ \"vegetables, van\" và nói cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "V, v, village! V, v, van!",
+     "V, v, vegetables! V, v, vase!",
+     "Volleyball, volleyball, in the village!",
+     "V, v, v, what a nice place!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-village",
+     "type": "flashcard",
+     "word": "village",
+     "vi": "ngôi làng",
+     "img": "🏘️",
+     "audio": "audio/w-village.mp3"
+    },
+    {
+     "id": "fc-van",
+     "type": "flashcard",
+     "word": "van",
+     "vi": "xe tải nhỏ",
+     "img": "🚐",
+     "audio": "audio/w-van.mp3"
+    },
+    {
+     "id": "fc-vegetables",
+     "type": "flashcard",
+     "word": "vegetables",
+     "vi": "rau củ",
+     "img": "🥕",
+     "audio": "audio/w-vegetables.mp3"
+    },
+    {
+     "id": "fc-volleyball",
+     "type": "flashcard",
+     "word": "volleyball",
+     "vi": "bóng chuyền",
+     "img": "🏐",
+     "audio": "audio/w-volleyball.mp3"
+    },
+    {
+     "id": "fc-vase",
+     "type": "flashcard",
+     "word": "vase",
+     "vi": "bình hoa",
+     "img": "🏺",
+     "audio": "audio/w-vase.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏘️"
+       },
+       "right": "village"
+      },
+      {
+       "left": {
+        "img": "🚐"
+       },
+       "right": "van"
+      },
+      {
+       "left": {
+        "img": "🥕"
+       },
+       "right": "vegetables"
+      },
+      {
+       "left": {
+        "img": "🏐"
+       },
+       "right": "volleyball"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-vase.mp3",
+     "choices": [
+      {
+       "img": "🏘️"
+      },
+      {
+       "img": "🏺"
+      },
+      {
+       "img": "🏐"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-village.mp3",
+     "choices": [
+      {
+       "img": "🚐"
+      },
+      {
+       "img": "🏘️"
+      },
+      {
+       "img": "🥕"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "This is my village.",
+     "vi": "Đây là làng của mình.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I see a van.",
+     "vi": "Mình thấy một chiếc xe tải nhỏ.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It has vegetables.",
+     "vi": "Nó chở rau củ.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Look! They're playing volleyball!",
+     "vi": "Nhìn kìa! Họ đang chơi bóng chuyền!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🚐"
+      },
+      {
+       "img": "🥕"
+      },
+      {
+       "img": "🏐"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🏺"
+      },
+      {
+       "img": "🏐"
+      },
+      {
+       "img": "🚐"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /v/ – chữ v",
+   "note": "Răng trên chạm môi dưới, rung /v/: van, vase, village.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-van.mp3",
+     "choices": [
+      {
+       "img": "🪟",
+       "text": "window"
+      },
+      {
+       "img": "🚐",
+       "text": "van"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-vase.mp3",
+     "choices": [
+      {
+       "img": "🏺",
+       "text": "vase"
+      },
+      {
+       "img": "💧",
+       "text": "water"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-window.mp3",
+     "choices": [
+      {
+       "img": "🚐",
+       "text": "van"
+      },
+      {
+       "img": "🪟",
+       "text": "window"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-water.mp3",
+     "choices": [
+      {
+       "img": "🏺",
+       "text": "vase"
+      },
+      {
+       "img": "💧",
+       "text": "water"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🏘️",
+     "audio": "audio/p-village.mp3",
+     "say": "village"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🧼",
+     "audio": "audio/p-wash.mp3",
+     "say": "wash"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🚐",
+     "audio": "audio/s1.mp3",
+     "say": "A van.",
+     "promptVi": "Nói: Xe tải nhỏ"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🥕",
+     "audio": "audio/s2.mp3",
+     "say": "Vegetables.",
+     "promptVi": "Nói: Rau củ"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🏘️",
+     "audio": "audio/s3.mp3",
+     "say": "I see a village.",
+     "promptVi": "Nói: Mình thấy ngôi làng"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the vase?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🏺"
+      },
+      {
+       "text": "🚐"
+      },
+      {
+       "text": "🏐"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where are the vegetables?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🍞"
+      },
+      {
+       "text": "🥕"
+      },
+      {
+       "text": "🧃"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏺"
+       },
+       "right": "vase"
+      },
+      {
+       "left": {
+        "img": "🏘️"
+       },
+       "right": "village"
+      },
+      {
+       "left": {
+        "img": "🚐"
+       },
+       "right": "van"
+      },
+      {
+       "left": {
+        "img": "🥕"
+       },
+       "right": "vegetables"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-volleyball.mp3",
+     "choices": [
+      {
+       "img": "🏘️"
+      },
+      {
+       "img": "🏺"
+      },
+      {
+       "img": "🏐"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,487 @@
+{
+ "id": "g2-u14",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 14,
+ "title": "At home",
+ "titleVi": "Ở nhà",
+ "emoji": "🏠",
+ "words": [
+  {
+   "word": "living room",
+   "vi": "phòng khách",
+   "img": "🛋️",
+   "audio": "audio/w-living-room.mp3",
+   "tags": []
+  },
+  {
+   "word": "kitchen",
+   "vi": "nhà bếp",
+   "img": "🍳",
+   "audio": "audio/w-kitchen.mp3",
+   "tags": []
+  },
+  {
+   "word": "bedroom",
+   "vi": "phòng ngủ",
+   "img": "🛏️",
+   "audio": "audio/w-bedroom.mp3",
+   "tags": []
+  },
+  {
+   "word": "bathroom",
+   "vi": "phòng tắm",
+   "img": "🛁",
+   "audio": "audio/w-bathroom.mp3",
+   "tags": []
+  },
+  {
+   "word": "sofa",
+   "vi": "ghế sô-pha",
+   "img": "🛋️",
+   "audio": "audio/w-sofa.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Where's ___? – He's / She's in the ___.",
+  "This is my ___."
+ ],
+ "review": "Chơi trốn tìm, hỏi \"Where's Dad?\" để con nói \"He's in the kitchen!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Where's Mum? In the kitchen!",
+     "Where's Dad? In the living room!",
+     "Where's my sister? In the bedroom!",
+     "At home, at home, zoom, zoom, zoom!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-living-room",
+     "type": "flashcard",
+     "word": "living room",
+     "vi": "phòng khách",
+     "img": "🛋️",
+     "audio": "audio/w-living-room.mp3"
+    },
+    {
+     "id": "fc-kitchen",
+     "type": "flashcard",
+     "word": "kitchen",
+     "vi": "nhà bếp",
+     "img": "🍳",
+     "audio": "audio/w-kitchen.mp3"
+    },
+    {
+     "id": "fc-bedroom",
+     "type": "flashcard",
+     "word": "bedroom",
+     "vi": "phòng ngủ",
+     "img": "🛏️",
+     "audio": "audio/w-bedroom.mp3"
+    },
+    {
+     "id": "fc-bathroom",
+     "type": "flashcard",
+     "word": "bathroom",
+     "vi": "phòng tắm",
+     "img": "🛁",
+     "audio": "audio/w-bathroom.mp3"
+    },
+    {
+     "id": "fc-sofa",
+     "type": "flashcard",
+     "word": "sofa",
+     "vi": "ghế sô-pha",
+     "img": "🛋️",
+     "audio": "audio/w-sofa.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🛋️"
+       },
+       "right": "living room"
+      },
+      {
+       "left": {
+        "img": "🍳"
+       },
+       "right": "kitchen"
+      },
+      {
+       "left": {
+        "img": "🛏️"
+       },
+       "right": "bedroom"
+      },
+      {
+       "left": {
+        "img": "🛁"
+       },
+       "right": "bathroom"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-sofa.mp3",
+     "choices": [
+      {
+       "img": "🛋️"
+      },
+      {
+       "img": "🛏️"
+      },
+      {
+       "img": "🛋️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-living-room.mp3",
+     "choices": [
+      {
+       "img": "🛋️"
+      },
+      {
+       "img": "🛏️"
+      },
+      {
+       "img": "🛋️"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Where's Mum?",
+     "vi": "Mẹ đâu rồi?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "She's in the kitchen.",
+     "vi": "Mẹ ở trong bếp.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Where's Dad?",
+     "vi": "Bố đâu rồi?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "He's in the living room.",
+     "vi": "Bố ở phòng khách.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🛁"
+      },
+      {
+       "img": "🛏️"
+      },
+      {
+       "img": "🍳"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🛏️"
+      },
+      {
+       "img": "🍳"
+      },
+      {
+       "img": "🛋️"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /iː/ – chữ ee",
+   "note": "ee đọc /iː/ dài: sleep, tree, three.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sleep.mp3",
+     "choices": [
+      {
+       "img": "😴",
+       "text": "sleep"
+      },
+      {
+       "img": "🪑",
+       "text": "sit"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-tree.mp3",
+     "choices": [
+      {
+       "img": "🌳",
+       "text": "tree"
+      },
+      {
+       "img": "🐷",
+       "text": "pig"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sit.mp3",
+     "choices": [
+      {
+       "img": "😴",
+       "text": "sleep"
+      },
+      {
+       "img": "🪑",
+       "text": "sit"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-pig.mp3",
+     "choices": [
+      {
+       "img": "🌳",
+       "text": "tree"
+      },
+      {
+       "img": "🐷",
+       "text": "pig"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "3️⃣",
+     "audio": "audio/p-three.mp3",
+     "say": "three"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐟",
+     "audio": "audio/p-fish.mp3",
+     "say": "fish"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "👩",
+     "audio": "audio/s1.mp3",
+     "say": "Where's Mum?",
+     "promptVi": "Hỏi: Mẹ đâu?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🍳",
+     "audio": "audio/s2.mp3",
+     "say": "She's in the kitchen.",
+     "promptVi": "Trả lời: Mẹ ở trong bếp"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🛏️",
+     "audio": "audio/s3.mp3",
+     "say": "This is my bedroom.",
+     "promptVi": "Nói: Đây là phòng ngủ của mình"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where do you take a bath?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🛁",
+     "choices": [
+      {
+       "text": "🛁"
+      },
+      {
+       "text": "🍳"
+      },
+      {
+       "text": "🛋️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the bed?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🛋️"
+      },
+      {
+       "text": "🛏️"
+      },
+      {
+       "text": "🛁"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🛋️"
+       },
+       "right": "sofa"
+      },
+      {
+       "left": {
+        "img": "🛋️"
+       },
+       "right": "living room"
+      },
+      {
+       "left": {
+        "img": "🍳"
+       },
+       "right": "kitchen"
+      },
+      {
+       "left": {
+        "img": "🛏️"
+       },
+       "right": "bedroom"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-bathroom.mp3",
+     "choices": [
+      {
+       "img": "🛋️"
+      },
+      {
+       "img": "🍳"
+      },
+      {
+       "img": "🛁"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

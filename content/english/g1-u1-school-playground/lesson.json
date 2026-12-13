@@ -1,0 +1,471 @@
+{
+ "id": "g1-u1",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 1,
+ "title": "In the school playground",
+ "titleVi": "Ở sân trường",
+ "emoji": "🛝",
+ "words": [
+  {
+   "word": "ball",
+   "vi": "quả bóng",
+   "img": "⚽",
+   "audio": "audio/w-ball.mp3",
+   "tags": []
+  },
+  {
+   "word": "bike",
+   "vi": "xe đạp",
+   "img": "🚲",
+   "audio": "audio/w-bike.mp3",
+   "tags": []
+  },
+  {
+   "word": "book",
+   "vi": "quyển sách",
+   "img": "📘",
+   "audio": "audio/w-book.mp3",
+   "tags": []
+  },
+  {
+   "word": "bag",
+   "vi": "cái cặp",
+   "img": "🎒",
+   "audio": "audio/w-bag.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Hello. I'm ___.",
+  "I have a ___."
+ ],
+ "review": "Chỉ đồ vật có chữ b quanh nhà (ball, bag, book) và đọc cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "B, b, ball! B, b, ball!",
+     "B, b, bike! B, b, bike!",
+     "B, b, book! B, b, book!",
+     "Ball, bike, book, I like!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-ball",
+     "type": "flashcard",
+     "word": "ball",
+     "vi": "quả bóng",
+     "img": "⚽",
+     "audio": "audio/w-ball.mp3"
+    },
+    {
+     "id": "fc-bike",
+     "type": "flashcard",
+     "word": "bike",
+     "vi": "xe đạp",
+     "img": "🚲",
+     "audio": "audio/w-bike.mp3"
+    },
+    {
+     "id": "fc-book",
+     "type": "flashcard",
+     "word": "book",
+     "vi": "quyển sách",
+     "img": "📘",
+     "audio": "audio/w-book.mp3"
+    },
+    {
+     "id": "fc-bag",
+     "type": "flashcard",
+     "word": "bag",
+     "vi": "cái cặp",
+     "img": "🎒",
+     "audio": "audio/w-bag.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⚽"
+       },
+       "right": "ball"
+      },
+      {
+       "left": {
+        "img": "🚲"
+       },
+       "right": "bike"
+      },
+      {
+       "left": {
+        "img": "📘"
+       },
+       "right": "book"
+      },
+      {
+       "left": {
+        "img": "🎒"
+       },
+       "right": "bag"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-ball.mp3",
+     "choices": [
+      {
+       "img": "🎒"
+      },
+      {
+       "img": "📘"
+      },
+      {
+       "img": "⚽"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-bike.mp3",
+     "choices": [
+      {
+       "img": "⚽"
+      },
+      {
+       "img": "🚲"
+      },
+      {
+       "img": "📘"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Hello! I'm Pu.",
+     "vi": "Xin chào! Mình là Pu.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Hello, Pu! I'm Sam.",
+     "vi": "Chào Pu! Mình là Sam.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look! I have a ball.",
+     "vi": "Nhìn này! Mình có quả bóng.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I have a bike!",
+     "vi": "Mình có xe đạp!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🚲"
+      },
+      {
+       "img": "📘"
+      },
+      {
+       "img": "⚽"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🎒"
+      },
+      {
+       "img": "📘"
+      },
+      {
+       "img": "⚽"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /b/ – chữ b",
+   "note": "Mím môi rồi bật nhẹ /b/: ball, bike, book.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-ball.mp3",
+     "choices": [
+      {
+       "img": "🖊️",
+       "text": "pen"
+      },
+      {
+       "img": "⚽",
+       "text": "ball"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-bike.mp3",
+     "choices": [
+      {
+       "img": "🚲",
+       "text": "bike"
+      },
+      {
+       "img": "🐷",
+       "text": "pig"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-pen.mp3",
+     "choices": [
+      {
+       "img": "🖊️",
+       "text": "pen"
+      },
+      {
+       "img": "⚽",
+       "text": "ball"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-pig.mp3",
+     "choices": [
+      {
+       "img": "🚲",
+       "text": "bike"
+      },
+      {
+       "img": "🐷",
+       "text": "pig"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "📘",
+     "audio": "audio/p-book.mp3",
+     "say": "book"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🩷",
+     "audio": "audio/p-pink.mp3",
+     "say": "pink"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "👋",
+     "audio": "audio/s1.mp3",
+     "say": "Hello.",
+     "promptVi": "Chào bạn"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "⚽",
+     "audio": "audio/s2.mp3",
+     "say": "A ball.",
+     "promptVi": "Nói: Quả bóng"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🚲",
+     "audio": "audio/s3.mp3",
+     "say": "I have a bike.",
+     "promptVi": "Nói: Mình có xe đạp"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the book?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "📘"
+      },
+      {
+       "text": "⚽"
+      },
+      {
+       "text": "🚲"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the bag?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🚲"
+      },
+      {
+       "text": "🎒"
+      },
+      {
+       "text": "📘"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⚽"
+       },
+       "right": "ball"
+      },
+      {
+       "left": {
+        "img": "🚲"
+       },
+       "right": "bike"
+      },
+      {
+       "left": {
+        "img": "📘"
+       },
+       "right": "book"
+      },
+      {
+       "left": {
+        "img": "🎒"
+       },
+       "right": "bag"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-book.mp3",
+     "choices": [
+      {
+       "img": "🚲"
+      },
+      {
+       "img": "📘"
+      },
+      {
+       "img": "🎒"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

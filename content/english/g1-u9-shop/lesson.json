@@ -1,0 +1,518 @@
+{
+ "id": "g1-u9",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 9,
+ "title": "In the shop",
+ "titleVi": "Ở cửa hàng",
+ "emoji": "🛒",
+ "words": [
+  {
+   "word": "clock",
+   "vi": "đồng hồ",
+   "img": "⏰",
+   "audio": "audio/w-clock.mp3",
+   "tags": []
+  },
+  {
+   "word": "lock",
+   "vi": "ổ khóa",
+   "img": "🔒",
+   "audio": "audio/w-lock.mp3",
+   "tags": []
+  },
+  {
+   "word": "mop",
+   "vi": "cây lau nhà",
+   "img": "🧹",
+   "audio": "audio/w-mop.mp3",
+   "tags": []
+  },
+  {
+   "word": "pot",
+   "vi": "cái nồi",
+   "img": "🍲",
+   "audio": "audio/w-pot.mp3",
+   "tags": []
+  },
+  {
+   "word": "one",
+   "vi": "một",
+   "img": "1️⃣",
+   "audio": "audio/w-one.mp3",
+   "tags": []
+  },
+  {
+   "word": "two",
+   "vi": "hai",
+   "img": "2️⃣",
+   "audio": "audio/w-two.mp3",
+   "tags": []
+  },
+  {
+   "word": "three",
+   "vi": "ba",
+   "img": "3️⃣",
+   "audio": "audio/w-three.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "How many ___s? – ___.",
+  "I can see ___ clocks."
+ ],
+ "review": "Đếm đồ trong nhà bằng tiếng Anh: one, two, three.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "O, o, clock! Tick, tock, clock!",
+     "O, o, lock! O, o, pot!",
+     "One clock, two clocks, three clocks!",
+     "Count with me, it's a lot!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-clock",
+     "type": "flashcard",
+     "word": "clock",
+     "vi": "đồng hồ",
+     "img": "⏰",
+     "audio": "audio/w-clock.mp3"
+    },
+    {
+     "id": "fc-lock",
+     "type": "flashcard",
+     "word": "lock",
+     "vi": "ổ khóa",
+     "img": "🔒",
+     "audio": "audio/w-lock.mp3"
+    },
+    {
+     "id": "fc-mop",
+     "type": "flashcard",
+     "word": "mop",
+     "vi": "cây lau nhà",
+     "img": "🧹",
+     "audio": "audio/w-mop.mp3"
+    },
+    {
+     "id": "fc-pot",
+     "type": "flashcard",
+     "word": "pot",
+     "vi": "cái nồi",
+     "img": "🍲",
+     "audio": "audio/w-pot.mp3"
+    },
+    {
+     "id": "fc-one",
+     "type": "flashcard",
+     "word": "one",
+     "vi": "một",
+     "img": "1️⃣",
+     "audio": "audio/w-one.mp3"
+    },
+    {
+     "id": "fc-two",
+     "type": "flashcard",
+     "word": "two",
+     "vi": "hai",
+     "img": "2️⃣",
+     "audio": "audio/w-two.mp3"
+    },
+    {
+     "id": "fc-three",
+     "type": "flashcard",
+     "word": "three",
+     "vi": "ba",
+     "img": "3️⃣",
+     "audio": "audio/w-three.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⏰"
+       },
+       "right": "clock"
+      },
+      {
+       "left": {
+        "img": "🔒"
+       },
+       "right": "lock"
+      },
+      {
+       "left": {
+        "img": "🧹"
+       },
+       "right": "mop"
+      },
+      {
+       "left": {
+        "img": "🍲"
+       },
+       "right": "pot"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-one.mp3",
+     "choices": [
+      {
+       "img": "1️⃣"
+      },
+      {
+       "img": "⏰"
+      },
+      {
+       "img": "3️⃣"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-two.mp3",
+     "choices": [
+      {
+       "img": "3️⃣"
+      },
+      {
+       "img": "1️⃣"
+      },
+      {
+       "img": "2️⃣"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look! Clocks!",
+     "vi": "Nhìn kìa! Đồng hồ!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "How many clocks?",
+     "vi": "Có bao nhiêu cái đồng hồ?",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "One, two, three. Three clocks!",
+     "vi": "Một, hai, ba. Ba cái đồng hồ!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Great!",
+     "vi": "Giỏi lắm!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "⏰⏰"
+      },
+      {
+       "img": "⏰⏰⏰"
+      },
+      {
+       "img": "⏰"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🍲🍲"
+      },
+      {
+       "img": "🍲"
+      },
+      {
+       "img": "🔒"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ɒ/ – chữ o",
+   "note": "Âm /ɒ/ tròn môi: clock, lock, mop, pot.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-clock.mp3",
+     "choices": [
+      {
+       "img": "⏰",
+       "text": "clock"
+      },
+      {
+       "img": "🚌",
+       "text": "bus"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-lock.mp3",
+     "choices": [
+      {
+       "img": "🔒",
+       "text": "lock"
+      },
+      {
+       "img": "☀️",
+       "text": "sun"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-bus.mp3",
+     "choices": [
+      {
+       "img": "⏰",
+       "text": "clock"
+      },
+      {
+       "img": "🚌",
+       "text": "bus"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sun.mp3",
+     "choices": [
+      {
+       "img": "☀️",
+       "text": "sun"
+      },
+      {
+       "img": "🔒",
+       "text": "lock"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🍲",
+     "audio": "audio/p-pot.mp3",
+     "say": "pot"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "☕",
+     "audio": "audio/p-cup.mp3",
+     "say": "cup"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "⏰",
+     "audio": "audio/s1.mp3",
+     "say": "A clock.",
+     "promptVi": "Nói: Cái đồng hồ"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "⏰⏰⏰",
+     "audio": "audio/s2.mp3",
+     "say": "Three clocks.",
+     "promptVi": "Nói: Ba cái đồng hồ"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🔢",
+     "audio": "audio/s3.mp3",
+     "say": "One, two, three.",
+     "promptVi": "Đếm: Một, hai, ba"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "How many locks?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🔒🔒",
+     "choices": [
+      {
+       "text": "1"
+      },
+      {
+       "text": "2"
+      },
+      {
+       "text": "3"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "How many pots?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🍲🍲🍲",
+     "choices": [
+      {
+       "text": "1"
+      },
+      {
+       "text": "2"
+      },
+      {
+       "text": "3"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "1️⃣"
+       },
+       "right": "one"
+      },
+      {
+       "left": {
+        "img": "2️⃣"
+       },
+       "right": "two"
+      },
+      {
+       "left": {
+        "img": "3️⃣"
+       },
+       "right": "three"
+      },
+      {
+       "left": {
+        "img": "⏰"
+       },
+       "right": "clock"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-clock.mp3",
+     "choices": [
+      {
+       "img": "🔒"
+      },
+      {
+       "img": "⏰"
+      },
+      {
+       "img": "3️⃣"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

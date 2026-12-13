@@ -1,0 +1,486 @@
+{
+ "id": "g2-u9",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 9,
+ "title": "In the grocery store",
+ "titleVi": "Ở cửa hàng tạp hóa",
+ "emoji": "🛒",
+ "words": [
+  {
+   "word": "yogurt",
+   "vi": "sữa chua",
+   "img": "🍦",
+   "audio": "audio/w-yogurt.mp3",
+   "tags": []
+  },
+  {
+   "word": "yam",
+   "vi": "khoai lang",
+   "img": "🍠",
+   "audio": "audio/w-yam.mp3",
+   "tags": []
+  },
+  {
+   "word": "yo-yo",
+   "vi": "đồ chơi yo-yo",
+   "img": "🪀",
+   "audio": "audio/w-yo-yo.mp3",
+   "tags": []
+  },
+  {
+   "word": "yellow",
+   "vi": "màu vàng",
+   "img": "💛",
+   "audio": "audio/w-yellow.mp3",
+   "tags": []
+  },
+  {
+   "word": "egg",
+   "vi": "quả trứng",
+   "img": "🥚",
+   "audio": "audio/w-egg.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Can I have some ___?",
+  "Yes, here you are."
+ ],
+ "review": "Đi siêu thị, cho con tập hỏi \"Can I have some …, please?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Y, y, yogurt! Y, y, yam!",
+     "Y, y, yo-yo! Here I am!",
+     "Yellow, yellow, yummy yogurt!",
+     "In the store, give it a try!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-yogurt",
+     "type": "flashcard",
+     "word": "yogurt",
+     "vi": "sữa chua",
+     "img": "🍦",
+     "audio": "audio/w-yogurt.mp3"
+    },
+    {
+     "id": "fc-yam",
+     "type": "flashcard",
+     "word": "yam",
+     "vi": "khoai lang",
+     "img": "🍠",
+     "audio": "audio/w-yam.mp3"
+    },
+    {
+     "id": "fc-yo-yo",
+     "type": "flashcard",
+     "word": "yo-yo",
+     "vi": "đồ chơi yo-yo",
+     "img": "🪀",
+     "audio": "audio/w-yo-yo.mp3"
+    },
+    {
+     "id": "fc-yellow",
+     "type": "flashcard",
+     "word": "yellow",
+     "vi": "màu vàng",
+     "img": "💛",
+     "audio": "audio/w-yellow.mp3"
+    },
+    {
+     "id": "fc-egg",
+     "type": "flashcard",
+     "word": "egg",
+     "vi": "quả trứng",
+     "img": "🥚",
+     "audio": "audio/w-egg.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍦"
+       },
+       "right": "yogurt"
+      },
+      {
+       "left": {
+        "img": "🍠"
+       },
+       "right": "yam"
+      },
+      {
+       "left": {
+        "img": "🪀"
+       },
+       "right": "yo-yo"
+      },
+      {
+       "left": {
+        "img": "💛"
+       },
+       "right": "yellow"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-egg.mp3",
+     "choices": [
+      {
+       "img": "🪀"
+      },
+      {
+       "img": "🥚"
+      },
+      {
+       "img": "🍦"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-yogurt.mp3",
+     "choices": [
+      {
+       "img": "🥚"
+      },
+      {
+       "img": "🪀"
+      },
+      {
+       "img": "🍦"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Can I have some yogurt, please?",
+     "vi": "Cho cháu ít sữa chua ạ?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes, here you are.",
+     "vi": "Được, của cháu đây.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Can I have some yams too?",
+     "vi": "Cho cháu ít khoai lang nữa ạ?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Sure!",
+     "vi": "Được thôi!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🍦"
+      },
+      {
+       "img": "🪀"
+      },
+      {
+       "img": "🍠"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🍠"
+      },
+      {
+       "img": "🍦"
+      },
+      {
+       "img": "🥚"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /j/ – chữ y",
+   "note": "y đầu từ đọc /j/: yogurt, yam, yellow.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-yogurt.mp3",
+     "choices": [
+      {
+       "img": "🍯",
+       "text": "jam"
+      },
+      {
+       "img": "🍦",
+       "text": "yogurt"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-yam.mp3",
+     "choices": [
+      {
+       "img": "🍮",
+       "text": "jelly"
+      },
+      {
+       "img": "🍠",
+       "text": "yam"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-jam.mp3",
+     "choices": [
+      {
+       "img": "🍯",
+       "text": "jam"
+      },
+      {
+       "img": "🍦",
+       "text": "yogurt"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-jelly.mp3",
+     "choices": [
+      {
+       "img": "🍠",
+       "text": "yam"
+      },
+      {
+       "img": "🍮",
+       "text": "jelly"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "💛",
+     "audio": "audio/p-yellow.mp3",
+     "say": "yellow"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🧃",
+     "audio": "audio/p-juice.mp3",
+     "say": "juice"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🍦",
+     "audio": "audio/s1.mp3",
+     "say": "Yogurt.",
+     "promptVi": "Nói: Sữa chua"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🍠",
+     "audio": "audio/s2.mp3",
+     "say": "Can I have some yams?",
+     "promptVi": "Hỏi: Cho cháu ít khoai lang?"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🤲",
+     "audio": "audio/s3.mp3",
+     "say": "Here you are.",
+     "promptVi": "Nói: Của bạn đây"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Which one is yellow?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "💛"
+      },
+      {
+       "text": "💙"
+      },
+      {
+       "text": "💚"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the yo-yo?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🍠"
+      },
+      {
+       "text": "🪀"
+      },
+      {
+       "text": "🥚"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🥚"
+       },
+       "right": "egg"
+      },
+      {
+       "left": {
+        "img": "🍦"
+       },
+       "right": "yogurt"
+      },
+      {
+       "left": {
+        "img": "🍠"
+       },
+       "right": "yam"
+      },
+      {
+       "left": {
+        "img": "🪀"
+       },
+       "right": "yo-yo"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-egg.mp3",
+     "choices": [
+      {
+       "img": "🍦"
+      },
+      {
+       "img": "🪀"
+      },
+      {
+       "img": "🥚"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}
