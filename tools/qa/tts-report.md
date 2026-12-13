@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 5233 file, 158 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 5560 file, 160 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -75,6 +75,7 @@
 | 0.57 | content/english/g4-u2-time-routines/audio/p-six.mp3 | six | sexa |
 | 0.57 | content/english/g4-u4-birthday-party/audio/p-six.mp3 | six | sexa |
 | 0.57 | content/english/g5-u3-foreign-friends/audio/w-thai.mp3 | thai | tie |
+| 0.57 | content/library/jack-beanstalk/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/library/red-hen/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/library/s-egg-chicken/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/math/m-g1-add-sub-100/audio/w-sum.mp3 | sum | some |
@@ -152,6 +153,7 @@
 | 0.73 | content/english/g5-u15-our-health/audio/w-earache.mp3 | earache | you're ache |
 | 0.73 | content/english/g5-u20-summer-holiday/audio/p-she-ll.mp3 | she'll | sheil |
 | 0.73 | content/library/h-hello/audio/l06.mp3 | hi pu | hi poo |
+| 0.73 | content/library/hansel-gretel/audio/w-oven.mp3 | oven | love in |
 | 0.73 | content/library/honest-woodcutter/audio/w-greedy.mp3 | greedy | grady |
 | 0.73 | content/library/r-beach/audio/q1.mp3 | where are pu and lucky | wear a poo and luckies |
 | 0.73 | content/library/r-i-see/audio/w-yellow.mp3 | yellow | hello |
