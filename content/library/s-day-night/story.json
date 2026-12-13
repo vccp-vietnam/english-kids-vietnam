@@ -1,0 +1,185 @@
+{
+ "id": "s-day-night",
+ "pack": "lib-s-day-night",
+ "title": "Day and Night",
+ "titleVi": "Ngày và đêm",
+ "emoji": "🌗",
+ "level": "k",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The sun gives us day. The moon and stars come out at night.",
+  "vi": "Mặt trời cho ta ban ngày. Trăng sao hiện ra vào ban đêm.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "sun",
+   "vi": "mặt trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3"
+  },
+  {
+   "word": "moon",
+   "vi": "mặt trăng",
+   "img": "🌙",
+   "audio": "audio/w-moon.mp3"
+  },
+  {
+   "word": "star",
+   "vi": "ngôi sao",
+   "img": "⭐",
+   "audio": "audio/w-star.mp3"
+  },
+  {
+   "word": "day",
+   "vi": "ban ngày",
+   "img": "🌞",
+   "audio": "audio/w-day.mp3"
+  },
+  {
+   "word": "night",
+   "vi": "ban đêm",
+   "img": "🌃",
+   "audio": "audio/w-night.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "sky",
+   "art": "^☀️+ @pu ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is day. The sun is up.",
+     "vi": "Ban ngày rồi. Mặt trời lên cao.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^☀️ @pu ⚽ @lucky",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the day, we play.",
+     "vi": "Ban ngày, chúng mình vui chơi.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^🌅+ @lucky ~🤔",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Where is the sun going?",
+     "vi": "Mặt trời đi đâu thế?",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^🌙 ^⭐ ^⭐ @pu",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is night. The moon and stars come out.",
+     "vi": "Đêm rồi. Trăng và sao hiện ra.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^🌙 @pu ~💤 @lucky ~💤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At night, we sleep.",
+     "vi": "Ban đêm, chúng mình đi ngủ.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "^☀️+ @lucky ~😄 @pu",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Good morning, sun!",
+     "vi": "Chào buổi sáng, ông mặt trời!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-day-night-q1",
+   "type": "choice",
+   "prompt": "What do we see in the day?",
+   "promptVi": "Ban ngày mình thấy gì?",
+   "img": "🌞",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "⭐"
+    },
+    {
+     "img": "🌙"
+    },
+    {
+     "img": "☀️"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-day-night-q2",
+   "type": "choice",
+   "prompt": "What do we see at night?",
+   "promptVi": "Ban đêm mình thấy gì?",
+   "img": "🌃",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "☀️"
+    },
+    {
+     "img": "🌈"
+    },
+    {
+     "img": "🌙"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-day-night-q3",
+   "type": "choice",
+   "prompt": "What do we do at night?",
+   "promptVi": "Ban đêm mình làm gì?",
+   "img": "🌙",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "💤"
+    },
+    {
+     "img": "⚽"
+    },
+    {
+     "img": "🏊"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

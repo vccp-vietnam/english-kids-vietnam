@@ -1,0 +1,203 @@
+{
+ "id": "s-water-cycle",
+ "pack": "lib-s-water-cycle",
+ "title": "Where Does Rain Come From?",
+ "titleVi": "Mưa từ đâu đến?",
+ "emoji": "🌧️",
+ "level": "g2",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Water goes round and round: sea, sky, cloud, rain, and back to the sea.",
+  "vi": "Nước đi một vòng: biển, trời, mây, mưa rồi lại về biển.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rain",
+   "vi": "mưa",
+   "img": "🌧️",
+   "audio": "audio/w-rain.mp3"
+  },
+  {
+   "word": "cloud",
+   "vi": "đám mây",
+   "img": "☁️",
+   "audio": "audio/w-cloud.mp3"
+  },
+  {
+   "word": "sea",
+   "vi": "biển",
+   "img": "🌊",
+   "audio": "audio/w-sea.mp3"
+  },
+  {
+   "word": "river",
+   "vi": "dòng sông",
+   "img": "🏞️",
+   "audio": "audio/w-river.mp3"
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "cycle",
+   "vi": "vòng tuần hoàn",
+   "img": "🔄",
+   "audio": "audio/w-cycle.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "^🌧️+ @lucky ☂️ ~🤔",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Where does rain come from?",
+     "vi": "Mưa từ đâu đến thế?",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sea",
+   "art": "^☀️+ 🌊+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun shines on the sea. The water gets warm.",
+     "vi": "Mặt trời chiếu xuống biển. Nước ấm lên.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sea",
+   "art": "^☀️ ^💨 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tiny drops of water go up into the sky. We can't see them.",
+     "vi": "Những giọt nước li ti bay lên trời. Mình không nhìn thấy chúng.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "^☁️+ ^☁️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "High in the sky, it is cold. The drops make clouds.",
+     "vi": "Trên cao trời lạnh. Các giọt nước tạo thành mây.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "^🌧️+ ^☁️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The clouds get big and heavy. Then the water falls. It is rain!",
+     "vi": "Mây to dần và nặng dần. Rồi nước rơi xuống. Đó là mưa!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "^🌧️ 🏞️+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The rain goes into rivers. The rivers go to the sea.",
+     "vi": "Nước mưa chảy vào sông. Sông chảy ra biển.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sea",
+   "art": "@pu ~😄 @lucky 🔄+",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "And then it goes up again. Round and round!",
+     "vi": "Rồi nước lại bay lên. Vòng đi vòng lại!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-water-cycle-q1",
+   "type": "choice",
+   "prompt": "What warms the sea?",
+   "promptVi": "Cái gì làm biển ấm lên?",
+   "img": "🌊",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "☀️"
+    },
+    {
+     "img": "🌙"
+    },
+    {
+     "img": "⭐"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-water-cycle-q2",
+   "type": "choice",
+   "prompt": "What do water drops make in the sky?",
+   "promptVi": "Giọt nước trên trời tạo thành gì?",
+   "img": "💧",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🌈"
+    },
+    {
+     "img": "⭐"
+    },
+    {
+     "img": "☁️"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-water-cycle-q3",
+   "type": "choice",
+   "prompt": "Where do rivers go?",
+   "promptVi": "Sông chảy về đâu?",
+   "img": "🏞️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🏔️"
+    },
+    {
+     "img": "🌊"
+    },
+    {
+     "img": "☁️"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "science"
+}

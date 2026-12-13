@@ -1,0 +1,185 @@
+{
+ "id": "s-hot-cold",
+ "pack": "lib-s-hot-cold",
+ "title": "Hot and Cold",
+ "titleVi": "Nóng và lạnh",
+ "emoji": "🌡️",
+ "level": "k",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Hot things can hurt. Be careful and ask a grown-up!",
+  "vi": "Đồ nóng có thể làm bỏng. Cẩn thận và hỏi người lớn nhé!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "hot",
+   "vi": "nóng",
+   "img": "🔥",
+   "audio": "audio/w-hot.mp3"
+  },
+  {
+   "word": "cold",
+   "vi": "lạnh",
+   "img": "🧊",
+   "audio": "audio/w-cold.mp3"
+  },
+  {
+   "word": "ice",
+   "vi": "đá",
+   "img": "🧊",
+   "audio": "audio/w-ice.mp3"
+  },
+  {
+   "word": "soup",
+   "vi": "canh",
+   "img": "🍲",
+   "audio": "audio/w-soup.mp3"
+  },
+  {
+   "word": "melt",
+   "vi": "tan chảy",
+   "img": "💧",
+   "audio": "audio/w-melt.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "🍲+ ^♨️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The soup is hot.",
+     "vi": "Bát canh nóng.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky ~✋ 🍲",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Ouch! Don't touch!",
+     "vi": "Ui! Đừng chạm vào!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🧊+ @pu ~🥶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The ice is cold. Brr!",
+     "vi": "Đá lạnh quá. Brừ!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "^☀️+ 🧊- ~💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Put the ice in the sun.",
+     "vi": "Đặt đá ra nắng.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "^☀️+ 💧+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Look! The ice melts. Now it is water.",
+     "vi": "Nhìn kìa! Đá tan chảy. Giờ thành nước.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "@pu 🍦+ @lucky ~😋",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Eat your ice cream fast, Lucky!",
+     "vi": "Ăn kem nhanh lên Lucky!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-hot-cold-q1",
+   "type": "choice",
+   "prompt": "What is hot?",
+   "promptVi": "Cái gì nóng?",
+   "img": "🔥",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🧊"
+    },
+    {
+     "img": "🍲"
+    },
+    {
+     "img": "🍦"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-hot-cold-q2",
+   "type": "choice",
+   "prompt": "What is cold?",
+   "promptVi": "Cái gì lạnh?",
+   "img": "🥶",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🍲"
+    },
+    {
+     "img": "☀️"
+    },
+    {
+     "img": "🧊"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-hot-cold-q3",
+   "type": "choice",
+   "prompt": "Ice in the sun becomes...",
+   "promptVi": "Đá để ngoài nắng thành…",
+   "img": "☀️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "💧"
+    },
+    {
+     "img": "🔥"
+    },
+    {
+     "img": "🪨"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

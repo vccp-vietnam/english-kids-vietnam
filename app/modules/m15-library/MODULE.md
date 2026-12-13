@@ -5,6 +5,7 @@ Cần: M2, M4, M6, M7, M12 (M8 nghe `story:read`). Màn: `/#/library`, `/#/libra
 
 ## Bộ sách trên kệ (mỗi cấp xếp theo thứ tự này)
 - 📗 **First reader** — sách tập đọc VietKids English tự sáng tác (học cách làm của sách phân cấp, không chép): mỗi trang 1 câu mẫu lặp đổi 1 từ, trang cuối bất ngờ, tranh to, chữ to nhất (Mầm non 36px). Có bậc đọc Step 1/2/3 trong mỗi cấp. 13 cuốn Mầm non – lớp 2.
+- 🔬 **Science** — truyện khoa học VietKids English tự sáng tác (18 truyện, Mầm non – lớp 5): ngày đêm, nổi chìm, nóng lạnh, cây cần gì, vòng đời gà và bướm, nhà của con vật, vòng tuần hoàn của nước, nam châm, Hệ Mặt Trời, cơ thể, khủng long, núi lửa, cầu vồng, chuỗi thức ăn, trăng, tái chế, âm thanh. Lớp 3–5 ít trang tranh, nhiều chữ hơn.
 - 🌱 **Good habits** — truyện nề nếp, đạo đức VietKids English tự sáng tác, Pu và Lucky + bạn bè (chào hỏi, đánh răng, rửa tay, ăn rau, xin lỗi, lời kỳ diệu, chia sẻ, dọn đồ chơi, xếp hàng, trung thực, giúp việc nhà, an toàn giao thông, bạn mới, kiên trì, trả của rơi). 15 truyện Mầm non – lớp 3.
 - 🦊 Fable · 🏰 Fairy tale · 🌏 Folk tale · 🇻🇳 Viet Nam — truyện kinh điển kể lại (18 truyện).
 - 📅 **Story of the day** đầu kệ (`storyOfDay`): mỗi ngày một truyện đúng cấp của con, ưu tiên truyện chưa đọc.

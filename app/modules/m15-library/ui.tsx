@@ -46,7 +46,7 @@ export function Library(props: { child: Child; onBack: () => void; onOpen: (id: 
   const read = STORIES.filter((s) => stars[s.pack]).length;
   const myLv = props.child.level ?? props.child.grade ?? 'k';
   const today = storyOfDay(STORIES, myLv, (s) => !!stars[s.pack]);
-  const order: Series[] = ['reader', 'values', 'fable', 'fairy', 'folk', 'vn'];
+  const order: Series[] = ['reader', 'values', 'science', 'fairy', 'fable', 'folk', 'vn', 'adventure'];
   const groups = order.map((g) => [g, list.filter((s) => s.series === g)] as const).filter(([, l]) => l.length);
   const open = (id: string) => { Audio.sfx('cham'); props.onOpen(id); };
   const Book = ({ s }: { s: StoryMeta }) => (
@@ -83,7 +83,7 @@ export function Library(props: { child: Child; onBack: () => void; onOpen: (id: 
         </section>
       ))}
       {!list.length && <p class="muted" style={{ textAlign: 'center' }}>More stories coming soon! 📚</p>}
-      <p class="note" style={{ textAlign: 'center' }}>Bố mẹ: sách tập đọc và truyện nề nếp do VietKids English tự sáng tác; truyện cổ tích, ngụ ngôn kể lại từ bản kinh điển (Aesop, Grimm, Andersen, Perrault, dân gian). Mỗi ngày một truyện hôm nay đúng cấp của con. Chạm câu nào nghe câu đó; nút 🇻🇳 hiện nghĩa tiếng Việt.</p>
+      <p class="note" style={{ textAlign: 'center' }}>Bố mẹ: sách tập đọc, truyện nề nếp và truyện khoa học do VietKids English tự sáng tác; cổ tích, ngụ ngôn, phiêu lưu kể lại ngắn gọn từ bản kinh điển đã hết bản quyền (Aesop, Grimm, Andersen, Perrault, Jules Verne, Stevenson…). Mỗi ngày một truyện hôm nay đúng cấp của con. Chạm câu nào nghe câu đó; nút 🇻🇳 hiện nghĩa tiếng Việt.</p>
     </div>
   );
 }

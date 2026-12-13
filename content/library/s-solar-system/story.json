@@ -1,0 +1,218 @@
+{
+ "id": "s-solar-system",
+ "pack": "lib-s-solar-system",
+ "title": "Our Solar System",
+ "titleVi": "Hệ Mặt Trời",
+ "emoji": "🪐",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Earth is our home planet. It goes around the Sun with seven other planets.",
+  "vi": "Trái Đất là hành tinh của chúng ta. Nó quay quanh Mặt Trời cùng bảy hành tinh khác.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "planet",
+   "vi": "hành tinh",
+   "img": "🪐",
+   "audio": "audio/w-planet.mp3"
+  },
+  {
+   "word": "Sun",
+   "vi": "Mặt Trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3"
+  },
+  {
+   "word": "Earth",
+   "vi": "Trái Đất",
+   "img": "🌍",
+   "audio": "audio/w-earth.mp3"
+  },
+  {
+   "word": "rocket",
+   "vi": "tên lửa",
+   "img": "🚀",
+   "audio": "audio/w-rocket.mp3"
+  },
+  {
+   "word": "space",
+   "vi": "vũ trụ",
+   "img": "🌌",
+   "audio": "audio/w-space.mp3"
+  },
+  {
+   "word": "Moon",
+   "vi": "Mặt Trăng",
+   "img": "🌙",
+   "audio": "audio/w-moon.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "space",
+   "art": "@lucky 🚀+ @pu",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky and Pu build a toy rocket. \"Let's go to space!\"",
+     "vi": "Lucky và Pu làm một tên lửa đồ chơi. \"Bay vào vũ trụ nào!\"",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Sun is a star. It is very big and very hot.",
+     "vi": "Mặt Trời là một ngôi sao. Nó rất to và rất nóng.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "space",
+   "art": "^☀️ 🪨 🟠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mercury is closest to the Sun. Venus is the hottest planet.",
+     "vi": "Sao Thủy gần Mặt Trời nhất. Sao Kim là hành tinh nóng nhất.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The third planet is Earth, our home. It has water, air and life.",
+     "vi": "Hành tinh thứ ba là Trái Đất, nhà của chúng ta. Có nước, không khí và sự sống.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "space",
+   "art": "🔴+ 🟤+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mars is the red planet. Jupiter is the biggest planet of all.",
+     "vi": "Sao Hỏa là hành tinh đỏ. Sao Mộc là hành tinh lớn nhất.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Saturn has beautiful rings. Uranus and Neptune are cold and far away.",
+     "vi": "Sao Thổ có những vành đai rất đẹp. Sao Thiên Vương và Sao Hải Vương lạnh và ở rất xa.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "space",
+   "art": "@lucky ~🤔 @pu",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "How many planets are there?",
+     "vi": "Có tất cả bao nhiêu hành tinh?",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Eight! And they all go around the Sun.",
+     "vi": "Tám! Và tất cả đều quay quanh Mặt Trời.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Back on Earth, they look up at the stars.",
+     "vi": "Trở về Trái Đất, hai bạn ngắm nhìn bầu trời sao.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Did you know? Light from the Sun takes about eight minutes to reach the Earth.",
+     "vi": "Con có biết? Ánh sáng Mặt Trời mất khoảng tám phút để tới Trái Đất.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Moon goes around the Earth, and the Earth goes around the Sun. One trip takes one year.",
+     "vi": "Mặt Trăng quay quanh Trái Đất, Trái Đất quay quanh Mặt Trời. Mỗi vòng mất một năm.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "sam",
+     "en": "One day, I want to be an astronaut and fly to Mars!",
+     "vi": "Một ngày nào đó, tớ muốn làm phi hành gia và bay lên Sao Hỏa!",
+     "audio": "audio/l12.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-solar-system-q1",
+   "type": "choice",
+   "prompt": "What is the Sun?",
+   "promptVi": "Mặt Trời là gì?",
+   "img": "☀️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A moon."
+    },
+    {
+     "text": "A star."
+    },
+    {
+     "text": "A planet."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-solar-system-q2",
+   "type": "choice",
+   "prompt": "Which planet is our home?",
+   "promptVi": "Hành tinh nào là nhà của chúng ta?",
+   "img": "🏠",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🌍",
+     "text": "Earth"
+    },
+    {
+     "img": "🪐",
+     "text": "Saturn"
+    },
+    {
+     "img": "🔴",
+     "text": "Mars"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-solar-system-q3",
+   "type": "choice",
+   "prompt": "How many planets go around the Sun?",
+   "promptVi": "Có bao nhiêu hành tinh quay quanh Mặt Trời?",
+   "img": "🪐",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Three."
+    },
+    {
+     "text": "Eight."
+    },
+    {
+     "text": "Ten."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "science"
+}

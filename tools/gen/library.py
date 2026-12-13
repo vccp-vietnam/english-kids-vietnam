@@ -17,7 +17,7 @@ SPEED = {'k': 0.74, 'g1': 0.76, 'g2': 0.78, 'g3': 0.8, 'g4': 0.84, 'g5': 0.86}
 # Tên riêng tiếng Việt: ép máy đọc gần đúng (ký hiệu misaki, Anh-Mỹ).
 NAMES = {'Mai An Tiem': 'mˈI ˈɑn tˈiəm', 'An Tiem': 'ˈɑn tˈiəm', 'King Hung': 'kˈɪŋ hˈʊŋ', 'Viet Nam': 'vjˈɛt nˈɑm'}
 VERSION = '0.1.0'
-SCENES = {'field', 'forest', 'home', 'river', 'night', 'snow', 'sea', 'island', 'palace', 'hill', 'sky', 'school', 'town', 'bath', 'kitchen', 'beach', 'zoo'}
+SCENES = {'field', 'forest', 'home', 'river', 'night', 'snow', 'sea', 'island', 'palace', 'hill', 'sky', 'school', 'town', 'bath', 'kitchen', 'beach', 'zoo', 'space', 'ocean', 'ship'}
 EMOJI = re.compile(r'^[^\w\s"\'.,!?]+$')
 
 
@@ -157,7 +157,7 @@ def build(s):
                      f'Thư viện truyện. Cốt truyện: {s["originVi"]} (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.'),
             'tts': tts}
     o = s['origin']
-    series = 'reader' if 'Easy Reader' in o else 'values' if 'Good Habits' in o else 'vn' if 'Vietnam' in o else 'fable' if 'Aesop' in o else 'fairy' if re.search(r'Grimm|Andersen|Perrault|Southey', o) else 'folk'
+    series = 'reader' if 'Easy Reader' in o else 'values' if 'Good Habits' in o else 'science' if 'English Science' in o else 'adventure' if 'novel' in o else 'vn' if 'Vietnam' in o else 'fable' if 'Aesop' in o else 'fairy' if re.search(r'Grimm|Andersen|Perrault|Southey', o) else 'folk'
     story['series'] = series
     meta = {'id': s['id'], 'series': series, 'pack': pid, 'title': s['title'], 'titleVi': s['titleVi'], 'emoji': s['emoji'], 'level': s['level'],
             'originVi': s['originVi'], 'pages': len(pages), 'lines': n_lines}

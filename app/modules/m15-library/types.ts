@@ -5,7 +5,7 @@ import type { Grade } from '../m07-profiles';
 export type Voice = 'narrator' | 'pu' | 'sam';
 export interface StoryLine { who: Voice; en: string; vi: string; audio: string }
 export type Scene = 'field' | 'forest' | 'home' | 'river' | 'night' | 'snow' | 'sea' | 'island' | 'palace' | 'hill' | 'sky'
-  | 'school' | 'town' | 'bath' | 'kitchen' | 'beach' | 'zoo';
+  | 'school' | 'town' | 'bath' | 'kitchen' | 'beach' | 'zoo' | 'space' | 'ocean' | 'ship';
 /** art: hình cách nhau dấu cách; hậu tố + to, - nhỏ; tiền tố ^ bay trên trời, ~ bong bóng trên đầu hình trước. @pu, @lucky = tranh linh vật thật. */
 export interface StoryPage { scene: Scene; art: string; lines: StoryLine[] }
 export interface StoryWord { word: string; vi: string; img: string; audio: string }
@@ -26,11 +26,11 @@ export interface Story {
   series?: Series;
 }
 /** Dòng danh mục (sinh sẵn trong stories.gen.ts để hiện kệ sách mà không phải tải từng gói). */
-export type Series = 'reader' | 'values' | 'fable' | 'fairy' | 'folk' | 'vn';
-export const SERIES: Record<Series, string> = { reader: '📗 First reader', values: '🌱 Good habits', fable: '🦊 Fable', fairy: '🏰 Fairy tale', folk: '🌏 Folk tale', vn: '🇻🇳 Viet Nam' };
+export type Series = 'reader' | 'values' | 'science' | 'fable' | 'fairy' | 'folk' | 'vn' | 'adventure';
+export const SERIES: Record<Series, string> = { reader: '📗 First reader', values: '🌱 Good habits', science: '🔬 Science', adventure: '🧭 Adventure', fable: '🦊 Fable', fairy: '🏰 Fairy tale', folk: '🌏 Folk tale', vn: '🇻🇳 Viet Nam' };
 /** Tên nhóm trên kệ (tiếng Việt cho bố mẹ) — kệ xếp theo thứ tự này. */
 export const SERIES_VI: Record<Series, string> = {
-  reader: 'Sách tập đọc — mỗi trang một câu, tranh to', values: 'Nề nếp & đạo đức — Pu và Lucky', fable: 'Ngụ ngôn', fairy: 'Cổ tích thế giới', folk: 'Truyện dân gian', vn: 'Truyện Việt Nam',
+  reader: 'Sách tập đọc — mỗi trang một câu, tranh to', values: 'Nề nếp & đạo đức — Pu và Lucky', science: 'Khoa học — cùng Pu và Lucky khám phá thế giới', adventure: 'Phiêu lưu kinh điển — kể lại ngắn gọn từ tiểu thuyết nổi tiếng', fable: 'Ngụ ngôn', fairy: 'Cổ tích thế giới', folk: 'Truyện dân gian', vn: 'Truyện Việt Nam',
 };
 export interface StoryMeta { id: string; series: Series; pack: string; title: string; titleVi: string; emoji: string; level: Grade; originVi: string; pages: number; lines: number; step?: number }
 

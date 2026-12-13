@@ -75,6 +75,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 6
  },
  {
+  "id": "s-day-night",
+  "series": "science",
+  "pack": "lib-s-day-night",
+  "title": "Day and Night",
+  "titleVi": "Ngày và đêm",
+  "emoji": "🌗",
+  "level": "k",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "s-float-sink",
+  "series": "science",
+  "pack": "lib-s-float-sink",
+  "title": "Float or Sink?",
+  "titleVi": "Nổi hay chìm?",
+  "emoji": "🛁",
+  "level": "k",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 7
+ },
+ {
+  "id": "s-hot-cold",
+  "series": "science",
+  "pack": "lib-s-hot-cold",
+  "title": "Hot and Cold",
+  "titleVi": "Nóng và lạnh",
+  "emoji": "🌡️",
+  "level": "k",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
   "id": "r-i-see",
   "series": "reader",
   "pack": "lib-r-i-see",
@@ -237,6 +273,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 6
  },
  {
+  "id": "s-plants-need",
+  "series": "science",
+  "pack": "lib-s-plants-need",
+  "title": "What Do Plants Need?",
+  "titleVi": "Cây cần gì?",
+  "emoji": "🌻",
+  "level": "g1",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 7
+ },
+ {
+  "id": "s-egg-chicken",
+  "series": "science",
+  "pack": "lib-s-egg-chicken",
+  "title": "From Egg to Chicken",
+  "titleVi": "Từ quả trứng thành con gà",
+  "emoji": "🐣",
+  "level": "g1",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 8
+ },
+ {
+  "id": "s-animal-homes",
+  "series": "science",
+  "pack": "lib-s-animal-homes",
+  "title": "Animal Homes",
+  "titleVi": "Nhà của các con vật",
+  "emoji": "🏡",
+  "level": "g1",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 7
+ },
+ {
   "id": "r-at-the-zoo",
   "series": "reader",
   "pack": "lib-r-at-the-zoo",
@@ -373,6 +445,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 7
  },
  {
+  "id": "s-butterfly",
+  "series": "science",
+  "pack": "lib-s-butterfly",
+  "title": "The Butterfly's Life",
+  "titleVi": "Cuộc đời con bướm",
+  "emoji": "🦋",
+  "level": "g2",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 8
+ },
+ {
+  "id": "s-water-cycle",
+  "series": "science",
+  "pack": "lib-s-water-cycle",
+  "title": "Where Does Rain Come From?",
+  "titleVi": "Mưa từ đâu đến?",
+  "emoji": "🌧️",
+  "level": "g2",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 7
+ },
+ {
+  "id": "s-magnets",
+  "series": "science",
+  "pack": "lib-s-magnets",
+  "title": "Magic Magnets",
+  "titleVi": "Nam châm kỳ diệu",
+  "emoji": "🧲",
+  "level": "g2",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 8
+ },
+ {
   "id": "r-busy-day",
   "series": "reader",
   "pack": "lib-r-busy-day",
@@ -496,6 +604,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 8
  },
  {
+  "id": "s-solar-system",
+  "series": "science",
+  "pack": "lib-s-solar-system",
+  "title": "Our Solar System",
+  "titleVi": "Hệ Mặt Trời",
+  "emoji": "🪐",
+  "level": "g3",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 12
+ },
+ {
+  "id": "s-body",
+  "series": "science",
+  "pack": "lib-s-body",
+  "title": "Our Amazing Body",
+  "titleVi": "Cơ thể kỳ diệu",
+  "emoji": "🫀",
+  "level": "g3",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 11
+ },
+ {
+  "id": "s-dinosaurs",
+  "series": "science",
+  "pack": "lib-s-dinosaurs",
+  "title": "When Dinosaurs Lived",
+  "titleVi": "Thời khủng long",
+  "emoji": "🦖",
+  "level": "g3",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 11
+ },
+ {
   "id": "ugly-duckling",
   "series": "fairy",
   "pack": "lib-ugly-duckling",
@@ -544,6 +688,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 16
  },
  {
+  "id": "s-volcano",
+  "series": "science",
+  "pack": "lib-s-volcano",
+  "title": "Inside a Volcano",
+  "titleVi": "Bên trong núi lửa",
+  "emoji": "🌋",
+  "level": "g4",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 10
+ },
+ {
+  "id": "s-rainbow",
+  "series": "science",
+  "pack": "lib-s-rainbow",
+  "title": "How a Rainbow Is Made",
+  "titleVi": "Cầu vồng hình thành thế nào?",
+  "emoji": "🌈",
+  "level": "g4",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 9
+ },
+ {
+  "id": "s-food-chain",
+  "series": "science",
+  "pack": "lib-s-food-chain",
+  "title": "Who Eats Whom?",
+  "titleVi": "Ai ăn ai?",
+  "emoji": "🦅",
+  "level": "g4",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 10
+ },
+ {
   "id": "emperor-clothes",
   "series": "fairy",
   "pack": "lib-emperor-clothes",
@@ -566,5 +746,41 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Truyện cổ Perrault (Pháp, 1697)",
   "pages": 6,
   "lines": 19
+ },
+ {
+  "id": "s-moon-shapes",
+  "series": "science",
+  "pack": "lib-s-moon-shapes",
+  "title": "Why Does the Moon Change?",
+  "titleVi": "Vì sao trăng thay đổi hình dạng?",
+  "emoji": "🌔",
+  "level": "g5",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 11
+ },
+ {
+  "id": "s-recycle",
+  "series": "science",
+  "pack": "lib-s-recycle",
+  "title": "Reduce, Reuse, Recycle",
+  "titleVi": "Giảm, dùng lại, tái chế",
+  "emoji": "♻️",
+  "level": "g5",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 9
+ },
+ {
+  "id": "s-sound",
+  "series": "science",
+  "pack": "lib-s-sound",
+  "title": "How Do We Hear?",
+  "titleVi": "Vì sao ta nghe được?",
+  "emoji": "🔊",
+  "level": "g5",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 9
  }
 ];

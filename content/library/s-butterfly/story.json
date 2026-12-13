@@ -1,0 +1,209 @@
+{
+ "id": "s-butterfly",
+ "pack": "lib-s-butterfly",
+ "title": "The Butterfly's Life",
+ "titleVi": "Cuộc đời con bướm",
+ "emoji": "🦋",
+ "level": "g2",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A butterfly changes four times: egg, caterpillar, chrysalis, butterfly.",
+  "vi": "Bướm thay đổi bốn lần: trứng, sâu, nhộng, bướm.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "butterfly",
+   "vi": "con bướm",
+   "img": "🦋",
+   "audio": "audio/w-butterfly.mp3"
+  },
+  {
+   "word": "caterpillar",
+   "vi": "con sâu",
+   "img": "🐛",
+   "audio": "audio/w-caterpillar.mp3"
+  },
+  {
+   "word": "leaf",
+   "vi": "chiếc lá",
+   "img": "🍃",
+   "audio": "audio/w-leaf.mp3"
+  },
+  {
+   "word": "chrysalis",
+   "vi": "con nhộng",
+   "img": "🫘",
+   "audio": "audio/w-chrysalis.mp3"
+  },
+  {
+   "word": "wings",
+   "vi": "đôi cánh",
+   "img": "🪽",
+   "audio": "audio/w-wings.mp3"
+  },
+  {
+   "word": "change",
+   "vi": "thay đổi",
+   "img": "🔄",
+   "audio": "audio/w-change.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🍃+ @lucky ~🔍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky finds a tiny egg on a leaf.",
+     "vi": "Lucky tìm thấy một quả trứng bé xíu trên lá.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🍃+ 🐛-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The egg hatches. Out comes a little caterpillar.",
+     "vi": "Trứng nở. Một chú sâu nhỏ bò ra.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐛+ 🍃 🍃 🍃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The caterpillar eats and eats. It gets fat.",
+     "vi": "Sâu ăn, ăn mãi. Sâu béo lên.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🌳+ 🫘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then it makes a hard case called a chrysalis. It sleeps inside.",
+     "vi": "Rồi sâu làm một lớp vỏ cứng gọi là nhộng. Sâu ngủ bên trong.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@pu ~🤔 @lucky 🫘",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "What is happening inside?",
+     "vi": "Bên trong đang có chuyện gì thế?",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "sam",
+     "en": "It is changing. Let's wait and see!",
+     "vi": "Nó đang thay đổi. Chờ xem nào!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🫘 ^🦋+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Two weeks later, the case opens. A butterfly comes out!",
+     "vi": "Hai tuần sau, vỏ mở ra. Một con bướm bay ra!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "^🦋+ ^🌸 @lucky ~😍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It opens its wings and flies to the flowers.",
+     "vi": "Bướm xòe cánh và bay đến những bông hoa.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-butterfly-q1",
+   "type": "choice",
+   "prompt": "What comes out of the egg?",
+   "promptVi": "Cái gì chui ra từ trứng?",
+   "img": "🥚",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🐝"
+    },
+    {
+     "img": "🦋"
+    },
+    {
+     "img": "🐛"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-butterfly-q2",
+   "type": "choice",
+   "prompt": "What does the caterpillar eat?",
+   "promptVi": "Sâu ăn gì?",
+   "img": "🐛",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🍃"
+    },
+    {
+     "img": "🍰"
+    },
+    {
+     "img": "🐟"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-butterfly-q3",
+   "type": "choice",
+   "prompt": "What comes out of the chrysalis?",
+   "promptVi": "Cái gì chui ra từ con nhộng?",
+   "img": "🫘",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐞"
+    },
+    {
+     "img": "🦋"
+    },
+    {
+     "img": "🐛"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "science"
+}
