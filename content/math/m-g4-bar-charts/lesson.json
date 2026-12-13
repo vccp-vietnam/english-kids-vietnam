@@ -1,0 +1,311 @@
+{
+ "id": "m-g4-bar-charts",
+ "strand": "C",
+ "grade": "g4",
+ "title": "Bar charts",
+ "titleVi": "Biểu đồ cột",
+ "emoji": "📊",
+ "region": "fraction-falls",
+ "words": [
+  {
+   "word": "bar chart",
+   "vi": "biểu đồ cột",
+   "img": "📊",
+   "audio": "audio/w-bar-chart.mp3"
+  },
+  {
+   "word": "bar",
+   "vi": "cột",
+   "img": "▮",
+   "audio": "audio/w-bar.mp3"
+  },
+  {
+   "word": "scale",
+   "vi": "thang chia",
+   "img": "📏",
+   "audio": "audio/w-scale.mp3"
+  },
+  {
+   "word": "most",
+   "vi": "nhiều nhất",
+   "img": "⬆️",
+   "audio": "audio/w-most.mp3"
+  },
+  {
+   "word": "least",
+   "vi": "ít nhất",
+   "img": "⬇️",
+   "audio": "audio/w-least.mp3"
+  }
+ ],
+ "patterns": [
+  "The ___ bar is the tallest.",
+  "___ more pupils like ___ than ___."
+ ],
+ "review": "Cùng con vẽ biểu đồ cột số giờ ngủ mỗi người trong nhà.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Read the bars, tall and small!",
+     "Which is the tallest of them all?",
+     "Check the scale, count it right!",
+     "Bar charts make the data bright!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "bar chart",
+     "vi": "biểu đồ cột",
+     "img": "📊",
+     "audio": "audio/w-bar-chart.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "bar",
+     "vi": "cột",
+     "img": "▮",
+     "audio": "audio/w-bar.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "scale",
+     "vi": "thang chia",
+     "img": "📏",
+     "audio": "audio/w-scale.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "most",
+     "vi": "nhiều nhất",
+     "img": "⬆️",
+     "audio": "audio/w-most.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "least",
+     "vi": "ít nhất",
+     "img": "⬇️",
+     "audio": "audio/w-least.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "📊"
+       },
+       "right": "bar chart"
+      },
+      {
+       "left": {
+        "text": "⬆️"
+       },
+       "right": "most"
+      },
+      {
+       "left": {
+        "text": "⬇️"
+       },
+       "right": "least"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "The bar chart shows our favourite sports.",
+     "vi": "Biểu đồ cột cho thấy môn thể thao yêu thích.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "The football bar is the tallest. 12 pupils!",
+     "vi": "Cột bóng đá cao nhất. 12 bạn!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Swimming has 8 pupils.",
+     "vi": "Bơi có 8 bạn.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "4 more pupils like football than swimming.",
+     "vi": "Số bạn thích bóng đá nhiều hơn bơi 4 bạn.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "football",
+      "bar",
+      "is",
+      "the",
+      "tallest."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The tallest ___ shows the most.",
+     "choices": [
+      "bar",
+      "scale"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "📊"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "Football 12, swimming 8. How many more like football?",
+     "answer": 4,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "⚽12 🏊8"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "Football 12, swimming 8, chess 5. How many pupils in all?",
+     "answer": 25,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "⚽12 🏊8 ♟️5"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which sport is the least popular? ⚽12 🏊8 ♟️5",
+     "choices": [
+      {
+       "text": "chess"
+      },
+      {
+       "text": "football"
+      },
+      {
+       "text": "swimming"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "⚽12 🏊8 ♟️5"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Each square on the scale is 2. A bar has 6 squares. It shows…",
+     "choices": [
+      {
+       "text": "12"
+      },
+      {
+       "text": "6"
+      },
+      {
+       "text": "8"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "▮×6"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A bar chart shows books sold: Monday 30, Tuesday 45, Wednesday 25.",
+    "vi": "Biểu đồ cột số sách bán: thứ Hai 30, thứ Ba 45, thứ Tư 25.",
+    "img": "📊 30 45 25",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many books were sold in the three days?",
+     "answer": 100,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "📊⚽",
+     "say": "The football bar is the tallest.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "football bar tallest"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "➕4",
+     "say": "Four more pupils like football.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "four more",
+      "4 more pupils"
+     ]
+    }
+   ]
+  }
+ ]
+}

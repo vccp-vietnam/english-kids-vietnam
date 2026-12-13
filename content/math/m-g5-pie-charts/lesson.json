@@ -1,0 +1,309 @@
+{
+ "id": "m-g5-pie-charts",
+ "strand": "C",
+ "grade": "g5",
+ "title": "Pie charts",
+ "titleVi": "Biểu đồ hình quạt tròn",
+ "emoji": "🥧",
+ "region": "decimal-space-station",
+ "words": [
+  {
+   "word": "pie chart",
+   "vi": "biểu đồ hình quạt tròn",
+   "img": "🥧",
+   "audio": "audio/w-pie-chart.mp3"
+  },
+  {
+   "word": "percent",
+   "vi": "phần trăm",
+   "img": "%",
+   "audio": "audio/w-percent.mp3"
+  },
+  {
+   "word": "whole",
+   "vi": "toàn bộ",
+   "img": "⭕",
+   "audio": "audio/w-whole.mp3"
+  },
+  {
+   "word": "sector",
+   "vi": "hình quạt",
+   "img": "◔",
+   "audio": "audio/w-sector.mp3"
+  },
+  {
+   "word": "data",
+   "vi": "số liệu",
+   "img": "📊",
+   "audio": "audio/w-data.mp3"
+  }
+ ],
+ "patterns": [
+  "___ percent of the pupils ___.",
+  "The whole pie is 100 percent."
+ ],
+ "review": "Vẽ biểu đồ quạt chi tiêu trong ngày cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "The whole circle is one hundred percent!",
+     "Each slice shows how much is spent!",
+     "Half the pie is fifty, see!",
+     "Pie charts, pie charts, data for me!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "pie chart",
+     "vi": "biểu đồ hình quạt tròn",
+     "img": "🥧",
+     "audio": "audio/w-pie-chart.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "percent",
+     "vi": "phần trăm",
+     "img": "%",
+     "audio": "audio/w-percent.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "whole",
+     "vi": "toàn bộ",
+     "img": "⭕",
+     "audio": "audio/w-whole.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "sector",
+     "vi": "hình quạt",
+     "img": "◔",
+     "audio": "audio/w-sector.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "data",
+     "vi": "số liệu",
+     "img": "📊",
+     "audio": "audio/w-data.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "🥧"
+       },
+       "right": "pie chart"
+      },
+      {
+       "left": {
+        "text": "100%"
+       },
+       "right": "whole"
+      },
+      {
+       "left": {
+        "text": "◔"
+       },
+       "right": "sector"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "The pie chart shows how we go to school.",
+     "vi": "Biểu đồ quạt cho thấy cách chúng mình đến trường.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "50 percent go by bike.",
+     "vi": "50 phần trăm đi xe đạp.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "25 percent walk and 25 percent go by bus.",
+     "vi": "25 phần trăm đi bộ và 25 phần trăm đi xe buýt.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "There are 40 pupils. So 20 go by bike!",
+     "vi": "Có 40 học sinh. Vậy 20 bạn đi xe đạp!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "whole",
+      "pie",
+      "is",
+      "one",
+      "hundred",
+      "percent."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Half the pie is ___ percent.",
+     "choices": [
+      "fifty",
+      "twenty"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "◑"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "Bike 50%, walk 30%. Bus is the rest. What percent go by bus?",
+     "answer": 20,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🥧 50% 30% ?"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "40 pupils, 25% walk. How many pupils walk?",
+     "answer": 10,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "🥧 25% of 40"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "The biggest sector shows…",
+     "choices": [
+      {
+       "text": "the most"
+      },
+      {
+       "text": "the least"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🥧"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "A quarter of the pie is…",
+     "choices": [
+      {
+       "text": "25%"
+      },
+      {
+       "text": "50%"
+      },
+      {
+       "text": "75%"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "◔"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A pie chart shows 200 books: 40% stories, 35% science, 25% comics.",
+    "vi": "Biểu đồ quạt về 200 quyển sách: 40% truyện, 35% khoa học, 25% truyện tranh.",
+    "img": "🥧 40% 35% 25%",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many story books are there?",
+     "answer": 80,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🥧",
+     "say": "The whole pie is one hundred percent.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "100 percent",
+      "one hundred percent"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🚲 50%",
+     "say": "Fifty percent go by bike.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "fifty percent by bike"
+     ]
+    }
+   ]
+  }
+ ]
+}

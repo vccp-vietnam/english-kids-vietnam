@@ -1,0 +1,301 @@
+{
+ "id": "m-g5-ratio",
+ "strand": "C",
+ "grade": "g5",
+ "title": "Ratio and word problems",
+ "titleVi": "Tỉ số, toán có lời văn",
+ "emoji": "⚖️",
+ "region": "decimal-space-station",
+ "words": [
+  {
+   "word": "ratio",
+   "vi": "tỉ số",
+   "img": "➗",
+   "audio": "audio/w-ratio.mp3"
+  },
+  {
+   "word": "sum",
+   "vi": "tổng",
+   "img": "Σ",
+   "audio": "audio/w-sum.mp3"
+  },
+  {
+   "word": "difference",
+   "vi": "hiệu",
+   "img": "➖",
+   "audio": "audio/w-difference.mp3"
+  },
+  {
+   "word": "times as many",
+   "vi": "gấp … lần",
+   "img": "✖️",
+   "audio": "audio/w-times-as-many.mp3"
+  },
+  {
+   "word": "part",
+   "vi": "phần",
+   "img": "🧩",
+   "audio": "audio/w-part.mp3"
+  }
+ ],
+ "patterns": [
+  "The ratio of ___ to ___ is ___.",
+  "There are ___ parts in all."
+ ],
+ "review": "Chia kẹo theo tỉ số giữa anh em và hỏi \"What is the ratio?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Draw a model, find the parts!",
+     "Sum and ratio, that's how it starts!",
+     "Divide the sum, then multiply!",
+     "Word problems, give it a try!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "ratio",
+     "vi": "tỉ số",
+     "img": "➗",
+     "audio": "audio/w-ratio.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "sum",
+     "vi": "tổng",
+     "img": "Σ",
+     "audio": "audio/w-sum.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "difference",
+     "vi": "hiệu",
+     "img": "➖",
+     "audio": "audio/w-difference.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "times as many",
+     "vi": "gấp … lần",
+     "img": "✖️",
+     "audio": "audio/w-times-as-many.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "part",
+     "vi": "phần",
+     "img": "🧩",
+     "audio": "audio/w-part.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "2 : 3"
+       },
+       "right": "ratio"
+      },
+      {
+       "left": {
+        "text": "Σ"
+       },
+       "right": "sum"
+      },
+      {
+       "left": {
+        "text": "➖"
+       },
+       "right": "difference"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Mai and Nam have 30 marbles. The ratio is 2 to 3.",
+     "vi": "Mai và Nam có 30 viên bi. Tỉ số là 2 : 3.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "2 plus 3 is 5 parts. 30 divided by 5 is 6.",
+     "vi": "2 cộng 3 là 5 phần. 30 chia 5 bằng 6.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "So Mai has 12 and Nam has 18.",
+     "vi": "Vậy Mai có 12 viên, Nam có 18 viên.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Correct!",
+     "vi": "Chính xác!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "There",
+      "are",
+      "five",
+      "parts",
+      "in",
+      "all."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "2 : 3",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The ___ is two to three.",
+     "choices": [
+      "ratio",
+      "sum"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "2 : 3"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "The sum is 20, the ratio is 1 : 3. What is the bigger number?",
+     "answer": 15,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "Σ 20, 1 : 3"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "The sum is 50, the difference is 10. What is the bigger number?",
+     "answer": 30,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "Σ 50, ➖ 10"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "A is 4 times B. A + B = 25. What is B?",
+     "answer": 5,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "A = 4 × B"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "The ratio of 6 to 9 is…",
+     "choices": [
+      {
+       "text": "2 : 3"
+      },
+      {
+       "text": "3 : 2"
+      },
+      {
+       "text": "6 : 3"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "6 : 9"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A class has 35 pupils. The ratio of boys to girls is 3 : 4.",
+    "vi": "Lớp có 35 học sinh. Tỉ số nam và nữ là 3 : 4.",
+    "img": "👦 3 : 4 👧",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many girls are in the class?",
+     "answer": 20,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "2 : 3",
+     "say": "The ratio is two to three.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "ratio two to three",
+      "2 to 3"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🧩×5",
+     "say": "There are five parts in all.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "five parts",
+      "5 parts"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -29,8 +29,27 @@ def slug(s):
     return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')[:36] or 'x'
 
 
+NUMW = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split()
+ORD = {2: 'half', 3: 'third', 4: 'quarter', 5: 'fifth', 6: 'sixth', 7: 'seventh', 8: 'eighth', 9: 'ninth', 10: 'tenth', 12: 'twelfth', 100: 'hundredth'}
+
+
+def frac(m):
+    a, b = int(m.group(1)), int(m.group(2))
+    if b not in ORD or a > 20:
+        return f'{a} over {b}'
+    w = ORD[b] + ('' if a == 1 else ('ves' if b == 2 else 's'))
+    if b == 2 and a > 1:
+        w = 'halves'
+    return f'{NUMW[a]} {w}'
+
+
 def speakable(t):
-    """Câu cho máy đọc: đổi dấu toán thành chữ, bỏ emoji/ký hiệu máy không đọc được."""
+    """Câu cho máy đọc: đổi phân số, đơn vị, dấu toán thành chữ, bỏ emoji/ký hiệu máy không đọc được."""
+    t = re.sub(r'\b(\d+)/(\d+)\b', frac, t)
+    for a, b in (('cm³', ' cubic centimetres'), ('m³', ' cubic metres'), ('km/h', ' kilometres per hour'), ('cm²', ' square centimetres'), ('dm²', ' square decimetres'), ('m²', ' square metres'), ('°C', ' degrees Celsius'), ('°', ' degrees')):
+        t = t.replace(a, b)
+    t = re.sub(r'(\d) ?ml\b', r'\1 millilitres', t)
+    t = re.sub(r'(\d) ?l\b', r'\1 litres', t)
     for a, b in (('−', ' minus '), ('×', ' times '), ('÷', ' divided by '), ('+', ' plus '), ('=', ' equals '), ('…', '...'), ('’', "'")):
         t = t.replace(a, b)
     t = ''.join(ch for ch in t if ord(ch) < 128)

@@ -1,0 +1,330 @@
+{
+ "id": "m-g3-numbers-100000",
+ "strand": "C",
+ "grade": "g3",
+ "title": "Numbers to 100 000",
+ "titleVi": "Các số đến 100 000",
+ "emoji": "🔢",
+ "region": "multiplication-mountain",
+ "words": [
+  {
+   "word": "thousand",
+   "vi": "nghìn",
+   "img": "🔟💯",
+   "audio": "audio/w-thousand.mp3"
+  },
+  {
+   "word": "ten thousand",
+   "vi": "mười nghìn",
+   "img": "🔟🔟🔟",
+   "audio": "audio/w-ten-thousand.mp3"
+  },
+  {
+   "word": "hundred thousand",
+   "vi": "một trăm nghìn",
+   "img": "💯💯",
+   "audio": "audio/w-hundred-thousand.mp3"
+  },
+  {
+   "word": "digit",
+   "vi": "chữ số",
+   "img": "🔢",
+   "audio": "audio/w-digit.mp3"
+  },
+  {
+   "word": "place value",
+   "vi": "giá trị theo hàng",
+   "img": "🏷️",
+   "audio": "audio/w-place-value.mp3"
+  }
+ ],
+ "patterns": [
+  "___ thousand, ___ hundred.",
+  "The digit ___ is worth ___."
+ ],
+ "review": "Đọc giá tiền lớn (vd 25 000 đồng) bằng tiếng Anh cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "One thousand, ten thousand, count up high!",
+     "A hundred thousand stars in the sky!",
+     "Every digit has a place, you see!",
+     "Place value, place value, one, two, three!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "thousand",
+     "vi": "nghìn",
+     "img": "🔟💯",
+     "audio": "audio/w-thousand.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "ten thousand",
+     "vi": "mười nghìn",
+     "img": "🔟🔟🔟",
+     "audio": "audio/w-ten-thousand.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "hundred thousand",
+     "vi": "một trăm nghìn",
+     "img": "💯💯",
+     "audio": "audio/w-hundred-thousand.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "digit",
+     "vi": "chữ số",
+     "img": "🔢",
+     "audio": "audio/w-digit.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "place value",
+     "vi": "giá trị theo hàng",
+     "img": "🏷️",
+     "audio": "audio/w-place-value.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "1 000"
+       },
+       "right": "one thousand"
+      },
+      {
+       "left": {
+        "text": "10 000"
+       },
+       "right": "ten thousand"
+      },
+      {
+       "left": {
+        "text": "100 000"
+       },
+       "right": "one hundred thousand"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "How do you read 45 300?",
+     "vi": "Số 45 300 đọc thế nào?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Forty-five thousand, three hundred.",
+     "vi": "Bốn mươi lăm nghìn ba trăm.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What is the value of the digit 4?",
+     "vi": "Chữ số 4 có giá trị bao nhiêu?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's forty thousand!",
+     "vi": "Là bốn mươi nghìn!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "digit",
+      "four",
+      "is",
+      "worth",
+      "forty",
+      "thousand."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "23 000",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Twenty-three ___.",
+     "choices": [
+      "thousand",
+      "hundred"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "23 000"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many thousands are in 9 000?",
+     "answer": 9,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "9 000"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which number is \"sixty thousand and five\"?",
+     "choices": [
+      {
+       "text": "60 005"
+      },
+      {
+       "text": "6 005"
+      },
+      {
+       "text": "60 500"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which is greater?",
+     "choices": [
+      {
+       "text": "78 900"
+      },
+      {
+       "text": "79 800"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-2.mp3"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "What is the value of 7 in 37 215?",
+     "choices": [
+      {
+       "text": "7 000"
+      },
+      {
+       "text": "700"
+      },
+      {
+       "text": "70 000"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3",
+     "img": "37 215"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A stadium has 25 000 seats. 24 000 people come to watch.",
+    "vi": "Sân vận động có 25 000 chỗ. 24 000 người đến xem.",
+    "img": "🏟️",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "How many seats are empty?",
+     "choices": [
+      {
+       "text": "1 000"
+      },
+      {
+       "text": "10 000"
+      },
+      {
+       "text": "100"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "45 300",
+     "say": "Forty-five thousand, three hundred.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "45300",
+      "forty five thousand three hundred"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "4️⃣",
+     "say": "The digit four is worth forty thousand.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "40000",
+      "forty thousand"
+     ]
+    }
+   ]
+  }
+ ]
+}

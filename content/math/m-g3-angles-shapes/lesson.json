@@ -1,0 +1,321 @@
+{
+ "id": "m-g3-angles-shapes",
+ "strand": "C",
+ "grade": "g3",
+ "title": "Angles, rectangles, squares, circles",
+ "titleVi": "Góc, hình chữ nhật, hình vuông, hình tròn",
+ "emoji": "📐",
+ "region": "multiplication-mountain",
+ "words": [
+  {
+   "word": "right angle",
+   "vi": "góc vuông",
+   "img": "📐",
+   "audio": "audio/w-right-angle.mp3"
+  },
+  {
+   "word": "rectangle",
+   "vi": "hình chữ nhật",
+   "img": "▭",
+   "audio": "audio/w-rectangle.mp3"
+  },
+  {
+   "word": "square",
+   "vi": "hình vuông",
+   "img": "🟥",
+   "audio": "audio/w-square.mp3"
+  },
+  {
+   "word": "circle",
+   "vi": "hình tròn",
+   "img": "⭕",
+   "audio": "audio/w-circle.mp3"
+  },
+  {
+   "word": "centre",
+   "vi": "tâm",
+   "img": "•",
+   "audio": "audio/w-centre.mp3"
+  },
+  {
+   "word": "radius",
+   "vi": "bán kính",
+   "img": "📏",
+   "audio": "audio/w-radius.mp3"
+  }
+ ],
+ "patterns": [
+  "A ___ has four right angles.",
+  "The radius of a circle is ___ cm."
+ ],
+ "review": "Dùng góc tờ giấy làm \"thước\" kiểm tra góc vuông ở bàn, cửa, sách.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "A square has four right angles, see!",
+     "A rectangle too, as you'll agree!",
+     "A circle has a centre in the middle!",
+     "Shapes and angles, solve the riddle!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "right angle",
+     "vi": "góc vuông",
+     "img": "📐",
+     "audio": "audio/w-right-angle.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "rectangle",
+     "vi": "hình chữ nhật",
+     "img": "▭",
+     "audio": "audio/w-rectangle.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "square",
+     "vi": "hình vuông",
+     "img": "🟥",
+     "audio": "audio/w-square.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "circle",
+     "vi": "hình tròn",
+     "img": "⭕",
+     "audio": "audio/w-circle.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "centre",
+     "vi": "tâm",
+     "img": "•",
+     "audio": "audio/w-centre.mp3"
+    },
+    {
+     "id": "fc-5",
+     "type": "flashcard",
+     "word": "radius",
+     "vi": "bán kính",
+     "img": "📏",
+     "audio": "audio/w-radius.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "📐"
+       },
+       "right": "right angle"
+      },
+      {
+       "left": {
+        "text": "⭕"
+       },
+       "right": "circle"
+      },
+      {
+       "left": {
+        "text": "•"
+       },
+       "right": "centre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "How many right angles does a rectangle have?",
+     "vi": "Hình chữ nhật có mấy góc vuông?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Four right angles.",
+     "vi": "Bốn góc vuông.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And a circle?",
+     "vi": "Còn hình tròn?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "No angles! It has a centre and a radius.",
+     "vi": "Không có góc! Nó có tâm và bán kính.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "A",
+      "square",
+      "has",
+      "four",
+      "right",
+      "angles."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "This is a ___ angle.",
+     "choices": [
+      "right",
+      "round"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "📐"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many right angles does a square have?",
+     "answer": 4,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🟥"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "The radius is 3 cm. How long is the diameter (cm)?",
+     "answer": 6,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "⭕ r = 3 cm"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which shape has four equal sides?",
+     "choices": [
+      {
+       "text": "square"
+      },
+      {
+       "text": "rectangle"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which shape has no corners?",
+     "choices": [
+      {
+       "text": "circle"
+      },
+      {
+       "text": "square"
+      },
+      {
+       "text": "rectangle"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A window is a rectangle. It has 4 corners. Each corner is a right angle.",
+    "vi": "Cửa sổ là hình chữ nhật. Có 4 góc, mỗi góc là góc vuông.",
+    "img": "🪟",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many right angles do 3 windows have?",
+     "answer": 12,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "▭",
+     "say": "A rectangle has four right angles.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "four right angles",
+      "4 right angles"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "⭕•",
+     "say": "This is the centre of the circle.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "centre",
+      "center of the circle"
+     ]
+    }
+   ]
+  }
+ ]
+}

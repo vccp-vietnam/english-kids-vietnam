@@ -1,0 +1,306 @@
+{
+ "id": "m-g4-parallelogram",
+ "strand": "C",
+ "grade": "g4",
+ "title": "Parallelograms and rhombuses",
+ "titleVi": "Hình bình hành, hình thoi",
+ "emoji": "🔷",
+ "region": "fraction-falls",
+ "words": [
+  {
+   "word": "parallelogram",
+   "vi": "hình bình hành",
+   "img": "▱",
+   "audio": "audio/w-parallelogram.mp3"
+  },
+  {
+   "word": "rhombus",
+   "vi": "hình thoi",
+   "img": "🔷",
+   "audio": "audio/w-rhombus.mp3"
+  },
+  {
+   "word": "opposite sides",
+   "vi": "cạnh đối diện",
+   "img": "↔️",
+   "audio": "audio/w-opposite-sides.mp3"
+  },
+  {
+   "word": "equal",
+   "vi": "bằng nhau",
+   "img": "🟰",
+   "audio": "audio/w-equal.mp3"
+  },
+  {
+   "word": "diagonal",
+   "vi": "đường chéo",
+   "img": "⤢",
+   "audio": "audio/w-diagonal.mp3"
+  }
+ ],
+ "patterns": [
+  "A ___ has opposite sides that are equal.",
+  "A rhombus has ___ equal sides."
+ ],
+ "review": "Cắt giấy thành hình thoi, hình bình hành và đo cạnh cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "A parallelogram leans to the side!",
+     "Opposite sides are equal and wide!",
+     "A rhombus has four equal sides, like a kite!",
+     "Diagonals cross, just right!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "parallelogram",
+     "vi": "hình bình hành",
+     "img": "▱",
+     "audio": "audio/w-parallelogram.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "rhombus",
+     "vi": "hình thoi",
+     "img": "🔷",
+     "audio": "audio/w-rhombus.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "opposite sides",
+     "vi": "cạnh đối diện",
+     "img": "↔️",
+     "audio": "audio/w-opposite-sides.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "equal",
+     "vi": "bằng nhau",
+     "img": "🟰",
+     "audio": "audio/w-equal.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "diagonal",
+     "vi": "đường chéo",
+     "img": "⤢",
+     "audio": "audio/w-diagonal.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "▱"
+       },
+       "right": "parallelogram"
+      },
+      {
+       "left": {
+        "text": "🔷"
+       },
+       "right": "rhombus"
+      },
+      {
+       "left": {
+        "text": "⤢"
+       },
+       "right": "diagonal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What shape is this?",
+     "vi": "Đây là hình gì?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's a parallelogram. Its opposite sides are parallel and equal.",
+     "vi": "Hình bình hành. Các cạnh đối diện song song và bằng nhau.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And this one with four equal sides?",
+     "vi": "Còn hình có bốn cạnh bằng nhau này?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's a rhombus!",
+     "vi": "Là hình thoi!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "A",
+      "rhombus",
+      "has",
+      "four",
+      "equal",
+      "sides."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "This is a ___.",
+     "choices": [
+      "rhombus",
+      "circle"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🔷"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "A rhombus has sides of 5 cm. What is its perimeter (cm)?",
+     "answer": 20,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🔷 5 cm"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "A parallelogram has sides 6 cm and 4 cm. What is its perimeter (cm)?",
+     "answer": 20,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "▱ 6, 4"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which shape has four equal sides?",
+     "choices": [
+      {
+       "text": "rhombus"
+      },
+      {
+       "text": "parallelogram"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "How many diagonals does a rhombus have?",
+     "choices": [
+      {
+       "text": "2"
+      },
+      {
+       "text": "4"
+      },
+      {
+       "text": "1"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "⤢"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Lan makes a kite shaped like a rhombus. Each side is 30 cm.",
+    "vi": "Lan làm cái diều hình thoi, mỗi cạnh 30 cm.",
+    "img": "🪁 30 cm",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many centimetres of string go around the kite?",
+     "answer": 120,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "▱",
+     "say": "It's a parallelogram.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "parallelogram"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🔷",
+     "say": "A rhombus has four equal sides.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "four equal sides"
+     ]
+    }
+   ]
+  }
+ ]
+}

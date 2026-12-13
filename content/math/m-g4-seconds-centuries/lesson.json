@@ -1,0 +1,305 @@
+{
+ "id": "m-g4-seconds-centuries",
+ "strand": "C",
+ "grade": "g4",
+ "title": "Seconds and centuries",
+ "titleVi": "Giây, thế kỷ",
+ "emoji": "⏳",
+ "region": "fraction-falls",
+ "words": [
+  {
+   "word": "second",
+   "vi": "giây",
+   "img": "⏱️",
+   "audio": "audio/w-second.mp3"
+  },
+  {
+   "word": "minute",
+   "vi": "phút",
+   "img": "🕐",
+   "audio": "audio/w-minute.mp3"
+  },
+  {
+   "word": "century",
+   "vi": "thế kỷ",
+   "img": "🏛️",
+   "audio": "audio/w-century.mp3"
+  },
+  {
+   "word": "year",
+   "vi": "năm",
+   "img": "📅",
+   "audio": "audio/w-year.mp3"
+  },
+  {
+   "word": "stopwatch",
+   "vi": "đồng hồ bấm giờ",
+   "img": "⏱️",
+   "audio": "audio/w-stopwatch.mp3"
+  }
+ ],
+ "patterns": [
+  "There are ___ seconds in a minute.",
+  "___ is in the ___ century."
+ ],
+ "review": "Dùng đồng hồ bấm giờ trên điện thoại, đo con chạy/nhảy và đọc số giây.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Sixty seconds make a minute, tick, tick!",
+     "A hundred years make a century, quick!",
+     "Stopwatch, stopwatch, how fast can you run?",
+     "Seconds and centuries, time is fun!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "second",
+     "vi": "giây",
+     "img": "⏱️",
+     "audio": "audio/w-second.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "minute",
+     "vi": "phút",
+     "img": "🕐",
+     "audio": "audio/w-minute.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "century",
+     "vi": "thế kỷ",
+     "img": "🏛️",
+     "audio": "audio/w-century.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "year",
+     "vi": "năm",
+     "img": "📅",
+     "audio": "audio/w-year.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "stopwatch",
+     "vi": "đồng hồ bấm giờ",
+     "img": "⏱️",
+     "audio": "audio/w-stopwatch.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "60 s"
+       },
+       "right": "one minute"
+      },
+      {
+       "left": {
+        "text": "100 years"
+       },
+       "right": "one century"
+      },
+      {
+       "left": {
+        "text": "⏱️"
+       },
+       "right": "stopwatch"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "How fast can you run 50 metres?",
+     "vi": "Bạn chạy 50 mét nhanh cỡ nào?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Ten seconds!",
+     "vi": "Mười giây!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Wow! We live in the twenty-first century.",
+     "vi": "Ồ! Chúng ta đang sống ở thế kỷ hai mươi mốt.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "That's from 2001 to 2100.",
+     "vi": "Từ năm 2001 đến 2100.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "There",
+      "are",
+      "sixty",
+      "seconds",
+      "in",
+      "a",
+      "minute."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "2026",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "2026 is in the twenty-first ___.",
+     "choices": [
+      "century",
+      "second"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "2026"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many seconds in 2 minutes?",
+     "answer": 120,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "⏱️ 2 min"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "How many years in 3 centuries?",
+     "answer": 300,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "🏛️×3"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "The year 1990 is in the…",
+     "choices": [
+      {
+       "text": "twentieth century"
+      },
+      {
+       "text": "twenty-first century"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "1990"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which is longer?",
+     "choices": [
+      {
+       "text": "1 minute"
+      },
+      {
+       "text": "50 seconds"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Mai runs 100 m in 18 seconds. Nam is 3 seconds faster.",
+    "vi": "Mai chạy 100 m hết 18 giây. Nam nhanh hơn 3 giây.",
+    "img": "🏃‍♀️ 18 s",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many seconds does Nam take?",
+     "answer": 15,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "⏱️",
+     "say": "There are sixty seconds in a minute.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "60 seconds in a minute"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🏛️ 21",
+     "say": "We live in the twenty-first century.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "twenty first century",
+      "21st century"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "id": "m-g3-minutes-months",
+ "strand": "C",
+ "grade": "g3",
+ "title": "Minutes and months",
+ "titleVi": "Phút, tháng, năm",
+ "emoji": "⏱️",
+ "region": "multiplication-mountain",
+ "words": [
+  {
+   "word": "minute",
+   "vi": "phút",
+   "img": "⏱️",
+   "audio": "audio/w-minute.mp3"
+  },
+  {
+   "word": "hour",
+   "vi": "giờ",
+   "img": "🕐",
+   "audio": "audio/w-hour.mp3"
+  },
+  {
+   "word": "quarter past",
+   "vi": "… giờ mười lăm",
+   "img": "🕒",
+   "audio": "audio/w-quarter-past.mp3"
+  },
+  {
+   "word": "half past",
+   "vi": "… giờ rưỡi",
+   "img": "🕧",
+   "audio": "audio/w-half-past.mp3"
+  },
+  {
+   "word": "month",
+   "vi": "tháng",
+   "img": "📅",
+   "audio": "audio/w-month.mp3"
+  },
+  {
+   "word": "year",
+   "vi": "năm",
+   "img": "🗓️",
+   "audio": "audio/w-year.mp3"
+  }
+ ],
+ "patterns": [
+  "It's ___ past ___.",
+  "There are ___ minutes in an hour."
+ ],
+ "review": "Hỏi con \"What time is it?\" với giờ lẻ 15, 30 phút.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Sixty minutes make an hour!",
+     "Tick tock, the clock has power!",
+     "Twelve months make a year!",
+     "Time goes by, my dear!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "minute",
+     "vi": "phút",
+     "img": "⏱️",
+     "audio": "audio/w-minute.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "hour",
+     "vi": "giờ",
+     "img": "🕐",
+     "audio": "audio/w-hour.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "quarter past",
+     "vi": "… giờ mười lăm",
+     "img": "🕒",
+     "audio": "audio/w-quarter-past.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "half past",
+     "vi": "… giờ rưỡi",
+     "img": "🕧",
+     "audio": "audio/w-half-past.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "month",
+     "vi": "tháng",
+     "img": "📅",
+     "audio": "audio/w-month.mp3"
+    },
+    {
+     "id": "fc-5",
+     "type": "flashcard",
+     "word": "year",
+     "vi": "năm",
+     "img": "🗓️",
+     "audio": "audio/w-year.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "60 minutes"
+       },
+       "right": "one hour"
+      },
+      {
+       "left": {
+        "text": "12 months"
+       },
+       "right": "one year"
+      },
+      {
+       "left": {
+        "text": "15 minutes"
+       },
+       "right": "a quarter of an hour"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "What time is it?",
+     "vi": "Mấy giờ rồi?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's a quarter past three.",
+     "vi": "Ba giờ mười lăm.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Class starts at half past three.",
+     "vi": "Lớp học bắt đầu lúc ba giờ rưỡi.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "So we have fifteen minutes!",
+     "vi": "Vậy mình còn mười lăm phút!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "There",
+      "are",
+      "sixty",
+      "minutes",
+      "in",
+      "an",
+      "hour."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It's half ___ twelve.",
+     "choices": [
+      "past",
+      "to"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🕧"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many minutes are in one hour?",
+     "answer": 60,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🕐"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "How many months are in two years?",
+     "answer": 24,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "🗓️🗓️"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "What time is it? 7:15",
+     "choices": [
+      {
+       "text": "a quarter past seven"
+      },
+      {
+       "text": "half past seven"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "7:15"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "What time is it? 9:30",
+     "choices": [
+      {
+       "text": "half past nine"
+      },
+      {
+       "text": "a quarter past nine"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "9:30"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "The film starts at 7:00. It lasts 90 minutes.",
+    "vi": "Bộ phim bắt đầu lúc 7:00, kéo dài 90 phút.",
+    "img": "🎬 7:00 ➕ 90'",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "What time does the film end?",
+     "choices": [
+      {
+       "text": "half past eight"
+      },
+      {
+       "text": "eight o'clock"
+      },
+      {
+       "text": "nine o'clock"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🕒",
+     "say": "It's a quarter past three.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "quarter past three",
+      "3:15"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "⏱️",
+     "say": "There are sixty minutes in an hour.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "60 minutes in an hour"
+     ]
+    }
+   ]
+  }
+ ]
+}

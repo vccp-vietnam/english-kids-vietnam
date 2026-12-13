@@ -1,0 +1,326 @@
+{
+ "id": "m-g4-millions",
+ "strand": "C",
+ "grade": "g4",
+ "title": "Big numbers to millions",
+ "titleVi": "Số có nhiều chữ số, lớp triệu",
+ "emoji": "🔢",
+ "region": "fraction-falls",
+ "words": [
+  {
+   "word": "million",
+   "vi": "triệu",
+   "img": "💰",
+   "audio": "audio/w-million.mp3"
+  },
+  {
+   "word": "hundred thousand",
+   "vi": "trăm nghìn",
+   "img": "💯",
+   "audio": "audio/w-hundred-thousand.mp3"
+  },
+  {
+   "word": "place value",
+   "vi": "giá trị theo hàng",
+   "img": "🏷️",
+   "audio": "audio/w-place-value.mp3"
+  },
+  {
+   "word": "round",
+   "vi": "làm tròn",
+   "img": "≈",
+   "audio": "audio/w-round.mp3"
+  },
+  {
+   "word": "digit",
+   "vi": "chữ số",
+   "img": "🔢",
+   "audio": "audio/w-digit.mp3"
+  }
+ ],
+ "patterns": [
+  "___ million, ___ thousand.",
+  "Round ___ to the nearest ___."
+ ],
+ "review": "Đọc số dân, giá xe, số liệu trên báo bằng tiếng Anh cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "One, ten, hundred, thousand, more!",
+     "Ten thousand, hundred thousand, let's explore!",
+     "One million, a really big number!",
+     "Place value helps us, we'll remember!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "million",
+     "vi": "triệu",
+     "img": "💰",
+     "audio": "audio/w-million.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "hundred thousand",
+     "vi": "trăm nghìn",
+     "img": "💯",
+     "audio": "audio/w-hundred-thousand.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "place value",
+     "vi": "giá trị theo hàng",
+     "img": "🏷️",
+     "audio": "audio/w-place-value.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "round",
+     "vi": "làm tròn",
+     "img": "≈",
+     "audio": "audio/w-round.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "digit",
+     "vi": "chữ số",
+     "img": "🔢",
+     "audio": "audio/w-digit.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "1 000 000"
+       },
+       "right": "one million"
+      },
+      {
+       "left": {
+        "text": "500 000"
+       },
+       "right": "five hundred thousand"
+      },
+      {
+       "left": {
+        "text": "≈"
+       },
+       "right": "round"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "The population of our town is 1 250 000.",
+     "vi": "Dân số thị xã mình là 1 250 000.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "That's one million, two hundred and fifty thousand!",
+     "vi": "Đó là một triệu hai trăm năm mươi nghìn!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Round it to the nearest million.",
+     "vi": "Làm tròn đến hàng triệu đi.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "About one million.",
+     "vi": "Khoảng một triệu.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "town",
+      "has",
+      "about",
+      "one",
+      "million",
+      "people."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "3 000 000",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Three ___.",
+     "choices": [
+      "million",
+      "thousand"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "3 000 000"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many zeros are in one million?",
+     "answer": 6,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "1 000 000"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which is \"two million, forty thousand\"?",
+     "choices": [
+      {
+       "text": "2 040 000"
+      },
+      {
+       "text": "2 400 000"
+      },
+      {
+       "text": "240 000"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Round 4 730 000 to the nearest million.",
+     "choices": [
+      {
+       "text": "5 000 000"
+      },
+      {
+       "text": "4 000 000"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "4 730 000"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "Which is greater?",
+     "choices": [
+      {
+       "text": "1 099 999"
+      },
+      {
+       "text": "1 100 000"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-3.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A factory makes 350 000 pens in May and 420 000 pens in June.",
+    "vi": "Nhà máy làm 350 000 bút trong tháng Năm và 420 000 bút trong tháng Sáu.",
+    "img": "🏭 🖊️",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "How many pens in the two months?",
+     "choices": [
+      {
+       "text": "770 000"
+      },
+      {
+       "text": "760 000"
+      },
+      {
+       "text": "700 000"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "1 250 000",
+     "say": "One million, two hundred and fifty thousand.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "1250000",
+      "one million two hundred fifty thousand"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "≈",
+     "say": "Round it to the nearest million.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "nearest million"
+     ]
+    }
+   ]
+  }
+ ]
+}

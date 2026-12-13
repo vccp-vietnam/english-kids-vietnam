@@ -1,0 +1,312 @@
+{
+ "id": "m-g3-big-multiply",
+ "strand": "C",
+ "grade": "g3",
+ "title": "Multiplying and dividing big numbers",
+ "titleVi": "Nhân, chia số có nhiều chữ số",
+ "emoji": "🧮",
+ "region": "multiplication-mountain",
+ "words": [
+  {
+   "word": "multiply",
+   "vi": "nhân",
+   "img": "✖️",
+   "audio": "audio/w-multiply.mp3"
+  },
+  {
+   "word": "divide",
+   "vi": "chia",
+   "img": "➗",
+   "audio": "audio/w-divide.mp3"
+  },
+  {
+   "word": "remainder",
+   "vi": "số dư",
+   "img": "🔸",
+   "audio": "audio/w-remainder.mp3"
+  },
+  {
+   "word": "column",
+   "vi": "đặt tính cột dọc",
+   "img": "📝",
+   "audio": "audio/w-column.mp3"
+  },
+  {
+   "word": "estimate",
+   "vi": "ước lượng",
+   "img": "≈",
+   "audio": "audio/w-estimate.mp3"
+  }
+ ],
+ "patterns": [
+  "___ times ___ is ___.",
+  "___ divided by ___ is ___ remainder ___."
+ ],
+ "review": "Chia kẹo thành túi và hỏi \"How many bags? What's the remainder?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Multiply the ones, then the tens!",
+     "Carry the number to your friends!",
+     "Divide and see what's left behind!",
+     "The remainder is easy to find!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "multiply",
+     "vi": "nhân",
+     "img": "✖️",
+     "audio": "audio/w-multiply.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "divide",
+     "vi": "chia",
+     "img": "➗",
+     "audio": "audio/w-divide.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "remainder",
+     "vi": "số dư",
+     "img": "🔸",
+     "audio": "audio/w-remainder.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "column",
+     "vi": "đặt tính cột dọc",
+     "img": "📝",
+     "audio": "audio/w-column.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "estimate",
+     "vi": "ước lượng",
+     "img": "≈",
+     "audio": "audio/w-estimate.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "×"
+       },
+       "right": "multiply"
+      },
+      {
+       "left": {
+        "text": "÷"
+       },
+       "right": "divide"
+      },
+      {
+       "left": {
+        "text": "r"
+       },
+       "right": "remainder"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What's 213 times 3?",
+     "vi": "213 nhân 3 bằng bao nhiêu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "3 times 3 is 9, 3 times 1 is 3, 3 times 2 is 6. So 639.",
+     "vi": "3 nhân 3 bằng 9, 3 nhân 1 bằng 3, 3 nhân 2 bằng 6. Vậy là 639.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And 17 divided by 5?",
+     "vi": "Còn 17 chia 5?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Three, remainder two.",
+     "vi": "Được 3, dư 2.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Seventeen",
+      "divided",
+      "by",
+      "five",
+      "is",
+      "three",
+      "remainder",
+      "two."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "17 ÷ 5",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The ___ is two.",
+     "choices": [
+      "remainder",
+      "product"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "17 ÷ 5 = 3 r 2"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "124 times 2 equals…",
+     "answer": 248,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "124 × 2 = ?"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "305 times 3 equals…",
+     "answer": 915,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "305 × 3 = ?"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "848 divided by 4 equals…",
+     "answer": 212,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "848 ÷ 4 = ?"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "23 divided by 4 equals…",
+     "choices": [
+      {
+       "text": "5 remainder 3"
+      },
+      {
+       "text": "6 remainder 1"
+      },
+      {
+       "text": "5 remainder 1"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "23 ÷ 4 = ?"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A farmer packs 250 eggs into boxes of 6 eggs.",
+    "vi": "Bác nông dân xếp 250 quả trứng vào các hộp, mỗi hộp 6 quả.",
+    "img": "🥚 250 ÷ 6",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "How many full boxes and how many eggs are left?",
+     "choices": [
+      {
+       "text": "41 boxes, 4 eggs left"
+      },
+      {
+       "text": "40 boxes, 10 eggs left"
+      },
+      {
+       "text": "42 boxes, 2 eggs left"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "213 × 3 = 639",
+     "say": "Two hundred and thirteen times three is six hundred and thirty-nine.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "213 times 3 is 639"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "3 r 2",
+     "say": "Three remainder two.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "3 remainder 2"
+     ]
+    }
+   ]
+  }
+ ]
+}

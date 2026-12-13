@@ -1,0 +1,367 @@
+{
+ "id": "m-g4-add-fractions",
+ "strand": "C",
+ "grade": "g4",
+ "title": "Adding and subtracting fractions",
+ "titleVi": "Cộng, trừ phân số",
+ "emoji": "➕",
+ "region": "fraction-falls",
+ "words": [
+  {
+   "word": "fraction",
+   "vi": "phân số",
+   "img": "½",
+   "audio": "audio/w-fraction.mp3"
+  },
+  {
+   "word": "numerator",
+   "vi": "tử số",
+   "img": "⬆️",
+   "audio": "audio/w-numerator.mp3"
+  },
+  {
+   "word": "denominator",
+   "vi": "mẫu số",
+   "img": "⬇️",
+   "audio": "audio/w-denominator.mp3"
+  },
+  {
+   "word": "same denominator",
+   "vi": "cùng mẫu số",
+   "img": "🟰",
+   "audio": "audio/w-same-denominator.mp3"
+  },
+  {
+   "word": "simplify",
+   "vi": "rút gọn",
+   "img": "✂️",
+   "audio": "audio/w-simplify.mp3"
+  }
+ ],
+ "patterns": [
+  "___ plus ___ is ___.",
+  "Keep the denominator the same."
+ ],
+ "review": "Chia bánh thành 8 phần và hỏi \"Two eighths plus three eighths?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Same denominator, keep it the same!",
+     "Add the numerators, that's the game!",
+     "Two fifths plus one fifth, three fifths, hooray!",
+     "Fractions, fractions, every day!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "fraction",
+     "vi": "phân số",
+     "img": "½",
+     "audio": "audio/w-fraction.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "numerator",
+     "vi": "tử số",
+     "img": "⬆️",
+     "audio": "audio/w-numerator.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "denominator",
+     "vi": "mẫu số",
+     "img": "⬇️",
+     "audio": "audio/w-denominator.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "same denominator",
+     "vi": "cùng mẫu số",
+     "img": "🟰",
+     "audio": "audio/w-same-denominator.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "simplify",
+     "vi": "rút gọn",
+     "img": "✂️",
+     "audio": "audio/w-simplify.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "1/5 + 2/5"
+       },
+       "right": "three fifths"
+      },
+      {
+       "left": {
+        "text": "5/7 − 2/7"
+       },
+       "right": "three sevenths"
+      },
+      {
+       "left": {
+        "text": "2/4"
+       },
+       "right": "one half"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What's two fifths plus one fifth?",
+     "vi": "Hai phần năm cộng một phần năm bằng bao nhiêu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Same denominator. 2 plus 1 is 3. So three fifths.",
+     "vi": "Cùng mẫu số. 2 cộng 1 bằng 3. Vậy là ba phần năm.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And five sixths minus one sixth?",
+     "vi": "Còn năm phần sáu trừ một phần sáu?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Four sixths. Simplify: two thirds!",
+     "vi": "Bốn phần sáu. Rút gọn: hai phần ba!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Keep",
+      "the",
+      "denominator",
+      "the",
+      "same."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "1/4 + 2/4",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Three ___.",
+     "choices": [
+      "quarters",
+      "thirds"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "1/4 + 2/4 = 3/4"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "3/10 + 4/10 = ?/10. What is the numerator?",
+     "answer": 7,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "3/10 + 4/10"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "2/7 + 3/7 = ?",
+     "choices": [
+      {
+       "text": "5"
+      },
+      {
+       "text": "7"
+      },
+      {
+       "text": "5"
+      },
+      {
+       "text": "14"
+      },
+      {
+       "text": "6"
+      },
+      {
+       "text": "7"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "2/7 + 3/7"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "7/9 − 4/9 = ?",
+     "choices": [
+      {
+       "text": "3"
+      },
+      {
+       "text": "9"
+      },
+      {
+       "text": "3"
+      },
+      {
+       "text": "0"
+      },
+      {
+       "text": "11"
+      },
+      {
+       "text": "9"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "7/9 − 4/9"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "Simplify 4/8.",
+     "choices": [
+      {
+       "text": "1"
+      },
+      {
+       "text": "2"
+      },
+      {
+       "text": "1"
+      },
+      {
+       "text": "4"
+      },
+      {
+       "text": "2"
+      },
+      {
+       "text": "3"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3",
+     "img": "4/8"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Mai eats 2/8 of a pizza. Nam eats 3/8 of the pizza.",
+    "vi": "Mai ăn 2/8 cái pizza. Nam ăn 3/8 cái pizza.",
+    "img": "🍕 2/8 + 3/8",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "How much of the pizza do they eat?",
+     "choices": [
+      {
+       "text": "5"
+      },
+      {
+       "text": "8"
+      },
+      {
+       "text": "5"
+      },
+      {
+       "text": "16"
+      },
+      {
+       "text": "6"
+      },
+      {
+       "text": "8"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "2/5 + 1/5 = 3/5",
+     "say": "Two fifths plus one fifth is three fifths.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "three fifths"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🟰",
+     "say": "Keep the denominator the same.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "denominator the same"
+     ]
+    }
+   ]
+  }
+ ]
+}

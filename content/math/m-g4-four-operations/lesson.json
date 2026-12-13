@@ -1,0 +1,297 @@
+{
+ "id": "m-g4-four-operations",
+ "strand": "C",
+ "grade": "g4",
+ "title": "Four operations",
+ "titleVi": "Bốn phép tính",
+ "emoji": "➕",
+ "region": "fraction-falls",
+ "words": [
+  {
+   "word": "addition",
+   "vi": "phép cộng",
+   "img": "➕",
+   "audio": "audio/w-addition.mp3"
+  },
+  {
+   "word": "subtraction",
+   "vi": "phép trừ",
+   "img": "➖",
+   "audio": "audio/w-subtraction.mp3"
+  },
+  {
+   "word": "multiplication",
+   "vi": "phép nhân",
+   "img": "✖️",
+   "audio": "audio/w-multiplication.mp3"
+  },
+  {
+   "word": "division",
+   "vi": "phép chia",
+   "img": "➗",
+   "audio": "audio/w-division.mp3"
+  },
+  {
+   "word": "brackets",
+   "vi": "dấu ngoặc",
+   "img": "( )",
+   "audio": "audio/w-brackets.mp3"
+  }
+ ],
+ "patterns": [
+  "Do the ___ first.",
+  "Multiply before you ___."
+ ],
+ "review": "Đặt bài toán mua sắm có nhiều phép tính và nhắc \"brackets first!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Add, subtract, multiply, divide!",
+     "Do the brackets first, side by side!",
+     "Times and divide before plus and minus!",
+     "Follow the order, no one can beat us!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "addition",
+     "vi": "phép cộng",
+     "img": "➕",
+     "audio": "audio/w-addition.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "subtraction",
+     "vi": "phép trừ",
+     "img": "➖",
+     "audio": "audio/w-subtraction.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "multiplication",
+     "vi": "phép nhân",
+     "img": "✖️",
+     "audio": "audio/w-multiplication.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "division",
+     "vi": "phép chia",
+     "img": "➗",
+     "audio": "audio/w-division.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "brackets",
+     "vi": "dấu ngoặc",
+     "img": "( )",
+     "audio": "audio/w-brackets.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "+"
+       },
+       "right": "addition"
+      },
+      {
+       "left": {
+        "text": "×"
+       },
+       "right": "multiplication"
+      },
+      {
+       "left": {
+        "text": "( )"
+       },
+       "right": "brackets"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What's 20 plus 4 times 5?",
+     "vi": "20 cộng 4 nhân 5 bằng bao nhiêu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Multiply first: 4 times 5 is 20. Then 20 plus 20 is 40.",
+     "vi": "Nhân trước: 4 nhân 5 bằng 20. Rồi 20 cộng 20 bằng 40.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And (20 plus 4) times 5?",
+     "vi": "Còn (20 cộng 4) nhân 5?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Brackets first! 24 times 5 is 120.",
+     "vi": "Trong ngoặc trước! 24 nhân 5 bằng 120.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Do",
+      "the",
+      "brackets",
+      "first."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "2 + 3 × 4",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We ___ first.",
+     "choices": [
+      "multiply",
+      "add"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "2 + 3 × 4"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "2 + 3 × 4 = ?",
+     "answer": 14,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "2 + 3 × 4"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "(2 + 3) × 4 = ?",
+     "answer": 20,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "(2 + 3) × 4"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "100 − 36 ÷ 6 = ?",
+     "answer": 94,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "100 − 36 ÷ 6"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "1 250 × 4 = ?",
+     "choices": [
+      {
+       "text": "5 000"
+      },
+      {
+       "text": "4 250"
+      },
+      {
+       "text": "500"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "1 250 × 4"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A shop has 3 boxes of 24 cups. It sells 30 cups.",
+    "vi": "Cửa hàng có 3 thùng, mỗi thùng 24 cái cốc. Cửa hàng bán 30 cái.",
+    "img": "📦📦📦 (24) ➖ 30",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many cups are left?",
+     "answer": 42,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "( )",
+     "say": "Do the brackets first.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "brackets first"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "24 × 5 = 120",
+     "say": "Twenty-four times five is one hundred and twenty.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "24 times 5 is 120"
+     ]
+    }
+   ]
+  }
+ ]
+}

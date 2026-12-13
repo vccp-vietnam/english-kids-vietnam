@@ -6,3 +6,4 @@
 ## Bản thử /beta/ · 13/12/2026 (chờ duyệt)
 - M2 Âm thanh, M3 Giọng nói, M4 Gói nội dung, M5 Thiết lập + PIN, M6 Bộ trò chơi, M7 Hồ sơ con, M8 Bản đồ + thưởng, M9 Mầm non (chủ đề Animals), M10 Unit tiếng Anh (Lớp 3 Unit 16 My pets), M11 Toán tiếng Anh (6 bài mẫu Mầm non → lớp 5), M12 Sổ từ vựng (ôn ngắt quãng), M13 Sổ liên lạc (báo cáo, cài đặt, sao lưu), M14 ghép thành app hoàn chỉnh ở /beta/.
 - Mầm non đủ 12 chủ đề Thông tư 50 (sinh từ `tools/gen/preschool/topics.txt` bằng `tools/gen/preschool.py`), mỗi chủ đề có bài 4 bước + 4 bài nghe (chant, từ, vận động, truyện).
+- Toán tiếng Anh đủ 69 chủ đề Mầm non → lớp 5 (63 bài mới sinh từ `tools/gen/math/<lớp>.txt` bằng `tools/gen/math.py`).

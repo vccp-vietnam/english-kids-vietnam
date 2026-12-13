@@ -1,0 +1,333 @@
+{
+ "id": "m-g4-parallel-perpendicular",
+ "strand": "C",
+ "grade": "g4",
+ "title": "Angles, parallel and perpendicular lines",
+ "titleVi": "Góc, đường song song, vuông góc",
+ "emoji": "📐",
+ "region": "fraction-falls",
+ "words": [
+  {
+   "word": "acute angle",
+   "vi": "góc nhọn",
+   "img": "📐",
+   "audio": "audio/w-acute-angle.mp3"
+  },
+  {
+   "word": "obtuse angle",
+   "vi": "góc tù",
+   "img": "🔻",
+   "audio": "audio/w-obtuse-angle.mp3"
+  },
+  {
+   "word": "straight angle",
+   "vi": "góc bẹt",
+   "img": "➖",
+   "audio": "audio/w-straight-angle.mp3"
+  },
+  {
+   "word": "parallel",
+   "vi": "song song",
+   "img": "〓",
+   "audio": "audio/w-parallel.mp3"
+  },
+  {
+   "word": "perpendicular",
+   "vi": "vuông góc",
+   "img": "⊥",
+   "audio": "audio/w-perpendicular.mp3"
+  },
+  {
+   "word": "degree",
+   "vi": "độ",
+   "img": "°",
+   "audio": "audio/w-degree.mp3"
+  }
+ ],
+ "patterns": [
+  "Line ___ is parallel to line ___.",
+  "An ___ angle is less than 90 degrees."
+ ],
+ "review": "Tìm đường song song, vuông góc trên đường phố, cửa sổ.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Parallel lines never meet!",
+     "Like the rails beneath your feet!",
+     "Perpendicular makes a right angle, ninety degrees!",
+     "Acute is small, obtuse is wide, if you please!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "acute angle",
+     "vi": "góc nhọn",
+     "img": "📐",
+     "audio": "audio/w-acute-angle.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "obtuse angle",
+     "vi": "góc tù",
+     "img": "🔻",
+     "audio": "audio/w-obtuse-angle.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "straight angle",
+     "vi": "góc bẹt",
+     "img": "➖",
+     "audio": "audio/w-straight-angle.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "parallel",
+     "vi": "song song",
+     "img": "〓",
+     "audio": "audio/w-parallel.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "perpendicular",
+     "vi": "vuông góc",
+     "img": "⊥",
+     "audio": "audio/w-perpendicular.mp3"
+    },
+    {
+     "id": "fc-5",
+     "type": "flashcard",
+     "word": "degree",
+     "vi": "độ",
+     "img": "°",
+     "audio": "audio/w-degree.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "⊥"
+       },
+       "right": "perpendicular"
+      },
+      {
+       "left": {
+        "text": "〓"
+       },
+       "right": "parallel"
+      },
+      {
+       "left": {
+        "text": "90°"
+       },
+       "right": "right angle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Look at the railway tracks.",
+     "vi": "Nhìn đường ray tàu hỏa kìa.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "They are parallel lines. They never meet.",
+     "vi": "Chúng là đường song song. Không bao giờ gặp nhau.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And the corner of the book?",
+     "vi": "Còn góc quyển sách?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "The two sides are perpendicular. It's a right angle.",
+     "vi": "Hai cạnh vuông góc với nhau. Là góc vuông.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Parallel",
+      "lines",
+      "never",
+      "meet."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "=",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "These lines are ___.",
+     "choices": [
+      "parallel",
+      "perpendicular"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "〓"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many degrees in a right angle?",
+     "answer": 90,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "⊥"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "How many degrees in a straight angle?",
+     "answer": 180,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "➖"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "An angle of 120° is…",
+     "choices": [
+      {
+       "text": "obtuse"
+      },
+      {
+       "text": "acute"
+      },
+      {
+       "text": "right"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "120°"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "An angle of 45° is…",
+     "choices": [
+      {
+       "text": "acute"
+      },
+      {
+       "text": "obtuse"
+      },
+      {
+       "text": "straight"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "45°"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A clock shows 3 o'clock. The hands make an angle.",
+    "vi": "Đồng hồ chỉ 3 giờ. Hai kim tạo thành một góc.",
+    "img": "🕒",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "What angle do the hands make?",
+     "choices": [
+      {
+       "text": "a right angle"
+      },
+      {
+       "text": "an obtuse angle"
+      },
+      {
+       "text": "a straight angle"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "〓",
+     "say": "Parallel lines never meet.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "parallel lines never meet"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "⊥ 90°",
+     "say": "A right angle is ninety degrees.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "right angle 90 degrees"
+     ]
+    }
+   ]
+  }
+ ]
+}

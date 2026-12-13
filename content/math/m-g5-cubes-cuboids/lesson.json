@@ -1,0 +1,303 @@
+{
+ "id": "m-g5-cubes-cuboids",
+ "strand": "C",
+ "grade": "g5",
+ "title": "Cubes and cuboids",
+ "titleVi": "Hình lập phương, hộp chữ nhật",
+ "emoji": "🧊",
+ "region": "decimal-space-station",
+ "words": [
+  {
+   "word": "cube",
+   "vi": "hình lập phương",
+   "img": "🧊",
+   "audio": "audio/w-cube.mp3"
+  },
+  {
+   "word": "cuboid",
+   "vi": "hình hộp chữ nhật",
+   "img": "📦",
+   "audio": "audio/w-cuboid.mp3"
+  },
+  {
+   "word": "face",
+   "vi": "mặt",
+   "img": "⬜",
+   "audio": "audio/w-face.mp3"
+  },
+  {
+   "word": "edge",
+   "vi": "cạnh",
+   "img": "📏",
+   "audio": "audio/w-edge.mp3"
+  },
+  {
+   "word": "vertex",
+   "vi": "đỉnh",
+   "img": "•",
+   "audio": "audio/w-vertex.mp3"
+  },
+  {
+   "word": "surface area",
+   "vi": "diện tích toàn phần",
+   "img": "🎁",
+   "audio": "audio/w-surface-area.mp3"
+  }
+ ],
+ "patterns": [
+  "A cube has ___ faces.",
+  "A cuboid has ___ edges."
+ ],
+ "review": "Đếm mặt, cạnh, đỉnh của hộp sữa, hộp quà cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "A cube has six faces, all the same!",
+     "A cuboid, like a box, that's its name!",
+     "Twelve edges, eight vertices too!",
+     "Solid shapes, I know them, do you?"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "cube",
+     "vi": "hình lập phương",
+     "img": "🧊",
+     "audio": "audio/w-cube.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "cuboid",
+     "vi": "hình hộp chữ nhật",
+     "img": "📦",
+     "audio": "audio/w-cuboid.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "face",
+     "vi": "mặt",
+     "img": "⬜",
+     "audio": "audio/w-face.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "edge",
+     "vi": "cạnh",
+     "img": "📏",
+     "audio": "audio/w-edge.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "vertex",
+     "vi": "đỉnh",
+     "img": "•",
+     "audio": "audio/w-vertex.mp3"
+    },
+    {
+     "id": "fc-5",
+     "type": "flashcard",
+     "word": "surface area",
+     "vi": "diện tích toàn phần",
+     "img": "🎁",
+     "audio": "audio/w-surface-area.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "🧊"
+       },
+       "right": "cube"
+      },
+      {
+       "left": {
+        "text": "📦"
+       },
+       "right": "cuboid"
+      },
+      {
+       "left": {
+        "text": "•"
+       },
+       "right": "vertex"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "How many faces does a cube have?",
+     "vi": "Hình lập phương có mấy mặt?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Six faces. All squares.",
+     "vi": "Sáu mặt. Đều là hình vuông.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And a cuboid?",
+     "vi": "Còn hình hộp chữ nhật?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Six faces too, but they are rectangles.",
+     "vi": "Cũng sáu mặt, nhưng là hình chữ nhật.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "A",
+      "cube",
+      "has",
+      "six",
+      "faces."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "A box is a ___.",
+     "choices": [
+      "cuboid",
+      "circle"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "📦"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many faces does a cube have?",
+     "answer": 6,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🧊"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "How many edges does a cuboid have?",
+     "answer": 12,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "📦"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "How many vertices does a cube have?",
+     "answer": 8,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "🧊"
+    },
+    {
+     "id": "nu-4",
+     "type": "number",
+     "prompt": "A cube has edges of 2 cm. What is its surface area (cm²)?",
+     "answer": 24,
+     "audio": "audio/q-nu-4.mp3",
+     "img": "🧊 2 cm"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Nam wraps a cube-shaped gift. Each edge is 10 cm.",
+    "vi": "Nam gói một hộp quà hình lập phương, mỗi cạnh 10 cm.",
+    "img": "🎁 10 cm",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many square centimetres of paper cover all 6 faces?",
+     "answer": 600,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🧊",
+     "say": "A cube has six faces.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "six faces",
+      "6 faces"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "📦",
+     "say": "A cuboid has twelve edges.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "twelve edges",
+      "12 edges"
+     ]
+    }
+   ]
+  }
+ ]
+}

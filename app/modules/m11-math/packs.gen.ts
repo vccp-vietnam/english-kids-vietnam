@@ -37,5 +37,42 @@ export const MATH_PACKS: Record<string, Record<string, string>> = {
   "Calendar": "m-g2-calendar",
   "Paths and directions": "m-g2-paths",
   "Tally charts": "m-g2-tally"
+ },
+ "g3": {
+  "Numbers to 100 000": "m-g3-numbers-100000",
+  "Roman numerals": "m-g3-roman",
+  "Times tables 4 to 9": "m-g3-times-4-9",
+  "Multiplying and dividing big numbers": "m-g3-big-multiply",
+  "Halves, thirds, quarters": "m-g3-halves-quarters",
+  "Angles, rectangles, squares, circles": "m-g3-angles-shapes",
+  "Perimeter and area": "m-g3-perimeter-area",
+  "Grams, millilitres, temperature": "m-g3-grams-ml",
+  "Minutes and months": "m-g3-minutes-months",
+  "Midpoints and grids": "m-g3-midpoints",
+  "Tables and chance": "m-g3-tables-chance"
+ },
+ "g4": {
+  "Big numbers to millions": "m-g4-millions",
+  "Four operations": "m-g4-four-operations",
+  "Average": "m-g4-average",
+  "Adding and subtracting fractions": "m-g4-add-fractions",
+  "Angles, parallel and perpendicular lines": "m-g4-parallel-perpendicular",
+  "Parallelograms and rhombuses": "m-g4-parallelogram",
+  "Tonnes, square metres": "m-g4-tonnes-m2",
+  "Seconds and centuries": "m-g4-seconds-centuries",
+  "Coordinates": "m-g4-coordinates",
+  "Bar charts": "m-g4-bar-charts"
+ },
+ "g5": {
+  "Place value review": "m-g5-place-value",
+  "Decimal operations": "m-g5-decimal-operations",
+  "Percentages": "m-g5-percentages",
+  "Ratio and word problems": "m-g5-ratio",
+  "Triangles, trapeziums, circles": "m-g5-triangles-circles",
+  "Cubes and cuboids": "m-g5-cubes-cuboids",
+  "Volume": "m-g5-volume",
+  "Speed, distance, time": "m-g5-speed",
+  "Nets and views": "m-g5-nets-views",
+  "Pie charts": "m-g5-pie-charts"
  }
 };

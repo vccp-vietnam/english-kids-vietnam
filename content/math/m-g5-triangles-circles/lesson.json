@@ -1,0 +1,310 @@
+{
+ "id": "m-g5-triangles-circles",
+ "strand": "C",
+ "grade": "g5",
+ "title": "Triangles, trapeziums, circles",
+ "titleVi": "Tam giác, hình thang, hình tròn",
+ "emoji": "🔺",
+ "region": "decimal-space-station",
+ "words": [
+  {
+   "word": "triangle",
+   "vi": "tam giác",
+   "img": "🔺",
+   "audio": "audio/w-triangle.mp3"
+  },
+  {
+   "word": "trapezium",
+   "vi": "hình thang",
+   "img": "⏢",
+   "audio": "audio/w-trapezium.mp3"
+  },
+  {
+   "word": "circle",
+   "vi": "hình tròn",
+   "img": "⭕",
+   "audio": "audio/w-circle.mp3"
+  },
+  {
+   "word": "base",
+   "vi": "đáy",
+   "img": "➖",
+   "audio": "audio/w-base.mp3"
+  },
+  {
+   "word": "height",
+   "vi": "chiều cao",
+   "img": "↕️",
+   "audio": "audio/w-height.mp3"
+  },
+  {
+   "word": "diameter",
+   "vi": "đường kính",
+   "img": "⌀",
+   "audio": "audio/w-diameter.mp3"
+  }
+ ],
+ "patterns": [
+  "The area of the triangle is ___.",
+  "The diameter is twice the ___."
+ ],
+ "review": "Đo đĩa, nắp nồi để tìm bán kính, đường kính cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Triangle area: base times height, then half!",
+     "Trapezium: add the bases, then do the math!",
+     "Circle: diameter, radius, find the line!",
+     "Shapes and areas, all are fine!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "triangle",
+     "vi": "tam giác",
+     "img": "🔺",
+     "audio": "audio/w-triangle.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "trapezium",
+     "vi": "hình thang",
+     "img": "⏢",
+     "audio": "audio/w-trapezium.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "circle",
+     "vi": "hình tròn",
+     "img": "⭕",
+     "audio": "audio/w-circle.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "base",
+     "vi": "đáy",
+     "img": "➖",
+     "audio": "audio/w-base.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "height",
+     "vi": "chiều cao",
+     "img": "↕️",
+     "audio": "audio/w-height.mp3"
+    },
+    {
+     "id": "fc-5",
+     "type": "flashcard",
+     "word": "diameter",
+     "vi": "đường kính",
+     "img": "⌀",
+     "audio": "audio/w-diameter.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "⏢"
+       },
+       "right": "trapezium"
+      },
+      {
+       "left": {
+        "text": "⌀"
+       },
+       "right": "diameter"
+      },
+      {
+       "left": {
+        "text": "↕️"
+       },
+       "right": "height"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "The triangle has a base of 6 cm and a height of 4 cm.",
+     "vi": "Tam giác có đáy 6 cm, chiều cao 4 cm.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Area is 6 times 4, divided by 2. That's 12 square centimetres.",
+     "vi": "Diện tích là 6 nhân 4 chia 2. Bằng 12 xăng-ti-mét vuông.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And the circle has a radius of 3 cm.",
+     "vi": "Còn hình tròn có bán kính 3 cm.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "So its diameter is 6 cm!",
+     "vi": "Vậy đường kính là 6 cm!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "diameter",
+      "is",
+      "twice",
+      "the",
+      "radius."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "⌀ = 2 × r",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The diameter is twice the ___.",
+     "choices": [
+      "radius",
+      "base"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "⭕"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "Triangle: base 10 cm, height 6 cm. Area (cm²)?",
+     "answer": 30,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🔺 10 × 6 ÷ 2"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "Trapezium: bases 5 cm and 7 cm, height 4 cm. Area (cm²)?",
+     "answer": 24,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "⏢ (5 + 7) × 4 ÷ 2"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "The radius is 9 cm. What is the diameter (cm)?",
+     "answer": 18,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "⭕ r = 9"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "A trapezium has…",
+     "choices": [
+      {
+       "text": "one pair of parallel sides"
+      },
+      {
+       "text": "no parallel sides"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "⏢"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A garden is a triangle with a base of 20 m and a height of 15 m.",
+    "vi": "Mảnh vườn hình tam giác có đáy 20 m, chiều cao 15 m.",
+    "img": "🔺 20 m × 15 m",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "What is the area of the garden in square metres?",
+     "answer": 150,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "⌀",
+     "say": "The diameter is twice the radius.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "diameter twice radius"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "12 cm²",
+     "say": "The area is twelve square centimetres.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "12 square centimetres"
+     ]
+    }
+   ]
+  }
+ ]
+}

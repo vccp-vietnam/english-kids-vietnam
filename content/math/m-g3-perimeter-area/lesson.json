@@ -1,0 +1,297 @@
+{
+ "id": "m-g3-perimeter-area",
+ "strand": "C",
+ "grade": "g3",
+ "title": "Perimeter and area",
+ "titleVi": "Chu vi, diện tích",
+ "emoji": "⬜",
+ "region": "multiplication-mountain",
+ "words": [
+  {
+   "word": "perimeter",
+   "vi": "chu vi",
+   "img": "🔲",
+   "audio": "audio/w-perimeter.mp3"
+  },
+  {
+   "word": "area",
+   "vi": "diện tích",
+   "img": "⬛",
+   "audio": "audio/w-area.mp3"
+  },
+  {
+   "word": "square centimetre",
+   "vi": "xăng-ti-mét vuông",
+   "img": "cm²",
+   "audio": "audio/w-square-centimetre.mp3"
+  },
+  {
+   "word": "length",
+   "vi": "chiều dài",
+   "img": "↔️",
+   "audio": "audio/w-length.mp3"
+  },
+  {
+   "word": "width",
+   "vi": "chiều rộng",
+   "img": "↕️",
+   "audio": "audio/w-width.mp3"
+  }
+ ],
+ "patterns": [
+  "The perimeter is ___ cm.",
+  "The area is ___ square centimetres."
+ ],
+ "review": "Đo mặt bàn cùng con, tính chu vi và diện tích bằng tiếng Anh.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Walk around the shape, that's the perimeter!",
+     "Cover the inside, that's the area, sir!",
+     "Length times width for a rectangle!",
+     "Add the sides, no need to tangle!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "perimeter",
+     "vi": "chu vi",
+     "img": "🔲",
+     "audio": "audio/w-perimeter.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "area",
+     "vi": "diện tích",
+     "img": "⬛",
+     "audio": "audio/w-area.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "square centimetre",
+     "vi": "xăng-ti-mét vuông",
+     "img": "cm²",
+     "audio": "audio/w-square-centimetre.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "length",
+     "vi": "chiều dài",
+     "img": "↔️",
+     "audio": "audio/w-length.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "width",
+     "vi": "chiều rộng",
+     "img": "↕️",
+     "audio": "audio/w-width.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "P"
+       },
+       "right": "perimeter"
+      },
+      {
+       "left": {
+        "text": "S"
+       },
+       "right": "area"
+      },
+      {
+       "left": {
+        "text": "cm²"
+       },
+       "right": "square centimetre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "The rectangle is 5 cm long and 3 cm wide.",
+     "vi": "Hình chữ nhật dài 5 cm, rộng 3 cm.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "The perimeter is 5 plus 3, times 2. That's 16 cm.",
+     "vi": "Chu vi là (5 cộng 3) nhân 2. Bằng 16 cm.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And the area?",
+     "vi": "Còn diện tích?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "5 times 3 is 15 square centimetres.",
+     "vi": "5 nhân 3 bằng 15 xăng-ti-mét vuông.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "area",
+      "is",
+      "fifteen",
+      "square",
+      "centimetres."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "4 cm square",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The perimeter is ___ cm.",
+     "choices": [
+      "16",
+      "8"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🟥 4 cm"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "A square has sides of 6 cm. What is its perimeter (cm)?",
+     "answer": 24,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🟥 6 cm"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "A rectangle is 7 cm by 2 cm. What is its area (cm²)?",
+     "answer": 14,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "▭ 7 × 2"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "A square has sides of 5 cm. What is its area (cm²)?",
+     "answer": 25,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "🟥 5 cm"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Area is measured in…",
+     "choices": [
+      {
+       "text": "square centimetres"
+      },
+      {
+       "text": "centimetres"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A garden is a rectangle 9 m long and 4 m wide. Dad puts a fence around it.",
+    "vi": "Mảnh vườn hình chữ nhật dài 9 m, rộng 4 m. Bố rào xung quanh.",
+    "img": "🌳 9 m × 4 m",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many metres of fence does Dad need?",
+     "answer": 26,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "P = 16 cm",
+     "say": "The perimeter is sixteen centimetres.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "16 centimetres",
+      "perimeter is 16"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "S = 15 cm²",
+     "say": "The area is fifteen square centimetres.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "15 square centimetres",
+      "area is 15"
+     ]
+    }
+   ]
+  }
+ ]
+}
