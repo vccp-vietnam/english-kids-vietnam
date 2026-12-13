@@ -22,6 +22,7 @@ Làm từng module M1–M14, mỗi module có trang thử ở `/beta/lab/mNN/` (
 | M11 Toán tiếng Anh | m11-v0.2, chờ duyệt | [MODULE.md](app/modules/m11-math/MODULE.md) |
 | M12 Sổ từ vựng | m12-v0.1, chờ duyệt | [MODULE.md](app/modules/m12-vocab/MODULE.md) |
 | M13 Sổ liên lạc | m13-v0.1, chờ duyệt | [MODULE.md](app/modules/m13-parent/MODULE.md) |
+| M15 Thư viện truyện | m15-v0.1, chờ duyệt | [MODULE.md](app/modules/m15-library/MODULE.md) |
 | M14 Ghép thành app | m14-v0.1, chờ duyệt | [MODULE.md](app/shell/MODULE.md) |
 
 ```

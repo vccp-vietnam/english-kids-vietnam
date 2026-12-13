@@ -1,0 +1,68 @@
+import { describe, it, expect } from 'vitest';
+import { readFileSync, existsSync } from 'node:fs';
+import { flatten, wordAt, validateStory, type Story } from '../app/modules/m15-library/types';
+import { STORIES } from '../app/modules/m15-library/stories.gen';
+
+const load = (id: string): Story => JSON.parse(readFileSync(`content/library/${id}/story.json`, 'utf8'));
+
+describe('M15 Thư viện truyện', () => {
+  it('danh mục khớp gói nội dung, đủ mọi cấp độ', () => {
+    expect(STORIES.length).toBeGreaterThanOrEqual(18);
+    for (const g of ['k', 'g1', 'g2', 'g3', 'g4', 'g5']) expect(STORIES.some((s) => s.level === g)).toBe(true);
+    for (const m of STORIES) {
+      expect(existsSync(`content/library/${m.id}/pack.json`)).toBe(true);
+      const s = load(m.id);
+      expect(s.pack).toBe(m.pack);
+      expect(s.pages.length).toBe(m.pages);
+    }
+  });
+
+  it('mọi truyện hợp lệ: câu có nghĩa + tiếng, có bài học, 3 câu hỏi đáp án đúng chỗ', () => {
+    for (const m of STORIES) {
+      const s = load(m.id);
+      expect(validateStory(s)).toEqual([]);
+      for (const q of s.quiz) {
+        if (q.type !== 'choice') throw new Error('chỉ dùng dạng choice');
+        expect(q.answer).toBeGreaterThanOrEqual(0);
+        expect(q.answer).toBeLessThan(q.choices.length);
+        expect(q.audio && q.prompt && q.promptVi).toBeTruthy();
+      }
+    }
+  });
+
+  it('mọi file tiếng được khai trong tts của gói (để máy sinh giọng)', () => {
+    for (const m of STORIES) {
+      const s = load(m.id);
+      const pack = JSON.parse(readFileSync(`content/library/${m.id}/pack.json`, 'utf8'));
+      const files = new Set(pack.tts.map((t: any) => t.file));
+      const used = [s.titleAudio, s.moral.audio, ...s.words.map((w) => w.audio), ...s.pages.flatMap((p) => p.lines.map((l) => l.audio)), ...s.quiz.map((q) => q.audio)];
+      for (const f of used) expect(files.has(f), `${m.id}: ${f}`).toBe(true);
+      for (const t of pack.tts) expect(t.speed).toBeLessThanOrEqual(0.9); // đọc chậm cho bé
+    }
+  });
+
+  it('câu ngắn hợp với trẻ: Mầm non – lớp 2 tối đa 16 từ/câu, lớp 3–5 tối đa 22 từ', () => {
+    for (const m of STORIES) {
+      const max = ['k', 'g1', 'g2'].includes(m.level) ? 16 : 22;
+      for (const p of load(m.id).pages) for (const l of p.lines) expect(l.en.split(/\s+/).length, `${m.id}: ${l.en}`).toBeLessThanOrEqual(max);
+    }
+  });
+
+  it('trải phẳng: tên truyện → các câu → bài học', () => {
+    const s = load('fox-grapes');
+    const it = flatten(s);
+    expect(it[0].kind).toBe('title');
+    expect(it[it.length - 1].kind).toBe('moral');
+    expect(it.filter((x) => x.kind === 'line').length).toBe(s.pages.reduce((a, p) => a + p.lines.length, 0));
+    expect(it[1]).toMatchObject({ page: 0, line: 0 });
+  });
+
+  it('tô sáng từng từ theo thời gian phát', () => {
+    const t = 'The fox is hungry.';
+    expect(wordAt(t, 0.1, 2)).toBe(-1); // còn trong khoảng lặng đầu
+    expect(wordAt(t, 0.25, 2)).toBe(0);
+    expect(wordAt(t, 1.0, 2)).toBeGreaterThan(0);
+    expect(wordAt(t, 1.95, 2)).toBe(3);
+    expect(wordAt(t, 1, 0)).toBe(-1);
+  });
+});

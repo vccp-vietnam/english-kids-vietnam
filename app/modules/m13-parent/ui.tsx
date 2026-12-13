@@ -7,6 +7,7 @@ import { ProfileEditor, useChildren } from '../m07-profiles';
 import { GRADE_VI, type Child } from '../m07-profiles';
 import { getRewards, BADGES, type Rewards } from '../m08-map';
 import { listCards, stats as vstats } from '../m12-vocab';
+import { STORIES } from '../m15-library/stories.gen';
 import { changePin, changeQuestion, regenerateRecovery, SECURITY_QUESTIONS, isValidPin } from '../m05-setup';
 import { weekReport, skills, weakLessons, tips, SKILL_VI, WHATS_NEW, ymd, type Week, type Skills } from './log';
 import { downloadBackup, restoreFromText, daysSince } from './backup';
@@ -20,6 +21,7 @@ export function lessonName(id: string): string {
   if ((m = id.match(/^g(\d)-u(\d+)/))) return `Tiếng Anh lớp ${m[1]} · Unit ${m[2]}`;
   if ((m = id.match(/^m-(k|g\d)-(.+)/))) return `Toán ${m[1] === 'k' ? 'Mầm non' : 'lớp ' + m[1].slice(1)} · ${m[2]}`;
   if ((m = id.match(/^k-(.+)/))) return `Mầm non · ${m[1]}`;
+  if ((m = id.match(/^lib-(.+)/))) { const sid = m[1]; return `Thư viện · ${STORIES.find((s) => s.id === sid)?.titleVi ?? sid}`; }
   return id;
 }
 

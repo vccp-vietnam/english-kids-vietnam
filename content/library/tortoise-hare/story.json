@@ -1,0 +1,197 @@
+{
+ "id": "tortoise-hare",
+ "pack": "lib-tortoise-hare",
+ "title": "The Tortoise and the Hare",
+ "titleVi": "Rùa và Thỏ",
+ "emoji": "🐢",
+ "level": "g1",
+ "origin": "Aesop's fable",
+ "originVi": "Ngụ ngôn Aesop (Hy Lạp)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Slow and steady wins the race.",
+  "vi": "Chậm mà chắc thì thắng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "fast",
+   "vi": "nhanh",
+   "img": "🐇",
+   "audio": "audio/w-fast.mp3"
+  },
+  {
+   "word": "slow",
+   "vi": "chậm",
+   "img": "🐢",
+   "audio": "audio/w-slow.mp3"
+  },
+  {
+   "word": "race",
+   "vi": "cuộc đua",
+   "img": "🏁",
+   "audio": "audio/w-race.mp3"
+  },
+  {
+   "word": "tree",
+   "vi": "cái cây",
+   "img": "🌳",
+   "audio": "audio/w-tree.mp3"
+  },
+  {
+   "word": "win",
+   "vi": "thắng",
+   "img": "🏆",
+   "audio": "audio/w-win.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "art": "🐇🐢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hare is fast. Tortoise is slow.",
+     "vi": "Thỏ chạy nhanh. Rùa đi chậm.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Ha ha! You are so slow!",
+     "vi": "Ha ha! Cậu chậm quá!",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's have a race,\" says Tortoise.",
+     "vi": "\"Mình thi chạy nhé,\" Rùa nói.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "art": "🏁🐇🐢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ready, steady, go!",
+     "vi": "Chuẩn bị, sẵn sàng, chạy!",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hare runs fast, fast, fast.",
+     "vi": "Thỏ chạy nhanh, nhanh, nhanh.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tortoise walks slowly, slowly, slowly.",
+     "vi": "Rùa bò chậm, chậm, chậm.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "art": "🐇🌳😴",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "I can sleep now. Tortoise is very slow.",
+     "vi": "Mình ngủ một chút đã. Rùa chậm lắm.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hare sleeps under a tree.",
+     "vi": "Thỏ ngủ dưới gốc cây.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  },
+  {
+   "art": "🐢👣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tortoise does not stop. Step, step, step.",
+     "vi": "Rùa không dừng lại. Bước, bước, bước.",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  },
+  {
+   "art": "🐢🏆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hare wakes up. He runs and runs.",
+     "vi": "Thỏ tỉnh dậy. Thỏ chạy và chạy.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Tortoise is at the finish line. Tortoise wins!",
+     "vi": "Nhưng Rùa đã về đích. Rùa thắng!",
+     "audio": "audio/l11.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "tortoise-hare-q1",
+   "type": "choice",
+   "prompt": "Who is fast?",
+   "promptVi": "Ai chạy nhanh?",
+   "img": "🏁",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🐢"
+    },
+    {
+     "img": "🐇"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "tortoise-hare-q2",
+   "type": "choice",
+   "prompt": "What does Hare do under the tree?",
+   "promptVi": "Thỏ làm gì dưới gốc cây?",
+   "img": "🌳",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🍎"
+    },
+    {
+     "img": "🏊"
+    },
+    {
+     "img": "😴"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "tortoise-hare-q3",
+   "type": "choice",
+   "prompt": "Who wins the race?",
+   "promptVi": "Ai thắng cuộc đua?",
+   "img": "🏆",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐇"
+    },
+    {
+     "img": "🐢"
+    }
+   ],
+   "answer": 1
+  }
+ ]
+}

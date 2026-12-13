@@ -16,6 +16,7 @@ import { WorldMap, startRewards } from '../modules/m08-map';
 import { KinderVillage, KinderLesson, KinderListen } from '../modules/m09-kinder';
 import { LessonPlayer, UnitList } from '../modules/m10-unit';
 import { MathIsland } from '../modules/m11-math';
+import { Library, StoryReader } from '../modules/m15-library';
 import { VocabBook, DailyReview, startVocab } from '../modules/m12-vocab';
 import { ParentBook, startLog, ReceiveTransfer, restartApp } from '../modules/m13-parent';
 import '../modules/m13-parent/book.css';
@@ -27,7 +28,7 @@ import { OpenInBrowser } from './open-browser';
 import { usedToday, addUsed, grantExtra, overLimit } from './time';
 
 const base = import.meta.env.BASE_URL;
-const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/math', '/library', '/words', '/words/review', '/parent', '/labs', '/about', '/install', '/receive'];
+const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/math', '/library', '/library/:id', '/words', '/words/review', '/parent', '/labs', '/about', '/install', '/receive'];
 ROUTES.forEach((r) => addRoute(r, null, 'm14'));
 
 /** Cổng PIN mở 5 phút cho mỗi lần vào Sổ liên lạc. */
@@ -148,7 +149,9 @@ function App(p: { info: CoreInfo }) {
     case '/math':
       return needChild((c) => <MathIsland child={c} onBack={() => go('/map')} onOpen={(pack) => go(`/lesson/${pack}`)} />);
     case '/library':
-      return <div class="scr"><div class="panel glass" style={{ textAlign: 'center' }}><div style={{ fontSize: '80px' }}>🌳</div><h1 class="title-kid">Story Tree</h1><p>Coming soon! 📚</p><button class="btn" onClick={() => go('/map')}>← Map</button></div></div>;
+      return needChild((c) => <Library child={c} onBack={() => go('/map')} onOpen={(id) => go(`/library/${id}`)} />);
+    case '/library/:id':
+      return needChild((c) => <StoryReader child={c} storyId={prm.id} onExit={() => back('/library')} onMore={() => back('/library')} />);
     case '/words':
       return needChild((c) => <VocabBook child={c} onBack={() => go('/map')} onReview={() => go('/words/review')} />);
     case '/words/review':

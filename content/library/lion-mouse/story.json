@@ -1,0 +1,212 @@
+{
+ "id": "lion-mouse",
+ "pack": "lib-lion-mouse",
+ "title": "The Lion and the Mouse",
+ "titleVi": "Sư tử và chuột nhắt",
+ "emoji": "🦁",
+ "level": "g1",
+ "origin": "Aesop's fable",
+ "originVi": "Ngụ ngôn Aesop (Hy Lạp)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Be kind to everyone. Little friends can be great friends.",
+  "vi": "Hãy tốt bụng với mọi người. Bạn nhỏ cũng có thể giúp việc lớn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "lion",
+   "vi": "sư tử",
+   "img": "🦁",
+   "audio": "audio/w-lion.mp3"
+  },
+  {
+   "word": "mouse",
+   "vi": "chuột",
+   "img": "🐭",
+   "audio": "audio/w-mouse.mp3"
+  },
+  {
+   "word": "sleep",
+   "vi": "ngủ",
+   "img": "😴",
+   "audio": "audio/w-sleep.mp3"
+  },
+  {
+   "word": "net",
+   "vi": "tấm lưới",
+   "img": "🪢",
+   "audio": "audio/w-net.mp3"
+  },
+  {
+   "word": "help",
+   "vi": "giúp đỡ",
+   "img": "🤝",
+   "audio": "audio/w-help.mp3"
+  },
+  {
+   "word": "friend",
+   "vi": "bạn",
+   "img": "🫶",
+   "audio": "audio/w-friend.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "art": "🦁😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A big lion is sleeping.",
+     "vi": "Một con sư tử to đang ngủ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A little mouse runs on his nose.",
+     "vi": "Một chú chuột nhỏ chạy lên mũi sư tử.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "art": "🦁🐭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The lion wakes up. He catches the mouse.",
+     "vi": "Sư tử thức dậy. Nó tóm lấy chuột.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "I want to eat you!",
+     "vi": "Ta sẽ ăn thịt ngươi!",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "sam",
+     "en": "Please let me go. One day, I can help you.",
+     "vi": "Xin thả tôi ra. Một ngày nào đó, tôi có thể giúp ngài.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The lion laughs. He lets the mouse go.",
+     "vi": "Sư tử bật cười. Nó thả chuột đi.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "art": "🦁🪢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, the lion is in a big net. He can't get out.",
+     "vi": "Một hôm, sư tử mắc vào một tấm lưới lớn. Nó không thoát ra được.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Help! Help!",
+     "vi": "Cứu với! Cứu với!",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  },
+  {
+   "art": "🐭🪢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The little mouse comes. She bites the net. Bite, bite, bite!",
+     "vi": "Chuột nhỏ chạy đến. Chuột gặm tấm lưới. Gặm, gặm, gặm!",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The lion is free!",
+     "vi": "Sư tử được tự do!",
+     "audio": "audio/l10.mp3"
+    }
+   ]
+  },
+  {
+   "art": "🦁💛🐭",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "You see? Little friends can help too.",
+     "vi": "Ngài thấy chưa? Bạn nhỏ cũng giúp được.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now they are good friends.",
+     "vi": "Từ đó, hai bạn là bạn tốt của nhau.",
+     "audio": "audio/l12.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lion-mouse-q1",
+   "type": "choice",
+   "prompt": "Who is big?",
+   "promptVi": "Ai to lớn?",
+   "img": "👀",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🐭"
+    },
+    {
+     "img": "🦁"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "lion-mouse-q2",
+   "type": "choice",
+   "prompt": "Who helps the lion?",
+   "promptVi": "Ai giúp sư tử?",
+   "img": "🦁",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐒"
+    },
+    {
+     "img": "🐭"
+    },
+    {
+     "img": "🐘"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "lion-mouse-q3",
+   "type": "choice",
+   "prompt": "What does the mouse bite?",
+   "promptVi": "Chuột gặm cái gì?",
+   "img": "🐭",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🍎"
+    },
+    {
+     "img": "🪢"
+    },
+    {
+     "img": "🦁"
+    }
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,5 +1,16 @@
 # Có gì mới
 
+## 13/12 — Thư viện truyện (đảo Story Tree) mở cửa: 18 truyện cổ tích, ngụ ngôn
+- 18 truyện kinh điển VietKids tự viết lại bằng tiếng Anh đơn giản, chia theo cấp độ:
+  - Mầm non: Củ cà rốt khổng lồ (dân gian Nga), Chú bé Bánh Gừng (dân gian Anh).
+  - Lớp 1: Cô bé Tóc Vàng và ba chú gấu, Sư tử và chuột nhắt, Rùa và Thỏ.
+  - Lớp 2: Ba chú heo con, Cô Gà Mái Đỏ, Cáo và chùm nho.
+  - Lớp 3: Kiến và Châu Chấu, Cậu bé chăn cừu nói dối, Quạ và cái bình, Cây khế.
+  - Lớp 4: Vịt con xấu xí, Bác tiều phu thật thà, Ông thợ giày và những chú yêu tinh, Sự tích quả dưa hấu.
+  - Lớp 5: Bộ quần áo mới của hoàng đế, Cô bé Lọ Lem (bản Perrault).
+- Mỗi câu một giọng đọc chậm, chữ sáng dần theo giọng, chạm câu nào nghe câu đó; lời nhân vật đọc bằng giọng Pu / Lucky. Nút ẩn chữ (chỉ nghe), hiện nghĩa tiếng Việt, đọc chậm thêm. Tắt màn hình vẫn nghe tiếp.
+- Hết truyện có bài học rút ra (tiếng Anh + nghĩa) và 3 câu hỏi; xong được sao, từ mới vào Sổ từ vựng, Sổ liên lạc ghi tên truyện, tính vào huy hiệu Mọt sách.
+
 ## 13/12 — Bạn Sam thành Lucky: rồng con do con trai anh Phúc vẽ
 - Thay chim chích bông bằng rồng con dạng mèo theo tranh của bé: thân xanh lá, tai to hồng có vân, sừng nhỏ trên đầu, mắt tím long lanh, mũi hồng, râu mèo, bụng có vân hình tim, đuôi có gai, móng vàng. Đổi tên thành Lucky (mọi lời thoại, nghĩa tiếng Việt và giọng đọc có tên đều đổi theo), vẫn giọng bạn gái. Mã nội bộ vẫn là "sam" để không vỡ dữ liệu cũ.
 - Áp dụng ở mọi chỗ có bạn ấy: hội thoại Talk và nút chọn vai, hướng dẫn trò chơi/Toán, phiếu kết quả bài Toán, các trang thử. Hình sinh bằng `tools/art/sam.py`.
