@@ -1,0 +1,146 @@
+/** M14 · Ghép: app hoàn chỉnh. Thiết lập → chọn hồ sơ → bản đồ → các mảng học; Sổ liên lạc sau cổng PIN. */
+import { render } from 'preact';
+import { useEffect, useState } from 'preact/hooks';
+import '../ui/theme.css';
+import '../ui/kit.css';
+import '../ui/play.css';
+import '../ui/map.css';
+import './shell.css';
+import { initCore, navigate, back, addRoute, type CoreInfo } from '../core';
+import { useRoute, useSettings } from '../core/preact';
+import { registerSfx, setSfxEnabled } from '../modules/m02-audio';
+import { registerOffline } from '../modules/m04-packs';
+import { isSetUp, SetupWizard, PinGate } from '../modules/m05-setup';
+import { ProfilePicker, ProfileEditor, Placement, getChild, currentChildId, selectChild, type Child } from '../modules/m07-profiles';
+import { WorldMap, BadgeCelebration, startRewards } from '../modules/m08-map';
+import { KinderVillage, KinderLesson, KinderListen } from '../modules/m09-kinder';
+import { LessonPlayer, UnitList } from '../modules/m10-unit';
+import { MathIsland } from '../modules/m11-math';
+import { VocabBook, DailyReview, startVocab } from '../modules/m12-vocab';
+import { ParentBook, startLog } from '../modules/m13-parent';
+import { Labs } from './labs';
+import { usedToday, addUsed, grantExtra, overLimit } from './time';
+
+const base = import.meta.env.BASE_URL;
+const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/math', '/library', '/words', '/words/review', '/parent', '/labs'];
+ROUTES.forEach((r) => addRoute(r, null, 'm14'));
+
+/** Cổng PIN mở 5 phút cho mỗi lần vào Sổ liên lạc. */
+let parentUntil = 0;
+
+function useChild(): [Child | null | undefined, (c: Child | null) => void] {
+  const [c, setC] = useState<Child | null | undefined>(undefined);
+  useEffect(() => { const id = currentChildId(); id ? getChild(id).then((x) => setC(x ?? null)) : setC(null); }, []);
+  return [c, setC];
+}
+
+function Rest(p: { child: Child; onMore: () => void }) {
+  const [gate, setGate] = useState(false);
+  if (gate) return <div class="scr"><PinGate onUnlock={p.onMore} onCancel={() => setGate(false)} /></div>;
+  return (
+    <div class="scr rest">
+      <div class="panel glass" style={{ textAlign: 'center' }}>
+        <img class="mascot" src={`${base}img/pu.svg`} alt="" />
+        <h1 class="title-kid">Time to rest, {p.child.name}! 🌙</h1>
+        <p>Hôm nay con học đủ rồi. Ra chơi, uống nước và nghỉ mắt nhé!</p>
+        <button class="btn ghost" onClick={() => setGate(true)}>🔒 Bố mẹ cho thêm 15 phút</button>
+      </div>
+    </div>
+  );
+}
+
+function App(p: { info: CoreInfo }) {
+  const m = useRoute();
+  const path = m?.pattern ?? '/';
+  const prm = m?.params ?? {};
+  const [child, setChild] = useChild();
+  const [setUp, setSetUp] = useState<boolean | null>(null);
+  const [, force] = useState(0);
+  const s = useSettings();
+  const [used, setUsed] = useState(0);
+  useEffect(() => { isSetUp().then(setSetUp); }, []);
+
+  // Đếm phút dùng app (chỉ khi đang mở và đang ở khu của con).
+  useEffect(() => {
+    if (!child) return;
+    setUsed(usedToday(child.id, p.info.beta));
+    const t = setInterval(() => { if (document.visibilityState === 'visible' && !path.startsWith('/parent')) setUsed(addUsed(child.id, 1, p.info.beta)); }, 60_000);
+    return () => clearInterval(t);
+  }, [child?.id, path]);
+
+  // Điều hướng mặc định.
+  useEffect(() => {
+    if (setUp === null || child === undefined) return;
+    if (!setUp && path !== '/setup') return navigate('/setup', true);
+    if (setUp && (path === '/' || path === '/setup')) navigate(child ? '/map' : '/who', true);
+  }, [setUp, child, path]);
+  if (setUp === null || child === undefined) return <div class="scr"><p class="muted">Loading…</p></div>;
+
+  const go = (to: string) => navigate(to);
+  const pick = (c: Child) => { selectChild(c.id); setChild(c); go('/map'); };
+  const needChild = (el: (c: Child) => any) => (child ? el(child) : (navigate('/who', true), null));
+  const kidArea = !['/setup', '/who', '/add', '/parent', '/labs', '/place/:id'].includes(path);
+  if (child && kidArea && overLimit(used, s.screenLimitMin)) return <Rest child={child} onMore={() => { grantExtra(child.id, 15, p.info.beta); setUsed(usedToday(child.id, p.info.beta)); }} />;
+
+  switch (path) {
+    case '/setup':
+      return <div class="scr"><SetupWizard onDone={() => { setSetUp(true); navigate('/add', true); }} /></div>;
+    case '/who':
+      return <div class="scr"><ProfilePicker onPick={pick} onParent={() => go('/parent')} onAdd={() => { parentUntil = 0; go('/add'); }} /></div>;
+    case '/add':
+      return (
+        <div class="scr">
+          {Date.now() < parentUntil || !child ? (
+            <ProfileEditor onDone={(c) => (c ? (selectChild(c.id), setChild(c), navigate(`/place/${c.id}`, true)) : back('/who'))} onCancel={() => back('/who')} />
+          ) : (
+            <PinGate onUnlock={() => { parentUntil = Date.now() + 5 * 60_000; force((x) => x + 1); }} onCancel={() => back('/who')} />
+          )}
+        </div>
+      );
+    case '/place/:id':
+      return needChild((c) => <div class="scr"><Placement child={c} onDone={async () => { setChild((await getChild(c.id)) ?? c); navigate('/map', true); }} /></div>);
+    case '/map':
+      return needChild((c) => (
+        <div class="map-scr">
+          <WorldMap child={c} onIsland={(d) => go(d.route)} onSwitch={() => go('/who')} />
+          <div class="dock">
+            <button class="btn star round" aria-label="Sổ từ vựng" onClick={() => go('/words')}>📒</button>
+          </div>
+          <BadgeCelebration childId={c.id} />
+        </div>
+      ));
+    case '/kinder':
+      return needChild((c) => <KinderVillage child={c} onBack={() => go('/map')} onOpen={(pack, mode) => go(`/kinder/${pack}/${mode}`)} />);
+    case '/kinder/:pack/:mode':
+      return needChild((c) => (prm.mode === 'listen' ? <KinderListen child={c} packId={prm.pack} onExit={() => back('/kinder')} /> : <KinderLesson child={c} packId={prm.pack} onExit={() => back('/kinder')} />));
+    case '/english/:grade':
+      return needChild((c) => <UnitList child={c} grade={prm.grade as any} onBack={() => go('/map')} onOpen={(pack) => go(`/lesson/${pack}`)} />);
+    case '/lesson/:pack':
+      return needChild((c) => <LessonPlayer child={c} packId={prm.pack} onExit={() => back('/map')} />);
+    case '/math':
+      return needChild((c) => <MathIsland child={c} onBack={() => go('/map')} onOpen={(pack) => go(`/lesson/${pack}`)} />);
+    case '/library':
+      return <div class="scr"><div class="panel glass" style={{ textAlign: 'center' }}><div style={{ fontSize: '80px' }}>🌳</div><h1 class="title-kid">Story Tree</h1><p>Coming soon! 📚</p><button class="btn" onClick={() => go('/map')}>← Map</button></div></div>;
+    case '/words':
+      return needChild((c) => <VocabBook child={c} onBack={() => go('/map')} onReview={() => go('/words/review')} />);
+    case '/words/review':
+      return needChild((c) => <DailyReview child={c} onExit={() => go('/words')} />);
+    case '/parent':
+      return Date.now() < parentUntil
+        ? <ParentBook onExit={() => { parentUntil = 0; go(child ? '/map' : '/who'); }} />
+        : <div class="scr"><PinGate onUnlock={() => { parentUntil = Date.now() + 30 * 60_000; force((x) => x + 1); }} onCancel={() => back('/who')} /></div>;
+    case '/labs':
+      return <Labs />;
+    default:
+      return <div class="scr"><p>Không tìm thấy trang.</p><button class="btn" onClick={() => go('/')}>Về trang đầu</button></div>;
+  }
+}
+
+(async () => {
+  const info = await initCore();
+  registerSfx(Object.fromEntries(['dung', 'sai', 'sao', 'cham'].map((k) => [k, `${base}media/test/sfx-${k}.mp3`])));
+  setSfxEnabled(true);
+  startRewards(); startVocab(); startLog();
+  if (import.meta.env.PROD) registerOffline();
+  render(<App info={info} />, document.getElementById('app')!);
+})();

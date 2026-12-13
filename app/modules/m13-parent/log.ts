@@ -83,7 +83,7 @@ export const SKILL_VI = { listen: '👂 Nghe', speak: '🗣️ Nói', read: '�
 
 /** Bài còn yếu: điểm tốt nhất dưới 0.6 hoặc có bước dưới 0.6. */
 export function weakLessons(list: Progress[]): Progress[] {
-  return list.filter((p) => p.bestScore < 0.6 || Object.values(p.steps ?? {}).some((v) => v < 0.6));
+  return list.filter((p) => p.tries > 0 && (p.bestScore < 0.6 || Object.values(p.steps ?? {}).some((v) => v < 0.6)));
 }
 
 /** Gợi ý cho bố mẹ (tiếng Việt), dựa trên tuần và kỹ năng. */

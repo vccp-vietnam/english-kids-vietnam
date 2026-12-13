@@ -5,7 +5,7 @@ PWA học tiếng Anh và Toán tiếng Anh cho trẻ 5–11 tuổi (Mầm non t
 - Bản chính: https://tsphuc-lab.github.io/english-kids-vietnam/ (nhánh `main`)
 - Bản thử: https://tsphuc-lab.github.io/english-kids-vietnam/beta/ (nhánh `staging`)
 
-Làm từng module M1–M14, mỗi module có trang thử ở `/beta/lab/mNN/` và một file `MODULE.md`.
+Làm từng module M1–M14, mỗi module có trang thử ở `/beta/lab/mNN/` (danh sách: `/beta/#/labs`) và một file `MODULE.md`. App ghép hoàn chỉnh (M14) mở ở `/beta/`.
 
 | Module | Trạng thái | Tài liệu |
 |---|---|---|
@@ -22,6 +22,7 @@ Làm từng module M1–M14, mỗi module có trang thử ở `/beta/lab/mNN/` v
 | M11 Toán tiếng Anh | m11-v0.1, chờ duyệt | [MODULE.md](app/modules/m11-math/MODULE.md) |
 | M12 Sổ từ vựng | m12-v0.1, chờ duyệt | [MODULE.md](app/modules/m12-vocab/MODULE.md) |
 | M13 Sổ liên lạc | m13-v0.1, chờ duyệt | [MODULE.md](app/modules/m13-parent/MODULE.md) |
+| M14 Ghép thành app | m14-v0.1, chờ duyệt | [MODULE.md](app/shell/MODULE.md) |
 
 ```
 npm ci && npm test && npm run dev

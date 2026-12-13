@@ -164,7 +164,7 @@ function SettingsTab() {
       </section>
       <section class="bk-card">
         <h3>⚙️ Học tập</h3>
-        <Switch on={s.micConsent} label="Cho phép dùng micro" sub="Để con luyện nói; giọng nói xử lý trên máy, không lưu (NĐ 13/2023)" onChange={(v) => updateSettings({ micConsent: v })} />
+        <Switch on={s.micConsent} label="Cho phép dùng micro" sub="Để con luyện nói; VietKids không ghi âm, không lưu giọng con (NĐ 13/2023)" onChange={(v) => updateSettings({ micConsent: v })} />
         <Switch on={bg} label="Nghe khi tắt màn hình" sub="Bài nghe tiếp tục phát khi khóa máy" onChange={(v) => setFlag('backgroundAudio', v)} />
         <Switch on={s.leaderboard} label="Bảng vinh danh trong nhà" sub="Mặc định tắt; chỉ so các con trong nhà" onChange={(v) => updateSettings({ leaderboard: v })} />
         <Switch on={ai} label="Cô giáo AI (tùy chọn)" sub="Bố mẹ đăng nhập Claude và ngồi cùng con" onChange={(v) => setFlag('aiTutor', v)} />

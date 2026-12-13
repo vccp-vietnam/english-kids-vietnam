@@ -1,0 +1,28 @@
+# M14 · Ghép thành app — `m14-v0.1` (chờ duyệt)
+
+App hoàn chỉnh ở `/beta/` (bản chính `/` sau khi anh duyệt). Nối M1–M13 bằng đường dẫn `#/…`.
+Mã: `app/shell/` (`app.tsx` điều hướng, `time.ts` giới hạn giờ, `labs.tsx` danh sách trang thử) · Thử tự động: `tests/m14-shell.test.ts`
+
+## Luồng màn hình
+| Đường dẫn | Màn | Module |
+|---|---|---|
+| `#/setup` | Lần đầu: chào mừng → PIN → câu hỏi bảo mật → mã khôi phục → micro | M5 |
+| `#/add` → `#/place/:id` | Tạo hồ sơ con → trò chơi xếp trình độ (từ con thứ 2 cần PIN) | M7 |
+| `#/who` | "Who's playing today?" mỗi con một đảo; nút Sổ liên lạc | M7 |
+| `#/map` | Bản đồ 8 đảo, sao/chuỗi/huy hiệu, nút 📒 Sổ từ vựng | M8 |
+| `#/kinder`, `#/kinder/:gói/play\|listen` | Làng Mầm Non | M9 |
+| `#/english/:lớp`, `#/lesson/:gói` | Danh sách Unit, bài 7 bước | M10 |
+| `#/math` → `#/lesson/:gói` | Đảo Toán | M11 |
+| `#/words`, `#/words/review` | Sổ từ vựng, lượt ôn hôm nay | M12 |
+| `#/parent` | Cổng PIN → Sổ liên lạc (mở 30 phút) | M5, M13 |
+| `#/library` | Story Tree "Coming soon" (đợt sau) | — |
+| `#/labs` | Danh sách trang thử module | — |
+
+## Khởi động
+`initCore()` → âm hiệu ứng → `startRewards()` (M8), `startVocab()` (M12), `startLog()` (M13) → đăng ký chạy offline (M4, chỉ bản build).
+
+## Giới hạn thời gian
+Bố mẹ đặt ở Sổ liên lạc (15–60 phút/ngày). Đếm phút khi màn hình mở ở khu của con; hết giờ hiện "Time to rest!", bố mẹ nhập PIN cho thêm 15 phút.
+
+## Cách thử trên điện thoại
+Mở `/beta/` → thiết lập (PIN tự chọn) → tạo hồ sơ → chơi xếp trình độ → bản đồ → vào từng đảo. Thêm vào màn hình chính để chạy như app.
