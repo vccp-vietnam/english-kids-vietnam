@@ -104,9 +104,31 @@ def stash_ph(word, ph, keep):
     keep.append(f'[{word}](/{ph}/)' if ph else spell(word))
     return f'\x00{len(keep) - 1}\x00'
 
+def is_short(t):
+    return not t.get('pause') and len(t['text'].split()) <= 3
+
+
+def trim_onset(results):
+    """Từ đơn/cụm ngắn: Kokoro hay "đệm" một tiếng ơ ngắn trước phụ âm vô thanh ("ơ-sunny", "ơ-face").
+    Tiếng đệm nằm trước mốc bắt đầu của chữ đầu tiên → cắt bỏ phần trước mốc (chừa 25 ms), vuốt nhẹ 10 ms."""
+    import numpy as np
+    audio = np.concatenate([np.asarray(r.audio, dtype=np.float32) for r in results])
+    toks = [k for k in (getattr(results[0], 'tokens', None) or []) if getattr(k, 'start_ts', None) is not None]
+    if not toks:
+        return audio
+    cut = max(0, int((toks[0].start_ts - 0.025) * SR))
+    print(f'  cắt đầu {cut / SR:.3f}s', flush=True)
+    audio = audio[cut:].copy()
+    n = min(len(audio), int(0.01 * SR))
+    audio[:n] *= np.linspace(0, 1, n, dtype=np.float32)
+    return audio
+
+
 def fingerprint(t):
     v, sp = VOICES[t['voice']]
     key = [normalize(t['text']), v, t.get('speed', sp)] + ([t['pause']] if t.get('pause') else [])
+    if is_short(t):
+        key.append('trim1')  # cách cắt tiếng đệm đầu từ đơn; đổi khi sửa cách cắt để đọc lại
     return hashlib.sha1(json.dumps(key).encode()).hexdigest()[:12]
 
 def main(root='content'):
@@ -140,7 +162,8 @@ def main(root='content'):
                 parts += [np.asarray(a, dtype=np.float32) for _, _, a in pipe(line, voice=voice, speed=t.get('speed', sp))] + [gap]
             chunks = parts[:-1]
         else:
-            chunks = [np.asarray(a, dtype=np.float32) for _, _, a in pipe(normalize(t['text']), voice=voice, speed=t.get('speed', sp))]
+            res = list(pipe(normalize(t['text']), voice=voice, speed=t.get('speed', sp)))
+            chunks = [trim_onset(res)] if is_short(t) else [np.asarray(r.audio, dtype=np.float32) for r in res]
         audio = np.concatenate([pad, *chunks, pad])
         peak = float(np.abs(audio).max()) or 1.0
         pcm = (audio / peak * 0.9 * 32767).astype(np.int16).tobytes()
