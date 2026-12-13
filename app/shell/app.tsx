@@ -32,6 +32,8 @@ ROUTES.forEach((r) => addRoute(r, null, 'm14'));
 
 /** Cổng PIN mở 5 phút cho mỗi lần vào Sổ liên lạc. */
 let parentUntil = 0;
+/** Đã qua lần điều hướng đầu tiên khi mở app. */
+let launched = false;
 
 function useChild(): [Child | null | undefined, (c: Child | null) => void] {
   const [c, setC] = useState<Child | null | undefined>(undefined);
@@ -78,7 +80,10 @@ function App(p: { info: CoreInfo }) {
     if (setUp === null || child === undefined) return;
     if (!setUp && !['/setup', '/about', '/receive'].includes(path)) return navigate('/about', true);
     if (setUp && path === '/receive') return navigate('/parent', true);
-    if (setUp && (path === '/' || path === '/setup')) navigate(child ? '/map' : '/who', true);
+    if (setUp && (path === '/' || path === '/setup')) return navigate(child ? '/map' : '/who', true);
+    // Mở lại app (biểu tượng, tab cũ): luôn bắt đầu từ bản đồ, không nhảy thẳng vào bài đang dở.
+    if (setUp && !launched && !['/labs', '/about', '/install', '/parent'].includes(path)) navigate(child ? '/map' : '/who', true);
+    launched = true;
   }, [setUp, child, path]);
   if (setUp === null || child === undefined) return <div class="scr"><p class="muted">Loading…</p></div>;
 

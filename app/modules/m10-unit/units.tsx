@@ -11,27 +11,32 @@ export const UNITS: Partial<Record<Grade, { n: number; title: string; pack?: str
     'My family', "My friends' jobs", 'My house', 'My bedroom', 'At the dining table', 'My pets', 'Our toys', 'Playing and doing', 'Outdoor activities', 'At the zoo',
   ].map((title, i) => ({ n: i + 1, title, pack: i + 1 === 16 ? 'g3-u16-pets' : undefined })),
 };
+/** Lớp chưa đối chiếu tên Unit: hiện số Unit (lớp 1–2: 16 Unit, lớp 3–5: 20 Unit), chờ nội dung. */
+const COUNT: Record<Grade, number> = { k: 0, g1: 16, g2: 16, g3: 20, g4: 20, g5: 20 };
+export function unitsOf(g: Grade): { n: number; title: string; pack?: string }[] {
+  return UNITS[g] ?? Array.from({ length: COUNT[g] }, (_, i) => ({ n: i + 1, title: `Unit ${i + 1}` }));
+}
 /** Sau Unit này có bài Review (rương báu). */
 export const REVIEW_AFTER = [5, 10, 15, 20];
 
 export function UnitList(p: { child: Child; grade: Grade; onOpen: (packId: string) => void; onBack: () => void }) {
   const [stars, setStars] = useState<Record<string, number>>({});
   useEffect(() => { listProgress(p.child.id).then((l) => setStars(Object.fromEntries(l.map((x) => [x.lessonId, x.stars])))); }, [p.child.id]);
-  const list = UNITS[p.grade] ?? [];
+  const list = unitsOf(p.grade);
   return (
     <div class="play">
       <div class="play-top">
         <button class="xbtn" aria-label="Quay lại" onClick={p.onBack}>←</button>
         <h2 style={{ flex: 1, fontSize: '24px', color: 'var(--glow)' }}>📘 {GRADE_EN[p.grade]} · Units</h2>
       </div>
-      {!list.length && <p class="muted" style={{ textAlign: 'center' }}>Coming soon! 🌱</p>}
+      <p class="muted" style={{ textAlign: 'center', margin: 0 }}>Choose a unit! · Chọn bài con đang học trên lớp</p>
       <div class="units">
         {list.map((u) => (
           <>
             <button class={`unit ${u.pack ? 'open' : 'soon'}`} onClick={() => { if (u.pack) { Audio.sfx('cham'); p.onOpen(u.pack); } }}>
               <span class="num">{u.n}</span>
-              <span><b>{u.title}</b>{!u.pack && <small class="muted"> · soon</small>}</span>
-              {u.pack && <span class="st">{stars[`${p.grade}-u${u.n}`] ? '⭐'.repeat(stars[`${p.grade}-u${u.n}`]) : '▶'}</span>}
+              <span><b>{UNITS[p.grade] ? `Unit ${u.n} · ` : ''}{u.title}</b></span>
+              <span class="st">{u.pack ? (stars[`${p.grade}-u${u.n}`] ? '⭐'.repeat(stars[`${p.grade}-u${u.n}`]) : '▶ Play') : '🔒 soon'}</span>
             </button>
             {REVIEW_AFTER.includes(u.n) && <div class="unit review soon"><span class="num">🎁</span><span><b>Review {REVIEW_AFTER.indexOf(u.n) + 1}</b><small class="muted"> · soon</small></span></div>}
           </>

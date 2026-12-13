@@ -117,7 +117,8 @@
 .unit { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 20px; border: 2px solid var(--glass-line); background: rgba(255,255,255,.06); color: var(--text); text-align: left; cursor: pointer; }
 .unit .num { width: 40px; height: 40px; flex: none; border-radius: 50%; display: grid; place-items: center; font: 800 18px var(--font-title); background: rgba(125,249,255,.18); }
 .unit.open { border-color: var(--star); box-shadow: 0 0 18px rgba(255,214,107,.35); }
-.unit.soon { opacity: .45; }
+.unit.soon { opacity: .6; }
+.unit.soon .st { color: var(--muted); font-size: 13px; }
 .unit.review .num { background: rgba(255,214,107,.25); }
 .unit .st { margin-left: auto; color: var(--star); }
 .emo.mtxt { font: 800 44px var(--font-title); color: var(--star); text-shadow: 0 0 18px rgba(255,214,107,.45); white-space: nowrap; }
