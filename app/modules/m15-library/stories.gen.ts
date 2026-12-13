@@ -4,6 +4,7 @@ import type { StoryMeta } from './types';
 export const STORIES: StoryMeta[] = [
  {
   "id": "big-carrot",
+  "series": "folk",
   "pack": "lib-big-carrot",
   "title": "The Big Carrot",
   "titleVi": "Củ cà rốt khổng lồ",
@@ -15,6 +16,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "gingerbread",
+  "series": "folk",
   "pack": "lib-gingerbread",
   "title": "The Gingerbread Man",
   "titleVi": "Chú bé Bánh Gừng",
@@ -26,6 +28,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "goldilocks",
+  "series": "fairy",
   "pack": "lib-goldilocks",
   "title": "Goldilocks and the Three Bears",
   "titleVi": "Cô bé Tóc Vàng và ba chú gấu",
@@ -37,6 +40,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "lion-mouse",
+  "series": "fable",
   "pack": "lib-lion-mouse",
   "title": "The Lion and the Mouse",
   "titleVi": "Sư tử và chuột nhắt",
@@ -48,6 +52,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "tortoise-hare",
+  "series": "fable",
   "pack": "lib-tortoise-hare",
   "title": "The Tortoise and the Hare",
   "titleVi": "Rùa và Thỏ",
@@ -59,6 +64,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "three-pigs",
+  "series": "folk",
   "pack": "lib-three-pigs",
   "title": "The Three Little Pigs",
   "titleVi": "Ba chú heo con",
@@ -70,6 +76,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "red-hen",
+  "series": "folk",
   "pack": "lib-red-hen",
   "title": "The Little Red Hen",
   "titleVi": "Cô Gà Mái Đỏ",
@@ -81,6 +88,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "fox-grapes",
+  "series": "fable",
   "pack": "lib-fox-grapes",
   "title": "The Fox and the Grapes",
   "titleVi": "Cáo và chùm nho",
@@ -92,6 +100,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "ant-grasshopper",
+  "series": "fable",
   "pack": "lib-ant-grasshopper",
   "title": "The Ant and the Grasshopper",
   "titleVi": "Kiến và Châu Chấu",
@@ -103,6 +112,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "cried-wolf",
+  "series": "fable",
   "pack": "lib-cried-wolf",
   "title": "The Boy Who Cried Wolf",
   "titleVi": "Cậu bé chăn cừu nói dối",
@@ -114,6 +124,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "crow-pitcher",
+  "series": "fable",
   "pack": "lib-crow-pitcher",
   "title": "The Crow and the Jug",
   "titleVi": "Quạ và cái bình",
@@ -125,6 +136,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "starfruit",
+  "series": "vn",
   "pack": "lib-starfruit",
   "title": "The Starfruit Tree",
   "titleVi": "Cây khế",
@@ -136,6 +148,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "ugly-duckling",
+  "series": "fairy",
   "pack": "lib-ugly-duckling",
   "title": "The Ugly Duckling",
   "titleVi": "Vịt con xấu xí",
@@ -147,6 +160,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "honest-woodcutter",
+  "series": "fable",
   "pack": "lib-honest-woodcutter",
   "title": "The Honest Woodcutter",
   "titleVi": "Bác tiều phu thật thà",
@@ -158,6 +172,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "elves-shoemaker",
+  "series": "fairy",
   "pack": "lib-elves-shoemaker",
   "title": "The Elves and the Shoemaker",
   "titleVi": "Ông thợ giày và những chú yêu tinh",
@@ -169,6 +184,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "watermelon",
+  "series": "vn",
   "pack": "lib-watermelon",
   "title": "The Watermelon Island",
   "titleVi": "Sự tích quả dưa hấu",
@@ -180,6 +196,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "emperor-clothes",
+  "series": "fairy",
   "pack": "lib-emperor-clothes",
   "title": "The Emperor's New Clothes",
   "titleVi": "Bộ quần áo mới của hoàng đế",
@@ -191,6 +208,7 @@ export const STORIES: StoryMeta[] = [
  },
  {
   "id": "cinderella",
+  "series": "fairy",
   "pack": "lib-cinderella",
   "title": "Cinderella",
   "titleVi": "Cô bé Lọ Lem",

@@ -17,6 +17,7 @@ SPEED = {'k': 0.74, 'g1': 0.76, 'g2': 0.78, 'g3': 0.8, 'g4': 0.84, 'g5': 0.86}
 # Tên riêng tiếng Việt: ép máy đọc gần đúng (ký hiệu misaki, Anh-Mỹ).
 NAMES = {'Mai An Tiem': 'mˈI ˈɑn tˈiəm', 'An Tiem': 'ˈɑn tˈiəm', 'King Hung': 'kˈɪŋ hˈʊŋ', 'Viet Nam': 'vjˈɛt nˈɑm'}
 VERSION = '0.1.0'
+SCENES = {'field', 'forest', 'home', 'river', 'night', 'snow', 'sea', 'island', 'palace', 'hill', 'sky'}
 EMOJI = re.compile(r'^[^\w\s"\'.,!?]+$')
 
 
@@ -76,8 +77,16 @@ def parse(path):
             who, body = (m.group(1), m.group(2)) if m else ('narrator', val)
             en, vi = split_en_vi(body, where)
             page['lines'].append({'who': who, 'en': en, 'vi': vi})
+        elif key == 'S':
+            if val not in SCENES:
+                raise SystemExit(f'{where}: cảnh lạ {val}')
+            cur['scene'] = val
         elif key == 'P':
-            page = {'art': val, 'lines': []}
+            m = re.match(r'^\[(\w+)\]\s*(.*)$', val)
+            scene, art = (m.group(1), m.group(2)) if m else (cur.get('scene', 'field'), val)
+            if scene not in SCENES:
+                raise SystemExit(f'{where}: cảnh lạ {scene}')
+            page = {'scene': scene, 'art': art, 'lines': []}
             cur['pages'].append(page)
         elif key == 'M':
             en, vi = split_en_vi(val, where)
@@ -124,7 +133,7 @@ def build(s):
     pages = []
     for p in s['pages']:
         lines = [{'who': l['who'], 'en': l['en'], 'vi': l['vi'], 'audio': say(l['en'], l['who'])} for l in p['lines']]
-        pages.append({'art': p['art'], 'lines': lines})
+        pages.append({'scene': p['scene'], 'art': p['art'], 'lines': lines})
     moral = {**s['moral'], 'audio': say(s['moral']['en'], name='moral')}
     words = [{'word': w['word'], 'vi': w['vi'], 'img': w['img'], 'audio': say(w['word'], name='w-' + slug(w['word']))} for w in s['words']]
     rnd = random.Random(pid)
@@ -142,7 +151,10 @@ def build(s):
             'version': VERSION, 'sources': ['vk-self-001', 'kokoro-82m'],
             'note': f'Thư viện truyện. Cốt truyện: {s["originVi"]} (phạm vi công cộng). Lời tiếng Anh VietKids tự viết lại. Giọng: Kokoro-82M.',
             'tts': tts}
-    meta = {'id': s['id'], 'pack': pid, 'title': s['title'], 'titleVi': s['titleVi'], 'emoji': s['emoji'], 'level': s['level'],
+    o = s['origin']
+    series = 'vn' if 'Vietnam' in o else 'fable' if 'Aesop' in o else 'fairy' if re.search(r'Grimm|Andersen|Perrault|Southey', o) else 'folk'
+    story['series'] = series
+    meta = {'id': s['id'], 'series': series, 'pack': pid, 'title': s['title'], 'titleVi': s['titleVi'], 'emoji': s['emoji'], 'level': s['level'],
             'originVi': s['originVi'], 'pages': len(pages), 'lines': n_lines}
     return pack, story, meta
 

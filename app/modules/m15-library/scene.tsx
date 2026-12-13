@@ -1,0 +1,173 @@
+/** Tranh minh họa trang truyện (M15): cảnh nền vẽ SVG kiểu "Thế giới phát sáng" + nhân vật, đồ vật đặt lên cảnh. */
+import type { Scene } from './types';
+
+export interface Sprite { e: string; x: number; y: number; size: number; kind: 'ground' | 'sky' | 'bubble' }
+
+const VW = 400, VH = 250, GROUND = 218;
+
+/** Đọc chuỗi hình của trang ("👴 ~💪 🥕+ ^✨") thành vị trí trên cảnh 400×250. */
+export function layoutArt(art: string, scene?: Scene): Sprite[] {
+  const toks = art.trim().split(/\s+/).filter(Boolean);
+  const ground: { e: string; m: number; bub?: { e: string } }[] = [];
+  const sky: { e: string; m: number }[] = [];
+  for (const t of toks) {
+    const mod = t.endsWith('+') ? 1.35 : t.endsWith('-') ? 0.62 : 1;
+    const e = t.replace(/^[~^]/, '').replace(/[+-]$/, '');
+    if (!e) continue;
+    if (t.startsWith('^')) sky.push({ e, m: mod });
+    else if (t.startsWith('~') && ground.length) ground[ground.length - 1].bub = { e };
+    else if (t.startsWith('~')) sky.push({ e, m: mod });
+    else ground.push({ e, m: mod });
+  }
+  const n = ground.length;
+  const base = [0, 112, 96, 82, 70, 60, 52, 46][Math.min(n, 7)] ?? 46;
+  let sizes = ground.map((g) => base * g.m);
+  const gap = 8;
+  const total = sizes.reduce((a, s) => a + s * 1.05, 0) + gap * Math.max(0, n - 1);
+  const fit = Math.min(1, (VW - 24) / Math.max(1, total));
+  sizes = sizes.map((s) => s * fit);
+  const out: Sprite[] = [];
+  let x = (VW - (sizes.reduce((a, s) => a + s * 1.05, 0) + gap * fit * Math.max(0, n - 1))) / 2;
+  ground.forEach((g, i) => {
+    const w = sizes[i] * 1.05;
+    const cx = x + w / 2;
+    const y = GROUND + (i % 2 ? 6 : 0);
+    out.push({ e: g.e, x: cx, y, size: sizes[i], kind: 'ground' });
+    if (g.bub) out.push({ e: g.bub.e, x: Math.min(VW - 22, cx + sizes[i] * 0.42), y: y - sizes[i] * 0.98, size: 30, kind: 'bubble' });
+    x += w + gap * fit;
+  });
+  const one = scene === 'home' ? 175 : scene === 'night' || scene === 'palace' || scene === 'forest' ? 220 : 328;
+  const skyX = sky.length === 1 ? [one] : sky.map((_, i) => { const r = scene === 'home' ? 230 : one === 220 ? 280 : 340; return 50 + (i * (r - 50)) / Math.max(1, sky.length - 1); });
+  sky.forEach((s, i) => out.push({ e: s.e, x: skyX[i], y: 74 + (i % 2) * 14, size: 44 * s.m, kind: 'sky' }));
+  return out;
+}
+
+function Glow({ id, c }: { id: string; c: string }) {
+  return (
+    <radialGradient id={id}>
+      <stop offset="0" stop-color={c} stop-opacity=".9" />
+      <stop offset="1" stop-color={c} stop-opacity="0" />
+    </radialGradient>
+  );
+}
+
+const SKY: Record<Scene, [string, string]> = {
+  field: ['#0b2a4a', '#1f7a86'], forest: ['#061a33', '#0b4a66'], home: ['#3a1f5a', '#5c2f6e'], river: ['#0b2a4a', '#1f7a86'],
+  night: ['#030820', '#0b2a4a'], snow: ['#27477a', '#86b4dc'], sea: ['#0b2a4a', '#2a8aa8'], island: ['#0b2a4a', '#2a8aa8'],
+  palace: ['#140a33', '#3a1f6a'], hill: ['#0b2a4a', '#2a8a8a'], sky: ['#1b5a9a', '#8fe9ff'],
+};
+const DOTS = [[30, 40], [90, 22], [150, 52], [212, 18], [262, 44], [318, 26], [372, 50], [60, 88], [352, 92]];
+
+/** Cảnh nền. Mỗi cảnh vài lớp hình đơn giản, viền phát sáng. */
+function Backdrop({ s, uid }: { s: Scene; uid: string }) {
+  const [a, b] = SKY[s];
+  const g = (n: string) => `${uid}-${n}`;
+  const outdoor = s !== 'home' && s !== 'palace';
+  const dark = s === 'night' || s === 'forest' || s === 'palace';
+  return (
+    <g>
+      <defs>
+        <linearGradient id={g('sky')} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color={a} /><stop offset="1" stop-color={b} /></linearGradient>
+        <linearGradient id={g('water')} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2bb5e0" /><stop offset="1" stop-color="#0b3f73" /></linearGradient>
+        <Glow id={g('sun')} c="#ffd66b" />
+        <Glow id={g('glow')} c="#7df9ff" />
+        <Glow id={g('lamp')} c="#ffb86b" />
+      </defs>
+      <rect width={VW} height={VH} fill={`url(#${g('sky')})`} />
+      {/* Sao / đom đóm */}
+      {(dark || s === 'field' || s === 'hill' || s === 'river') && DOTS.map(([x, y], i) => <circle cx={x} cy={y} r={i % 3 ? 1.6 : 2.4} fill={i % 2 ? '#eaf6ff' : '#b6ff6b'} opacity={dark ? 0.9 : 0.55} />)}
+      {/* Mặt trăng ban đêm / quầng sáng */}
+      {(s === 'night' || s === 'palace' || s === 'forest') && (
+        <g><circle cx="335" cy="48" r="46" fill={`url(#${g('sun')})`} opacity=".45" /><circle cx="335" cy="48" r="20" fill="#fff4c2" /><circle cx="344" cy="42" r="17" fill={a} /></g>
+      )}
+      {(s === 'field' || s === 'hill' || s === 'river' || s === 'sea' || s === 'island' || s === 'sky') && <circle cx="60" cy="56" r="60" fill={`url(#${g('glow')})`} opacity=".35" />}
+
+      {s === 'home' && (
+        <g>
+          <rect x="250" y="34" width="96" height="84" rx="14" fill="#0b2a4a" stroke="#ffd66b" stroke-width="5" />
+          <circle cx="314" cy="66" r="12" fill="#fff4c2" />
+          <path d="M298 34v84M250 76h96" stroke="#ffd66b" stroke-width="4" />
+          <circle cx="90" cy="70" r="70" fill={`url(#${g('lamp')})`} opacity=".55" />
+          <path d="M80 40h22l8 22H72z" fill="#ffd66b" /><rect x="88" y="62" width="6" height="40" fill="#ffd66b" opacity=".7" />
+          <rect y="176" width={VW} height="74" fill="#5a3424" /><rect y="176" width={VW} height="6" fill="#ff9e6b" opacity=".6" />
+          <path d="M0 200h400M0 226h400" stroke="#3e2218" stroke-width="2" />
+        </g>
+      )}
+      {s === 'palace' && (
+        <g>
+          <path d="M40 176V96l22-26 22 26v24h40V70l30-36 30 36v50h52V70l30-36 30 36v50h40V96l22-26 22 26v80z" fill="#241046" stroke="#ff7be5" stroke-width="2.5" opacity=".95" />
+          {[[62, 120], [154, 92], [154, 128], [236, 92], [236, 128], [338, 120], [195, 140], [110, 140], [290, 140]].map(([x, y]) => <rect x={x - 6} y={y - 9} width="12" height="18" rx="6" fill="#ffd66b" />)}
+          <rect y="176" width={VW} height="74" fill="#2a1450" /><path d="M150 250l20-74h60l20 74z" fill="#b3264f" opacity=".85" />
+        </g>
+      )}
+      {s === 'forest' && (
+        <g>
+          {[[30, 1], [95, 1.3], [170, 0.9], [250, 1.25], [330, 1.05], [390, 0.9]].map(([x, k]) => (
+            <path d={`M${x} ${190 - 150 * k}l${-34 * k} ${150 * k}h${68 * k}z`} fill="#0d4a4f" stroke="#7df9ff" stroke-opacity=".35" stroke-width="2" />
+          ))}
+          <path d="M0 186q100-14 200 0t200 0v64H0z" fill="#0f5a45" stroke="#b6ff6b" stroke-opacity=".5" stroke-width="2" />
+          {[[60, 196], [300, 200], [360, 192]].map(([x, y]) => <g><rect x={x - 2} y={y} width="4" height="8" fill="#eaf6ff" /><ellipse cx={x} cy={y} rx="8" ry="5" fill="#ff7be5" /></g>)}
+        </g>
+      )}
+      {(s === 'field' || s === 'river' || s === 'night' || s === 'hill') && (
+        <g>
+          <path d={s === 'hill' ? 'M0 140q200-120 400 0v110H0z' : 'M0 150q80-46 170-10t230-24v134H0z'} fill={s === 'night' ? '#0d3a3f' : '#1d7a62'} stroke="#b6ff6b" stroke-opacity=".45" stroke-width="2.5" />
+          <path d="M0 184q110-26 220-4t180-6v76H0z" fill={s === 'night' ? '#0f4a3e' : '#2a9a6a'} stroke="#b6ff6b" stroke-opacity=".6" stroke-width="2.5" />
+          {s !== 'night' && [[24, 198], [120, 206], [262, 196], [374, 204]].map(([x, y]) => <path d={`M${x} ${y}l4-10 4 10M${x + 6} ${y}l4-8 4 8`} stroke="#b6ff6b" stroke-width="2" fill="none" />)}
+        </g>
+      )}
+      {s === 'river' && (
+        <g>
+          <path d="M0 226q100-16 200 0t200 0v24H0z" fill={`url(#${g('water')})`} />
+          <path d="M40 236h40M150 242h50M280 236h44" stroke="#7df9ff" stroke-width="2.5" stroke-linecap="round" opacity=".8" />
+        </g>
+      )}
+      {s === 'snow' && (
+        <g>
+          {DOTS.concat([[120, 120], [240, 100], [40, 140], [300, 150], [190, 80]]).map(([x, y], i) => <circle cx={x} cy={y} r={i % 2 ? 2.5 : 3.5} fill="#ffffff" opacity=".9" />)}
+          <path d="M0 160q120-40 230-6t170-16v112H0z" fill="#cfe6ff" opacity=".7" />
+          <path d="M0 190q100-18 200 0t200 0v60H0z" fill="#eef7ff" stroke="#7df9ff" stroke-opacity=".7" stroke-width="2.5" />
+        </g>
+      )}
+      {(s === 'sea' || s === 'island') && (
+        <g>
+          <rect y="150" width={VW} height="100" fill={`url(#${g('water')})`} />
+          <path d="M0 150h400" stroke="#7df9ff" stroke-width="2" opacity=".8" />
+          {[[30, 172], [140, 190], [260, 168], [340, 200], [90, 222], [220, 236]].map(([x, y]) => <path d={`M${x} ${y}q10-8 20 0t20 0`} stroke="#bff6ff" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".8" />)}
+        </g>
+      )}
+      {s === 'island' && (
+        <g>
+          <path d="M-20 250q60-90 220-86t220 86z" fill="#e6c27a" stroke="#ffd66b" stroke-width="2.5" />
+          <path d="M44 196q6-60-6-104" stroke="#8a5a2a" stroke-width="7" fill="none" stroke-linecap="round" />
+          {[-60, -20, 20, 60, 100].map((r) => <path d="M38 92q30-6 50 18" transform={`rotate(${r} 38 92)`} stroke="#3fd27f" stroke-width="7" fill="none" stroke-linecap="round" />)}
+        </g>
+      )}
+      {s === 'sky' && (
+        <g>
+          {[[80, 170, 1], [300, 120, 1.3], [200, 214, 1.1], [360, 220, 0.8]].map(([x, y, k]) => <g opacity=".9"><ellipse cx={x} cy={y} rx={46 * k} ry={16 * k} fill="#ffffff" /><circle cx={x - 12 * k} cy={y - 12 * k} r={18 * k} fill="#ffffff" /><circle cx={x + 14 * k} cy={y - 10 * k} r={14 * k} fill="#ffffff" /></g>)}
+        </g>
+      )}
+      {outdoor && s !== 'sky' && <ellipse cx="200" cy="232" rx="170" ry="16" fill="#000" opacity=".12" />}
+    </g>
+  );
+}
+
+let uidN = 0;
+/** Tranh một trang. `active`: đang đọc thì nhân vật nhún nhẹ. */
+export function SceneView({ scene, art, active }: { scene: Scene; art: string; active?: boolean }) {
+  const uid = `sc${++uidN}`;
+  const sprites = layoutArt(art, scene);
+  return (
+    <svg class={`scene ${active ? 'live' : ''}`} viewBox={`0 0 ${VW} ${VH}`} role="img" aria-label={art.replace(/[~^+-]/g, '')}>
+      <Backdrop s={scene} uid={uid} />
+      {sprites.map((p, i) => (
+        <g class={`sp ${p.kind}`} style={{ animationDelay: `${(i % 4) * 0.35}s` }}>
+          {p.kind === 'bubble' && <circle cx={p.x} cy={p.y - p.size * 0.34} r={p.size * 0.72} fill="rgba(255,255,255,.88)" stroke="#7df9ff" stroke-width="2" />}
+          {p.kind === 'ground' && <ellipse cx={p.x} cy={p.y + 4} rx={p.size * 0.42} ry={p.size * 0.08} fill="#000" opacity=".25" />}
+          <text x={p.x} y={p.y} font-size={p.size} text-anchor="middle">{p.e}</text>
+        </g>
+      ))}
+    </svg>
+  );
+}

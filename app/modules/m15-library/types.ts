@@ -4,7 +4,9 @@ import type { Grade } from '../m07-profiles';
 
 export type Voice = 'narrator' | 'pu' | 'sam';
 export interface StoryLine { who: Voice; en: string; vi: string; audio: string }
-export interface StoryPage { art: string; lines: StoryLine[] }
+export type Scene = 'field' | 'forest' | 'home' | 'river' | 'night' | 'snow' | 'sea' | 'island' | 'palace' | 'hill' | 'sky';
+/** art: hình cách nhau dấu cách; hậu tố + to, - nhỏ; tiền tố ^ bay trên trời, ~ bong bóng trên đầu hình trước. */
+export interface StoryPage { scene: Scene; art: string; lines: StoryLine[] }
 export interface StoryWord { word: string; vi: string; img: string; audio: string }
 export interface Story {
   id: string;
@@ -22,7 +24,9 @@ export interface Story {
   quiz: Activity[];
 }
 /** Dòng danh mục (sinh sẵn trong stories.gen.ts để hiện kệ sách mà không phải tải từng gói). */
-export interface StoryMeta { id: string; pack: string; title: string; titleVi: string; emoji: string; level: Grade; originVi: string; pages: number; lines: number }
+export type Series = 'fable' | 'fairy' | 'folk' | 'vn' | 'values';
+export const SERIES: Record<Series, string> = { fable: '🦊 Fable', fairy: '🏰 Fairy tale', folk: '🌏 Folk tale', vn: '🇻🇳 Viet Nam', values: '🌱 Good habits' };
+export interface StoryMeta { id: string; series: Series; pack: string; title: string; titleVi: string; emoji: string; level: Grade; originVi: string; pages: number; lines: number }
 
 /** Một mục trong hàng phát: 0 = tên truyện, 1..n = các câu, n+1 = bài học. */
 export interface Item { page: number; line: number; kind: 'title' | 'line' | 'moral'; audio: string; text: string }

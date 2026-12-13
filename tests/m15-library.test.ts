@@ -66,3 +66,24 @@ describe('M15 Thư viện truyện', () => {
     expect(wordAt(t, 1, 0)).toBe(-1);
   });
 });
+
+import { layoutArt } from '../app/modules/m15-library/scene';
+describe('M15 tranh minh họa', () => {
+  it('đặt hình trong khung, bong bóng trên đầu hình trước, hình trời ở trên', () => {
+    const sp = layoutArt('👴 ~💪 🥕+ ^✨', 'field');
+    expect(sp.map((s) => s.kind)).toEqual(['ground', 'bubble', 'ground', 'sky']);
+    expect(sp[2].size).toBeGreaterThan(sp[0].size); // + to hơn
+    expect(sp[1].y).toBeLessThan(sp[0].y);
+    expect(sp[3].y).toBeLessThan(120);
+  });
+  it('mọi trang của mọi truyện: hình không tràn khung 400×250', () => {
+    for (const m of STORIES) for (const p of load(m.id).pages) {
+      expect(p.scene).toBeTruthy();
+      for (const s of layoutArt(p.art, p.scene)) {
+        expect(s.x - s.size * 0.5, `${m.id}: ${p.art}`).toBeGreaterThanOrEqual(-2);
+        expect(s.x + s.size * 0.5, `${m.id}: ${p.art}`).toBeLessThanOrEqual(402);
+        expect(s.y - s.size, `${m.id}: ${p.art}`).toBeGreaterThanOrEqual(-10);
+      }
+    }
+  });
+});

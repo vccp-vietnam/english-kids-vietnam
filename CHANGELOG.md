@@ -9,6 +9,8 @@
   - Lớp 4: Vịt con xấu xí, Bác tiều phu thật thà, Ông thợ giày và những chú yêu tinh, Sự tích quả dưa hấu.
   - Lớp 5: Bộ quần áo mới của hoàng đế, Cô bé Lọ Lem (bản Perrault).
 - Mỗi câu một giọng đọc chậm, chữ sáng dần theo giọng, chạm câu nào nghe câu đó; lời nhân vật đọc bằng giọng Pu / Lucky. Nút ẩn chữ (chỉ nghe), hiện nghĩa tiếng Việt, đọc chậm thêm. Tắt màn hình vẫn nghe tiếp.
+- Mỗi trang có tranh minh họa kiểu "Thế giới phát sáng": cảnh nền vẽ (đồng cỏ, rừng, trong nhà, bờ sông, đêm, tuyết, biển, đảo, cung điện, đồi), nhân vật đứng trên cảnh, bong bóng cảm xúc, nhún nhẹ khi đang đọc.
+- Cỡ chữ theo tuổi: Mầm non to nhất (30px) rồi nhỏ dần đến lớp 5 (19px). Mỗi truyện có nhãn loại: Ngụ ngôn, Cổ tích, Dân gian, Việt Nam.
 - Hết truyện có bài học rút ra (tiếng Anh + nghĩa) và 3 câu hỏi; xong được sao, từ mới vào Sổ từ vựng, Sổ liên lạc ghi tên truyện, tính vào huy hiệu Mọt sách.
 
 ## 13/12 — Bạn Sam thành Lucky: rồng con do con trai anh Phúc vẽ

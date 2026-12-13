@@ -9,6 +9,10 @@ Cần: M2, M4, M6, M7, M12 (M8 nghe `story:read`). Màn: `/#/library`, `/#/libra
 - Mầm non – lớp 3 dùng thì hiện tại; lớp 4–5 thì quá khứ. Câu hỏi Mầm non – lớp 2 chọn hình (emoji), lớp 3–5 chọn câu.
 - Chỉ dùng cốt truyện thuộc phạm vi công cộng; không chép lời bản dịch / phim (không dùng chi tiết riêng của Disney). Tên riêng Việt ép âm trong `NAMES` của library.py.
 
+## Tranh và chữ
+- Tranh: `scene.tsx` vẽ SVG cảnh nền (`S:` / `P: [cảnh]` trong stories.txt) + emoji nhân vật xếp tự động (`layoutArt`): hậu tố `+` to, `-` nhỏ; `^` bay trên trời; `~` bong bóng cảm xúc trên đầu hình trước.
+- Cỡ chữ theo cấp: Mầm non 30px, lớp 1 28, lớp 2 25, lớp 3 22, lớp 4 20, lớp 5 19.
+
 ## Danh sách hàm cố định
 | Hàm | Ghi chú |
 |---|---|
