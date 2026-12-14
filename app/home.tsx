@@ -15,6 +15,11 @@ function Home() {
         <a class="btn" href={`${base}lab/m01/`} style={{ display: 'inline-block', textDecoration: 'none' }}>M1 · Lõi</a>
       </div>
       <p style={{ color: 'var(--muted)', fontSize: 13, marginTop: 24 }}>v{APP_VERSION}</p>
+      <p style={{ color: 'var(--muted)', fontSize: 13, marginTop: 16, lineHeight: 1.5 }}>
+        © 2026 Trần Sỹ Phúc – VietKids English. Dành tặng miễn phí các em học sinh Việt Nam.
+        <br />
+        <b>VietKids English được bảo hộ theo Luật Sở hữu trí tuệ Việt Nam. Mọi hành vi sao chép, kinh doanh trái phép sẽ bị xử lý theo pháp luật.</b>
+      </p>
     </main>
   );
 }
