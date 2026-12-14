@@ -1,0 +1,191 @@
+{
+ "id": "so-market-mom",
+ "pack": "lib-so-market-mom",
+ "title": "At the Market",
+ "titleVi": "Đi chợ cùng mẹ",
+ "emoji": "🛒",
+ "level": "k",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Say please and thank you when you buy things. Kind words make everyone smile.",
+  "vi": "Nói \"làm ơn\" và \"cảm ơn\" khi mua hàng. Lời nói tử tế làm ai cũng mỉm cười.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "market",
+   "vi": "cái chợ",
+   "img": "🛒",
+   "audio": "audio/w-market.mp3"
+  },
+  {
+   "word": "buy",
+   "vi": "mua",
+   "img": "💵",
+   "audio": "audio/w-buy.mp3"
+  },
+  {
+   "word": "fruit",
+   "vi": "hoa quả",
+   "img": "🍎",
+   "audio": "audio/w-fruit.mp3"
+  },
+  {
+   "word": "vegetables",
+   "vi": "rau củ",
+   "img": "🥕",
+   "audio": "audio/w-vegetables.mp3"
+  },
+  {
+   "word": "basket",
+   "vi": "cái giỏ",
+   "img": "🧺",
+   "audio": "audio/w-basket.mp3"
+  },
+  {
+   "word": "please",
+   "vi": "làm ơn",
+   "img": "🙏",
+   "audio": "audio/w-please.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "👩 🧒 🧺 🛒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An goes to the market with Mom.",
+     "vi": "An đi chợ cùng mẹ.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🍎 🍌 🍉 🥭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There is so much fruit! Red, yellow, green!",
+     "vi": "Bao nhiêu là hoa quả! Đỏ, vàng, xanh!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🥕 🥬 🍅 👵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A kind lady sells vegetables.",
+     "vi": "Một bà cụ hiền lành bán rau củ.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧒 🙏 🥭 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Two mangoes, please,\" says An.",
+     "vi": "\"Cho cháu hai quả xoài ạ,\" An nói.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧒 💵 👵 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An pays and says, \"Thank you!\"",
+     "vi": "An trả tiền và nói: \"Cháu cảm ơn bà!\"",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧒 🧺+ 🥭 🥕 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The basket is full. Time to go home and cook!",
+     "vi": "Giỏ đầy rồi. Về nhà nấu ăn thôi!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-market-mom-q1",
+   "type": "choice",
+   "prompt": "Where does An go?",
+   "promptVi": "An đi đâu?",
+   "img": "🛒",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "To the market."
+    },
+    {
+     "text": "To the zoo."
+    },
+    {
+     "text": "To the beach."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-market-mom-q2",
+   "type": "choice",
+   "prompt": "What does An buy?",
+   "promptVi": "An mua gì?",
+   "img": "🥭",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A hat."
+    },
+    {
+     "text": "A cake."
+    },
+    {
+     "text": "Two mangoes."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-market-mom-q3",
+   "type": "choice",
+   "prompt": "What does An say after paying?",
+   "promptVi": "Trả tiền xong An nói gì?",
+   "img": "🙏",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Thank you!"
+    },
+    {
+     "text": "Go away!"
+    },
+    {
+     "text": "Nothing."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "social"
+}

@@ -1,0 +1,197 @@
+{
+ "id": "wh-water",
+ "pack": "lib-wh-water",
+ "title": "Why Do We Need Water?",
+ "titleVi": "Vì sao chúng ta cần nước?",
+ "emoji": "💧",
+ "level": "g1",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Water is precious. Drink enough every day and never waste it.",
+  "vi": "Nước rất quý. Hãy uống đủ mỗi ngày và đừng bao giờ lãng phí.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "drink",
+   "vi": "uống",
+   "img": "🥤",
+   "audio": "audio/w-drink.mp3"
+  },
+  {
+   "word": "thirsty",
+   "vi": "khát",
+   "img": "🥵",
+   "audio": "audio/w-thirsty.mp3"
+  },
+  {
+   "word": "sweat",
+   "vi": "mồ hôi",
+   "img": "💦",
+   "audio": "audio/w-sweat.mp3"
+  },
+  {
+   "word": "plant",
+   "vi": "cây",
+   "img": "🌱",
+   "audio": "audio/w-plant.mp3"
+  },
+  {
+   "word": "waste",
+   "vi": "lãng phí",
+   "img": "🚱",
+   "audio": "audio/w-waste.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "👦🏾 ⚽ 🥵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo plays football in the sun. He feels hot and thirsty.",
+     "vi": "Leo đá bóng dưới nắng. Cậu thấy nóng và khát.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 🥤 👩‍🏫 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why do we need water?\" Leo asks Miss Hoa.",
+     "vi": "\"Vì sao mình cần nước ạ?\" Leo hỏi cô Hoa.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧍+ 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"More than half of your body is water!\" says Miss Hoa.",
+     "vi": "\"Hơn một nửa cơ thể con là nước đấy!\" cô Hoa nói.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 💦 ☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"When you sweat, water leaves your body. It keeps you cool.\"",
+     "vi": "\"Khi con đổ mồ hôi, nước rời khỏi cơ thể. Nó giúp con mát mẻ.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So you need to drink more water to fill up again.\"",
+     "vi": "\"Vì vậy con cần uống thêm nước để bù lại.\"",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🌱 🐘 🐟 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Plants, animals and people all need water to live.\"",
+     "vi": "\"Cây cối, động vật và con người đều cần nước để sống.\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🚰 🚱 👦🏾 ~👍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo turns off the tap when he brushes his teeth. \"I won't waste water!\"",
+     "vi": "Leo khóa vòi khi đánh răng. \"Con sẽ không lãng phí nước!\"",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-water-q1",
+   "type": "choice",
+   "prompt": "How much of your body is water?",
+   "promptVi": "Bao nhiêu phần cơ thể con là nước?",
+   "img": "🧍",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "More than half."
+    },
+    {
+     "text": "Just a little."
+    },
+    {
+     "text": "None."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-water-q2",
+   "type": "choice",
+   "prompt": "What does sweat do?",
+   "promptVi": "Mồ hôi giúp gì?",
+   "img": "💦",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It keeps you cool."
+    },
+    {
+     "text": "It makes you sleepy."
+    },
+    {
+     "text": "It makes you taller."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-water-q3",
+   "type": "choice",
+   "prompt": "How does Leo save water?",
+   "promptVi": "Leo tiết kiệm nước thế nào?",
+   "img": "🚰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He takes long baths."
+    },
+    {
+     "text": "He turns off the tap."
+    },
+    {
+     "text": "He plays with the hose."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "why"
+}

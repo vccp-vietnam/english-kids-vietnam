@@ -1,0 +1,191 @@
+{
+ "id": "k-my-day",
+ "pack": "lib-k-my-day",
+ "title": "My Day",
+ "titleVi": "Một ngày của em",
+ "emoji": "🕗",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A good day has time to learn, to play and to rest.",
+  "vi": "Một ngày tốt có lúc học, lúc chơi và lúc nghỉ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "wake up",
+   "vi": "thức dậy",
+   "img": "⏰",
+   "audio": "audio/w-wake-up.mp3"
+  },
+  {
+   "word": "eat",
+   "vi": "ăn",
+   "img": "🍚",
+   "audio": "audio/w-eat.mp3"
+  },
+  {
+   "word": "school",
+   "vi": "trường học",
+   "img": "🏫",
+   "audio": "audio/w-school.mp3"
+  },
+  {
+   "word": "play",
+   "vi": "chơi",
+   "img": "⚽",
+   "audio": "audio/w-play.mp3"
+  },
+  {
+   "word": "bath",
+   "vi": "tắm",
+   "img": "🛁",
+   "audio": "audio/w-bath.mp3"
+  },
+  {
+   "word": "sleep",
+   "vi": "ngủ",
+   "img": "😴",
+   "audio": "audio/w-sleep.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "^☀️ 🧒 ⏰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I wake up in the morning.",
+     "vi": "Buổi sáng con thức dậy.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🧒 🍜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I eat breakfast with my family.",
+     "vi": "Con ăn sáng cùng gia đình.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 🏫 🎒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I go to school. I learn and sing.",
+     "vi": "Con đi học. Con học và hát.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🧒 ⚽ 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I play with my friends.",
+     "vi": "Con chơi với bạn bè.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "🧒 🛁 🫧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I take a bath. Splash!",
+     "vi": "Con đi tắm. Té nước!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🧒 🛏️ ^🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I go to sleep. Good night!",
+     "vi": "Con đi ngủ. Chúc ngủ ngon!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-my-day-q1",
+   "type": "choice",
+   "prompt": "What do you do in the morning?",
+   "promptVi": "Buổi sáng con làm gì?",
+   "img": "⏰",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Wake up."
+    },
+    {
+     "text": "Take a bath."
+    },
+    {
+     "text": "Go to sleep."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k-my-day-q2",
+   "type": "choice",
+   "prompt": "Who do you play with?",
+   "promptVi": "Con chơi với ai?",
+   "img": "⚽",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A lion."
+    },
+    {
+     "text": "A robot."
+    },
+    {
+     "text": "My friends."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-my-day-q3",
+   "type": "choice",
+   "prompt": "What do you do at night?",
+   "promptVi": "Buổi tối con làm gì?",
+   "img": "🌙",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Sleep."
+    },
+    {
+     "text": "Go to school."
+    },
+    {
+     "text": "Eat breakfast."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "reader"
+}

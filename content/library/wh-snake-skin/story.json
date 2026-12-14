@@ -1,0 +1,197 @@
+{
+ "id": "wh-snake-skin",
+ "pack": "lib-wh-snake-skin",
+ "title": "Why Do Snakes Shed Their Skin?",
+ "titleVi": "Vì sao rắn lột da?",
+ "emoji": "🐍",
+ "level": "g2",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Growing up means changing. Every living thing grows in its own way.",
+  "vi": "Lớn lên nghĩa là thay đổi. Mỗi sinh vật lớn lên theo cách riêng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "snake",
+   "vi": "con rắn",
+   "img": "🐍",
+   "audio": "audio/w-snake.mp3"
+  },
+  {
+   "word": "skin",
+   "vi": "lớp da",
+   "img": "🧥",
+   "audio": "audio/w-skin.mp3"
+  },
+  {
+   "word": "grow",
+   "vi": "lớn lên",
+   "img": "📏",
+   "audio": "audio/w-grow.mp3"
+  },
+  {
+   "word": "crab",
+   "vi": "con cua",
+   "img": "🦀",
+   "audio": "audio/w-crab.mp3"
+  },
+  {
+   "word": "shell",
+   "vi": "cái vỏ",
+   "img": "🐚",
+   "audio": "audio/w-shell.mp3"
+  },
+  {
+   "word": "caterpillar",
+   "vi": "sâu bướm",
+   "img": "🐛",
+   "audio": "audio/w-caterpillar.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "zoo",
+   "art": "🐍 🧥 👦 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At the zoo, Minh sees an empty snake skin. \"Where is the snake?\"",
+     "vi": "Ở vườn thú, Minh thấy một bộ da rắn trống rỗng. \"Con rắn đâu rồi?\"",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🐍+ 👩‍🔬 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"The snake is fine. It just took off its old skin!\" says Dr. Kim.",
+     "vi": "\"Con rắn vẫn ổn. Nó chỉ cởi bỏ lớp da cũ thôi!\" dì Kim nói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🐍 📏+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"A snake keeps growing, but its skin does not stretch much.\"",
+     "vi": "\"Rắn cứ lớn dần, nhưng da nó không giãn ra được nhiều.\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So it grows a new skin underneath and wiggles out of the old one.\"",
+     "vi": "\"Vì vậy nó mọc lớp da mới bên dưới và trườn ra khỏi lớp da cũ.\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "👦 👕- ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Like when my shirt gets too small!\" says Minh.",
+     "vi": "\"Giống như khi áo của con chật quá!\" Minh nói.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "🦀+ 🐚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Crabs do it too. They climb out of their old shell and grow a bigger one.\"",
+     "vi": "\"Cua cũng thế. Chúng chui ra khỏi chiếc vỏ cũ và mọc vỏ to hơn.\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐛 🦋+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"A caterpillar sheds its skin many times. Then it turns into a butterfly!\"",
+     "vi": "\"Sâu bướm lột da nhiều lần. Rồi nó biến thành bướm!\"",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-snake-skin-q1",
+   "type": "choice",
+   "prompt": "Why does a snake shed its skin?",
+   "promptVi": "Vì sao rắn lột da?",
+   "img": "🐍",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It wants a new color."
+    },
+    {
+     "text": "It grows, but its skin does not stretch much."
+    },
+    {
+     "text": "It is too hot."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-snake-skin-q2",
+   "type": "choice",
+   "prompt": "What does a crab climb out of?",
+   "promptVi": "Cua chui ra khỏi cái gì?",
+   "img": "🦀",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Its old shell."
+    },
+    {
+     "text": "A hat."
+    },
+    {
+     "text": "A box."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-snake-skin-q3",
+   "type": "choice",
+   "prompt": "What does a caterpillar turn into?",
+   "promptVi": "Sâu bướm biến thành gì?",
+   "img": "🐛",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🦀"
+    },
+    {
+     "img": "🐍"
+    },
+    {
+     "img": "🦋"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "why"
+}

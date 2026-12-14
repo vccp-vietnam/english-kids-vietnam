@@ -1,0 +1,197 @@
+{
+ "id": "wh-mars-red",
+ "pack": "lib-wh-mars-red",
+ "title": "Why Is Mars Red?",
+ "titleVi": "Vì sao sao Hỏa màu đỏ?",
+ "emoji": "🔴",
+ "level": "g3",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Every planet has its own story. Learning about them helps us take care of our own Earth.",
+  "vi": "Mỗi hành tinh có câu chuyện riêng. Tìm hiểu chúng giúp ta biết quý Trái Đất của mình.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "Mars",
+   "vi": "sao Hỏa",
+   "img": "🔴",
+   "audio": "audio/w-mars.mp3"
+  },
+  {
+   "word": "rust",
+   "vi": "gỉ sét",
+   "img": "🟤",
+   "audio": "audio/w-rust.mp3"
+  },
+  {
+   "word": "dust",
+   "vi": "bụi",
+   "img": "🌪️",
+   "audio": "audio/w-dust.mp3"
+  },
+  {
+   "word": "rover",
+   "vi": "xe tự hành",
+   "img": "🚙",
+   "audio": "audio/w-rover.mp3"
+  },
+  {
+   "word": "robot",
+   "vi": "người máy",
+   "img": "🤖",
+   "audio": "audio/w-robot.mp3"
+  },
+  {
+   "word": "planet",
+   "vi": "hành tinh",
+   "img": "🪐",
+   "audio": "audio/w-planet.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "night",
+   "art": "^🔴 👦🏾 🔭 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Through his telescope, Leo sees a small orange-red dot. \"That's Mars! Why is it red?\"",
+     "vi": "Qua kính thiên văn, Leo thấy một chấm nhỏ màu đỏ cam. \"Sao Hỏa kìa! Sao nó màu đỏ ạ?\"",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "space",
+   "art": "🔴+ 🟤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Mars is covered in dust and rocks that have iron in them,\" says Dr. Kim.",
+     "vi": "\"Sao Hỏa phủ đầy bụi và đá có chứa sắt,\" dì Kim nói.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Over a long time, the iron rusted, like an old bike left in the rain.\"",
+     "vi": "\"Qua thời gian dài, sắt bị gỉ, giống chiếc xe đạp cũ để ngoài mưa.\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "desert",
+   "art": "🌪️+ 🔴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Strong winds blow the red dust everywhere. Sometimes dust storms cover the whole planet!\"",
+     "vi": "\"Gió mạnh thổi bụi đỏ khắp nơi. Đôi khi bão bụi phủ kín cả hành tinh!\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "desert",
+   "art": "🚙+ 🤖",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"How do we know?\" asks Leo. \"Robot rovers drive on Mars and send us pictures.\"",
+     "vi": "\"Sao mình biết ạ?\" Leo hỏi. \"Những chiếc xe tự hành chạy trên sao Hỏa và gửi ảnh về.\"",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "🧊 🔴 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Mars is very cold, and the air is too thin to breathe. It has ice at its poles.\"",
+     "vi": "\"Sao Hỏa rất lạnh, không khí quá loãng không thở được. Ở hai cực có băng.\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "space",
+   "art": "🌍+ 🔴- 👦🏾 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Can people live there?\" \"Not yet. For now, Earth is the best home we have.\"",
+     "vi": "\"Người có sống ở đó được không ạ?\" \"Chưa đâu. Hiện giờ Trái Đất là ngôi nhà tốt nhất của chúng ta.\"",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-mars-red-q1",
+   "type": "choice",
+   "prompt": "Why is Mars red?",
+   "promptVi": "Vì sao sao Hỏa màu đỏ?",
+   "img": "🔴",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It is painted."
+    },
+    {
+     "text": "It is on fire."
+    },
+    {
+     "text": "Its iron-rich dust and rocks rusted."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-mars-red-q2",
+   "type": "choice",
+   "prompt": "What sends us pictures from Mars?",
+   "promptVi": "Cái gì gửi ảnh từ sao Hỏa về?",
+   "img": "🚙",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Clouds."
+    },
+    {
+     "text": "Birds."
+    },
+    {
+     "text": "Robot rovers."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-mars-red-q3",
+   "type": "choice",
+   "prompt": "Can people breathe the air on Mars?",
+   "promptVi": "Người có thở được không khí sao Hỏa không?",
+   "img": "🧑‍🚀",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "No, it is too thin."
+    },
+    {
+     "text": "Yes, easily."
+    },
+    {
+     "text": "Only at night."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "why"
+}

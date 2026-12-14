@@ -1,0 +1,191 @@
+{
+ "id": "k-big-small",
+ "pack": "lib-k-big-small",
+ "title": "Big and Small",
+ "titleVi": "To và nhỏ",
+ "emoji": "🐘",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Big or small, everyone is special.",
+  "vi": "Dù to hay nhỏ, ai cũng đặc biệt.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "big",
+   "vi": "to",
+   "img": "🐘",
+   "audio": "audio/w-big.mp3"
+  },
+  {
+   "word": "small",
+   "vi": "nhỏ",
+   "img": "🐭",
+   "audio": "audio/w-small.mp3"
+  },
+  {
+   "word": "tall",
+   "vi": "cao",
+   "img": "🦒",
+   "audio": "audio/w-tall.mp3"
+  },
+  {
+   "word": "short",
+   "vi": "thấp",
+   "img": "🐢",
+   "audio": "audio/w-short.mp3"
+  },
+  {
+   "word": "long",
+   "vi": "dài",
+   "img": "🐍",
+   "audio": "audio/w-long.mp3"
+  },
+  {
+   "word": "fast",
+   "vi": "nhanh",
+   "img": "🐆",
+   "audio": "audio/w-fast.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "zoo",
+   "art": "🐘+ 🐭-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The elephant is big. The mouse is small.",
+     "vi": "Con voi to. Con chuột nhỏ.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🦒+ 🐢-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The giraffe is tall. The turtle is short.",
+     "vi": "Hươu cao cổ cao. Con rùa thấp.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🐍+ 🐛-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The snake is long. The worm is short.",
+     "vi": "Con rắn dài. Con sâu ngắn.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🐆+ 🐌-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The cheetah is fast. The snail is slow.",
+     "vi": "Con báo chạy nhanh. Con ốc sên chậm.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🐭 🐘 ~🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The mouse and the elephant are friends.",
+     "vi": "Chuột và voi là bạn của nhau.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🧒 📏 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I am small now. One day I will be big!",
+     "vi": "Bây giờ con còn nhỏ. Một ngày con sẽ lớn!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-big-small-q1",
+   "type": "choice",
+   "prompt": "Which one is big?",
+   "promptVi": "Con nào to?",
+   "img": "🐘",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🐘"
+    },
+    {
+     "img": "🐌"
+    },
+    {
+     "img": "🐭"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k-big-small-q2",
+   "type": "choice",
+   "prompt": "Which one is slow?",
+   "promptVi": "Con nào chậm?",
+   "img": "🐌",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐌"
+    },
+    {
+     "img": "🐆"
+    },
+    {
+     "img": "🦒"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k-big-small-q3",
+   "type": "choice",
+   "prompt": "Who are friends?",
+   "promptVi": "Ai là bạn của nhau?",
+   "img": "🤝",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The fish and the bird."
+    },
+    {
+     "text": "The mouse and the elephant."
+    },
+    {
+     "text": "The cat and the snake."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "reader"
+}

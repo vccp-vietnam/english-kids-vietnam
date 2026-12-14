@@ -411,6 +411,90 @@ export const STORIES: StoryMeta[] = [
   "lines": 6
  },
  {
+  "id": "wh-dog-tail",
+  "series": "why",
+  "pack": "lib-wh-dog-tail",
+  "title": "Why Do Dogs Wag Their Tails?",
+  "titleVi": "Vì sao chó vẫy đuôi?",
+  "emoji": "🐕",
+  "level": "k",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "wh-cat-whiskers",
+  "series": "why",
+  "pack": "lib-wh-cat-whiskers",
+  "title": "Why Do Cats Have Whiskers?",
+  "titleVi": "Vì sao mèo có ria?",
+  "emoji": "🐈",
+  "level": "k",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "k-water-please",
+  "series": "values",
+  "pack": "lib-k-water-please",
+  "title": "Water, Please!",
+  "titleVi": "Uống nước nhé!",
+  "emoji": "🥤",
+  "level": "k",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "k-dress-myself",
+  "series": "values",
+  "pack": "lib-k-dress-myself",
+  "title": "I Can Dress Myself",
+  "titleVi": "Con tự mặc quần áo",
+  "emoji": "👕",
+  "level": "k",
+  "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "n-lotus-pond",
+  "series": "nature",
+  "pack": "lib-n-lotus-pond",
+  "title": "At the Pond",
+  "titleVi": "Bên hồ sen",
+  "emoji": "🪷",
+  "level": "k",
+  "originVi": "Truyện thiên nhiên VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "an-little-chick",
+  "series": "animal",
+  "pack": "lib-an-little-chick",
+  "title": "Where Is Mama Hen?",
+  "titleVi": "Mẹ gà đâu rồi?",
+  "emoji": "🐥",
+  "level": "k",
+  "originVi": "Truyện động vật VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 7
+ },
+ {
+  "id": "so-market-mom",
+  "series": "social",
+  "pack": "lib-so-market-mom",
+  "title": "At the Market",
+  "titleVi": "Đi chợ cùng mẹ",
+  "emoji": "🛒",
+  "level": "k",
+  "originVi": "Truyện xã hội VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 6
+ },
+ {
   "id": "r-i-see",
   "series": "reader",
   "pack": "lib-r-i-see",
@@ -443,6 +527,32 @@ export const STORIES: StoryMeta[] = [
   "title": "My Face",
   "titleVi": "Khuôn mặt của tớ",
   "emoji": "😊",
+  "level": "k",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6,
+  "step": 1
+ },
+ {
+  "id": "k-shapes",
+  "series": "reader",
+  "pack": "lib-k-shapes",
+  "title": "Shapes Everywhere",
+  "titleVi": "Hình khối quanh em",
+  "emoji": "🔺",
+  "level": "k",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6,
+  "step": 1
+ },
+ {
+  "id": "k-animal-sounds",
+  "series": "reader",
+  "pack": "lib-k-animal-sounds",
+  "title": "What Do Animals Say?",
+  "titleVi": "Con vật kêu thế nào?",
+  "emoji": "🐄",
   "level": "k",
   "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 6,
@@ -486,6 +596,45 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7,
+  "step": 2
+ },
+ {
+  "id": "k-big-small",
+  "series": "reader",
+  "pack": "lib-k-big-small",
+  "title": "Big and Small",
+  "titleVi": "To và nhỏ",
+  "emoji": "🐘",
+  "level": "k",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6,
+  "step": 2
+ },
+ {
+  "id": "k-my-day",
+  "series": "reader",
+  "pack": "lib-k-my-day",
+  "title": "My Day",
+  "titleVi": "Một ngày của em",
+  "emoji": "🕗",
+  "level": "k",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6,
+  "step": 2
+ },
+ {
+  "id": "k-weather",
+  "series": "reader",
+  "pack": "lib-k-weather",
+  "title": "What's the Weather?",
+  "titleVi": "Thời tiết thế nào?",
+  "emoji": "🌦️",
+  "level": "k",
+  "originVi": "Sách tập đọc VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6,
   "step": 2
  },
  {
@@ -919,6 +1068,30 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
   "pages": 6,
   "lines": 8
+ },
+ {
+  "id": "wh-stars",
+  "series": "why",
+  "pack": "lib-wh-stars",
+  "title": "Why Do Stars Twinkle?",
+  "titleVi": "Vì sao các vì sao lấp lánh?",
+  "emoji": "⭐",
+  "level": "g1",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 7
+ },
+ {
+  "id": "wh-water",
+  "series": "why",
+  "pack": "lib-wh-water",
+  "title": "Why Do We Need Water?",
+  "titleVi": "Vì sao chúng ta cần nước?",
+  "emoji": "💧",
+  "level": "g1",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 7
  },
  {
   "id": "r-at-the-zoo",
@@ -1439,6 +1612,30 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
   "pages": 7,
   "lines": 10
+ },
+ {
+  "id": "wh-hibernate",
+  "series": "why",
+  "pack": "lib-wh-hibernate",
+  "title": "Why Do Some Animals Sleep All Winter?",
+  "titleVi": "Vì sao có con vật ngủ suốt mùa đông?",
+  "emoji": "🐻",
+  "level": "g2",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 8
+ },
+ {
+  "id": "wh-snake-skin",
+  "series": "why",
+  "pack": "lib-wh-snake-skin",
+  "title": "Why Do Snakes Shed Their Skin?",
+  "titleVi": "Vì sao rắn lột da?",
+  "emoji": "🐍",
+  "level": "g2",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 7
  },
  {
   "id": "r-busy-day",
@@ -2056,6 +2253,30 @@ export const STORIES: StoryMeta[] = [
   "lines": 10
  },
  {
+  "id": "wh-fingerprints",
+  "series": "why",
+  "pack": "lib-wh-fingerprints",
+  "title": "Why Do We Have Fingerprints?",
+  "titleVi": "Vì sao ta có vân tay?",
+  "emoji": "🖐️",
+  "level": "g3",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 9
+ },
+ {
+  "id": "wh-mars-red",
+  "series": "why",
+  "pack": "lib-wh-mars-red",
+  "title": "Why Is Mars Red?",
+  "titleVi": "Vì sao sao Hỏa màu đỏ?",
+  "emoji": "🔴",
+  "level": "g3",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 7
+ },
+ {
   "id": "ugly-duckling",
   "series": "fairy",
   "pack": "lib-ugly-duckling",
@@ -2632,6 +2853,18 @@ export const STORIES: StoryMeta[] = [
   "lines": 10
  },
  {
+  "id": "wh-glow",
+  "series": "why",
+  "pack": "lib-wh-glow",
+  "title": "Why Do Some Animals Glow?",
+  "titleVi": "Vì sao có con vật phát sáng?",
+  "emoji": "✨",
+  "level": "g4",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 10
+ },
+ {
   "id": "emperor-clothes",
   "series": "fairy",
   "pack": "lib-emperor-clothes",
@@ -3110,5 +3343,17 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
   "pages": 6,
   "lines": 14
+ },
+ {
+  "id": "wh-vaccines",
+  "series": "why",
+  "pack": "lib-wh-vaccines",
+  "title": "How Do Vaccines Work?",
+  "titleVi": "Vắc-xin hoạt động như thế nào?",
+  "emoji": "💉",
+  "level": "g5",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 10
  }
 ];

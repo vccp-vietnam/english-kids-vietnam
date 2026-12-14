@@ -1,0 +1,185 @@
+{
+ "id": "k-shapes",
+ "pack": "lib-k-shapes",
+ "title": "Shapes Everywhere",
+ "titleVi": "Hình khối quanh em",
+ "emoji": "🔺",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Look around. Shapes are everywhere!",
+  "vi": "Nhìn quanh nhé. Hình khối ở khắp nơi!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "circle",
+   "vi": "hình tròn",
+   "img": "⚪",
+   "audio": "audio/w-circle.mp3"
+  },
+  {
+   "word": "square",
+   "vi": "hình vuông",
+   "img": "🟥",
+   "audio": "audio/w-square.mp3"
+  },
+  {
+   "word": "triangle",
+   "vi": "hình tam giác",
+   "img": "🔺",
+   "audio": "audio/w-triangle.mp3"
+  },
+  {
+   "word": "star",
+   "vi": "ngôi sao",
+   "img": "⭐",
+   "audio": "audio/w-star.mp3"
+  },
+  {
+   "word": "heart",
+   "vi": "trái tim",
+   "img": "❤️",
+   "audio": "audio/w-heart.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "sky",
+   "art": "^☀️+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun is a circle.",
+     "vi": "Mặt trời là hình tròn.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🖼️+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The window is a square.",
+     "vi": "Cửa sổ là hình vuông.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🍕+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The pizza is a triangle.",
+     "vi": "Miếng pizza là hình tam giác.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^⭐+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The star is a star!",
+     "vi": "Ngôi sao là hình ngôi sao!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "💌+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The card has a heart.",
+     "vi": "Tấm thiệp có hình trái tim.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧒 🔺 ⚪ 🟥 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I see shapes everywhere!",
+     "vi": "Con thấy hình khối ở khắp nơi!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-shapes-q1",
+   "type": "choice",
+   "prompt": "What shape is the sun?",
+   "promptVi": "Mặt trời là hình gì?",
+   "img": "☀️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🔺"
+    },
+    {
+     "img": "⚪"
+    },
+    {
+     "img": "🟥"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-shapes-q2",
+   "type": "choice",
+   "prompt": "What shape is the pizza?",
+   "promptVi": "Miếng pizza là hình gì?",
+   "img": "🍕",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "⚪"
+    },
+    {
+     "img": "⭐"
+    },
+    {
+     "img": "🔺"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-shapes-q3",
+   "type": "choice",
+   "prompt": "What is on the card?",
+   "promptVi": "Trên tấm thiệp có hình gì?",
+   "img": "💌",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "❤️"
+    },
+    {
+     "img": "⚪"
+    },
+    {
+     "img": "🟥"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "reader"
+}

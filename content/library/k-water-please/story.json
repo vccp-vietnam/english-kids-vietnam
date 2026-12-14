@@ -1,0 +1,191 @@
+{
+ "id": "k-water-please",
+ "pack": "lib-k-water-please",
+ "title": "Water, Please!",
+ "titleVi": "Uống nước nhé!",
+ "emoji": "🥤",
+ "level": "k",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Drink water every day. Your body will thank you!",
+  "vi": "Uống nước mỗi ngày nhé. Cơ thể con sẽ cảm ơn con!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "bottle",
+   "vi": "bình nước",
+   "img": "🍼",
+   "audio": "audio/w-bottle.mp3"
+  },
+  {
+   "word": "thirsty",
+   "vi": "khát",
+   "img": "🥵",
+   "audio": "audio/w-thirsty.mp3"
+  },
+  {
+   "word": "sip",
+   "vi": "nhấp từng ngụm",
+   "img": "🥤",
+   "audio": "audio/w-sip.mp3"
+  },
+  {
+   "word": "healthy",
+   "vi": "khỏe mạnh",
+   "img": "💪",
+   "audio": "audio/w-healthy.mp3"
+  },
+  {
+   "word": "sugar",
+   "vi": "đường",
+   "img": "🍬",
+   "audio": "audio/w-sugar.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "👦🏾 ⚽ ^☀️ 🥵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo runs and runs. He is hot and thirsty.",
+     "vi": "Leo chạy và chạy. Bạn ấy nóng và khát.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 🥤 🍬 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo wants a sweet drink.",
+     "vi": "Leo muốn uống nước ngọt.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👩‍🏫 💧+ 👦🏾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Water is best!\" says Miss Hoa.",
+     "vi": "\"Nước lọc là tốt nhất!\" cô Hoa nói.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 💧 ~😌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo drinks some water. Sip, sip, sip. Ahh!",
+     "vi": "Leo uống nước. Từng ngụm, từng ngụm. A, đã quá!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 💪 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now he feels fresh and strong.",
+     "vi": "Giờ bạn ấy thấy mát và khỏe.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 👧 🧒 💧 💧 ~👍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Every day, Leo brings his water bottle to school.",
+     "vi": "Ngày nào Leo cũng mang bình nước đến trường.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-water-please-q1",
+   "type": "choice",
+   "prompt": "How does Leo feel after running?",
+   "promptVi": "Chạy xong Leo thấy thế nào?",
+   "img": "🥵",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Cold."
+    },
+    {
+     "text": "Sleepy."
+    },
+    {
+     "text": "Hot and thirsty."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-water-please-q2",
+   "type": "choice",
+   "prompt": "What is the best drink?",
+   "promptVi": "Thức uống nào tốt nhất?",
+   "img": "💧",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Soda."
+    },
+    {
+     "text": "Water."
+    },
+    {
+     "text": "Candy."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-water-please-q3",
+   "type": "choice",
+   "prompt": "What does Leo bring to school?",
+   "promptVi": "Leo mang gì đến trường?",
+   "img": "🎒",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "His water bottle."
+    },
+    {
+     "text": "A cake."
+    },
+    {
+     "text": "A toy car."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "values"
+}
