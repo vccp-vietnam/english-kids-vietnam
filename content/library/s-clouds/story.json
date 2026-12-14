@@ -1,0 +1,209 @@
+{
+ "id": "s-clouds",
+ "pack": "lib-s-clouds",
+ "title": "Clouds in the Sky",
+ "titleVi": "Những đám mây",
+ "emoji": "☁️",
+ "level": "g2",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Clouds are made of tiny drops of water. Their shapes can tell us about the weather.",
+  "vi": "Mây được tạo từ những giọt nước li ti. Hình dạng của mây cho ta biết về thời tiết.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "cloud",
+   "vi": "đám mây",
+   "img": "☁️",
+   "audio": "audio/w-cloud.mp3"
+  },
+  {
+   "word": "drop",
+   "vi": "giọt",
+   "img": "💧",
+   "audio": "audio/w-drop.mp3"
+  },
+  {
+   "word": "fluffy",
+   "vi": "bông xốp",
+   "img": "🐑",
+   "audio": "audio/w-fluffy.mp3"
+  },
+  {
+   "word": "storm",
+   "vi": "bão, giông",
+   "img": "⛈️",
+   "audio": "audio/w-storm.mp3"
+  },
+  {
+   "word": "fog",
+   "vi": "sương mù",
+   "img": "🌫️",
+   "audio": "audio/w-fog.mp3"
+  },
+  {
+   "word": "shape",
+   "vi": "hình dạng",
+   "img": "🔷",
+   "audio": "audio/w-shape.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "👧🏼 👦🏾 ☁️+ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia and Leo lie on the grass and look up at the clouds.",
+     "vi": "Mia và Leo nằm trên cỏ ngắm mây.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That cloud looks like a sheep!\" says Mia.",
+     "vi": "\"Đám mây kia giống con cừu!\" Mia nói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "👩‍🔬 🫖 ^💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Dr. Kim boils water. Steam goes up.",
+     "vi": "Tiến sĩ Kim đun nước. Hơi nước bốc lên.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Clouds are made the same way. Warm water goes up into the sky.\"",
+     "vi": "\"Mây cũng hình thành như vậy. Nước ấm bay lên trời.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Up high, it is cold. The water turns into tiny drops.\"",
+     "vi": "\"Trên cao thì lạnh. Nước thành những giọt li ti.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Lots of tiny drops make a cloud!\"",
+     "vi": "\"Nhiều giọt li ti tạo thành mây!\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "☁️+ ^☀️ ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Big, fluffy, white clouds mean a nice day.",
+     "vi": "Mây trắng to, bông xốp là trời đẹp.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "⛈️+ ^⚡ 👦🏾 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tall, dark clouds bring storms and rain.",
+     "vi": "Mây đen cao và dày mang giông và mưa.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🌫️+ 👧🏼 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Fog is a cloud near the ground!",
+     "vi": "Sương mù là đám mây sát mặt đất!",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am walking in a cloud!\" laughs Mia.",
+     "vi": "\"Tớ đang đi trong mây!\" Mia cười.",
+     "audio": "audio/l10.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-clouds-q1",
+   "type": "choice",
+   "prompt": "What are clouds made of?",
+   "promptVi": "Mây được tạo từ gì?",
+   "img": "☁️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Tiny drops of water."
+    },
+    {
+     "text": "Cotton."
+    },
+    {
+     "text": "Smoke."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-clouds-q2",
+   "type": "choice",
+   "prompt": "Dark, tall clouds bring...",
+   "promptVi": "Mây đen, cao mang đến…",
+   "img": "⛈️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "☀️"
+    },
+    {
+     "img": "🌈"
+    },
+    {
+     "img": "⛈️"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-clouds-q3",
+   "type": "choice",
+   "prompt": "What is fog?",
+   "promptVi": "Sương mù là gì?",
+   "img": "🌫️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A cloud near the ground."
+    },
+    {
+     "text": "A big wave."
+    },
+    {
+     "text": "Snow."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

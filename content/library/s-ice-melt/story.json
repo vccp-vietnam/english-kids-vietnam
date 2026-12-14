@@ -1,0 +1,176 @@
+{
+ "id": "s-ice-melt",
+ "pack": "lib-s-ice-melt",
+ "title": "The Melting Ice",
+ "titleVi": "Viên đá tan",
+ "emoji": "🧊",
+ "level": "k",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Ice melts into water when it gets warm.",
+  "vi": "Nước đá gặp ấm sẽ tan thành nước.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "ice",
+   "vi": "nước đá",
+   "img": "🧊",
+   "audio": "audio/w-ice.mp3"
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "melt",
+   "vi": "tan chảy",
+   "img": "🫠",
+   "audio": "audio/w-melt.mp3"
+  },
+  {
+   "word": "sun",
+   "vi": "mặt trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3"
+  },
+  {
+   "word": "cold",
+   "vi": "lạnh",
+   "img": "🥶",
+   "audio": "audio/w-cold.mp3"
+  },
+  {
+   "word": "freezer",
+   "vi": "ngăn đá",
+   "img": "🧊",
+   "audio": "audio/w-freezer.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "👧🏼 🧊+ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia has an ice cube. It is cold and hard.",
+     "vi": "Mia có một viên đá. Viên đá lạnh và cứng.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👧🏼 🧊 ^☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia puts it in the sun.",
+     "vi": "Mia đặt nó ra chỗ nắng.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👧🏼 💧+ ^☀️ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Look! The ice is melting. Drip, drip!",
+     "vi": "Nhìn kìa! Viên đá đang tan. Tí tách!",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now it is water.",
+     "vi": "Giờ nó thành nước rồi.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "👧🏼 💧 🧊+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia puts the water in the freezer.",
+     "vi": "Mia cho nước vào ngăn đá.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next day... it is ice again!",
+     "vi": "Hôm sau... nó lại thành nước đá!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-ice-melt-q1",
+   "type": "choice",
+   "prompt": "Is ice hot or cold?",
+   "promptVi": "Nước đá nóng hay lạnh?",
+   "img": "🧊",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🥶"
+    },
+    {
+     "img": "🥵"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-ice-melt-q2",
+   "type": "choice",
+   "prompt": "Where does the ice melt?",
+   "promptVi": "Viên đá tan ở đâu?",
+   "img": "🧊",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "❄️"
+    },
+    {
+     "img": "☀️"
+    },
+    {
+     "img": "🌙"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-ice-melt-q3",
+   "type": "choice",
+   "prompt": "What does ice become?",
+   "promptVi": "Nước đá biến thành gì?",
+   "img": "🫠",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "💧"
+    },
+    {
+     "img": "🌳"
+    },
+    {
+     "img": "🔥"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

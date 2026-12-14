@@ -1,0 +1,179 @@
+{
+ "id": "s-loud-quiet",
+ "pack": "lib-s-loud-quiet",
+ "title": "Loud and Quiet",
+ "titleVi": "To và nhỏ",
+ "emoji": "🔊",
+ "level": "k",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Some sounds are loud, some are quiet. Listen carefully!",
+  "vi": "Có tiếng to, có tiếng nhỏ. Hãy lắng nghe thật kỹ!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "loud",
+   "vi": "to, ồn",
+   "img": "🔊",
+   "audio": "audio/w-loud.mp3"
+  },
+  {
+   "word": "quiet",
+   "vi": "nhỏ, khẽ",
+   "img": "🤫",
+   "audio": "audio/w-quiet.mp3"
+  },
+  {
+   "word": "drum",
+   "vi": "cái trống",
+   "img": "🥁",
+   "audio": "audio/w-drum.mp3"
+  },
+  {
+   "word": "bell",
+   "vi": "cái chuông",
+   "img": "🔔",
+   "audio": "audio/w-bell.mp3"
+  },
+  {
+   "word": "listen",
+   "vi": "lắng nghe",
+   "img": "👂",
+   "audio": "audio/w-listen.mp3"
+  },
+  {
+   "word": "ear",
+   "vi": "tai",
+   "img": "👂",
+   "audio": "audio/w-ear.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👦 🥁+ ^💥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh hits the drum. Boom, boom! It is loud.",
+     "vi": "Minh đánh trống. Bùm, bùm! Tiếng to quá.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👧 🔔 ^🎵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan rings a little bell. Ting, ting. It is quiet.",
+     "vi": "Lan rung chiếc chuông nhỏ. Leng keng. Tiếng nhỏ thôi.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🚒+ ^🔊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A fire truck goes by. Nee-naw! So loud!",
+     "vi": "Xe cứu hỏa chạy qua. Í o! To quá!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🧒 🐱 ^🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The cat walks. Shh. Very, very quiet.",
+     "vi": "Con mèo bước đi. Suỵt. Rất, rất khẽ.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🧒 ~😴 🛏️+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Baby An is sleeping. Let's be quiet!",
+     "vi": "Em An đang ngủ. Mình nói khẽ thôi nhé!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-loud-quiet-q1",
+   "type": "choice",
+   "prompt": "Which one is loud?",
+   "promptVi": "Cái nào kêu to?",
+   "img": "🔊",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🐱"
+    },
+    {
+     "img": "🥁"
+    },
+    {
+     "img": "🌙"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-loud-quiet-q2",
+   "type": "choice",
+   "prompt": "Which one is quiet?",
+   "promptVi": "Cái nào kêu nhỏ?",
+   "img": "🤫",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🚒"
+    },
+    {
+     "img": "🐱"
+    },
+    {
+     "img": "🥁"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-loud-quiet-q3",
+   "type": "choice",
+   "prompt": "What do we hear with?",
+   "promptVi": "Chúng ta nghe bằng gì?",
+   "img": "👂",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👂"
+    },
+    {
+     "img": "👃"
+    },
+    {
+     "img": "🦶"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

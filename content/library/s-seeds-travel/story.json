@@ -1,0 +1,203 @@
+{
+ "id": "s-seeds-travel",
+ "pack": "lib-s-seeds-travel",
+ "title": "How Seeds Travel",
+ "titleVi": "Hạt giống đi du lịch",
+ "emoji": "🌰",
+ "level": "g1",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Seeds travel in many ways to find a new home.",
+  "vi": "Hạt giống đi nhiều cách để tìm nhà mới.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "seed",
+   "vi": "hạt giống",
+   "img": "🌰",
+   "audio": "audio/w-seed.mp3"
+  },
+  {
+   "word": "wind",
+   "vi": "gió",
+   "img": "🌬️",
+   "audio": "audio/w-wind.mp3"
+  },
+  {
+   "word": "float",
+   "vi": "nổi",
+   "img": "🛟",
+   "audio": "audio/w-float.mp3"
+  },
+  {
+   "word": "stick",
+   "vi": "dính",
+   "img": "🧷",
+   "audio": "audio/w-stick.mp3"
+  },
+  {
+   "word": "fruit",
+   "vi": "quả",
+   "img": "🍎",
+   "audio": "audio/w-fruit.mp3"
+  },
+  {
+   "word": "grow",
+   "vi": "mọc, lớn lên",
+   "img": "🌱",
+   "audio": "audio/w-grow.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "👴 👦 🌼+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba and Minh look at a dandelion.",
+     "vi": "Ông Ba và Minh ngắm một bông bồ công anh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Plants can't walk. How do seeds move?\" asks Minh.",
+     "vi": "\"Cây không đi được. Hạt di chuyển thế nào ạ?\" Minh hỏi.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👦 🌼 ^🌬️ ^✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh blows. Whoosh! The seeds fly in the wind.",
+     "vi": "Minh thổi. Phù! Những hạt bay theo gió.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "🌴+ 🥥 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A coconut falls into the sea. It floats far away.",
+     "vi": "Một quả dừa rơi xuống biển. Nó trôi đi rất xa.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐕 👴 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Some seeds stick to a dog's fur, like tiny hooks.",
+     "vi": "Có loại hạt dính vào lông chó như những chiếc móc nhỏ.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐦 🍒 ^🌰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A bird eats a fruit. Later, the seed drops far away.",
+     "vi": "Chim ăn quả. Sau đó hạt rơi xuống ở nơi xa.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👦 🌱+ 👴 ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Wind, water and animals help seeds travel.",
+     "vi": "Gió, nước và con vật giúp hạt đi xa.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the seeds grow into new plants!",
+     "vi": "Rồi hạt mọc thành cây mới!",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-seeds-travel-q1",
+   "type": "choice",
+   "prompt": "What helps the dandelion seeds fly?",
+   "promptVi": "Cái gì giúp hạt bồ công anh bay?",
+   "img": "🌼",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🪨"
+    },
+    {
+     "img": "🌬️"
+    },
+    {
+     "img": "🔥"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-seeds-travel-q2",
+   "type": "choice",
+   "prompt": "How does the coconut travel?",
+   "promptVi": "Quả dừa đi bằng cách nào?",
+   "img": "🥥",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐕"
+    },
+    {
+     "img": "🚗"
+    },
+    {
+     "img": "🌊"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-seeds-travel-q3",
+   "type": "choice",
+   "prompt": "Seeds grow into...",
+   "promptVi": "Hạt mọc thành…",
+   "img": "🌰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🌱"
+    },
+    {
+     "img": "🪨"
+    },
+    {
+     "img": "🐦"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

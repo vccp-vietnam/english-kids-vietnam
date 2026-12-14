@@ -1,0 +1,182 @@
+{
+ "id": "s-living-things",
+ "pack": "lib-s-living-things",
+ "title": "Alive or Not?",
+ "titleVi": "Sống hay không sống?",
+ "emoji": "🌱",
+ "level": "g1",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Living things eat, grow and make babies.",
+  "vi": "Vật sống thì ăn, lớn lên và sinh sản.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "alive",
+   "vi": "sống",
+   "img": "💚",
+   "audio": "audio/w-alive.mp3"
+  },
+  {
+   "word": "eat",
+   "vi": "ăn",
+   "img": "🍽️",
+   "audio": "audio/w-eat.mp3"
+  },
+  {
+   "word": "grow",
+   "vi": "lớn lên",
+   "img": "📏",
+   "audio": "audio/w-grow.mp3"
+  },
+  {
+   "word": "rock",
+   "vi": "hòn đá",
+   "img": "🪨",
+   "audio": "audio/w-rock.mp3"
+  },
+  {
+   "word": "baby",
+   "vi": "con non",
+   "img": "🐣",
+   "audio": "audio/w-baby.mp3"
+  },
+  {
+   "word": "breathe",
+   "vi": "thở",
+   "img": "🌬️",
+   "audio": "audio/w-breathe.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "👩‍🏫 🧒 👧🏼 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Miss Hoa asks, \"Is it alive?\"",
+     "vi": "Cô Hoa hỏi: \"Nó có sống không?\"",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🐶+ 🍖 ~💚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A dog eats, grows and breathes. A dog is alive.",
+     "vi": "Con chó ăn, lớn lên và thở. Con chó là vật sống.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🌳+ 💧 ^☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A tree drinks water and grows tall. A tree is alive too!",
+     "vi": "Cái cây uống nước và lớn lên. Cái cây cũng là vật sống!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🪨+ ~😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A rock does not eat. It does not grow. A rock is not alive.",
+     "vi": "Hòn đá không ăn. Nó không lớn. Hòn đá không phải vật sống.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧸 🧒 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Is my teddy bear alive?\" asks An.",
+     "vi": "\"Gấu bông của con có sống không ạ?\" An hỏi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, but you love it very much!\" says Mia.",
+     "vi": "\"Không, nhưng cậu rất yêu nó mà!\" Mia nói.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-living-things-q1",
+   "type": "choice",
+   "prompt": "Is a tree alive?",
+   "promptVi": "Cái cây có sống không?",
+   "img": "🌳",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "👎"
+    },
+    {
+     "img": "👍"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-living-things-q2",
+   "type": "choice",
+   "prompt": "Which one is not alive?",
+   "promptVi": "Cái nào không phải vật sống?",
+   "img": "🤔",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🪨"
+    },
+    {
+     "img": "🌳"
+    },
+    {
+     "img": "🐶"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-living-things-q3",
+   "type": "choice",
+   "prompt": "Living things...",
+   "promptVi": "Vật sống thì…",
+   "img": "💚",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "eat and grow."
+    },
+    {
+     "text": "never change."
+    },
+    {
+     "text": "are made of rock."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

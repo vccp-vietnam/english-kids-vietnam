@@ -1,0 +1,191 @@
+{
+ "id": "s-animal-coats",
+ "pack": "lib-s-animal-coats",
+ "title": "Fur, Feathers and Scales",
+ "titleVi": "Lông mao, lông vũ và vảy",
+ "emoji": "🦔",
+ "level": "k",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Animals have different coats. Each coat helps them live.",
+  "vi": "Mỗi con vật có một lớp áo khác nhau. Lớp áo giúp chúng sống tốt.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "fur",
+   "vi": "lông mao",
+   "img": "🐻",
+   "audio": "audio/w-fur.mp3"
+  },
+  {
+   "word": "feather",
+   "vi": "lông vũ",
+   "img": "🪶",
+   "audio": "audio/w-feather.mp3"
+  },
+  {
+   "word": "scale",
+   "vi": "vảy",
+   "img": "🐟",
+   "audio": "audio/w-scale.mp3"
+  },
+  {
+   "word": "shell",
+   "vi": "mai, vỏ",
+   "img": "🐢",
+   "audio": "audio/w-shell.mp3"
+  },
+  {
+   "word": "soft",
+   "vi": "mềm",
+   "img": "☁️",
+   "audio": "audio/w-soft.mp3"
+  },
+  {
+   "word": "warm",
+   "vi": "ấm",
+   "img": "🧣",
+   "audio": "audio/w-warm.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "zoo",
+   "art": "🧒 👩‍🏫 🐑+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An goes to the zoo with Miss Hoa.",
+     "vi": "An đi sở thú cùng cô Hoa.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sheep has fur. Soft, warm fur!",
+     "vi": "Con cừu có lông mao. Lông mềm và ấm!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🧒 🦜+ ^🪶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The bird has feathers. Feathers help it fly.",
+     "vi": "Con chim có lông vũ. Lông vũ giúp chim bay.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🧒 🐟+ 🐟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The fish has scales. Scales are smooth and wet.",
+     "vi": "Con cá có vảy. Vảy trơn và ướt.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🧒 🐢+ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The turtle has a hard shell. It is a little house!",
+     "vi": "Con rùa có mai cứng. Đó là một ngôi nhà nhỏ!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🧒 ~🤔 🧥+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"What do I have?\" says An.",
+     "vi": "\"Thế con có gì ạ?\" An hỏi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You have skin. And you have a coat!\" says Miss Hoa.",
+     "vi": "\"Con có da. Và con có áo khoác nữa!\" cô Hoa nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-animal-coats-q1",
+   "type": "choice",
+   "prompt": "Who has feathers?",
+   "promptVi": "Con nào có lông vũ?",
+   "img": "🪶",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🐑"
+    },
+    {
+     "img": "🦜"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-animal-coats-q2",
+   "type": "choice",
+   "prompt": "Who has scales?",
+   "promptVi": "Con nào có vảy?",
+   "img": "🐟",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🐢"
+    },
+    {
+     "img": "🐑"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-animal-coats-q3",
+   "type": "choice",
+   "prompt": "Who has a hard shell?",
+   "promptVi": "Con nào có mai cứng?",
+   "img": "🐢",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐢"
+    },
+    {
+     "img": "🦜"
+    },
+    {
+     "img": "🐑"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

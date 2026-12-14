@@ -183,6 +183,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 6
  },
  {
+  "id": "s-animal-coats",
+  "series": "science",
+  "pack": "lib-s-animal-coats",
+  "title": "Fur, Feathers and Scales",
+  "titleVi": "Lông mao, lông vũ và vảy",
+  "emoji": "🦔",
+  "level": "k",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 7
+ },
+ {
+  "id": "s-loud-quiet",
+  "series": "science",
+  "pack": "lib-s-loud-quiet",
+  "title": "Loud and Quiet",
+  "titleVi": "To và nhỏ",
+  "emoji": "🔊",
+  "level": "k",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 5
+ },
+ {
+  "id": "s-ice-melt",
+  "series": "science",
+  "pack": "lib-s-ice-melt",
+  "title": "The Melting Ice",
+  "titleVi": "Viên đá tan",
+  "emoji": "🧊",
+  "level": "k",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 6
+ },
+ {
   "id": "r-i-see",
   "series": "reader",
   "pack": "lib-r-i-see",
@@ -465,6 +501,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 6
  },
  {
+  "id": "s-seeds-travel",
+  "series": "science",
+  "pack": "lib-s-seeds-travel",
+  "title": "How Seeds Travel",
+  "titleVi": "Hạt giống đi du lịch",
+  "emoji": "🌰",
+  "level": "g1",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 8
+ },
+ {
+  "id": "s-frog-life",
+  "series": "science",
+  "pack": "lib-s-frog-life",
+  "title": "From Tadpole to Frog",
+  "titleVi": "Từ nòng nọc thành ếch",
+  "emoji": "🐸",
+  "level": "g1",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 9
+ },
+ {
+  "id": "s-living-things",
+  "series": "science",
+  "pack": "lib-s-living-things",
+  "title": "Alive or Not?",
+  "titleVi": "Sống hay không sống?",
+  "emoji": "🌱",
+  "level": "g1",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 6
+ },
+ {
   "id": "r-at-the-zoo",
   "series": "reader",
   "pack": "lib-r-at-the-zoo",
@@ -743,6 +815,42 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
   "pages": 6,
   "lines": 6
+ },
+ {
+  "id": "s-clouds",
+  "series": "science",
+  "pack": "lib-s-clouds",
+  "title": "Clouds in the Sky",
+  "titleVi": "Những đám mây",
+  "emoji": "☁️",
+  "level": "g2",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 10
+ },
+ {
+  "id": "s-teeth",
+  "series": "science",
+  "pack": "lib-s-teeth",
+  "title": "Our Busy Teeth",
+  "titleVi": "Những chiếc răng chăm chỉ",
+  "emoji": "🦷",
+  "level": "g2",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 9
+ },
+ {
+  "id": "s-sun-star",
+  "series": "science",
+  "pack": "lib-s-sun-star",
+  "title": "The Sun Is a Star",
+  "titleVi": "Mặt Trời là một ngôi sao",
+  "emoji": "☀️",
+  "level": "g2",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 9
  },
  {
   "id": "r-busy-day",
@@ -1096,6 +1204,54 @@ export const STORIES: StoryMeta[] = [
   "lines": 13
  },
  {
+  "id": "s-heart",
+  "series": "science",
+  "pack": "lib-s-heart",
+  "title": "Your Hard-Working Heart",
+  "titleVi": "Trái tim chăm chỉ",
+  "emoji": "❤️",
+  "level": "g3",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 20
+ },
+ {
+  "id": "s-ants",
+  "series": "science",
+  "pack": "lib-s-ants",
+  "title": "Ant City",
+  "titleVi": "Thành phố của loài kiến",
+  "emoji": "🐜",
+  "level": "g3",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 17
+ },
+ {
+  "id": "s-simple-machines",
+  "series": "science",
+  "pack": "lib-s-simple-machines",
+  "title": "Simple Machines",
+  "titleVi": "Những cỗ máy đơn giản",
+  "emoji": "⚙️",
+  "level": "g3",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 20
+ },
+ {
+  "id": "s-rocks",
+  "series": "science",
+  "pack": "lib-s-rocks",
+  "title": "Rocks Tell Stories",
+  "titleVi": "Những hòn đá biết kể chuyện",
+  "emoji": "🪨",
+  "level": "g3",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 19
+ },
+ {
   "id": "ugly-duckling",
   "series": "fairy",
   "pack": "lib-ugly-duckling",
@@ -1408,6 +1564,54 @@ export const STORIES: StoryMeta[] = [
   "lines": 14
  },
  {
+  "id": "s-mangroves",
+  "series": "science",
+  "pack": "lib-s-mangroves",
+  "title": "The Mangrove Forest",
+  "titleVi": "Rừng ngập mặn",
+  "emoji": "🌳",
+  "level": "g4",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 24
+ },
+ {
+  "id": "s-microscope",
+  "series": "science",
+  "pack": "lib-s-microscope",
+  "title": "The Tiny World",
+  "titleVi": "Thế giới tí hon",
+  "emoji": "🔬",
+  "level": "g4",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 22
+ },
+ {
+  "id": "s-tides",
+  "series": "science",
+  "pack": "lib-s-tides",
+  "title": "Why the Sea Comes and Goes",
+  "titleVi": "Vì sao nước biển lên xuống",
+  "emoji": "🌊",
+  "level": "g4",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 22
+ },
+ {
+  "id": "s-bats",
+  "series": "science",
+  "pack": "lib-s-bats",
+  "title": "Seeing with Sound",
+  "titleVi": "Nhìn bằng âm thanh",
+  "emoji": "🦇",
+  "level": "g4",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 21
+ },
+ {
   "id": "emperor-clothes",
   "series": "fairy",
   "pack": "lib-emperor-clothes",
@@ -1670,5 +1874,41 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Truyện động vật VietKids English tự sáng tác",
   "pages": 5,
   "lines": 16
+ },
+ {
+  "id": "s-climate",
+  "series": "science",
+  "pack": "lib-s-climate",
+  "title": "Our Warming Planet",
+  "titleVi": "Hành tinh đang nóng lên",
+  "emoji": "🌡️",
+  "level": "g5",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 26
+ },
+ {
+  "id": "s-space-station",
+  "series": "science",
+  "pack": "lib-s-space-station",
+  "title": "Life on a Space Station",
+  "titleVi": "Cuộc sống trên trạm vũ trụ",
+  "emoji": "🛰️",
+  "level": "g5",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 23
+ },
+ {
+  "id": "s-brain",
+  "series": "science",
+  "pack": "lib-s-brain",
+  "title": "Your Busy Brain",
+  "titleVi": "Bộ não bận rộn",
+  "emoji": "🧠",
+  "level": "g5",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 23
  }
 ];
