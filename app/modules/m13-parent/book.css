@@ -75,3 +75,12 @@
 .bk-stars button { flex: 1; font-size: 28px; padding: 6px 0; border-radius: 12px; border: 1.5px solid var(--bk-line); background: #fff; cursor: pointer; filter: grayscale(.8); opacity: .7; }
 .bk-stars button.on { filter: none; opacity: 1; border-color: var(--bk-accent); background: #fff8e6; }
 .bk-input { display: block; width: 100%; box-sizing: border-box; margin: 6px 0; padding: 10px 12px; border-radius: 12px; border: 1.5px solid var(--bk-line); font: 15px var(--font-body); color: var(--bk-ink); background: #fff; }
+/* Chia sẻ app (#/share, Sổ liên lạc → Chia sẻ) */
+.share-card { text-align: center; }
+.share-qr-box { width: min(260px, 72vw); margin: 10px auto 6px; padding: 6px; border-radius: 20px; background: #fff; box-shadow: 0 0 0 3px #7c5cff, 0 6px 18px rgba(31,60,140,.18); }
+.share-qr { display: block; width: 100%; height: auto; }
+.share-link { font-weight: 800; color: #1f4fb0; background: #e8f0ff; border-radius: 99px; padding: 8px 14px; display: inline-block; word-break: break-all; cursor: pointer; user-select: all; font-size: 14px; }
+.share-btns { display: flex; flex-direction: column; gap: 4px; max-width: 340px; margin: 6px auto 0; }
+.share-btns .bk-btn { width: 100%; min-height: 48px; }
+.share-msg { color: #2f6b00; font-weight: 700; margin-top: 8px; }
+.share-tip { font-size: 13px; margin-top: 8px; }

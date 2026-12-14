@@ -26,6 +26,7 @@ import { GiftRoom, GiftButton, startGifts } from '../modules/m17-gifts';
 import { AskMia } from '../modules/m18-tutor';
 import { Labs } from './labs';
 import { About } from './about';
+import { SharePage } from './share';
 import { CopyrightNote, NotOriginalBanner } from './copyright';
 import { InstallScreen, InstallNudge } from './install-ui';
 import { asked as installAsked, platform, isEmbedded } from './install';
@@ -33,7 +34,7 @@ import { OpenInBrowser, InAppBanner, IconTip } from './open-browser';
 import { usedToday, addUsed, grantExtra, overLimit } from './time';
 
 const base = import.meta.env.BASE_URL;
-const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/review/:grade/:k', '/math', '/library', '/library/:id', '/words', '/words/review', '/gifts', '/parent', '/labs', '/about', '/install', '/receive'];
+const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/review/:grade/:k', '/math', '/library', '/library/:id', '/words', '/words/review', '/gifts', '/parent', '/labs', '/about', '/install', '/receive', '/share'];
 ROUTES.forEach((r) => addRoute(r, null, 'm14'));
 
 /** Cổng PIN mở 5 phút cho mỗi lần vào Sổ liên lạc. */
@@ -85,11 +86,11 @@ function App(p: { info: CoreInfo }) {
   // Điều hướng mặc định.
   useEffect(() => {
     if (setUp === null || child === undefined) return;
-    if (!setUp && !['/setup', '/about', '/receive'].includes(path)) return navigate('/about', true);
+    if (!setUp && !['/setup', '/about', '/receive', '/share'].includes(path)) return navigate('/about', true);
     if (setUp && path === '/receive') return navigate('/parent', true);
     if (setUp && (path === '/' || path === '/setup')) return navigate(child ? '/map' : '/who', true);
     // Mở lại app (biểu tượng, tab cũ): luôn bắt đầu từ bản đồ, không nhảy thẳng vào bài đang dở.
-    if (setUp && !launched && !['/labs', '/about', '/install', '/parent'].includes(path)) navigate(child ? '/map' : '/who', true);
+    if (setUp && !launched && !['/labs', '/about', '/install', '/parent', '/share'].includes(path)) navigate(child ? '/map' : '/who', true);
     launched = true;
   }, [setUp, child, path]);
   if (setUp === null || child === undefined) return <div class="scr"><p class="muted">Loading…</p></div>;
@@ -99,14 +100,16 @@ function App(p: { info: CoreInfo }) {
   const go = (to: string) => navigate(to);
   const pick = (c: Child) => { selectChild(c.id); setChild(c); go('/map'); };
   const needChild = (el: (c: Child) => any) => (child ? el(child) : (navigate('/who', true), null));
-  const kidArea = !['/receive', '/install', '/about', '/setup', '/who', '/add', '/parent', '/labs', '/place/:id'].includes(path);
+  const kidArea = !['/receive', '/install', '/about', '/share', '/setup', '/who', '/add', '/parent', '/labs', '/place/:id'].includes(path);
   if (child && kidArea && overLimit(used, s.screenLimitMin)) return <Rest child={child} onMore={() => { grantExtra(child.id, 15, p.info.beta); setUsed(usedToday(child.id, p.info.beta)); }} />;
 
   switch (path) {
     case '/setup':
       return <div class="scr"><SetupWizard onDone={() => { setSetUp(true); navigate('/add', true); }} /></div>;
     case '/about':
-      return setUp ? <About onBack={() => back('/who')} /> : <About onStart={() => go('/setup')} onReceive={() => go('/receive')} />;
+      return setUp ? <About onBack={() => back('/who')} onShare={() => go('/share')} /> : <About onStart={() => go('/setup')} onReceive={() => go('/receive')} onShare={() => go('/share')} />;
+    case '/share':
+      return <SharePage onBack={() => back(setUp ? '/who' : '/about')} />;
     case '/receive':
       return (
         <div class="book">
@@ -123,6 +126,7 @@ function App(p: { info: CoreInfo }) {
           <IconTip />
           <ProfilePicker onPick={pick} onParent={() => go('/parent')} onAdd={() => { parentUntil = 0; go('/add'); }} />
           <button class="about-link" onClick={() => go('/about')}>Giới thiệu: bám sát chương trình Bộ GD&amp;ĐT</button>
+          <button class="about-link" onClick={() => go('/share')}>📤 Chia sẻ app cho bạn bè (mã QR, link)</button>
           <CopyrightNote />
         </div>
       );
