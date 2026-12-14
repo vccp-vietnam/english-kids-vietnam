@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 8982 file, 215 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 9433 file, 218 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -10,6 +10,7 @@
 | 0.19 | content/english/g1-u2-dining-room/audio/ps-cup.mp3 | cup | kah kah and carpet |
 | 0.22 | content/english/g2-u7-kitchen/audio/ps-juice.mp3 | juice | juh juh juhus |
 | 0.22 | content/library/h-wait-turn/audio/w-fair.mp3 | fair | there |
+| 0.22 | content/library/pp-gandhi/audio/w-fair.mp3 | fair | there |
 | 0.22 | content/library/so-rules/audio/w-fair.mp3 | fair | there |
 | 0.25 | content/library/pl-amazon/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/s-plants-need/audio/w-air.mp3 | air | there |
@@ -23,6 +24,7 @@
 | 0.33 | content/english/g5-u6-school-rooms/audio/w-gym.mp3 | gym | jim |
 | 0.33 | content/english/g5-u8-in-our-classroom/audio/p-in.mp3 | in | then |
 | 0.33 | content/library/jungle-book/audio/w-law.mp3 | law | lie |
+| 0.33 | content/library/pp-mandela/audio/w-law.mp3 | law | lie |
 | 0.33 | content/library/r-where-pu/audio/w-in.mp3 | in | then |
 | 0.35 | content/english/g1-u16-home/audio/ps-wash.mp3 | wash | where where we wash |
 | 0.36 | content/english/g1-u1-school-playground/audio/ps-book.mp3 | book | abaya abaya a book |
@@ -207,6 +209,7 @@
 | 0.73 | content/library/honest-woodcutter/audio/w-greedy.mp3 | greedy | grady |
 | 0.73 | content/library/king-midas/audio/w-greedy.mp3 | greedy | a grady |
 | 0.73 | content/library/pl-eiffel/audio/w-steps.mp3 | steps | stapsa |
+| 0.73 | content/library/pp-van-gogh/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/library/r-beach/audio/q1.mp3 | where are pu and lucky | wear a poo and luckies |
 | 0.73 | content/library/r-i-see/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/library/r-where-pu/audio/w-under.mp3 | under | zonder |
