@@ -1,0 +1,191 @@
+{
+ "id": "vn-fish-sign",
+ "pack": "lib-vn-fish-sign",
+ "title": "The Fish Shop Sign",
+ "titleVi": "Treo biển",
+ "emoji": "🐟",
+ "level": "g2",
+ "origin": "Vietnamese fable \"Treo bien\"",
+ "originVi": "Truyện ngụ ngôn Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Think about what each word means. Don't change things just because someone says so.",
+  "vi": "Hãy suy nghĩ ý nghĩa của từng chữ. Đừng thay đổi chỉ vì ai đó nói vậy.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "sign",
+   "vi": "tấm biển",
+   "img": "🪧",
+   "audio": "audio/w-sign.mp3"
+  },
+  {
+   "word": "fresh",
+   "vi": "tươi",
+   "img": "✨",
+   "audio": "audio/w-fresh.mp3"
+  },
+  {
+   "word": "fish",
+   "vi": "con cá",
+   "img": "🐟",
+   "audio": "audio/w-fish.mp3"
+  },
+  {
+   "word": "sell",
+   "vi": "bán",
+   "img": "💰",
+   "audio": "audio/w-sell.mp3"
+  },
+  {
+   "word": "here",
+   "vi": "ở đây",
+   "img": "📍",
+   "audio": "audio/w-here.mp3"
+  },
+  {
+   "word": "laugh",
+   "vi": "cười",
+   "img": "😆",
+   "audio": "audio/w-laugh.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🏪 🪧+ 👨 🐟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A man opens a fish shop. His sign says, \"Fresh fish sold here.\"",
+     "vi": "Một nhà nọ mở hàng bán cá. Tấm biển ghi: \"Ở đây có bán cá tươi.\"",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧑 💬 🪧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A customer says, \"Of course they are fresh! Why write 'fresh'?\" He removes \"fresh.\"",
+     "vi": "Một người khách nói: \"Cá tất nhiên là tươi rồi! Ghi 'tươi' làm gì?\" Ông bỏ chữ \"tươi\".",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "👩 💬 🪧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Another says, \"Of course it is here! Why write 'here'?\" He removes \"here.\"",
+     "vi": "Người khác bảo: \"Tất nhiên là ở đây rồi! Ghi 'ở đây' làm gì?\" Ông bỏ chữ \"ở đây\".",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧓 💬 🪧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Someone says, \"Everyone can see you sell fish!\" He removes \"sold.\"",
+     "vi": "Có người nói: \"Ai chẳng thấy ông bán cá!\" Ông bỏ luôn chữ \"có bán\".",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "👦 💬 🪧 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A boy laughs. \"I can smell fish from far away! Why write 'fish'?\"",
+     "vi": "Một cậu bé cười: \"Đi xa đã ngửi thấy mùi cá rồi! Ghi 'cá' làm gì?\"",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "👨 🪧 🗑️ ~😅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "So the man takes down the whole sign. Now nobody knows what he sells!",
+     "vi": "Thế là ông cất luôn tấm biển. Giờ chẳng ai biết ông bán gì!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-fish-sign-q1",
+   "type": "choice",
+   "prompt": "What does the first sign say?",
+   "promptVi": "Tấm biển đầu tiên ghi gì?",
+   "img": "🪧",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Closed."
+    },
+    {
+     "text": "Cakes."
+    },
+    {
+     "text": "Fresh fish sold here."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-fish-sign-q2",
+   "type": "choice",
+   "prompt": "What does the man do each time?",
+   "promptVi": "Mỗi lần ông làm gì?",
+   "img": "✂️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "He adds a picture."
+    },
+    {
+     "text": "He removes a word."
+    },
+    {
+     "text": "He sells more."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-fish-sign-q3",
+   "type": "choice",
+   "prompt": "What happens at the end?",
+   "promptVi": "Cuối cùng thì sao?",
+   "img": "🗑️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He takes down the whole sign."
+    },
+    {
+     "text": "He gets rich."
+    },
+    {
+     "text": "He paints it red."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "vn"
+}
