@@ -1,4 +1,4 @@
-# M14 · Ghép thành app — `m14-v0.1` (chờ duyệt)
+# M14 · Ghép thành app — `m14-v0.1` (đã duyệt 14/12, có trên bản chính)
 
 App hoàn chỉnh ở `/beta/` (bản chính `/` sau khi anh duyệt). Nối M1–M13 bằng đường dẫn `#/…`.
 Mã: `app/shell/` (`app.tsx` điều hướng, `time.ts` giới hạn giờ, `labs.tsx` danh sách trang thử) · Thử tự động: `tests/m14-shell.test.ts`

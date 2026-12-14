@@ -1,4 +1,4 @@
-# M4 · Gói nội dung — `m04-v0.1` (chờ duyệt)
+# M4 · Gói nội dung — `m04-v0.1` (đã duyệt 14/12, có trên bản chính)
 
 Đọc danh sách gói và manifest, đọc file trong gói, "Tải trước" cả gói để học không mạng, xóa gói, xem dung lượng. Kèm công cụ kiểm tra bản quyền + đóng gói chạy trước mỗi lần build.
 Cần: M1. Trang thử: `/beta/lab/m04/` · Mã: `app/modules/m04-packs/`, `public/sw.js`, `tools/pack.mjs` · Thử tự động: `tests/m04-pack-tool.test.ts`

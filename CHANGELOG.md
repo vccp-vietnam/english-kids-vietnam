@@ -1,5 +1,10 @@
 # Có gì mới
 
+## 14/12 — Bản chính 1.0.0: toàn bộ app lên địa chỉ chính
+- Anh duyệt toàn bộ bản thử. Từ nay https://vccp-vietnam.github.io/english-kids-vietnam/ là app đầy đủ: thiết lập + PIN, hồ sơ con, bản đồ, Mầm non, tiếng Anh lớp 1–5, Toán tiếng Anh, Thư viện truyện, Sổ từ vựng, Tủ quà, Sổ liên lạc (Góp ý, chuyển máy QR), gia sư AI Anh Mía, khóa chặn mã lạ, bản quyền.
+- Dữ liệu học ở bản chính và bản thử (/beta/) vẫn tách riêng; máy đã mở bản chính trước đây giữ nguyên dữ liệu.
+- Bản thử /beta/ tiếp tục là nơi làm và kiểm tra tính năng mới trước khi lên bản chính.
+
 ## 14/12 — Biểu tượng VietKids English ngoài màn hình
 - Màn chọn con và bản đồ có thẻ "Tạo biểu tượng VietKids English ngoài màn hình": Chrome/Edge (máy tính, Android) bấm một nút là cài; iPhone, Firefox… mở hướng dẫn từng bước.
 - Máy tính Windows: biểu tượng Pu ra Desktop và menu Start, bấm chuột là vào học; hướng dẫn ghim xuống thanh tác vụ, kéo ổ khóa 🔒 ra Desktop cho trình duyệt khác.

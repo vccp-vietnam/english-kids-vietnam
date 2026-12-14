@@ -1,4 +1,4 @@
-# M7 · Hồ sơ con — `m07-v0.1` (chờ duyệt)
+# M7 · Hồ sơ con — `m07-v0.1` (đã duyệt 14/12, có trên bản chính)
 
 Thêm/sửa/xóa hồ sơ, màn "Who's playing today?" (mỗi con một đảo bay), bài chơi xếp trình độ.
 Cần: M1, M4, M6. Trang thử: `/beta/lab/m07/` · Mã: `app/modules/m07-profiles/` · Thử tự động: `tests/m07-profiles.test.ts`

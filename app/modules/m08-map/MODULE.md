@@ -1,4 +1,4 @@
-# M8 · Bản đồ + phần thưởng — `m08-v0.1` (chờ duyệt)
+# M8 · Bản đồ + phần thưởng — `m08-v0.1` (đã duyệt 14/12, có trên bản chính)
 
 Bản đồ phiêu lưu 8 đảo bay (nền vẽ theo thiết kế Cổng 2), sao, huy hiệu, chuỗi ngày, phút nghe, bảng vinh danh (tắt sẵn).
 Cần: M1, M7. Trang thử: `/beta/lab/m08/` · Mã: `app/modules/m08-map/`, nền `public/img/map/world.svg` (sinh bằng `tools/art/map.py`) · Thử tự động: `tests/m08-rewards.test.ts`

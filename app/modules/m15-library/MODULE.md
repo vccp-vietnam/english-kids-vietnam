@@ -1,4 +1,4 @@
-# M15 · Thư viện truyện (đảo Story Tree) — `m15-v0.1` (chờ duyệt)
+# M15 · Thư viện truyện (đảo Story Tree) — `m15-v0.1` (đã duyệt 14/12, có trên bản chính)
 
 Truyện cổ tích, ngụ ngôn kinh điển (Aesop, Grimm, Andersen, Perrault, dân gian Anh/Nga/Mỹ/Việt Nam) VietKids English tự viết lại lời tiếng Anh theo cấp độ Mầm non → lớp 5, bám từ vựng Global Success. Mỗi câu một giọng đọc chậm, tô sáng câu và từng từ, chạm câu nào nghe câu đó, có bài học rút ra và 3 câu hỏi sau truyện.
 Cần: M2, M4, M6, M7, M12 (M8 nghe `story:read`). Màn: `/#/library`, `/#/library/<id>` · Mã: `app/modules/m15-library/` · Thử tự động: `tests/m15-library.test.ts`

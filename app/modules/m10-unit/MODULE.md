@@ -1,4 +1,4 @@
-# M10 · Unit tiếng Anh (Mảng B) — `m10-v0.1` (chờ duyệt)
+# M10 · Unit tiếng Anh (Mảng B) — `m10-v0.1` (đã duyệt 14/12, có trên bản chính)
 
 Bài học bám Global Success, mẫu đầu **Lớp 3 · Unit 16 My pets**. Có **trình chạy bài 7 bước dùng chung** (M11 Toán dùng lại).
 Cần: M1, M2, M3, M4, M6, M7. Trang thử: `/beta/lab/m10/` · Mã: `app/modules/m10-unit/` · Nội dung: `content/english/g3-u16-pets/` · Thử tự động: `tests/m10-unit.test.ts`

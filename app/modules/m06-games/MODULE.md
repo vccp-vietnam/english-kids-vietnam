@@ -1,4 +1,4 @@
-# M6 · Bộ trò chơi dùng chung — `m06-v0.1` (chờ duyệt)
+# M6 · Bộ trò chơi dùng chung — `m06-v0.1` (đã duyệt 14/12, có trên bản chính)
 
 10 dạng hoạt động vẽ từ dữ liệu, dùng chung cho Mầm non (M9), Unit tiếng Anh (M10), Toán (M11), Sổ từ (M12).
 Cần: M2 (tiếng, đọc), M3 (nói). Trang thử: `/beta/lab/m06/` · Mã: `app/modules/m06-games/`, `app/ui/play.css` · Thử tự động: `tests/m06-games.test.ts`
