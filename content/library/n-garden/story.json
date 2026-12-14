@@ -1,0 +1,215 @@
+{
+ "id": "n-garden",
+ "pack": "lib-n-garden",
+ "title": "Our Vegetable Garden",
+ "titleVi": "Vườn rau nhà em",
+ "emoji": "🥬",
+ "level": "g2",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Growing food takes time and care. Food from the garden tastes the best!",
+  "vi": "Trồng rau cần thời gian và sự chăm sóc. Rau nhà trồng ăn ngon nhất!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "garden",
+   "vi": "khu vườn",
+   "img": "🏡",
+   "audio": "audio/w-garden.mp3"
+  },
+  {
+   "word": "soil",
+   "vi": "đất",
+   "img": "🟫",
+   "audio": "audio/w-soil.mp3"
+  },
+  {
+   "word": "water",
+   "vi": "tưới nước",
+   "img": "🚿",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "weed",
+   "vi": "cỏ dại",
+   "img": "🌿",
+   "audio": "audio/w-weed.mp3"
+  },
+  {
+   "word": "compost",
+   "vi": "phân ủ",
+   "img": "♻️",
+   "audio": "audio/w-compost.mp3"
+  },
+  {
+   "word": "harvest",
+   "vi": "thu hoạch",
+   "img": "🧺",
+   "audio": "audio/w-harvest.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "🧒 👵 🟫+ 🌰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An and Grandma Tu make a vegetable garden.",
+     "vi": "An và bà Tư làm một vườn rau.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They dig the soil and plant tiny seeds.",
+     "vi": "Hai bà cháu xới đất và gieo những hạt nhỏ.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🧒 🚿 🌱 🌱 ^☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Every morning, An waters the seeds.",
+     "vi": "Sáng nào An cũng tưới hạt.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One week later, green shoots pop up!",
+     "vi": "Một tuần sau, mầm xanh nhú lên!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🧒 🌿 🌱 ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An pulls out the weeds, so the vegetables have room to grow.",
+     "vi": "An nhổ cỏ dại để rau có chỗ lớn.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🍌 🥚 ♻️+ 👵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandma puts banana skins and eggshells in a compost box.",
+     "vi": "Bà bỏ vỏ chuối và vỏ trứng vào thùng ủ phân.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Old food turns into food for the soil,\" she says.",
+     "vi": "\"Đồ ăn thừa sẽ thành thức ăn cho đất,\" bà nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🥬+ 🥒 🍅 🧒 🧺 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After two months, it is time to harvest!",
+     "vi": "Sau hai tháng, đến lúc thu hoạch rồi!",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An picks lettuce, cucumbers and tomatoes.",
+     "vi": "An hái xà lách, dưa chuột và cà chua.",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🥗+ 🧒 👵 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An usually doesn't like vegetables. But today he eats them all!",
+     "vi": "An vốn không thích rau. Nhưng hôm nay em ăn hết sạch!",
+     "audio": "audio/l10.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-garden-q1",
+   "type": "choice",
+   "prompt": "What does An do every morning?",
+   "promptVi": "Sáng nào An cũng làm gì?",
+   "img": "🌱",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Waters the seeds."
+    },
+    {
+     "text": "Eats cake."
+    },
+    {
+     "text": "Watches TV."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-garden-q2",
+   "type": "choice",
+   "prompt": "Why does An pull out weeds?",
+   "promptVi": "Sao An nhổ cỏ dại?",
+   "img": "🌿",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "So the vegetables have room to grow."
+    },
+    {
+     "text": "To eat them."
+    },
+    {
+     "text": "For fun."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-garden-q3",
+   "type": "choice",
+   "prompt": "What goes in the compost box?",
+   "promptVi": "Cái gì cho vào thùng ủ phân?",
+   "img": "♻️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Banana skins and eggshells."
+    },
+    {
+     "text": "Rocks."
+    },
+    {
+     "text": "Toys."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "nature"
+}

@@ -219,6 +219,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 6
  },
  {
+  "id": "so-family",
+  "series": "social",
+  "pack": "lib-so-family",
+  "title": "My Family",
+  "titleVi": "Gia đình em",
+  "emoji": "👨‍👩‍👧‍👦",
+  "level": "k",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 5
+ },
+ {
+  "id": "so-feelings",
+  "series": "social",
+  "pack": "lib-so-feelings",
+  "title": "How Do You Feel?",
+  "titleVi": "Con thấy thế nào?",
+  "emoji": "😊",
+  "level": "k",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 6
+ },
+ {
+  "id": "n-rain",
+  "series": "nature",
+  "pack": "lib-n-rain",
+  "title": "Rain, Rain",
+  "titleVi": "Mưa ơi mưa",
+  "emoji": "🌧️",
+  "level": "k",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 5
+ },
+ {
   "id": "r-i-see",
   "series": "reader",
   "pack": "lib-r-i-see",
@@ -537,6 +573,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 6
  },
  {
+  "id": "so-birthday",
+  "series": "social",
+  "pack": "lib-so-birthday",
+  "title": "Happy Birthday, Mia!",
+  "titleVi": "Chúc mừng sinh nhật Mia!",
+  "emoji": "🎂",
+  "level": "g1",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 7
+ },
+ {
+  "id": "so-library-visit",
+  "series": "social",
+  "pack": "lib-so-library-visit",
+  "title": "At the Library",
+  "titleVi": "Ở thư viện",
+  "emoji": "📚",
+  "level": "g1",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 7
+ },
+ {
+  "id": "n-night-animals",
+  "series": "nature",
+  "pack": "lib-n-night-animals",
+  "title": "Who Is Awake at Night?",
+  "titleVi": "Ai thức ban đêm?",
+  "emoji": "🦉",
+  "level": "g1",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 7
+ },
+ {
   "id": "r-at-the-zoo",
   "series": "reader",
   "pack": "lib-r-at-the-zoo",
@@ -851,6 +923,54 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Truyện khoa học VietKids English tự sáng tác",
   "pages": 4,
   "lines": 9
+ },
+ {
+  "id": "so-mid-autumn",
+  "series": "social",
+  "pack": "lib-so-mid-autumn",
+  "title": "The Mid-Autumn Festival",
+  "titleVi": "Tết Trung thu",
+  "emoji": "🏮",
+  "level": "g2",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 8
+ },
+ {
+  "id": "so-post",
+  "series": "social",
+  "pack": "lib-so-post",
+  "title": "A Letter for Grandma",
+  "titleVi": "Lá thư gửi bà",
+  "emoji": "✉️",
+  "level": "g2",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 9
+ },
+ {
+  "id": "n-birds-nest",
+  "series": "nature",
+  "pack": "lib-n-birds-nest",
+  "title": "The Bird's Nest",
+  "titleVi": "Tổ chim",
+  "emoji": "🪺",
+  "level": "g2",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 8
+ },
+ {
+  "id": "n-garden",
+  "series": "nature",
+  "pack": "lib-n-garden",
+  "title": "Our Vegetable Garden",
+  "titleVi": "Vườn rau nhà em",
+  "emoji": "🥬",
+  "level": "g2",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 10
  },
  {
   "id": "r-busy-day",
@@ -1252,6 +1372,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 19
  },
  {
+  "id": "so-jobs",
+  "series": "social",
+  "pack": "lib-so-jobs",
+  "title": "When I Grow Up",
+  "titleVi": "Khi em lớn lên",
+  "emoji": "👩‍🚀",
+  "level": "g3",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 21
+ },
+ {
+  "id": "n-ricefield",
+  "series": "nature",
+  "pack": "lib-n-ricefield",
+  "title": "Life in the Rice Field",
+  "titleVi": "Sự sống trên đồng lúa",
+  "emoji": "🌾",
+  "level": "g3",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 17
+ },
+ {
+  "id": "n-camouflage",
+  "series": "nature",
+  "pack": "lib-n-camouflage",
+  "title": "Hide and Seek in Nature",
+  "titleVi": "Trốn tìm trong thiên nhiên",
+  "emoji": "🦎",
+  "level": "g3",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 16
+ },
+ {
   "id": "ugly-duckling",
   "series": "fairy",
   "pack": "lib-ugly-duckling",
@@ -1612,6 +1768,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 21
  },
  {
+  "id": "so-money",
+  "series": "social",
+  "pack": "lib-so-money",
+  "title": "Saving for a Bike",
+  "titleVi": "Tiết kiệm mua xe đạp",
+  "emoji": "🚲",
+  "level": "g4",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 21
+ },
+ {
+  "id": "n-mushrooms",
+  "series": "nature",
+  "pack": "lib-n-mushrooms",
+  "title": "The Secret Life of Mushrooms",
+  "titleVi": "Bí mật của nấm",
+  "emoji": "🍄",
+  "level": "g4",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 22
+ },
+ {
+  "id": "n-river",
+  "series": "nature",
+  "pack": "lib-n-river",
+  "title": "From Mountain to Sea",
+  "titleVi": "Từ núi cao ra biển lớn",
+  "emoji": "🏞️",
+  "level": "g4",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 8,
+  "lines": 23
+ },
+ {
   "id": "emperor-clothes",
   "series": "fairy",
   "pack": "lib-emperor-clothes",
@@ -1909,6 +2101,54 @@ export const STORIES: StoryMeta[] = [
   "level": "g5",
   "originVi": "Truyện khoa học VietKids English tự sáng tác",
   "pages": 7,
+  "lines": 23
+ },
+ {
+  "id": "so-rules",
+  "series": "social",
+  "pack": "lib-so-rules",
+  "title": "The Class Vote",
+  "titleVi": "Cuộc bầu chọn của lớp",
+  "emoji": "🗳️",
+  "level": "g5",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 25
+ },
+ {
+  "id": "so-volunteer",
+  "series": "social",
+  "pack": "lib-so-volunteer",
+  "title": "The Flood Volunteers",
+  "titleVi": "Những tình nguyện viên mùa lũ",
+  "emoji": "🤝",
+  "level": "g5",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 8,
+  "lines": 27
+ },
+ {
+  "id": "n-ha-long",
+  "series": "nature",
+  "pack": "lib-n-ha-long",
+  "title": "Islands of Stone",
+  "titleVi": "Những hòn đảo đá",
+  "emoji": "🏝️",
+  "level": "g5",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 8,
+  "lines": 27
+ },
+ {
+  "id": "n-ocean-plastic",
+  "series": "nature",
+  "pack": "lib-n-ocean-plastic",
+  "title": "The Journey of a Plastic Bottle",
+  "titleVi": "Hành trình của chiếc chai nhựa",
+  "emoji": "🧴",
+  "level": "g5",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 8,
   "lines": 23
  }
 ];

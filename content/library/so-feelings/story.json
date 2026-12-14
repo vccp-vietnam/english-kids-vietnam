@@ -1,0 +1,185 @@
+{
+ "id": "so-feelings",
+ "pack": "lib-so-feelings",
+ "title": "How Do You Feel?",
+ "titleVi": "Con thấy thế nào?",
+ "emoji": "😊",
+ "level": "k",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "All feelings are OK. Tell someone how you feel.",
+  "vi": "Cảm xúc nào cũng bình thường. Hãy nói cho ai đó biết con thấy thế nào.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "happy",
+   "vi": "vui",
+   "img": "😊",
+   "audio": "audio/w-happy.mp3"
+  },
+  {
+   "word": "sad",
+   "vi": "buồn",
+   "img": "😢",
+   "audio": "audio/w-sad.mp3"
+  },
+  {
+   "word": "angry",
+   "vi": "tức giận",
+   "img": "😠",
+   "audio": "audio/w-angry.mp3"
+  },
+  {
+   "word": "scared",
+   "vi": "sợ",
+   "img": "😨",
+   "audio": "audio/w-scared.mp3"
+  },
+  {
+   "word": "feel",
+   "vi": "cảm thấy",
+   "img": "💭",
+   "audio": "audio/w-feel.mp3"
+  },
+  {
+   "word": "hug",
+   "vi": "ôm",
+   "img": "🤗",
+   "audio": "audio/w-hug.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🧒 🎈+ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An has a red balloon. An is happy.",
+     "vi": "An có quả bóng bay đỏ. An thấy vui.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 ^🎈 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Oh no! The balloon flies away. Now An is sad.",
+     "vi": "Ôi không! Bóng bay bay mất. Giờ An thấy buồn.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦 🧱 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh's tower falls down. Minh is angry.",
+     "vi": "Tháp của Minh đổ. Minh tức giận.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "👧 ⛈️ ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Boom! Thunder! Lan is scared.",
+     "vi": "Đùng! Sấm! Lan thấy sợ.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👩‍🏫 🧒 👦 👧 ~🤗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Miss Hoa says, \"Tell me how you feel.\"",
+     "vi": "Cô Hoa nói: \"Kể cô nghe con thấy thế nào nhé.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A big hug makes everyone feel better.",
+     "vi": "Một cái ôm thật chặt làm ai cũng thấy dễ chịu hơn.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-feelings-q1",
+   "type": "choice",
+   "prompt": "How does An feel with the balloon?",
+   "promptVi": "Có bóng bay An thấy thế nào?",
+   "img": "🎈",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "😠"
+    },
+    {
+     "img": "😊"
+    },
+    {
+     "img": "😢"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-feelings-q2",
+   "type": "choice",
+   "prompt": "How does Lan feel in the storm?",
+   "promptVi": "Lúc giông bão Lan thấy thế nào?",
+   "img": "⛈️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "😊"
+    },
+    {
+     "img": "😴"
+    },
+    {
+     "img": "😨"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-feelings-q3",
+   "type": "choice",
+   "prompt": "What helps us feel better?",
+   "promptVi": "Điều gì giúp ta dễ chịu hơn?",
+   "img": "💭",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🤗"
+    },
+    {
+     "img": "🧱"
+    },
+    {
+     "img": "⛈️"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "social"
+}

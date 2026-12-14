@@ -1,0 +1,179 @@
+{
+ "id": "n-rain",
+ "pack": "lib-n-rain",
+ "title": "Rain, Rain",
+ "titleVi": "Mưa ơi mưa",
+ "emoji": "🌧️",
+ "level": "k",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Rain gives water to plants, animals and people.",
+  "vi": "Mưa cho nước để cây cối, con vật và con người sống.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rain",
+   "vi": "mưa",
+   "img": "🌧️",
+   "audio": "audio/w-rain.mp3"
+  },
+  {
+   "word": "umbrella",
+   "vi": "cái ô",
+   "img": "☂️",
+   "audio": "audio/w-umbrella.mp3"
+  },
+  {
+   "word": "puddle",
+   "vi": "vũng nước",
+   "img": "💧",
+   "audio": "audio/w-puddle.mp3"
+  },
+  {
+   "word": "worm",
+   "vi": "con giun",
+   "img": "🪱",
+   "audio": "audio/w-worm.mp3"
+  },
+  {
+   "word": "flower",
+   "vi": "bông hoa",
+   "img": "🌸",
+   "audio": "audio/w-flower.mp3"
+  },
+  {
+   "word": "drink",
+   "vi": "uống",
+   "img": "🥤",
+   "audio": "audio/w-drink.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "👧🏼 ☂️ ^🌧️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pitter-patter! Rain is falling. Mia has an umbrella.",
+     "vi": "Lộp độp! Trời mưa. Mia có cái ô.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👧🏼 💧+ ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Splash! Mia jumps in a puddle.",
+     "vi": "Tõm! Mia nhảy vào vũng nước.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🌸 🌻 ^🌧️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The flowers drink the rain.",
+     "vi": "Những bông hoa uống nước mưa.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🪱 🐸 ^🌧️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The worm comes up. The frog sings.",
+     "vi": "Con giun bò lên. Con ếch hát.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👧🏼 🌈+ ^☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The rain stops. Look! A rainbow!",
+     "vi": "Mưa tạnh. Nhìn kìa! Cầu vồng!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-rain-q1",
+   "type": "choice",
+   "prompt": "What does Mia have?",
+   "promptVi": "Mia có gì?",
+   "img": "🌧️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🎈"
+    },
+    {
+     "img": "☂️"
+    },
+    {
+     "img": "🚲"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-rain-q2",
+   "type": "choice",
+   "prompt": "Who drinks the rain?",
+   "promptVi": "Ai uống nước mưa?",
+   "img": "🌧️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🌸"
+    },
+    {
+     "img": "🏠"
+    },
+    {
+     "img": "🚗"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-rain-q3",
+   "type": "choice",
+   "prompt": "What comes after the rain?",
+   "promptVi": "Sau cơn mưa có gì?",
+   "img": "☀️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "⛄"
+    },
+    {
+     "img": "🌈"
+    },
+    {
+     "img": "🌙"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "nature"
+}
