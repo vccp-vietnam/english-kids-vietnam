@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 8534 file, 206 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 8982 file, 215 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -11,6 +11,7 @@
 | 0.22 | content/english/g2-u7-kitchen/audio/ps-juice.mp3 | juice | juh juh juhus |
 | 0.22 | content/library/h-wait-turn/audio/w-fair.mp3 | fair | there |
 | 0.22 | content/library/so-rules/audio/w-fair.mp3 | fair | there |
+| 0.25 | content/library/pl-amazon/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/s-plants-need/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/s-wind/audio/w-air.mp3 | air | there |
 | 0.25 | content/math/m-g2-kg-litres/audio/w-weigh.mp3 | weigh | way |
@@ -42,6 +43,8 @@
 | 0.44 | content/english/g4-u14-daily-activities/audio/p-sock.mp3 | sock | snark |
 | 0.44 | content/english/g5-u8-in-our-classroom/audio/w-wall.mp3 | wall | while |
 | 0.44 | content/library/n-camouflage/audio/w-spot.mp3 | spot | smart |
+| 0.44 | content/library/pl-colosseum/audio/w-rome.mp3 | rome | realm |
+| 0.44 | content/library/pl-great-wall/audio/w-wall.mp3 | wall | while |
 | 0.44 | content/library/s-bugs/audio/w-bee.mp3 | bee | abideh |
 | 0.44 | content/library/s-hot-cold/audio/w-melt.mp3 | melt | mount |
 | 0.44 | content/library/thumbelina/audio/w-mole.mp3 | mole | imaal |
@@ -110,6 +113,7 @@
 | 0.60 | content/english/g2-u4-countryside/audio/p-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g3-u4-our-bodies/audio/w-mouth.mp3 | mouth | mouse |
 | 0.60 | content/english/g5-u20-summer-holiday/audio/p-we-ll.mp3 | we'll | wheel |
+| 0.60 | content/library/pl-angkor/audio/w-moat.mp3 | moat | remote |
 | 0.60 | content/library/r-little-seed/audio/w-seed.mp3 | seed | see ya |
 | 0.60 | content/library/r-my-face/audio/w-mouth.mp3 | mouth | mouse |
 | 0.60 | content/library/s-bees/audio/w-bee.mp3 | bee | bye bye |
@@ -118,6 +122,8 @@
 | 0.60 | content/library/s-seeds-travel/audio/w-seed.mp3 | seed | see it |
 | 0.60 | content/preschool/k-body/audio/w-mouth.mp3 | mouth | mouse |
 | 0.61 | content/math/m-g1-pictograms/audio/w-fewest.mp3 | fewest | viewist |
+| 0.64 | content/library/pl-son-doong/audio/q1.mp3 | where is | where is sun dong |
+| 0.64 | content/library/pl-uluru/audio/q1.mp3 | where is | where is ulereshu |
 | 0.67 | content/english/g1-u10-zoo/audio/p-nut.mp3 | nut | not |
 | 0.67 | content/english/g1-u11-bus-stop/audio/w-sun.mp3 | sun | son |
 | 0.67 | content/english/g1-u13-canteen/audio/p-nut.mp3 | nut | not |
@@ -158,6 +164,8 @@
 | 0.67 | content/library/n-birds-nest/audio/w-egg.mp3 | egg | zeg |
 | 0.67 | content/library/n-coral/audio/w-coral.mp3 | coral | coro |
 | 0.67 | content/library/n-garden/audio/w-weed.mp3 | weed | weird |
+| 0.67 | content/library/pl-eiffel/audio/w-iron.mp3 | iron | siren |
+| 0.67 | content/library/pl-machu-picchu/audio/w-inca.mp3 | inca | yinka |
 | 0.67 | content/library/r-busy-day/audio/w-bed.mp3 | bed | bad |
 | 0.67 | content/library/r-lucky-hungry/audio/w-egg.mp3 | egg | zeg |
 | 0.67 | content/library/r-my-face/audio/w-nose.mp3 | nose | knows |
@@ -198,6 +206,7 @@
 | 0.73 | content/library/hansel-gretel/audio/w-oven.mp3 | oven | love in |
 | 0.73 | content/library/honest-woodcutter/audio/w-greedy.mp3 | greedy | grady |
 | 0.73 | content/library/king-midas/audio/w-greedy.mp3 | greedy | a grady |
+| 0.73 | content/library/pl-eiffel/audio/w-steps.mp3 | steps | stapsa |
 | 0.73 | content/library/r-beach/audio/q1.mp3 | where are pu and lucky | wear a poo and luckies |
 | 0.73 | content/library/r-i-see/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/library/r-where-pu/audio/w-under.mp3 | under | zonder |
