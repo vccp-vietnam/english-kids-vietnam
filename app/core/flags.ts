@@ -20,7 +20,7 @@ export const FLAGS = {
   leaderboard: { on: false, label: 'Bảng vinh danh giữa các con' },
   backgroundAudio: { on: true, label: 'Phát nền khi tắt màn hình' },
   donate: { on: false, label: 'Ủng hộ & Cửa hàng (tạm hoãn)' },
-  library: { on: false, betaOn: true, label: 'Thư viện truyện (đợt sau)' },
+  library: { on: true, label: 'Thư viện truyện' },
 } satisfies Record<string, FlagDef>;
 
 export type FlagName = keyof typeof FLAGS;

@@ -141,7 +141,7 @@ describe('Cài đặt và cờ tính năng', () => {
     await db.openDb('t');
     await loadSettings();
     expect(isOn('aiTutor')).toBe(false);
-    expect(isOn('library')).toBe(false);
+    expect(isOn('library')).toBe(true);
     const seen = vi.fn();
     on('flag:changed', seen);
     await setFlag('aiTutor', true);
@@ -151,6 +151,7 @@ describe('Cài đặt và cờ tính năng', () => {
     expect(getSettings().flags).toEqual({});
     setBetaMode(true);
     expect(isOn('library')).toBe(true);
+    setBetaMode(false);
     expect(listFlags().find((f) => f.name === 'library')?.isDefault).toBe(true);
     await expect(setFlag('khongco' as any, true)).rejects.toThrow();
   });

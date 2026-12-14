@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 14/12 — 1.0.2: mở Thư viện truyện trên bản chính
+- Sửa lỗi: ở bản chính, đảo "Story Tree · Thư viện" trên bản đồ vẫn báo "Coming soon" nên không vào được truyện nào, dù 138 truyện đã có sẵn. Nguyên nhân: công tắc Thư viện chỉ bật sẵn ở bản thử /beta/, lúc gộp lên bản chính chưa bật. Nay bật ở cả hai bản.
+
 ## 14/12 — 1.0.1: dọn dẹp sau bản chính
 - Không đổi tính năng. Xóa 34 file giọng đọc cũ không còn bài nào dùng (bản đọc từ lẻ "p-…" của tiếng Anh lớp 1–2 và vài Unit lớp 4–5, đã thay bằng bản mới).
 - Bộ kiểm thử theo vai (Playwright) đưa vào repo ở tools/qa/e2e để phiên sau dùng lại.
