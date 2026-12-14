@@ -1,6 +1,7 @@
 /**
  * M18 · Gia sư AI "Anh Mía" (14/12 thay cô Lucky): nút luôn có trong mọi bài học (Unit, bài Toán, Mầm non, truyện).
  * Bấm → nhắc bố mẹ ngồi cùng → mở trang Anh Mía trên claude.ai, đã nạp đúng bài + bước đang học (qua #<pack>--<bước>).
+ * Xưng hô (14/12): Anh Mía xưng "anh", gọi bé là "em" (không "cô"/"con"/"bạn"). Giọng: cậu bé ~12 tuổi giọng Mỹ.
  * Trang chạy bằng tài khoản Claude của bố mẹ; lời nhắc khóa chặt trong bài, tối đa 12 lượt/buổi.
  * Mã trang: /mnt/project-files/code/ai-tutor/ (tpl.html + tools/gen/ai_index.py sinh danh mục bài).
  */
@@ -34,7 +35,7 @@ export function AskMia(p: { pack: string }) {
           <div onClick={(e) => e.stopPropagation()} style={{ textAlign: 'center' }}>
             <img src={`${base}img/mia.svg`} alt="" style={{ width: '120px' }} />
             <h2 style={{ margin: '4px 0' }}>Ask Mía!</h2>
-            <p>👨‍👩‍👧 <b>Gọi bố mẹ ngồi cùng con nhé.</b> Anh Mía mở trên claude.ai, đã nạp sẵn đúng bài em đang học. Anh Mía ra 6 câu ôn đúng bài này (khoảng 5 phút), con bấm chọn hoặc nói, không trò chuyện tự do.</p>
+            <p>👨‍👩‍👧 <b>Em gọi bố mẹ ngồi cùng nhé!</b> Anh Mía mở trên claude.ai, đã nạp sẵn đúng bài em đang học. Anh ra 6 câu ôn đúng bài này (khoảng 5 phút), em bấm chọn hoặc nói, không trò chuyện tự do.</p>
             <a class="btn lime wide" href={tutorLink(p.pack)} target="_blank" rel="noopener" onClick={() => setOpen(false)}>Mở Anh Mía ➜</a>
             <p class="muted" style={{ fontSize: '13px' }}>Lần đầu bố mẹ đăng nhập tài khoản Claude của mình. VietKids English không thu phí.</p>
             <button class="btn ghost wide" onClick={() => setOpen(false)}>Để sau</button>
