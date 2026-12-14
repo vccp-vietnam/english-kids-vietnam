@@ -100,14 +100,15 @@ describe('Mã gia đình: hai trình duyệt đồng bộ qua máy chủ Apps Sc
 
   it('Chrome tạo mã → Brave nhập mã nhận đủ → học thêm hai bên → cả hai giống nhau', async () => {
     await db.put('parent', { pin: { hash: 'P' }, updatedAt: '2026-12-01', fails: 0, lockLevel: 0, lockUntil: 0, resetStartedAt: null });
-    await db.put('children', kid('c1', 'Su'));
+    await db.put('children', kid('c1', 'Bống'));
     await db.put('progress', { childId: 'c1', lessonId: 'L1', stars: 2, bestScore: 0.6, tries: 1, steps: {}, missedWords: [], firstDoneAt: 'a', lastDoneAt: 'a' });
     const s = await S.createFamily();
     expect(S.normCode(s.code)).toBe(s.code);
     // Máy chủ chỉ có mã băm + dữ liệu mã hóa
     const sheet = gas.book.getSheetByName('Đồng bộ')!;
     expect(sheet.rows).toHaveLength(2);
-    expect(JSON.stringify(sheet.rows)).not.toContain('Su');
+    expect(JSON.stringify(sheet.rows)).not.toContain('Bống'); // tên con không lộ (base64 không có chữ có dấu)
+    expect(JSON.stringify(sheet.rows)).not.toContain('"children"');
     expect(JSON.stringify(sheet.rows)).not.toContain(s.code);
 
     await use('brave');
