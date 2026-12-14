@@ -1,0 +1,188 @@
+{
+ "id": "north-wind",
+ "pack": "lib-north-wind",
+ "title": "The North Wind and the Sun",
+ "titleVi": "Gió Bấc và Mặt Trời",
+ "emoji": "🌬️",
+ "level": "g1",
+ "origin": "Aesop's fable",
+ "originVi": "Truyện ngụ ngôn Aesop",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Kindness works better than force.",
+  "vi": "Sự dịu dàng hiệu quả hơn sức mạnh.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "wind",
+   "vi": "gió",
+   "img": "🌬️",
+   "audio": "audio/w-wind.mp3"
+  },
+  {
+   "word": "sun",
+   "vi": "mặt trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3"
+  },
+  {
+   "word": "coat",
+   "vi": "áo khoác",
+   "img": "🧥",
+   "audio": "audio/w-coat.mp3"
+  },
+  {
+   "word": "strong",
+   "vi": "mạnh",
+   "img": "💪",
+   "audio": "audio/w-strong.mp3"
+  },
+  {
+   "word": "blow",
+   "vi": "thổi",
+   "img": "💨",
+   "audio": "audio/w-blow.mp3"
+  },
+  {
+   "word": "gentle",
+   "vi": "dịu dàng",
+   "img": "🤗",
+   "audio": "audio/w-gentle.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "sky",
+   "art": "🌬️+ ☀️+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The North Wind and the Sun have an argument.",
+     "vi": "Gió Bấc và Mặt Trời cãi nhau.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am stronger!\" says the Wind. \"No, I am!\" says the Sun.",
+     "vi": "\"Tôi mạnh hơn!\" Gió nói. \"Không, tôi mới mạnh!\" Mặt Trời nói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🚶 🧥 ^🌬️ ^☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Let's see who can take that man's coat off.\"",
+     "vi": "\"Thử xem ai làm người kia cởi áo khoác ra nhé.\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🚶 🧥+ ^🌬️ ^💨 ~🥶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The Wind blows hard. Whoosh! But the man holds his coat tighter.",
+     "vi": "Gió thổi mạnh. Vù vù! Nhưng người đàn ông càng giữ chặt áo.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🚶 ^☀️ ~🥵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then the Sun shines warmly and gently.",
+     "vi": "Rồi Mặt Trời tỏa nắng ấm áp, dịu dàng.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🚶 🧥- ^☀️ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The man gets hot. He takes off his coat!",
+     "vi": "Người đàn ông thấy nóng. Ông cởi áo khoác ra!",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Sun wins. Gentle is strong too.",
+     "vi": "Mặt Trời thắng. Dịu dàng cũng là sức mạnh.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "north-wind-q1",
+   "type": "choice",
+   "prompt": "Who blows hard?",
+   "promptVi": "Ai thổi mạnh?",
+   "img": "💨",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🌬️"
+    },
+    {
+     "img": "☀️"
+    },
+    {
+     "img": "🚶"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "north-wind-q2",
+   "type": "choice",
+   "prompt": "Who wins?",
+   "promptVi": "Ai thắng?",
+   "img": "🏆",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "☀️"
+    },
+    {
+     "img": "🌬️"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "north-wind-q3",
+   "type": "choice",
+   "prompt": "Why does the man take off his coat?",
+   "promptVi": "Sao người đàn ông cởi áo?",
+   "img": "🧥",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He is hot."
+    },
+    {
+     "text": "The wind takes it."
+    },
+    {
+     "text": "He is cold."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "fable"
+}

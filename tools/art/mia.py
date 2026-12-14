@@ -1,4 +1,4 @@
-# Anh Mía - gia sư AI của VietKids English (cậu bé tóc dựng, vest xanh than, cầm micro).
+# Thầy Mía (trước là Anh Mía) - gia sư AI của VietKids English (cậu bé tóc dựng, vest xanh than, cầm micro).
 # Vẽ kiểu chibi (14/12/2026); chỉ dùng hình vẽ, không dùng ảnh thật trong app.
 # Chạy: python3 tools/art/mia.py <ra.svg> [mic|book|wave] [face]
 import sys, math

@@ -1,0 +1,191 @@
+{
+ "id": "billy-goats",
+ "pack": "lib-billy-goats",
+ "title": "The Three Billy Goats Gruff",
+ "titleVi": "Ba chú dê Gruff",
+ "emoji": "🐐",
+ "level": "k",
+ "origin": "Norwegian folk tale (Asbjornsen and Moe, 1841)",
+ "originVi": "Truyện dân gian Na Uy",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Be clever and brave. Big problems can be solved with a smart idea.",
+  "vi": "Hãy khôn ngoan và dũng cảm. Vấn đề lớn có thể giải quyết bằng ý hay.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "goat",
+   "vi": "con dê",
+   "img": "🐐",
+   "audio": "audio/w-goat.mp3"
+  },
+  {
+   "word": "bridge",
+   "vi": "cây cầu",
+   "img": "🌉",
+   "audio": "audio/w-bridge.mp3"
+  },
+  {
+   "word": "troll",
+   "vi": "quỷ khổng lồ",
+   "img": "👹",
+   "audio": "audio/w-troll.mp3"
+  },
+  {
+   "word": "grass",
+   "vi": "cỏ",
+   "img": "🌿",
+   "audio": "audio/w-grass.mp3"
+  },
+  {
+   "word": "little",
+   "vi": "nhỏ",
+   "img": "🤏",
+   "audio": "audio/w-little.mp3"
+  },
+  {
+   "word": "big",
+   "vi": "to",
+   "img": "🐘",
+   "audio": "audio/w-big.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "🐐- 🐐 🐐+ 🌿",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Three goats want to eat the green grass on the hill.",
+     "vi": "Ba chú dê muốn ăn cỏ xanh trên đồi.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🌉+ 👹",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But under the bridge lives a mean troll!",
+     "vi": "Nhưng dưới gầm cầu có một con quỷ độc ác!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐐- 🌉 👹 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Trip, trap! Little Goat crosses. \"Don't eat me! My big brother is coming!\"",
+     "vi": "Lộp cộp! Dê Em qua cầu. \"Đừng ăn tôi! Anh tôi to hơn đang đến!\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐐 🌉 👹 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Trip, trap! Middle Goat crosses. \"Wait for my big brother!\"",
+     "vi": "Lộp cộp! Dê Giữa qua cầu. \"Chờ anh cả của tôi đi!\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐐+ 🌉 ^👹 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Trip, trap, trip, trap! Big Goat comes. He pushes the troll into the river. Splash!",
+     "vi": "Lộp cộp, lộp cộp! Dê Anh đến. Chú húc con quỷ xuống sông. Tõm!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "🐐- 🐐 🐐+ 🌿 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now the three goats eat and eat.",
+     "vi": "Giờ ba chú dê ăn no nê.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "billy-goats-q1",
+   "type": "choice",
+   "prompt": "Who lives under the bridge?",
+   "promptVi": "Ai sống dưới gầm cầu?",
+   "img": "🌉",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "👹"
+    },
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🐐"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "billy-goats-q2",
+   "type": "choice",
+   "prompt": "Who pushes the troll?",
+   "promptVi": "Ai húc con quỷ?",
+   "img": "🐐",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The little goat."
+    },
+    {
+     "text": "A fish."
+    },
+    {
+     "text": "The big goat."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "billy-goats-q3",
+   "type": "choice",
+   "prompt": "What do the goats want to eat?",
+   "promptVi": "Ba chú dê muốn ăn gì?",
+   "img": "🐐",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🍰"
+    },
+    {
+     "img": "🌿"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "folk"
+}

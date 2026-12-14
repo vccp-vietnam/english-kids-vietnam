@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 8002 file, 194 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 8534 file, 206 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -21,6 +21,7 @@
 | 0.33 | content/english/g4-u6-school-facilities/audio/w-gym.mp3 | gym | jim |
 | 0.33 | content/english/g5-u6-school-rooms/audio/w-gym.mp3 | gym | jim |
 | 0.33 | content/english/g5-u8-in-our-classroom/audio/p-in.mp3 | in | then |
+| 0.33 | content/library/jungle-book/audio/w-law.mp3 | law | lie |
 | 0.33 | content/library/r-where-pu/audio/w-in.mp3 | in | then |
 | 0.35 | content/english/g1-u16-home/audio/ps-wash.mp3 | wash | where where we wash |
 | 0.36 | content/english/g1-u1-school-playground/audio/ps-book.mp3 | book | abaya abaya a book |
@@ -29,6 +30,7 @@
 | 0.40 | content/english/g1-u13-canteen/audio/ps-nine.mp3 | nine | n uh n uh n nine |
 | 0.40 | content/english/g2-u6-farm/audio/ps-six.mp3 | six | x x s x |
 | 0.40 | content/english/g3-u2-our-names/audio/p-mai.mp3 | mai | my |
+| 0.40 | content/library/aladdin/audio/w-genie.mp3 | genie | jenny |
 | 0.40 | content/library/r-count/audio/w-two.mp3 | two | do |
 | 0.40 | content/library/s-tides/audio/w-bulge.mp3 | bulge | balls |
 | 0.40 | content/library/so-helpers/audio/w-cook.mp3 | cook | cucket |
@@ -42,6 +44,7 @@
 | 0.44 | content/library/n-camouflage/audio/w-spot.mp3 | spot | smart |
 | 0.44 | content/library/s-bugs/audio/w-bee.mp3 | bee | abideh |
 | 0.44 | content/library/s-hot-cold/audio/w-melt.mp3 | melt | mount |
+| 0.44 | content/library/thumbelina/audio/w-mole.mp3 | mole | imaal |
 | 0.44 | content/math/m-g2-time/audio/w-hour.mp3 | hour | tower |
 | 0.44 | content/math/m-g3-minutes-months/audio/w-hour.mp3 | hour | tower |
 | 0.44 | content/math/m-g5-speed/audio/w-hour.mp3 | hour | tower |
@@ -59,6 +62,9 @@
 | 0.50 | content/english/g5-u20-summer-holiday/audio/p-i-ll.mp3 | i'll | sile |
 | 0.50 | content/english/g5-u6-school-rooms/audio/p-second.mp3 | second | two nd |
 | 0.50 | content/english/g5-u9-outdoor-activities/audio/p-took.mp3 | took | okay |
+| 0.50 | content/library/mitten/audio/w-mitten.mp3 | mitten | merton |
+| 0.50 | content/library/north-wind/audio/w-coat.mp3 | coat | code |
+| 0.50 | content/library/princess-pea/audio/w-pea.mp3 | pea | p |
 | 0.50 | content/library/s-rocks/audio/w-fossil.mp3 | fossil | vassal |
 | 0.50 | content/library/s-teeth/audio/w-chew.mp3 | chew | chuu |
 | 0.50 | content/library/s-tides/audio/w-low.mp3 | low | hello |
@@ -89,9 +95,11 @@
 | 0.57 | content/english/g4-u2-time-routines/audio/p-six.mp3 | six | sexa |
 | 0.57 | content/english/g4-u4-birthday-party/audio/p-six.mp3 | six | sexa |
 | 0.57 | content/english/g5-u3-foreign-friends/audio/w-thai.mp3 | thai | tie |
+| 0.57 | content/library/henny-penny/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/library/jack-beanstalk/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/library/red-hen/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/library/s-egg-chicken/audio/w-hen.mp3 | hen | hand |
+| 0.57 | content/library/stone-soup/audio/w-pot.mp3 | pot | part |
 | 0.57 | content/math/m-g1-add-sub-100/audio/w-sum.mp3 | sum | some |
 | 0.57 | content/math/m-g5-ratio/audio/w-sum.mp3 | sum | some |
 | 0.57 | content/math/m-k-count10/audio/w-six.mp3 | six | sexa |
@@ -142,6 +150,7 @@
 | 0.67 | content/library/an-langur/audio/w-langur.mp3 | langur | longer |
 | 0.67 | content/library/dragon-fairy/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/library/dragon-fairy/audio/w-sea.mp3 | sea | see |
+| 0.67 | content/library/golden-goose/audio/w-goose.mp3 | goose | goes |
 | 0.67 | content/library/goldilocks/audio/w-bed.mp3 | bed | bad |
 | 0.67 | content/library/h-new-friend/audio/w-new.mp3 | new | now |
 | 0.67 | content/library/h-wash-hands/audio/w-soap.mp3 | soap | snope |
@@ -173,6 +182,7 @@
 | 0.67 | content/preschool/k-food/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/preschool/k-me/audio/title.mp3 | me | made |
 | 0.69 | content/english/g4-u2-time-routines/audio/d2.mp3 | it's six thirty | it's six point three |
+| 0.70 | content/library/jungle-book/audio/q1.mp3 | who saved baby from | who saved baby mowgli from sharecon |
 | 0.71 | content/english/g1-u10-zoo/audio/w-mother.mp3 | mother | your mother |
 | 0.71 | content/english/g3-u11-my-family/audio/w-mother.mp3 | mother | your mother |
 | 0.71 | content/english/g5-u18-transport/audio/d4.mp3 | by bus | bye boss |
@@ -187,6 +197,7 @@
 | 0.73 | content/library/h-hello/audio/l06.mp3 | hi pu | hi poo |
 | 0.73 | content/library/hansel-gretel/audio/w-oven.mp3 | oven | love in |
 | 0.73 | content/library/honest-woodcutter/audio/w-greedy.mp3 | greedy | grady |
+| 0.73 | content/library/king-midas/audio/w-greedy.mp3 | greedy | a grady |
 | 0.73 | content/library/r-beach/audio/q1.mp3 | where are pu and lucky | wear a poo and luckies |
 | 0.73 | content/library/r-i-see/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/library/r-where-pu/audio/w-under.mp3 | under | zonder |
@@ -198,3 +209,4 @@
 | 0.73 | content/math/m-g5-ratio/audio/w-ratio.mp3 | ratio | eratia |
 | 0.73 | content/preschool/k-colours/audio/w-yellow.mp3 | yellow | hello |
 | 0.74 | content/library/red-hen/audio/l15.mp3 | me me me | mi mei meis |
+| 0.74 | content/library/don-quixote/audio/title.mp3 | and the windmills | don quixote and the windmills |

@@ -1,5 +1,9 @@
 # Có gì mới
 
+## 14/12 — Mở bằng Chrome/Safari để giữ tiến độ của con
+- Mở link VietKids English từ Zalo, Facebook, Messenger, TikTok…: app hiện màn hình to mời mở bằng Chrome (Android) hoặc Safari (iPhone), có nút một chạm, 3 bước bấm ⋯ và mũi tên chỉ chỗ bấm. Lỡ học trong Zalo thì có dải nhắc nhỏ trên cùng.
+- Máy đã có biểu tượng Pu mà lại mở bằng tab trình duyệt: nhắc nhẹ "lần sau chạm biểu tượng Pu".
+
 ## 14/12 — 1.0.2: mở Thư viện truyện trên bản chính
 - Sửa lỗi: ở bản chính, đảo "Story Tree · Thư viện" trên bản đồ vẫn báo "Coming soon" nên không vào được truyện nào, dù 138 truyện đã có sẵn. Nguyên nhân: công tắc Thư viện chỉ bật sẵn ở bản thử /beta/, lúc gộp lên bản chính chưa bật. Nay bật ở cả hai bản.
 

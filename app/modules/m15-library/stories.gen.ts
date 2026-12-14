@@ -255,6 +255,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 5
  },
  {
+  "id": "billy-goats",
+  "series": "folk",
+  "pack": "lib-billy-goats",
+  "title": "The Three Billy Goats Gruff",
+  "titleVi": "Ba chú dê Gruff",
+  "emoji": "🐐",
+  "level": "k",
+  "originVi": "Truyện dân gian Na Uy",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "henny-penny",
+  "series": "folk",
+  "pack": "lib-henny-penny",
+  "title": "Henny Penny",
+  "titleVi": "Gà mái Henny Penny",
+  "emoji": "🐔",
+  "level": "k",
+  "originVi": "Truyện dân gian Anh",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "mitten",
+  "series": "folk",
+  "pack": "lib-mitten",
+  "title": "The Mitten",
+  "titleVi": "Chiếc găng tay",
+  "emoji": "🧤",
+  "level": "k",
+  "originVi": "Truyện dân gian Ukraina",
+  "pages": 6,
+  "lines": 6
+ },
+ {
   "id": "r-i-see",
   "series": "reader",
   "pack": "lib-r-i-see",
@@ -607,6 +643,42 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
   "pages": 6,
   "lines": 7
+ },
+ {
+  "id": "town-mouse",
+  "series": "fable",
+  "pack": "lib-town-mouse",
+  "title": "The Town Mouse and the Country Mouse",
+  "titleVi": "Chuột thành phố và chuột đồng quê",
+  "emoji": "🐭",
+  "level": "g1",
+  "originVi": "Truyện ngụ ngôn Aesop",
+  "pages": 5,
+  "lines": 6
+ },
+ {
+  "id": "north-wind",
+  "series": "fable",
+  "pack": "lib-north-wind",
+  "title": "The North Wind and the Sun",
+  "titleVi": "Gió Bấc và Mặt Trời",
+  "emoji": "🌬️",
+  "level": "g1",
+  "originVi": "Truyện ngụ ngôn Aesop",
+  "pages": 5,
+  "lines": 7
+ },
+ {
+  "id": "dog-shadow",
+  "series": "fable",
+  "pack": "lib-dog-shadow",
+  "title": "The Dog and His Reflection",
+  "titleVi": "Chú chó và cái bóng",
+  "emoji": "🐕",
+  "level": "g1",
+  "originVi": "Truyện ngụ ngôn Aesop",
+  "pages": 5,
+  "lines": 6
  },
  {
   "id": "r-at-the-zoo",
@@ -971,6 +1043,42 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
   "pages": 6,
   "lines": 10
+ },
+ {
+  "id": "frog-prince",
+  "series": "fairy",
+  "pack": "lib-frog-prince",
+  "title": "The Frog Prince",
+  "titleVi": "Hoàng tử Ếch",
+  "emoji": "🐸",
+  "level": "g2",
+  "originVi": "Truyện cổ Grimm",
+  "pages": 6,
+  "lines": 12
+ },
+ {
+  "id": "stone-soup",
+  "series": "folk",
+  "pack": "lib-stone-soup",
+  "title": "Stone Soup",
+  "titleVi": "Nồi canh đá",
+  "emoji": "🍲",
+  "level": "g2",
+  "originVi": "Truyện dân gian châu Âu",
+  "pages": 5,
+  "lines": 8
+ },
+ {
+  "id": "bremen",
+  "series": "fairy",
+  "pack": "lib-bremen",
+  "title": "The Bremen Town Musicians",
+  "titleVi": "Những nhạc sĩ thành Bremen",
+  "emoji": "🎺",
+  "level": "g2",
+  "originVi": "Truyện cổ Grimm",
+  "pages": 6,
+  "lines": 9
  },
  {
   "id": "r-busy-day",
@@ -1408,6 +1516,54 @@ export const STORIES: StoryMeta[] = [
   "lines": 16
  },
  {
+  "id": "thumbelina",
+  "series": "fairy",
+  "pack": "lib-thumbelina",
+  "title": "Thumbelina",
+  "titleVi": "Cô bé Tí Hon",
+  "emoji": "🌷",
+  "level": "g3",
+  "originVi": "Truyện cổ Andersen",
+  "pages": 7,
+  "lines": 21
+ },
+ {
+  "id": "princess-pea",
+  "series": "fairy",
+  "pack": "lib-princess-pea",
+  "title": "The Princess and the Pea",
+  "titleVi": "Nàng công chúa và hạt đậu",
+  "emoji": "🫛",
+  "level": "g3",
+  "originVi": "Truyện cổ Andersen",
+  "pages": 5,
+  "lines": 16
+ },
+ {
+  "id": "golden-goose",
+  "series": "fairy",
+  "pack": "lib-golden-goose",
+  "title": "The Golden Goose",
+  "titleVi": "Con ngỗng vàng",
+  "emoji": "🪿",
+  "level": "g3",
+  "originVi": "Truyện cổ Grimm",
+  "pages": 7,
+  "lines": 19
+ },
+ {
+  "id": "king-midas",
+  "series": "folk",
+  "pack": "lib-king-midas",
+  "title": "King Midas and the Golden Touch",
+  "titleVi": "Vua Midas và bàn tay vàng",
+  "emoji": "👑",
+  "level": "g3",
+  "originVi": "Thần thoại Hy Lạp",
+  "pages": 7,
+  "lines": 20
+ },
+ {
   "id": "ugly-duckling",
   "series": "fairy",
   "pack": "lib-ugly-duckling",
@@ -1804,6 +1960,54 @@ export const STORIES: StoryMeta[] = [
   "lines": 23
  },
  {
+  "id": "aladdin",
+  "series": "folk",
+  "pack": "lib-aladdin",
+  "title": "Aladdin and the Magic Lamp",
+  "titleVi": "Aladdin và cây đèn thần",
+  "emoji": "🪔",
+  "level": "g4",
+  "originVi": "Nghìn lẻ một đêm",
+  "pages": 9,
+  "lines": 25
+ },
+ {
+  "id": "ali-baba",
+  "series": "folk",
+  "pack": "lib-ali-baba",
+  "title": "Ali Baba and the Forty Thieves",
+  "titleVi": "Ali Baba và bốn mươi tên cướp",
+  "emoji": "💰",
+  "level": "g4",
+  "originVi": "Nghìn lẻ một đêm",
+  "pages": 8,
+  "lines": 23
+ },
+ {
+  "id": "pied-piper",
+  "series": "fairy",
+  "pack": "lib-pied-piper",
+  "title": "The Pied Piper of Hamelin",
+  "titleVi": "Người thổi sáo thành Hamelin",
+  "emoji": "🪈",
+  "level": "g4",
+  "originVi": "Truyền thuyết Đức, truyện cổ Grimm",
+  "pages": 8,
+  "lines": 21
+ },
+ {
+  "id": "pinocchio",
+  "series": "adventure",
+  "pack": "lib-pinocchio",
+  "title": "Pinocchio",
+  "titleVi": "Pinocchio, chú bé người gỗ",
+  "emoji": "🤥",
+  "level": "g4",
+  "originVi": "Tiểu thuyết của Carlo Collodi",
+  "pages": 7,
+  "lines": 25
+ },
+ {
   "id": "emperor-clothes",
   "series": "fairy",
   "pack": "lib-emperor-clothes",
@@ -2150,5 +2354,41 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
   "pages": 8,
   "lines": 23
+ },
+ {
+  "id": "jungle-book",
+  "series": "folk",
+  "pack": "lib-jungle-book",
+  "title": "Mowgli of the Jungle",
+  "titleVi": "Cậu bé rừng xanh Mowgli",
+  "emoji": "🐺",
+  "level": "g5",
+  "originVi": "Sách Rừng xanh của Rudyard Kipling",
+  "pages": 8,
+  "lines": 25
+ },
+ {
+  "id": "don-quixote",
+  "series": "adventure",
+  "pack": "lib-don-quixote",
+  "title": "Don Quixote and the Windmills",
+  "titleVi": "Đôn Kihôtê và những chiếc cối xay gió",
+  "emoji": "🛡️",
+  "level": "g5",
+  "originVi": "Tiểu thuyết của Miguel de Cervantes",
+  "pages": 7,
+  "lines": 23
+ },
+ {
+  "id": "odysseus",
+  "series": "folk",
+  "pack": "lib-odysseus",
+  "title": "Odysseus and the Cyclops",
+  "titleVi": "Odysseus và gã khổng lồ một mắt",
+  "emoji": "🏛️",
+  "level": "g5",
+  "originVi": "Thần thoại Hy Lạp, trường ca Odyssey của Homer",
+  "pages": 8,
+  "lines": 28
  }
 ];

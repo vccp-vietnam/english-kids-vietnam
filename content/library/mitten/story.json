@@ -1,0 +1,191 @@
+{
+ "id": "mitten",
+ "pack": "lib-mitten",
+ "title": "The Mitten",
+ "titleVi": "Chiếc găng tay",
+ "emoji": "🧤",
+ "level": "k",
+ "origin": "Ukrainian folk tale",
+ "originVi": "Truyện dân gian Ukraina",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Sharing makes room for everyone, but there is always a limit!",
+  "vi": "Chia sẻ thì ai cũng có chỗ, nhưng cái gì cũng có giới hạn!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "mitten",
+   "vi": "găng tay",
+   "img": "🧤",
+   "audio": "audio/w-mitten.mp3"
+  },
+  {
+   "word": "snow",
+   "vi": "tuyết",
+   "img": "❄️",
+   "audio": "audio/w-snow.mp3"
+  },
+  {
+   "word": "cold",
+   "vi": "lạnh",
+   "img": "🥶",
+   "audio": "audio/w-cold.mp3"
+  },
+  {
+   "word": "warm",
+   "vi": "ấm",
+   "img": "🔥",
+   "audio": "audio/w-warm.mp3"
+  },
+  {
+   "word": "mouse",
+   "vi": "chuột",
+   "img": "🐭",
+   "audio": "audio/w-mouse.mp3"
+  },
+  {
+   "word": "bear",
+   "vi": "gấu",
+   "img": "🐻",
+   "audio": "audio/w-bear.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "snow",
+   "art": "👴 🧤 ❄️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa drops a mitten in the snow.",
+     "vi": "Ông làm rơi chiếc găng tay trên tuyết.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "🐭 🧤+ ~🥶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A mouse is cold. She creeps in. Warm!",
+     "vi": "Chuột lạnh quá. Chuột chui vào. Ấm quá!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "🐸 🐰 🧤+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A frog creeps in. A rabbit creeps in.",
+     "vi": "Ếch chui vào. Thỏ chui vào.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "🦊 🐺 🧤+ ~😬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A fox and a wolf squeeze in too. It's very full!",
+     "vi": "Cáo và sói cũng chen vào. Chật quá rồi!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "🐻+ 🧤+ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A big bear pushes in. Stretch, stretch...",
+     "vi": "Gấu to chen vào. Căng, căng...",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "^🐭 ^🐸 ^🐰 ^🦊 ^🐺 🐻 ^💥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pop! The mitten bursts. Everyone flies out into the snow!",
+     "vi": "Bụp! Găng tay bục. Cả bọn văng ra tuyết!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "mitten-q1",
+   "type": "choice",
+   "prompt": "Who comes in first?",
+   "promptVi": "Ai chui vào đầu tiên?",
+   "img": "🧤",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🐻"
+    },
+    {
+     "img": "🦊"
+    },
+    {
+     "img": "🐭"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "mitten-q2",
+   "type": "choice",
+   "prompt": "Who is the biggest?",
+   "promptVi": "Ai to nhất?",
+   "img": "🐻",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐻"
+    },
+    {
+     "img": "🐸"
+    },
+    {
+     "img": "🐭"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "mitten-q3",
+   "type": "choice",
+   "prompt": "What happens to the mitten?",
+   "promptVi": "Chiếc găng tay bị sao?",
+   "img": "💥",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It bursts."
+    },
+    {
+     "text": "It flies."
+    },
+    {
+     "text": "It sings."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "folk"
+}

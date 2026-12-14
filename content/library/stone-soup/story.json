@@ -1,0 +1,197 @@
+{
+ "id": "stone-soup",
+ "pack": "lib-stone-soup",
+ "title": "Stone Soup",
+ "titleVi": "Nồi canh đá",
+ "emoji": "🍲",
+ "level": "g2",
+ "origin": "European folk tale",
+ "originVi": "Truyện dân gian châu Âu",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When everyone shares a little, there is enough for all.",
+  "vi": "Khi mỗi người góp một chút, tất cả đều đủ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "soup",
+   "vi": "canh, súp",
+   "img": "🍲",
+   "audio": "audio/w-soup.mp3"
+  },
+  {
+   "word": "stone",
+   "vi": "hòn đá",
+   "img": "🪨",
+   "audio": "audio/w-stone.mp3"
+  },
+  {
+   "word": "pot",
+   "vi": "cái nồi",
+   "img": "🫕",
+   "audio": "audio/w-pot.mp3"
+  },
+  {
+   "word": "share",
+   "vi": "chia sẻ",
+   "img": "🤝",
+   "audio": "audio/w-share.mp3"
+  },
+  {
+   "word": "carrot",
+   "vi": "cà rốt",
+   "img": "🥕",
+   "audio": "audio/w-carrot.mp3"
+  },
+  {
+   "word": "hungry",
+   "vi": "đói",
+   "img": "😋",
+   "audio": "audio/w-hungry.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🧳 🧔 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A hungry traveler comes to a village.",
+     "vi": "Một người lữ khách đói bụng đến một ngôi làng.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can I have some food?\" he asks. But everyone says, \"No!\"",
+     "vi": "\"Cho tôi xin chút đồ ăn?\" ông hỏi. Nhưng ai cũng nói: \"Không!\"",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧔 🫕+ 🔥 🪨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "So he puts a big pot of water on a fire. He drops in a stone.",
+     "vi": "Vậy là ông đặt một nồi nước to lên bếp lửa. Ông thả vào một hòn đá.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "👵 🧔 🫕 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"What are you making?\" asks an old woman. \"Stone soup!\" he says.",
+     "vi": "\"Ông nấu gì thế?\" một bà cụ hỏi. \"Canh đá!\" ông đáp.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's good, but a carrot would make it better.\"",
+     "vi": "\"Ngon lắm, nhưng thêm củ cà rốt sẽ ngon hơn.\"",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "👵 🥕 👨 🧅 👩 🥔 🫕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The woman brings a carrot. A man brings an onion. A girl brings potatoes.",
+     "vi": "Bà cụ mang cà rốt. Một bác mang hành. Một cô bé mang khoai tây.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🍲+ 👵 👨 👩 🧔 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soon the soup is full and smells wonderful.",
+     "vi": "Chẳng mấy chốc nồi canh đầy và thơm phức.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone eats together. \"Stone soup is the best!\" they laugh.",
+     "vi": "Mọi người cùng ăn. \"Canh đá ngon nhất!\" họ cười.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "stone-soup-q1",
+   "type": "choice",
+   "prompt": "What does the traveler put in the pot first?",
+   "promptVi": "Lữ khách cho gì vào nồi trước tiên?",
+   "img": "🫕",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🥕"
+    },
+    {
+     "img": "🪨"
+    },
+    {
+     "img": "🧅"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "stone-soup-q2",
+   "type": "choice",
+   "prompt": "Who brings a carrot?",
+   "promptVi": "Ai mang cà rốt?",
+   "img": "🥕",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The old woman."
+    },
+    {
+     "text": "The traveler."
+    },
+    {
+     "text": "A dog."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "stone-soup-q3",
+   "type": "choice",
+   "prompt": "Why is the soup good?",
+   "promptVi": "Vì sao nồi canh ngon?",
+   "img": "🍲",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The stone is magic."
+    },
+    {
+     "text": "Everyone shares a little."
+    },
+    {
+     "text": "It is very old."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "folk"
+}

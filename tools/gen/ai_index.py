@@ -1,4 +1,4 @@
-"""Sinh danh mục bài học gọn cho trang Cô giáo AI (claude.ai): python3 tools/gen/ai_index.py > out.json"""
+"""Sinh danh mục bài học gọn cho trang gia sư Thầy Mía (claude.ai): python3 tools/gen/ai_index.py > out.json"""
 import json, glob, os, sys
 out = []
 def W(ws): return [[w.get('word') or w.get('en'), w.get('vi', '')] for w in ws][:14]
