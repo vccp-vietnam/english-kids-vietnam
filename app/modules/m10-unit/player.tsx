@@ -11,7 +11,7 @@ import '../../ui/map.css';
 
 const base = import.meta.env.BASE_URL;
 import { TUTOR_URL, tutorLink, setTutorStep } from '../m18-tutor';
-/** Trang "Cô giáo AI" trên claude.ai (M18). */
+/** Trang gia sư AI "Anh Mía" trên claude.ai (M18). */
 export const AI_TUTOR_URL = TUTOR_URL;
 
 export async function loadLesson(packId: string): Promise<{ pack: PackInfo; lesson: Lesson7 }> {
@@ -128,7 +128,7 @@ function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Me
   );
 }
 
-/** Phiếu kết quả: sao, lời khen, bước còn yếu, từ cần ôn, gợi ý cho bố mẹ, nút cô giáo AI (theo cờ). */
+/** Phiếu kết quả: sao, lời khen, bước còn yếu, từ cần ôn, gợi ý cho bố mẹ, nút Anh Mía. */
 export function ResultCard(p: { lesson: Lesson7; stars: 1 | 2 | 3; scores: Record<string, number>; missed: string[]; onAgain: (k: string) => void; onExit: () => void }) {
   const praise = PRAISE[p.stars][Math.floor(Math.random() * 3)];
   const weak = weakSteps(p.scores, p.lesson.steps);
@@ -157,7 +157,7 @@ export function ResultCard(p: { lesson: Lesson7; stars: 1 | 2 | 3; scores: Recor
           {p.lesson.review}
         </p>
       </div>
-      <a class="btn pink wide" href={tutorLink(p.lesson.id, null)} target="_blank" rel="noopener">👩‍🏫 Ôn bài này cùng cô Lucky (AI, bố mẹ ngồi cùng)</a>
+      <a class="btn pink wide" href={tutorLink(p.lesson.id, null)} target="_blank" rel="noopener">🎤 Ôn bài này cùng Anh Mía (AI, bố mẹ ngồi cùng)</a>
       <button class="btn lime wide" onClick={p.onExit}>Back to map ➜</button>
     </div>
   );

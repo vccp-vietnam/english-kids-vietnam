@@ -1,6 +1,6 @@
 /**
- * M18 · Cô giáo AI "Hỏi Lucky": nút luôn có trong mọi bài học (Unit, bài Toán, Mầm non, truyện).
- * Bấm → nhắc bố mẹ ngồi cùng → mở trang cô giáo trên claude.ai, đã nạp đúng bài + bước đang học (qua #<pack>--<bước>).
+ * M18 · Gia sư AI "Anh Mía" (14/12 thay cô Lucky): nút luôn có trong mọi bài học (Unit, bài Toán, Mầm non, truyện).
+ * Bấm → nhắc bố mẹ ngồi cùng → mở trang Anh Mía trên claude.ai, đã nạp đúng bài + bước đang học (qua #<pack>--<bước>).
  * Trang chạy bằng tài khoản Claude của bố mẹ; lời nhắc khóa chặt trong bài, tối đa 12 lượt/buổi.
  * Mã trang: /mnt/project-files/code/ai-tutor/ (tpl.html + tools/gen/ai_index.py sinh danh mục bài).
  */
@@ -21,21 +21,21 @@ export function tutorLink(pack: string, s: string | null = step): string {
   return `${TUTOR_URL}#${id}${s && /^[a-z]+$/.test(s) ? '--' + s : ''}`;
 }
 
-/** Nút tròn Lucky ở góc màn bài học. */
-export function AskLucky(p: { pack: string }) {
+/** Nút tròn Anh Mía ở góc màn bài học. */
+export function AskMia(p: { pack: string }) {
   const [open, setOpen] = useState(false);
   return (
     <>
-      <button class="ask-lucky" aria-label="Hỏi cô giáo Lucky" onClick={() => setOpen(true)}>
-        <img src={`${base}img/sam.svg`} alt="" /><span>Ask</span>
+      <button class="ask-mia" aria-label="Hỏi anh Mía" onClick={() => setOpen(true)}>
+        <img src={`${base}img/mia-face.svg`} alt="" /><span>Ask</span>
       </button>
       {open && (
         <div class="sheet" onClick={() => setOpen(false)}>
           <div onClick={(e) => e.stopPropagation()} style={{ textAlign: 'center' }}>
-            <img src={`${base}img/sam.svg`} alt="" style={{ width: '96px' }} />
-            <h2 style={{ margin: '4px 0' }}>Ask teacher Lucky!</h2>
-            <p>👨‍👩‍👧 <b>Gọi bố mẹ ngồi cùng con nhé.</b> Cô Lucky mở trên claude.ai, đã nạp sẵn đúng bài con đang học. Cô ra 6 câu ôn đúng bài này (khoảng 5 phút), con bấm chọn hoặc nói, không trò chuyện tự do.</p>
-            <a class="btn lime wide" href={tutorLink(p.pack)} target="_blank" rel="noopener" onClick={() => setOpen(false)}>Mở cô giáo AI ➜</a>
+            <img src={`${base}img/mia.svg`} alt="" style={{ width: '120px' }} />
+            <h2 style={{ margin: '4px 0' }}>Ask Mía!</h2>
+            <p>👨‍👩‍👧 <b>Gọi bố mẹ ngồi cùng con nhé.</b> Anh Mía mở trên claude.ai, đã nạp sẵn đúng bài em đang học. Anh Mía ra 6 câu ôn đúng bài này (khoảng 5 phút), con bấm chọn hoặc nói, không trò chuyện tự do.</p>
+            <a class="btn lime wide" href={tutorLink(p.pack)} target="_blank" rel="noopener" onClick={() => setOpen(false)}>Mở Anh Mía ➜</a>
             <p class="muted" style={{ fontSize: '13px' }}>Lần đầu bố mẹ đăng nhập tài khoản Claude của mình. VietKids English không thu phí.</p>
             <button class="btn ghost wide" onClick={() => setOpen(false)}>Để sau</button>
           </div>

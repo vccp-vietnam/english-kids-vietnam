@@ -36,9 +36,9 @@ function Lab() {
         </div>
         <p class="note">⏳ Giọng đọc do máy GitHub tạo sau mỗi lần đăng; chưa có tiếng thì đợi vài phút rồi tải lại.</p>
       </Card>
-      <Card n={2} title="Phụ huynh bật/tắt" hint="Micro: tắt thì bước nói chuyển thành 'nghe mẫu và nhại theo'. Cô giáo AI: bật thì phiếu kết quả có nút học cùng cô giáo AI.">
+      <Card n={2} title="Phụ huynh bật/tắt" hint="Micro: tắt thì bước nói chuyển thành 'nghe mẫu và nhại theo'. Anh Mía (gia sư AI): bật thì phiếu kết quả có nút học cùng Anh Mía.">
         <Toggle on={s.micConsent} label="Cho phép dùng micro" sub="Bố mẹ đồng ý (NĐ 13)" onChange={(v) => updateSettings({ micConsent: v })} />
-        <Toggle on={ai} label="Cô giáo AI" sub="Mặc định: tắt" onChange={(v) => setFlag('aiTutor', v)} />
+        <Toggle on={ai} label="Anh Mía (gia sư AI)" sub="Mặc định: tắt" onChange={(v) => setFlag('aiTutor', v)} />
       </Card>
       <Card n={3} title="Kết quả lưu vào máy" hint="Mỗi bước lưu điểm 0–1; từ nói chưa rõ vào missedWords để Sổ từ vựng (M12) gom.">
         <pre style={{ fontSize: '11px', maxHeight: '220px', overflow: 'auto', whiteSpace: 'pre-wrap' }}>{log || '(chưa có)'}</pre>

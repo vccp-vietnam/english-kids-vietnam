@@ -174,7 +174,7 @@ function SettingsTab() {
         <Switch on={s.micConsent} label="Cho phép dùng micro" sub="Để con luyện nói; VietKids English không ghi âm, không lưu giọng con (NĐ 13/2023)" onChange={(v) => updateSettings({ micConsent: v })} />
         <Switch on={bg} label="Nghe khi tắt màn hình" sub="Bài nghe tiếp tục phát khi khóa máy" onChange={(v) => setFlag('backgroundAudio', v)} />
         <Switch on={s.leaderboard} label="Bảng vinh danh trong nhà" sub="Mặc định tắt; chỉ so các con trong nhà" onChange={(v) => updateSettings({ leaderboard: v })} />
-        <p class="bk-muted">👩‍🏫 <b>Cô giáo AI Lucky</b> luôn có trong mọi bài học: nút tròn "Ask" ở góc màn bài. Bố mẹ ngồi cùng con, đăng nhập Claude một lần; cô chỉ nói về đúng bài đang học. <a class="bk-link" href={TUTOR_URL} target="_blank" rel="noopener">Mở thử trang cô giáo</a></p>
+        <p class="bk-muted">🎤 <b>Gia sư AI Anh Mía</b> luôn có trong mọi bài học: nút tròn "Ask" ở góc màn bài. Bố mẹ ngồi cùng con, đăng nhập Claude một lần; anh Mía chỉ nói về đúng bài đang học. <a class="bk-link" href={TUTOR_URL} target="_blank" rel="noopener">Mở thử trang Anh Mía</a></p>
         <ConsentSwitch />
         <label class="bk-row">
           <span><b>Giới hạn thời gian mỗi ngày</b><small>Hết giờ, app nhắc con nghỉ</small></span>
