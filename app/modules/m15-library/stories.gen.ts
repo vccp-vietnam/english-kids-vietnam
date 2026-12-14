@@ -3841,6 +3841,30 @@ export const STORIES: StoryMeta[] = [
   "lines": 9
  },
  {
+  "id": "vn-clever-boy",
+  "series": "vn",
+  "pack": "lib-vn-clever-boy",
+  "title": "The Clever Boy",
+  "titleVi": "Em bé thông minh",
+  "emoji": "🧒",
+  "level": "g4",
+  "originVi": "Truyện cổ tích Việt Nam",
+  "pages": 8,
+  "lines": 14
+ },
+ {
+  "id": "vn-one-pillar",
+  "series": "vn",
+  "pack": "lib-vn-one-pillar",
+  "title": "The One Pillar Pagoda",
+  "titleVi": "Sự tích chùa Một Cột",
+  "emoji": "🪷",
+  "level": "g4",
+  "originVi": "Truyền thuyết Việt Nam",
+  "pages": 7,
+  "lines": 9
+ },
+ {
   "id": "emperor-clothes",
   "series": "fairy",
   "pack": "lib-emperor-clothes",
@@ -4331,5 +4355,101 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
   "pages": 7,
   "lines": 10
+ },
+ {
+  "id": "vn-my-chau",
+  "series": "vn",
+  "pack": "lib-vn-my-chau",
+  "title": "My Chau and the Magic Crossbow",
+  "titleVi": "Mỵ Châu – Trọng Thủy",
+  "emoji": "🏹",
+  "level": "g5",
+  "originVi": "Truyền thuyết Việt Nam",
+  "pages": 9,
+  "lines": 13
+ },
+ {
+  "id": "vn-trung-sisters",
+  "series": "vn",
+  "pack": "lib-vn-trung-sisters",
+  "title": "The Trung Sisters",
+  "titleVi": "Hai Bà Trưng",
+  "emoji": "🐘",
+  "level": "g5",
+  "originVi": "Lịch sử và truyền thuyết Việt Nam",
+  "pages": 8,
+  "lines": 9
+ },
+ {
+  "id": "vn-lady-trieu",
+  "series": "vn",
+  "pack": "lib-vn-lady-trieu",
+  "title": "Lady Trieu",
+  "titleVi": "Bà Triệu",
+  "emoji": "🐘",
+  "level": "g5",
+  "originVi": "Lịch sử và truyền thuyết Việt Nam",
+  "pages": 8,
+  "lines": 9
+ },
+ {
+  "id": "vn-mac-dinh-chi",
+  "series": "vn",
+  "pack": "lib-vn-mac-dinh-chi",
+  "title": "Mac Dinh Chi, Top Scholar of Two Countries",
+  "titleVi": "Mạc Đĩnh Chi – Lưỡng quốc Trạng nguyên",
+  "emoji": "📜",
+  "level": "g5",
+  "originVi": "Giai thoại lịch sử Việt Nam",
+  "pages": 8,
+  "lines": 11
+ },
+ {
+  "id": "vn-nguyen-hien",
+  "series": "vn",
+  "pack": "lib-vn-nguyen-hien",
+  "title": "The Boy Top Scholar",
+  "titleVi": "Trạng nguyên nhỏ tuổi Nguyễn Hiền",
+  "emoji": "🐦",
+  "level": "g5",
+  "originVi": "Giai thoại lịch sử Việt Nam",
+  "pages": 7,
+  "lines": 10
+ },
+ {
+  "id": "vn-quoc-toan",
+  "series": "vn",
+  "pack": "lib-vn-quoc-toan",
+  "title": "Tran Quoc Toan and the Orange",
+  "titleVi": "Trần Quốc Toản bóp nát quả cam",
+  "emoji": "🍊",
+  "level": "g5",
+  "originVi": "Lịch sử và truyền thuyết Việt Nam",
+  "pages": 7,
+  "lines": 8
+ },
+ {
+  "id": "vn-thang-long",
+  "series": "vn",
+  "pack": "lib-vn-thang-long",
+  "title": "The Rising Dragon City",
+  "titleVi": "Sự tích Thăng Long",
+  "emoji": "🐉",
+  "level": "g5",
+  "originVi": "Lịch sử và truyền thuyết Việt Nam",
+  "pages": 7,
+  "lines": 9
+ },
+ {
+  "id": "vn-reed-flags",
+  "series": "vn",
+  "pack": "lib-vn-reed-flags",
+  "title": "The Boy with the Reed Flags",
+  "titleVi": "Cờ lau tập trận",
+  "emoji": "🚩",
+  "level": "g5",
+  "originVi": "Lịch sử và truyền thuyết Việt Nam",
+  "pages": 8,
+  "lines": 8
  }
 ];
