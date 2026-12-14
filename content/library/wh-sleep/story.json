@@ -1,0 +1,191 @@
+{
+ "id": "wh-sleep",
+ "pack": "lib-wh-sleep",
+ "title": "Why Do We Sleep?",
+ "titleVi": "Vì sao chúng ta phải ngủ?",
+ "emoji": "😴",
+ "level": "k",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Sleep helps you grow strong and learn well. Go to bed on time!",
+  "vi": "Giấc ngủ giúp con lớn khỏe và học tốt. Hãy đi ngủ đúng giờ nhé!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "sleep",
+   "vi": "ngủ",
+   "img": "😴",
+   "audio": "audio/w-sleep.mp3"
+  },
+  {
+   "word": "yawn",
+   "vi": "ngáp",
+   "img": "🥱",
+   "audio": "audio/w-yawn.mp3"
+  },
+  {
+   "word": "tummy",
+   "vi": "cái bụng",
+   "img": "🍽️",
+   "audio": "audio/w-tummy.mp3"
+  },
+  {
+   "word": "grow",
+   "vi": "lớn lên",
+   "img": "📏",
+   "audio": "audio/w-grow.mp3"
+  },
+  {
+   "word": "brain",
+   "vi": "bộ não",
+   "img": "🧠",
+   "audio": "audio/w-brain.mp3"
+  },
+  {
+   "word": "bed",
+   "vi": "giường",
+   "img": "🛏️",
+   "audio": "audio/w-bed.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "night",
+   "art": "🧒 🛏️ 👵 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why do I have to sleep?\" asks An.",
+     "vi": "\"Vì sao con phải ngủ ạ?\" An hỏi.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🧒 📏+ ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Sleep helps your body grow,\" says Grandma Tư.",
+     "vi": "\"Giấc ngủ giúp cơ thể con lớn lên,\" bà Tư nói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🧒 🥱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why do I yawn?\" A yawn says, \"I am tired!\"",
+     "vi": "\"Vì sao con ngáp?\" Cái ngáp nói: \"Mình mệt rồi!\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧒 🍽️ ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why does my tummy rumble?\" Your tummy wants food!",
+     "vi": "\"Vì sao bụng con kêu ọt ọt?\" Bụng con muốn ăn đấy!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🧒 🧠 ~💤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Sleep gives your brain a rest.",
+     "vi": "Giấc ngủ cho bộ não được nghỉ ngơi.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🧒 🛏️ ^🌙 ~😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tomorrow you can play and learn again. Good night, An!",
+     "vi": "Ngày mai con lại chơi và học tiếp. Chúc An ngủ ngon!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-sleep-q1",
+   "type": "choice",
+   "prompt": "What does sleep help your body do?",
+   "promptVi": "Giấc ngủ giúp cơ thể làm gì?",
+   "img": "😴",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Grow."
+    },
+    {
+     "text": "Fly."
+    },
+    {
+     "text": "Swim."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-sleep-q2",
+   "type": "choice",
+   "prompt": "What does a yawn say?",
+   "promptVi": "Cái ngáp nói gì?",
+   "img": "🥱",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "I am hungry!"
+    },
+    {
+     "text": "I am tired!"
+    },
+    {
+     "text": "I am cold!"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-sleep-q3",
+   "type": "choice",
+   "prompt": "What does sleep give your brain?",
+   "promptVi": "Giấc ngủ cho bộ não điều gì?",
+   "img": "🧠",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A cake."
+    },
+    {
+     "text": "A rest."
+    },
+    {
+     "text": "A hat."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "why"
+}

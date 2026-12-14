@@ -1,0 +1,191 @@
+{
+ "id": "wh-sky-blue",
+ "pack": "lib-wh-sky-blue",
+ "title": "Why Is the Sky Blue?",
+ "titleVi": "Vì sao bầu trời màu xanh?",
+ "emoji": "🌤️",
+ "level": "k",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Asking \"why\" is how we learn new things!",
+  "vi": "Hỏi \"vì sao\" là cách chúng ta học điều mới!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "sky",
+   "vi": "bầu trời",
+   "img": "🌤️",
+   "audio": "audio/w-sky.mp3"
+  },
+  {
+   "word": "blue",
+   "vi": "màu xanh dương",
+   "img": "🔵",
+   "audio": "audio/w-blue.mp3"
+  },
+  {
+   "word": "sunlight",
+   "vi": "ánh nắng",
+   "img": "☀️",
+   "audio": "audio/w-sunlight.mp3"
+  },
+  {
+   "word": "sunset",
+   "vi": "hoàng hôn",
+   "img": "🌅",
+   "audio": "audio/w-sunset.mp3"
+  },
+  {
+   "word": "cloud",
+   "vi": "đám mây",
+   "img": "☁️",
+   "audio": "audio/w-cloud.mp3"
+  },
+  {
+   "word": "dark",
+   "vi": "tối",
+   "img": "🌑",
+   "audio": "audio/w-dark.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "^☀️ 🧒 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why is the sky blue?\" asks An.",
+     "vi": "\"Vì sao bầu trời màu xanh?\" An hỏi.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "☀️+ 🌈",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Sunlight has many colors inside it.",
+     "vi": "Ánh nắng có rất nhiều màu bên trong.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^☀️ ^🔵 ^🔵 🧒 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The air spreads the blue light all over the sky.",
+     "vi": "Không khí làm ánh sáng xanh tỏa khắp bầu trời.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "🌅+ 🧒 👵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At sunset, the sky turns orange and red.",
+     "vi": "Lúc hoàng hôn, bầu trời chuyển sang màu cam và đỏ.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^☁️+ ^☁️ 🧒 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Clouds are white. They are made of tiny drops of water.",
+     "vi": "Mây màu trắng. Mây làm từ những giọt nước li ti.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^🌙 ^⭐ 🧒 ~😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At night, there is no sunlight. The sky is dark. Good night!",
+     "vi": "Ban đêm không có nắng. Bầu trời tối. Chúc ngủ ngon!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-sky-blue-q1",
+   "type": "choice",
+   "prompt": "What color is the sky in the day?",
+   "promptVi": "Ban ngày bầu trời màu gì?",
+   "img": "🌤️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🔵"
+    },
+    {
+     "img": "🟣"
+    },
+    {
+     "img": "🟢"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-sky-blue-q2",
+   "type": "choice",
+   "prompt": "What color is the sky at sunset?",
+   "promptVi": "Lúc hoàng hôn trời màu gì?",
+   "img": "🌅",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Black and white."
+    },
+    {
+     "text": "Green."
+    },
+    {
+     "text": "Orange and red."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-sky-blue-q3",
+   "type": "choice",
+   "prompt": "What are clouds made of?",
+   "promptVi": "Mây làm từ gì?",
+   "img": "☁️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Smoke."
+    },
+    {
+     "text": "Cotton."
+    },
+    {
+     "text": "Tiny drops of water."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "why"
+}

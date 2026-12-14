@@ -157,7 +157,7 @@ def build(s):
                      f'Thư viện truyện. Cốt truyện: {s["originVi"]} (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.'),
             'tts': tts}
     o = s['origin']
-    series = 'reader' if 'Easy Reader' in o else 'values' if 'Good Habits' in o else 'science' if 'English Science' in o else 'social' if 'English Social' in o else 'nature' if 'English Nature' in o else 'places' if 'English Places' in o else 'people' if 'English People' in o else 'school' if 'English School' in o else 'animal' if 'English Animal' in o else 'adventure' if ('novel' in o or 'English Adventure' in o) else 'vn' if 'Vietnam' in o else 'fable' if 'Aesop' in o else 'fairy' if re.search(r'Grimm|Andersen|Perrault|Southey|Jacobs', o) else 'folk'
+    series = 'reader' if 'Easy Reader' in o else 'values' if 'Good Habits' in o else 'science' if 'English Science' in o else 'social' if 'English Social' in o else 'nature' if 'English Nature' in o else 'places' if 'English Places' in o else 'people' if 'English People' in o else 'why' if 'Why Books' in o else 'school' if 'English School' in o else 'animal' if 'English Animal' in o else 'adventure' if ('novel' in o or 'English Adventure' in o) else 'vn' if 'Vietnam' in o else 'fable' if 'Aesop' in o else 'fairy' if re.search(r'Grimm|Andersen|Perrault|Southey|Jacobs', o) else 'folk'
     story['series'] = series
     meta = {'id': s['id'], 'series': series, 'pack': pid, 'title': s['title'], 'titleVi': s['titleVi'], 'emoji': s['emoji'], 'level': s['level'],
             'originVi': s['originVi'], 'pages': len(pages), 'lines': n_lines}

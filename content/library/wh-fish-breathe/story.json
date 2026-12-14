@@ -1,0 +1,215 @@
+{
+ "id": "wh-fish-breathe",
+ "pack": "lib-wh-fish-breathe",
+ "title": "How Do Fish Breathe?",
+ "titleVi": "Cá thở như thế nào?",
+ "emoji": "🐟",
+ "level": "g2",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Living things breathe in different ways. Keep rivers and seas clean so fish can breathe too.",
+  "vi": "Mỗi sinh vật thở theo một cách. Hãy giữ sông biển sạch để cá cũng được thở.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "fish",
+   "vi": "con cá",
+   "img": "🐟",
+   "audio": "audio/w-fish.mp3"
+  },
+  {
+   "word": "breathe",
+   "vi": "thở",
+   "img": "🌬️",
+   "audio": "audio/w-breathe.mp3"
+  },
+  {
+   "word": "gills",
+   "vi": "mang cá",
+   "img": "〰️",
+   "audio": "audio/w-gills.mp3"
+  },
+  {
+   "word": "lungs",
+   "vi": "phổi",
+   "img": "🫁",
+   "audio": "audio/w-lungs.mp3"
+  },
+  {
+   "word": "oxygen",
+   "vi": "khí ô-xy",
+   "img": "🫧",
+   "audio": "audio/w-oxygen.mp3"
+  },
+  {
+   "word": "whale",
+   "vi": "cá voi",
+   "img": "🐋",
+   "audio": "audio/w-whale.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "zoo",
+   "art": "👧 🐟 🐠 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan watches fish at the aquarium. \"How do fish breathe under water?\"",
+     "vi": "Lan ngắm cá ở thủy cung. \"Cá thở dưới nước kiểu gì nhỉ?\"",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sea",
+   "art": "👧 🫁+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"We breathe air with our lungs,\" says Dr. Kim. \"Fish breathe with gills.\"",
+     "vi": "\"Chúng ta thở không khí bằng phổi,\" dì Kim nói. \"Cá thở bằng mang.\"",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sea",
+   "art": "🐟+ 🫧 🫧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Water has a little oxygen in it. Fish need it, just like us.\"",
+     "vi": "\"Trong nước có một chút khí ô-xy. Cá cần nó, giống chúng ta.\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sea",
+   "art": "🐟+ 💧 〰️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"A fish takes in water through its mouth. The water passes over the gills.\"",
+     "vi": "\"Cá hớp nước qua miệng. Nước chảy qua mang.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The gills take out the oxygen. Then the water goes out again.\"",
+     "vi": "\"Mang lấy khí ô-xy ra. Sau đó nước lại chảy ra ngoài.\"",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🐟 👁️ 👧 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why don't fish close their eyes?\" Most fish have no eyelids!",
+     "vi": "\"Sao cá không nhắm mắt?\" Hầu hết cá không có mí mắt!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sea",
+   "art": "🐋+ ^💦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Does a whale have gills?\" No! A whale breathes air.",
+     "vi": "\"Cá voi có mang không?\" Không! Cá voi thở không khí.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It comes up and breathes through a blowhole.",
+     "vi": "Nó ngoi lên và thở qua lỗ trên đầu.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🏞️ 🐟 🗑️ ~🚫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Dirty water has less oxygen. Let's keep our rivers clean for the fish,\" says Lan.",
+     "vi": "\"Nước bẩn có ít ô-xy hơn. Mình hãy giữ sông sạch cho cá nhé,\" Lan nói.",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-fish-breathe-q1",
+   "type": "choice",
+   "prompt": "What do fish breathe with?",
+   "promptVi": "Cá thở bằng gì?",
+   "img": "🐟",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Gills."
+    },
+    {
+     "text": "Lungs."
+    },
+    {
+     "text": "Noses."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-fish-breathe-q2",
+   "type": "choice",
+   "prompt": "How does a whale breathe?",
+   "promptVi": "Cá voi thở thế nào?",
+   "img": "🐋",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It uses gills."
+    },
+    {
+     "text": "It breathes air through a blowhole."
+    },
+    {
+     "text": "It does not breathe."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-fish-breathe-q3",
+   "type": "choice",
+   "prompt": "Why don't most fish close their eyes?",
+   "promptVi": "Vì sao hầu hết cá không nhắm mắt?",
+   "img": "👁️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "They have no eyelids."
+    },
+    {
+     "text": "They wear glasses."
+    },
+    {
+     "text": "They are not tired."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "why"
+}

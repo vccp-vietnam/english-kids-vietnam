@@ -363,6 +363,54 @@ export const STORIES: StoryMeta[] = [
   "lines": 5
  },
  {
+  "id": "wh-sky-blue",
+  "series": "why",
+  "pack": "lib-wh-sky-blue",
+  "title": "Why Is the Sky Blue?",
+  "titleVi": "Vì sao bầu trời màu xanh?",
+  "emoji": "🌤️",
+  "level": "k",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "wh-zebra",
+  "series": "why",
+  "pack": "lib-wh-zebra",
+  "title": "Why Do Zebras Have Stripes?",
+  "titleVi": "Vì sao ngựa vằn có sọc?",
+  "emoji": "🦓",
+  "level": "k",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "wh-sleep",
+  "series": "why",
+  "pack": "lib-wh-sleep",
+  "title": "Why Do We Sleep?",
+  "titleVi": "Vì sao chúng ta phải ngủ?",
+  "emoji": "😴",
+  "level": "k",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "wh-leaves",
+  "series": "why",
+  "pack": "lib-wh-leaves",
+  "title": "Why Do Leaves Fall?",
+  "titleVi": "Vì sao lá rụng?",
+  "emoji": "🍂",
+  "level": "k",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 6
+ },
+ {
   "id": "r-i-see",
   "series": "reader",
   "pack": "lib-r-i-see",
@@ -823,6 +871,54 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
   "pages": 5,
   "lines": 5
+ },
+ {
+  "id": "wh-rainbow",
+  "series": "why",
+  "pack": "lib-wh-rainbow",
+  "title": "Why Do We See Rainbows?",
+  "titleVi": "Vì sao có cầu vồng?",
+  "emoji": "🌈",
+  "level": "g1",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 8
+ },
+ {
+  "id": "wh-sea-salty",
+  "series": "why",
+  "pack": "lib-wh-sea-salty",
+  "title": "Why Is the Sea Salty?",
+  "titleVi": "Vì sao nước biển mặn?",
+  "emoji": "🌊",
+  "level": "g1",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 8
+ },
+ {
+  "id": "wh-birds-fly",
+  "series": "why",
+  "pack": "lib-wh-birds-fly",
+  "title": "How Do Birds Fly?",
+  "titleVi": "Chim bay như thế nào?",
+  "emoji": "🐦",
+  "level": "g1",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 7
+ },
+ {
+  "id": "wh-sneeze",
+  "series": "why",
+  "pack": "lib-wh-sneeze",
+  "title": "Why Do We Sneeze?",
+  "titleVi": "Vì sao chúng ta hắt hơi?",
+  "emoji": "🤧",
+  "level": "g1",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 8
  },
  {
   "id": "r-at-the-zoo",
@@ -1295,6 +1391,54 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
   "pages": 5,
   "lines": 8
+ },
+ {
+  "id": "wh-moon",
+  "series": "why",
+  "pack": "lib-wh-moon",
+  "title": "Why Does the Moon Change Shape?",
+  "titleVi": "Vì sao Mặt Trăng đổi hình?",
+  "emoji": "🌙",
+  "level": "g2",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 8,
+  "lines": 11
+ },
+ {
+  "id": "wh-thunder",
+  "series": "why",
+  "pack": "lib-wh-thunder",
+  "title": "Why Is There Thunder?",
+  "titleVi": "Vì sao có sấm?",
+  "emoji": "⛈️",
+  "level": "g2",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 9
+ },
+ {
+  "id": "wh-fish-breathe",
+  "series": "why",
+  "pack": "lib-wh-fish-breathe",
+  "title": "How Do Fish Breathe?",
+  "titleVi": "Cá thở như thế nào?",
+  "emoji": "🐟",
+  "level": "g2",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 9
+ },
+ {
+  "id": "wh-onion",
+  "series": "why",
+  "pack": "lib-wh-onion",
+  "title": "Why Do Onions Make Us Cry?",
+  "titleVi": "Vì sao cắt hành bị cay mắt?",
+  "emoji": "🧅",
+  "level": "g2",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 10
  },
  {
   "id": "r-busy-day",
@@ -1876,6 +2020,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 12
  },
  {
+  "id": "wh-volcano",
+  "series": "why",
+  "pack": "lib-wh-volcano",
+  "title": "Why Do Volcanoes Erupt?",
+  "titleVi": "Vì sao núi lửa phun trào?",
+  "emoji": "🌋",
+  "level": "g3",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 13
+ },
+ {
+  "id": "wh-dinosaurs",
+  "series": "why",
+  "pack": "lib-wh-dinosaurs",
+  "title": "What Happened to the Dinosaurs?",
+  "titleVi": "Khủng long đã đi đâu?",
+  "emoji": "🦕",
+  "level": "g3",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 10
+ },
+ {
+  "id": "wh-float",
+  "series": "why",
+  "pack": "lib-wh-float",
+  "title": "Why Do Ships Float?",
+  "titleVi": "Vì sao tàu thủy nổi được?",
+  "emoji": "🚢",
+  "level": "g3",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 10
+ },
+ {
   "id": "ugly-duckling",
   "series": "fairy",
   "pack": "lib-ugly-duckling",
@@ -2416,6 +2596,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 14
  },
  {
+  "id": "wh-earthquake",
+  "series": "why",
+  "pack": "lib-wh-earthquake",
+  "title": "Why Does the Ground Shake?",
+  "titleVi": "Vì sao có động đất?",
+  "emoji": "🌏",
+  "level": "g4",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 13
+ },
+ {
+  "id": "wh-planes",
+  "series": "why",
+  "pack": "lib-wh-planes",
+  "title": "How Do Planes Fly?",
+  "titleVi": "Máy bay bay như thế nào?",
+  "emoji": "✈️",
+  "level": "g4",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 12
+ },
+ {
+  "id": "wh-food-bad",
+  "series": "why",
+  "pack": "lib-wh-food-bad",
+  "title": "Why Does Food Go Bad?",
+  "titleVi": "Vì sao thức ăn bị hỏng?",
+  "emoji": "🍞",
+  "level": "g4",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 10
+ },
+ {
   "id": "emperor-clothes",
   "series": "fairy",
   "pack": "lib-emperor-clothes",
@@ -2870,5 +3086,29 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
   "pages": 6,
   "lines": 19
+ },
+ {
+  "id": "wh-aurora",
+  "series": "why",
+  "pack": "lib-wh-aurora",
+  "title": "Why Does the Sky Glow at the Poles?",
+  "titleVi": "Vì sao có cực quang?",
+  "emoji": "🌌",
+  "level": "g5",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 17
+ },
+ {
+  "id": "wh-internet",
+  "series": "why",
+  "pack": "lib-wh-internet",
+  "title": "How Does the Internet Work?",
+  "titleVi": "Internet hoạt động như thế nào?",
+  "emoji": "🌐",
+  "level": "g5",
+  "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 14
  }
 ];
