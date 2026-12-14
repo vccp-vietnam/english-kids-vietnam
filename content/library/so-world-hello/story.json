@@ -1,0 +1,200 @@
+{
+ "id": "so-world-hello",
+ "pack": "lib-so-world-hello",
+ "title": "Hello, World!",
+ "titleVi": "Xin chào thế giới!",
+ "emoji": "🌍",
+ "level": "g3",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "People around the world are different, but we can all be friends.",
+  "vi": "Mọi người trên thế giới khác nhau, nhưng ta đều có thể làm bạn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "world",
+   "vi": "thế giới",
+   "img": "🌍",
+   "audio": "audio/w-world.mp3"
+  },
+  {
+   "word": "country",
+   "vi": "quốc gia",
+   "img": "🗺️",
+   "audio": "audio/w-country.mp3"
+  },
+  {
+   "word": "language",
+   "vi": "ngôn ngữ",
+   "img": "🗣️",
+   "audio": "audio/w-language.mp3"
+  },
+  {
+   "word": "flag",
+   "vi": "lá cờ",
+   "img": "🚩",
+   "audio": "audio/w-flag.mp3"
+  },
+  {
+   "word": "food",
+   "vi": "món ăn",
+   "img": "🍜",
+   "audio": "audio/w-food.mp3"
+  },
+  {
+   "word": "friend",
+   "vi": "người bạn",
+   "img": "🤝",
+   "audio": "audio/w-friend.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "👩‍🏫 🌍+ 👦 👧 👧🏼 👦🏾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was World Day at school. Every pupil chose a country to present.",
+     "vi": "Hôm đó là Ngày Thế giới ở trường. Mỗi bạn chọn một nước để giới thiệu.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There are about two hundred countries and more than seven thousand languages,\" said Ms. Hoa.",
+     "vi": "\"Thế giới có khoảng hai trăm quốc gia và hơn bảy nghìn ngôn ngữ,\" cô Hoa nói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👧🏼 🦘+ 🐨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia talked about Australia. \"We say 'G'day!' Kangaroos and koalas live there.\"",
+     "vi": "Mia kể về nước Úc. \"Chúng tớ chào 'G'day!' Ở đó có chuột túi và gấu túi.\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo talked about Brazil. \"We say 'Olá!' We love football, and the Amazon rainforest is there.\"",
+     "vi": "Leo kể về Bra-xin. \"Chúng tớ chào 'Olá!' Chúng tớ mê bóng đá, và rừng Amazon ở đó.\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦 🍣 🗻+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh chose Japan. \"In Japan, people say 'Konnichiwa' and bow to say hello.\"",
+     "vi": "Minh chọn Nhật Bản. \"Ở Nhật, người ta nói 'Konnichiwa' và cúi chào.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan chose Kenya. \"People say 'Jambo!' You can see lions, giraffes and zebras in the wild.\"",
+     "vi": "Lan chọn Kê-ni-a. \"Người ta chào 'Jambo!' Ở đó có thể thấy sư tử, hươu cao cổ và ngựa vằn ngoài tự nhiên.\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🍜 🥐 🌮 🍕 👦 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then everyone shared food: pho from Viet Nam, bread from France and tacos from Mexico.",
+     "vi": "Rồi mọi người cùng chia sẻ món ăn: phở Việt Nam, bánh mì Pháp, bánh taco Mê-hi-cô.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the end, they made a big poster that said \"Hello\" in twenty languages.",
+     "vi": "Cuối buổi, cả lớp làm một tấm áp phích lớn ghi \"Xin chào\" bằng hai mươi thứ tiếng.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We look different and talk differently, but we all like to laugh and play,\" said Lan.",
+     "vi": "\"Chúng ta trông khác nhau, nói khác nhau, nhưng ai cũng thích cười đùa,\" Lan nói.",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-world-hello-q1",
+   "type": "choice",
+   "prompt": "About how many countries are there?",
+   "promptVi": "Có khoảng bao nhiêu quốc gia?",
+   "img": "🌍",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "About two hundred."
+    },
+    {
+     "text": "About two thousand."
+    },
+    {
+     "text": "About twenty."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-world-hello-q2",
+   "type": "choice",
+   "prompt": "How do people say hello in Japan?",
+   "promptVi": "Người Nhật chào thế nào?",
+   "img": "🗻",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Olá."
+    },
+    {
+     "text": "Jambo."
+    },
+    {
+     "text": "Konnichiwa."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-world-hello-q3",
+   "type": "choice",
+   "prompt": "Which animals did Mia talk about?",
+   "promptVi": "Mia kể về con vật nào?",
+   "img": "🇦🇺",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🦁",
+     "text": "Lions"
+    },
+    {
+     "img": "🐼",
+     "text": "Pandas"
+    },
+    {
+     "img": "🦘",
+     "text": "Kangaroos and koalas"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "social"
+}

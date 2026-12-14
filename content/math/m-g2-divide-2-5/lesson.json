@@ -1,0 +1,300 @@
+{
+ "id": "m-g2-divide-2-5",
+ "strand": "C",
+ "grade": "g2",
+ "title": "Division: 2 and 5",
+ "titleVi": "Phép chia: bảng 2, bảng 5",
+ "emoji": "➗",
+ "region": "clock-tower-town",
+ "words": [
+  {
+   "word": "divide",
+   "vi": "chia",
+   "img": "➗",
+   "audio": "audio/w-divide.mp3"
+  },
+  {
+   "word": "divided by",
+   "vi": "chia cho",
+   "img": "➗",
+   "audio": "audio/w-divided-by.mp3"
+  },
+  {
+   "word": "share",
+   "vi": "chia sẻ",
+   "img": "🤝",
+   "audio": "audio/w-share.mp3"
+  },
+  {
+   "word": "equally",
+   "vi": "đều nhau",
+   "img": "🟰",
+   "audio": "audio/w-equally.mp3"
+  },
+  {
+   "word": "each",
+   "vi": "mỗi",
+   "img": "☝️",
+   "audio": "audio/w-each.mp3"
+  }
+ ],
+ "patterns": [
+  "___ divided by ___ is ___.",
+  "Each child gets ___."
+ ],
+ "review": "Chia đồ ăn cho cả nhà và hỏi \"Twelve divided by four is…?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Share it out, share it fair!",
+     "Ten divided by two, a pair!",
+     "Fifteen divided by five is three!",
+     "Division is easy, you'll agree!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "divide",
+     "vi": "chia",
+     "img": "➗",
+     "audio": "audio/w-divide.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "divided by",
+     "vi": "chia cho",
+     "img": "➗",
+     "audio": "audio/w-divided-by.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "share",
+     "vi": "chia sẻ",
+     "img": "🤝",
+     "audio": "audio/w-share.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "equally",
+     "vi": "đều nhau",
+     "img": "🟰",
+     "audio": "audio/w-equally.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "each",
+     "vi": "mỗi",
+     "img": "☝️",
+     "audio": "audio/w-each.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "÷"
+       },
+       "right": "divided by"
+      },
+      {
+       "left": {
+        "text": "10 ÷ 2"
+       },
+       "right": "five"
+      },
+      {
+       "left": {
+        "text": "20 ÷ 5"
+       },
+       "right": "four"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "I have 10 sweets. Let's share them equally.",
+     "vi": "Mình có 10 cái kẹo. Cùng chia đều nhé.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Ten divided by two is five.",
+     "vi": "Mười chia hai bằng năm.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Five sweets each!",
+     "vi": "Mỗi bạn năm cái!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Thank you, Pu!",
+     "vi": "Cảm ơn Pu!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Ten",
+      "divided",
+      "by",
+      "two",
+      "is",
+      "five."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "🍪×8 for 2 friends",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Each friend gets ___ cookies.",
+     "choices": [
+      "four",
+      "six"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🍪🍪🍪🍪🍪🍪🍪🍪"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "12 divided by 2 equals…",
+     "answer": 6,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "12 ÷ 2 = ?"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "35 divided by 5 equals…",
+     "answer": 7,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "35 ÷ 5 = ?"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "18 divided by 2 equals…",
+     "answer": 9,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "18 ÷ 2 = ?"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "25 divided by 5 equals…",
+     "choices": [
+      {
+       "text": "5"
+      },
+      {
+       "text": "20"
+      },
+      {
+       "text": "30"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "25 ÷ 5 = ?"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "20 children make groups of 5.",
+    "vi": "20 bạn chia thành các nhóm, mỗi nhóm 5 bạn.",
+    "img": "🧒×20",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many groups are there?",
+     "answer": 4,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "10 ÷ 2 = 5",
+     "say": "Ten divided by two is five.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "10 divided by 2 is 5"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🍬×5",
+     "say": "Each child gets five sweets.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "five sweets",
+      "5 each"
+     ]
+    }
+   ]
+  }
+ ]
+}

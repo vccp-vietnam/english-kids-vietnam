@@ -1,0 +1,313 @@
+{
+ "id": "m-g4-coordinates",
+ "strand": "C",
+ "grade": "g4",
+ "title": "Coordinates",
+ "titleVi": "Tọa độ trên lưới",
+ "emoji": "📍",
+ "region": "fraction-falls",
+ "words": [
+  {
+   "word": "grid",
+   "vi": "lưới ô vuông",
+   "img": "▦",
+   "audio": "audio/w-grid.mp3"
+  },
+  {
+   "word": "coordinates",
+   "vi": "tọa độ",
+   "img": "📍",
+   "audio": "audio/w-coordinates.mp3"
+  },
+  {
+   "word": "across",
+   "vi": "sang ngang",
+   "img": "➡️",
+   "audio": "audio/w-across.mp3"
+  },
+  {
+   "word": "up",
+   "vi": "lên trên",
+   "img": "⬆️",
+   "audio": "audio/w-up.mp3"
+  },
+  {
+   "word": "point",
+   "vi": "điểm",
+   "img": "•",
+   "audio": "audio/w-point.mp3"
+  }
+ ],
+ "patterns": [
+  "Point ___ is at (___, ___).",
+  "Go ___ across and ___ up."
+ ],
+ "review": "Chơi \"tìm kho báu\" trên giấy ô ly với tọa độ.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Across first, then up the stairs!",
+     "Numbers come in pairs, in pairs!",
+     "Point A is at two and three!",
+     "Coordinates, coordinates, find me!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "grid",
+     "vi": "lưới ô vuông",
+     "img": "▦",
+     "audio": "audio/w-grid.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "coordinates",
+     "vi": "tọa độ",
+     "img": "📍",
+     "audio": "audio/w-coordinates.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "across",
+     "vi": "sang ngang",
+     "img": "➡️",
+     "audio": "audio/w-across.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "up",
+     "vi": "lên trên",
+     "img": "⬆️",
+     "audio": "audio/w-up.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "point",
+     "vi": "điểm",
+     "img": "•",
+     "audio": "audio/w-point.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "➡️"
+       },
+       "right": "across"
+      },
+      {
+       "left": {
+        "text": "⬆️"
+       },
+       "right": "up"
+      },
+      {
+       "left": {
+        "text": "(2, 3)"
+       },
+       "right": "coordinates"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Where is the treasure on the map?",
+     "vi": "Kho báu ở đâu trên bản đồ?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "At (4, 2). Go 4 across and 2 up.",
+     "vi": "Ở (4, 2). Sang ngang 4 ô và lên 2 ô.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What's at (1, 5)?",
+     "vi": "Ở (1, 5) có gì?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "A tree!",
+     "vi": "Một cái cây!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Go",
+      "across",
+      "first,",
+      "then",
+      "up."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "(3, 1)",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Go three across and one ___.",
+     "choices": [
+      "up",
+      "down"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "📍(3, 1)"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "Point B is at (7, 3). How many squares across?",
+     "answer": 7,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "(7, 3)"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "Point C is at (2, 8). How many squares up?",
+     "answer": 8,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "(2, 8)"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Point A is 2 across and 5 up. Its coordinates are…",
+     "choices": [
+      {
+       "text": "(2, 5)"
+      },
+      {
+       "text": "(5, 2)"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "(6, 0) means…",
+     "choices": [
+      {
+       "text": "6 across, 0 up"
+      },
+      {
+       "text": "0 across, 6 up"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "The cat is at (2, 2). It walks 3 squares across.",
+    "vi": "Con mèo ở (2, 2). Nó đi sang ngang 3 ô.",
+    "img": "🐱 (2, 2) ➡️ 3",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "Where is the cat now?",
+     "choices": [
+      {
+       "text": "(5, 2)"
+      },
+      {
+       "text": "(2, 5)"
+      },
+      {
+       "text": "(5, 5)"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "➡️4 ⬆️2",
+     "say": "Go four across and two up.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "four across two up"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "(2, 5)",
+     "say": "The point is at two, five.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "2 5",
+      "two five"
+     ]
+    }
+   ]
+  }
+ ]
+}

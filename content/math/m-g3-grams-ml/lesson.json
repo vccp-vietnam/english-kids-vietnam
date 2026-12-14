@@ -1,0 +1,320 @@
+{
+ "id": "m-g3-grams-ml",
+ "strand": "C",
+ "grade": "g3",
+ "title": "Grams, millilitres, temperature",
+ "titleVi": "Gam, mi-li-lít, nhiệt độ",
+ "emoji": "🌡️",
+ "region": "multiplication-mountain",
+ "words": [
+  {
+   "word": "gram",
+   "vi": "gam",
+   "img": "⚖️",
+   "audio": "audio/w-gram.mp3"
+  },
+  {
+   "word": "millilitre",
+   "vi": "mi-li-lít",
+   "img": "🧪",
+   "audio": "audio/w-millilitre.mp3"
+  },
+  {
+   "word": "temperature",
+   "vi": "nhiệt độ",
+   "img": "🌡️",
+   "audio": "audio/w-temperature.mp3"
+  },
+  {
+   "word": "degree Celsius",
+   "vi": "độ C",
+   "img": "°C",
+   "audio": "audio/w-degree-celsius.mp3"
+  },
+  {
+   "word": "hot",
+   "vi": "nóng",
+   "img": "🔥",
+   "audio": "audio/w-hot.mp3"
+  },
+  {
+   "word": "cold",
+   "vi": "lạnh",
+   "img": "🧊",
+   "audio": "audio/w-cold.mp3"
+  }
+ ],
+ "patterns": [
+  "It weighs ___ grams.",
+  "It's ___ degrees Celsius."
+ ],
+ "review": "Đọc nhiệt độ trên dự báo thời tiết và khối lượng trên bao bì bằng tiếng Anh.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Grams for things that are light!",
+     "Millilitres for juice, just right!",
+     "Temperature, hot or cold?",
+     "Degrees Celsius, be bold!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "gram",
+     "vi": "gam",
+     "img": "⚖️",
+     "audio": "audio/w-gram.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "millilitre",
+     "vi": "mi-li-lít",
+     "img": "🧪",
+     "audio": "audio/w-millilitre.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "temperature",
+     "vi": "nhiệt độ",
+     "img": "🌡️",
+     "audio": "audio/w-temperature.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "degree Celsius",
+     "vi": "độ C",
+     "img": "°C",
+     "audio": "audio/w-degree-celsius.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "hot",
+     "vi": "nóng",
+     "img": "🔥",
+     "audio": "audio/w-hot.mp3"
+    },
+    {
+     "id": "fc-5",
+     "type": "flashcard",
+     "word": "cold",
+     "vi": "lạnh",
+     "img": "🧊",
+     "audio": "audio/w-cold.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "g"
+       },
+       "right": "gram"
+      },
+      {
+       "left": {
+        "text": "ml"
+       },
+       "right": "millilitre"
+      },
+      {
+       "left": {
+        "text": "°C"
+       },
+       "right": "degree Celsius"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "How heavy is the apple?",
+     "vi": "Quả táo nặng bao nhiêu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's 200 grams.",
+     "vi": "200 gam.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What's the temperature today?",
+     "vi": "Hôm nay nhiệt độ bao nhiêu?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's 32 degrees Celsius. It's hot!",
+     "vi": "32 độ C. Nóng quá!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "apple",
+      "weighs",
+      "two",
+      "hundred",
+      "grams."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "🧃 250 ml",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The juice box holds 250 ___.",
+     "choices": [
+      "millilitres",
+      "grams"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🧃"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "1 kilogram is how many grams?",
+     "answer": 1000,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "⚖️ 1 kg"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "500 ml plus 250 ml equals how many millilitres?",
+     "answer": 750,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "🧪 500 + 250"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which is hotter?",
+     "choices": [
+      {
+       "text": "35°C"
+      },
+      {
+       "text": "15°C"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Water freezes at…",
+     "choices": [
+      {
+       "text": "0°C"
+      },
+      {
+       "text": "100°C"
+      },
+      {
+       "text": "50°C"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "🧊"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A glass holds 200 ml. Mum pours 4 glasses of milk.",
+    "vi": "Một cốc chứa 200 ml. Mẹ rót 4 cốc sữa.",
+    "img": "🥛🥛🥛🥛",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many millilitres of milk does Mum pour?",
+     "answer": 800,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🍎 200 g",
+     "say": "It weighs two hundred grams.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "200 grams"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🌡️ 32°C",
+     "say": "It's thirty-two degrees Celsius.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "32 degrees"
+     ]
+    }
+   ]
+  }
+ ]
+}

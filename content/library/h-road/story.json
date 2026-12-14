@@ -1,0 +1,200 @@
+{
+ "id": "h-road",
+ "pack": "lib-h-road",
+ "title": "Stop, Look, Listen",
+ "titleVi": "Dừng lại, nhìn, nghe",
+ "emoji": "🚦",
+ "level": "g2",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Cross the road with a grown-up. Stop, look and listen first.",
+  "vi": "Qua đường cùng người lớn. Dừng lại, nhìn và nghe trước đã.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "road",
+   "vi": "con đường",
+   "img": "🛣️",
+   "audio": "audio/w-road.mp3"
+  },
+  {
+   "word": "stop",
+   "vi": "dừng lại",
+   "img": "🛑",
+   "audio": "audio/w-stop.mp3"
+  },
+  {
+   "word": "look",
+   "vi": "nhìn",
+   "img": "👀",
+   "audio": "audio/w-look.mp3"
+  },
+  {
+   "word": "listen",
+   "vi": "lắng nghe",
+   "img": "👂",
+   "audio": "audio/w-listen.mp3"
+  },
+  {
+   "word": "traffic light",
+   "vi": "đèn giao thông",
+   "img": "🚦",
+   "audio": "audio/w-traffic-light.mp3"
+  },
+  {
+   "word": "helmet",
+   "vi": "mũ bảo hiểm",
+   "img": "⛑️",
+   "audio": "audio/w-helmet.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🏪 @lucky ~😍 🍦+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky sees an ice cream shop across the road.",
+     "vi": "Lucky thấy một tiệm kem bên kia đường.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "@lucky+ ~🍦 ^💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He wants to run across the road.",
+     "vi": "Lucky muốn chạy ào qua đường.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "👨 ~✋ @lucky 🏍️+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Stop, Lucky!\" says Dad. A motorbike goes by. Vroom!",
+     "vi": "\"Dừng lại, Lucky!\" bố nói. Một chiếc xe máy lao qua. Brừm!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "👨 @lucky ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky is scared. Dad holds his hand.",
+     "vi": "Lucky sợ quá. Bố nắm tay Lucky.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "👨 @lucky ~👀 🚦+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Stop. Look left and right. Listen. Then wait for the green man,\" says Dad.",
+     "vi": "\"Dừng lại. Nhìn trái, nhìn phải. Lắng nghe. Rồi chờ đèn người xanh,\" bố nói.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🚦+ 👨 @lucky ~🟢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The light is green. They cross the road, hand in hand.",
+     "vi": "Đèn xanh rồi. Hai bố con nắm tay nhau qua đường.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🏪 👨 @lucky ~😋 🍦+",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Stop, look, listen. Then ice cream!",
+     "vi": "Dừng lại, nhìn, nghe. Rồi mới ăn kem!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-road-q1",
+   "type": "choice",
+   "prompt": "What does Lucky see?",
+   "promptVi": "Lucky thấy gì?",
+   "img": "🐲",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🧸"
+    },
+    {
+     "img": "🍦"
+    },
+    {
+     "img": "🎈"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-road-q2",
+   "type": "choice",
+   "prompt": "What goes by fast?",
+   "promptVi": "Cái gì lao qua rất nhanh?",
+   "img": "🛣️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🏍️"
+    },
+    {
+     "img": "🚲"
+    },
+    {
+     "img": "🐢"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "h-road-q3",
+   "type": "choice",
+   "prompt": "When can we cross?",
+   "promptVi": "Khi nào mình được qua đường?",
+   "img": "🚦",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🟢"
+    },
+    {
+     "img": "🔴"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "values"
+}

@@ -1,0 +1,188 @@
+{
+ "id": "s-push-pull",
+ "pack": "lib-s-push-pull",
+ "title": "Push and Pull",
+ "titleVi": "Đẩy và kéo",
+ "emoji": "🛒",
+ "level": "g1",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A push or a pull can make things move, stop or change direction.",
+  "vi": "Lực đẩy hay kéo làm vật chuyển động, dừng lại hay đổi hướng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "push",
+   "vi": "đẩy",
+   "img": "👐",
+   "audio": "audio/w-push.mp3"
+  },
+  {
+   "word": "pull",
+   "vi": "kéo",
+   "img": "🪢",
+   "audio": "audio/w-pull.mp3"
+  },
+  {
+   "word": "move",
+   "vi": "di chuyển",
+   "img": "➡️",
+   "audio": "audio/w-move.mp3"
+  },
+  {
+   "word": "swing",
+   "vi": "xích đu",
+   "img": "🛝",
+   "audio": "audio/w-swing.mp3"
+  },
+  {
+   "word": "wagon",
+   "vi": "xe kéo",
+   "img": "🛒",
+   "audio": "audio/w-wagon.mp3"
+  },
+  {
+   "word": "door",
+   "vi": "cánh cửa",
+   "img": "🚪",
+   "audio": "audio/w-door.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "👦 🛒+ ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh pushes the cart. It moves forward.",
+     "vi": "Minh đẩy xe. Xe đi về phía trước.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👧🏼 🪢 🛒+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia pulls the wagon. It comes to her.",
+     "vi": "Mia kéo xe. Xe đi về phía bạn ấy.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🚪+ 👦 ~👐",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "We push a door to open it.",
+     "vi": "Mình đẩy cửa để mở.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🗄️ 👧🏼 ~🪢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "We pull a drawer to open it.",
+     "vi": "Mình kéo ngăn kéo để mở.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🛝+ 👧🏼 👦 ~👐",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh pushes Mia on the swing. Higher, higher!",
+     "vi": "Minh đẩy Mia trên xích đu. Cao nữa, cao nữa!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "⚽ 👦 ~🦶 👧🏼",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A kick is a push too. Goal!",
+     "vi": "Sút bóng cũng là một cú đẩy. Vào!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-push-pull-q1",
+   "type": "choice",
+   "prompt": "How do we open a door?",
+   "promptVi": "Mình mở cửa bằng cách nào?",
+   "img": "🚪",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "💤"
+    },
+    {
+     "img": "👐"
+    },
+    {
+     "img": "🪢"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-push-pull-q2",
+   "type": "choice",
+   "prompt": "What does Mia pull?",
+   "promptVi": "Mia kéo cái gì?",
+   "img": "🪢",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "⚽"
+    },
+    {
+     "img": "🛒"
+    },
+    {
+     "img": "🚪"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-push-pull-q3",
+   "type": "choice",
+   "prompt": "Is a kick a push?",
+   "promptVi": "Sút bóng có phải là đẩy không?",
+   "img": "⚽",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👎"
+    },
+    {
+     "img": "👍"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "science"
+}

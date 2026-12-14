@@ -1,0 +1,215 @@
+{
+ "id": "r-little-seed",
+ "pack": "lib-r-little-seed",
+ "title": "The Little Seed",
+ "titleVi": "Hạt mầm bé nhỏ",
+ "emoji": "🌱",
+ "level": "g2",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Good things need time. Take care of them every day.",
+  "vi": "Điều tốt đẹp cần thời gian. Hãy chăm sóc mỗi ngày.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "seed",
+   "vi": "hạt giống",
+   "img": "🌰",
+   "audio": "audio/w-seed.mp3"
+  },
+  {
+   "word": "water",
+   "vi": "tưới nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "sun",
+   "vi": "ánh nắng",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3"
+  },
+  {
+   "word": "grow",
+   "vi": "lớn lên",
+   "img": "🌱",
+   "audio": "audio/w-grow.mp3"
+  },
+  {
+   "word": "flower",
+   "vi": "bông hoa",
+   "img": "🌻",
+   "audio": "audio/w-flower.mp3"
+  },
+  {
+   "word": "wait",
+   "vi": "chờ đợi",
+   "img": "⏳",
+   "audio": "audio/w-wait.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "@lucky 🌰-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky has a little seed.",
+     "vi": "Lucky có một hạt giống nhỏ.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky 🪴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He puts it in the soil.",
+     "vi": "Bạn ấy vùi hạt vào đất.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky 🚿 🪴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Every day, he gives it water.",
+     "vi": "Mỗi ngày, bạn ấy tưới nước cho hạt.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^☀️+ 🪴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun gives it light.",
+     "vi": "Ông mặt trời cho hạt ánh nắng.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky ~😟 🪴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, two days, three days. Nothing!",
+     "vi": "Một ngày, hai ngày, ba ngày. Chẳng có gì!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@pu @lucky 🪴",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Wait, Lucky. Be patient.",
+     "vi": "Chờ chút Lucky. Kiên nhẫn nào.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky ~😮 🌱+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then one morning, there is a little green plant!",
+     "vi": "Rồi một sáng, có một cây con xanh mướt!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^🐝 @lucky ~😍 🌻+ @pu",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It grows and grows. Now it is a big sunflower!",
+     "vi": "Cây lớn mãi, lớn mãi. Giờ thành bông hoa hướng dương to!",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "r-little-seed-q1",
+   "type": "choice",
+   "prompt": "What does Lucky have at first?",
+   "promptVi": "Lúc đầu Lucky có gì?",
+   "img": "🐲",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🌻"
+    },
+    {
+     "img": "🌰"
+    },
+    {
+     "img": "🍎"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "r-little-seed-q2",
+   "type": "choice",
+   "prompt": "What does the seed need?",
+   "promptVi": "Hạt giống cần gì?",
+   "img": "🌱",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🍭"
+    },
+    {
+     "img": "📱"
+    },
+    {
+     "img": "💧"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "r-little-seed-q3",
+   "type": "choice",
+   "prompt": "What is it at the end?",
+   "promptVi": "Cuối truyện hạt thành gì?",
+   "img": "⏳",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🌳"
+    },
+    {
+     "img": "🌰"
+    },
+    {
+     "img": "🌻"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "reader"
+}

@@ -1,0 +1,197 @@
+{
+ "id": "h-wait-turn",
+ "pack": "lib-h-wait-turn",
+ "title": "Wait Your Turn",
+ "titleVi": "Chờ đến lượt",
+ "emoji": "🛝",
+ "level": "g2",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Wait in line and take turns. It is fair for everyone.",
+  "vi": "Xếp hàng và chờ đến lượt, như thế công bằng cho mọi người.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "slide",
+   "vi": "cầu trượt",
+   "img": "🛝",
+   "audio": "audio/w-slide.mp3"
+  },
+  {
+   "word": "line",
+   "vi": "hàng",
+   "img": "🚶",
+   "audio": "audio/w-line.mp3"
+  },
+  {
+   "word": "turn",
+   "vi": "lượt",
+   "img": "🔁",
+   "audio": "audio/w-turn.mp3"
+  },
+  {
+   "word": "wait",
+   "vi": "chờ",
+   "img": "⏳",
+   "audio": "audio/w-wait.mp3"
+  },
+  {
+   "word": "fair",
+   "vi": "công bằng",
+   "img": "⚖️",
+   "audio": "audio/w-fair.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🛝+ 🐰 🐱 🐻",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There is a new slide at the park. Bunny, Kitty and Bear wait in line.",
+     "vi": "Công viên có cầu trượt mới. Thỏ, Mèo và Gấu xếp hàng chờ.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky ^💨 🛝+ 🐰 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky runs to the front. \"Me first!\" he shouts.",
+     "vi": "Lucky chạy lên đầu hàng. \"Tớ trước!\" bạn ấy hét lên.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐰 ~😠 🐱 ~😢 🐻 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"That's not fair!\" says Bear. Bunny and Kitty are sad.",
+     "vi": "\"Thế không công bằng!\" Gấu nói. Thỏ và Mèo buồn.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@pu ~🤔 @lucky",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Lucky, how do you feel when someone cuts in front of you?",
+     "vi": "Lucky, cậu thấy sao nếu có ai chen lên trước cậu?",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky ~😳",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "I feel angry. Oh! I'm sorry, everyone.",
+     "vi": "Tớ thấy bực. Ồ! Tớ xin lỗi mọi người.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐰 🐱 🐻 @lucky ~⏳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky goes to the end of the line. He waits for his turn.",
+     "vi": "Lucky ra cuối hàng. Bạn ấy chờ đến lượt.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🛝+ @lucky ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then it is Lucky's turn. Wheee! It is more fun when everyone plays fair.",
+     "vi": "Đến lượt Lucky. Vèo! Chơi công bằng thì vui hơn nhiều.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-wait-turn-q1",
+   "type": "choice",
+   "prompt": "What is new at the park?",
+   "promptVi": "Công viên có gì mới?",
+   "img": "🌳",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🛝"
+    },
+    {
+     "img": "🎠"
+    },
+    {
+     "img": "⚽"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "h-wait-turn-q2",
+   "type": "choice",
+   "prompt": "What does Lucky do wrong?",
+   "promptVi": "Lucky làm sai điều gì?",
+   "img": "🐲",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🙏"
+    },
+    {
+     "img": "🤲"
+    },
+    {
+     "img": "🏃"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-wait-turn-q3",
+   "type": "choice",
+   "prompt": "Where does Lucky go then?",
+   "promptVi": "Sau đó Lucky đi đâu?",
+   "img": "🚶",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "⏳"
+    },
+    {
+     "img": "🛝"
+    },
+    {
+     "img": "🏠"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "values"
+}

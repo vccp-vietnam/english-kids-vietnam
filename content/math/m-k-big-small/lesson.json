@@ -1,0 +1,324 @@
+{
+ "id": "m-k-big-small",
+ "strand": "C",
+ "grade": "k",
+ "title": "Big and small, long and short",
+ "titleVi": "To – nhỏ, dài – ngắn",
+ "emoji": "📏",
+ "region": "counting-cove",
+ "words": [
+  {
+   "word": "big",
+   "vi": "to",
+   "img": "🐘",
+   "audio": "audio/w-big.mp3"
+  },
+  {
+   "word": "small",
+   "vi": "nhỏ",
+   "img": "🐭",
+   "audio": "audio/w-small.mp3"
+  },
+  {
+   "word": "long",
+   "vi": "dài",
+   "img": "🐍",
+   "audio": "audio/w-long.mp3"
+  },
+  {
+   "word": "short",
+   "vi": "ngắn",
+   "img": "🐛",
+   "audio": "audio/w-short.mp3"
+  },
+  {
+   "word": "tall",
+   "vi": "cao",
+   "img": "🦒",
+   "audio": "audio/w-tall.mp3"
+  }
+ ],
+ "patterns": [
+  "The ___ is big / small.",
+  "Which one is longer?"
+ ],
+ "review": "So sánh đồ trong nhà: \"Big shoe, small shoe. Long spoon, short spoon\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Big, big, an elephant is big!",
+     "Small, small, a mouse is small!",
+     "Long, long, a snake is long!",
+     "Tall, tall, a giraffe is tall!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "big",
+     "vi": "to",
+     "img": "🐘",
+     "audio": "audio/w-big.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "small",
+     "vi": "nhỏ",
+     "img": "🐭",
+     "audio": "audio/w-small.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "long",
+     "vi": "dài",
+     "img": "🐍",
+     "audio": "audio/w-long.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "short",
+     "vi": "ngắn",
+     "img": "🐛",
+     "audio": "audio/w-short.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "tall",
+     "vi": "cao",
+     "img": "🦒",
+     "audio": "audio/w-tall.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "🐘"
+       },
+       "right": "big"
+      },
+      {
+       "left": {
+        "text": "🐭"
+       },
+       "right": "small"
+      },
+      {
+       "left": {
+        "text": "🦒"
+       },
+       "right": "tall"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Look at the elephant!",
+     "vi": "Nhìn con voi kìa!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's big!",
+     "vi": "Nó to quá!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And the mouse?",
+     "vi": "Còn con chuột?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's small.",
+     "vi": "Nó nhỏ.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "snake",
+      "is",
+      "long."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "The giraffe is…",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It's very ___.",
+     "choices": [
+      "tall",
+      "short"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🦒"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which one is big?",
+     "choices": [
+      {
+       "text": "🐘"
+      },
+      {
+       "text": "🐭"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which one is small?",
+     "choices": [
+      {
+       "text": "🐻"
+      },
+      {
+       "text": "🐜"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-2.mp3"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "Which one is long?",
+     "choices": [
+      {
+       "text": "🐍"
+      },
+      {
+       "text": "🐛"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3"
+    },
+    {
+     "id": "ch-4",
+     "type": "choice",
+     "prompt": "Which one is short?",
+     "choices": [
+      {
+       "text": "✏️"
+      },
+      {
+       "text": "📏"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-4.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Pu has a long ribbon. Lucky has a short ribbon.",
+    "vi": "Pu có dải ruy băng dài. Lucky có dải ruy băng ngắn.",
+    "img": "🎀",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "Who has the long ribbon?",
+     "choices": [
+      {
+       "text": "Pu"
+      },
+      {
+       "text": "Lucky"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🐘",
+     "say": "The elephant is big.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "elephant big",
+      "big"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🐭",
+     "say": "The mouse is small.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "mouse small",
+      "small"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+/** Dữ liệu hoạt động (M6). Mọi bài học chỉ là danh sách hoạt động; M6 vẽ từ dữ liệu, không code riêng từng bài. */
+export type Media = string; // đường dẫn trong gói ("img/cat.svg") hoặc emoji ("🐱")
+
+export interface Base {
+  id: string;
+  /** Lời đề tiếng Anh (hiện chữ ở lớp 3–5, đọc bằng audio ở mọi lớp). */
+  prompt?: string;
+  /** Nghĩa tiếng Việt, chạm để xem. */
+  promptVi?: string;
+  /** Audio đọc lời đề. */
+  audio?: Media;
+  img?: Media;
+}
+export interface Flashcard extends Base { type: 'flashcard'; word: string; vi?: string }
+export interface Choice extends Base { type: 'choice'; choices: { text?: string; img?: Media }[]; answer: number }
+/** Nghe audio rồi chọn hình đúng. */
+export interface Listen extends Base { type: 'listen'; audio: Media; choices: { img?: Media; text?: string }[]; answer: number }
+/** `audio` của từng cặp: đọc từ khi chạm (cho bé chưa biết đọc). */
+export interface Match extends Base { type: 'match'; pairs: { left: { img?: Media; text?: string }; right: string; audio?: Media }[] }
+/** Xếp từ thành câu. */
+export interface Order extends Base { type: 'order'; words: string[] }
+/** Kéo/chạm đưa vật vào đúng nhóm. */
+export interface Sort extends Base { type: 'sort'; bins: string[]; items: { img?: Media; text?: string; bin: number }[] }
+/** Nói theo (Mầm non: chỉ nhại và khen; lớp 1–5: chấm bằng M3 nếu được phép). */
+export interface Speak extends Base { type: 'speak'; say: string; accept?: string[] }
+/** Đếm vật rồi chọn số. */
+export interface Count extends Base { type: 'count'; thing: Media; n: number; choices?: number[] }
+/** Nhập số bằng bàn phím. */
+export interface NumberIn extends Base { type: 'number'; answer: number }
+/** Điền từ vào chỗ trống: "I have a ___." */
+export interface Fill extends Base { type: 'fill'; sentence: string; choices: string[]; answer: number }
+
+export type Activity = Flashcard | Choice | Listen | Match | Order | Sort | Speak | Count | NumberIn | Fill;
+export type ActivityType = Activity['type'];
+
+/** Mức: kinder = Mầm non (không chấm sai, chỉ khen); easy = lớp 1–2; normal = lớp 3–5. */
+export type PlayLevel = 'kinder' | 'easy' | 'normal';
+
+export interface ActivityResult {
+  id: string;
+  type: ActivityType;
+  /** Đúng ngay lần đầu. */
+  firstTry: boolean;
+  tries: number;
+  /** Từ phát âm chưa đúng (từ M3), để M12 gom. */
+  missedWords?: string[];
+}
+
+/** Điểm 0..1 và số sao (luôn ít nhất 1 sao để con không nản). */
+export function summarize(results: ActivityResult[]): { score: number; stars: 1 | 2 | 3 } {
+  const scored = results.filter((r) => r.type !== 'flashcard');
+  const score = scored.length ? scored.reduce((s, r) => s + (r.firstTry ? 1 : r.tries <= 2 ? 0.6 : 0.3), 0) / scored.length : 1;
+  return { score, stars: score >= 0.9 ? 3 : score >= 0.6 ? 2 : 1 };
+}
+
+export function shuffle<T>(a: T[], rnd = Math.random): T[] {
+  const b = [...a];
+  for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; }
+  return b;
+}
+
+/** Xáo nhưng chắc chắn khác thứ tự gốc (cho bài xếp câu). */
+export function shuffleDifferent<T>(a: T[], rnd = Math.random): T[] {
+  if (a.length < 2) return [...a];
+  for (let k = 0; k < 10; k++) { const b = shuffle(a, rnd); if (b.some((x, i) => x !== a[i])) return b; }
+  return [...a].reverse();
+}
+
+/** Kiểm tra dữ liệu hoạt động (công cụ đóng gói và thử tự động dùng). */
+export function validateActivity(a: Activity): string[] {
+  const e: string[] = [];
+  const need = (c: boolean, m: string) => !c && e.push(`${a.id}: ${m}`);
+  switch (a.type) {
+    case 'choice': case 'listen': need(a.choices?.length >= 2, 'cần ít nhất 2 lựa chọn'); need(a.answer >= 0 && a.answer < a.choices.length, 'đáp án ngoài danh sách'); break;
+    case 'fill': need(a.sentence.includes('___'), 'câu phải có ___'); need(a.answer >= 0 && a.answer < a.choices.length, 'đáp án ngoài danh sách'); break;
+    case 'match': need(a.pairs?.length >= 2, 'cần ít nhất 2 cặp'); break;
+    case 'order': need(a.words?.length >= 2, 'cần ít nhất 2 từ'); break;
+    case 'sort': need(a.bins?.length >= 2, 'cần ít nhất 2 nhóm'); need(a.items.every((i) => i.bin >= 0 && i.bin < a.bins.length), 'vật thuộc nhóm không có'); break;
+    case 'count': need(a.n >= 1 && a.n <= 20, 'đếm từ 1 đến 20'); if (a.choices) need(a.choices.includes(a.n), 'lựa chọn phải có số đúng'); break;
+    case 'speak': need(!!a.say, 'thiếu câu nói'); break;
+    case 'flashcard': need(!!a.word, 'thiếu từ'); break;
+  }
+  return e;
+}

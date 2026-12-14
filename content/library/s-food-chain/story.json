@@ -1,0 +1,209 @@
+{
+ "id": "s-food-chain",
+ "pack": "lib-s-food-chain",
+ "title": "Who Eats Whom?",
+ "titleVi": "Ai ăn ai?",
+ "emoji": "🦅",
+ "level": "g4",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Living things need each other. Every part of a food chain matters.",
+  "vi": "Sinh vật cần nhau. Mỗi mắt xích trong chuỗi thức ăn đều quan trọng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "food chain",
+   "vi": "chuỗi thức ăn",
+   "img": "🔗",
+   "audio": "audio/w-food-chain.mp3"
+  },
+  {
+   "word": "energy",
+   "vi": "năng lượng",
+   "img": "⚡",
+   "audio": "audio/w-energy.mp3"
+  },
+  {
+   "word": "grass",
+   "vi": "cỏ",
+   "img": "🌿",
+   "audio": "audio/w-grass.mp3"
+  },
+  {
+   "word": "insect",
+   "vi": "côn trùng",
+   "img": "🦗",
+   "audio": "audio/w-insect.mp3"
+  },
+  {
+   "word": "frog",
+   "vi": "con ếch",
+   "img": "🐸",
+   "audio": "audio/w-frog.mp3"
+  },
+  {
+   "word": "eagle",
+   "vi": "đại bàng",
+   "img": "🦅",
+   "audio": "audio/w-eagle.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "^☀️+ 🌿+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "All energy starts with the Sun. Grass uses sunlight to make its own food.",
+     "vi": "Mọi năng lượng bắt đầu từ Mặt Trời. Cỏ dùng ánh nắng để tự làm thức ăn.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A grasshopper ate the grass.",
+     "vi": "Một con châu chấu ăn cỏ.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🦗- 🐸+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A frog caught the grasshopper.",
+     "vi": "Một con ếch bắt con châu chấu.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A snake ate the frog.",
+     "vi": "Một con rắn ăn con ếch.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^🦅+ 🐍-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An eagle caught the snake. This is a food chain.",
+     "vi": "Một con đại bàng bắt con rắn. Đó là một chuỗi thức ăn.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "sam",
+     "en": "What if there were no frogs?",
+     "vi": "Nếu không có ếch thì sao?",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Then there would be too many grasshoppers, and the snakes would be hungry!",
+     "vi": "Thì châu chấu sẽ quá nhiều, còn rắn thì bị đói!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🌿 🦗 🐸 🐍 🦅 🔗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Every animal and plant is important. That is why we protect nature.",
+     "vi": "Mọi loài cây, con vật đều quan trọng. Vì thế ta bảo vệ thiên nhiên.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Animals that eat only plants are herbivores. Animals that eat other animals are carnivores.",
+     "vi": "Con vật chỉ ăn thực vật là động vật ăn cỏ. Con vật ăn con vật khác là động vật ăn thịt.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When plants and animals die, tiny living things turn them back into soil. Then new grass grows.",
+     "vi": "Khi cây và con vật chết, những sinh vật li ti biến chúng trở lại thành đất. Rồi cỏ mới lại mọc.",
+     "audio": "audio/l10.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-food-chain-q1",
+   "type": "choice",
+   "prompt": "Where does all the energy start?",
+   "promptVi": "Mọi năng lượng bắt đầu từ đâu?",
+   "img": "⚡",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🌊",
+     "text": "The sea"
+    },
+    {
+     "img": "☀️",
+     "text": "The Sun"
+    },
+    {
+     "img": "🌙",
+     "text": "The Moon"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-food-chain-q2",
+   "type": "choice",
+   "prompt": "What did the frog eat?",
+   "promptVi": "Con ếch ăn gì?",
+   "img": "🐸",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🦅",
+     "text": "An eagle"
+    },
+    {
+     "img": "🦗",
+     "text": "A grasshopper"
+    },
+    {
+     "img": "🐍",
+     "text": "A snake"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-food-chain-q3",
+   "type": "choice",
+   "prompt": "What happens with no frogs?",
+   "promptVi": "Không có ếch thì sao?",
+   "img": "🔗",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Too many grasshoppers."
+    },
+    {
+     "text": "More grass."
+    },
+    {
+     "text": "More eagles."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

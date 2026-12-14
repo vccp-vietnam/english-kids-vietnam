@@ -1,0 +1,306 @@
+{
+ "id": "m-g2-numbers-1000",
+ "strand": "C",
+ "grade": "g2",
+ "title": "Numbers to 1000",
+ "titleVi": "Các số đến 1000",
+ "emoji": "🔢",
+ "region": "clock-tower-town",
+ "words": [
+  {
+   "word": "hundred",
+   "vi": "trăm",
+   "img": "💯",
+   "audio": "audio/w-hundred.mp3"
+  },
+  {
+   "word": "hundreds",
+   "vi": "hàng trăm",
+   "img": "🟦",
+   "audio": "audio/w-hundreds.mp3"
+  },
+  {
+   "word": "tens",
+   "vi": "hàng chục",
+   "img": "🟩",
+   "audio": "audio/w-tens.mp3"
+  },
+  {
+   "word": "ones",
+   "vi": "hàng đơn vị",
+   "img": "🟨",
+   "audio": "audio/w-ones.mp3"
+  },
+  {
+   "word": "thousand",
+   "vi": "nghìn",
+   "img": "🔟💯",
+   "audio": "audio/w-thousand.mp3"
+  }
+ ],
+ "patterns": [
+  "___ hundreds, ___ tens and ___ ones.",
+  "___ is greater than ___."
+ ],
+ "review": "Đọc số nhà, số trang sách có 3 chữ số bằng tiếng Anh cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "One hundred, two hundred, three hundred, four!",
+     "Five hundred, six hundred, count some more!",
+     "Seven, eight, nine hundred, then",
+     "One thousand, let's count again!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "hundred",
+     "vi": "trăm",
+     "img": "💯",
+     "audio": "audio/w-hundred.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "hundreds",
+     "vi": "hàng trăm",
+     "img": "🟦",
+     "audio": "audio/w-hundreds.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "tens",
+     "vi": "hàng chục",
+     "img": "🟩",
+     "audio": "audio/w-tens.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "ones",
+     "vi": "hàng đơn vị",
+     "img": "🟨",
+     "audio": "audio/w-ones.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "thousand",
+     "vi": "nghìn",
+     "img": "🔟💯",
+     "audio": "audio/w-thousand.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "100"
+       },
+       "right": "one hundred"
+      },
+      {
+       "left": {
+        "text": "1000"
+       },
+       "right": "one thousand"
+      },
+      {
+       "left": {
+        "text": "500"
+       },
+       "right": "five hundred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "How many hundreds in 365?",
+     "vi": "Số 365 có mấy trăm?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Three hundreds, six tens and five ones.",
+     "vi": "Ba trăm, sáu chục và năm đơn vị.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "So we say \"three hundred and sixty-five\".",
+     "vi": "Vậy ta đọc là \"ba trăm sáu mươi lăm\".",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "That's right!",
+     "vi": "Đúng rồi!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Three",
+      "hundreds",
+      "make",
+      "three",
+      "hundred."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "400 + 20 + 7",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The number is ___.",
+     "choices": [
+      "427",
+      "472"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "400 + 20 + 7"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "2 hundreds, 5 tens and 8 ones is…",
+     "answer": 258,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "💯💯 🔟×5 1×8"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "What number comes after 699?",
+     "answer": 700,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "699 ➡️ ?"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "How many hundreds in 840?",
+     "choices": [
+      {
+       "text": "8"
+      },
+      {
+       "text": "4"
+      },
+      {
+       "text": "0"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "840"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which is greater?",
+     "choices": [
+      {
+       "text": "519"
+      },
+      {
+       "text": "591"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A school has 345 boys and 300 girls.",
+    "vi": "Một trường có 345 bạn nam và 300 bạn nữ.",
+    "img": "🏫 👦345 👧300",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many children are there in all?",
+     "answer": 645,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "365",
+     "say": "Three hundred and sixty-five.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "365",
+      "three hundred sixty five"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "500 > 400",
+     "say": "Five hundred is greater than four hundred.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "500 is greater than 400"
+     ]
+    }
+   ]
+  }
+ ]
+}

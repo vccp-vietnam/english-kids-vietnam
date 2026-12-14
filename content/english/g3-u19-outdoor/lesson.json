@@ -1,0 +1,529 @@
+{
+ "id": "g3-u19",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 19,
+ "title": "Outdoor activities",
+ "titleVi": "Hoạt động ngoài trời",
+ "emoji": "🚴",
+ "words": [
+  {
+   "word": "cycling",
+   "vi": "đạp xe",
+   "img": "🚴",
+   "audio": "audio/w-cycling.mp3",
+   "tags": []
+  },
+  {
+   "word": "skating",
+   "vi": "trượt pa-tanh",
+   "img": "⛸️",
+   "audio": "audio/w-skating.mp3",
+   "tags": []
+  },
+  {
+   "word": "flying a kite",
+   "vi": "thả diều",
+   "img": "🪁",
+   "audio": "audio/w-flying-a-kite.mp3",
+   "tags": []
+  },
+  {
+   "word": "playing badminton",
+   "vi": "chơi cầu lông",
+   "img": "🏸",
+   "audio": "audio/w-playing-badminton.mp3",
+   "tags": []
+  },
+  {
+   "word": "walking",
+   "vi": "đi bộ",
+   "img": "🚶",
+   "audio": "audio/w-walking.mp3",
+   "tags": []
+  },
+  {
+   "word": "running",
+   "vi": "chạy",
+   "img": "🏃",
+   "audio": "audio/w-running.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What's he / she doing? – He's / She's ___.",
+  "Is he / she ___? – Yes, he / she is."
+ ],
+ "review": "Ra công viên, chỉ người đang chơi và hỏi \"What's he/she doing?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "In the park, what do you see?",
+     "He's cycling, one, two, three!",
+     "She's flying a kite up in the sky!",
+     "We're running, running, waving hi!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-cycling",
+     "type": "flashcard",
+     "word": "cycling",
+     "vi": "đạp xe",
+     "img": "🚴",
+     "audio": "audio/w-cycling.mp3"
+    },
+    {
+     "id": "fc-skating",
+     "type": "flashcard",
+     "word": "skating",
+     "vi": "trượt pa-tanh",
+     "img": "⛸️",
+     "audio": "audio/w-skating.mp3"
+    },
+    {
+     "id": "fc-flying-a-kite",
+     "type": "flashcard",
+     "word": "flying a kite",
+     "vi": "thả diều",
+     "img": "🪁",
+     "audio": "audio/w-flying-a-kite.mp3"
+    },
+    {
+     "id": "fc-playing-badminton",
+     "type": "flashcard",
+     "word": "playing badminton",
+     "vi": "chơi cầu lông",
+     "img": "🏸",
+     "audio": "audio/w-playing-badminton.mp3"
+    },
+    {
+     "id": "fc-walking",
+     "type": "flashcard",
+     "word": "walking",
+     "vi": "đi bộ",
+     "img": "🚶",
+     "audio": "audio/w-walking.mp3"
+    },
+    {
+     "id": "fc-running",
+     "type": "flashcard",
+     "word": "running",
+     "vi": "chạy",
+     "img": "🏃",
+     "audio": "audio/w-running.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚴"
+       },
+       "right": "cycling",
+       "audio": "audio/w-cycling.mp3"
+      },
+      {
+       "left": {
+        "img": "⛸️"
+       },
+       "right": "skating",
+       "audio": "audio/w-skating.mp3"
+      },
+      {
+       "left": {
+        "img": "🪁"
+       },
+       "right": "flying a kite",
+       "audio": "audio/w-flying-a-kite.mp3"
+      },
+      {
+       "left": {
+        "img": "🏸"
+       },
+       "right": "playing badminton",
+       "audio": "audio/w-playing-badminton.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-walking.mp3",
+     "choices": [
+      {
+       "img": "🚶"
+      },
+      {
+       "img": "⛸️"
+      },
+      {
+       "img": "🚴"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-running.mp3",
+     "choices": [
+      {
+       "img": "🏃"
+      },
+      {
+       "img": "⛸️"
+      },
+      {
+       "img": "🚴"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look at the park, Lucky!",
+     "vi": "Nhìn công viên kìa Lucky!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What's that boy doing?",
+     "vi": "Bạn trai kia đang làm gì?",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "He's cycling.",
+     "vi": "Bạn ấy đang đạp xe.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Is that girl skating?",
+     "vi": "Bạn gái kia đang trượt pa-tanh à?",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "No, she isn't. She's flying a kite.",
+     "vi": "Không phải. Bạn ấy đang thả diều.",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What's",
+      "she",
+      "doing?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "He's",
+      "playing",
+      "badminton."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🚴",
+     "sentence": "She's ___.",
+     "choices": [
+      "cycling",
+      "skating"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "👦🏸",
+     "sentence": "___ playing badminton.",
+     "choices": [
+      "He's",
+      "She's"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /sk/ và /k/",
+   "note": "skating đọc liền /sk/, không chèn \"xơ\".",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-skating.mp3",
+     "choices": [
+      {
+       "img": "⛸️",
+       "text": "skating"
+      },
+      {
+       "img": "🪁",
+       "text": "kite"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sky.mp3",
+     "choices": [
+      {
+       "img": "🦵",
+       "text": "kick"
+      },
+      {
+       "img": "🌌",
+       "text": "sky"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-kite.mp3",
+     "choices": [
+      {
+       "img": "⛸️",
+       "text": "skating"
+      },
+      {
+       "img": "🪁",
+       "text": "kite"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-kick.mp3",
+     "choices": [
+      {
+       "img": "🦵",
+       "text": "kick"
+      },
+      {
+       "img": "🌌",
+       "text": "sky"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🪢",
+     "audio": "audio/p-skip.mp3",
+     "say": "skip"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🔑",
+     "audio": "audio/p-key.mp3",
+     "say": "key"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s1.mp3",
+     "say": "What's he doing?",
+     "promptVi": "Hỏi: Bạn ấy đang làm gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🚴",
+     "audio": "audio/s2.mp3",
+     "say": "He's cycling.",
+     "promptVi": "Trả lời: Bạn ấy đang đạp xe"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🪁",
+     "audio": "audio/s3.mp3",
+     "say": "She's flying a kite.",
+     "promptVi": "Nói: Bạn ấy đang thả diều"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "⛸️",
+     "audio": "audio/s4.mp3",
+     "say": "Is she skating?",
+     "promptVi": "Hỏi: Bạn ấy đang trượt pa-tanh à?"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What's she doing?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "👧🏸",
+     "choices": [
+      {
+       "text": "She's playing badminton."
+      },
+      {
+       "text": "She's cycling."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Is he running?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🚶",
+     "choices": [
+      {
+       "text": "Yes, he is."
+      },
+      {
+       "text": "No, he isn't."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚶"
+       },
+       "right": "walking",
+       "audio": "audio/w-walking.mp3"
+      },
+      {
+       "left": {
+        "img": "🏃"
+       },
+       "right": "running",
+       "audio": "audio/w-running.mp3"
+      },
+      {
+       "left": {
+        "img": "🚴"
+       },
+       "right": "cycling",
+       "audio": "audio/w-cycling.mp3"
+      },
+      {
+       "left": {
+        "img": "⛸️"
+       },
+       "right": "skating",
+       "audio": "audio/w-skating.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-playing-badminton.mp3",
+     "choices": [
+      {
+       "img": "🏸"
+      },
+      {
+       "img": "🪁"
+      },
+      {
+       "img": "🚴"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+{
+ "id": "g5-u19",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 19,
+ "title": "Places of interest",
+ "titleVi": "Danh lam thắng cảnh",
+ "emoji": "🏯",
+ "words": [
+  {
+   "word": "Ha Long Bay",
+   "vi": "Vịnh Hạ Long",
+   "img": "🏝️",
+   "audio": "audio/w-ha-long-bay.mp3",
+   "tags": []
+  },
+  {
+   "word": "Hoi An",
+   "vi": "phố cổ Hội An",
+   "img": "🏮",
+   "audio": "audio/w-hoi-an.mp3",
+   "tags": []
+  },
+  {
+   "word": "Hue",
+   "vi": "Huế",
+   "img": "🏯",
+   "audio": "audio/w-hue.mp3",
+   "tags": []
+  },
+  {
+   "word": "temple",
+   "vi": "đền, miếu",
+   "img": "⛩️",
+   "audio": "audio/w-temple.mp3",
+   "tags": []
+  },
+  {
+   "word": "bridge",
+   "vi": "cây cầu",
+   "img": "🌉",
+   "audio": "audio/w-bridge.mp3",
+   "tags": []
+  },
+  {
+   "word": "beautiful",
+   "vi": "đẹp",
+   "img": "😍",
+   "audio": "audio/w-beautiful.mp3",
+   "tags": []
+  },
+  {
+   "word": "old",
+   "vi": "cổ kính",
+   "img": "🏛️",
+   "audio": "audio/w-old.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What's ___ like? – It's ___.",
+  "Which place would you like to visit? – I'd like to visit ___."
+ ],
+ "review": "Xem ảnh danh lam thắng cảnh, hỏi \"Which place would you like to visit?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Ha Long Bay is beautiful!",
+     "Hoi An lanterns, colourful!",
+     "Which place would you like to see?",
+     "Old Hue city, come with me!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-ha-long-bay",
+     "type": "flashcard",
+     "word": "Ha Long Bay",
+     "vi": "Vịnh Hạ Long",
+     "img": "🏝️",
+     "audio": "audio/w-ha-long-bay.mp3"
+    },
+    {
+     "id": "fc-hoi-an",
+     "type": "flashcard",
+     "word": "Hoi An",
+     "vi": "phố cổ Hội An",
+     "img": "🏮",
+     "audio": "audio/w-hoi-an.mp3"
+    },
+    {
+     "id": "fc-hue",
+     "type": "flashcard",
+     "word": "Hue",
+     "vi": "Huế",
+     "img": "🏯",
+     "audio": "audio/w-hue.mp3"
+    },
+    {
+     "id": "fc-temple",
+     "type": "flashcard",
+     "word": "temple",
+     "vi": "đền, miếu",
+     "img": "⛩️",
+     "audio": "audio/w-temple.mp3"
+    },
+    {
+     "id": "fc-bridge",
+     "type": "flashcard",
+     "word": "bridge",
+     "vi": "cây cầu",
+     "img": "🌉",
+     "audio": "audio/w-bridge.mp3"
+    },
+    {
+     "id": "fc-beautiful",
+     "type": "flashcard",
+     "word": "beautiful",
+     "vi": "đẹp",
+     "img": "😍",
+     "audio": "audio/w-beautiful.mp3"
+    },
+    {
+     "id": "fc-old",
+     "type": "flashcard",
+     "word": "old",
+     "vi": "cổ kính",
+     "img": "🏛️",
+     "audio": "audio/w-old.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏝️"
+       },
+       "right": "Ha Long Bay",
+       "audio": "audio/w-ha-long-bay.mp3"
+      },
+      {
+       "left": {
+        "img": "🏮"
+       },
+       "right": "Hoi An",
+       "audio": "audio/w-hoi-an.mp3"
+      },
+      {
+       "left": {
+        "img": "🏯"
+       },
+       "right": "Hue",
+       "audio": "audio/w-hue.mp3"
+      },
+      {
+       "left": {
+        "img": "⛩️"
+       },
+       "right": "temple",
+       "audio": "audio/w-temple.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-bridge.mp3",
+     "choices": [
+      {
+       "img": "⛩️"
+      },
+      {
+       "img": "🌉"
+      },
+      {
+       "img": "🏛️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-beautiful.mp3",
+     "choices": [
+      {
+       "img": "😍"
+      },
+      {
+       "img": "🏮"
+      },
+      {
+       "img": "🏝️"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Which place would you like to visit, Lucky?",
+     "vi": "Lucky muốn đến thăm nơi nào?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'd like to visit Hoi An.",
+     "vi": "Mình muốn đến Hội An.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What's it like?",
+     "vi": "Nơi đó thế nào?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's old and beautiful. There are many lanterns.",
+     "vi": "Cổ kính và đẹp. Có rất nhiều đèn lồng.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What about you?",
+     "vi": "Còn bạn?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I'd like to visit Ha Long Bay.",
+     "vi": "Mình muốn đến Vịnh Hạ Long.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What's",
+      "Hue",
+      "like?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I'd",
+      "like",
+      "to",
+      "visit",
+      "Ha",
+      "Long",
+      "Bay."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🏮",
+     "sentence": "Hoi An is ___ and beautiful.",
+     "choices": [
+      "old",
+      "new"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🏝️",
+     "sentence": "I'd like to ___ Ha Long Bay.",
+     "choices": [
+      "visit",
+      "visited"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /bj/ trong beautiful",
+   "note": "beautiful /ˈbjuː.tɪ.fəl/: nhấn BEAU, đuôi -ful đọc nhẹ.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-beautiful.mp3",
+     "choices": [
+      {
+       "img": "😄",
+       "text": "fun"
+      },
+      {
+       "img": "😍",
+       "text": "beautiful"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-colourful.mp3",
+     "choices": [
+      {
+       "img": "🌈",
+       "text": "colourful"
+      },
+      {
+       "img": "🈵",
+       "text": "full"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-fun.mp3",
+     "choices": [
+      {
+       "img": "😄",
+       "text": "fun"
+      },
+      {
+       "img": "😍",
+       "text": "beautiful"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-full.mp3",
+     "choices": [
+      {
+       "img": "🌈",
+       "text": "colourful"
+      },
+      {
+       "img": "🈵",
+       "text": "full"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🤝",
+     "audio": "audio/p-helpful.mp3",
+     "say": "helpful"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🦶",
+     "audio": "audio/p-foot.mp3",
+     "say": "foot"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🗺️",
+     "audio": "audio/s1.mp3",
+     "say": "Which place would you like to visit?",
+     "promptVi": "Hỏi: Bạn muốn thăm nơi nào?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🏯",
+     "audio": "audio/s2.mp3",
+     "say": "I'd like to visit Hue.",
+     "promptVi": "Trả lời: Mình muốn thăm Huế"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s3.mp3",
+     "say": "What's it like?",
+     "promptVi": "Hỏi: Nơi đó thế nào?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "😍",
+     "audio": "audio/s4.mp3",
+     "say": "It's beautiful.",
+     "promptVi": "Trả lời: Nó rất đẹp"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where can you see many islands?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🏝️🏝️",
+     "choices": [
+      {
+       "text": "Ha Long Bay."
+      },
+      {
+       "text": "Hoi An."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What is Hoi An famous for?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🏮",
+     "choices": [
+      {
+       "text": "Lanterns."
+      },
+      {
+       "text": "Snow."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌉"
+       },
+       "right": "bridge",
+       "audio": "audio/w-bridge.mp3"
+      },
+      {
+       "left": {
+        "img": "😍"
+       },
+       "right": "beautiful",
+       "audio": "audio/w-beautiful.mp3"
+      },
+      {
+       "left": {
+        "img": "🏛️"
+       },
+       "right": "old",
+       "audio": "audio/w-old.mp3"
+      },
+      {
+       "left": {
+        "img": "🏝️"
+       },
+       "right": "Ha Long Bay",
+       "audio": "audio/w-ha-long-bay.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-hoi-an.mp3",
+     "choices": [
+      {
+       "img": "🏮"
+      },
+      {
+       "img": "😍"
+      },
+      {
+       "img": "🏯"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

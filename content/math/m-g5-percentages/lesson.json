@@ -1,0 +1,298 @@
+{
+ "id": "m-g5-percentages",
+ "strand": "C",
+ "grade": "g5",
+ "title": "Percentages",
+ "titleVi": "Tỉ số phần trăm",
+ "emoji": "💯",
+ "region": "decimal-space-station",
+ "words": [
+  {
+   "word": "percent",
+   "vi": "phần trăm",
+   "img": "%",
+   "audio": "audio/w-percent.mp3"
+  },
+  {
+   "word": "per cent",
+   "vi": "phần trăm",
+   "img": "💯",
+   "audio": "audio/w-per-cent.mp3"
+  },
+  {
+   "word": "half",
+   "vi": "một nửa",
+   "img": "50%",
+   "audio": "audio/w-half.mp3"
+  },
+  {
+   "word": "discount",
+   "vi": "giảm giá",
+   "img": "🏷️",
+   "audio": "audio/w-discount.mp3"
+  },
+  {
+   "word": "out of",
+   "vi": "trên tổng số",
+   "img": "➗",
+   "audio": "audio/w-out-of.mp3"
+  }
+ ],
+ "patterns": [
+  "___ percent of ___ is ___.",
+  "___ out of ___ is ___ percent."
+ ],
+ "review": "Khi đi siêu thị, đọc biển giảm giá \"%\" và tính cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Fifty percent is one half!",
+     "Twenty-five percent, a quarter on the graph!",
+     "One hundred percent is the whole thing!",
+     "Percentages, percentages, let's all sing!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "percent",
+     "vi": "phần trăm",
+     "img": "%",
+     "audio": "audio/w-percent.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "per cent",
+     "vi": "phần trăm",
+     "img": "💯",
+     "audio": "audio/w-per-cent.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "half",
+     "vi": "một nửa",
+     "img": "50%",
+     "audio": "audio/w-half.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "discount",
+     "vi": "giảm giá",
+     "img": "🏷️",
+     "audio": "audio/w-discount.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "out of",
+     "vi": "trên tổng số",
+     "img": "➗",
+     "audio": "audio/w-out-of.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "50%"
+       },
+       "right": "fifty percent"
+      },
+      {
+       "left": {
+        "text": "25%"
+       },
+       "right": "twenty-five percent"
+      },
+      {
+       "left": {
+        "text": "100%"
+       },
+       "right": "one hundred percent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "There are 20 pupils. 10 are girls.",
+     "vi": "Có 20 học sinh. 10 bạn là nữ.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "So 50 percent are girls!",
+     "vi": "Vậy 50 phần trăm là nữ!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "The shop has a 10 percent discount.",
+     "vi": "Cửa hàng giảm giá 10 phần trăm.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Great! Let's go shopping.",
+     "vi": "Tuyệt! Đi mua sắm thôi.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Fifty",
+      "percent",
+      "is",
+      "one",
+      "half."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "50%",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Fifty percent is one ___.",
+     "choices": [
+      "half",
+      "quarter"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "50%"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "50% of 40 is…",
+     "answer": 20,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "50% × 40"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "25% of 80 is…",
+     "answer": 20,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "25% × 80"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "10% of 300 is…",
+     "answer": 30,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "10% × 300"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "3 out of 4 is…",
+     "choices": [
+      {
+       "text": "75%"
+      },
+      {
+       "text": "34%"
+      },
+      {
+       "text": "25%"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "¾"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A T-shirt costs 200 thousand dong. There is a 20% discount.",
+    "vi": "Áo phông giá 200 nghìn đồng, được giảm 20%.",
+    "img": "👕 200 000đ −20%",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many thousand dong is the discount?",
+     "answer": 40,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "50%",
+     "say": "Fifty percent is one half.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "50 percent is a half"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "10% × 300 = 30",
+     "say": "Ten percent of three hundred is thirty.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "10 percent of 300 is 30"
+     ]
+    }
+   ]
+  }
+ ]
+}

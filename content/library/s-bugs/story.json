@@ -1,0 +1,197 @@
+{
+ "id": "s-bugs",
+ "pack": "lib-s-bugs",
+ "title": "Tiny Bugs",
+ "titleVi": "Những con bọ nhỏ",
+ "emoji": "🐞",
+ "level": "g1",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Insects are small, but they are very important. Look, but don't hurt them.",
+  "vi": "Côn trùng nhỏ bé nhưng rất quan trọng. Ngắm thôi, đừng làm hại chúng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "insect",
+   "vi": "côn trùng",
+   "img": "🐞",
+   "audio": "audio/w-insect.mp3"
+  },
+  {
+   "word": "ant",
+   "vi": "con kiến",
+   "img": "🐜",
+   "audio": "audio/w-ant.mp3"
+  },
+  {
+   "word": "bee",
+   "vi": "con ong",
+   "img": "🐝",
+   "audio": "audio/w-bee.mp3"
+  },
+  {
+   "word": "ladybug",
+   "vi": "bọ rùa",
+   "img": "🐞",
+   "audio": "audio/w-ladybug.mp3"
+  },
+  {
+   "word": "legs",
+   "vi": "chân",
+   "img": "🦵",
+   "audio": "audio/w-legs.mp3"
+  },
+  {
+   "word": "magnifying glass",
+   "vi": "kính lúp",
+   "img": "🔍",
+   "audio": "audio/w-magnifying-glass.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "@lucky 🔍+ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky has a magnifying glass. Let's look at bugs!",
+     "vi": "Lucky có một cái kính lúp. Cùng ngắm bọ nào!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐞+ 🍃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A ladybug is red with black spots.",
+     "vi": "Bọ rùa màu đỏ có chấm đen.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐜 🐜 🐜 🍞-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ants work together. They carry food home.",
+     "vi": "Kiến làm việc cùng nhau. Chúng tha thức ăn về tổ.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐝+ 🌻",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A bee visits flowers. It makes honey.",
+     "vi": "Ong đi thăm hoa. Ong làm ra mật.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@pu ~🤔 🐞+",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "How many legs does an insect have?",
+     "vi": "Côn trùng có mấy chân?",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "sam",
+     "en": "Six! Count them: one, two, three, four, five, six!",
+     "vi": "Sáu! Đếm nhé: một, hai, ba, bốn, năm, sáu!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@pu @lucky ~😊 🐞 🐝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They look, but they don't touch. Bye-bye, little bugs!",
+     "vi": "Hai bạn chỉ ngắm, không chạm vào. Tạm biệt các bạn bọ nhỏ!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-bugs-q1",
+   "type": "choice",
+   "prompt": "How many legs does an insect have?",
+   "promptVi": "Côn trùng có mấy chân?",
+   "img": "🐞",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "6️⃣"
+    },
+    {
+     "text": "4️⃣"
+    },
+    {
+     "text": "8️⃣"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-bugs-q2",
+   "type": "choice",
+   "prompt": "Who makes honey?",
+   "promptVi": "Ai làm ra mật?",
+   "img": "🍯",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐜"
+    },
+    {
+     "img": "🐞"
+    },
+    {
+     "img": "🐝"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-bugs-q3",
+   "type": "choice",
+   "prompt": "What does Lucky use to look at bugs?",
+   "promptVi": "Lucky dùng gì để ngắm bọ?",
+   "img": "👀",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🎈"
+    },
+    {
+     "img": "📱"
+    },
+    {
+     "img": "🔍"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "science"
+}

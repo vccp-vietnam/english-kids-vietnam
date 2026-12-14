@@ -1,0 +1,378 @@
+{
+ "region": "fraction-falls",
+ "words": [
+  {
+   "word": "fraction",
+   "vi": "phân số",
+   "img": "img/three-quarters.svg",
+   "audio": "audio/w-fraction.mp3"
+  },
+  {
+   "word": "one half",
+   "vi": "một phần hai",
+   "img": "img/half.svg",
+   "audio": "audio/w-one-half.mp3"
+  },
+  {
+   "word": "one third",
+   "vi": "một phần ba",
+   "img": "img/third.svg",
+   "audio": "audio/w-one-third.mp3"
+  },
+  {
+   "word": "one quarter",
+   "vi": "một phần tư",
+   "img": "img/quarter.svg",
+   "audio": "audio/w-one-quarter.mp3"
+  },
+  {
+   "word": "numerator",
+   "vi": "tử số",
+   "img": "⬆️",
+   "audio": "audio/w-numerator.mp3"
+  },
+  {
+   "word": "denominator",
+   "vi": "mẫu số",
+   "img": "⬇️",
+   "audio": "audio/w-denominator.mp3"
+  }
+ ],
+ "patterns": [
+  "You eat one quarter.",
+  "The numerator is 1. The denominator is 4."
+ ],
+ "review": "Khi chia bánh, hỏi con: \"Is it one half or one quarter?\"",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Cut the cake, share it fair,",
+     "One half for you, one half there!",
+     "Four equal parts, take just one,",
+     "One quarter each, fractions are fun!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "fraction",
+     "vi": "phân số",
+     "img": "img/three-quarters.svg",
+     "audio": "audio/w-fraction.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "one half",
+     "vi": "một phần hai",
+     "img": "img/half.svg",
+     "audio": "audio/w-one-half.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "one third",
+     "vi": "một phần ba",
+     "img": "img/third.svg",
+     "audio": "audio/w-one-third.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "one quarter",
+     "vi": "một phần tư",
+     "img": "img/quarter.svg",
+     "audio": "audio/w-one-quarter.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "numerator",
+     "vi": "tử số",
+     "img": "⬆️",
+     "audio": "audio/w-numerator.mp3"
+    },
+    {
+     "id": "fc-5",
+     "type": "flashcard",
+     "word": "denominator",
+     "vi": "mẫu số",
+     "img": "⬇️",
+     "audio": "audio/w-denominator.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với phân số.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/half.svg"
+       },
+       "right": "1/2"
+      },
+      {
+       "left": {
+        "img": "img/third.svg"
+       },
+       "right": "1/3"
+      },
+      {
+       "left": {
+        "img": "img/quarter.svg"
+       },
+       "right": "1/4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Look! A pizza with four equal parts.",
+     "vi": "Nhìn này! Bánh pizza chia 4 phần bằng nhau.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I eat one part.",
+     "vi": "Mình ăn một phần.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "You eat one quarter.",
+     "vi": "Bạn ăn một phần tư.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Three quarters are left for you!",
+     "vi": "Còn ba phần tư cho bạn đấy!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "In three quarters, the numerator is…",
+     "img": "img/three-quarters.svg",
+     "sentence": "3/4: the numerator is ___.",
+     "choices": [
+      "3",
+      "4"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3"
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "In three quarters, the denominator is…",
+     "img": "img/three-quarters.svg",
+     "sentence": "3/4: the denominator is ___.",
+     "choices": [
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "audio": "audio/q-fi-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "What fraction is coloured?",
+     "img": "img/third.svg",
+     "choices": [
+      {
+       "text": "1/2"
+      },
+      {
+       "text": "1/3"
+      },
+      {
+       "text": "1/4"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "What fraction is coloured?",
+     "img": "img/three-quarters.svg",
+     "choices": [
+      {
+       "text": "3/4"
+      },
+      {
+       "text": "1/4"
+      },
+      {
+       "text": "4/3"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3"
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "audio": "audio/q-li-1.mp3",
+     "choices": [
+      {
+       "img": "img/quarter.svg"
+      },
+      {
+       "img": "img/half.svg"
+      },
+      {
+       "img": "img/third.svg"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "Which is the same as one half?",
+     "choices": [
+      {
+       "img": "img/two-quarters.svg",
+       "text": "2/4"
+      },
+      {
+       "img": "img/quarter.svg",
+       "text": "1/4"
+      },
+      {
+       "img": "img/three-quarters.svg",
+       "text": "3/4"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A pizza is cut into 4 equal parts. Tom eats 1 part.",
+    "vi": "Bánh pizza cắt thành 4 phần bằng nhau. Tom ăn 1 phần.",
+    "img": "🍕",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "What fraction does Tom eat?",
+     "choices": [
+      {
+       "text": "1/4"
+      },
+      {
+       "text": "1/3"
+      },
+      {
+       "text": "3/4"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    },
+    {
+     "id": "pr-2",
+     "type": "choice",
+     "prompt": "What fraction is left?",
+     "choices": [
+      {
+       "text": "1/4"
+      },
+      {
+       "text": "3/4"
+      },
+      {
+       "text": "4/4"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-pr-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "img/quarter.svg",
+     "say": "One quarter.",
+     "accept": [
+      "one fourth",
+      "1/4",
+      "a quarter",
+      "one quarter"
+     ],
+     "audio": "audio/s1.mp3"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "img/three-quarters.svg",
+     "say": "Three quarters are left.",
+     "accept": [
+      "three quarters",
+      "3/4 are left",
+      "three fourths are left"
+     ],
+     "audio": "audio/s2.mp3"
+    }
+   ]
+  }
+ ],
+ "id": "m-g4-fractions",
+ "strand": "C",
+ "grade": "g4",
+ "title": "Fractions",
+ "titleVi": "Phân số",
+ "emoji": "🍕"
+}

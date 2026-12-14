@@ -1,0 +1,185 @@
+{
+ "id": "r-my-face",
+ "pack": "lib-r-my-face",
+ "title": "My Face",
+ "titleVi": "Khuôn mặt của tớ",
+ "emoji": "😊",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Take care of your body. Wash your face every day!",
+  "vi": "Hãy giữ gìn cơ thể. Rửa mặt mỗi ngày nhé!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "eyes",
+   "vi": "đôi mắt",
+   "img": "👀",
+   "audio": "audio/w-eyes.mp3"
+  },
+  {
+   "word": "nose",
+   "vi": "cái mũi",
+   "img": "👃",
+   "audio": "audio/w-nose.mp3"
+  },
+  {
+   "word": "mouth",
+   "vi": "cái miệng",
+   "img": "👄",
+   "audio": "audio/w-mouth.mp3"
+  },
+  {
+   "word": "ears",
+   "vi": "đôi tai",
+   "img": "👂",
+   "audio": "audio/w-ears.mp3"
+  },
+  {
+   "word": "face",
+   "vi": "khuôn mặt",
+   "img": "😊",
+   "audio": "audio/w-face.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👀+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "These are my eyes. I can see.",
+     "vi": "Đây là đôi mắt. Con nhìn được.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👂+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "These are my ears. I can hear.",
+     "vi": "Đây là đôi tai. Con nghe được.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👃+ ~🌸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my nose. I can smell.",
+     "vi": "Đây là cái mũi. Con ngửi được.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👄+ ~🍰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my mouth. I can eat.",
+     "vi": "Đây là cái miệng. Con ăn được.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "😊+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my face.",
+     "vi": "Đây là khuôn mặt của con.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu ~😄 @lucky",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "It is a happy face!",
+     "vi": "Đó là một khuôn mặt vui vẻ!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "r-my-face-q1",
+   "type": "choice",
+   "prompt": "What do you see with?",
+   "promptVi": "Con nhìn bằng gì?",
+   "img": "🌈",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "👂"
+    },
+    {
+     "img": "👀"
+    },
+    {
+     "img": "👄"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "r-my-face-q2",
+   "type": "choice",
+   "prompt": "What do you smell with?",
+   "promptVi": "Con ngửi bằng gì?",
+   "img": "🌸",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "👂"
+    },
+    {
+     "img": "👀"
+    },
+    {
+     "img": "👃"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "r-my-face-q3",
+   "type": "choice",
+   "prompt": "What do you eat with?",
+   "promptVi": "Con ăn bằng gì?",
+   "img": "🍰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👄"
+    },
+    {
+     "img": "👃"
+    },
+    {
+     "img": "👂"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "reader"
+}

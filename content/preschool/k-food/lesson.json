@@ -1,0 +1,284 @@
+{
+ "id": "k-food",
+ "strand": "A",
+ "level": "k",
+ "title": "Food",
+ "titleVi": "Đồ ăn",
+ "emoji": "🍎",
+ "parentTip": "Bố mẹ chơi cùng con: trong bữa ăn, gọi tên món \"Rice! Egg!\" và dạy con nói \"Thank you!\", \"Yummy!\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-apple",
+     "type": "flashcard",
+     "word": "apple",
+     "vi": "quả táo",
+     "img": "🍎",
+     "audio": "audio/w-apple.mp3"
+    },
+    {
+     "id": "fl-banana",
+     "type": "flashcard",
+     "word": "banana",
+     "vi": "quả chuối",
+     "img": "🍌",
+     "audio": "audio/w-banana.mp3"
+    },
+    {
+     "id": "fl-rice",
+     "type": "flashcard",
+     "word": "rice",
+     "vi": "cơm",
+     "img": "🍚",
+     "audio": "audio/w-rice.mp3"
+    },
+    {
+     "id": "fl-milk",
+     "type": "flashcard",
+     "word": "milk",
+     "vi": "sữa",
+     "img": "🥛",
+     "audio": "audio/w-milk.mp3"
+    },
+    {
+     "id": "fl-egg",
+     "type": "flashcard",
+     "word": "egg",
+     "vi": "quả trứng",
+     "img": "🥚",
+     "audio": "audio/w-egg.mp3"
+    },
+    {
+     "id": "fl-bread",
+     "type": "flashcard",
+     "word": "bread",
+     "vi": "bánh mì",
+     "img": "🍞",
+     "audio": "audio/w-bread.mp3"
+    },
+    {
+     "id": "fl-water",
+     "type": "flashcard",
+     "word": "water",
+     "vi": "nước",
+     "img": "💧",
+     "audio": "audio/w-water.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Apple!",
+     "audio": "audio/s1.mp3",
+     "img": "🍎"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Yummy!",
+     "audio": "audio/s2.mp3",
+     "img": "😋"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I like bananas.",
+     "audio": "audio/s3.mp3",
+     "img": "🍌"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Milk, please.",
+     "audio": "audio/s4.mp3",
+     "img": "🥛"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Thank you!",
+     "audio": "audio/s5.mp3",
+     "img": "🙏"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🍎",
+     "text": "Pick an apple! Up, up, up!",
+     "audio": "audio/t1.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🥚",
+     "text": "Roll like an egg! Roll, roll!",
+     "audio": "audio/t2.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-3",
+     "emoji": "😋",
+     "text": "Rub your tummy! Yummy, yummy!",
+     "audio": "audio/t3.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🐒",
+     "text": "Eat a banana like a monkey!",
+     "audio": "audio/t4.mp3",
+     "move": "waddle"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "listen",
+     "audio": "audio/w-banana.mp3",
+     "choices": [
+      {
+       "img": "🍚"
+      },
+      {
+       "img": "🍞"
+      },
+      {
+       "img": "🍌"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "pl-2",
+     "type": "listen",
+     "audio": "audio/w-water.mp3",
+     "choices": [
+      {
+       "img": "💧"
+      },
+      {
+       "img": "🍌"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-3",
+     "type": "choice",
+     "prompt": "Where is the rice?",
+     "promptVi": "Cơm đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "🍚"
+      },
+      {
+       "img": "🍌"
+      },
+      {
+       "img": "🍎"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-4",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "🥛"
+       },
+       "right": "milk",
+       "audio": "audio/w-milk.mp3"
+      },
+      {
+       "left": {
+        "img": "🥚"
+       },
+       "right": "egg",
+       "audio": "audio/w-egg.mp3"
+      },
+      {
+       "left": {
+        "img": "🍞"
+       },
+       "right": "bread",
+       "audio": "audio/w-bread.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many bananas?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "🍌",
+     "n": 3,
+     "choices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "pl-6",
+     "type": "sort",
+     "prompt": "Food or drink?",
+     "promptVi": "Đồ ăn hay đồ uống?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🍽️ food",
+      "🥤 drink"
+     ],
+     "items": [
+      {
+       "img": "🍎",
+       "bin": 0
+      },
+      {
+       "img": "🥛",
+       "bin": 1
+      },
+      {
+       "img": "🍞",
+       "bin": 0
+      },
+      {
+       "img": "💧",
+       "bin": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

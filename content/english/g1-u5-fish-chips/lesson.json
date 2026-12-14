@@ -1,0 +1,479 @@
+{
+ "id": "g1-u5",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 5,
+ "title": "At the fish and chip shop",
+ "titleVi": "Ở cửa hàng cá và khoai tây chiên",
+ "emoji": "🐟",
+ "words": [
+  {
+   "word": "fish",
+   "vi": "cá",
+   "img": "🐟",
+   "audio": "audio/w-fish.mp3",
+   "tags": []
+  },
+  {
+   "word": "chips",
+   "vi": "khoai tây chiên",
+   "img": "🍟",
+   "audio": "audio/w-chips.mp3",
+   "tags": []
+  },
+  {
+   "word": "milk",
+   "vi": "sữa",
+   "img": "🥛",
+   "audio": "audio/w-milk.mp3",
+   "tags": []
+  },
+  {
+   "word": "chicken",
+   "vi": "thịt gà",
+   "img": "🍗",
+   "audio": "audio/w-chicken.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "I like ___.",
+  "I like ___ and ___."
+ ],
+ "review": "Trong bữa ăn hỏi con \"Do you like fish?\" để con nói \"I like fish!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Fish, fish, fish and chips!",
+     "Milk, milk, little sips!",
+     "Chicken, chicken, yum, yum, yum!",
+     "Fish and chips in my tum!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-fish",
+     "type": "flashcard",
+     "word": "fish",
+     "vi": "cá",
+     "img": "🐟",
+     "audio": "audio/w-fish.mp3"
+    },
+    {
+     "id": "fc-chips",
+     "type": "flashcard",
+     "word": "chips",
+     "vi": "khoai tây chiên",
+     "img": "🍟",
+     "audio": "audio/w-chips.mp3"
+    },
+    {
+     "id": "fc-milk",
+     "type": "flashcard",
+     "word": "milk",
+     "vi": "sữa",
+     "img": "🥛",
+     "audio": "audio/w-milk.mp3"
+    },
+    {
+     "id": "fc-chicken",
+     "type": "flashcard",
+     "word": "chicken",
+     "vi": "thịt gà",
+     "img": "🍗",
+     "audio": "audio/w-chicken.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐟"
+       },
+       "right": "fish",
+       "audio": "audio/w-fish.mp3"
+      },
+      {
+       "left": {
+        "img": "🍟"
+       },
+       "right": "chips",
+       "audio": "audio/w-chips.mp3"
+      },
+      {
+       "left": {
+        "img": "🥛"
+       },
+       "right": "milk",
+       "audio": "audio/w-milk.mp3"
+      },
+      {
+       "left": {
+        "img": "🍗"
+       },
+       "right": "chicken",
+       "audio": "audio/w-chicken.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-fish.mp3",
+     "choices": [
+      {
+       "img": "🐟"
+      },
+      {
+       "img": "🍗"
+      },
+      {
+       "img": "🥛"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-chips.mp3",
+     "choices": [
+      {
+       "img": "🍗"
+      },
+      {
+       "img": "🐟"
+      },
+      {
+       "img": "🍟"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "I like fish.",
+     "vi": "Mình thích cá.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I like chips.",
+     "vi": "Mình thích khoai tây chiên.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I like milk too!",
+     "vi": "Mình cũng thích sữa!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Me too!",
+     "vi": "Mình cũng vậy!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🐟"
+      },
+      {
+       "img": "🥛"
+      },
+      {
+       "img": "🍟"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🥛"
+      },
+      {
+       "img": "🍗"
+      },
+      {
+       "img": "🐟"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ɪ/ – chữ i",
+   "note": "Âm /ɪ/ ngắn: fish, chips, milk.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-fish.mp3",
+     "choices": [
+      {
+       "img": "🍎",
+       "text": "apple"
+      },
+      {
+       "img": "🐟",
+       "text": "fish"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-chips.mp3",
+     "choices": [
+      {
+       "img": "🍟",
+       "text": "chips"
+      },
+      {
+       "img": "👒",
+       "text": "hat"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-apple.mp3",
+     "choices": [
+      {
+       "img": "🍎",
+       "text": "apple"
+      },
+      {
+       "img": "🐟",
+       "text": "fish"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-hat.mp3",
+     "choices": [
+      {
+       "img": "🍟",
+       "text": "chips"
+      },
+      {
+       "img": "👒",
+       "text": "hat"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🥛",
+     "audio": "audio/ps-milk.mp3",
+     "say": "milk"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐱",
+     "audio": "audio/p-cat.mp3",
+     "say": "cat"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🐟",
+     "audio": "audio/s1.mp3",
+     "say": "I like fish.",
+     "promptVi": "Nói: Mình thích cá"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🍟",
+     "audio": "audio/s2.mp3",
+     "say": "I like chips.",
+     "promptVi": "Nói: Mình thích khoai tây chiên"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🥛",
+     "audio": "audio/s3.mp3",
+     "say": "Milk, please.",
+     "promptVi": "Nói: Cho con sữa"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the chicken?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🐟"
+      },
+      {
+       "text": "🍗"
+      },
+      {
+       "text": "🍟"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where are the chips?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🍟"
+      },
+      {
+       "text": "🥛"
+      },
+      {
+       "text": "🐟"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐟"
+       },
+       "right": "fish",
+       "audio": "audio/w-fish.mp3"
+      },
+      {
+       "left": {
+        "img": "🍟"
+       },
+       "right": "chips",
+       "audio": "audio/w-chips.mp3"
+      },
+      {
+       "left": {
+        "img": "🥛"
+       },
+       "right": "milk",
+       "audio": "audio/w-milk.mp3"
+      },
+      {
+       "left": {
+        "img": "🍗"
+       },
+       "right": "chicken",
+       "audio": "audio/w-chicken.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-chips.mp3",
+     "choices": [
+      {
+       "img": "🥛"
+      },
+      {
+       "img": "🐟"
+      },
+      {
+       "img": "🍟"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

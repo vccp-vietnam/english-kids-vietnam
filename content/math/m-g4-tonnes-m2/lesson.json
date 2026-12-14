@@ -1,0 +1,296 @@
+{
+ "id": "m-g4-tonnes-m2",
+ "strand": "C",
+ "grade": "g4",
+ "title": "Tonnes, square metres",
+ "titleVi": "Tấn, mét vuông",
+ "emoji": "🏗️",
+ "region": "fraction-falls",
+ "words": [
+  {
+   "word": "tonne",
+   "vi": "tấn",
+   "img": "🏗️",
+   "audio": "audio/w-tonne.mp3"
+  },
+  {
+   "word": "quintal",
+   "vi": "tạ",
+   "img": "⚖️",
+   "audio": "audio/w-quintal.mp3"
+  },
+  {
+   "word": "kilogram",
+   "vi": "ki-lô-gam",
+   "img": "🎒",
+   "audio": "audio/w-kilogram.mp3"
+  },
+  {
+   "word": "square metre",
+   "vi": "mét vuông",
+   "img": "m²",
+   "audio": "audio/w-square-metre.mp3"
+  },
+  {
+   "word": "square decimetre",
+   "vi": "đề-xi-mét vuông",
+   "img": "dm²",
+   "audio": "audio/w-square-decimetre.mp3"
+  }
+ ],
+ "patterns": [
+  "___ tonnes is ___ kilograms.",
+  "The area is ___ square metres."
+ ],
+ "review": "Ước lượng diện tích phòng ngủ (m²) cùng con bằng cách đo bằng bước chân.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "One tonne, a thousand kilos, heavy, heavy!",
+     "An elephant weighs tonnes, steady, steady!",
+     "Square metres for the classroom floor!",
+     "Measure the area, measure some more!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "tonne",
+     "vi": "tấn",
+     "img": "🏗️",
+     "audio": "audio/w-tonne.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "quintal",
+     "vi": "tạ",
+     "img": "⚖️",
+     "audio": "audio/w-quintal.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "kilogram",
+     "vi": "ki-lô-gam",
+     "img": "🎒",
+     "audio": "audio/w-kilogram.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "square metre",
+     "vi": "mét vuông",
+     "img": "m²",
+     "audio": "audio/w-square-metre.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "square decimetre",
+     "vi": "đề-xi-mét vuông",
+     "img": "dm²",
+     "audio": "audio/w-square-decimetre.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "1 t"
+       },
+       "right": "1000 kg"
+      },
+      {
+       "left": {
+        "text": "1 m²"
+       },
+       "right": "100 dm²"
+      },
+      {
+       "left": {
+        "text": "t"
+       },
+       "right": "tonne"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "How heavy is an elephant?",
+     "vi": "Con voi nặng bao nhiêu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "About five tonnes. That's five thousand kilograms!",
+     "vi": "Khoảng năm tấn. Tức là năm nghìn ki-lô-gam!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "How big is our classroom?",
+     "vi": "Lớp học mình rộng bao nhiêu?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "About fifty square metres.",
+     "vi": "Khoảng năm mươi mét vuông.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "One",
+      "tonne",
+      "is",
+      "one",
+      "thousand",
+      "kilograms."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "🏗️ 2 t",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Two tonnes is two thousand ___.",
+     "choices": [
+      "kilograms",
+      "grams"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🏗️"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many kilograms in 3 tonnes?",
+     "answer": 3000,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "3 t"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "How many square decimetres in 1 square metre?",
+     "answer": 100,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "1 m²"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "A room is 5 m by 4 m. What is its area (m²)?",
+     "answer": 20,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "▭ 5 m × 4 m"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which is heavier?",
+     "choices": [
+      {
+       "text": "1 tonne"
+      },
+      {
+       "text": "900 kilograms"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A truck carries 4 tonnes of rice. It drops off 1 500 kg.",
+    "vi": "Xe tải chở 4 tấn gạo. Xe giao xuống 1 500 kg.",
+    "img": "🚚 4 t ➖ 1 500 kg",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many kilograms of rice are left on the truck?",
+     "answer": 2500,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "1 t = 1000 kg",
+     "say": "One tonne is one thousand kilograms.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "1 tonne is 1000 kilograms"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "20 m²",
+     "say": "The area is twenty square metres.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "20 square metres",
+      "twenty square meters"
+     ]
+    }
+   ]
+  }
+ ]
+}

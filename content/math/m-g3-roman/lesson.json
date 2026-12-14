@@ -1,0 +1,301 @@
+{
+ "id": "m-g3-roman",
+ "strand": "C",
+ "grade": "g3",
+ "title": "Roman numerals",
+ "titleVi": "Chữ số La Mã",
+ "emoji": "🏛️",
+ "region": "multiplication-mountain",
+ "words": [
+  {
+   "word": "Roman numerals",
+   "vi": "chữ số La Mã",
+   "img": "🏛️",
+   "audio": "audio/w-roman-numerals.mp3"
+  },
+  {
+   "word": "I",
+   "vi": "số 1",
+   "img": "I",
+   "audio": "audio/w-i.mp3"
+  },
+  {
+   "word": "V",
+   "vi": "số 5",
+   "img": "V",
+   "audio": "audio/w-v.mp3"
+  },
+  {
+   "word": "X",
+   "vi": "số 10",
+   "img": "X",
+   "audio": "audio/w-x.mp3"
+  },
+  {
+   "word": "clock face",
+   "vi": "mặt đồng hồ",
+   "img": "🕰️",
+   "audio": "audio/w-clock-face.mp3"
+  }
+ ],
+ "patterns": [
+  "___ is the Roman numeral for ___.",
+  "One before ___ means minus one."
+ ],
+ "review": "Tìm chữ số La Mã trên đồng hồ, sách và đọc cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "I is one and V is five!",
+     "X is ten, the Romans' guide!",
+     "IV is four, one before five!",
+     "VI is six, one after five!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "Roman numerals",
+     "vi": "chữ số La Mã",
+     "img": "🏛️",
+     "audio": "audio/w-roman-numerals.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "I",
+     "vi": "số 1",
+     "img": "I",
+     "audio": "audio/w-i.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "V",
+     "vi": "số 5",
+     "img": "V",
+     "audio": "audio/w-v.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "X",
+     "vi": "số 10",
+     "img": "X",
+     "audio": "audio/w-x.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "clock face",
+     "vi": "mặt đồng hồ",
+     "img": "🕰️",
+     "audio": "audio/w-clock-face.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "I"
+       },
+       "right": "one"
+      },
+      {
+       "left": {
+        "text": "V"
+       },
+       "right": "five"
+      },
+      {
+       "left": {
+        "text": "X"
+       },
+       "right": "ten"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look at this old clock.",
+     "vi": "Nhìn cái đồng hồ cổ này.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It has Roman numerals!",
+     "vi": "Nó có chữ số La Mã!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What number is IX?",
+     "vi": "IX là số mấy?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's nine. One before ten.",
+     "vi": "Là chín. Một trước mười.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "X",
+      "is",
+      "the",
+      "Roman",
+      "numeral",
+      "for",
+      "ten."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "V",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "V means ___.",
+     "choices": [
+      "five",
+      "one"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "V"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "What number is VII?",
+     "answer": 7,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "VII"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "What number is XII?",
+     "answer": 12,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "XII"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "What number is IV?",
+     "answer": 4,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "IV"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which Roman numeral is nine?",
+     "choices": [
+      {
+       "text": "IX"
+      },
+      {
+       "text": "XI"
+      },
+      {
+       "text": "VIIII"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "The book has chapter I to chapter XX.",
+    "vi": "Quyển sách có từ chương I đến chương XX.",
+    "img": "📖 I … XX",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many chapters are there?",
+     "answer": 20,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "X",
+     "say": "X is ten.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "x is 10",
+      "ten"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "IX",
+     "say": "IX is nine.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "nine",
+      "9"
+     ]
+    }
+   ]
+  }
+ ]
+}

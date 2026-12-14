@@ -1,0 +1,194 @@
+{
+ "id": "s-float-sink",
+ "pack": "lib-s-float-sink",
+ "title": "Float or Sink?",
+ "titleVi": "Nổi hay chìm?",
+ "emoji": "🛁",
+ "level": "k",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Some things float. Some things sink. Let's try and see!",
+  "vi": "Có vật nổi, có vật chìm. Cùng thử xem nào!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "float",
+   "vi": "nổi",
+   "img": "🛟",
+   "audio": "audio/w-float.mp3"
+  },
+  {
+   "word": "sink",
+   "vi": "chìm",
+   "img": "⬇️",
+   "audio": "audio/w-sink.mp3"
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "duck",
+   "vi": "con vịt",
+   "img": "🦆",
+   "audio": "audio/w-duck.mp3"
+  },
+  {
+   "word": "stone",
+   "vi": "hòn đá",
+   "img": "🪨",
+   "audio": "audio/w-stone.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "bath",
+   "art": "@lucky 🛁+ ~🤔",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Float or sink? Let's try!",
+     "vi": "Nổi hay chìm? Thử xem nào!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "🛁+ 🦆- ~⬆️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A rubber duck. It floats!",
+     "vi": "Một chú vịt cao su. Nó nổi!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "🛁+ 🪨- ~⬇️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A stone. It sinks!",
+     "vi": "Một hòn đá. Nó chìm!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "🛁+ 🍃- ~⬆️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A leaf. It floats!",
+     "vi": "Một chiếc lá. Nó nổi!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "🛁+ 🔑- ~⬇️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A key. It sinks!",
+     "vi": "Một chiếc chìa khóa. Nó chìm!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "🛁+ @pu ~😆 💦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu jumps in. Splash!",
+     "vi": "Pu nhảy vào. Tõm!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "🛁+ @pu ~😄 @lucky",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Pu floats too!",
+     "vi": "Pu cũng nổi kìa!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-float-sink-q1",
+   "type": "choice",
+   "prompt": "Which one floats?",
+   "promptVi": "Cái nào nổi?",
+   "img": "🛟",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🪨"
+    },
+    {
+     "img": "🦆"
+    },
+    {
+     "img": "🔑"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-float-sink-q2",
+   "type": "choice",
+   "prompt": "Which one sinks?",
+   "promptVi": "Cái nào chìm?",
+   "img": "⬇️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🦆"
+    },
+    {
+     "img": "🍃"
+    },
+    {
+     "img": "🪨"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-float-sink-q3",
+   "type": "choice",
+   "prompt": "Does a leaf float?",
+   "promptVi": "Lá có nổi không?",
+   "img": "🍃",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👎"
+    },
+    {
+     "img": "👍"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "science"
+}

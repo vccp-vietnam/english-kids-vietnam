@@ -1,0 +1,558 @@
+{
+ "id": "g5-u14",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 14,
+ "title": "Staying healthy",
+ "titleVi": "Giữ gìn sức khỏe",
+ "emoji": "🥦",
+ "words": [
+  {
+   "word": "healthy food",
+   "vi": "đồ ăn lành mạnh",
+   "img": "🥦",
+   "audio": "audio/w-healthy-food.mp3",
+   "tags": []
+  },
+  {
+   "word": "do morning exercise",
+   "vi": "tập thể dục buổi sáng",
+   "img": "🤸",
+   "audio": "audio/w-do-morning-exercise.mp3",
+   "tags": []
+  },
+  {
+   "word": "drink milk",
+   "vi": "uống sữa",
+   "img": "🥛",
+   "audio": "audio/w-drink-milk.mp3",
+   "tags": []
+  },
+  {
+   "word": "go to bed early",
+   "vi": "đi ngủ sớm",
+   "img": "🛌",
+   "audio": "audio/w-go-to-bed-early.mp3",
+   "tags": []
+  },
+  {
+   "word": "brush teeth",
+   "vi": "đánh răng",
+   "img": "🪥",
+   "audio": "audio/w-brush-teeth.mp3",
+   "tags": []
+  },
+  {
+   "word": "vegetables",
+   "vi": "rau củ",
+   "img": "🥕",
+   "audio": "audio/w-vegetables.mp3",
+   "tags": []
+  },
+  {
+   "word": "fast food",
+   "vi": "đồ ăn nhanh",
+   "img": "🍔",
+   "audio": "audio/w-fast-food.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What do you do to stay healthy? – I ___.",
+  "How often do you ___? – Every day."
+ ],
+ "review": "Cùng con lập \"lịch sống khỏe\" bằng tiếng Anh: I drink milk, I go to bed early…",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Stay healthy, stay healthy, every day!",
+     "Eat your vegetables, then go and play!",
+     "Morning exercise, one, two, three!",
+     "Go to bed early, healthy me!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-healthy-food",
+     "type": "flashcard",
+     "word": "healthy food",
+     "vi": "đồ ăn lành mạnh",
+     "img": "🥦",
+     "audio": "audio/w-healthy-food.mp3"
+    },
+    {
+     "id": "fc-do-morning-exercise",
+     "type": "flashcard",
+     "word": "do morning exercise",
+     "vi": "tập thể dục buổi sáng",
+     "img": "🤸",
+     "audio": "audio/w-do-morning-exercise.mp3"
+    },
+    {
+     "id": "fc-drink-milk",
+     "type": "flashcard",
+     "word": "drink milk",
+     "vi": "uống sữa",
+     "img": "🥛",
+     "audio": "audio/w-drink-milk.mp3"
+    },
+    {
+     "id": "fc-go-to-bed-early",
+     "type": "flashcard",
+     "word": "go to bed early",
+     "vi": "đi ngủ sớm",
+     "img": "🛌",
+     "audio": "audio/w-go-to-bed-early.mp3"
+    },
+    {
+     "id": "fc-brush-teeth",
+     "type": "flashcard",
+     "word": "brush teeth",
+     "vi": "đánh răng",
+     "img": "🪥",
+     "audio": "audio/w-brush-teeth.mp3"
+    },
+    {
+     "id": "fc-vegetables",
+     "type": "flashcard",
+     "word": "vegetables",
+     "vi": "rau củ",
+     "img": "🥕",
+     "audio": "audio/w-vegetables.mp3"
+    },
+    {
+     "id": "fc-fast-food",
+     "type": "flashcard",
+     "word": "fast food",
+     "vi": "đồ ăn nhanh",
+     "img": "🍔",
+     "audio": "audio/w-fast-food.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🥦"
+       },
+       "right": "healthy food",
+       "audio": "audio/w-healthy-food.mp3"
+      },
+      {
+       "left": {
+        "img": "🤸"
+       },
+       "right": "do morning exercise",
+       "audio": "audio/w-do-morning-exercise.mp3"
+      },
+      {
+       "left": {
+        "img": "🥛"
+       },
+       "right": "drink milk",
+       "audio": "audio/w-drink-milk.mp3"
+      },
+      {
+       "left": {
+        "img": "🛌"
+       },
+       "right": "go to bed early",
+       "audio": "audio/w-go-to-bed-early.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-brush-teeth.mp3",
+     "choices": [
+      {
+       "img": "🤸"
+      },
+      {
+       "img": "🪥"
+      },
+      {
+       "img": "🥦"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-vegetables.mp3",
+     "choices": [
+      {
+       "img": "🥕"
+      },
+      {
+       "img": "🥦"
+      },
+      {
+       "img": "🪥"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What do you do to stay healthy, Lucky?",
+     "vi": "Lucky làm gì để giữ sức khỏe?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I do morning exercise every day.",
+     "vi": "Mình tập thể dục buổi sáng mỗi ngày.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Do you eat fast food?",
+     "vi": "Bạn có ăn đồ ăn nhanh không?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Not often. I eat a lot of vegetables.",
+     "vi": "Không thường xuyên. Mình ăn nhiều rau.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And you?",
+     "vi": "Còn bạn?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I drink milk and go to bed early.",
+     "vi": "Mình uống sữa và đi ngủ sớm.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "do",
+      "you",
+      "do",
+      "to",
+      "stay",
+      "healthy?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "brush",
+      "my",
+      "teeth",
+      "twice",
+      "a",
+      "day."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🥕",
+     "sentence": "I eat a lot of ___.",
+     "choices": [
+      "vegetables",
+      "fast food"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🛌",
+     "sentence": "I go to bed ___.",
+     "choices": [
+      "early",
+      "late"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /h/ và /θ/",
+   "note": "healthy có cả /h/ và /θ/ (lưỡi giữa răng).",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-healthy.mp3",
+     "choices": [
+      {
+       "img": "💪",
+       "text": "healthy"
+      },
+      {
+       "img": "🪥",
+       "text": "teeth"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-help.mp3",
+     "choices": [
+      {
+       "img": "🧍",
+       "text": "thin"
+      },
+      {
+       "img": "🤝",
+       "text": "help"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-teeth.mp3",
+     "choices": [
+      {
+       "img": "🪥",
+       "text": "teeth"
+      },
+      {
+       "img": "💪",
+       "text": "healthy"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-thin.mp3",
+     "choices": [
+      {
+       "img": "🤝",
+       "text": "help"
+      },
+      {
+       "img": "🧍",
+       "text": "thin"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🏠",
+     "audio": "audio/p-home.mp3",
+     "say": "home"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👄",
+     "audio": "audio/p-mouth.mp3",
+     "say": "mouth"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "💪",
+     "audio": "audio/s1.mp3",
+     "say": "What do you do to stay healthy?",
+     "promptVi": "Hỏi: Bạn làm gì để khỏe?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🥦",
+     "audio": "audio/s2.mp3",
+     "say": "I eat healthy food.",
+     "promptVi": "Trả lời: Mình ăn đồ ăn lành mạnh"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🤸",
+     "audio": "audio/s3.mp3",
+     "say": "How often do you exercise?",
+     "promptVi": "Hỏi: Bạn tập thể dục thường xuyên không?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🌅",
+     "audio": "audio/s4.mp3",
+     "say": "Every morning.",
+     "promptVi": "Trả lời: Mỗi sáng"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Which is healthy food?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🍎🍔",
+     "choices": [
+      {
+       "text": "Apples."
+      },
+      {
+       "text": "Burgers."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What should you do before bed?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🌙",
+     "choices": [
+      {
+       "text": "Brush your teeth."
+      },
+      {
+       "text": "Eat sweets."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🪥"
+       },
+       "right": "brush teeth",
+       "audio": "audio/w-brush-teeth.mp3"
+      },
+      {
+       "left": {
+        "img": "🥕"
+       },
+       "right": "vegetables",
+       "audio": "audio/w-vegetables.mp3"
+      },
+      {
+       "left": {
+        "img": "🍔"
+       },
+       "right": "fast food",
+       "audio": "audio/w-fast-food.mp3"
+      },
+      {
+       "left": {
+        "img": "🥦"
+       },
+       "right": "healthy food",
+       "audio": "audio/w-healthy-food.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-brush-teeth.mp3",
+     "choices": [
+      {
+       "img": "🥛"
+      },
+      {
+       "img": "🥦"
+      },
+      {
+       "img": "🪥"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "id": "s-five-senses",
+ "pack": "lib-s-five-senses",
+ "title": "My Five Senses",
+ "titleVi": "Năm giác quan",
+ "emoji": "👀",
+ "level": "k",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Our five senses help us learn about the world.",
+  "vi": "Năm giác quan giúp ta tìm hiểu thế giới.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "see",
+   "vi": "nhìn",
+   "img": "👀",
+   "audio": "audio/w-see.mp3"
+  },
+  {
+   "word": "hear",
+   "vi": "nghe",
+   "img": "👂",
+   "audio": "audio/w-hear.mp3"
+  },
+  {
+   "word": "smell",
+   "vi": "ngửi",
+   "img": "👃",
+   "audio": "audio/w-smell.mp3"
+  },
+  {
+   "word": "taste",
+   "vi": "nếm",
+   "img": "👅",
+   "audio": "audio/w-taste.mp3"
+  },
+  {
+   "word": "touch",
+   "vi": "chạm",
+   "img": "✋",
+   "audio": "audio/w-touch.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "@lucky 👀+ ^🦋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I see with my eyes. I see a butterfly.",
+     "vi": "Tớ nhìn bằng mắt. Tớ thấy một con bướm.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky 👂+ ^🐦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I hear with my ears. I hear a bird.",
+     "vi": "Tớ nghe bằng tai. Tớ nghe tiếng chim.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky 👃+ 🌸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I smell with my nose. I smell a flower.",
+     "vi": "Tớ ngửi bằng mũi. Tớ ngửi thấy hoa.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky 👅 🍋+ ~😖",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I taste with my tongue. A lemon is sour!",
+     "vi": "Tớ nếm bằng lưỡi. Quả chanh chua quá!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky ✋ @pu ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I touch with my hands. Pu is soft.",
+     "vi": "Tớ chạm bằng tay. Pu mềm mềm.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky 👀 👂 👃 👅 ✋",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Five senses. Thank you, body!",
+     "vi": "Năm giác quan. Cảm ơn cơ thể!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-five-senses-q1",
+   "type": "choice",
+   "prompt": "What do you hear with?",
+   "promptVi": "Con nghe bằng gì?",
+   "img": "🐦",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "👂"
+    },
+    {
+     "img": "✋"
+    },
+    {
+     "img": "👀"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-five-senses-q2",
+   "type": "choice",
+   "prompt": "What do you taste with?",
+   "promptVi": "Con nếm bằng gì?",
+   "img": "🍋",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "👅"
+    },
+    {
+     "img": "👂"
+    },
+    {
+     "img": "👃"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-five-senses-q3",
+   "type": "choice",
+   "prompt": "How is a lemon?",
+   "promptVi": "Quả chanh vị gì?",
+   "img": "🍋",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "😋"
+    },
+    {
+     "img": "😖"
+    },
+    {
+     "img": "🥶"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "science"
+}

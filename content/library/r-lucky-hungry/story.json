@@ -1,0 +1,203 @@
+{
+ "id": "r-lucky-hungry",
+ "pack": "lib-r-lucky-hungry",
+ "title": "Lucky Is Hungry",
+ "titleVi": "Lucky đói bụng",
+ "emoji": "😋",
+ "level": "g1",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Eat slowly and stop when you are full.",
+  "vi": "Ăn chậm và dừng lại khi đã no.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "hungry",
+   "vi": "đói",
+   "img": "😋",
+   "audio": "audio/w-hungry.mp3"
+  },
+  {
+   "word": "full",
+   "vi": "no",
+   "img": "😌",
+   "audio": "audio/w-full.mp3"
+  },
+  {
+   "word": "eat",
+   "vi": "ăn",
+   "img": "🍽️",
+   "audio": "audio/w-eat.mp3"
+  },
+  {
+   "word": "rice",
+   "vi": "cơm",
+   "img": "🍚",
+   "audio": "audio/w-rice.mp3"
+  },
+  {
+   "word": "egg",
+   "vi": "quả trứng",
+   "img": "🥚",
+   "audio": "audio/w-egg.mp3"
+  },
+  {
+   "word": "milk",
+   "vi": "sữa",
+   "img": "🥛",
+   "audio": "audio/w-milk.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "@lucky+ ~😋",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "I am hungry!",
+     "vi": "Tớ đói quá!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky 🥚+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky eats an egg. He is still hungry.",
+     "vi": "Lucky ăn một quả trứng. Bạn ấy vẫn đói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky 🍚+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky eats some rice. He is still hungry.",
+     "vi": "Lucky ăn một bát cơm. Bạn ấy vẫn đói.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky 🐟+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky eats a fish. He is still hungry.",
+     "vi": "Lucky ăn một con cá. Bạn ấy vẫn đói.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky 🍎 🍌 🍇",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky eats some fruit. He is still hungry.",
+     "vi": "Lucky ăn hoa quả. Bạn ấy vẫn đói.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky 🥛+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky drinks some milk.",
+     "vi": "Lucky uống sữa.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky+ ~😌 @pu ~😆",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Now I am full. Burp! Oops, excuse me!",
+     "vi": "Giờ tớ no rồi. Ợ! Ối, xin lỗi nhé!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "r-lucky-hungry-q1",
+   "type": "choice",
+   "prompt": "How is Lucky at first?",
+   "promptVi": "Lúc đầu Lucky thế nào?",
+   "img": "🐲",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "😢"
+    },
+    {
+     "img": "😴"
+    },
+    {
+     "img": "😋"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "r-lucky-hungry-q2",
+   "type": "choice",
+   "prompt": "What does Lucky drink?",
+   "promptVi": "Lucky uống gì?",
+   "img": "🍽️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🍚"
+    },
+    {
+     "img": "🥚"
+    },
+    {
+     "img": "🥛"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "r-lucky-hungry-q3",
+   "type": "choice",
+   "prompt": "How is Lucky at the end?",
+   "promptVi": "Cuối truyện Lucky thế nào?",
+   "img": "🐲",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "😋"
+    },
+    {
+     "img": "😡"
+    },
+    {
+     "img": "😌"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "reader"
+}

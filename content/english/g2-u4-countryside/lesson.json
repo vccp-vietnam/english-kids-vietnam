@@ -1,0 +1,494 @@
+{
+ "id": "g2-u4",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 4,
+ "title": "In the countryside",
+ "titleVi": "Ở nông thôn",
+ "emoji": "🌾",
+ "words": [
+  {
+   "word": "rainbow",
+   "vi": "cầu vồng",
+   "img": "🌈",
+   "audio": "audio/w-rainbow.mp3",
+   "tags": []
+  },
+  {
+   "word": "river",
+   "vi": "dòng sông",
+   "img": "🏞️",
+   "audio": "audio/w-river.mp3",
+   "tags": []
+  },
+  {
+   "word": "road",
+   "vi": "con đường",
+   "img": "🛣️",
+   "audio": "audio/w-road.mp3",
+   "tags": []
+  },
+  {
+   "word": "rice field",
+   "vi": "cánh đồng lúa",
+   "img": "🌾",
+   "audio": "audio/w-rice-field.mp3",
+   "tags": []
+  },
+  {
+   "word": "rabbit",
+   "vi": "con thỏ",
+   "img": "🐰",
+   "audio": "audio/w-rabbit.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Look at the ___!",
+  "I like the countryside."
+ ],
+ "review": "Về quê hoặc xem tranh, chỉ \"Look at the river / rice field\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "R, r, river flowing by!",
+     "R, r, rabbit, hop so high!",
+     "Down the road, the rice fields grow!",
+     "Look up, look up, a rainbow!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-rainbow",
+     "type": "flashcard",
+     "word": "rainbow",
+     "vi": "cầu vồng",
+     "img": "🌈",
+     "audio": "audio/w-rainbow.mp3"
+    },
+    {
+     "id": "fc-river",
+     "type": "flashcard",
+     "word": "river",
+     "vi": "dòng sông",
+     "img": "🏞️",
+     "audio": "audio/w-river.mp3"
+    },
+    {
+     "id": "fc-road",
+     "type": "flashcard",
+     "word": "road",
+     "vi": "con đường",
+     "img": "🛣️",
+     "audio": "audio/w-road.mp3"
+    },
+    {
+     "id": "fc-rice-field",
+     "type": "flashcard",
+     "word": "rice field",
+     "vi": "cánh đồng lúa",
+     "img": "🌾",
+     "audio": "audio/w-rice-field.mp3"
+    },
+    {
+     "id": "fc-rabbit",
+     "type": "flashcard",
+     "word": "rabbit",
+     "vi": "con thỏ",
+     "img": "🐰",
+     "audio": "audio/w-rabbit.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌈"
+       },
+       "right": "rainbow",
+       "audio": "audio/w-rainbow.mp3"
+      },
+      {
+       "left": {
+        "img": "🏞️"
+       },
+       "right": "river",
+       "audio": "audio/w-river.mp3"
+      },
+      {
+       "left": {
+        "img": "🛣️"
+       },
+       "right": "road",
+       "audio": "audio/w-road.mp3"
+      },
+      {
+       "left": {
+        "img": "🌾"
+       },
+       "right": "rice field",
+       "audio": "audio/w-rice-field.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-rabbit.mp3",
+     "choices": [
+      {
+       "img": "🌾"
+      },
+      {
+       "img": "🏞️"
+      },
+      {
+       "img": "🐰"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-rainbow.mp3",
+     "choices": [
+      {
+       "img": "🌾"
+      },
+      {
+       "img": "🐰"
+      },
+      {
+       "img": "🌈"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look at the rainbow!",
+     "vi": "Nhìn cầu vồng kìa!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's beautiful!",
+     "vi": "Đẹp quá!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Look at the river!",
+     "vi": "Nhìn dòng sông kìa!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I like the countryside.",
+     "vi": "Mình thích nông thôn.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🐰"
+      },
+      {
+       "img": "🏞️"
+      },
+      {
+       "img": "🌈"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🛣️"
+      },
+      {
+       "img": "🌈"
+      },
+      {
+       "img": "🌾"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /r/ – chữ r",
+   "note": "Cong lưỡi, không rung: rainbow, river, road.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-rainbow.mp3",
+     "choices": [
+      {
+       "img": "🦁",
+       "text": "lion"
+      },
+      {
+       "img": "🌈",
+       "text": "rainbow"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-river.mp3",
+     "choices": [
+      {
+       "img": "🍃",
+       "text": "leaf"
+      },
+      {
+       "img": "🏞️",
+       "text": "river"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-lion.mp3",
+     "choices": [
+      {
+       "img": "🦁",
+       "text": "lion"
+      },
+      {
+       "img": "🌈",
+       "text": "rainbow"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-leaf.mp3",
+     "choices": [
+      {
+       "img": "🍃",
+       "text": "leaf"
+      },
+      {
+       "img": "🏞️",
+       "text": "river"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐰",
+     "audio": "audio/ps-rabbit.mp3",
+     "say": "rabbit"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🍋",
+     "audio": "audio/p-lemon.mp3",
+     "say": "lemon"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🌈",
+     "audio": "audio/s1.mp3",
+     "say": "A rainbow.",
+     "promptVi": "Nói: Cầu vồng"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🏞️",
+     "audio": "audio/s2.mp3",
+     "say": "Look at the river.",
+     "promptVi": "Nói: Nhìn dòng sông kìa"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🌾",
+     "audio": "audio/s3.mp3",
+     "say": "I like the countryside.",
+     "promptVi": "Nói: Mình thích nông thôn"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the rabbit?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🐰"
+      },
+      {
+       "text": "🐱"
+      },
+      {
+       "text": "🐶"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the road?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🌈"
+      },
+      {
+       "text": "🛣️"
+      },
+      {
+       "text": "🏞️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐰"
+       },
+       "right": "rabbit",
+       "audio": "audio/w-rabbit.mp3"
+      },
+      {
+       "left": {
+        "img": "🌈"
+       },
+       "right": "rainbow",
+       "audio": "audio/w-rainbow.mp3"
+      },
+      {
+       "left": {
+        "img": "🏞️"
+       },
+       "right": "river",
+       "audio": "audio/w-river.mp3"
+      },
+      {
+       "left": {
+        "img": "🛣️"
+       },
+       "right": "road",
+       "audio": "audio/w-road.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-rainbow.mp3",
+     "choices": [
+      {
+       "img": "🛣️"
+      },
+      {
+       "img": "🐰"
+      },
+      {
+       "img": "🌈"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

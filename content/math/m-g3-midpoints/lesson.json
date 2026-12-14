@@ -1,0 +1,306 @@
+{
+ "id": "m-g3-midpoints",
+ "strand": "C",
+ "grade": "g3",
+ "title": "Midpoints and grids",
+ "titleVi": "Trung điểm, lưới ô vuông",
+ "emoji": "📍",
+ "region": "multiplication-mountain",
+ "words": [
+  {
+   "word": "midpoint",
+   "vi": "trung điểm",
+   "img": "📍",
+   "audio": "audio/w-midpoint.mp3"
+  },
+  {
+   "word": "middle",
+   "vi": "ở giữa",
+   "img": "⏺️",
+   "audio": "audio/w-middle.mp3"
+  },
+  {
+   "word": "line segment",
+   "vi": "đoạn thẳng",
+   "img": "➖",
+   "audio": "audio/w-line-segment.mp3"
+  },
+  {
+   "word": "grid",
+   "vi": "lưới ô vuông",
+   "img": "▦",
+   "audio": "audio/w-grid.mp3"
+  },
+  {
+   "word": "point",
+   "vi": "điểm",
+   "img": "•",
+   "audio": "audio/w-point.mp3"
+  }
+ ],
+ "patterns": [
+  "M is the midpoint of ___.",
+  "It is ___ cm from each end."
+ ],
+ "review": "Gấp đôi sợi dây hay tờ giấy để tìm trung điểm cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "A line segment from A to B!",
+     "The midpoint's in the middle, see!",
+     "Half the way, the same each side!",
+     "On the grid, our points can hide!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "midpoint",
+     "vi": "trung điểm",
+     "img": "📍",
+     "audio": "audio/w-midpoint.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "middle",
+     "vi": "ở giữa",
+     "img": "⏺️",
+     "audio": "audio/w-middle.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "line segment",
+     "vi": "đoạn thẳng",
+     "img": "➖",
+     "audio": "audio/w-line-segment.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "grid",
+     "vi": "lưới ô vuông",
+     "img": "▦",
+     "audio": "audio/w-grid.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "point",
+     "vi": "điểm",
+     "img": "•",
+     "audio": "audio/w-point.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "📍"
+       },
+       "right": "midpoint"
+      },
+      {
+       "left": {
+        "text": "▦"
+       },
+       "right": "grid"
+      },
+      {
+       "left": {
+        "text": "➖"
+       },
+       "right": "line segment"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "The line segment AB is 10 cm.",
+     "vi": "Đoạn thẳng AB dài 10 cm.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Where is the midpoint?",
+     "vi": "Trung điểm ở đâu?",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's 5 cm from A and 5 cm from B.",
+     "vi": "Cách A 5 cm và cách B 5 cm.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Right in the middle!",
+     "vi": "Đúng ở chính giữa!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "M",
+      "is",
+      "the",
+      "midpoint",
+      "of",
+      "AB."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "A—M—B",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "M is the ___ of AB.",
+     "choices": [
+      "midpoint",
+      "grid"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "A—M—B"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "AB is 12 cm. How far is the midpoint from A (cm)?",
+     "answer": 6,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "A—M—B 12 cm"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "The midpoint is 7 cm from A. How long is AB (cm)?",
+     "answer": 14,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "A—7—M—?—B"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "The midpoint is…",
+     "choices": [
+      {
+       "text": "in the middle"
+      },
+      {
+       "text": "at the end"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "How many squares in a 3 by 3 grid?",
+     "choices": [
+      {
+       "text": "9"
+      },
+      {
+       "text": "6"
+      },
+      {
+       "text": "12"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "▦"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A rope is 20 m long. Nam ties a ribbon at its midpoint.",
+    "vi": "Sợi dây dài 20 m. Nam buộc ruy băng ở trung điểm.",
+    "img": "🪢 20 m",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many metres from one end is the ribbon?",
+     "answer": 10,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "A—M—B",
+     "say": "M is the midpoint of AB.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "midpoint of AB"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "5 cm",
+     "say": "It's five centimetres from each end.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "five centimetres from each end"
+     ]
+    }
+   ]
+  }
+ ]
+}

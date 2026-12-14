@@ -1,0 +1,338 @@
+{
+ "id": "m-g1-comparing",
+ "strand": "C",
+ "grade": "g1",
+ "title": "Comparing numbers",
+ "titleVi": "So sánh số",
+ "emoji": "⚖️",
+ "region": "number-garden",
+ "words": [
+  {
+   "word": "greater than",
+   "vi": "lớn hơn",
+   "img": ">",
+   "audio": "audio/w-greater-than.mp3"
+  },
+  {
+   "word": "less than",
+   "vi": "bé hơn",
+   "img": "<",
+   "audio": "audio/w-less-than.mp3"
+  },
+  {
+   "word": "equal to",
+   "vi": "bằng",
+   "img": "🟰",
+   "audio": "audio/w-equal-to.mp3"
+  },
+  {
+   "word": "more",
+   "vi": "nhiều hơn",
+   "img": "⬆️",
+   "audio": "audio/w-more.mp3"
+  },
+  {
+   "word": "fewer",
+   "vi": "ít hơn",
+   "img": "⬇️",
+   "audio": "audio/w-fewer.mp3"
+  }
+ ],
+ "patterns": [
+  "___ is greater than ___.",
+  "___ is less than ___."
+ ],
+ "review": "So sánh số đồ vật khi chia quà: \"Who has more? Seven is greater than five!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Five is greater than three, you see!",
+     "Two is less than four, count with me!",
+     "Six is equal to six, the same!",
+     "Comparing numbers is a fun game!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "greater than",
+     "vi": "lớn hơn",
+     "img": ">",
+     "audio": "audio/w-greater-than.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "less than",
+     "vi": "bé hơn",
+     "img": "<",
+     "audio": "audio/w-less-than.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "equal to",
+     "vi": "bằng",
+     "img": "🟰",
+     "audio": "audio/w-equal-to.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "more",
+     "vi": "nhiều hơn",
+     "img": "⬆️",
+     "audio": "audio/w-more.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "fewer",
+     "vi": "ít hơn",
+     "img": "⬇️",
+     "audio": "audio/w-fewer.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": ">"
+       },
+       "right": "greater than"
+      },
+      {
+       "left": {
+        "text": "<"
+       },
+       "right": "less than"
+      },
+      {
+       "left": {
+        "text": "="
+       },
+       "right": "equal to"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "I have six stickers.",
+     "vi": "Mình có sáu nhãn dán.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I have four stickers.",
+     "vi": "Mình có bốn nhãn dán.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Six is greater than four.",
+     "vi": "Sáu lớn hơn bốn.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes! Four is less than six.",
+     "vi": "Đúng! Bốn bé hơn sáu.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Seven",
+      "is",
+      "greater",
+      "than",
+      "five."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "3 ? 8",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Three is ___ eight.",
+     "choices": [
+      "less than",
+      "greater than"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "3 ❓ 8"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which sign? 9 ? 4",
+     "choices": [
+      {
+       "text": ">"
+      },
+      {
+       "text": "<"
+      },
+      {
+       "text": "="
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "9 ❓ 4"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which sign? 2 ? 7",
+     "choices": [
+      {
+       "text": ">"
+      },
+      {
+       "text": "<"
+      },
+      {
+       "text": "="
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "2 ❓ 7"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "Which sign? 5 ? 5",
+     "choices": [
+      {
+       "text": ">"
+      },
+      {
+       "text": "<"
+      },
+      {
+       "text": "="
+      }
+     ],
+     "answer": 2,
+     "audio": "audio/q-ch-3.mp3",
+     "img": "5 ❓ 5"
+    },
+    {
+     "id": "ch-4",
+     "type": "choice",
+     "prompt": "Which number is the greatest?",
+     "choices": [
+      {
+       "text": "3"
+      },
+      {
+       "text": "10"
+      },
+      {
+       "text": "6"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-4.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Mai has 8 flowers. Lan has 5 flowers.",
+    "vi": "Mai có 8 bông hoa. Lan có 5 bông hoa.",
+    "img": "🌸×8  🌼×5",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "Who has more flowers?",
+     "choices": [
+      {
+       "text": "Mai"
+      },
+      {
+       "text": "Lan"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "6 > 4",
+     "say": "Six is greater than four.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "6 is greater than 4"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "2 < 5",
+     "say": "Two is less than five.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "2 is less than 5"
+     ]
+    }
+   ]
+  }
+ ]
+}

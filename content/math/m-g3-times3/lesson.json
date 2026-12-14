@@ -1,0 +1,319 @@
+{
+ "region": "multiplication-mountain",
+ "words": [
+  {
+   "word": "times",
+   "vi": "nhân (lần)",
+   "img": "✖️",
+   "audio": "audio/w-times.mp3"
+  },
+  {
+   "word": "multiply",
+   "vi": "phép nhân",
+   "img": "✖️",
+   "audio": "audio/w-multiply.mp3"
+  },
+  {
+   "word": "group",
+   "vi": "nhóm",
+   "img": "🧺",
+   "audio": "audio/w-group.mp3"
+  },
+  {
+   "word": "equals",
+   "vi": "bằng",
+   "img": "🟰",
+   "audio": "audio/w-equals.mp3"
+  },
+  {
+   "word": "product",
+   "vi": "tích",
+   "img": "🎯",
+   "audio": "audio/w-product.mp3"
+  }
+ ],
+ "patterns": [
+  "Three times four is twelve.",
+  "How many … are there?"
+ ],
+ "review": "Cùng con đọc bảng nhân 3 bằng tiếng Anh như một bài chant: three, six, nine…",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Three, six, nine, climb the line!",
+     "Twelve, fifteen, eighteen, fine!",
+     "Twenty-one, twenty-four,",
+     "Twenty-seven, thirty, ROAR!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "times",
+     "vi": "nhân (lần)",
+     "img": "✖️",
+     "audio": "audio/w-times.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "multiply",
+     "vi": "phép nhân",
+     "img": "✖️",
+     "audio": "audio/w-multiply.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "group",
+     "vi": "nhóm",
+     "img": "🧺",
+     "audio": "audio/w-group.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "equals",
+     "vi": "bằng",
+     "img": "🟰",
+     "audio": "audio/w-equals.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "product",
+     "vi": "tích",
+     "img": "🎯",
+     "audio": "audio/w-product.mp3"
+    },
+    {
+     "id": "ch-0",
+     "type": "choice",
+     "prompt": "Three groups of two. Which one?",
+     "choices": [
+      {
+       "img": "🍎🍎 🍎🍎 🍎🍎"
+      },
+      {
+       "img": "🍎🍎🍎 🍎🍎🍎"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-0.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "There are four baskets.",
+     "vi": "Có bốn cái giỏ.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Each basket has three apples.",
+     "vi": "Mỗi giỏ có ba quả táo.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Three times four is twelve.",
+     "vi": "Ba nhân bốn bằng mười hai.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Twelve apples! Great!",
+     "vi": "Mười hai quả táo! Giỏi lắm!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Three",
+      "times",
+      "five",
+      "is",
+      "fifteen."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Three times two is…",
+     "img": "3 × 2",
+     "sentence": "Three times two is ___.",
+     "choices": [
+      "five",
+      "six",
+      "nine"
+     ],
+     "answer": 1,
+     "audio": "audio/q-fi-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "Three times five equals…",
+     "img": "3 × 5 = ?",
+     "answer": 15,
+     "audio": "audio/q-nu-1.mp3"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "Three times seven equals…",
+     "img": "3 × 7 = ?",
+     "answer": 21,
+     "audio": "audio/q-nu-2.mp3"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "Three times nine equals…",
+     "img": "3 × 9 = ?",
+     "answer": 27,
+     "audio": "audio/q-nu-3.mp3"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which is twenty-four?",
+     "choices": [
+      {
+       "text": "3 × 8"
+      },
+      {
+       "text": "3 × 6"
+      },
+      {
+       "text": "3 × 7"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Count by threes.",
+     "promptVi": "Đếm thêm 3: xếp đúng thứ tự.",
+     "words": [
+      "3",
+      "6",
+      "9",
+      "12",
+      "15"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "There are 4 boxes. Each box has 3 cakes.",
+    "vi": "Có 4 hộp. Mỗi hộp có 3 cái bánh.",
+    "img": "📦📦📦📦 · 🧁🧁🧁",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many cakes are there?",
+     "answer": 12,
+     "audio": "audio/q-pr-1.mp3"
+    },
+    {
+     "id": "pr-2",
+     "type": "choice",
+     "prompt": "Which one is right?",
+     "choices": [
+      {
+       "text": "3 × 4 = 12"
+      },
+      {
+       "text": "3 + 4 = 7"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "3 × 4 = 12",
+     "say": "Three times four is twelve.",
+     "accept": [
+      "3 times 4 is 12",
+      "three times four equals twelve",
+      "3 x 4 = 12",
+      "3 * 4 = 12"
+     ],
+     "audio": "audio/s1.mp3"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🧁 × 12",
+     "say": "There are twelve cakes.",
+     "accept": [
+      "twelve cakes",
+      "12 cakes",
+      "there are 12 cakes"
+     ],
+     "audio": "audio/s2.mp3"
+    }
+   ]
+  }
+ ],
+ "id": "m-g3-times3",
+ "strand": "C",
+ "grade": "g3",
+ "title": "Times table of 3",
+ "titleVi": "Bảng nhân 3",
+ "emoji": "⛰️"
+}

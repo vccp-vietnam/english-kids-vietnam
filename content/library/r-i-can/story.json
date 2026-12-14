@@ -1,0 +1,197 @@
+{
+ "id": "r-i-can",
+ "pack": "lib-r-i-can",
+ "title": "I Can!",
+ "titleVi": "Tớ làm được!",
+ "emoji": "💪",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Try it, and you can do it too!",
+  "vi": "Cứ thử đi, con cũng làm được!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "run",
+   "vi": "chạy",
+   "img": "🏃",
+   "audio": "audio/w-run.mp3"
+  },
+  {
+   "word": "jump",
+   "vi": "nhảy",
+   "img": "🦘",
+   "audio": "audio/w-jump.mp3"
+  },
+  {
+   "word": "swim",
+   "vi": "bơi",
+   "img": "🏊",
+   "audio": "audio/w-swim.mp3"
+  },
+  {
+   "word": "climb",
+   "vi": "leo",
+   "img": "🧗",
+   "audio": "audio/w-climb.mp3"
+  },
+  {
+   "word": "sing",
+   "vi": "hát",
+   "img": "🎤",
+   "audio": "audio/w-sing.mp3"
+  },
+  {
+   "word": "fly",
+   "vi": "bay",
+   "img": "🕊️",
+   "audio": "audio/w-fly.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "@pu+ ^💨",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "I can run.",
+     "vi": "Tớ chạy được.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@pu+ ^⬆️",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "I can jump.",
+     "vi": "Tớ nhảy được.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "@pu+ ~💦",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "I can swim.",
+     "vi": "Tớ bơi được.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "@pu ~🌳 🌳+",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "I can climb.",
+     "vi": "Tớ leo được.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@pu+ ~🎵",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "I can sing.",
+     "vi": "Tớ hát được.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "@pu ~😮 ^@lucky+",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Can I fly?",
+     "vi": "Tớ bay được không?",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "@lucky+ ~😄 @pu-",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "No, Pu. But I can!",
+     "vi": "Không đâu Pu. Nhưng tớ bay được!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "r-i-can-q1",
+   "type": "choice",
+   "prompt": "Can Pu swim?",
+   "promptVi": "Pu có bơi được không?",
+   "img": "🏊",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "👎"
+    },
+    {
+     "img": "👍"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "r-i-can-q2",
+   "type": "choice",
+   "prompt": "Who can fly?",
+   "promptVi": "Ai bay được?",
+   "img": "🕊️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐲"
+    },
+    {
+     "img": "🐶"
+    },
+    {
+     "img": "🐸"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "r-i-can-q3",
+   "type": "choice",
+   "prompt": "Can Pu fly?",
+   "promptVi": "Pu có bay được không?",
+   "img": "🐶",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👎"
+    },
+    {
+     "img": "👍"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "reader"
+}

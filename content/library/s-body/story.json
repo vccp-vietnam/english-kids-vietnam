@@ -1,0 +1,212 @@
+{
+ "id": "s-body",
+ "pack": "lib-s-body",
+ "title": "Our Amazing Body",
+ "titleVi": "Cơ thể kỳ diệu",
+ "emoji": "🫀",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Take care of your body: eat well, move, drink water and sleep well.",
+  "vi": "Chăm sóc cơ thể: ăn tốt, vận động, uống nước và ngủ đủ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "heart",
+   "vi": "trái tim",
+   "img": "🫀",
+   "audio": "audio/w-heart.mp3"
+  },
+  {
+   "word": "brain",
+   "vi": "bộ não",
+   "img": "🧠",
+   "audio": "audio/w-brain.mp3"
+  },
+  {
+   "word": "bones",
+   "vi": "xương",
+   "img": "🦴",
+   "audio": "audio/w-bones.mp3"
+  },
+  {
+   "word": "lungs",
+   "vi": "phổi",
+   "img": "🫁",
+   "audio": "audio/w-lungs.mp3"
+  },
+  {
+   "word": "muscles",
+   "vi": "cơ bắp",
+   "img": "💪",
+   "audio": "audio/w-muscles.mp3"
+  },
+  {
+   "word": "blood",
+   "vi": "máu",
+   "img": "🩸",
+   "audio": "audio/w-blood.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "👩‍🏫 @pu @lucky 🧍+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today the class learns about the body.",
+     "vi": "Hôm nay cả lớp học về cơ thể.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The brain is the boss. It helps us think, feel and move.",
+     "vi": "Bộ não là \"ông chủ\". Nó giúp ta suy nghĩ, cảm nhận và cử động.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🫀+ 🩸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The heart pumps blood all around the body. Put your hand on your chest. Bump, bump!",
+     "vi": "Tim bơm máu đi khắp cơ thể. Đặt tay lên ngực xem. Thình thịch!",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Breathe in, breathe out. The lungs take in air.",
+     "vi": "Hít vào, thở ra. Phổi đưa không khí vào cơ thể.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🦴+ 💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Bones make our body strong. Muscles help us move.",
+     "vi": "Xương làm cơ thể vững chắc. Cơ bắp giúp ta cử động.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "sam",
+     "en": "How many bones do we have?",
+     "vi": "Chúng ta có bao nhiêu cái xương ạ?",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A grown-up has 206 bones!\" says the teacher.",
+     "vi": "\"Người lớn có 206 cái xương đấy!\" cô giáo nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@pu ⚽ @lucky 🥦 💧 🛏️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "To stay healthy, eat good food, drink water, play and sleep well.",
+     "vi": "Để khỏe mạnh, hãy ăn tốt, uống nước, vui chơi và ngủ ngon.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Did you know? Your heart beats about one hundred times a minute when you are small.",
+     "vi": "Con có biết? Khi còn nhỏ, tim con đập khoảng một trăm lần mỗi phút.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When you sleep, your body grows and your brain stores what you learned today.",
+     "vi": "Khi con ngủ, cơ thể lớn lên và bộ não cất giữ những gì con học hôm nay.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "So sleeping is homework for my brain!",
+     "vi": "Vậy ngủ là bài tập về nhà của bộ não!",
+     "audio": "audio/l11.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-body-q1",
+   "type": "choice",
+   "prompt": "What helps us think?",
+   "promptVi": "Cái gì giúp ta suy nghĩ?",
+   "img": "💡",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🫁",
+     "text": "Lungs"
+    },
+    {
+     "img": "🦴",
+     "text": "Bones"
+    },
+    {
+     "img": "🧠",
+     "text": "Brain"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-body-q2",
+   "type": "choice",
+   "prompt": "What does the heart do?",
+   "promptVi": "Tim làm gì?",
+   "img": "🫀",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It helps us see."
+    },
+    {
+     "text": "It eats food."
+    },
+    {
+     "text": "It pumps blood."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-body-q3",
+   "type": "choice",
+   "prompt": "How many bones does a grown-up have?",
+   "promptVi": "Người lớn có bao nhiêu cái xương?",
+   "img": "🦴",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "2,000"
+    },
+    {
+     "text": "206"
+    },
+    {
+     "text": "26"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "science"
+}

@@ -1,0 +1,310 @@
+{
+ "id": "m-g1-subtract10",
+ "strand": "C",
+ "grade": "g1",
+ "title": "Subtracting within 10",
+ "titleVi": "Phép trừ trong phạm vi 10",
+ "emoji": "➖",
+ "region": "number-garden",
+ "words": [
+  {
+   "word": "subtract",
+   "vi": "trừ",
+   "img": "➖",
+   "audio": "audio/w-subtract.mp3"
+  },
+  {
+   "word": "minus",
+   "vi": "trừ (đọc phép tính)",
+   "img": "➖",
+   "audio": "audio/w-minus.mp3"
+  },
+  {
+   "word": "take away",
+   "vi": "bớt đi",
+   "img": "👋",
+   "audio": "audio/w-take-away.mp3"
+  },
+  {
+   "word": "left",
+   "vi": "còn lại",
+   "img": "⬅️",
+   "audio": "audio/w-left.mp3"
+  },
+  {
+   "word": "equals",
+   "vi": "bằng",
+   "img": "🟰",
+   "audio": "audio/w-equals.mp3"
+  }
+ ],
+ "patterns": [
+  "___ minus ___ is ___.",
+  "How many are left?"
+ ],
+ "review": "Khi ăn bánh, hỏi con \"You have five. You eat one. How many are left?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Five little cakes on the plate!",
+     "Take away two, oh it's late!",
+     "Five minus two is three!",
+     "Three little cakes for you and me!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "subtract",
+     "vi": "trừ",
+     "img": "➖",
+     "audio": "audio/w-subtract.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "minus",
+     "vi": "trừ (đọc phép tính)",
+     "img": "➖",
+     "audio": "audio/w-minus.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "take away",
+     "vi": "bớt đi",
+     "img": "👋",
+     "audio": "audio/w-take-away.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "left",
+     "vi": "còn lại",
+     "img": "⬅️",
+     "audio": "audio/w-left.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "equals",
+     "vi": "bằng",
+     "img": "🟰",
+     "audio": "audio/w-equals.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "−"
+       },
+       "right": "minus"
+      },
+      {
+       "left": {
+        "text": "="
+       },
+       "right": "equals"
+      },
+      {
+       "left": {
+        "text": "7"
+       },
+       "right": "seven"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "I have six balloons.",
+     "vi": "Mình có sáu quả bóng bay.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Oh no! Two balloons fly away!",
+     "vi": "Ôi không! Hai quả bay mất rồi!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Six minus two is four.",
+     "vi": "Sáu trừ hai bằng bốn.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "You have four balloons left.",
+     "vi": "Bạn còn lại bốn quả.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Eight",
+      "minus",
+      "three",
+      "is",
+      "five."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "7 − 2 = ?",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Seven minus two is ___.",
+     "choices": [
+      "five",
+      "nine"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🍪🍪🍪🍪🍪🍪🍪 ➖ 🍪🍪"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "Nine minus four equals…",
+     "answer": 5,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "9 − 4 = ?"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "Ten minus six equals…",
+     "answer": 4,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "10 − 6 = ?"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Six minus six equals…",
+     "choices": [
+      {
+       "text": "0"
+      },
+      {
+       "text": "6"
+      },
+      {
+       "text": "12"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "6 − 6 = ?"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which is eight minus five?",
+     "choices": [
+      {
+       "text": "3"
+      },
+      {
+       "text": "13"
+      },
+      {
+       "text": "5"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "There are 9 fish in the pond. A cat catches 3 fish.",
+    "vi": "Có 9 con cá trong ao. Một con mèo bắt 3 con.",
+    "img": "🐟×9 ➖ 🐟🐟🐟",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many fish are left?",
+     "answer": 6,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "6 − 2 = 4",
+     "say": "Six minus two is four.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "6 minus 2 is 4",
+      "six minus two equals four"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "⬅️",
+     "say": "Four are left.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "4 left",
+      "four left"
+     ]
+    }
+   ]
+  }
+ ]
+}

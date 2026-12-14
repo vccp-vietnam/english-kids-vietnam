@@ -1,0 +1,550 @@
+{
+ "id": "g3-u20",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 20,
+ "title": "At the zoo",
+ "titleVi": "Ở vườn thú",
+ "emoji": "🦒",
+ "words": [
+  {
+   "word": "monkey",
+   "vi": "con khỉ",
+   "img": "🐒",
+   "audio": "audio/w-monkey.mp3",
+   "tags": []
+  },
+  {
+   "word": "elephant",
+   "vi": "con voi",
+   "img": "🐘",
+   "audio": "audio/w-elephant.mp3",
+   "tags": []
+  },
+  {
+   "word": "tiger",
+   "vi": "con hổ",
+   "img": "🐯",
+   "audio": "audio/w-tiger.mp3",
+   "tags": []
+  },
+  {
+   "word": "giraffe",
+   "vi": "con hươu cao cổ",
+   "img": "🦒",
+   "audio": "audio/w-giraffe.mp3",
+   "tags": []
+  },
+  {
+   "word": "peacock",
+   "vi": "con công",
+   "img": "🦚",
+   "audio": "audio/w-peacock.mp3",
+   "tags": []
+  },
+  {
+   "word": "lion",
+   "vi": "con sư tử",
+   "img": "🦁",
+   "audio": "audio/w-lion.mp3",
+   "tags": []
+  },
+  {
+   "word": "bear",
+   "vi": "con gấu",
+   "img": "🐻",
+   "audio": "audio/w-bear.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What's that? – It's a ___.",
+  "What's the ___ doing? – It's ___."
+ ],
+ "review": "Xem tranh hoặc video con vật, hỏi \"What's that? What's it doing?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "At the zoo, at the zoo, what can you see?",
+     "A monkey climbing up a tree!",
+     "An elephant, a tiger, a giraffe so tall!",
+     "I love the zoo, I love them all!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-monkey",
+     "type": "flashcard",
+     "word": "monkey",
+     "vi": "con khỉ",
+     "img": "🐒",
+     "audio": "audio/w-monkey.mp3"
+    },
+    {
+     "id": "fc-elephant",
+     "type": "flashcard",
+     "word": "elephant",
+     "vi": "con voi",
+     "img": "🐘",
+     "audio": "audio/w-elephant.mp3"
+    },
+    {
+     "id": "fc-tiger",
+     "type": "flashcard",
+     "word": "tiger",
+     "vi": "con hổ",
+     "img": "🐯",
+     "audio": "audio/w-tiger.mp3"
+    },
+    {
+     "id": "fc-giraffe",
+     "type": "flashcard",
+     "word": "giraffe",
+     "vi": "con hươu cao cổ",
+     "img": "🦒",
+     "audio": "audio/w-giraffe.mp3"
+    },
+    {
+     "id": "fc-peacock",
+     "type": "flashcard",
+     "word": "peacock",
+     "vi": "con công",
+     "img": "🦚",
+     "audio": "audio/w-peacock.mp3"
+    },
+    {
+     "id": "fc-lion",
+     "type": "flashcard",
+     "word": "lion",
+     "vi": "con sư tử",
+     "img": "🦁",
+     "audio": "audio/w-lion.mp3"
+    },
+    {
+     "id": "fc-bear",
+     "type": "flashcard",
+     "word": "bear",
+     "vi": "con gấu",
+     "img": "🐻",
+     "audio": "audio/w-bear.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐒"
+       },
+       "right": "monkey",
+       "audio": "audio/w-monkey.mp3"
+      },
+      {
+       "left": {
+        "img": "🐘"
+       },
+       "right": "elephant",
+       "audio": "audio/w-elephant.mp3"
+      },
+      {
+       "left": {
+        "img": "🐯"
+       },
+       "right": "tiger",
+       "audio": "audio/w-tiger.mp3"
+      },
+      {
+       "left": {
+        "img": "🦒"
+       },
+       "right": "giraffe",
+       "audio": "audio/w-giraffe.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-peacock.mp3",
+     "choices": [
+      {
+       "img": "🐘"
+      },
+      {
+       "img": "🦚"
+      },
+      {
+       "img": "🐒"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-lion.mp3",
+     "choices": [
+      {
+       "img": "🐯"
+      },
+      {
+       "img": "🐒"
+      },
+      {
+       "img": "🦁"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "What's that, Pu?",
+     "vi": "Kia là con gì vậy Pu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's a monkey.",
+     "vi": "Đó là con khỉ.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What's the monkey doing?",
+     "vi": "Con khỉ đang làm gì?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's climbing.",
+     "vi": "Nó đang leo trèo.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And what's the peacock doing?",
+     "vi": "Còn con công đang làm gì?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's dancing!",
+     "vi": "Nó đang múa!",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What's",
+      "that?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "elephant",
+      "is",
+      "walking."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🐘",
+     "sentence": "It's ___ elephant.",
+     "choices": [
+      "an",
+      "a"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🐒🌳",
+     "sentence": "The monkey is ___.",
+     "choices": [
+      "climbing",
+      "swimming"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ʌ/ và /æ/",
+   "note": "monkey /ʌ/ (gần \"ă\"), elephant /ɛ/, tiger /aɪ/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-monkey.mp3",
+     "choices": [
+      {
+       "img": "🐒",
+       "text": "monkey"
+      },
+      {
+       "img": "🐱",
+       "text": "cat"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-duck.mp3",
+     "choices": [
+      {
+       "img": "🦆",
+       "text": "duck"
+      },
+      {
+       "img": "👒",
+       "text": "hat"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-cat.mp3",
+     "choices": [
+      {
+       "img": "🐱",
+       "text": "cat"
+      },
+      {
+       "img": "🐒",
+       "text": "monkey"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-hat.mp3",
+     "choices": [
+      {
+       "img": "👒",
+       "text": "hat"
+      },
+      {
+       "img": "🦆",
+       "text": "duck"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "☀️",
+     "audio": "audio/p-sun.mp3",
+     "say": "sun"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🦇",
+     "audio": "audio/p-bat.mp3",
+     "say": "bat"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s1.mp3",
+     "say": "What's that?",
+     "promptVi": "Hỏi: Kia là con gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🦒",
+     "audio": "audio/s2.mp3",
+     "say": "It's a giraffe.",
+     "promptVi": "Trả lời: Đó là hươu cao cổ"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🐯",
+     "audio": "audio/s3.mp3",
+     "say": "What's the tiger doing?",
+     "promptVi": "Hỏi: Con hổ đang làm gì?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🏃",
+     "audio": "audio/s4.mp3",
+     "say": "It's running.",
+     "promptVi": "Trả lời: Nó đang chạy"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What's that?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🦁",
+     "choices": [
+      {
+       "text": "It's a lion."
+      },
+      {
+       "text": "It's a bear."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What's the peacock doing?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🦚",
+     "choices": [
+      {
+       "text": "It's dancing."
+      },
+      {
+       "text": "It's swimming."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🦚"
+       },
+       "right": "peacock",
+       "audio": "audio/w-peacock.mp3"
+      },
+      {
+       "left": {
+        "img": "🦁"
+       },
+       "right": "lion",
+       "audio": "audio/w-lion.mp3"
+      },
+      {
+       "left": {
+        "img": "🐻"
+       },
+       "right": "bear",
+       "audio": "audio/w-bear.mp3"
+      },
+      {
+       "left": {
+        "img": "🐒"
+       },
+       "right": "monkey",
+       "audio": "audio/w-monkey.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-giraffe.mp3",
+     "choices": [
+      {
+       "img": "🦒"
+      },
+      {
+       "img": "🐘"
+      },
+      {
+       "img": "🐻"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

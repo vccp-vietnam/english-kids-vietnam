@@ -1,0 +1,325 @@
+{
+ "region": "clock-tower-town",
+ "words": [
+  {
+   "word": "clock",
+   "vi": "đồng hồ",
+   "img": "🕰️",
+   "audio": "audio/w-clock.mp3"
+  },
+  {
+   "word": "o'clock",
+   "vi": "giờ đúng",
+   "img": "🕒",
+   "audio": "audio/w-o-clock.mp3"
+  },
+  {
+   "word": "half past",
+   "vi": "rưỡi (30 phút)",
+   "img": "🕞",
+   "audio": "audio/w-half-past.mp3"
+  },
+  {
+   "word": "hour",
+   "vi": "giờ",
+   "img": "⏳",
+   "audio": "audio/w-hour.mp3"
+  },
+  {
+   "word": "minute",
+   "vi": "phút",
+   "img": "⏱️",
+   "audio": "audio/w-minute.mp3"
+  }
+ ],
+ "patterns": [
+  "What time is it? – It's seven o'clock.",
+  "It's half past four."
+ ],
+ "review": "Hỏi con \"What time is it?\" mỗi khi xem đồng hồ trong nhà.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Tick, tock, look at the clock!",
+     "It's one o'clock, it's two o'clock,",
+     "Half past three, time for tea,",
+     "Tick, tock, tick, tock!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "clock",
+     "vi": "đồng hồ",
+     "img": "🕰️",
+     "audio": "audio/w-clock.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "o'clock",
+     "vi": "giờ đúng",
+     "img": "🕒",
+     "audio": "audio/w-o-clock.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "half past",
+     "vi": "rưỡi (30 phút)",
+     "img": "🕞",
+     "audio": "audio/w-half-past.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "hour",
+     "vi": "giờ",
+     "img": "⏳",
+     "audio": "audio/w-hour.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "minute",
+     "vi": "phút",
+     "img": "⏱️",
+     "audio": "audio/w-minute.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What time is it, Lucky?",
+     "vi": "Mấy giờ rồi Lucky?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's seven o'clock.",
+     "vi": "Bảy giờ đúng.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Time for school!",
+     "vi": "Đến giờ đi học rồi!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "School ends at half past four.",
+     "vi": "Bốn rưỡi tan học.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the question.",
+     "promptVi": "Xếp thành câu hỏi.",
+     "words": [
+      "What",
+      "time",
+      "is",
+      "it?"
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "It is five…",
+     "img": "🕔",
+     "sentence": "It's five ___.",
+     "choices": [
+      "o'clock",
+      "half past"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "li-1",
+     "type": "listen",
+     "audio": "audio/q-li-1.mp3",
+     "choices": [
+      {
+       "img": "🕒"
+      },
+      {
+       "img": "🕞"
+      },
+      {
+       "img": "🕘"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "audio": "audio/q-li-2.mp3",
+     "choices": [
+      {
+       "img": "🕘"
+      },
+      {
+       "img": "🕤"
+      },
+      {
+       "img": "🕡"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "What time is it?",
+     "img": "🕚",
+     "choices": [
+      {
+       "text": "eleven o'clock"
+      },
+      {
+       "text": "seven o'clock"
+      },
+      {
+       "text": "half past eleven"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối đồng hồ với giờ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🕑"
+       },
+       "right": "two o'clock"
+      },
+      {
+       "left": {
+        "img": "🕡"
+       },
+       "right": "half past six"
+      },
+      {
+       "left": {
+        "img": "🕛"
+       },
+       "right": "twelve o'clock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "School starts at seven o'clock. Lan gets up one hour earlier.",
+    "vi": "Bảy giờ vào học. Lan dậy sớm hơn một giờ.",
+    "img": "🏫 🕖",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "What time does Lan get up?",
+     "choices": [
+      {
+       "img": "🕕",
+       "text": "six o'clock"
+      },
+      {
+       "img": "🕗",
+       "text": "eight o'clock"
+      },
+      {
+       "img": "🕡",
+       "text": "half past six"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🕕",
+     "say": "It's six o'clock.",
+     "accept": [
+      "six o'clock",
+      "it is six o'clock",
+      "it's 6 o'clock",
+      "6:00"
+     ],
+     "audio": "audio/s1.mp3"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🕟",
+     "say": "It's half past four.",
+     "accept": [
+      "half past four",
+      "it is half past four",
+      "half past 4"
+     ],
+     "audio": "audio/s2.mp3"
+    }
+   ]
+  }
+ ],
+ "id": "m-g2-time",
+ "strand": "C",
+ "grade": "g2",
+ "title": "Telling the time",
+ "titleVi": "Xem đồng hồ: giờ đúng, giờ rưỡi",
+ "emoji": "🕰️"
+}

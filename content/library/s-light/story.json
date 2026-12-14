@@ -1,0 +1,194 @@
+{
+ "id": "s-light",
+ "pack": "lib-s-light",
+ "title": "Where Does Light Come From?",
+ "titleVi": "Ánh sáng từ đâu đến?",
+ "emoji": "💡",
+ "level": "g2",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "We need light to see. Some light is natural and some is made by people.",
+  "vi": "Ta cần ánh sáng để nhìn. Có ánh sáng tự nhiên và có ánh sáng do con người làm ra.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "light",
+   "vi": "ánh sáng",
+   "img": "💡",
+   "audio": "audio/w-light.mp3"
+  },
+  {
+   "word": "dark",
+   "vi": "tối",
+   "img": "🌑",
+   "audio": "audio/w-dark.mp3"
+  },
+  {
+   "word": "lamp",
+   "vi": "cái đèn",
+   "img": "🪔",
+   "audio": "audio/w-lamp.mp3"
+  },
+  {
+   "word": "candle",
+   "vi": "cây nến",
+   "img": "🕯️",
+   "audio": "audio/w-candle.mp3"
+  },
+  {
+   "word": "firefly",
+   "vi": "đom đóm",
+   "img": "✨",
+   "audio": "audio/w-firefly.mp3"
+  },
+  {
+   "word": "torch",
+   "vi": "đèn pin",
+   "img": "🔦",
+   "audio": "audio/w-torch.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "@lucky ~😨 🌑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The lights go out. Lucky can't see anything!",
+     "vi": "Đèn tắt. Lucky không nhìn thấy gì cả!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu 🔦+ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu turns on a torch. Now they can see.",
+     "vi": "Pu bật đèn pin. Giờ hai bạn nhìn thấy rồi.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "^☀️+ @pu",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The biggest light is the sun. It lights up the day.",
+     "vi": "Ánh sáng lớn nhất là mặt trời. Nó chiếu sáng ban ngày.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^✨ ^✨ 🔥 @lucky",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Fire makes light. Fireflies make light too!",
+     "vi": "Lửa tạo ra ánh sáng. Đom đóm cũng phát sáng!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "💡 🕯️ 🔦 🪔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People make light with lamps, candles and torches.",
+     "vi": "Con người tạo ánh sáng bằng đèn, nến và đèn pin.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^🌙 @lucky ~🤔 @pu",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Does the moon make light?",
+     "vi": "Mặt trăng có tự phát sáng không?",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "No! It shines because the sun lights it up.",
+     "vi": "Không! Nó sáng vì mặt trời chiếu vào nó.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-light-q1",
+   "type": "choice",
+   "prompt": "What is the biggest light?",
+   "promptVi": "Nguồn sáng lớn nhất là gì?",
+   "img": "💡",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🔦"
+    },
+    {
+     "img": "🕯️"
+    },
+    {
+     "img": "☀️"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-light-q2",
+   "type": "choice",
+   "prompt": "Which bug makes light?",
+   "promptVi": "Con bọ nào phát sáng?",
+   "img": "✨",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐜"
+    },
+    {
+     "img": "🐞"
+    },
+    {
+     "img": "✨"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-light-q3",
+   "type": "choice",
+   "prompt": "Does the moon make its own light?",
+   "promptVi": "Mặt trăng có tự phát sáng không?",
+   "img": "🌙",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👍"
+    },
+    {
+     "img": "👎"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "science"
+}

@@ -1,0 +1,494 @@
+{
+ "id": "g1-u11",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 11,
+ "title": "At the bus stop",
+ "titleVi": "Ở bến xe buýt",
+ "emoji": "🚌",
+ "words": [
+  {
+   "word": "bus",
+   "vi": "xe buýt",
+   "img": "🚌",
+   "audio": "audio/w-bus.mp3",
+   "tags": []
+  },
+  {
+   "word": "sun",
+   "vi": "mặt trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3",
+   "tags": []
+  },
+  {
+   "word": "truck",
+   "vi": "xe tải",
+   "img": "🚚",
+   "audio": "audio/w-truck.mp3",
+   "tags": []
+  },
+  {
+   "word": "run",
+   "vi": "chạy",
+   "img": "🏃",
+   "audio": "audio/w-run.mp3",
+   "tags": []
+  },
+  {
+   "word": "boy",
+   "vi": "bạn trai",
+   "img": "👦",
+   "audio": "audio/w-boy.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Run to the bus!",
+  "I see a ___."
+ ],
+ "review": "Ngồi chờ xe cùng con, chỉ \"bus, truck, car\" để con gọi tên.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Run, run, run to the bus!",
+     "Wait, wait, wait for us!",
+     "The sun is up, a truck goes by!",
+     "Boy on the bus, wave goodbye!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-bus",
+     "type": "flashcard",
+     "word": "bus",
+     "vi": "xe buýt",
+     "img": "🚌",
+     "audio": "audio/w-bus.mp3"
+    },
+    {
+     "id": "fc-sun",
+     "type": "flashcard",
+     "word": "sun",
+     "vi": "mặt trời",
+     "img": "☀️",
+     "audio": "audio/w-sun.mp3"
+    },
+    {
+     "id": "fc-truck",
+     "type": "flashcard",
+     "word": "truck",
+     "vi": "xe tải",
+     "img": "🚚",
+     "audio": "audio/w-truck.mp3"
+    },
+    {
+     "id": "fc-run",
+     "type": "flashcard",
+     "word": "run",
+     "vi": "chạy",
+     "img": "🏃",
+     "audio": "audio/w-run.mp3"
+    },
+    {
+     "id": "fc-boy",
+     "type": "flashcard",
+     "word": "boy",
+     "vi": "bạn trai",
+     "img": "👦",
+     "audio": "audio/w-boy.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚌"
+       },
+       "right": "bus",
+       "audio": "audio/w-bus.mp3"
+      },
+      {
+       "left": {
+        "img": "☀️"
+       },
+       "right": "sun",
+       "audio": "audio/w-sun.mp3"
+      },
+      {
+       "left": {
+        "img": "🚚"
+       },
+       "right": "truck",
+       "audio": "audio/w-truck.mp3"
+      },
+      {
+       "left": {
+        "img": "🏃"
+       },
+       "right": "run",
+       "audio": "audio/w-run.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-boy.mp3",
+     "choices": [
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "🚚"
+      },
+      {
+       "img": "👦"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-bus.mp3",
+     "choices": [
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "🏃"
+      },
+      {
+       "img": "🚌"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Look! The bus!",
+     "vi": "Nhìn kìa! Xe buýt!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Run, run!",
+     "vi": "Chạy, chạy nào!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I see a truck too.",
+     "vi": "Mình còn thấy xe tải nữa.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And the sun!",
+     "vi": "Và mặt trời!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🚌"
+      },
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "🚚"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🚌"
+      },
+      {
+       "img": "👦"
+      },
+      {
+       "img": "🏃"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ʌ/ – chữ u",
+   "note": "Âm /ʌ/ gần \"ă\": bus, sun, run, truck.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-bus.mp3",
+     "choices": [
+      {
+       "img": "🍲",
+       "text": "pot"
+      },
+      {
+       "img": "🚌",
+       "text": "bus"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sun.mp3",
+     "choices": [
+      {
+       "img": "🧹",
+       "text": "mop"
+      },
+      {
+       "img": "☀️",
+       "text": "sun"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-pot.mp3",
+     "choices": [
+      {
+       "img": "🍲",
+       "text": "pot"
+      },
+      {
+       "img": "🚌",
+       "text": "bus"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-mop.mp3",
+     "choices": [
+      {
+       "img": "🧹",
+       "text": "mop"
+      },
+      {
+       "img": "☀️",
+       "text": "sun"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🏃",
+     "audio": "audio/ps-run.mp3",
+     "say": "run"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐶",
+     "audio": "audio/p-dog.mp3",
+     "say": "dog"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🚌",
+     "audio": "audio/s1.mp3",
+     "say": "A bus.",
+     "promptVi": "Nói: Xe buýt"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "☀️",
+     "audio": "audio/s2.mp3",
+     "say": "The sun.",
+     "promptVi": "Nói: Mặt trời"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🏃",
+     "audio": "audio/s3.mp3",
+     "say": "Run to the bus!",
+     "promptVi": "Nói: Chạy ra xe buýt!"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the truck?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🚌"
+      },
+      {
+       "text": "🚚"
+      },
+      {
+       "text": "🚗"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the sun?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "☀️"
+      },
+      {
+       "text": "🌙"
+      },
+      {
+       "text": "⭐"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👦"
+       },
+       "right": "boy",
+       "audio": "audio/w-boy.mp3"
+      },
+      {
+       "left": {
+        "img": "🚌"
+       },
+       "right": "bus",
+       "audio": "audio/w-bus.mp3"
+      },
+      {
+       "left": {
+        "img": "☀️"
+       },
+       "right": "sun",
+       "audio": "audio/w-sun.mp3"
+      },
+      {
+       "left": {
+        "img": "🚚"
+       },
+       "right": "truck",
+       "audio": "audio/w-truck.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-truck.mp3",
+     "choices": [
+      {
+       "img": "👦"
+      },
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "🚚"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

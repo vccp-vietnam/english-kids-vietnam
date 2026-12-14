@@ -1,0 +1,495 @@
+{
+ "id": "g2-u6",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 6,
+ "title": "On the farm",
+ "titleVi": "Ở trang trại",
+ "emoji": "🐄",
+ "words": [
+  {
+   "word": "fox",
+   "vi": "con cáo",
+   "img": "🦊",
+   "audio": "audio/w-fox.mp3",
+   "tags": []
+  },
+  {
+   "word": "box",
+   "vi": "cái hộp",
+   "img": "📦",
+   "audio": "audio/w-box.mp3",
+   "tags": []
+  },
+  {
+   "word": "ox",
+   "vi": "con bò đực",
+   "img": "🐂",
+   "audio": "audio/w-ox.mp3",
+   "tags": []
+  },
+  {
+   "word": "six",
+   "vi": "sáu",
+   "img": "6️⃣",
+   "audio": "audio/w-six.mp3",
+   "tags": []
+  },
+  {
+   "word": "hen",
+   "vi": "con gà mái",
+   "img": "🐔",
+   "audio": "audio/w-hen.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "The ___ is in the box.",
+  "I see six ___s."
+ ],
+ "review": "Đếm con vật trong tranh trang trại đến 6.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "X, x, fox in a box!",
+     "X, x, ox in socks!",
+     "Hen, hen, cluck, cluck, cluck!",
+     "One to six, good luck!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-fox",
+     "type": "flashcard",
+     "word": "fox",
+     "vi": "con cáo",
+     "img": "🦊",
+     "audio": "audio/w-fox.mp3"
+    },
+    {
+     "id": "fc-box",
+     "type": "flashcard",
+     "word": "box",
+     "vi": "cái hộp",
+     "img": "📦",
+     "audio": "audio/w-box.mp3"
+    },
+    {
+     "id": "fc-ox",
+     "type": "flashcard",
+     "word": "ox",
+     "vi": "con bò đực",
+     "img": "🐂",
+     "audio": "audio/w-ox.mp3"
+    },
+    {
+     "id": "fc-six",
+     "type": "flashcard",
+     "word": "six",
+     "vi": "sáu",
+     "img": "6️⃣",
+     "audio": "audio/w-six.mp3"
+    },
+    {
+     "id": "fc-hen",
+     "type": "flashcard",
+     "word": "hen",
+     "vi": "con gà mái",
+     "img": "🐔",
+     "audio": "audio/w-hen.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🦊"
+       },
+       "right": "fox",
+       "audio": "audio/w-fox.mp3"
+      },
+      {
+       "left": {
+        "img": "📦"
+       },
+       "right": "box",
+       "audio": "audio/w-box.mp3"
+      },
+      {
+       "left": {
+        "img": "🐂"
+       },
+       "right": "ox",
+       "audio": "audio/w-ox.mp3"
+      },
+      {
+       "left": {
+        "img": "6️⃣"
+       },
+       "right": "six",
+       "audio": "audio/w-six.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-hen.mp3",
+     "choices": [
+      {
+       "img": "🐔"
+      },
+      {
+       "img": "🐂"
+      },
+      {
+       "img": "🦊"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-fox.mp3",
+     "choices": [
+      {
+       "img": "🐔"
+      },
+      {
+       "img": "6️⃣"
+      },
+      {
+       "img": "🦊"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look! A fox!",
+     "vi": "Nhìn kìa! Con cáo!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "The fox is in the box!",
+     "vi": "Con cáo ở trong hộp!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And I see six hens.",
+     "vi": "Và mình thấy sáu con gà mái.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "One, two, three, four, five, six!",
+     "vi": "Một, hai, ba, bốn, năm, sáu!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🦊📦"
+      },
+      {
+       "img": "🐂"
+      },
+      {
+       "img": "🐔"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🐔🐔🐔"
+      },
+      {
+       "img": "🦊"
+      },
+      {
+       "img": "🐔🐔🐔🐔🐔🐔"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ks/ – chữ x",
+   "note": "x cuối từ đọc /ks/: fox, box, six.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-fox.mp3",
+     "choices": [
+      {
+       "img": "🦊",
+       "text": "fox"
+      },
+      {
+       "img": "☀️",
+       "text": "sun"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-box.mp3",
+     "choices": [
+      {
+       "img": "📦",
+       "text": "box"
+      },
+      {
+       "img": "🌊",
+       "text": "sea"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sun.mp3",
+     "choices": [
+      {
+       "img": "☀️",
+       "text": "sun"
+      },
+      {
+       "img": "🦊",
+       "text": "fox"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sea.mp3",
+     "choices": [
+      {
+       "img": "📦",
+       "text": "box"
+      },
+      {
+       "img": "🌊",
+       "text": "sea"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "6️⃣",
+     "audio": "audio/ps-six.mp3",
+     "say": "six"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🏖️",
+     "audio": "audio/p-sand.mp3",
+     "say": "sand"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🦊",
+     "audio": "audio/s1.mp3",
+     "say": "A fox.",
+     "promptVi": "Nói: Con cáo"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🐔",
+     "audio": "audio/s2.mp3",
+     "say": "Six hens.",
+     "promptVi": "Nói: Sáu con gà mái"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "📦",
+     "audio": "audio/s3.mp3",
+     "say": "The fox is in the box.",
+     "promptVi": "Nói: Con cáo ở trong hộp"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "How many hens?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🐔🐔🐔🐔🐔🐔",
+     "choices": [
+      {
+       "text": "5"
+      },
+      {
+       "text": "6"
+      },
+      {
+       "text": "7"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the ox?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🐂"
+      },
+      {
+       "text": "🦊"
+      },
+      {
+       "text": "🐔"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐔"
+       },
+       "right": "hen",
+       "audio": "audio/w-hen.mp3"
+      },
+      {
+       "left": {
+        "img": "🦊"
+       },
+       "right": "fox",
+       "audio": "audio/w-fox.mp3"
+      },
+      {
+       "left": {
+        "img": "📦"
+       },
+       "right": "box",
+       "audio": "audio/w-box.mp3"
+      },
+      {
+       "left": {
+        "img": "🐂"
+       },
+       "right": "ox",
+       "audio": "audio/w-ox.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-fox.mp3",
+     "choices": [
+      {
+       "img": "🐂"
+      },
+      {
+       "img": "🦊"
+      },
+      {
+       "img": "🐔"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

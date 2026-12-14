@@ -1,0 +1,185 @@
+{
+ "id": "h-brush",
+ "pack": "lib-h-brush",
+ "title": "Brush, Brush, Brush!",
+ "titleVi": "Đánh răng nào!",
+ "emoji": "🪥",
+ "level": "k",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Brush your teeth in the morning and at night.",
+  "vi": "Đánh răng buổi sáng và buổi tối.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "teeth",
+   "vi": "răng",
+   "img": "🦷",
+   "audio": "audio/w-teeth.mp3"
+  },
+  {
+   "word": "brush",
+   "vi": "đánh (răng)",
+   "img": "🪥",
+   "audio": "audio/w-brush.mp3"
+  },
+  {
+   "word": "toothpaste",
+   "vi": "kem đánh răng",
+   "img": "🧴",
+   "audio": "audio/w-toothpaste.mp3"
+  },
+  {
+   "word": "clean",
+   "vi": "sạch",
+   "img": "✨",
+   "audio": "audio/w-clean.mp3"
+  },
+  {
+   "word": "sweets",
+   "vi": "kẹo",
+   "img": "🍬",
+   "audio": "audio/w-sweets.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "@lucky 🍬 🍰 🍭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky eats sweets. Yum, yum!",
+     "vi": "Lucky ăn kẹo. Ngon, ngon!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "@lucky+ ~😫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At night, his tooth hurts. Ouch!",
+     "vi": "Buổi tối, Lucky đau răng. Ui da!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "@pu ~🦷 @lucky",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Brush your teeth, Lucky!",
+     "vi": "Đánh răng đi Lucky!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "@lucky 🪥+ 🧴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Up and down. Brush, brush, brush!",
+     "vi": "Lên rồi xuống. Chải, chải, chải!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "@lucky ~💦 🚰-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Rinse and spit.",
+     "vi": "Súc miệng rồi nhổ ra.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "@lucky+ ~✨ @pu ~👍",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Look! My teeth are clean!",
+     "vi": "Nhìn này! Răng tớ sạch rồi!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-brush-q1",
+   "type": "choice",
+   "prompt": "What does Lucky eat?",
+   "promptVi": "Lucky ăn gì?",
+   "img": "🐲",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🥦"
+    },
+    {
+     "img": "🍚"
+    },
+    {
+     "img": "🍬"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-brush-q2",
+   "type": "choice",
+   "prompt": "What does Lucky need?",
+   "promptVi": "Lucky cần gì?",
+   "img": "🦷",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "⚽"
+    },
+    {
+     "img": "🪥"
+    },
+    {
+     "img": "📺"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-brush-q3",
+   "type": "choice",
+   "prompt": "How are his teeth at the end?",
+   "promptVi": "Cuối truyện răng Lucky thế nào?",
+   "img": "🦷",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "✨"
+    },
+    {
+     "img": "🍬"
+    },
+    {
+     "img": "😫"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "values"
+}

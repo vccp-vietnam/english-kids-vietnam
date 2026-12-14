@@ -1,0 +1,305 @@
+{
+ "id": "m-g2-tally",
+ "strand": "C",
+ "grade": "g2",
+ "title": "Tally charts",
+ "titleVi": "Kiểm đếm số liệu",
+ "emoji": "📋",
+ "region": "clock-tower-town",
+ "words": [
+  {
+   "word": "tally",
+   "vi": "gạch kiểm đếm",
+   "img": "𝍸",
+   "audio": "audio/w-tally.mp3"
+  },
+  {
+   "word": "tally chart",
+   "vi": "bảng kiểm đếm",
+   "img": "📋",
+   "audio": "audio/w-tally-chart.mp3"
+  },
+  {
+   "word": "count",
+   "vi": "đếm",
+   "img": "🔢",
+   "audio": "audio/w-count.mp3"
+  },
+  {
+   "word": "total",
+   "vi": "tổng",
+   "img": "Σ",
+   "audio": "audio/w-total.mp3"
+  },
+  {
+   "word": "vote",
+   "vi": "bình chọn",
+   "img": "🗳️",
+   "audio": "audio/w-vote.mp3"
+  }
+ ],
+ "patterns": [
+  "___ has ___ tally marks.",
+  "___ is the most popular."
+ ],
+ "review": "Cùng con kiểm đếm số xe đỏ, xanh đi qua và ghi gạch đếm.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "One, two, three, four, cross it, five!",
+     "Tally marks, like bees in a hive!",
+     "Make a chart, count the votes!",
+     "Tally charts, take some notes!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "tally",
+     "vi": "gạch kiểm đếm",
+     "img": "𝍸",
+     "audio": "audio/w-tally.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "tally chart",
+     "vi": "bảng kiểm đếm",
+     "img": "📋",
+     "audio": "audio/w-tally-chart.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "count",
+     "vi": "đếm",
+     "img": "🔢",
+     "audio": "audio/w-count.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "total",
+     "vi": "tổng",
+     "img": "Σ",
+     "audio": "audio/w-total.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "vote",
+     "vi": "bình chọn",
+     "img": "🗳️",
+     "audio": "audio/w-vote.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "𝍸"
+       },
+       "right": "five"
+      },
+      {
+       "left": {
+        "text": "📋"
+       },
+       "right": "tally chart"
+      },
+      {
+       "left": {
+        "text": "🗳️"
+       },
+       "right": "vote"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Let's vote for our favourite colour!",
+     "vi": "Cùng bình chọn màu yêu thích nào!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Red has 4 tally marks.",
+     "vi": "Màu đỏ có 4 gạch.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Blue has 6 tally marks.",
+     "vi": "Màu xanh có 6 gạch.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Blue is the favourite!",
+     "vi": "Màu xanh được yêu thích nhất!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Blue",
+      "has",
+      "six",
+      "tally",
+      "marks."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "One bundle of tally marks is ___.",
+     "choices": [
+      "five",
+      "four"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "𝍸"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many tally marks?",
+     "answer": 13,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "𝍸 𝍸 𝍷𝍷𝍷"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "How many tally marks are there?",
+     "answer": 9,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "𝍸 𝍷𝍷𝍷𝍷"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which colour has the most votes?",
+     "choices": [
+      {
+       "text": "green"
+      },
+      {
+       "text": "red"
+      },
+      {
+       "text": "blue"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🔴6 🔵4 🟢7"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "How do we show 5 with tally marks?",
+     "choices": [
+      {
+       "text": "𝍸"
+      },
+      {
+       "text": "𝍷𝍷𝍷𝍷"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "In class 2B, 8 children like football and 5 children like badminton.",
+    "vi": "Lớp 2B có 8 bạn thích bóng đá và 5 bạn thích cầu lông.",
+    "img": "⚽ 𝍸𝍷𝍷𝍷 🏸 𝍸",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many more children like football?",
+     "answer": 3,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🔵 𝍸𝍷",
+     "say": "Blue has six tally marks.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "6 tally marks"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "⚽",
+     "say": "Football is the most popular.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "football most popular"
+     ]
+    }
+   ]
+  }
+ ]
+}

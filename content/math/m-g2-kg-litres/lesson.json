@@ -1,0 +1,303 @@
+{
+ "id": "m-g2-kg-litres",
+ "strand": "C",
+ "grade": "g2",
+ "title": "Kilograms and litres",
+ "titleVi": "Ki-lô-gam, lít",
+ "emoji": "⚖️",
+ "region": "clock-tower-town",
+ "words": [
+  {
+   "word": "kilogram",
+   "vi": "ki-lô-gam",
+   "img": "⚖️",
+   "audio": "audio/w-kilogram.mp3"
+  },
+  {
+   "word": "litre",
+   "vi": "lít",
+   "img": "🧴",
+   "audio": "audio/w-litre.mp3"
+  },
+  {
+   "word": "heavy",
+   "vi": "nặng",
+   "img": "🏋️",
+   "audio": "audio/w-heavy.mp3"
+  },
+  {
+   "word": "light",
+   "vi": "nhẹ",
+   "img": "🪶",
+   "audio": "audio/w-light.mp3"
+  },
+  {
+   "word": "weigh",
+   "vi": "cân",
+   "img": "⚖️",
+   "audio": "audio/w-weigh.mp3"
+  }
+ ],
+ "patterns": [
+  "It weighs ___ kilograms.",
+  "It holds ___ litres."
+ ],
+ "review": "Đọc cân nặng trên túi gạo, thể tích trên chai nước bằng tiếng Anh.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Heavy, heavy, a watermelon, so big!",
+     "Light, light, a feather, a twig!",
+     "Kilograms for weight, heavy or light!",
+     "Litres for water, measure it right!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "kilogram",
+     "vi": "ki-lô-gam",
+     "img": "⚖️",
+     "audio": "audio/w-kilogram.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "litre",
+     "vi": "lít",
+     "img": "🧴",
+     "audio": "audio/w-litre.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "heavy",
+     "vi": "nặng",
+     "img": "🏋️",
+     "audio": "audio/w-heavy.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "light",
+     "vi": "nhẹ",
+     "img": "🪶",
+     "audio": "audio/w-light.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "weigh",
+     "vi": "cân",
+     "img": "⚖️",
+     "audio": "audio/w-weigh.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "kg"
+       },
+       "right": "kilogram"
+      },
+      {
+       "left": {
+        "text": "l"
+       },
+       "right": "litre"
+      },
+      {
+       "left": {
+        "text": "🪶"
+       },
+       "right": "light"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "How heavy is the bag of rice?",
+     "vi": "Túi gạo nặng bao nhiêu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's five kilograms.",
+     "vi": "Nó nặng năm ki-lô-gam.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And how much water is in the bottle?",
+     "vi": "Còn chai này có bao nhiêu nước?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Two litres.",
+     "vi": "Hai lít.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "rice",
+      "weighs",
+      "five",
+      "kilograms."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We measure water in ___.",
+     "choices": [
+      "litres",
+      "kilograms"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🧴"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "3 kg plus 4 kg equals…",
+     "answer": 7,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "3 kg + 4 kg"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "10 litres minus 3 litres equals…",
+     "answer": 7,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "10 l − 3 l"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which is heavier?",
+     "choices": [
+      {
+       "text": "🍉"
+      },
+      {
+       "text": "🍓"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which is lighter?",
+     "choices": [
+      {
+       "text": "🪶"
+      },
+      {
+       "text": "🧱"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Mum buys 2 kg of oranges and 3 kg of apples.",
+    "vi": "Mẹ mua 2 kg cam và 3 kg táo.",
+    "img": "🍊 2 kg 🍎 3 kg",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many kilograms of fruit does Mum buy?",
+     "answer": 5,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "⚖️ 5 kg",
+     "say": "It weighs five kilograms.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "five kilograms",
+      "5 kg"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🧴 2 l",
+     "say": "The bottle holds two litres.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "two litres",
+      "2 liters"
+     ]
+    }
+   ]
+  }
+ ]
+}

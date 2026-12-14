@@ -1,0 +1,229 @@
+"""
+Sinh bài Unit tiếng Anh (Mảng B, kiểu Lesson7) từ file đặc tả gọn tools/gen/english/gN.txt.
+Chạy: python3 tools/gen/english.py  → ghi content/english/<pack>/{pack,lesson}.json + app/modules/m10-unit/units.gen.ts
+Lời, hội thoại, chant, bài tập đều tự soạn (không chép sách); chỉ bám tên Unit và từ vựng cơ bản.
+
+Định dạng một Unit (mỗi dòng một khóa):
+  ## n | Title | Tên tiếng Việt | emoji | slug        (slug "-" = Unit chưa làm; "keep:<pack>" = giữ gói cũ)
+  W: word=nghĩa=emoji; ...          từ vựng (6–8 từ)
+  P: mẫu câu 1 | mẫu câu 2
+  C: dòng chant / dòng chant / ...
+  D: pu|sam: câu = nghĩa            hội thoại (nhiều dòng D)
+  O: câu xếp 1 | câu xếp 2          (tùy chọn; lớp 1–2 nên dùng L thay vì O/F vì trẻ chưa đọc)
+  L: câu nghe | hình đúng | hình sai / hình sai                   (nghe câu chọn hình, nhiều dòng L)
+  F: hình | câu có ___ | lựa chọn / lựa chọn | số thứ tự đáp án   (nhiều dòng F)
+  H: tên bước | ghi chú cho bố mẹ | nhóm:từ:emoji, ...            (phát âm, 2 nhóm âm)
+  S: pu|sam: câu = lời nhắc tiếng Việt = hình                      (nói, nhiều dòng S)
+  G: câu hỏi | hình | lựa chọn / lựa chọn | đáp án                (trò chơi, nhiều dòng G)
+  R: gợi ý ôn ở nhà cho bố mẹ
+"""
+import json, os, random, re, sys
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+SPEC = os.path.join(os.path.dirname(__file__), 'english')
+GRADES = ['g1', 'g2', 'g3', 'g4', 'g5']
+# Chant/bài thơ: mỗi dòng đọc riêng, nghỉ giữa các dòng cho bé kịp đọc theo; lớp nhỏ chậm hơn.
+CHANT_SPEED = {'k': 0.72, 'g1': 0.72, 'g2': 0.75, 'g3': 0.78, 'g4': 0.8, 'g5': 0.8}
+CHANT_PAUSE = {'k': 0.8, 'g1': 0.8, 'g2': 0.75, 'g3': 0.7, 'g4': 0.6, 'g5': 0.6}
+
+# Âm phonics (ký hiệu IPA ở dòng H) → cách máy đọc âm đó (ký hiệu Kokoro/misaki). Ký hiệu IPA trên màn hình theo giọng Anh-Mỹ cho khớp tiếng (ɑ, oʊ, i, u, ɝ).
+# Phụ âm bật (b, d, g...) thêm /ə/ rất ngắn để nghe được; âm kéo dài (m, s, f...) đọc kéo.
+SOUND = {'b': 'bə', 'd': 'də', 'g': 'ɡə', 'p': 'pə', 't': 'tə', 'k': 'kə', 'dʒ': 'ʤə', 'tʃ': 'ʧə', 'h': 'hə',
+         'w': 'wə', 'j': 'jə', 'r': 'ɹə', 'kw': 'kwə', 'ks': 'ks', 'm': 'mm', 'n': 'nn', 'l': 'll', 's': 'ss',
+         'z': 'zz', 'f': 'ff', 'v': 'vv', 'ʃ': 'ʃʃ', 'æ': 'æ', 'ɛ': 'ɛ', 'ɪ': 'ɪ', 'ɑ': 'ɑ', 'ʌ': 'ʌ',
+         'eɪ': 'A', 'aɪ': 'I', 'i': 'i', 'u': 'u'}
+
+
+def unit_sound(h):
+    """'Âm /b/ – chữ b | ...' → ('b', 'bə'); chỉ các bài một âm – một chữ."""
+    m = re.match(r'Âm /([^/]+)/ – chữ (\w+)', h)
+    return (m.group(2), SOUND[m.group(1)]) if m and m.group(1) in SOUND else None
+
+
+def sound_line(line, snd):
+    """Trong chant, chữ cái đứng riêng ('B, b, ball!') đọc thành ÂM, không đọc tên chữ cái."""
+    if not snd:
+        return line
+    letters, ph = snd
+    alt = re.escape(letters) + ('|' + re.escape(letters[0]) if len(letters) > 1 else '')
+    return re.sub(r'\b(%s)\b(?=[,!.])' % alt, lambda m: f'[{m.group(1)}](/{ph}/)', line, flags=re.I)
+
+
+NOTE = ('Bám tên Unit và từ vựng cơ bản của Tiếng Anh {g} Global Success; lời, hội thoại, chant, bài tập tự soạn '
+        '(không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.')
+
+
+def slug(s):
+    return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')[:36] or 'x'
+
+
+def parse(path):
+    units, cur = [], None
+    for raw in open(path, encoding='utf-8'):
+        line = raw.rstrip('\n')
+        if not line.strip() or line.startswith('#!'):
+            continue
+        if line.startswith('## '):
+            n, title, vi, emoji, sl = [x.strip() for x in line[3:].split('|')]
+            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': [], 'L': []}
+            units.append(cur)
+            continue
+        k, _, v = line.partition(':')
+        k, v = k.strip(), v.strip()
+        if k in ('D', 'F', 'S', 'G', 'L'):
+            cur[k].append(v)
+        else:
+            cur[k] = v
+    return units
+
+
+def build(g, u):
+    pid = f"{g}-u{u['n']}-{u['slug']}"
+    rnd = random.Random(pid)
+    tts = []
+
+    def say(text, voice='narrator', speed=0.85, name=None, pause=None):
+        f = 'audio/' + (name or slug(text)) + '.mp3'
+        for t in tts:
+            if t['file'] == f:
+                if t['text'] != text:
+                    raise SystemExit(f'{pid}: trùng tên audio {f}')
+                return f
+        tts.append({'file': f, 'text': text, 'voice': voice, 'speed': speed, **({'pause': pause} if pause else {})})
+        return f
+
+    W = []
+    for item in u['W'].split(';'):
+        w, vi, e = [x.strip() for x in item.split('=')]
+        W.append({'word': w, 'vi': vi, 'img': e, 'audio': say(w, speed=0.8, name='w-' + slug(w)), 'tags': []})
+    E = {w['word']: w['img'] for w in W}
+    A = {w['word']: w['audio'] for w in W}
+
+    def listen(i, w, pool):
+        others = [x for x in pool if x != w]
+        rnd.shuffle(others)
+        opts = others[:2] + [w]
+        rnd.shuffle(opts)
+        return {'id': f'li-{i}', 'type': 'listen', 'prompt': 'Listen and choose.', 'promptVi': 'Nghe và chọn hình đúng.',
+                'audio': 'audio/w-' + slug(w) + '.mp3', 'choices': [{'img': E[o]} for o in opts], 'answer': opts.index(w)}
+
+    names = [w['word'] for w in W]
+    vocab = [{'id': 'fc-' + slug(w['word']), 'type': 'flashcard', 'word': w['word'], 'vi': w['vi'], 'img': w['img'], 'audio': w['audio']} for w in W]
+    vocab.append({'id': 'ma-1', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
+                  'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in names[:4]]})
+    vocab += [listen(1, names[4 % len(names)], names), listen(2, names[5 % len(names)], names)]
+
+    chant = [x.strip() for x in u['C'].split('/')]
+    dialog = []
+    for i, d in enumerate(u['D']):
+        who, _, rest = d.partition(':')
+        en, _, vi = rest.partition('=')
+        who, en = who.strip(), en.strip()
+        dialog.append({'who': who, 'text': en, 'vi': vi.strip(), 'audio': say(en, voice=who, name=f'd{i + 1}')})
+    talk = []
+    for i, l in enumerate(u['L']):
+        sent, right, wrong = [x.strip() for x in l.split('|')]
+        opts = [right] + [w.strip() for w in wrong.split('/')]
+        rnd.shuffle(opts)
+        talk.append({'id': f'ls-{i + 1}', 'type': 'listen', 'prompt': 'Listen and choose.', 'promptVi': 'Nghe câu rồi chọn hình đúng.',
+                     'audio': say(sent, voice='sam' if i % 2 else 'pu', name=f'l{i + 1}'), 'choices': [{'img': o} for o in opts], 'answer': opts.index(right)})
+    for i, s in enumerate([x.strip() for x in u.get('O', '').split('|') if x.strip()]):
+        talk.append({'id': f'or-{i + 1}', 'type': 'order', 'prompt': 'Put the words in order.', 'promptVi': 'Xếp từ thành câu.', 'words': s.split()})
+    for i, f in enumerate(u['F']):
+        img, sent, ch, ans = [x.strip() for x in f.split('|')]
+        talk.append({'id': f'fi-{i + 1}', 'type': 'fill', 'prompt': 'Choose the word.', 'promptVi': 'Chọn từ đúng.', 'img': img,
+                     'sentence': sent, 'choices': [c.strip() for c in ch.split('/')], 'answer': int(ans)})
+
+    ptitle, pnote, plist = [x.strip() for x in u['H'].split('|')]
+    snd = unit_sound(ptitle)
+    groups = {}
+    for it in plist.split(','):
+        grp, w, e = [x.strip() for x in it.split(':')]
+        groups.setdefault(grp, []).append((w, e))
+    keys = list(groups)
+    phon = []
+    k = 0
+    for gi, key in enumerate(keys):
+        other = keys[(gi + 1) % len(keys)]
+        for wi, (w, e) in enumerate(groups[key][:2]):
+            k += 1
+            o = groups[other][wi % len(groups[other])]
+            opts = [(w, e), o]
+            rnd.shuffle(opts)
+            phon.append({'id': f'ph-{k}', 'type': 'listen', 'prompt': 'Listen and choose.', 'promptVi': 'Nghe và chọn từ đúng.',
+                         'audio': say(w, speed=0.75, name='p-' + slug(w)), 'choices': [{'img': x[1], 'text': x[0]} for x in opts],
+                         'answer': opts.index((w, e))})
+    for key in keys:
+        w, e = groups[key][-1]
+        k += 1
+        model = say(f'[{snd[0]}](/{snd[1]}/).\n[{snd[0]}](/{snd[1]}/).\n{w}.', speed=0.72, name='ps-' + slug(w), pause=0.45) \
+            if snd and key == keys[0] else say(w, speed=0.75, name='p-' + slug(w))
+        phon.append({'id': f'ph-{k}', 'type': 'speak', 'prompt': 'Listen and say.', 'promptVi': 'Nghe rồi nói theo.', 'img': e,
+                     'audio': model, 'say': w})
+
+    speak = []
+    for i, s in enumerate(u['S']):
+        who, _, rest = s.partition(':')
+        en, vi, img = [x.strip() for x in rest.split('=')]
+        speak.append({'id': f'sp-{i + 1}', 'type': 'speak', 'img': img, 'audio': say(en, voice='narrator', name=f's{i + 1}'), 'say': en, 'promptVi': vi})
+
+    game = []
+    for i, q in enumerate(u['G']):
+        qq, img, ch, ans = [x.strip() for x in q.split('|')]
+        a = {'id': f'ga-{i + 1}', 'type': 'choice', 'prompt': qq, 'promptVi': 'Nghe, nhìn hình rồi chọn.',
+             'audio': say(qq, voice='pu' if i % 2 == 0 else 'sam', name=f'g{i + 1}'), 'img': img,
+             'choices': [{'text': c.strip()} for c in ch.split('/')], 'answer': int(ans)}
+        if not img:
+            del a['img']
+        game.append(a)
+    rest = names[4:] + names[:max(0, 4 - len(names[4:]))]
+    game.append({'id': 'ma-2', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.', 'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in rest[:4]]})
+    game.append(listen(3, names[rnd.randrange(len(names))], names))
+
+    steps = [
+        {'kind': 'warmup', 'icon': '🎵', 'title': 'Chant', 'vi': 'Khởi động: hát nói',
+         'chant': {'audio': say('\n'.join(sound_line(x, snd) for x in chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g]), 'lines': chant}},
+        {'kind': 'vocab', 'icon': '🃏', 'title': 'Words', 'vi': 'Từ vựng', 'activities': vocab},
+        {'kind': 'patterns', 'icon': '💬', 'title': 'Talk', 'vi': 'Mẫu câu', 'dialogue': dialog, 'activities': talk},
+        {'kind': 'phonics', 'icon': '🔤', 'title': 'Sounds', 'vi': ptitle, 'note': pnote, 'activities': phon},
+        {'kind': 'speak', 'icon': '🎤', 'title': 'Speak', 'vi': 'Thử thách nói', 'activities': speak},
+        {'kind': 'game', 'icon': '🎲', 'title': 'Game', 'vi': 'Trò chơi ôn tập', 'activities': game},
+    ]
+    lesson = {'id': f"{g}-u{u['n']}", 'strand': 'B', 'grade': g, 'unit': u['n'], 'title': u['title'], 'titleVi': u['vi'], 'emoji': u['emoji'],
+              'words': W, 'patterns': [x.strip() for x in u['P'].split('|')], 'review': u['R'], 'steps': steps}
+    gnum = g[1]
+    pack = {'id': pid, 'strand': 'B', 'level': g, 'title': f"Unit {u['n']} · {u['title']}", 'titleVi': f"Lớp {gnum} · Unit {u['n']} · {u['vi']}",
+            'version': '0.1.0', 'sources': ['vk-self-001', 'kokoro-82m'], 'note': NOTE.format(g=gnum), 'tts': tts}
+    out = os.path.join(ROOT, 'content', 'english', pid)
+    os.makedirs(out, exist_ok=True)
+    json.dump(pack, open(os.path.join(out, 'pack.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(lesson, open(os.path.join(out, 'lesson.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return pid, len(tts)
+
+
+def main():
+    index, total = {}, 0
+    for g in GRADES:
+        p = os.path.join(SPEC, g + '.txt')
+        if not os.path.exists(p):
+            continue
+        rows = []
+        for u in parse(p):
+            pack = None
+            if u['slug'].startswith('keep:'):
+                pack = u['slug'][5:]
+            elif u['slug'] != '-' and 'W' in u:
+                pack, n = build(g, u)
+                total += n
+            rows.append({'n': u['n'], 'title': u['title'], 'vi': u['vi'], 'emoji': u['emoji'], **({'pack': pack} if pack else {})})
+        index[g] = rows
+        print(g, sum(1 for r in rows if 'pack' in r), '/', len(rows), 'Unit có bài')
+    ts = ('/** Sinh tự động bởi tools/gen/english.py — đừng sửa tay. Danh sách Unit Global Success từng lớp; `pack` = đã có bài. */\n'
+          'export const UNIT_DATA: Record<string, { n: number; title: string; vi: string; emoji: string; pack?: string }[]> = '
+          + json.dumps(index, ensure_ascii=False, indent=1) + ';\n')
+    open(os.path.join(ROOT, 'app', 'modules', 'm10-unit', 'units.gen.ts'), 'w', encoding='utf-8').write(ts)
+    print('tổng câu tts', total)
+
+
+if __name__ == '__main__':
+    main()

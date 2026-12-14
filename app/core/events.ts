@@ -59,14 +59,14 @@ export function emit<K extends EventName>(name: K, payload: CoreEvents[K]): void
     try {
       fn(payload);
     } catch (e) {
-      console.error(`[VietKids] Lỗi khi xử lý sự kiện ${name}`, e);
+      console.error(`[VietKids English] Lỗi khi xử lý sự kiện ${name}`, e);
     }
   }
   for (const fn of [...anyHandlers]) {
     try {
       fn(name, payload);
     } catch (e) {
-      console.error('[VietKids] Lỗi ở người nghe mọi sự kiện', e);
+      console.error('[VietKids English] Lỗi ở người nghe mọi sự kiện', e);
     }
   }
 }

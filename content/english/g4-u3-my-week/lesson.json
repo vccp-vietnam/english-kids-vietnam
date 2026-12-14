@@ -1,0 +1,554 @@
+{
+ "id": "g4-u3",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 3,
+ "title": "My week",
+ "titleVi": "Tuần của em",
+ "emoji": "📅",
+ "words": [
+  {
+   "word": "Monday",
+   "vi": "thứ Hai",
+   "img": "1️⃣",
+   "audio": "audio/w-monday.mp3",
+   "tags": []
+  },
+  {
+   "word": "Tuesday",
+   "vi": "thứ Ba",
+   "img": "2️⃣",
+   "audio": "audio/w-tuesday.mp3",
+   "tags": []
+  },
+  {
+   "word": "Wednesday",
+   "vi": "thứ Tư",
+   "img": "3️⃣",
+   "audio": "audio/w-wednesday.mp3",
+   "tags": []
+  },
+  {
+   "word": "Thursday",
+   "vi": "thứ Năm",
+   "img": "4️⃣",
+   "audio": "audio/w-thursday.mp3",
+   "tags": []
+  },
+  {
+   "word": "Friday",
+   "vi": "thứ Sáu",
+   "img": "5️⃣",
+   "audio": "audio/w-friday.mp3",
+   "tags": []
+  },
+  {
+   "word": "Saturday",
+   "vi": "thứ Bảy",
+   "img": "6️⃣",
+   "audio": "audio/w-saturday.mp3",
+   "tags": []
+  },
+  {
+   "word": "Sunday",
+   "vi": "Chủ nhật",
+   "img": "☀️",
+   "audio": "audio/w-sunday.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What day is it today? – It's ___.",
+  "What do you do on ___s? – I ___."
+ ],
+ "review": "Mỗi sáng hỏi con \"What day is it today?\"; cuối tuần hỏi \"What do you do on Sundays?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Monday, Tuesday, Wednesday too!",
+     "Thursday, Friday, school for you!",
+     "Saturday, Sunday, time to play!",
+     "What day is it? It's a happy day!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-monday",
+     "type": "flashcard",
+     "word": "Monday",
+     "vi": "thứ Hai",
+     "img": "1️⃣",
+     "audio": "audio/w-monday.mp3"
+    },
+    {
+     "id": "fc-tuesday",
+     "type": "flashcard",
+     "word": "Tuesday",
+     "vi": "thứ Ba",
+     "img": "2️⃣",
+     "audio": "audio/w-tuesday.mp3"
+    },
+    {
+     "id": "fc-wednesday",
+     "type": "flashcard",
+     "word": "Wednesday",
+     "vi": "thứ Tư",
+     "img": "3️⃣",
+     "audio": "audio/w-wednesday.mp3"
+    },
+    {
+     "id": "fc-thursday",
+     "type": "flashcard",
+     "word": "Thursday",
+     "vi": "thứ Năm",
+     "img": "4️⃣",
+     "audio": "audio/w-thursday.mp3"
+    },
+    {
+     "id": "fc-friday",
+     "type": "flashcard",
+     "word": "Friday",
+     "vi": "thứ Sáu",
+     "img": "5️⃣",
+     "audio": "audio/w-friday.mp3"
+    },
+    {
+     "id": "fc-saturday",
+     "type": "flashcard",
+     "word": "Saturday",
+     "vi": "thứ Bảy",
+     "img": "6️⃣",
+     "audio": "audio/w-saturday.mp3"
+    },
+    {
+     "id": "fc-sunday",
+     "type": "flashcard",
+     "word": "Sunday",
+     "vi": "Chủ nhật",
+     "img": "☀️",
+     "audio": "audio/w-sunday.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "1️⃣"
+       },
+       "right": "Monday",
+       "audio": "audio/w-monday.mp3"
+      },
+      {
+       "left": {
+        "img": "2️⃣"
+       },
+       "right": "Tuesday",
+       "audio": "audio/w-tuesday.mp3"
+      },
+      {
+       "left": {
+        "img": "3️⃣"
+       },
+       "right": "Wednesday",
+       "audio": "audio/w-wednesday.mp3"
+      },
+      {
+       "left": {
+        "img": "4️⃣"
+       },
+       "right": "Thursday",
+       "audio": "audio/w-thursday.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-friday.mp3",
+     "choices": [
+      {
+       "img": "6️⃣"
+      },
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "5️⃣"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-saturday.mp3",
+     "choices": [
+      {
+       "img": "6️⃣"
+      },
+      {
+       "img": "3️⃣"
+      },
+      {
+       "img": "1️⃣"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What day is it today, Lucky?",
+     "vi": "Hôm nay là thứ mấy Lucky?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's Wednesday.",
+     "vi": "Thứ Tư.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What do you do on Saturdays?",
+     "vi": "Thứ Bảy bạn làm gì?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I play the piano.",
+     "vi": "Mình chơi đàn piano.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And what do you do on Sundays?",
+     "vi": "Còn Chủ nhật bạn làm gì?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I help my parents at home.",
+     "vi": "Mình giúp bố mẹ việc nhà.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "day",
+      "is",
+      "it",
+      "today?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "watch",
+      "TV",
+      "on",
+      "Sundays."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "📅",
+     "sentence": "It's ___ today.",
+     "choices": [
+      "Monday",
+      "morning"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🎹",
+     "sentence": "I play the piano ___ Saturdays.",
+     "choices": [
+      "on",
+      "at"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /z/ cuối \"-days\"",
+   "note": "Mondays, Sundays: đuôi -days đọc /deɪz/, bật âm /z/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-monday.mp3",
+     "choices": [
+      {
+       "img": "📆",
+       "text": "Mondays"
+      },
+      {
+       "img": "1️⃣",
+       "text": "Monday"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-friday.mp3",
+     "choices": [
+      {
+       "img": "🗓️",
+       "text": "Fridays"
+      },
+      {
+       "img": "5️⃣",
+       "text": "Friday"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-mondays.mp3",
+     "choices": [
+      {
+       "img": "1️⃣",
+       "text": "Monday"
+      },
+      {
+       "img": "📆",
+       "text": "Mondays"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-fridays.mp3",
+     "choices": [
+      {
+       "img": "🗓️",
+       "text": "Fridays"
+      },
+      {
+       "img": "5️⃣",
+       "text": "Friday"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "☀️",
+     "audio": "audio/p-sunday.mp3",
+     "say": "Sunday"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🌞",
+     "audio": "audio/p-sundays.mp3",
+     "say": "Sundays"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "📅",
+     "audio": "audio/s1.mp3",
+     "say": "What day is it today?",
+     "promptVi": "Hỏi: Hôm nay thứ mấy?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "5️⃣",
+     "audio": "audio/s2.mp3",
+     "say": "It's Friday.",
+     "promptVi": "Trả lời: Thứ Sáu"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "☀️",
+     "audio": "audio/s3.mp3",
+     "say": "What do you do on Sundays?",
+     "promptVi": "Hỏi: Chủ nhật bạn làm gì?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "👵",
+     "audio": "audio/s4.mp3",
+     "say": "I visit my grandparents.",
+     "promptVi": "Trả lời: Mình thăm ông bà"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What day comes after Monday?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "1️⃣➡️❓",
+     "choices": [
+      {
+       "text": "Tuesday."
+      },
+      {
+       "text": "Sunday."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What day comes after Saturday?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "6️⃣➡️❓",
+     "choices": [
+      {
+       "text": "Sunday."
+      },
+      {
+       "text": "Friday."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "5️⃣"
+       },
+       "right": "Friday",
+       "audio": "audio/w-friday.mp3"
+      },
+      {
+       "left": {
+        "img": "6️⃣"
+       },
+       "right": "Saturday",
+       "audio": "audio/w-saturday.mp3"
+      },
+      {
+       "left": {
+        "img": "☀️"
+       },
+       "right": "Sunday",
+       "audio": "audio/w-sunday.mp3"
+      },
+      {
+       "left": {
+        "img": "1️⃣"
+       },
+       "right": "Monday",
+       "audio": "audio/w-monday.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-friday.mp3",
+     "choices": [
+      {
+       "img": "2️⃣"
+      },
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "5️⃣"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

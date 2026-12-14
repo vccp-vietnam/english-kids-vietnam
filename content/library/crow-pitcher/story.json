@@ -1,0 +1,215 @@
+{
+ "id": "crow-pitcher",
+ "pack": "lib-crow-pitcher",
+ "title": "The Crow and the Jug",
+ "titleVi": "Quạ và cái bình",
+ "emoji": "🐦",
+ "level": "g3",
+ "origin": "Aesop's fable \"The Crow and the Pitcher\"",
+ "originVi": "Ngụ ngôn Aesop (Hy Lạp)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When there is a problem, think and don't give up.",
+  "vi": "Gặp khó khăn hãy suy nghĩ, đừng bỏ cuộc.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "crow",
+   "vi": "con quạ",
+   "img": "🐦",
+   "audio": "audio/w-crow.mp3"
+  },
+  {
+   "word": "thirsty",
+   "vi": "khát",
+   "img": "🥵",
+   "audio": "audio/w-thirsty.mp3"
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "stone",
+   "vi": "viên sỏi",
+   "img": "🪨",
+   "audio": "audio/w-stone.mp3"
+  },
+  {
+   "word": "drink",
+   "vi": "uống",
+   "img": "🥤",
+   "audio": "audio/w-drink.mp3"
+  },
+  {
+   "word": "think",
+   "vi": "suy nghĩ",
+   "img": "🤔",
+   "audio": "audio/w-think.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "^☀️ 🐦 ~🥵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is a very hot day. A crow is thirsty.",
+     "vi": "Hôm ấy trời rất nóng. Một con quạ khát nước.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looks for water everywhere.",
+     "vi": "Quạ tìm nước khắp nơi.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🏺+ 🐦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She finds a tall jug. There is a little water at the bottom.",
+     "vi": "Quạ tìm thấy một cái bình cao. Dưới đáy có một ít nước.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But her beak can't reach the water.",
+     "vi": "Nhưng mỏ quạ không chạm tới nước.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐦 ~🤔 🪨- 🪨-",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "What can I do? Let me think.",
+     "vi": "Mình làm sao đây? Để mình nghĩ đã.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sees some small stones on the ground.",
+     "vi": "Quạ thấy mấy viên sỏi nhỏ dưới đất.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐦 🪨- 🏺+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She picks up a stone and drops it into the jug. Plop!",
+     "vi": "Quạ nhặt một viên sỏi thả vào bình. Tõm!",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One stone, two stones, three stones.",
+     "vi": "Một viên, hai viên, ba viên.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water comes up, up, up.",
+     "vi": "Nước dâng lên, lên, lên.",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐦 ~😊 🏺+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now she can drink. Gulp, gulp!",
+     "vi": "Giờ thì quạ uống được rồi. Ực, ực!",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "sam",
+     "en": "Ah, that's better!",
+     "vi": "A, dễ chịu quá!",
+     "audio": "audio/l11.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "crow-pitcher-q1",
+   "type": "choice",
+   "prompt": "What does the crow want?",
+   "promptVi": "Quạ muốn gì?",
+   "img": "🐦",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🍞",
+     "text": "bread"
+    },
+    {
+     "img": "💧",
+     "text": "water"
+    },
+    {
+     "img": "🪺",
+     "text": "a nest"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "crow-pitcher-q2",
+   "type": "choice",
+   "prompt": "What does she drop into the jug?",
+   "promptVi": "Quạ thả gì vào bình?",
+   "img": "🏺",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "leaves"
+    },
+    {
+     "text": "apples"
+    },
+    {
+     "text": "stones"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "crow-pitcher-q3",
+   "type": "choice",
+   "prompt": "What is the lesson?",
+   "promptVi": "Bài học là gì?",
+   "img": "💡",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Fly very fast."
+    },
+    {
+     "text": "Think and don't give up."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "fable"
+}

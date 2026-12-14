@@ -1,0 +1,479 @@
+{
+ "id": "g1-u7",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 7,
+ "title": "In the garden",
+ "titleVi": "Trong vườn",
+ "emoji": "🌳",
+ "words": [
+  {
+   "word": "garden",
+   "vi": "khu vườn",
+   "img": "🌳",
+   "audio": "audio/w-garden.mp3",
+   "tags": []
+  },
+  {
+   "word": "gate",
+   "vi": "cái cổng",
+   "img": "🚧",
+   "audio": "audio/w-gate.mp3",
+   "tags": []
+  },
+  {
+   "word": "girl",
+   "vi": "bạn gái",
+   "img": "👧",
+   "audio": "audio/w-girl.mp3",
+   "tags": []
+  },
+  {
+   "word": "goat",
+   "vi": "con dê",
+   "img": "🐐",
+   "audio": "audio/w-goat.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "The ___ is in the garden.",
+  "Look at the ___."
+ ],
+ "review": "Ra vườn hoặc công viên, chỉ cây cối và nói \"Look at the …\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "G, g, girl at the gate!",
+     "G, g, goat, don't be late!",
+     "G, g, garden, green and bright!",
+     "Goat and girl, say goodnight!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-garden",
+     "type": "flashcard",
+     "word": "garden",
+     "vi": "khu vườn",
+     "img": "🌳",
+     "audio": "audio/w-garden.mp3"
+    },
+    {
+     "id": "fc-gate",
+     "type": "flashcard",
+     "word": "gate",
+     "vi": "cái cổng",
+     "img": "🚧",
+     "audio": "audio/w-gate.mp3"
+    },
+    {
+     "id": "fc-girl",
+     "type": "flashcard",
+     "word": "girl",
+     "vi": "bạn gái",
+     "img": "👧",
+     "audio": "audio/w-girl.mp3"
+    },
+    {
+     "id": "fc-goat",
+     "type": "flashcard",
+     "word": "goat",
+     "vi": "con dê",
+     "img": "🐐",
+     "audio": "audio/w-goat.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌳"
+       },
+       "right": "garden",
+       "audio": "audio/w-garden.mp3"
+      },
+      {
+       "left": {
+        "img": "🚧"
+       },
+       "right": "gate",
+       "audio": "audio/w-gate.mp3"
+      },
+      {
+       "left": {
+        "img": "👧"
+       },
+       "right": "girl",
+       "audio": "audio/w-girl.mp3"
+      },
+      {
+       "left": {
+        "img": "🐐"
+       },
+       "right": "goat",
+       "audio": "audio/w-goat.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-garden.mp3",
+     "choices": [
+      {
+       "img": "🌳"
+      },
+      {
+       "img": "🐐"
+      },
+      {
+       "img": "🚧"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-gate.mp3",
+     "choices": [
+      {
+       "img": "👧"
+      },
+      {
+       "img": "🚧"
+      },
+      {
+       "img": "🐐"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look at the goat!",
+     "vi": "Nhìn con dê kìa!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's in the garden.",
+     "vi": "Nó ở trong vườn.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And the girl is at the gate.",
+     "vi": "Và bạn gái đứng ở cổng.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Hello!",
+     "vi": "Xin chào!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "👧"
+      },
+      {
+       "img": "🐐"
+      },
+      {
+       "img": "🚧"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🐐"
+      },
+      {
+       "img": "🌳"
+      },
+      {
+       "img": "👧"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /g/ – chữ g",
+   "note": "Âm /g/ rung ở cổ họng: goat, girl, gate.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-goat.mp3",
+     "choices": [
+      {
+       "img": "🐱",
+       "text": "cat"
+      },
+      {
+       "img": "🐐",
+       "text": "goat"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-girl.mp3",
+     "choices": [
+      {
+       "img": "🚗",
+       "text": "car"
+      },
+      {
+       "img": "👧",
+       "text": "girl"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-cat.mp3",
+     "choices": [
+      {
+       "img": "🐱",
+       "text": "cat"
+      },
+      {
+       "img": "🐐",
+       "text": "goat"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-car.mp3",
+     "choices": [
+      {
+       "img": "🚗",
+       "text": "car"
+      },
+      {
+       "img": "👧",
+       "text": "girl"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🚧",
+     "audio": "audio/ps-gate.mp3",
+     "say": "gate"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🍰",
+     "audio": "audio/p-cake.mp3",
+     "say": "cake"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🐐",
+     "audio": "audio/s1.mp3",
+     "say": "A goat.",
+     "promptVi": "Nói: Con dê"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "👧",
+     "audio": "audio/s2.mp3",
+     "say": "A girl.",
+     "promptVi": "Nói: Bạn gái"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🌳",
+     "audio": "audio/s3.mp3",
+     "say": "Look at the garden.",
+     "promptVi": "Nói: Nhìn khu vườn kìa"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the goat?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🐐"
+      },
+      {
+       "text": "🐶"
+      },
+      {
+       "text": "🐱"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the gate?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "👧"
+      },
+      {
+       "text": "🚧"
+      },
+      {
+       "text": "🐐"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌳"
+       },
+       "right": "garden",
+       "audio": "audio/w-garden.mp3"
+      },
+      {
+       "left": {
+        "img": "🚧"
+       },
+       "right": "gate",
+       "audio": "audio/w-gate.mp3"
+      },
+      {
+       "left": {
+        "img": "👧"
+       },
+       "right": "girl",
+       "audio": "audio/w-girl.mp3"
+      },
+      {
+       "left": {
+        "img": "🐐"
+       },
+       "right": "goat",
+       "audio": "audio/w-goat.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-gate.mp3",
+     "choices": [
+      {
+       "img": "🌳"
+      },
+      {
+       "img": "🚧"
+      },
+      {
+       "img": "👧"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

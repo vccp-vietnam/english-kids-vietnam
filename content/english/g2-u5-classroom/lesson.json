@@ -1,0 +1,494 @@
+{
+ "id": "g2-u5",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 5,
+ "title": "In the classroom",
+ "titleVi": "Trong lớp học",
+ "emoji": "📝",
+ "words": [
+  {
+   "word": "question",
+   "vi": "câu hỏi",
+   "img": "❓",
+   "audio": "audio/w-question.mp3",
+   "tags": []
+  },
+  {
+   "word": "quiet",
+   "vi": "yên lặng",
+   "img": "🤫",
+   "audio": "audio/w-quiet.mp3",
+   "tags": []
+  },
+  {
+   "word": "queen",
+   "vi": "nữ hoàng",
+   "img": "👸",
+   "audio": "audio/w-queen.mp3",
+   "tags": []
+  },
+  {
+   "word": "square",
+   "vi": "hình vuông",
+   "img": "🟥",
+   "audio": "audio/w-square.mp3",
+   "tags": []
+  },
+  {
+   "word": "answer",
+   "vi": "câu trả lời",
+   "img": "💬",
+   "audio": "audio/w-answer.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Be quiet, please.",
+  "I have a question."
+ ],
+ "review": "Chơi làm cô giáo, con nói \"Be quiet, please!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Q, q, queen on a square!",
+     "Q, q, quiet on your chair!",
+     "Ask a question, raise your hand!",
+     "Say the answer, nice and grand!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-question",
+     "type": "flashcard",
+     "word": "question",
+     "vi": "câu hỏi",
+     "img": "❓",
+     "audio": "audio/w-question.mp3"
+    },
+    {
+     "id": "fc-quiet",
+     "type": "flashcard",
+     "word": "quiet",
+     "vi": "yên lặng",
+     "img": "🤫",
+     "audio": "audio/w-quiet.mp3"
+    },
+    {
+     "id": "fc-queen",
+     "type": "flashcard",
+     "word": "queen",
+     "vi": "nữ hoàng",
+     "img": "👸",
+     "audio": "audio/w-queen.mp3"
+    },
+    {
+     "id": "fc-square",
+     "type": "flashcard",
+     "word": "square",
+     "vi": "hình vuông",
+     "img": "🟥",
+     "audio": "audio/w-square.mp3"
+    },
+    {
+     "id": "fc-answer",
+     "type": "flashcard",
+     "word": "answer",
+     "vi": "câu trả lời",
+     "img": "💬",
+     "audio": "audio/w-answer.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "❓"
+       },
+       "right": "question",
+       "audio": "audio/w-question.mp3"
+      },
+      {
+       "left": {
+        "img": "🤫"
+       },
+       "right": "quiet",
+       "audio": "audio/w-quiet.mp3"
+      },
+      {
+       "left": {
+        "img": "👸"
+       },
+       "right": "queen",
+       "audio": "audio/w-queen.mp3"
+      },
+      {
+       "left": {
+        "img": "🟥"
+       },
+       "right": "square",
+       "audio": "audio/w-square.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-answer.mp3",
+     "choices": [
+      {
+       "img": "🤫"
+      },
+      {
+       "img": "❓"
+      },
+      {
+       "img": "💬"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-question.mp3",
+     "choices": [
+      {
+       "img": "💬"
+      },
+      {
+       "img": "🟥"
+      },
+      {
+       "img": "❓"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Be quiet, please.",
+     "vi": "Giữ trật tự nào.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Teacher, I have a question.",
+     "vi": "Thưa cô, em có câu hỏi.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes, Pu?",
+     "vi": "Em hỏi đi Pu?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What's this? It's a square!",
+     "vi": "Đây là gì? Là hình vuông!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🤫"
+      },
+      {
+       "img": "❓"
+      },
+      {
+       "img": "👸"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🔴"
+      },
+      {
+       "img": "🟥"
+      },
+      {
+       "img": "🔺"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /kw/ – chữ qu",
+   "note": "qu đọc /kw/: queen, quiet, question.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-queen.mp3",
+     "choices": [
+      {
+       "img": "🪁",
+       "text": "kite"
+      },
+      {
+       "img": "👸",
+       "text": "queen"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-quiet.mp3",
+     "choices": [
+      {
+       "img": "🤫",
+       "text": "quiet"
+      },
+      {
+       "img": "🔑",
+       "text": "key"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-kite.mp3",
+     "choices": [
+      {
+       "img": "👸",
+       "text": "queen"
+      },
+      {
+       "img": "🪁",
+       "text": "kite"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-key.mp3",
+     "choices": [
+      {
+       "img": "🤫",
+       "text": "quiet"
+      },
+      {
+       "img": "🔑",
+       "text": "key"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "❓",
+     "audio": "audio/ps-question.mp3",
+     "say": "question"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🦵",
+     "audio": "audio/p-kick.mp3",
+     "say": "kick"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🤫",
+     "audio": "audio/s1.mp3",
+     "say": "Be quiet, please.",
+     "promptVi": "Nhắc: Giữ trật tự nhé"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s2.mp3",
+     "say": "I have a question.",
+     "promptVi": "Nói: Em có câu hỏi"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🟥",
+     "audio": "audio/s3.mp3",
+     "say": "A square.",
+     "promptVi": "Nói: Hình vuông"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Which one is a square?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🔴"
+      },
+      {
+       "text": "🟥"
+      },
+      {
+       "text": "🔺"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the queen?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "👸"
+      },
+      {
+       "text": "🤴"
+      },
+      {
+       "text": "👧"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "💬"
+       },
+       "right": "answer",
+       "audio": "audio/w-answer.mp3"
+      },
+      {
+       "left": {
+        "img": "❓"
+       },
+       "right": "question",
+       "audio": "audio/w-question.mp3"
+      },
+      {
+       "left": {
+        "img": "🤫"
+       },
+       "right": "quiet",
+       "audio": "audio/w-quiet.mp3"
+      },
+      {
+       "left": {
+        "img": "👸"
+       },
+       "right": "queen",
+       "audio": "audio/w-queen.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-square.mp3",
+     "choices": [
+      {
+       "img": "💬"
+      },
+      {
+       "img": "❓"
+      },
+      {
+       "img": "🟥"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

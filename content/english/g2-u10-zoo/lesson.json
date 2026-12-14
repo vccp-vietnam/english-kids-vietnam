@@ -1,0 +1,494 @@
+{
+ "id": "g2-u10",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 10,
+ "title": "At the zoo",
+ "titleVi": "Ở vườn thú",
+ "emoji": "🦓",
+ "words": [
+  {
+   "word": "zebra",
+   "vi": "ngựa vằn",
+   "img": "🦓",
+   "audio": "audio/w-zebra.mp3",
+   "tags": []
+  },
+  {
+   "word": "zoo",
+   "vi": "vườn thú",
+   "img": "🦁",
+   "audio": "audio/w-zoo.mp3",
+   "tags": []
+  },
+  {
+   "word": "zero",
+   "vi": "số không",
+   "img": "0️⃣",
+   "audio": "audio/w-zero.mp3",
+   "tags": []
+  },
+  {
+   "word": "zip",
+   "vi": "khóa kéo",
+   "img": "🤐",
+   "audio": "audio/w-zip.mp3",
+   "tags": []
+  },
+  {
+   "word": "giraffe",
+   "vi": "hươu cao cổ",
+   "img": "🦒",
+   "audio": "audio/w-giraffe.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Look at the ___.",
+  "It's a zebra."
+ ],
+ "review": "Xem tranh con vật, hỏi \"Look! What's this?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Z, z, zebra at the zoo!",
+     "Black and white, hello to you!",
+     "Giraffe so tall, zip, zip, zip!",
+     "Zero, zero, what a trip!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-zebra",
+     "type": "flashcard",
+     "word": "zebra",
+     "vi": "ngựa vằn",
+     "img": "🦓",
+     "audio": "audio/w-zebra.mp3"
+    },
+    {
+     "id": "fc-zoo",
+     "type": "flashcard",
+     "word": "zoo",
+     "vi": "vườn thú",
+     "img": "🦁",
+     "audio": "audio/w-zoo.mp3"
+    },
+    {
+     "id": "fc-zero",
+     "type": "flashcard",
+     "word": "zero",
+     "vi": "số không",
+     "img": "0️⃣",
+     "audio": "audio/w-zero.mp3"
+    },
+    {
+     "id": "fc-zip",
+     "type": "flashcard",
+     "word": "zip",
+     "vi": "khóa kéo",
+     "img": "🤐",
+     "audio": "audio/w-zip.mp3"
+    },
+    {
+     "id": "fc-giraffe",
+     "type": "flashcard",
+     "word": "giraffe",
+     "vi": "hươu cao cổ",
+     "img": "🦒",
+     "audio": "audio/w-giraffe.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🦓"
+       },
+       "right": "zebra",
+       "audio": "audio/w-zebra.mp3"
+      },
+      {
+       "left": {
+        "img": "🦁"
+       },
+       "right": "zoo",
+       "audio": "audio/w-zoo.mp3"
+      },
+      {
+       "left": {
+        "img": "0️⃣"
+       },
+       "right": "zero",
+       "audio": "audio/w-zero.mp3"
+      },
+      {
+       "left": {
+        "img": "🤐"
+       },
+       "right": "zip",
+       "audio": "audio/w-zip.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-giraffe.mp3",
+     "choices": [
+      {
+       "img": "🦒"
+      },
+      {
+       "img": "0️⃣"
+      },
+      {
+       "img": "🦓"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-zebra.mp3",
+     "choices": [
+      {
+       "img": "🦒"
+      },
+      {
+       "img": "0️⃣"
+      },
+      {
+       "img": "🦓"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Let's go to the zoo!",
+     "vi": "Đi vườn thú thôi!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look at the zebra!",
+     "vi": "Nhìn con ngựa vằn kìa!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's black and white.",
+     "vi": "Nó màu đen và trắng.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look at the giraffe! It's tall.",
+     "vi": "Nhìn con hươu cao cổ kìa! Nó cao quá.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🦒"
+      },
+      {
+       "img": "🦁"
+      },
+      {
+       "img": "🦓"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🐘"
+      },
+      {
+       "img": "🦓"
+      },
+      {
+       "img": "🦒"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /z/ – chữ z",
+   "note": "Rung /z/ như con ong \"zzz\": zebra, zoo, zero.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-zebra.mp3",
+     "choices": [
+      {
+       "img": "☀️",
+       "text": "sun"
+      },
+      {
+       "img": "🦓",
+       "text": "zebra"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-zoo.mp3",
+     "choices": [
+      {
+       "img": "6️⃣",
+       "text": "six"
+      },
+      {
+       "img": "🦁",
+       "text": "zoo"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sun.mp3",
+     "choices": [
+      {
+       "img": "☀️",
+       "text": "sun"
+      },
+      {
+       "img": "🦓",
+       "text": "zebra"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-six.mp3",
+     "choices": [
+      {
+       "img": "6️⃣",
+       "text": "six"
+      },
+      {
+       "img": "🦁",
+       "text": "zoo"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "0️⃣",
+     "audio": "audio/ps-zero.mp3",
+     "say": "zero"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🌊",
+     "audio": "audio/p-sea.mp3",
+     "say": "sea"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🦓",
+     "audio": "audio/s1.mp3",
+     "say": "A zebra.",
+     "promptVi": "Nói: Ngựa vằn"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🦁",
+     "audio": "audio/s2.mp3",
+     "say": "Let's go to the zoo.",
+     "promptVi": "Rủ: Đi vườn thú thôi"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "0️⃣",
+     "audio": "audio/s3.mp3",
+     "say": "Zero.",
+     "promptVi": "Nói: Số không"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the zebra?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🐴"
+      },
+      {
+       "text": "🦓"
+      },
+      {
+       "text": "🦒"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Which number is zero?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "0️⃣"
+      },
+      {
+       "text": "1️⃣"
+      },
+      {
+       "text": "2️⃣"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🦒"
+       },
+       "right": "giraffe",
+       "audio": "audio/w-giraffe.mp3"
+      },
+      {
+       "left": {
+        "img": "🦓"
+       },
+       "right": "zebra",
+       "audio": "audio/w-zebra.mp3"
+      },
+      {
+       "left": {
+        "img": "🦁"
+       },
+       "right": "zoo",
+       "audio": "audio/w-zoo.mp3"
+      },
+      {
+       "left": {
+        "img": "0️⃣"
+       },
+       "right": "zero",
+       "audio": "audio/w-zero.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-giraffe.mp3",
+     "choices": [
+      {
+       "img": "🦓"
+      },
+      {
+       "img": "0️⃣"
+      },
+      {
+       "img": "🦒"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

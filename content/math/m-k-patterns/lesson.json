@@ -1,0 +1,328 @@
+{
+ "id": "m-k-patterns",
+ "strand": "C",
+ "grade": "k",
+ "title": "Patterns",
+ "titleVi": "Xếp theo quy luật",
+ "emoji": "🔁",
+ "region": "counting-cove",
+ "words": [
+  {
+   "word": "pattern",
+   "vi": "quy luật",
+   "img": "🔴🔵🔴🔵",
+   "audio": "audio/w-pattern.mp3"
+  },
+  {
+   "word": "next",
+   "vi": "tiếp theo",
+   "img": "➡️",
+   "audio": "audio/w-next.mp3"
+  },
+  {
+   "word": "red",
+   "vi": "đỏ",
+   "img": "🔴",
+   "audio": "audio/w-red.mp3"
+  },
+  {
+   "word": "blue",
+   "vi": "xanh dương",
+   "img": "🔵",
+   "audio": "audio/w-blue.mp3"
+  },
+  {
+   "word": "repeat",
+   "vi": "lặp lại",
+   "img": "🔁",
+   "audio": "audio/w-repeat.mp3"
+  }
+ ],
+ "patterns": [
+  "What comes next? – ___!",
+  "It's a pattern."
+ ],
+ "review": "Xếp đũa, cúc áo, đồ chơi theo quy luật và hỏi con \"What comes next?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Red, blue, red, blue, what comes next?",
+     "Red, blue, red, blue, you're the best!",
+     "Big, small, big, small, follow the rule!",
+     "Patterns, patterns, they are cool!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "pattern",
+     "vi": "quy luật",
+     "img": "🔴🔵🔴🔵",
+     "audio": "audio/w-pattern.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "next",
+     "vi": "tiếp theo",
+     "img": "➡️",
+     "audio": "audio/w-next.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "red",
+     "vi": "đỏ",
+     "img": "🔴",
+     "audio": "audio/w-red.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "blue",
+     "vi": "xanh dương",
+     "img": "🔵",
+     "audio": "audio/w-blue.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "repeat",
+     "vi": "lặp lại",
+     "img": "🔁",
+     "audio": "audio/w-repeat.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "🔴"
+       },
+       "right": "red"
+      },
+      {
+       "left": {
+        "text": "🔵"
+       },
+       "right": "blue"
+      },
+      {
+       "left": {
+        "text": "➡️"
+       },
+       "right": "next"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look! Red, blue, red, blue...",
+     "vi": "Nhìn này! Đỏ, xanh, đỏ, xanh...",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What comes next?",
+     "vi": "Cái gì tiếp theo?",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Red!",
+     "vi": "Đỏ!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes! It's a pattern.",
+     "vi": "Đúng! Đó là một quy luật.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "What",
+      "comes",
+      "next?"
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "What comes next?",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ comes next.",
+     "choices": [
+      "Red",
+      "Blue"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🔴🔵🔴🔵❓"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "What comes next?",
+     "choices": [
+      {
+       "text": "🐶"
+      },
+      {
+       "text": "🐱"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🐶🐱🐶🐱❓"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "What comes next?",
+     "choices": [
+      {
+       "text": "⭐"
+      },
+      {
+       "text": "🌙"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "⭐🌙⭐🌙⭐❓"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "What comes next?",
+     "choices": [
+      {
+       "text": "🍎"
+      },
+      {
+       "text": "🍌"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3",
+     "img": "🍎🍎🍌🍎🍎🍌❓"
+    },
+    {
+     "id": "ch-4",
+     "type": "choice",
+     "prompt": "What comes next?",
+     "choices": [
+      {
+       "text": "🔺"
+      },
+      {
+       "text": "🔵"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-4.mp3",
+     "img": "🔺🔵🔺🔵🔺❓"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Mai makes a necklace: red, yellow, red, yellow, red.",
+    "vi": "Mai xâu vòng: đỏ, vàng, đỏ, vàng, đỏ.",
+    "img": "🔴🟡🔴🟡🔴❓",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "What colour comes next?",
+     "choices": [
+      {
+       "text": "yellow"
+      },
+      {
+       "text": "red"
+      },
+      {
+       "text": "blue"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🔴🔵🔴🔵",
+     "say": "Red, blue, red, blue.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "red blue red blue"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "❓",
+     "say": "What comes next?",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "what's next"
+     ]
+    }
+   ]
+  }
+ ]
+}

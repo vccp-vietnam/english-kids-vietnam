@@ -1,0 +1,185 @@
+{
+ "id": "s-seasons",
+ "pack": "lib-s-seasons",
+ "title": "Four Seasons",
+ "titleVi": "Bốn mùa",
+ "emoji": "🍂",
+ "level": "g1",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Each season is different, and each one is beautiful.",
+  "vi": "Mỗi mùa một khác, mùa nào cũng đẹp.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "spring",
+   "vi": "mùa xuân",
+   "img": "🌸",
+   "audio": "audio/w-spring.mp3"
+  },
+  {
+   "word": "summer",
+   "vi": "mùa hè",
+   "img": "☀️",
+   "audio": "audio/w-summer.mp3"
+  },
+  {
+   "word": "autumn",
+   "vi": "mùa thu",
+   "img": "🍂",
+   "audio": "audio/w-autumn.mp3"
+  },
+  {
+   "word": "winter",
+   "vi": "mùa đông",
+   "img": "🧣",
+   "audio": "audio/w-winter.mp3"
+  },
+  {
+   "word": "season",
+   "vi": "mùa",
+   "img": "📅",
+   "audio": "audio/w-season.mp3"
+  },
+  {
+   "word": "warm",
+   "vi": "ấm",
+   "img": "🌤️",
+   "audio": "audio/w-warm.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🌸+ 🌸 @pu ~😊 🧧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In spring, it is warm. Flowers grow. We have Tet!",
+     "vi": "Mùa xuân trời ấm. Hoa nở. Chúng mình đón Tết!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "^☀️+ @pu 🏊 @lucky",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In summer, it is hot. We go swimming.",
+     "vi": "Mùa hè trời nóng. Chúng mình đi bơi.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🍂 🍂 @lucky ~😄 🏮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In autumn, it is cool. Leaves fall. We have the Moon Festival.",
+     "vi": "Mùa thu trời mát. Lá rụng. Chúng mình đón Trung thu.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu 🧣+ 🧥 ~🥶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In winter, it is cold. Pu wears a scarf.",
+     "vi": "Mùa đông trời lạnh. Pu quàng khăn.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@lucky ~🤔 🌴 ^🌧️",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "In the south of Viet Nam, there are only two seasons!",
+     "vi": "Ở miền Nam Việt Nam chỉ có hai mùa thôi!",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Yes! The rainy season and the dry season.",
+     "vi": "Đúng rồi! Mùa mưa và mùa khô.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-seasons-q1",
+   "type": "choice",
+   "prompt": "When do we have Tet?",
+   "promptVi": "Tết vào mùa nào?",
+   "img": "🧧",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🍂"
+    },
+    {
+     "img": "☀️"
+    },
+    {
+     "img": "🌸"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-seasons-q2",
+   "type": "choice",
+   "prompt": "Which season is cold?",
+   "promptVi": "Mùa nào lạnh?",
+   "img": "🥶",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🏊"
+    },
+    {
+     "img": "🌸"
+    },
+    {
+     "img": "🧣"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-seasons-q3",
+   "type": "choice",
+   "prompt": "When do leaves fall?",
+   "promptVi": "Lá rụng vào mùa nào?",
+   "img": "🍂",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🍂"
+    },
+    {
+     "img": "🌸"
+    },
+    {
+     "img": "☀️"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

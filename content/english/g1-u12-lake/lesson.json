@@ -1,0 +1,479 @@
+{
+ "id": "g1-u12",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 12,
+ "title": "At the lake",
+ "titleVi": "Ở bên hồ",
+ "emoji": "🍃",
+ "words": [
+  {
+   "word": "lake",
+   "vi": "cái hồ",
+   "img": "🏞️",
+   "audio": "audio/w-lake.mp3",
+   "tags": []
+  },
+  {
+   "word": "leaf",
+   "vi": "chiếc lá",
+   "img": "🍃",
+   "audio": "audio/w-leaf.mp3",
+   "tags": []
+  },
+  {
+   "word": "lemon",
+   "vi": "quả chanh",
+   "img": "🍋",
+   "audio": "audio/w-lemon.mp3",
+   "tags": []
+  },
+  {
+   "word": "lion",
+   "vi": "con sư tử",
+   "img": "🦁",
+   "audio": "audio/w-lion.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Look at the ___.",
+  "The leaf falls."
+ ],
+ "review": "Đi dạo nhặt lá, nói \"leaf, leaves\" cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "L, l, lake so blue!",
+     "L, l, lion, roar for you!",
+     "L, l, leaf, fall down, down!",
+     "L, l, lemon, round and round!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-lake",
+     "type": "flashcard",
+     "word": "lake",
+     "vi": "cái hồ",
+     "img": "🏞️",
+     "audio": "audio/w-lake.mp3"
+    },
+    {
+     "id": "fc-leaf",
+     "type": "flashcard",
+     "word": "leaf",
+     "vi": "chiếc lá",
+     "img": "🍃",
+     "audio": "audio/w-leaf.mp3"
+    },
+    {
+     "id": "fc-lemon",
+     "type": "flashcard",
+     "word": "lemon",
+     "vi": "quả chanh",
+     "img": "🍋",
+     "audio": "audio/w-lemon.mp3"
+    },
+    {
+     "id": "fc-lion",
+     "type": "flashcard",
+     "word": "lion",
+     "vi": "con sư tử",
+     "img": "🦁",
+     "audio": "audio/w-lion.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏞️"
+       },
+       "right": "lake",
+       "audio": "audio/w-lake.mp3"
+      },
+      {
+       "left": {
+        "img": "🍃"
+       },
+       "right": "leaf",
+       "audio": "audio/w-leaf.mp3"
+      },
+      {
+       "left": {
+        "img": "🍋"
+       },
+       "right": "lemon",
+       "audio": "audio/w-lemon.mp3"
+      },
+      {
+       "left": {
+        "img": "🦁"
+       },
+       "right": "lion",
+       "audio": "audio/w-lion.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-lake.mp3",
+     "choices": [
+      {
+       "img": "🍃"
+      },
+      {
+       "img": "🏞️"
+      },
+      {
+       "img": "🍋"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-leaf.mp3",
+     "choices": [
+      {
+       "img": "🍃"
+      },
+      {
+       "img": "🦁"
+      },
+      {
+       "img": "🏞️"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look at the lake!",
+     "vi": "Nhìn cái hồ kìa!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Look! A leaf!",
+     "vi": "Nhìn kìa! Một chiếc lá!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "The leaf falls.",
+     "vi": "Chiếc lá rơi.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Into the lake!",
+     "vi": "Xuống hồ!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🦁"
+      },
+      {
+       "img": "🍋"
+      },
+      {
+       "img": "🍃"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🏞️"
+      },
+      {
+       "img": "🍋"
+      },
+      {
+       "img": "🍃"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /l/ – chữ l",
+   "note": "Đầu lưỡi chạm lợi trên: lake, leaf, lemon.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-lake.mp3",
+     "choices": [
+      {
+       "img": "🏞️",
+       "text": "lake"
+      },
+      {
+       "img": "🔴",
+       "text": "red"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-leaf.mp3",
+     "choices": [
+      {
+       "img": "🏃",
+       "text": "run"
+      },
+      {
+       "img": "🍃",
+       "text": "leaf"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-red.mp3",
+     "choices": [
+      {
+       "img": "🔴",
+       "text": "red"
+      },
+      {
+       "img": "🏞️",
+       "text": "lake"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-run.mp3",
+     "choices": [
+      {
+       "img": "🍃",
+       "text": "leaf"
+      },
+      {
+       "img": "🏃",
+       "text": "run"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🍋",
+     "audio": "audio/ps-lemon.mp3",
+     "say": "lemon"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐰",
+     "audio": "audio/p-rabbit.mp3",
+     "say": "rabbit"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🍃",
+     "audio": "audio/s1.mp3",
+     "say": "A leaf.",
+     "promptVi": "Nói: Chiếc lá"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🍋",
+     "audio": "audio/s2.mp3",
+     "say": "A lemon.",
+     "promptVi": "Nói: Quả chanh"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🏞️",
+     "audio": "audio/s3.mp3",
+     "say": "Look at the lake.",
+     "promptVi": "Nói: Nhìn cái hồ kìa"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the lion?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🦁"
+      },
+      {
+       "text": "🐯"
+      },
+      {
+       "text": "🐶"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Which one is yellow?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🍃"
+      },
+      {
+       "text": "🍋"
+      },
+      {
+       "text": "🏞️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏞️"
+       },
+       "right": "lake",
+       "audio": "audio/w-lake.mp3"
+      },
+      {
+       "left": {
+        "img": "🍃"
+       },
+       "right": "leaf",
+       "audio": "audio/w-leaf.mp3"
+      },
+      {
+       "left": {
+        "img": "🍋"
+       },
+       "right": "lemon",
+       "audio": "audio/w-lemon.mp3"
+      },
+      {
+       "left": {
+        "img": "🦁"
+       },
+       "right": "lion",
+       "audio": "audio/w-lion.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-lion.mp3",
+     "choices": [
+      {
+       "img": "🏞️"
+      },
+      {
+       "img": "🍋"
+      },
+      {
+       "img": "🦁"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

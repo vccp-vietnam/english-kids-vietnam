@@ -1,0 +1,548 @@
+{
+ "id": "g4-u5",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 5,
+ "title": "Things we can do",
+ "titleVi": "Những việc em có thể làm",
+ "emoji": "🚲",
+ "words": [
+  {
+   "word": "ride a bike",
+   "vi": "đi xe đạp",
+   "img": "🚲",
+   "audio": "audio/w-ride-a-bike.mp3",
+   "tags": []
+  },
+  {
+   "word": "swim",
+   "vi": "bơi",
+   "img": "🏊",
+   "audio": "audio/w-swim.mp3",
+   "tags": []
+  },
+  {
+   "word": "play the piano",
+   "vi": "chơi đàn piano",
+   "img": "🎹",
+   "audio": "audio/w-play-the-piano.mp3",
+   "tags": []
+  },
+  {
+   "word": "play the guitar",
+   "vi": "chơi đàn ghi-ta",
+   "img": "🎸",
+   "audio": "audio/w-play-the-guitar.mp3",
+   "tags": []
+  },
+  {
+   "word": "cook",
+   "vi": "nấu ăn",
+   "img": "🍳",
+   "audio": "audio/w-cook.mp3",
+   "tags": []
+  },
+  {
+   "word": "draw",
+   "vi": "vẽ",
+   "img": "✏️",
+   "audio": "audio/w-draw.mp3",
+   "tags": []
+  },
+  {
+   "word": "skate",
+   "vi": "trượt pa-tanh",
+   "img": "⛸️",
+   "audio": "audio/w-skate.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Can you ___? – Yes, I can. / No, I can't.",
+  "What can you do? – I can ___."
+ ],
+ "review": "Hỏi con \"Can you …?\" về việc con làm được: cook, swim, ride a bike…",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Can you swim? Yes, I can!",
+     "Can you skate? No, I can't!",
+     "I can ride a bike, I can draw!",
+     "What can you do? Show me more!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-ride-a-bike",
+     "type": "flashcard",
+     "word": "ride a bike",
+     "vi": "đi xe đạp",
+     "img": "🚲",
+     "audio": "audio/w-ride-a-bike.mp3"
+    },
+    {
+     "id": "fc-swim",
+     "type": "flashcard",
+     "word": "swim",
+     "vi": "bơi",
+     "img": "🏊",
+     "audio": "audio/w-swim.mp3"
+    },
+    {
+     "id": "fc-play-the-piano",
+     "type": "flashcard",
+     "word": "play the piano",
+     "vi": "chơi đàn piano",
+     "img": "🎹",
+     "audio": "audio/w-play-the-piano.mp3"
+    },
+    {
+     "id": "fc-play-the-guitar",
+     "type": "flashcard",
+     "word": "play the guitar",
+     "vi": "chơi đàn ghi-ta",
+     "img": "🎸",
+     "audio": "audio/w-play-the-guitar.mp3"
+    },
+    {
+     "id": "fc-cook",
+     "type": "flashcard",
+     "word": "cook",
+     "vi": "nấu ăn",
+     "img": "🍳",
+     "audio": "audio/w-cook.mp3"
+    },
+    {
+     "id": "fc-draw",
+     "type": "flashcard",
+     "word": "draw",
+     "vi": "vẽ",
+     "img": "✏️",
+     "audio": "audio/w-draw.mp3"
+    },
+    {
+     "id": "fc-skate",
+     "type": "flashcard",
+     "word": "skate",
+     "vi": "trượt pa-tanh",
+     "img": "⛸️",
+     "audio": "audio/w-skate.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚲"
+       },
+       "right": "ride a bike",
+       "audio": "audio/w-ride-a-bike.mp3"
+      },
+      {
+       "left": {
+        "img": "🏊"
+       },
+       "right": "swim",
+       "audio": "audio/w-swim.mp3"
+      },
+      {
+       "left": {
+        "img": "🎹"
+       },
+       "right": "play the piano",
+       "audio": "audio/w-play-the-piano.mp3"
+      },
+      {
+       "left": {
+        "img": "🎸"
+       },
+       "right": "play the guitar",
+       "audio": "audio/w-play-the-guitar.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cook.mp3",
+     "choices": [
+      {
+       "img": "🏊"
+      },
+      {
+       "img": "🎹"
+      },
+      {
+       "img": "🍳"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-draw.mp3",
+     "choices": [
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "⛸️"
+      },
+      {
+       "img": "🎸"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What can you do, Lucky?",
+     "vi": "Lucky có thể làm gì?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I can play the guitar.",
+     "vi": "Mình có thể chơi đàn ghi-ta.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Can you play the guitar, Pu?",
+     "vi": "Pu chơi được ghi-ta không?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "No, I can't. But I can swim!",
+     "vi": "Không. Nhưng mình bơi được!",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Great!",
+     "vi": "Tuyệt!",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Can",
+      "you",
+      "ride",
+      "a",
+      "bike?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "can",
+      "play",
+      "the",
+      "piano."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🏊",
+     "sentence": "I can ___.",
+     "choices": [
+      "swim",
+      "cook"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🙅🎸",
+     "sentence": "Can you play the guitar? No, I ___.",
+     "choices": [
+      "can't",
+      "can"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "can và can't",
+   "note": "can /kən/ đọc nhẹ, can't /kænt/ đọc dài và có /t/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-i-can.mp3",
+     "choices": [
+      {
+       "img": "👍",
+       "text": "I can"
+      },
+      {
+       "img": "🙅",
+       "text": "I can't"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-you-can.mp3",
+     "choices": [
+      {
+       "img": "👉",
+       "text": "you can"
+      },
+      {
+       "img": "✋",
+       "text": "you can't"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-i-can-t.mp3",
+     "choices": [
+      {
+       "img": "🙅",
+       "text": "I can't"
+      },
+      {
+       "img": "👍",
+       "text": "I can"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-you-can-t.mp3",
+     "choices": [
+      {
+       "img": "✋",
+       "text": "you can't"
+      },
+      {
+       "img": "👉",
+       "text": "you can"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🙌",
+     "audio": "audio/p-we-can.mp3",
+     "say": "we can"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "⛔",
+     "audio": "audio/p-we-can-t.mp3",
+     "say": "we can't"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🏊",
+     "audio": "audio/s1.mp3",
+     "say": "Can you swim?",
+     "promptVi": "Hỏi: Bạn bơi được không?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s2.mp3",
+     "say": "Yes, I can.",
+     "promptVi": "Trả lời: Được"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🙅",
+     "audio": "audio/s3.mp3",
+     "say": "No, I can't.",
+     "promptVi": "Trả lời: Không được"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🚲",
+     "audio": "audio/s4.mp3",
+     "say": "I can ride a bike.",
+     "promptVi": "Nói: Mình đi được xe đạp"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Can a fish swim?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🐟",
+     "choices": [
+      {
+       "text": "Yes, it can."
+      },
+      {
+       "text": "No, it can't."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Can a cat play the piano?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🐱🎹",
+     "choices": [
+      {
+       "text": "Yes, it can."
+      },
+      {
+       "text": "No, it can't."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍳"
+       },
+       "right": "cook",
+       "audio": "audio/w-cook.mp3"
+      },
+      {
+       "left": {
+        "img": "✏️"
+       },
+       "right": "draw",
+       "audio": "audio/w-draw.mp3"
+      },
+      {
+       "left": {
+        "img": "⛸️"
+       },
+       "right": "skate",
+       "audio": "audio/w-skate.mp3"
+      },
+      {
+       "left": {
+        "img": "🚲"
+       },
+       "right": "ride a bike",
+       "audio": "audio/w-ride-a-bike.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-play-the-guitar.mp3",
+     "choices": [
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "🎸"
+      },
+      {
+       "img": "🍳"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "id": "k-ready",
+ "strand": "A",
+ "level": "k",
+ "title": "Ready for Grade 1",
+ "titleVi": "Sẵn sàng vào lớp 1",
+ "emoji": "🎒",
+ "parentTip": "Bố mẹ chơi cùng con: cùng con soạn cặp, gọi tên \"pencil, ruler, eraser\". Tập hiệu lệnh \"Open your book! Put your hand up!\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-pencil",
+     "type": "flashcard",
+     "word": "pencil",
+     "vi": "bút chì",
+     "img": "✏️",
+     "audio": "audio/w-pencil.mp3"
+    },
+    {
+     "id": "fl-book",
+     "type": "flashcard",
+     "word": "book",
+     "vi": "quyển sách",
+     "img": "📘",
+     "audio": "audio/w-book.mp3"
+    },
+    {
+     "id": "fl-ruler",
+     "type": "flashcard",
+     "word": "ruler",
+     "vi": "thước kẻ",
+     "img": "📏",
+     "audio": "audio/w-ruler.mp3"
+    },
+    {
+     "id": "fl-eraser",
+     "type": "flashcard",
+     "word": "eraser",
+     "vi": "cục tẩy",
+     "img": "🧽",
+     "audio": "audio/w-eraser.mp3"
+    },
+    {
+     "id": "fl-school-bag",
+     "type": "flashcard",
+     "word": "school bag",
+     "vi": "cặp sách",
+     "img": "🎒",
+     "audio": "audio/w-school-bag.mp3"
+    },
+    {
+     "id": "fl-pen",
+     "type": "flashcard",
+     "word": "pen",
+     "vi": "bút mực",
+     "img": "🖊️",
+     "audio": "audio/w-pen.mp3"
+    },
+    {
+     "id": "fl-desk",
+     "type": "flashcard",
+     "word": "desk",
+     "vi": "bàn học",
+     "img": "🗄️",
+     "audio": "audio/w-desk.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "My pencil.",
+     "audio": "audio/s1.mp3",
+     "img": "✏️"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I have a book.",
+     "audio": "audio/s2.mp3",
+     "img": "📘"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Open your book.",
+     "audio": "audio/s3.mp3",
+     "img": "📖"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I'm ready!",
+     "audio": "audio/s4.mp3",
+     "img": "🎒"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Thank you, teacher.",
+     "audio": "audio/s5.mp3",
+     "img": "🙏"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "📖",
+     "text": "Open your book!",
+     "audio": "audio/t1.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-2",
+     "emoji": "📕",
+     "text": "Close your book!",
+     "audio": "audio/t2.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🙋",
+     "text": "Put your hand up!",
+     "audio": "audio/t3.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🎒",
+     "text": "Pick up your bag and go!",
+     "audio": "audio/t4.mp3",
+     "move": "waddle"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "listen",
+     "audio": "audio/w-book.mp3",
+     "choices": [
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "🧽"
+      },
+      {
+       "img": "📘"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "pl-2",
+     "type": "listen",
+     "audio": "audio/w-desk.mp3",
+     "choices": [
+      {
+       "img": "🧽"
+      },
+      {
+       "img": "🗄️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-3",
+     "type": "choice",
+     "prompt": "Where is the ruler?",
+     "promptVi": "Thước kẻ đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "🎒"
+      },
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "📏"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "pl-4",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧽"
+       },
+       "right": "eraser",
+       "audio": "audio/w-eraser.mp3"
+      },
+      {
+       "left": {
+        "img": "🎒"
+       },
+       "right": "school bag",
+       "audio": "audio/w-school-bag.mp3"
+      },
+      {
+       "left": {
+        "img": "🖊️"
+       },
+       "right": "pen",
+       "audio": "audio/w-pen.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many pencils?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "✏️",
+     "n": 6,
+     "choices": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "id": "pl-6",
+     "type": "sort",
+     "prompt": "Write or rub out?",
+     "promptVi": "Dùng để viết hay để tẩy?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "✍️ write",
+      "🧽 rub out"
+     ],
+     "items": [
+      {
+       "img": "✏️",
+       "bin": 0
+      },
+      {
+       "img": "🧽",
+       "bin": 1
+      },
+      {
+       "img": "🖊️",
+       "bin": 0
+      },
+      {
+       "img": "🧽🧽",
+       "bin": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "id": "ant-grasshopper",
+ "pack": "lib-ant-grasshopper",
+ "title": "The Ant and the Grasshopper",
+ "titleVi": "Kiến và Châu Chấu",
+ "emoji": "🐜",
+ "level": "g3",
+ "origin": "Aesop's fable",
+ "originVi": "Ngụ ngôn Aesop (Hy Lạp)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Work today, and you will have what you need tomorrow.",
+  "vi": "Hôm nay chăm chỉ thì ngày mai không thiếu thốn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "ant",
+   "vi": "con kiến",
+   "img": "🐜",
+   "audio": "audio/w-ant.mp3"
+  },
+  {
+   "word": "summer",
+   "vi": "mùa hè",
+   "img": "☀️",
+   "audio": "audio/w-summer.mp3"
+  },
+  {
+   "word": "winter",
+   "vi": "mùa đông",
+   "img": "❄️",
+   "audio": "audio/w-winter.mp3"
+  },
+  {
+   "word": "food",
+   "vi": "thức ăn",
+   "img": "🌾",
+   "audio": "audio/w-food.mp3"
+  },
+  {
+   "word": "busy",
+   "vi": "bận",
+   "img": "🏃",
+   "audio": "audio/w-busy.mp3"
+  },
+  {
+   "word": "cold",
+   "vi": "lạnh",
+   "img": "🥶",
+   "audio": "audio/w-cold.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "^☀️ 🦗 ~🎶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is summer. The sun is hot.",
+     "vi": "Mùa hè đến. Nắng thật nóng.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grasshopper sings and dances all day.",
+     "vi": "Châu Chấu hát và nhảy múa suốt ngày.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐜 🌾 🦗- ~🎶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ant works all day. She carries food to her home.",
+     "vi": "Kiến làm việc suốt ngày. Kiến tha thức ăn về tổ.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Hi, Ant! Come and play with me!",
+     "vi": "Chào Kiến! Ra chơi với mình đi!",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "sam",
+     "en": "Sorry, I can't. I'm busy. Winter is coming.",
+     "vi": "Xin lỗi, mình không chơi được. Mình bận. Mùa đông sắp đến rồi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Winter? It's a long way away! La la la!",
+     "vi": "Mùa đông á? Còn xa lắm! La la la!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "🦗 ~🥶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then winter comes. It is cold and snowy.",
+     "vi": "Rồi mùa đông đến. Trời lạnh và có tuyết.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grasshopper has no food. He is cold and hungry.",
+     "vi": "Châu Chấu không có thức ăn. Nó vừa lạnh vừa đói.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "🦗 🚪+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He knocks on Ant's door. Knock, knock!",
+     "vi": "Châu Chấu gõ cửa nhà Kiến. Cốc, cốc!",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Please help me. I'm so hungry.",
+     "vi": "Làm ơn giúp mình. Mình đói lắm.",
+     "audio": "audio/l10.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐜 🍲 🦗 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ant is kind. She gives him some food.",
+     "vi": "Kiến tốt bụng. Kiến cho Châu Chấu ít thức ăn.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "sam",
+     "en": "Next summer, work first, then play!",
+     "vi": "Mùa hè tới, hãy làm trước, chơi sau nhé!",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Thank you, Ant. I will!",
+     "vi": "Cảm ơn Kiến. Mình sẽ nhớ!",
+     "audio": "audio/l13.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ant-grasshopper-q1",
+   "type": "choice",
+   "prompt": "What does Grasshopper do in summer?",
+   "promptVi": "Châu Chấu làm gì vào mùa hè?",
+   "img": "🦗",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He works hard."
+    },
+    {
+     "text": "He sings and dances."
+    },
+    {
+     "text": "He sleeps."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ant-grasshopper-q2",
+   "type": "choice",
+   "prompt": "Why does Ant work in summer?",
+   "promptVi": "Vì sao Kiến làm việc vào mùa hè?",
+   "img": "🐜",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Because winter is coming."
+    },
+    {
+     "text": "Because she likes the sun."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ant-grasshopper-q3",
+   "type": "choice",
+   "prompt": "What happens in winter?",
+   "promptVi": "Mùa đông có chuyện gì?",
+   "img": "❄️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Grasshopper is hungry."
+    },
+    {
+     "text": "Ant is hungry."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "fable"
+}

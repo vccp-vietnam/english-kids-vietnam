@@ -1,0 +1,69 @@
+# Sinh giọng đọc Kokoro cho các câu mới trong gói nội dung, đẩy MP3 về nhánh staging rồi đăng lại /beta/.
+name: Sinh giọng đọc
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [staging]
+    paths: ['content/**/pack.json', 'tools/tts.py']
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: tts
+  cancel-in-progress: false
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: staging
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface
+          key: kokoro-v1
+      - name: Cài Kokoro
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro>=0.9.4" soundfile numpy faster-whisper num2words
+      - name: Đọc các câu mới
+        run: python tools/tts.py
+      - name: Lưu MP3 và đăng lại bản thử
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "VietKids English TTS"
+          git config user.email "actions@users.noreply.github.com"
+          git add content
+          if [ -d tools/qa ]; then git add tools/qa; fi
+          if git diff --cached --quiet; then echo "Không có gì mới"; exit 0; fi
+          git commit -m "Giọng đọc Kokoro cho câu mới"
+          # Trong lúc máy đọc, nhánh staging có thể đã có bản mới: lấy về, xếp MP3 lên trên rồi đẩy lại.
+          for i in 1 2 3 4 5; do
+            git fetch --depth=50 origin staging && git rebase FETCH_HEAD && git push origin HEAD:staging && break
+            echo "Đẩy lỗi, thử lại lần $i"; sleep $((i * 5))
+          done
+          gh workflow run deploy.yml --ref main -R "${{ github.repository }}"
+      - name: Máy nghe lại phát âm (Whisper, tối đa 40 phút mỗi lượt; lượt sau nghe tiếp)
+        continue-on-error: true
+        env:
+          QA_MINUTES: '40'
+        run: |
+          python tools/tts_qa.py
+          if [ -d tools/qa ]; then git add tools/qa; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Báo cáo máy nghe lại giọng đọc"
+          for i in 1 2 3 4 5; do
+            git fetch --depth=50 origin staging && git rebase FETCH_HEAD && git push origin HEAD:staging && break
+            sleep $((i * 5))
+          done

@@ -1,0 +1,207 @@
+{
+ "id": "fox-grapes",
+ "pack": "lib-fox-grapes",
+ "title": "The Fox and the Grapes",
+ "titleVi": "Cáo và chùm nho",
+ "emoji": "🍇",
+ "level": "g2",
+ "origin": "Aesop's fable",
+ "originVi": "Ngụ ngôn Aesop (Hy Lạp)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Don't say something is bad just because you can't get it.",
+  "vi": "Đừng chê thứ gì là dở chỉ vì mình không có được nó.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "fox",
+   "vi": "con cáo",
+   "img": "🦊",
+   "audio": "audio/w-fox.mp3"
+  },
+  {
+   "word": "grapes",
+   "vi": "quả nho",
+   "img": "🍇",
+   "audio": "audio/w-grapes.mp3"
+  },
+  {
+   "word": "jump",
+   "vi": "nhảy",
+   "img": "🤸",
+   "audio": "audio/w-jump.mp3"
+  },
+  {
+   "word": "hungry",
+   "vi": "đói",
+   "img": "😋",
+   "audio": "audio/w-hungry.mp3"
+  },
+  {
+   "word": "sour",
+   "vi": "chua",
+   "img": "🍋",
+   "audio": "audio/w-sour.mp3"
+  },
+  {
+   "word": "sweet",
+   "vi": "ngọt",
+   "img": "🍬",
+   "audio": "audio/w-sweet.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "^☀️ 🦊 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is a hot summer day.",
+     "vi": "Hôm ấy là một ngày hè nóng nực.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A fox is hungry and thirsty.",
+     "vi": "Một con cáo vừa đói vừa khát.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🌿 🍇+ 🦊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He sees some grapes on a high vine.",
+     "vi": "Cáo thấy chùm nho trên giàn cao.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are big, purple and juicy.",
+     "vi": "Nho to, tím và mọng nước.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Yum! I want those grapes!",
+     "vi": "Ngon quá! Ta muốn chùm nho kia!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🍇 🦊+ ^💫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He jumps. He can't reach them.",
+     "vi": "Cáo nhảy lên. Không với tới.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He jumps again, higher. He can't reach them.",
+     "vi": "Cáo nhảy lần nữa, cao hơn. Vẫn không với tới.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He jumps again and again. No grapes!",
+     "vi": "Cáo nhảy mãi, nhảy mãi. Chẳng được quả nào!",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🦊 ~😤 🍇-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The fox is tired. He walks away.",
+     "vi": "Cáo mệt rồi. Cáo bỏ đi.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Those grapes are sour. I don't want them!",
+     "vi": "Chùm nho đó chua lắm. Ta chẳng thèm!",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But are the grapes really sour? No! They are sweet.",
+     "vi": "Nhưng nho có chua thật không? Không! Nho ngọt lắm.",
+     "audio": "audio/l11.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "fox-grapes-q1",
+   "type": "choice",
+   "prompt": "What does the fox want?",
+   "promptVi": "Cáo muốn gì?",
+   "img": "🦊",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🍎"
+    },
+    {
+     "img": "🍇"
+    },
+    {
+     "img": "🍌"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "fox-grapes-q2",
+   "type": "choice",
+   "prompt": "Can the fox reach the grapes?",
+   "promptVi": "Cáo có với tới chùm nho không?",
+   "img": "🤸",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "👎",
+     "text": "No, he can't."
+    },
+    {
+     "img": "👍",
+     "text": "Yes, he can."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "fox-grapes-q3",
+   "type": "choice",
+   "prompt": "Why does the fox say the grapes are sour?",
+   "promptVi": "Vì sao cáo chê nho chua?",
+   "img": "🤔",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🙁",
+     "text": "He can't get them."
+    },
+    {
+     "img": "🍋",
+     "text": "He tastes them."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "fable"
+}

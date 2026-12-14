@@ -1,0 +1,494 @@
+{
+ "id": "g2-u3",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 3,
+ "title": "At the seaside",
+ "titleVi": "Ở bãi biển",
+ "emoji": "🏖️",
+ "words": [
+  {
+   "word": "sea",
+   "vi": "biển",
+   "img": "🌊",
+   "audio": "audio/w-sea.mp3",
+   "tags": []
+  },
+  {
+   "word": "sand",
+   "vi": "cát",
+   "img": "🏖️",
+   "audio": "audio/w-sand.mp3",
+   "tags": []
+  },
+  {
+   "word": "sun",
+   "vi": "mặt trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3",
+   "tags": []
+  },
+  {
+   "word": "shell",
+   "vi": "vỏ sò",
+   "img": "🐚",
+   "audio": "audio/w-shell.mp3",
+   "tags": []
+  },
+  {
+   "word": "sail",
+   "vi": "cánh buồm",
+   "img": "⛵",
+   "audio": "audio/w-sail.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Let's play on the ___.",
+  "I can see the ___."
+ ],
+ "review": "Xem ảnh đi biển, hỏi \"What can you see?\" để con nói \"I can see the sea\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "S, s, sun and sea!",
+     "Shells on the sand for you and me!",
+     "S, s, sail, sail away!",
+     "At the seaside, play all day!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-sea",
+     "type": "flashcard",
+     "word": "sea",
+     "vi": "biển",
+     "img": "🌊",
+     "audio": "audio/w-sea.mp3"
+    },
+    {
+     "id": "fc-sand",
+     "type": "flashcard",
+     "word": "sand",
+     "vi": "cát",
+     "img": "🏖️",
+     "audio": "audio/w-sand.mp3"
+    },
+    {
+     "id": "fc-sun",
+     "type": "flashcard",
+     "word": "sun",
+     "vi": "mặt trời",
+     "img": "☀️",
+     "audio": "audio/w-sun.mp3"
+    },
+    {
+     "id": "fc-shell",
+     "type": "flashcard",
+     "word": "shell",
+     "vi": "vỏ sò",
+     "img": "🐚",
+     "audio": "audio/w-shell.mp3"
+    },
+    {
+     "id": "fc-sail",
+     "type": "flashcard",
+     "word": "sail",
+     "vi": "cánh buồm",
+     "img": "⛵",
+     "audio": "audio/w-sail.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌊"
+       },
+       "right": "sea",
+       "audio": "audio/w-sea.mp3"
+      },
+      {
+       "left": {
+        "img": "🏖️"
+       },
+       "right": "sand",
+       "audio": "audio/w-sand.mp3"
+      },
+      {
+       "left": {
+        "img": "☀️"
+       },
+       "right": "sun",
+       "audio": "audio/w-sun.mp3"
+      },
+      {
+       "left": {
+        "img": "🐚"
+       },
+       "right": "shell",
+       "audio": "audio/w-shell.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-sail.mp3",
+     "choices": [
+      {
+       "img": "⛵"
+      },
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "🌊"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-sea.mp3",
+     "choices": [
+      {
+       "img": "🌊"
+      },
+      {
+       "img": "⛵"
+      },
+      {
+       "img": "🐚"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "I can see the sea!",
+     "vi": "Mình thấy biển rồi!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Let's play on the sand.",
+     "vi": "Cùng chơi trên cát nào.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Look! A shell!",
+     "vi": "Nhìn kìa! Vỏ sò!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's beautiful!",
+     "vi": "Đẹp quá!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🌊"
+      },
+      {
+       "img": "🏖️"
+      },
+      {
+       "img": "☀️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "⛵"
+      },
+      {
+       "img": "🐚"
+      },
+      {
+       "img": "🌊"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /s/ – chữ s",
+   "note": "Thổi hơi qua kẽ răng /s/: sea, sand, sun.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sea.mp3",
+     "choices": [
+      {
+       "img": "🌊",
+       "text": "sea"
+      },
+      {
+       "img": "🐚",
+       "text": "shell"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sand.mp3",
+     "choices": [
+      {
+       "img": "🚢",
+       "text": "ship"
+      },
+      {
+       "img": "🏖️",
+       "text": "sand"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-shell.mp3",
+     "choices": [
+      {
+       "img": "🐚",
+       "text": "shell"
+      },
+      {
+       "img": "🌊",
+       "text": "sea"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-ship.mp3",
+     "choices": [
+      {
+       "img": "🏖️",
+       "text": "sand"
+      },
+      {
+       "img": "🚢",
+       "text": "ship"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "☀️",
+     "audio": "audio/ps-sun.mp3",
+     "say": "sun"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👟",
+     "audio": "audio/p-shoe.mp3",
+     "say": "shoe"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🌊",
+     "audio": "audio/s1.mp3",
+     "say": "The sea.",
+     "promptVi": "Nói: Biển"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🏖️",
+     "audio": "audio/s2.mp3",
+     "say": "Let's play on the sand.",
+     "promptVi": "Rủ: Chơi trên cát nào"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "☀️",
+     "audio": "audio/s3.mp3",
+     "say": "I can see the sun.",
+     "promptVi": "Nói: Mình thấy mặt trời"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the sail?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "⛵"
+      },
+      {
+       "text": "🐚"
+      },
+      {
+       "text": "☀️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the shell?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🌊"
+      },
+      {
+       "text": "🏖️"
+      },
+      {
+       "text": "🐚"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⛵"
+       },
+       "right": "sail",
+       "audio": "audio/w-sail.mp3"
+      },
+      {
+       "left": {
+        "img": "🌊"
+       },
+       "right": "sea",
+       "audio": "audio/w-sea.mp3"
+      },
+      {
+       "left": {
+        "img": "🏖️"
+       },
+       "right": "sand",
+       "audio": "audio/w-sand.mp3"
+      },
+      {
+       "left": {
+        "img": "☀️"
+       },
+       "right": "sun",
+       "audio": "audio/w-sun.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-sun.mp3",
+     "choices": [
+      {
+       "img": "🏖️"
+      },
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "🐚"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

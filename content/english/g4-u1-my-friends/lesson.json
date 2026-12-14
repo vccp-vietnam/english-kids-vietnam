@@ -1,0 +1,551 @@
+{
+ "id": "g4-u1",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 1,
+ "title": "My friends",
+ "titleVi": "Bạn bè của em",
+ "emoji": "🌏",
+ "words": [
+  {
+   "word": "Viet Nam",
+   "vi": "Việt Nam",
+   "img": "🇻🇳",
+   "audio": "audio/w-viet-nam.mp3",
+   "tags": []
+  },
+  {
+   "word": "America",
+   "vi": "nước Mỹ",
+   "img": "🇺🇸",
+   "audio": "audio/w-america.mp3",
+   "tags": []
+  },
+  {
+   "word": "Australia",
+   "vi": "nước Úc",
+   "img": "🇦🇺",
+   "audio": "audio/w-australia.mp3",
+   "tags": []
+  },
+  {
+   "word": "Japan",
+   "vi": "Nhật Bản",
+   "img": "🇯🇵",
+   "audio": "audio/w-japan.mp3",
+   "tags": []
+  },
+  {
+   "word": "Malaysia",
+   "vi": "Ma-lai-xi-a",
+   "img": "🇲🇾",
+   "audio": "audio/w-malaysia.mp3",
+   "tags": []
+  },
+  {
+   "word": "Thailand",
+   "vi": "Thái Lan",
+   "img": "🇹🇭",
+   "audio": "audio/w-thailand.mp3",
+   "tags": []
+  },
+  {
+   "word": "Britain",
+   "vi": "nước Anh",
+   "img": "🇬🇧",
+   "audio": "audio/w-britain.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Where are you from? – I'm from ___.",
+  "Where's he / she from? – He's / She's from ___."
+ ],
+ "review": "Xem bản đồ hoặc quả địa cầu, chỉ một nước và hỏi con \"Where's he from?\" với nhân vật tưởng tượng.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Where are you from? Where are you from?",
+     "I'm from Viet Nam, come, come, come!",
+     "Where is she from? Where is she from?",
+     "She's from Japan, and here she comes!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-viet-nam",
+     "type": "flashcard",
+     "word": "Viet Nam",
+     "vi": "Việt Nam",
+     "img": "🇻🇳",
+     "audio": "audio/w-viet-nam.mp3"
+    },
+    {
+     "id": "fc-america",
+     "type": "flashcard",
+     "word": "America",
+     "vi": "nước Mỹ",
+     "img": "🇺🇸",
+     "audio": "audio/w-america.mp3"
+    },
+    {
+     "id": "fc-australia",
+     "type": "flashcard",
+     "word": "Australia",
+     "vi": "nước Úc",
+     "img": "🇦🇺",
+     "audio": "audio/w-australia.mp3"
+    },
+    {
+     "id": "fc-japan",
+     "type": "flashcard",
+     "word": "Japan",
+     "vi": "Nhật Bản",
+     "img": "🇯🇵",
+     "audio": "audio/w-japan.mp3"
+    },
+    {
+     "id": "fc-malaysia",
+     "type": "flashcard",
+     "word": "Malaysia",
+     "vi": "Ma-lai-xi-a",
+     "img": "🇲🇾",
+     "audio": "audio/w-malaysia.mp3"
+    },
+    {
+     "id": "fc-thailand",
+     "type": "flashcard",
+     "word": "Thailand",
+     "vi": "Thái Lan",
+     "img": "🇹🇭",
+     "audio": "audio/w-thailand.mp3"
+    },
+    {
+     "id": "fc-britain",
+     "type": "flashcard",
+     "word": "Britain",
+     "vi": "nước Anh",
+     "img": "🇬🇧",
+     "audio": "audio/w-britain.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🇻🇳"
+       },
+       "right": "Viet Nam",
+       "audio": "audio/w-viet-nam.mp3"
+      },
+      {
+       "left": {
+        "img": "🇺🇸"
+       },
+       "right": "America",
+       "audio": "audio/w-america.mp3"
+      },
+      {
+       "left": {
+        "img": "🇦🇺"
+       },
+       "right": "Australia",
+       "audio": "audio/w-australia.mp3"
+      },
+      {
+       "left": {
+        "img": "🇯🇵"
+       },
+       "right": "Japan",
+       "audio": "audio/w-japan.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-malaysia.mp3",
+     "choices": [
+      {
+       "img": "🇲🇾"
+      },
+      {
+       "img": "🇹🇭"
+      },
+      {
+       "img": "🇬🇧"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-thailand.mp3",
+     "choices": [
+      {
+       "img": "🇺🇸"
+      },
+      {
+       "img": "🇲🇾"
+      },
+      {
+       "img": "🇹🇭"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Hi! I'm Pu. Where are you from?",
+     "vi": "Chào bạn! Mình là Pu. Bạn đến từ đâu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'm from Australia.",
+     "vi": "Mình đến từ Úc.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Where are you from, Pu?",
+     "vi": "Còn Pu đến từ đâu?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I'm from Viet Nam.",
+     "vi": "Mình đến từ Việt Nam.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Who's that boy? Where's he from?",
+     "vi": "Bạn trai kia là ai? Bạn ấy đến từ đâu?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "That's Akio. He's from Japan.",
+     "vi": "Đó là Akio. Bạn ấy đến từ Nhật Bản.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Where",
+      "are",
+      "you",
+      "from?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "She's",
+      "from",
+      "Thailand."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🇯🇵",
+     "sentence": "He's from ___.",
+     "choices": [
+      "Japan",
+      "America"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "👧🇲🇾",
+     "sentence": "Where's ___ from? She's from Malaysia.",
+     "choices": [
+      "she",
+      "he"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Trọng âm từ",
+   "note": "Tên nước có trọng âm: a-ME-ri-ca, aus-TRA-li-a, ja-PAN. Nhấn đúng âm tiết.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-thailand.mp3",
+     "choices": [
+      {
+       "img": "🇯🇵",
+       "text": "Japan"
+      },
+      {
+       "img": "🇹🇭",
+       "text": "Thailand"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-britain.mp3",
+     "choices": [
+      {
+       "img": "🇺🇸",
+       "text": "America"
+      },
+      {
+       "img": "🇬🇧",
+       "text": "Britain"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-japan.mp3",
+     "choices": [
+      {
+       "img": "🇯🇵",
+       "text": "Japan"
+      },
+      {
+       "img": "🇹🇭",
+       "text": "Thailand"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-america.mp3",
+     "choices": [
+      {
+       "img": "🇬🇧",
+       "text": "Britain"
+      },
+      {
+       "img": "🇺🇸",
+       "text": "America"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🇻🇳",
+     "audio": "audio/p-viet-nam.mp3",
+     "say": "Viet Nam"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🇦🇺",
+     "audio": "audio/p-australia.mp3",
+     "say": "Australia"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🌏",
+     "audio": "audio/s1.mp3",
+     "say": "Where are you from?",
+     "promptVi": "Hỏi: Bạn đến từ đâu?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🇻🇳",
+     "audio": "audio/s2.mp3",
+     "say": "I'm from Viet Nam.",
+     "promptVi": "Trả lời: Mình đến từ Việt Nam"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "👧",
+     "audio": "audio/s3.mp3",
+     "say": "Where's she from?",
+     "promptVi": "Hỏi: Bạn ấy đến từ đâu?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🇺🇸",
+     "audio": "audio/s4.mp3",
+     "say": "She's from America.",
+     "promptVi": "Trả lời: Bạn ấy đến từ Mỹ"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's Tom from?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🇬🇧",
+     "choices": [
+      {
+       "text": "He's from Britain."
+      },
+      {
+       "text": "He's from Japan."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's Mai from?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🇻🇳",
+     "choices": [
+      {
+       "text": "She's from Viet Nam."
+      },
+      {
+       "text": "She's from Thailand."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🇲🇾"
+       },
+       "right": "Malaysia",
+       "audio": "audio/w-malaysia.mp3"
+      },
+      {
+       "left": {
+        "img": "🇹🇭"
+       },
+       "right": "Thailand",
+       "audio": "audio/w-thailand.mp3"
+      },
+      {
+       "left": {
+        "img": "🇬🇧"
+       },
+       "right": "Britain",
+       "audio": "audio/w-britain.mp3"
+      },
+      {
+       "left": {
+        "img": "🇻🇳"
+       },
+       "right": "Viet Nam",
+       "audio": "audio/w-viet-nam.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-australia.mp3",
+     "choices": [
+      {
+       "img": "🇬🇧"
+      },
+      {
+       "img": "🇦🇺"
+      },
+      {
+       "img": "🇻🇳"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

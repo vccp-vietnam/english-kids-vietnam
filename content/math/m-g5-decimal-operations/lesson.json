@@ -1,0 +1,342 @@
+{
+ "id": "m-g5-decimal-operations",
+ "strand": "C",
+ "grade": "g5",
+ "title": "Decimal operations",
+ "titleVi": "Phép tính số thập phân",
+ "emoji": "➕",
+ "region": "decimal-space-station",
+ "words": [
+  {
+   "word": "decimal point",
+   "vi": "dấu thập phân",
+   "img": "•",
+   "audio": "audio/w-decimal-point.mp3"
+  },
+  {
+   "word": "tenths",
+   "vi": "phần mười",
+   "img": "0.1",
+   "audio": "audio/w-tenths.mp3"
+  },
+  {
+   "word": "hundredths",
+   "vi": "phần trăm (hàng)",
+   "img": "0.01",
+   "audio": "audio/w-hundredths.mp3"
+  },
+  {
+   "word": "line up",
+   "vi": "đặt thẳng hàng",
+   "img": "📏",
+   "audio": "audio/w-line-up.mp3"
+  },
+  {
+   "word": "zero point five",
+   "vi": "không phẩy năm",
+   "img": "0.5",
+   "audio": "audio/w-zero-point-five.mp3"
+  }
+ ],
+ "patterns": [
+  "___ point ___ plus ___ point ___ is ___.",
+  "Line up the decimal points."
+ ],
+ "review": "Đọc giá xăng, cân nặng có số thập phân bằng tiếng Anh: \"three point five\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Line up the points, one by one!",
+     "Add the decimals, then you're done!",
+     "Two point five plus one point five!",
+     "That makes four, give me five!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "decimal point",
+     "vi": "dấu thập phân",
+     "img": "•",
+     "audio": "audio/w-decimal-point.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "tenths",
+     "vi": "phần mười",
+     "img": "0.1",
+     "audio": "audio/w-tenths.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "hundredths",
+     "vi": "phần trăm (hàng)",
+     "img": "0.01",
+     "audio": "audio/w-hundredths.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "line up",
+     "vi": "đặt thẳng hàng",
+     "img": "📏",
+     "audio": "audio/w-line-up.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "zero point five",
+     "vi": "không phẩy năm",
+     "img": "0.5",
+     "audio": "audio/w-zero-point-five.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "0.5"
+       },
+       "right": "zero point five"
+      },
+      {
+       "left": {
+        "text": "0.25"
+       },
+       "right": "zero point two five"
+      },
+      {
+       "left": {
+        "text": "1.2"
+       },
+       "right": "one point two"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What's 2.5 plus 1.3?",
+     "vi": "2,5 cộng 1,3 bằng bao nhiêu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Line up the decimal points. It's 3.8.",
+     "vi": "Đặt thẳng dấu thập phân. Được 3,8.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And 5 minus 1.2?",
+     "vi": "Còn 5 trừ 1,2?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "5 is 5.0. So 5.0 minus 1.2 is 3.8.",
+     "vi": "5 là 5,0. Vậy 5,0 trừ 1,2 bằng 3,8.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Line",
+      "up",
+      "the",
+      "decimal",
+      "points."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "0.7",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We say \"zero ___ seven\".",
+     "choices": [
+      "point",
+      "comma"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "0.7"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "2.5 + 1.3 = ?",
+     "choices": [
+      {
+       "text": "3.8"
+      },
+      {
+       "text": "3.5"
+      },
+      {
+       "text": "4.8"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "2.5 + 1.3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "4.6 − 2.1 = ?",
+     "choices": [
+      {
+       "text": "2.5"
+      },
+      {
+       "text": "6.7"
+      },
+      {
+       "text": "2.6"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "4.6 − 2.1"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "1.5 × 4 = ?",
+     "choices": [
+      {
+       "text": "6"
+      },
+      {
+       "text": "5.4"
+      },
+      {
+       "text": "4.5"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3",
+     "img": "1.5 × 4"
+    },
+    {
+     "id": "ch-4",
+     "type": "choice",
+     "prompt": "7.2 ÷ 2 = ?",
+     "choices": [
+      {
+       "text": "3.6"
+      },
+      {
+       "text": "3.1"
+      },
+      {
+       "text": "14.4"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-4.mp3",
+     "img": "7.2 ÷ 2"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A ribbon is 3.5 m long. Mai cuts off 1.2 m.",
+    "vi": "Dải ruy băng dài 3,5 m. Mai cắt đi 1,2 m.",
+    "img": "🎀 3.5 m ➖ 1.2 m",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "How long is the ribbon now?",
+     "choices": [
+      {
+       "text": "2.3 m"
+      },
+      {
+       "text": "4.7 m"
+      },
+      {
+       "text": "2.5 m"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "2.5 + 1.3 = 3.8",
+     "say": "Two point five plus one point three is three point eight.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "2.5 plus 1.3 is 3.8"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "•",
+     "say": "Line up the decimal points.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "line up the points"
+     ]
+    }
+   ]
+  }
+ ]
+}

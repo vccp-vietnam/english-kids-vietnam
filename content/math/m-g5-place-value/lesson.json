@@ -1,0 +1,343 @@
+{
+ "id": "m-g5-place-value",
+ "strand": "C",
+ "grade": "g5",
+ "title": "Place value review",
+ "titleVi": "Ôn số tự nhiên",
+ "emoji": "🔢",
+ "region": "decimal-space-station",
+ "words": [
+  {
+   "word": "place value",
+   "vi": "giá trị theo hàng",
+   "img": "🏷️",
+   "audio": "audio/w-place-value.mp3"
+  },
+  {
+   "word": "billion",
+   "vi": "tỉ",
+   "img": "🌍",
+   "audio": "audio/w-billion.mp3"
+  },
+  {
+   "word": "million",
+   "vi": "triệu",
+   "img": "💰",
+   "audio": "audio/w-million.mp3"
+  },
+  {
+   "word": "even number",
+   "vi": "số chẵn",
+   "img": "2️⃣",
+   "audio": "audio/w-even-number.mp3"
+  },
+  {
+   "word": "odd number",
+   "vi": "số lẻ",
+   "img": "1️⃣",
+   "audio": "audio/w-odd-number.mp3"
+  },
+  {
+   "word": "divisible by",
+   "vi": "chia hết cho",
+   "img": "➗",
+   "audio": "audio/w-divisible-by.mp3"
+  }
+ ],
+ "patterns": [
+  "___ is divisible by ___.",
+  "The digit ___ is in the ___ place."
+ ],
+ "review": "Đố con \"Is it divisible by 3?\" với số nhà, biển số xe.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Ones, tens, hundreds, thousands, more!",
+     "Millions, billions, let's explore!",
+     "Even last digit? Divide by two!",
+     "Ends in zero or five? By five, it's true!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "place value",
+     "vi": "giá trị theo hàng",
+     "img": "🏷️",
+     "audio": "audio/w-place-value.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "billion",
+     "vi": "tỉ",
+     "img": "🌍",
+     "audio": "audio/w-billion.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "million",
+     "vi": "triệu",
+     "img": "💰",
+     "audio": "audio/w-million.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "even number",
+     "vi": "số chẵn",
+     "img": "2️⃣",
+     "audio": "audio/w-even-number.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "odd number",
+     "vi": "số lẻ",
+     "img": "1️⃣",
+     "audio": "audio/w-odd-number.mp3"
+    },
+    {
+     "id": "fc-5",
+     "type": "flashcard",
+     "word": "divisible by",
+     "vi": "chia hết cho",
+     "img": "➗",
+     "audio": "audio/w-divisible-by.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "1 000 000 000"
+       },
+       "right": "one billion"
+      },
+      {
+       "left": {
+        "text": "÷ 2"
+       },
+       "right": "divisible by two"
+      },
+      {
+       "left": {
+        "text": "7"
+       },
+       "right": "odd number"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Is 2 345 divisible by 5?",
+     "vi": "2 345 có chia hết cho 5 không?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes! It ends in 5.",
+     "vi": "Có! Nó tận cùng là 5.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Is it divisible by 2?",
+     "vi": "Có chia hết cho 2 không?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "No, it's an odd number.",
+     "vi": "Không, nó là số lẻ.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "number",
+      "ends",
+      "in",
+      "five."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "120",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "120 is ___ by 2, 5 and 10.",
+     "choices": [
+      "divisible",
+      "odd"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "120"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "What is the smallest 4-digit even number?",
+     "answer": 1000,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "▢▢▢▢"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which number is divisible by 9?",
+     "choices": [
+      {
+       "text": "486"
+      },
+      {
+       "text": "485"
+      },
+      {
+       "text": "487"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "What is the value of 6 in 5 630 000?",
+     "choices": [
+      {
+       "text": "600 000"
+      },
+      {
+       "text": "60 000"
+      },
+      {
+       "text": "6 000 000"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "5 630 000"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "Which number is divisible by 2 and 5?",
+     "choices": [
+      {
+       "text": "340"
+      },
+      {
+       "text": "345"
+      },
+      {
+       "text": "342"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A city has 8 450 000 people. Another city has 1 200 000 fewer people.",
+    "vi": "Một thành phố có 8 450 000 dân. Thành phố khác ít hơn 1 200 000 người.",
+    "img": "🏙️ 8 450 000",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "How many people live in the second city?",
+     "choices": [
+      {
+       "text": "7 250 000"
+      },
+      {
+       "text": "9 650 000"
+      },
+      {
+       "text": "7 450 000"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "➗5",
+     "say": "It is divisible by five.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "divisible by 5"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "1️⃣",
+     "say": "It's an odd number.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "odd number"
+     ]
+    }
+   ]
+  }
+ ]
+}

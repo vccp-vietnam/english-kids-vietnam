@@ -1,0 +1,553 @@
+{
+ "id": "g5-u6",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 6,
+ "title": "Our school rooms",
+ "titleVi": "Các phòng ở trường",
+ "emoji": "🚪",
+ "words": [
+  {
+   "word": "art room",
+   "vi": "phòng mĩ thuật",
+   "img": "🎨",
+   "audio": "audio/w-art-room.mp3",
+   "tags": []
+  },
+  {
+   "word": "computer room",
+   "vi": "phòng máy tính",
+   "img": "💻",
+   "audio": "audio/w-computer-room.mp3",
+   "tags": []
+  },
+  {
+   "word": "music room",
+   "vi": "phòng âm nhạc",
+   "img": "🎵",
+   "audio": "audio/w-music-room.mp3",
+   "tags": []
+  },
+  {
+   "word": "library",
+   "vi": "thư viện",
+   "img": "📚",
+   "audio": "audio/w-library.mp3",
+   "tags": []
+  },
+  {
+   "word": "gym",
+   "vi": "phòng thể dục",
+   "img": "🤸",
+   "audio": "audio/w-gym.mp3",
+   "tags": []
+  },
+  {
+   "word": "first floor",
+   "vi": "tầng một",
+   "img": "1️⃣",
+   "audio": "audio/w-first-floor.mp3",
+   "tags": []
+  },
+  {
+   "word": "second floor",
+   "vi": "tầng hai",
+   "img": "2️⃣",
+   "audio": "audio/w-second-floor.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Where's the ___? – It's on the ___ floor.",
+  "Go along the corridor. Turn left / right."
+ ],
+ "review": "Nhờ con vẽ sơ đồ trường và chỉ \"The library is on the first floor\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Where's the music room? Where can it be?",
+     "It's on the second floor, come with me!",
+     "Go along the corridor, turn to the right!",
+     "Here's the art room, colourful and bright!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-art-room",
+     "type": "flashcard",
+     "word": "art room",
+     "vi": "phòng mĩ thuật",
+     "img": "🎨",
+     "audio": "audio/w-art-room.mp3"
+    },
+    {
+     "id": "fc-computer-room",
+     "type": "flashcard",
+     "word": "computer room",
+     "vi": "phòng máy tính",
+     "img": "💻",
+     "audio": "audio/w-computer-room.mp3"
+    },
+    {
+     "id": "fc-music-room",
+     "type": "flashcard",
+     "word": "music room",
+     "vi": "phòng âm nhạc",
+     "img": "🎵",
+     "audio": "audio/w-music-room.mp3"
+    },
+    {
+     "id": "fc-library",
+     "type": "flashcard",
+     "word": "library",
+     "vi": "thư viện",
+     "img": "📚",
+     "audio": "audio/w-library.mp3"
+    },
+    {
+     "id": "fc-gym",
+     "type": "flashcard",
+     "word": "gym",
+     "vi": "phòng thể dục",
+     "img": "🤸",
+     "audio": "audio/w-gym.mp3"
+    },
+    {
+     "id": "fc-first-floor",
+     "type": "flashcard",
+     "word": "first floor",
+     "vi": "tầng một",
+     "img": "1️⃣",
+     "audio": "audio/w-first-floor.mp3"
+    },
+    {
+     "id": "fc-second-floor",
+     "type": "flashcard",
+     "word": "second floor",
+     "vi": "tầng hai",
+     "img": "2️⃣",
+     "audio": "audio/w-second-floor.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎨"
+       },
+       "right": "art room",
+       "audio": "audio/w-art-room.mp3"
+      },
+      {
+       "left": {
+        "img": "💻"
+       },
+       "right": "computer room",
+       "audio": "audio/w-computer-room.mp3"
+      },
+      {
+       "left": {
+        "img": "🎵"
+       },
+       "right": "music room",
+       "audio": "audio/w-music-room.mp3"
+      },
+      {
+       "left": {
+        "img": "📚"
+       },
+       "right": "library",
+       "audio": "audio/w-library.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-gym.mp3",
+     "choices": [
+      {
+       "img": "2️⃣"
+      },
+      {
+       "img": "🤸"
+      },
+      {
+       "img": "🎨"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-first-floor.mp3",
+     "choices": [
+      {
+       "img": "1️⃣"
+      },
+      {
+       "img": "📚"
+      },
+      {
+       "img": "💻"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Excuse me, Lucky. Where's the computer room?",
+     "vi": "Xin lỗi Lucky. Phòng máy tính ở đâu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's on the second floor.",
+     "vi": "Ở tầng hai.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "How can I get there?",
+     "vi": "Làm sao để đến đó?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Go upstairs and turn left.",
+     "vi": "Lên cầu thang rồi rẽ trái.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Thanks! And where's the library?",
+     "vi": "Cảm ơn! Còn thư viện ở đâu?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's on the first floor, next to the gym.",
+     "vi": "Ở tầng một, cạnh phòng thể dục.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Where's",
+      "the",
+      "art",
+      "room?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "It's",
+      "on",
+      "the",
+      "third",
+      "floor."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "2️⃣",
+     "sentence": "It's on the ___ floor.",
+     "choices": [
+      "second",
+      "two"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "➡️",
+     "sentence": "Go along the corridor and turn ___.",
+     "choices": [
+      "right",
+      "left"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Số thứ tự",
+   "note": "first, second, third: nhớ bật âm cuối /st/, /nd/, /rd/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-first.mp3",
+     "choices": [
+      {
+       "img": "1️⃣",
+       "text": "first"
+      },
+      {
+       "img": "☝️",
+       "text": "one"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-second.mp3",
+     "choices": [
+      {
+       "img": "✌️",
+       "text": "two"
+      },
+      {
+       "img": "2️⃣",
+       "text": "second"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-one.mp3",
+     "choices": [
+      {
+       "img": "1️⃣",
+       "text": "first"
+      },
+      {
+       "img": "☝️",
+       "text": "one"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-two.mp3",
+     "choices": [
+      {
+       "img": "✌️",
+       "text": "two"
+      },
+      {
+       "img": "2️⃣",
+       "text": "second"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "3️⃣",
+     "audio": "audio/p-third.mp3",
+     "say": "third"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🥉",
+     "audio": "audio/p-three.mp3",
+     "say": "three"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🎵",
+     "audio": "audio/s1.mp3",
+     "say": "Where's the music room?",
+     "promptVi": "Hỏi: Phòng âm nhạc ở đâu?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "1️⃣",
+     "audio": "audio/s2.mp3",
+     "say": "It's on the first floor.",
+     "promptVi": "Trả lời: Ở tầng một"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🚶",
+     "audio": "audio/s3.mp3",
+     "say": "Go along the corridor.",
+     "promptVi": "Chỉ đường: Đi dọc hành lang"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "➡️",
+     "audio": "audio/s4.mp3",
+     "say": "Turn right.",
+     "promptVi": "Chỉ đường: Rẽ phải"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where do you play sports at school?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🤸",
+     "choices": [
+      {
+       "text": "In the gym."
+      },
+      {
+       "text": "In the library."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where do you use computers?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "💻",
+     "choices": [
+      {
+       "text": "In the computer room."
+      },
+      {
+       "text": "In the music room."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🤸"
+       },
+       "right": "gym",
+       "audio": "audio/w-gym.mp3"
+      },
+      {
+       "left": {
+        "img": "1️⃣"
+       },
+       "right": "first floor",
+       "audio": "audio/w-first-floor.mp3"
+      },
+      {
+       "left": {
+        "img": "2️⃣"
+       },
+       "right": "second floor",
+       "audio": "audio/w-second-floor.mp3"
+      },
+      {
+       "left": {
+        "img": "🎨"
+       },
+       "right": "art room",
+       "audio": "audio/w-art-room.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-second-floor.mp3",
+     "choices": [
+      {
+       "img": "2️⃣"
+      },
+      {
+       "img": "🎨"
+      },
+      {
+       "img": "📚"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

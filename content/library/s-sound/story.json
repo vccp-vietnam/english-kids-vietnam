@@ -1,0 +1,197 @@
+{
+ "id": "s-sound",
+ "pack": "lib-s-sound",
+ "title": "How Do We Hear?",
+ "titleVi": "Vì sao ta nghe được?",
+ "emoji": "🔊",
+ "level": "g5",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Sound is made when things vibrate. It travels to our ears.",
+  "vi": "Âm thanh sinh ra khi vật rung động. Nó truyền tới tai ta.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "sound",
+   "vi": "âm thanh",
+   "img": "🔊",
+   "audio": "audio/w-sound.mp3"
+  },
+  {
+   "word": "vibrate",
+   "vi": "rung",
+   "img": "〰️",
+   "audio": "audio/w-vibrate.mp3"
+  },
+  {
+   "word": "ear",
+   "vi": "tai",
+   "img": "👂",
+   "audio": "audio/w-ear.mp3"
+  },
+  {
+   "word": "drum",
+   "vi": "cái trống",
+   "img": "🥁",
+   "audio": "audio/w-drum.mp3"
+  },
+  {
+   "word": "loud",
+   "vi": "to",
+   "img": "📢",
+   "audio": "audio/w-loud.mp3"
+  },
+  {
+   "word": "quiet",
+   "vi": "nhỏ/yên lặng",
+   "img": "🤫",
+   "audio": "audio/w-quiet.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "@lucky 🥁+ ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky played the drum. Boom, boom! Pu covered his ears.",
+     "vi": "Lucky chơi trống. Bùm, bùm! Pu bịt tai lại.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Pu put some rice on the drum. When Lucky hit it, the rice jumped.",
+     "vi": "Pu đặt ít hạt gạo lên mặt trống. Khi Lucky đánh, hạt gạo nảy lên.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu ~💡 @lucky",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "See? The drum vibrates. That makes the sound.",
+     "vi": "Thấy chưa? Mặt trống rung. Chính nó tạo ra âm thanh.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The vibrations travel through the air like waves, all the way into our ears.",
+     "vi": "Rung động truyền qua không khí như những con sóng, vào tận tai ta.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@lucky 🥫 🧵 🥫 @pu",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They made a phone with two cans and a string. The sound traveled along the string.",
+     "vi": "Hai bạn làm điện thoại bằng hai lon và một sợi dây. Âm thanh truyền theo sợi dây.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Did you know? In space there is no air, so sound cannot travel. Space is silent!",
+     "vi": "Con có biết? Ngoài vũ trụ không có không khí nên âm thanh không truyền được. Vũ trụ im lặng!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@lucky ~🤫 🥁 @pu ~😌",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Now I will play quietly. Your ears are important too!",
+     "vi": "Giờ tớ sẽ chơi nhỏ thôi. Tai cậu cũng quan trọng mà!",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sound travels faster in water than in air. Whales can hear each other from very far away.",
+     "vi": "Âm thanh đi trong nước nhanh hơn trong không khí. Cá voi nghe thấy nhau từ rất xa.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Very loud sounds can hurt our ears. Turn the music down and protect your hearing.",
+     "vi": "Âm thanh quá to có thể làm hại tai. Hãy vặn nhỏ nhạc và bảo vệ thính giác nhé.",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-sound-q1",
+   "type": "choice",
+   "prompt": "What makes sound?",
+   "promptVi": "Cái gì tạo ra âm thanh?",
+   "img": "🔊",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Things that vibrate."
+    },
+    {
+     "text": "Things that are heavy."
+    },
+    {
+     "text": "Things that are cold."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-sound-q2",
+   "type": "choice",
+   "prompt": "Why did the rice jump?",
+   "promptVi": "Vì sao hạt gạo nảy lên?",
+   "img": "🍚",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The wind blew."
+    },
+    {
+     "text": "The drum vibrated."
+    },
+    {
+     "text": "Pu jumped."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-sound-q3",
+   "type": "choice",
+   "prompt": "Why is space silent?",
+   "promptVi": "Vì sao vũ trụ im lặng?",
+   "img": "🧑‍🚀",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "There is no air."
+    },
+    {
+     "text": "It is too big."
+    },
+    {
+     "text": "It is too dark."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

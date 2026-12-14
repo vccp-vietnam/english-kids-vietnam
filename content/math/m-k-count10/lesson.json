@@ -1,0 +1,310 @@
+{
+ "id": "m-k-count10",
+ "strand": "C",
+ "grade": "k",
+ "title": "Count to 10",
+ "titleVi": "Đếm đến 10",
+ "emoji": "🔟",
+ "region": "counting-cove",
+ "words": [
+  {
+   "word": "six",
+   "vi": "số 6",
+   "img": "🍓🍓🍓🍓🍓🍓",
+   "audio": "audio/w-six.mp3"
+  },
+  {
+   "word": "seven",
+   "vi": "số 7",
+   "img": "⭐⭐⭐⭐⭐⭐⭐",
+   "audio": "audio/w-seven.mp3"
+  },
+  {
+   "word": "eight",
+   "vi": "số 8",
+   "img": "🐞🐞🐞🐞🐞🐞🐞🐞",
+   "audio": "audio/w-eight.mp3"
+  },
+  {
+   "word": "nine",
+   "vi": "số 9",
+   "img": "🎈🎈🎈🎈🎈🎈🎈🎈🎈",
+   "audio": "audio/w-nine.mp3"
+  },
+  {
+   "word": "ten",
+   "vi": "số 10",
+   "img": "🖐️🖐️",
+   "audio": "audio/w-ten.mp3"
+  }
+ ],
+ "patterns": [
+  "How many ___? – Ten ___!",
+  "Let's count to ten."
+ ],
+ "review": "Đếm cùng con đến 10 khi leo cầu thang, xếp đũa, nhặt đồ chơi.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "One, two, three, four, five,",
+     "Six, seven, eight, nine, ten!",
+     "Ten little fingers, count again!",
+     "One, two, three, my counting friend!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "six",
+     "vi": "số 6",
+     "img": "🍓🍓🍓🍓🍓🍓",
+     "audio": "audio/w-six.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "seven",
+     "vi": "số 7",
+     "img": "⭐⭐⭐⭐⭐⭐⭐",
+     "audio": "audio/w-seven.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "eight",
+     "vi": "số 8",
+     "img": "🐞🐞🐞🐞🐞🐞🐞🐞",
+     "audio": "audio/w-eight.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "nine",
+     "vi": "số 9",
+     "img": "🎈🎈🎈🎈🎈🎈🎈🎈🎈",
+     "audio": "audio/w-nine.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "ten",
+     "vi": "số 10",
+     "img": "🖐️🖐️",
+     "audio": "audio/w-ten.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "6"
+       },
+       "right": "six"
+      },
+      {
+       "left": {
+        "text": "8"
+       },
+       "right": "eight"
+      },
+      {
+       "left": {
+        "text": "10"
+       },
+       "right": "ten"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "How many balloons?",
+     "vi": "Có bao nhiêu quả bóng bay?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "One, two, three... nine! Nine balloons!",
+     "vi": "Một, hai, ba... chín! Chín quả bóng!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "One more. How many now?",
+     "vi": "Thêm một quả. Bây giờ có mấy?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Ten! Ten balloons!",
+     "vi": "Mười! Mười quả bóng!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "I",
+      "can",
+      "count",
+      "to",
+      "ten."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "How many fingers?",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I have ___ fingers.",
+     "choices": [
+      "ten",
+      "six"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🖐️🖐️"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many strawberries?",
+     "answer": 6,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🍓🍓🍓🍓🍓🍓"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "How many stars?",
+     "answer": 8,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "⭐⭐⭐⭐⭐⭐⭐⭐"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which number is seven?",
+     "choices": [
+      {
+       "text": "7"
+      },
+      {
+       "text": "9"
+      },
+      {
+       "text": "6"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "How many ladybirds?",
+     "choices": [
+      {
+       "text": "8"
+      },
+      {
+       "text": "9"
+      },
+      {
+       "text": "10"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "🐞🐞🐞🐞🐞🐞🐞🐞🐞"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Mai has 7 sweets. Mum gives her 1 more.",
+    "vi": "Mai có 7 cái kẹo. Mẹ cho thêm 1 cái.",
+    "img": "🍬🍬🍬🍬🍬🍬🍬 ➕ 🍬",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many sweets does Mai have now?",
+     "answer": 8,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🔟",
+     "say": "One, two, three, four, five, six, seven, eight, nine, ten.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "count to ten",
+      "1 2 3 4 5 6 7 8 9 10"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🖐️🖐️",
+     "say": "Ten fingers.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "10 fingers",
+      "ten"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "id": "m-g1-left-right",
+ "strand": "C",
+ "grade": "g1",
+ "title": "Left, right, above, below",
+ "titleVi": "Trái, phải, trên, dưới",
+ "emoji": "🧭",
+ "region": "number-garden",
+ "words": [
+  {
+   "word": "left",
+   "vi": "bên trái",
+   "img": "⬅️",
+   "audio": "audio/w-left.mp3"
+  },
+  {
+   "word": "right",
+   "vi": "bên phải",
+   "img": "➡️",
+   "audio": "audio/w-right.mp3"
+  },
+  {
+   "word": "above",
+   "vi": "ở trên",
+   "img": "⬆️",
+   "audio": "audio/w-above.mp3"
+  },
+  {
+   "word": "below",
+   "vi": "ở dưới",
+   "img": "⬇️",
+   "audio": "audio/w-below.mp3"
+  },
+  {
+   "word": "between",
+   "vi": "ở giữa",
+   "img": "↔️",
+   "audio": "audio/w-between.mp3"
+  }
+ ],
+ "patterns": [
+  "The ___ is on the left / right of the ___.",
+  "The ___ is above / below the ___."
+ ],
+ "review": "Chơi \"Raise your left hand! Touch your right ear!\" để con nhớ trái – phải.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Left hand up, right hand up!",
+     "Above my head, below my cup!",
+     "Turn to the left, turn to the right!",
+     "Position words, I get them right!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "left",
+     "vi": "bên trái",
+     "img": "⬅️",
+     "audio": "audio/w-left.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "right",
+     "vi": "bên phải",
+     "img": "➡️",
+     "audio": "audio/w-right.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "above",
+     "vi": "ở trên",
+     "img": "⬆️",
+     "audio": "audio/w-above.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "below",
+     "vi": "ở dưới",
+     "img": "⬇️",
+     "audio": "audio/w-below.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "between",
+     "vi": "ở giữa",
+     "img": "↔️",
+     "audio": "audio/w-between.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "⬅️"
+       },
+       "right": "left"
+      },
+      {
+       "left": {
+        "text": "➡️"
+       },
+       "right": "right"
+      },
+      {
+       "left": {
+        "text": "⬆️"
+       },
+       "right": "above"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Where is the cat?",
+     "vi": "Con mèo ở đâu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's on the left of the dog.",
+     "vi": "Nó ở bên trái con chó.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Where is the bird?",
+     "vi": "Con chim ở đâu?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's above the tree.",
+     "vi": "Nó ở phía trên cái cây.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "bird",
+      "is",
+      "above",
+      "the",
+      "tree."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The cat is on the ___ of the dog.",
+     "choices": [
+      "left",
+      "right"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🐱🐶"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "🍎🍌 Where is the banana?",
+     "choices": [
+      {
+       "text": "on the right of the apple"
+      },
+      {
+       "text": "on the left of the apple"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🍎🍌"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "☁️ above 🏠. Where is the cloud?",
+     "choices": [
+      {
+       "text": "above the house"
+      },
+      {
+       "text": "below the house"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "☁️🏠"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "🐟 below 🚤. Where is the fish?",
+     "choices": [
+      {
+       "text": "below the boat"
+      },
+      {
+       "text": "above the boat"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3",
+     "img": "🚤🐟"
+    },
+    {
+     "id": "ch-4",
+     "type": "choice",
+     "prompt": "🐰🥕🐻 What is between the rabbit and the bear?",
+     "choices": [
+      {
+       "text": "the carrot"
+      },
+      {
+       "text": "the rabbit"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-4.mp3",
+     "img": "🐰🥕🐻"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Three friends sit in a row: Mai, Nam and Lan. Nam sits between Mai and Lan.",
+    "vi": "Ba bạn ngồi thành hàng: Mai, Nam và Lan. Nam ngồi giữa Mai và Lan.",
+    "img": "👧👦👧",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "Who sits between Mai and Lan?",
+     "choices": [
+      {
+       "text": "Nam"
+      },
+      {
+       "text": "Mai"
+      },
+      {
+       "text": "Lan"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "⬅️🐱",
+     "say": "The cat is on the left.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "left",
+      "on the left"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🐦🌳",
+     "say": "The bird is above the tree.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "above the tree"
+     ]
+    }
+   ]
+  }
+ ]
+}

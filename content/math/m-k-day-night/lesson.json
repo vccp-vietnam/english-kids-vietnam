@@ -1,0 +1,327 @@
+{
+ "id": "m-k-day-night",
+ "strand": "C",
+ "grade": "k",
+ "title": "Day and night",
+ "titleVi": "Ngày và đêm",
+ "emoji": "🌗",
+ "region": "counting-cove",
+ "words": [
+  {
+   "word": "day",
+   "vi": "ban ngày",
+   "img": "☀️",
+   "audio": "audio/w-day.mp3"
+  },
+  {
+   "word": "night",
+   "vi": "ban đêm",
+   "img": "🌙",
+   "audio": "audio/w-night.mp3"
+  },
+  {
+   "word": "morning",
+   "vi": "buổi sáng",
+   "img": "🌅",
+   "audio": "audio/w-morning.mp3"
+  },
+  {
+   "word": "evening",
+   "vi": "buổi tối",
+   "img": "🌆",
+   "audio": "audio/w-evening.mp3"
+  },
+  {
+   "word": "sleep",
+   "vi": "ngủ",
+   "img": "😴",
+   "audio": "audio/w-sleep.mp3"
+  }
+ ],
+ "patterns": [
+  "Is it day or night? – It's ___.",
+  "Good morning! / Good night!"
+ ],
+ "review": "Mỗi sáng chào con \"Good morning!\", tối chào \"Good night!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "In the morning, the sun comes up!",
+     "In the day, I play and run!",
+     "In the evening, the sun goes down!",
+     "At night, I sleep, the moon is round!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "day",
+     "vi": "ban ngày",
+     "img": "☀️",
+     "audio": "audio/w-day.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "night",
+     "vi": "ban đêm",
+     "img": "🌙",
+     "audio": "audio/w-night.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "morning",
+     "vi": "buổi sáng",
+     "img": "🌅",
+     "audio": "audio/w-morning.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "evening",
+     "vi": "buổi tối",
+     "img": "🌆",
+     "audio": "audio/w-evening.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "sleep",
+     "vi": "ngủ",
+     "img": "😴",
+     "audio": "audio/w-sleep.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "☀️"
+       },
+       "right": "day"
+      },
+      {
+       "left": {
+        "text": "🌙"
+       },
+       "right": "night"
+      },
+      {
+       "left": {
+        "text": "🌅"
+       },
+       "right": "morning"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Good morning, Lucky!",
+     "vi": "Chào buổi sáng Lucky!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Good morning! It's day. Let's play!",
+     "vi": "Chào buổi sáng! Trời sáng rồi. Đi chơi thôi!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look, the moon! It's night.",
+     "vi": "Nhìn kìa, mặt trăng! Trời tối rồi.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Good night! Time to sleep.",
+     "vi": "Chúc ngủ ngon! Đến giờ ngủ rồi.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "I",
+      "sleep",
+      "at",
+      "night."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "The sun is up.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It's ___.",
+     "choices": [
+      "day",
+      "night"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "☀️"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Is it day or night?",
+     "choices": [
+      {
+       "text": "day"
+      },
+      {
+       "text": "night"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🌙⭐"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Is it day or night?",
+     "choices": [
+      {
+       "text": "day"
+      },
+      {
+       "text": "night"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "☀️🏃"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "When do you sleep?",
+     "choices": [
+      {
+       "text": "at night"
+      },
+      {
+       "text": "in the morning"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3",
+     "img": "😴"
+    },
+    {
+     "id": "ch-4",
+     "type": "choice",
+     "prompt": "When do you have breakfast?",
+     "choices": [
+      {
+       "text": "in the morning"
+      },
+      {
+       "text": "at night"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-4.mp3",
+     "img": "🥣"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "The moon and stars are in the sky. Bo is in bed.",
+    "vi": "Mặt trăng và sao trên trời. Bo nằm trên giường.",
+    "img": "🌙⭐🛏️",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "Is it day or night?",
+     "choices": [
+      {
+       "text": "night"
+      },
+      {
+       "text": "day"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "☀️",
+     "say": "It's day.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "day",
+      "it is day"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🌙",
+     "say": "Good night!",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "good night"
+     ]
+    }
+   ]
+  }
+ ]
+}

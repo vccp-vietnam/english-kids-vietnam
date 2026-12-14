@@ -1,0 +1,546 @@
+{
+ "id": "g5-u15",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 15,
+ "title": "Our health",
+ "titleVi": "Sức khỏe của chúng mình",
+ "emoji": "🤒",
+ "words": [
+  {
+   "word": "headache",
+   "vi": "đau đầu",
+   "img": "🤕",
+   "audio": "audio/w-headache.mp3",
+   "tags": []
+  },
+  {
+   "word": "toothache",
+   "vi": "đau răng",
+   "img": "🦷",
+   "audio": "audio/w-toothache.mp3",
+   "tags": []
+  },
+  {
+   "word": "earache",
+   "vi": "đau tai",
+   "img": "👂",
+   "audio": "audio/w-earache.mp3",
+   "tags": []
+  },
+  {
+   "word": "sore throat",
+   "vi": "đau họng",
+   "img": "😷",
+   "audio": "audio/w-sore-throat.mp3",
+   "tags": []
+  },
+  {
+   "word": "fever",
+   "vi": "sốt",
+   "img": "🤒",
+   "audio": "audio/w-fever.mp3",
+   "tags": []
+  },
+  {
+   "word": "stomach ache",
+   "vi": "đau bụng",
+   "img": "🤢",
+   "audio": "audio/w-stomach-ache.mp3",
+   "tags": []
+  },
+  {
+   "word": "doctor",
+   "vi": "bác sĩ",
+   "img": "🧑‍⚕️",
+   "audio": "audio/w-doctor.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What's the matter? – I have a ___.",
+  "You should ___. / You shouldn't ___."
+ ],
+ "review": "Chơi đóng vai bác sĩ: con hỏi \"What's the matter?\" và khuyên \"You should…\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What's the matter? What's the matter?",
+     "I have a headache, oh dear me!",
+     "You should rest, you should see the doctor!",
+     "Get well soon, happy you'll be!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-headache",
+     "type": "flashcard",
+     "word": "headache",
+     "vi": "đau đầu",
+     "img": "🤕",
+     "audio": "audio/w-headache.mp3"
+    },
+    {
+     "id": "fc-toothache",
+     "type": "flashcard",
+     "word": "toothache",
+     "vi": "đau răng",
+     "img": "🦷",
+     "audio": "audio/w-toothache.mp3"
+    },
+    {
+     "id": "fc-earache",
+     "type": "flashcard",
+     "word": "earache",
+     "vi": "đau tai",
+     "img": "👂",
+     "audio": "audio/w-earache.mp3"
+    },
+    {
+     "id": "fc-sore-throat",
+     "type": "flashcard",
+     "word": "sore throat",
+     "vi": "đau họng",
+     "img": "😷",
+     "audio": "audio/w-sore-throat.mp3"
+    },
+    {
+     "id": "fc-fever",
+     "type": "flashcard",
+     "word": "fever",
+     "vi": "sốt",
+     "img": "🤒",
+     "audio": "audio/w-fever.mp3"
+    },
+    {
+     "id": "fc-stomach-ache",
+     "type": "flashcard",
+     "word": "stomach ache",
+     "vi": "đau bụng",
+     "img": "🤢",
+     "audio": "audio/w-stomach-ache.mp3"
+    },
+    {
+     "id": "fc-doctor",
+     "type": "flashcard",
+     "word": "doctor",
+     "vi": "bác sĩ",
+     "img": "🧑‍⚕️",
+     "audio": "audio/w-doctor.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🤕"
+       },
+       "right": "headache",
+       "audio": "audio/w-headache.mp3"
+      },
+      {
+       "left": {
+        "img": "🦷"
+       },
+       "right": "toothache",
+       "audio": "audio/w-toothache.mp3"
+      },
+      {
+       "left": {
+        "img": "👂"
+       },
+       "right": "earache",
+       "audio": "audio/w-earache.mp3"
+      },
+      {
+       "left": {
+        "img": "😷"
+       },
+       "right": "sore throat",
+       "audio": "audio/w-sore-throat.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-fever.mp3",
+     "choices": [
+      {
+       "img": "😷"
+      },
+      {
+       "img": "🤒"
+      },
+      {
+       "img": "🤢"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-stomach-ache.mp3",
+     "choices": [
+      {
+       "img": "🤢"
+      },
+      {
+       "img": "😷"
+      },
+      {
+       "img": "🤕"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "What's the matter, Pu?",
+     "vi": "Pu bị sao thế?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I have a toothache.",
+     "vi": "Mình bị đau răng.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "You should go to the dentist.",
+     "vi": "Bạn nên đi nha sĩ.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And you shouldn't eat sweets.",
+     "vi": "Và bạn không nên ăn kẹo.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "OK. Thank you, Lucky.",
+     "vi": "Được. Cảm ơn Lucky.",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What's",
+      "the",
+      "matter?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "You",
+      "should",
+      "see",
+      "a",
+      "doctor."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🤒",
+     "sentence": "I have a ___.",
+     "choices": [
+      "fever",
+      "fast food"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🍬🙅",
+     "sentence": "You ___ eat sweets.",
+     "choices": [
+      "shouldn't",
+      "should"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /eɪ/ trong \"-ache\"",
+   "note": "headache, toothache: ache đọc /eɪk/, không đọc \"a-chê\".",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-headache.mp3",
+     "choices": [
+      {
+       "img": "🙆",
+       "text": "head"
+      },
+      {
+       "img": "🤕",
+       "text": "headache"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-toothache.mp3",
+     "choices": [
+      {
+       "img": "🛏️",
+       "text": "bed"
+      },
+      {
+       "img": "🦷",
+       "text": "toothache"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-head.mp3",
+     "choices": [
+      {
+       "img": "🙆",
+       "text": "head"
+      },
+      {
+       "img": "🤕",
+       "text": "headache"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-bed.mp3",
+     "choices": [
+      {
+       "img": "🦷",
+       "text": "toothache"
+      },
+      {
+       "img": "🛏️",
+       "text": "bed"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🎂",
+     "audio": "audio/p-cake.mp3",
+     "say": "cake"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🔴",
+     "audio": "audio/p-red.mp3",
+     "say": "red"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s1.mp3",
+     "say": "What's the matter?",
+     "promptVi": "Hỏi: Bạn bị sao thế?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "😷",
+     "audio": "audio/s2.mp3",
+     "say": "I have a sore throat.",
+     "promptVi": "Trả lời: Mình bị đau họng"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🍵",
+     "audio": "audio/s3.mp3",
+     "say": "You should drink warm water.",
+     "promptVi": "Khuyên: Bạn nên uống nước ấm"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🧑‍⚕️",
+     "audio": "audio/s4.mp3",
+     "say": "You should see a doctor.",
+     "promptVi": "Khuyên: Bạn nên đi khám bác sĩ"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "He has a toothache. What should he do?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🦷",
+     "choices": [
+      {
+       "text": "He should see a dentist."
+      },
+      {
+       "text": "He should eat sweets."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What's the matter with her?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "👧🤕",
+     "choices": [
+      {
+       "text": "She has a headache."
+      },
+      {
+       "text": "She has a stomach ache."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🤒"
+       },
+       "right": "fever",
+       "audio": "audio/w-fever.mp3"
+      },
+      {
+       "left": {
+        "img": "🤢"
+       },
+       "right": "stomach ache",
+       "audio": "audio/w-stomach-ache.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍⚕️"
+       },
+       "right": "doctor",
+       "audio": "audio/w-doctor.mp3"
+      },
+      {
+       "left": {
+        "img": "🤕"
+       },
+       "right": "headache",
+       "audio": "audio/w-headache.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-toothache.mp3",
+     "choices": [
+      {
+       "img": "🤕"
+      },
+      {
+       "img": "🤢"
+      },
+      {
+       "img": "🦷"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "id": "m-g5-speed",
+ "strand": "C",
+ "grade": "g5",
+ "title": "Speed, distance, time",
+ "titleVi": "Vận tốc, quãng đường, thời gian",
+ "emoji": "🚗",
+ "region": "decimal-space-station",
+ "words": [
+  {
+   "word": "speed",
+   "vi": "vận tốc",
+   "img": "🚀",
+   "audio": "audio/w-speed.mp3"
+  },
+  {
+   "word": "distance",
+   "vi": "quãng đường",
+   "img": "🛣️",
+   "audio": "audio/w-distance.mp3"
+  },
+  {
+   "word": "time",
+   "vi": "thời gian",
+   "img": "⏱️",
+   "audio": "audio/w-time.mp3"
+  },
+  {
+   "word": "kilometres per hour",
+   "vi": "ki-lô-mét trên giờ",
+   "img": "km/h",
+   "audio": "audio/w-kilometres-per-hour.mp3"
+  },
+  {
+   "word": "hour",
+   "vi": "giờ",
+   "img": "🕐",
+   "audio": "audio/w-hour.mp3"
+  }
+ ],
+ "patterns": [
+  "Distance = speed × time.",
+  "The speed is ___ kilometres per hour."
+ ],
+ "review": "Trên đường đi, đọc biển tốc độ và hỏi con \"How far in one hour?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Distance equals speed times time!",
+     "Speed is distance over time, that's the rhyme!",
+     "Kilometres per hour on the road!",
+     "Speed, distance, time, crack the code!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "speed",
+     "vi": "vận tốc",
+     "img": "🚀",
+     "audio": "audio/w-speed.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "distance",
+     "vi": "quãng đường",
+     "img": "🛣️",
+     "audio": "audio/w-distance.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "time",
+     "vi": "thời gian",
+     "img": "⏱️",
+     "audio": "audio/w-time.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "kilometres per hour",
+     "vi": "ki-lô-mét trên giờ",
+     "img": "km/h",
+     "audio": "audio/w-kilometres-per-hour.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "hour",
+     "vi": "giờ",
+     "img": "🕐",
+     "audio": "audio/w-hour.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "km/h"
+       },
+       "right": "kilometres per hour"
+      },
+      {
+       "left": {
+        "text": "s"
+       },
+       "right": "distance"
+      },
+      {
+       "left": {
+        "text": "t"
+       },
+       "right": "time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "The car goes at 60 kilometres per hour.",
+     "vi": "Ô tô đi với vận tốc 60 ki-lô-mét một giờ.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "How far does it go in 2 hours?",
+     "vi": "Trong 2 giờ nó đi được bao xa?",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "60 times 2 is 120 kilometres.",
+     "vi": "60 nhân 2 bằng 120 ki-lô-mét.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Distance equals speed times time!",
+     "vi": "Quãng đường bằng vận tốc nhân thời gian!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Distance",
+      "equals",
+      "speed",
+      "times",
+      "time."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "s = v × t",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Distance equals speed times ___.",
+     "choices": [
+      "time",
+      "height"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🚗"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "Speed 40 km/h, time 3 hours. Distance (km)?",
+     "answer": 120,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🚗 40 × 3"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "Distance 150 km, time 3 hours. Speed (km/h)?",
+     "answer": 50,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "🚆 150 ÷ 3"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "Distance 90 km, speed 45 km/h. Time (hours)?",
+     "answer": 2,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "🚌 90 ÷ 45"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which is faster?",
+     "choices": [
+      {
+       "text": "60 km/h"
+      },
+      {
+       "text": "45 km/h"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Nam cycles at 12 km/h for 2 hours.",
+    "vi": "Nam đạp xe với vận tốc 12 km/h trong 2 giờ.",
+    "img": "🚲 12 km/h × 2 h",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many kilometres does Nam cycle?",
+     "answer": 24,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "s = v × t",
+     "say": "Distance equals speed times time.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "distance equals speed times time"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "60 km/h",
+     "say": "The speed is sixty kilometres per hour.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "60 kilometres per hour"
+     ]
+    }
+   ]
+  }
+ ]
+}

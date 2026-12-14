@@ -1,0 +1,494 @@
+{
+ "id": "g2-u7",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 7,
+ "title": "In the kitchen",
+ "titleVi": "Trong bếp",
+ "emoji": "🍯",
+ "words": [
+  {
+   "word": "jam",
+   "vi": "mứt",
+   "img": "🍯",
+   "audio": "audio/w-jam.mp3",
+   "tags": []
+  },
+  {
+   "word": "jelly",
+   "vi": "thạch",
+   "img": "🍮",
+   "audio": "audio/w-jelly.mp3",
+   "tags": []
+  },
+  {
+   "word": "juice",
+   "vi": "nước ép",
+   "img": "🧃",
+   "audio": "audio/w-juice.mp3",
+   "tags": []
+  },
+  {
+   "word": "jug",
+   "vi": "cái bình",
+   "img": "🫗",
+   "audio": "audio/w-jug.mp3",
+   "tags": []
+  },
+  {
+   "word": "bread",
+   "vi": "bánh mì",
+   "img": "🍞",
+   "audio": "audio/w-bread.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "I want some ___.",
+  "Can I have some ___?"
+ ],
+ "review": "Bữa sáng, con nói \"I want some …\" để xin món mình thích.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "J, j, jam on bread!",
+     "J, j, jelly, wobbly, red!",
+     "J, j, juice in a jug!",
+     "Yummy, yummy, glug, glug, glug!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-jam",
+     "type": "flashcard",
+     "word": "jam",
+     "vi": "mứt",
+     "img": "🍯",
+     "audio": "audio/w-jam.mp3"
+    },
+    {
+     "id": "fc-jelly",
+     "type": "flashcard",
+     "word": "jelly",
+     "vi": "thạch",
+     "img": "🍮",
+     "audio": "audio/w-jelly.mp3"
+    },
+    {
+     "id": "fc-juice",
+     "type": "flashcard",
+     "word": "juice",
+     "vi": "nước ép",
+     "img": "🧃",
+     "audio": "audio/w-juice.mp3"
+    },
+    {
+     "id": "fc-jug",
+     "type": "flashcard",
+     "word": "jug",
+     "vi": "cái bình",
+     "img": "🫗",
+     "audio": "audio/w-jug.mp3"
+    },
+    {
+     "id": "fc-bread",
+     "type": "flashcard",
+     "word": "bread",
+     "vi": "bánh mì",
+     "img": "🍞",
+     "audio": "audio/w-bread.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍯"
+       },
+       "right": "jam",
+       "audio": "audio/w-jam.mp3"
+      },
+      {
+       "left": {
+        "img": "🍮"
+       },
+       "right": "jelly",
+       "audio": "audio/w-jelly.mp3"
+      },
+      {
+       "left": {
+        "img": "🧃"
+       },
+       "right": "juice",
+       "audio": "audio/w-juice.mp3"
+      },
+      {
+       "left": {
+        "img": "🫗"
+       },
+       "right": "jug",
+       "audio": "audio/w-jug.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-bread.mp3",
+     "choices": [
+      {
+       "img": "🍞"
+      },
+      {
+       "img": "🫗"
+      },
+      {
+       "img": "🍯"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-jam.mp3",
+     "choices": [
+      {
+       "img": "🍯"
+      },
+      {
+       "img": "🧃"
+      },
+      {
+       "img": "🍞"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "I want some juice.",
+     "vi": "Mình muốn uống nước ép.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Here's the jug.",
+     "vi": "Bình đây.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Can I have some jam?",
+     "vi": "Cho mình ít mứt nhé?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Sure! Jam on bread!",
+     "vi": "Được! Mứt phết bánh mì!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🍯"
+      },
+      {
+       "img": "🧃"
+      },
+      {
+       "img": "🍮"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🍞"
+      },
+      {
+       "img": "🧃"
+      },
+      {
+       "img": "🍮"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /dʒ/ – chữ j",
+   "note": "Âm /dʒ/ rung: jam, jelly, juice.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-jam.mp3",
+     "choices": [
+      {
+       "img": "🍯",
+       "text": "jam"
+      },
+      {
+       "img": "🍟",
+       "text": "chips"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-jelly.mp3",
+     "choices": [
+      {
+       "img": "🍗",
+       "text": "chicken"
+      },
+      {
+       "img": "🍮",
+       "text": "jelly"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-chips.mp3",
+     "choices": [
+      {
+       "img": "🍯",
+       "text": "jam"
+      },
+      {
+       "img": "🍟",
+       "text": "chips"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-chicken.mp3",
+     "choices": [
+      {
+       "img": "🍗",
+       "text": "chicken"
+      },
+      {
+       "img": "🍮",
+       "text": "jelly"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🧃",
+     "audio": "audio/ps-juice.mp3",
+     "say": "juice"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🧀",
+     "audio": "audio/p-cheese.mp3",
+     "say": "cheese"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🍯",
+     "audio": "audio/s1.mp3",
+     "say": "Jam.",
+     "promptVi": "Nói: Mứt"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🧃",
+     "audio": "audio/s2.mp3",
+     "say": "I want some juice.",
+     "promptVi": "Nói: Mình muốn uống nước ép"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🍮",
+     "audio": "audio/s3.mp3",
+     "say": "Can I have some jelly?",
+     "promptVi": "Hỏi: Cho mình ít thạch nhé?"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the jug?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🫗"
+      },
+      {
+       "text": "🧃"
+      },
+      {
+       "text": "🍯"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the bread?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🍮"
+      },
+      {
+       "text": "🍞"
+      },
+      {
+       "text": "🧃"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍞"
+       },
+       "right": "bread",
+       "audio": "audio/w-bread.mp3"
+      },
+      {
+       "left": {
+        "img": "🍯"
+       },
+       "right": "jam",
+       "audio": "audio/w-jam.mp3"
+      },
+      {
+       "left": {
+        "img": "🍮"
+       },
+       "right": "jelly",
+       "audio": "audio/w-jelly.mp3"
+      },
+      {
+       "left": {
+        "img": "🧃"
+       },
+       "right": "juice",
+       "audio": "audio/w-juice.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-jug.mp3",
+     "choices": [
+      {
+       "img": "🧃"
+      },
+      {
+       "img": "🍯"
+      },
+      {
+       "img": "🫗"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

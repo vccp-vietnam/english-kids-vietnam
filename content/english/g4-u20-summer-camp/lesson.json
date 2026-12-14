@@ -1,0 +1,551 @@
+{
+ "id": "g4-u20",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 20,
+ "title": "At summer camp",
+ "titleVi": "Ở trại hè",
+ "emoji": "⛺",
+ "words": [
+  {
+   "word": "summer camp",
+   "vi": "trại hè",
+   "img": "⛺",
+   "audio": "audio/w-summer-camp.mp3",
+   "tags": []
+  },
+  {
+   "word": "campfire",
+   "vi": "lửa trại",
+   "img": "🔥",
+   "audio": "audio/w-campfire.mp3",
+   "tags": []
+  },
+  {
+   "word": "tent",
+   "vi": "lều",
+   "img": "🏕️",
+   "audio": "audio/w-tent.mp3",
+   "tags": []
+  },
+  {
+   "word": "sing songs",
+   "vi": "hát",
+   "img": "🎤",
+   "audio": "audio/w-sing-songs.mp3",
+   "tags": []
+  },
+  {
+   "word": "tell stories",
+   "vi": "kể chuyện",
+   "img": "📖",
+   "audio": "audio/w-tell-stories.mp3",
+   "tags": []
+  },
+  {
+   "word": "dance",
+   "vi": "nhảy múa",
+   "img": "💃",
+   "audio": "audio/w-dance.mp3",
+   "tags": []
+  },
+  {
+   "word": "play games",
+   "vi": "chơi trò chơi",
+   "img": "🎲",
+   "audio": "audio/w-play-games.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What are you doing? – We're ___ing.",
+  "What are they doing? – They're ___ing."
+ ],
+ "review": "Hỏi con \"What are you doing?\" khi con đang chơi cùng bạn; kể về trại hè của bố mẹ.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "At summer camp, what are we doing?",
+     "We're singing songs, we're dancing, we're moving!",
+     "Around the campfire, telling stories at night!",
+     "Summer camp, summer camp, what a delight!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-summer-camp",
+     "type": "flashcard",
+     "word": "summer camp",
+     "vi": "trại hè",
+     "img": "⛺",
+     "audio": "audio/w-summer-camp.mp3"
+    },
+    {
+     "id": "fc-campfire",
+     "type": "flashcard",
+     "word": "campfire",
+     "vi": "lửa trại",
+     "img": "🔥",
+     "audio": "audio/w-campfire.mp3"
+    },
+    {
+     "id": "fc-tent",
+     "type": "flashcard",
+     "word": "tent",
+     "vi": "lều",
+     "img": "🏕️",
+     "audio": "audio/w-tent.mp3"
+    },
+    {
+     "id": "fc-sing-songs",
+     "type": "flashcard",
+     "word": "sing songs",
+     "vi": "hát",
+     "img": "🎤",
+     "audio": "audio/w-sing-songs.mp3"
+    },
+    {
+     "id": "fc-tell-stories",
+     "type": "flashcard",
+     "word": "tell stories",
+     "vi": "kể chuyện",
+     "img": "📖",
+     "audio": "audio/w-tell-stories.mp3"
+    },
+    {
+     "id": "fc-dance",
+     "type": "flashcard",
+     "word": "dance",
+     "vi": "nhảy múa",
+     "img": "💃",
+     "audio": "audio/w-dance.mp3"
+    },
+    {
+     "id": "fc-play-games",
+     "type": "flashcard",
+     "word": "play games",
+     "vi": "chơi trò chơi",
+     "img": "🎲",
+     "audio": "audio/w-play-games.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⛺"
+       },
+       "right": "summer camp",
+       "audio": "audio/w-summer-camp.mp3"
+      },
+      {
+       "left": {
+        "img": "🔥"
+       },
+       "right": "campfire",
+       "audio": "audio/w-campfire.mp3"
+      },
+      {
+       "left": {
+        "img": "🏕️"
+       },
+       "right": "tent",
+       "audio": "audio/w-tent.mp3"
+      },
+      {
+       "left": {
+        "img": "🎤"
+       },
+       "right": "sing songs",
+       "audio": "audio/w-sing-songs.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-tell-stories.mp3",
+     "choices": [
+      {
+       "img": "🎲"
+      },
+      {
+       "img": "📖"
+      },
+      {
+       "img": "⛺"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-dance.mp3",
+     "choices": [
+      {
+       "img": "🎲"
+      },
+      {
+       "img": "⛺"
+      },
+      {
+       "img": "💃"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Hello, Lucky! Where are you?",
+     "vi": "Chào Lucky! Bạn đang ở đâu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'm at summer camp.",
+     "vi": "Mình đang ở trại hè.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What are you doing?",
+     "vi": "Bạn đang làm gì?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "We're dancing around the campfire.",
+     "vi": "Bọn mình đang nhảy quanh lửa trại.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What are your friends doing?",
+     "vi": "Các bạn của bạn đang làm gì?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "They're telling stories.",
+     "vi": "Họ đang kể chuyện.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "are",
+      "you",
+      "doing?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "They're",
+      "singing",
+      "songs."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🏕️",
+     "sentence": "We're putting up a ___.",
+     "choices": [
+      "tent",
+      "campfire"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "💃",
+     "sentence": "They're ___.",
+     "choices": [
+      "dancing",
+      "dance"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /æ/ và /ɛ/",
+   "note": "camp, dance /æ/ mở miệng rộng; tent, tell /ɛ/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-camp.mp3",
+     "choices": [
+      {
+       "img": "🏕️",
+       "text": "tent"
+      },
+      {
+       "img": "⛺",
+       "text": "camp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-dance.mp3",
+     "choices": [
+      {
+       "img": "💃",
+       "text": "dance"
+      },
+      {
+       "img": "📖",
+       "text": "tell"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-tent.mp3",
+     "choices": [
+      {
+       "img": "🏕️",
+       "text": "tent"
+      },
+      {
+       "img": "⛺",
+       "text": "camp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-tell.mp3",
+     "choices": [
+      {
+       "img": "📖",
+       "text": "tell"
+      },
+      {
+       "img": "💃",
+       "text": "dance"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👒",
+     "audio": "audio/p-hat.mp3",
+     "say": "hat"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🔴",
+     "audio": "audio/p-red.mp3",
+     "say": "red"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s1.mp3",
+     "say": "What are you doing?",
+     "promptVi": "Hỏi: Các bạn đang làm gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🎤",
+     "audio": "audio/s2.mp3",
+     "say": "We're singing songs.",
+     "promptVi": "Trả lời: Bọn mình đang hát"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "👫",
+     "audio": "audio/s3.mp3",
+     "say": "What are they doing?",
+     "promptVi": "Hỏi: Họ đang làm gì?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🎲",
+     "audio": "audio/s4.mp3",
+     "say": "They're playing games.",
+     "promptVi": "Trả lời: Họ đang chơi trò chơi"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What are they doing?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🔥💃",
+     "choices": [
+      {
+       "text": "They're dancing around the campfire."
+      },
+      {
+       "text": "They're swimming."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What are they doing?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "📖",
+     "choices": [
+      {
+       "text": "They're telling stories."
+      },
+      {
+       "text": "They're singing."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "📖"
+       },
+       "right": "tell stories",
+       "audio": "audio/w-tell-stories.mp3"
+      },
+      {
+       "left": {
+        "img": "💃"
+       },
+       "right": "dance",
+       "audio": "audio/w-dance.mp3"
+      },
+      {
+       "left": {
+        "img": "🎲"
+       },
+       "right": "play games",
+       "audio": "audio/w-play-games.mp3"
+      },
+      {
+       "left": {
+        "img": "⛺"
+       },
+       "right": "summer camp",
+       "audio": "audio/w-summer-camp.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-campfire.mp3",
+     "choices": [
+      {
+       "img": "🔥"
+      },
+      {
+       "img": "💃"
+      },
+      {
+       "img": "🎲"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

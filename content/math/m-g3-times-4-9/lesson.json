@@ -1,0 +1,298 @@
+{
+ "id": "m-g3-times-4-9",
+ "strand": "C",
+ "grade": "g3",
+ "title": "Times tables 4 to 9",
+ "titleVi": "Bảng nhân, chia 4–9",
+ "emoji": "✖️",
+ "region": "multiplication-mountain",
+ "words": [
+  {
+   "word": "times table",
+   "vi": "bảng nhân",
+   "img": "📋",
+   "audio": "audio/w-times-table.mp3"
+  },
+  {
+   "word": "product",
+   "vi": "tích",
+   "img": "✖️",
+   "audio": "audio/w-product.mp3"
+  },
+  {
+   "word": "multiply",
+   "vi": "nhân",
+   "img": "✖️",
+   "audio": "audio/w-multiply.mp3"
+  },
+  {
+   "word": "divide",
+   "vi": "chia",
+   "img": "➗",
+   "audio": "audio/w-divide.mp3"
+  },
+  {
+   "word": "quotient",
+   "vi": "thương",
+   "img": "➗",
+   "audio": "audio/w-quotient.mp3"
+  }
+ ],
+ "patterns": [
+  "___ times ___ is ___.",
+  "___ divided by ___ is ___."
+ ],
+ "review": "Đố bảng nhân bằng tiếng Anh trên đường đi học: \"Six times seven?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Six times seven is forty-two!",
+     "Eight times eight is sixty-four, woo!",
+     "Nine times nine is eighty-one!",
+     "Times tables, times tables, so much fun!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "times table",
+     "vi": "bảng nhân",
+     "img": "📋",
+     "audio": "audio/w-times-table.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "product",
+     "vi": "tích",
+     "img": "✖️",
+     "audio": "audio/w-product.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "multiply",
+     "vi": "nhân",
+     "img": "✖️",
+     "audio": "audio/w-multiply.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "divide",
+     "vi": "chia",
+     "img": "➗",
+     "audio": "audio/w-divide.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "quotient",
+     "vi": "thương",
+     "img": "➗",
+     "audio": "audio/w-quotient.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "6 × 7"
+       },
+       "right": "forty-two"
+      },
+      {
+       "left": {
+        "text": "8 × 9"
+       },
+       "right": "seventy-two"
+      },
+      {
+       "left": {
+        "text": "5 × 4"
+       },
+       "right": "twenty"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "What's seven times eight?",
+     "vi": "Bảy nhân tám bằng bao nhiêu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Fifty-six! Five, six, seven, eight: 56",
+     "vi": "7 × 8. = Năm mươi sáu! Mẹo: 5, 6, 7, 8 → 56 = 7 × 8.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Cool trick! And fifty-six divided by eight?",
+     "vi": "Mẹo hay! Còn 56 chia 8?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Seven!",
+     "vi": "Bảy!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Seven",
+      "times",
+      "eight",
+      "is",
+      "fifty-six."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "9 × 6",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Nine times six is ___.",
+     "choices": [
+      "fifty-four",
+      "forty-five"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "9 × 6 = ?"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "4 times 7 equals…",
+     "answer": 28,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "4 × 7 = ?"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "6 times 8 equals…",
+     "answer": 48,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "6 × 8 = ?"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "63 divided by 9 equals…",
+     "answer": 7,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "63 ÷ 9 = ?"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "9 times 9 equals…",
+     "choices": [
+      {
+       "text": "81"
+      },
+      {
+       "text": "18"
+      },
+      {
+       "text": "99"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "9 × 9 = ?"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A spider has 8 legs. There are 6 spiders.",
+    "vi": "Một con nhện có 8 chân. Có 6 con nhện.",
+    "img": "🕷️×6",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many legs are there in all?",
+     "answer": 48,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "7 × 8 = 56",
+     "say": "Seven times eight is fifty-six.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "7 times 8 is 56"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "56 ÷ 8 = 7",
+     "say": "Fifty-six divided by eight is seven.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "56 divided by 8 is 7"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "id": "k-numbers",
+ "strand": "A",
+ "level": "k",
+ "title": "Numbers",
+ "titleVi": "Số đếm",
+ "emoji": "🔢",
+ "parentTip": "Bố mẹ chơi cùng con: đếm bậc cầu thang, ngón tay, đồ ăn bằng tiếng Anh \"One, two, three…\". Hỏi \"How many?\" khi ăn quả.",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-one",
+     "type": "flashcard",
+     "word": "one",
+     "vi": "một",
+     "img": "1️⃣",
+     "audio": "audio/w-one.mp3"
+    },
+    {
+     "id": "fl-two",
+     "type": "flashcard",
+     "word": "two",
+     "vi": "hai",
+     "img": "2️⃣",
+     "audio": "audio/w-two.mp3"
+    },
+    {
+     "id": "fl-three",
+     "type": "flashcard",
+     "word": "three",
+     "vi": "ba",
+     "img": "3️⃣",
+     "audio": "audio/w-three.mp3"
+    },
+    {
+     "id": "fl-four",
+     "type": "flashcard",
+     "word": "four",
+     "vi": "bốn",
+     "img": "4️⃣",
+     "audio": "audio/w-four.mp3"
+    },
+    {
+     "id": "fl-five",
+     "type": "flashcard",
+     "word": "five",
+     "vi": "năm",
+     "img": "5️⃣",
+     "audio": "audio/w-five.mp3"
+    },
+    {
+     "id": "fl-six",
+     "type": "flashcard",
+     "word": "six",
+     "vi": "sáu",
+     "img": "6️⃣",
+     "audio": "audio/w-six.mp3"
+    },
+    {
+     "id": "fl-seven",
+     "type": "flashcard",
+     "word": "seven",
+     "vi": "bảy",
+     "img": "7️⃣",
+     "audio": "audio/w-seven.mp3"
+    },
+    {
+     "id": "fl-eight",
+     "type": "flashcard",
+     "word": "eight",
+     "vi": "tám",
+     "img": "8️⃣",
+     "audio": "audio/w-eight.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "One!",
+     "audio": "audio/s1.mp3",
+     "img": "1️⃣"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Two!",
+     "audio": "audio/s2.mp3",
+     "img": "2️⃣"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Three!",
+     "audio": "audio/s3.mp3",
+     "img": "3️⃣"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "One, two, three!",
+     "audio": "audio/s4.mp3",
+     "img": "🔢"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Five fingers!",
+     "audio": "audio/s5.mp3",
+     "img": "🖐️"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "1️⃣",
+     "text": "Jump one time! Jump!",
+     "audio": "audio/t1.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-2",
+     "emoji": "2️⃣",
+     "text": "Clap two times! Clap, clap!",
+     "audio": "audio/t2.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-3",
+     "emoji": "3️⃣",
+     "text": "Turn around three times!",
+     "audio": "audio/t3.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-4",
+     "emoji": "4️⃣",
+     "text": "Fly and count to four! One, two, three, four!",
+     "audio": "audio/t4.mp3",
+     "move": "fly"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "listen",
+     "audio": "audio/w-two.mp3",
+     "choices": [
+      {
+       "img": "7️⃣"
+      },
+      {
+       "img": "2️⃣"
+      },
+      {
+       "img": "5️⃣"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-2",
+     "type": "listen",
+     "audio": "audio/w-eight.mp3",
+     "choices": [
+      {
+       "img": "8️⃣"
+      },
+      {
+       "img": "4️⃣"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-3",
+     "type": "choice",
+     "prompt": "Where is the three?",
+     "promptVi": "Ba đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "5️⃣"
+      },
+      {
+       "img": "3️⃣"
+      },
+      {
+       "img": "7️⃣"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-4",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "4️⃣"
+       },
+       "right": "four",
+       "audio": "audio/w-four.mp3"
+      },
+      {
+       "left": {
+        "img": "5️⃣"
+       },
+       "right": "five",
+       "audio": "audio/w-five.mp3"
+      },
+      {
+       "left": {
+        "img": "6️⃣"
+       },
+       "right": "six",
+       "audio": "audio/w-six.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many stars? Let's count!",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "⭐",
+     "n": 5,
+     "choices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "id": "pl-6",
+     "type": "sort",
+     "prompt": "One or many?",
+     "promptVi": "Một hay nhiều?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "☝️ one",
+      "🖐️ many"
+     ],
+     "items": [
+      {
+       "img": "🍎",
+       "bin": 0
+      },
+      {
+       "img": "🍎🍎🍎",
+       "bin": 1
+      },
+      {
+       "img": "🐟",
+       "bin": 0
+      },
+      {
+       "img": "🐟🐟🐟🐟",
+       "bin": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

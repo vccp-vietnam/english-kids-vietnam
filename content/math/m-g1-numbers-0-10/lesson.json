@@ -1,0 +1,323 @@
+{
+ "id": "m-g1-numbers-0-10",
+ "strand": "C",
+ "grade": "g1",
+ "title": "Numbers 0 to 10",
+ "titleVi": "Các số 0–10",
+ "emoji": "0️⃣",
+ "region": "number-garden",
+ "words": [
+  {
+   "word": "zero",
+   "vi": "số 0",
+   "img": "0️⃣",
+   "audio": "audio/w-zero.mp3"
+  },
+  {
+   "word": "one",
+   "vi": "số 1",
+   "img": "1️⃣",
+   "audio": "audio/w-one.mp3"
+  },
+  {
+   "word": "five",
+   "vi": "số 5",
+   "img": "5️⃣",
+   "audio": "audio/w-five.mp3"
+  },
+  {
+   "word": "nine",
+   "vi": "số 9",
+   "img": "9️⃣",
+   "audio": "audio/w-nine.mp3"
+  },
+  {
+   "word": "ten",
+   "vi": "số 10",
+   "img": "🔟",
+   "audio": "audio/w-ten.mp3"
+  },
+  {
+   "word": "number",
+   "vi": "con số",
+   "img": "🔢",
+   "audio": "audio/w-number.mp3"
+  }
+ ],
+ "patterns": [
+  "How many ___? – ___.",
+  "Zero means nothing."
+ ],
+ "review": "Đếm xuôi, đếm ngược 0–10 bằng tiếng Anh như chơi phóng tên lửa: \"Ten, nine… zero! Blast off!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Zero, one, two, three, four,",
+     "Five, six, seven, count some more!",
+     "Eight, nine, ten, we're at the end!",
+     "Numbers, numbers, count again!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "zero",
+     "vi": "số 0",
+     "img": "0️⃣",
+     "audio": "audio/w-zero.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "one",
+     "vi": "số 1",
+     "img": "1️⃣",
+     "audio": "audio/w-one.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "five",
+     "vi": "số 5",
+     "img": "5️⃣",
+     "audio": "audio/w-five.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "nine",
+     "vi": "số 9",
+     "img": "9️⃣",
+     "audio": "audio/w-nine.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "ten",
+     "vi": "số 10",
+     "img": "🔟",
+     "audio": "audio/w-ten.mp3"
+    },
+    {
+     "id": "fc-5",
+     "type": "flashcard",
+     "word": "number",
+     "vi": "con số",
+     "img": "🔢",
+     "audio": "audio/w-number.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "0"
+       },
+       "right": "zero"
+      },
+      {
+       "left": {
+        "text": "5"
+       },
+       "right": "five"
+      },
+      {
+       "left": {
+        "text": "10"
+       },
+       "right": "ten"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "How many apples are in the basket?",
+     "vi": "Trong giỏ có mấy quả táo?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Zero! The basket is empty.",
+     "vi": "Không quả nào! Cái giỏ trống không.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Now I put in five apples.",
+     "vi": "Bây giờ mình bỏ vào năm quả.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Five apples!",
+     "vi": "Năm quả táo!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "basket",
+      "has",
+      "zero",
+      "apples."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "The box is empty.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "There are ___ toys.",
+     "choices": [
+      "zero",
+      "ten"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "📦"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many ducks?",
+     "answer": 7,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🦆🦆🦆🦆🦆🦆🦆"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "What number comes after 9?",
+     "answer": 10,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "9 ➡️ ?"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which number is zero?",
+     "choices": [
+      {
+       "text": "0"
+      },
+      {
+       "text": "6"
+      },
+      {
+       "text": "8"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "What number comes before 5?",
+     "choices": [
+      {
+       "text": "4"
+      },
+      {
+       "text": "6"
+      },
+      {
+       "text": "3"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "? ⬅️ 5"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Nam has 4 marbles. Then he finds 2 more.",
+    "vi": "Nam có 4 viên bi. Rồi bạn ấy tìm thêm được 2 viên.",
+    "img": "🔵🔵🔵🔵 ➕ 🔵🔵",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many marbles does Nam have?",
+     "answer": 6,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "0️⃣1️⃣2️⃣3️⃣",
+     "say": "Zero, one, two, three.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "0 1 2 3"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🧺",
+     "say": "The basket has zero apples.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "zero apples",
+      "0 apples"
+     ]
+    }
+   ]
+  }
+ ]
+}

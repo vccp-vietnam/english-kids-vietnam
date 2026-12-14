@@ -1,0 +1,209 @@
+{
+ "id": "s-egg-chicken",
+ "pack": "lib-s-egg-chicken",
+ "title": "From Egg to Chicken",
+ "titleVi": "Từ quả trứng thành con gà",
+ "emoji": "🐣",
+ "level": "g1",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Animals grow and change. A tiny egg can become a big hen!",
+  "vi": "Con vật lớn lên và thay đổi. Quả trứng nhỏ có thể thành cô gà to!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "egg",
+   "vi": "quả trứng",
+   "img": "🥚",
+   "audio": "audio/w-egg.mp3"
+  },
+  {
+   "word": "hen",
+   "vi": "gà mái",
+   "img": "🐔",
+   "audio": "audio/w-hen.mp3"
+  },
+  {
+   "word": "chick",
+   "vi": "gà con",
+   "img": "🐥",
+   "audio": "audio/w-chick.mp3"
+  },
+  {
+   "word": "hatch",
+   "vi": "nở",
+   "img": "🐣",
+   "audio": "audio/w-hatch.mp3"
+  },
+  {
+   "word": "warm",
+   "vi": "ấm",
+   "img": "♨️",
+   "audio": "audio/w-warm.mp3"
+  },
+  {
+   "word": "grow",
+   "vi": "lớn lên",
+   "img": "📈",
+   "audio": "audio/w-grow.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🐔+ 🥚 🥚 🥚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mother Hen has three eggs.",
+     "vi": "Gà mẹ có ba quả trứng.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐔+ ~♨️ 🪺",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She sits on the eggs. She keeps them warm.",
+     "vi": "Gà mẹ ấp trứng. Gà mẹ giữ trứng ấm.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐔 @lucky ~🤔 🥚",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "How long does she sit?",
+     "vi": "Gà mẹ ấp bao lâu?",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "About three weeks!",
+     "vi": "Khoảng ba tuần!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🥚+ ~❗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, crack, crack!",
+     "vi": "Một hôm, rắc, rắc!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐣+ 🐣 🐣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Three chicks hatch. They are small and yellow.",
+     "vi": "Ba chú gà con nở ra. Bé xíu và vàng ươm.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐥 🐥 🐥 🌾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The chicks eat and grow.",
+     "vi": "Gà con ăn và lớn dần.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐔+ 🐔 🐓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now they are big hens and a rooster!",
+     "vi": "Giờ chúng là những cô gà mái to và một chú gà trống!",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-egg-chicken-q1",
+   "type": "choice",
+   "prompt": "What comes first?",
+   "promptVi": "Cái gì có trước?",
+   "img": "🔢",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🥚"
+    },
+    {
+     "img": "🐥"
+    },
+    {
+     "img": "🐔"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-egg-chicken-q2",
+   "type": "choice",
+   "prompt": "What comes out of the egg?",
+   "promptVi": "Cái gì chui ra từ quả trứng?",
+   "img": "🥚",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐸"
+    },
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🐣"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-egg-chicken-q3",
+   "type": "choice",
+   "prompt": "What does a chick become?",
+   "promptVi": "Gà con lớn lên thành gì?",
+   "img": "🐥",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐦"
+    },
+    {
+     "img": "🐔"
+    },
+    {
+     "img": "🦆"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "science"
+}

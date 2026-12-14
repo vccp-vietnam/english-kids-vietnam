@@ -1,0 +1,206 @@
+{
+ "id": "h-honest",
+ "pack": "lib-h-honest",
+ "title": "The Broken Vase",
+ "titleVi": "Chiếc bình vỡ",
+ "emoji": "🏺",
+ "level": "g2",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Always tell the truth, even when it is hard.",
+  "vi": "Luôn nói thật, kể cả khi điều đó khó.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "vase",
+   "vi": "cái bình",
+   "img": "🏺",
+   "audio": "audio/w-vase.mp3"
+  },
+  {
+   "word": "break",
+   "vi": "làm vỡ",
+   "img": "💥",
+   "audio": "audio/w-break.mp3"
+  },
+  {
+   "word": "truth",
+   "vi": "sự thật",
+   "img": "✅",
+   "audio": "audio/w-truth.mp3"
+  },
+  {
+   "word": "brave",
+   "vi": "dũng cảm",
+   "img": "🦁",
+   "audio": "audio/w-brave.mp3"
+  },
+  {
+   "word": "angry",
+   "vi": "tức giận",
+   "img": "😠",
+   "audio": "audio/w-angry.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🏺+ 🌸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mom has a beautiful vase.",
+     "vi": "Mẹ có một chiếc bình rất đẹp.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu ⚽ ^💥 🏺-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu plays ball in the house. Crash! The vase breaks.",
+     "vi": "Pu chơi bóng trong nhà. Choang! Chiếc bình vỡ.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu ~😨 🐱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu is scared. He sees the cat. \"I can say the cat did it,\" he thinks.",
+     "vi": "Pu sợ quá. Pu nhìn thấy mèo. \"Mình có thể nói là mèo làm,\" Pu nghĩ.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👩 ~😮 🏺- @pu",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mom comes in. \"Oh no! Who broke my vase?\"",
+     "vi": "Mẹ đi vào. \"Ôi không! Ai làm vỡ bình của mẹ?\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu ~😟 🐱 ~😿",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu looks at the cat. The cat looks sad.",
+     "vi": "Pu nhìn con mèo. Con mèo trông buồn thiu.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu ~🦁 👩",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Mom, I did it. I played ball in the house. I'm sorry.",
+     "vi": "Mẹ ơi, con làm vỡ ạ. Con chơi bóng trong nhà. Con xin lỗi.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👩 ~❤️ @pu ~😌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mom hugs him. \"Thank you for telling the truth, Pu. I'm proud of you.\"",
+     "vi": "Mẹ ôm Pu. \"Cảm ơn con đã nói thật, Pu. Mẹ tự hào về con.\"",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@pu ⚽+ ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now Pu plays ball outside.",
+     "vi": "Giờ Pu chơi bóng ở ngoài sân.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-honest-q1",
+   "type": "choice",
+   "prompt": "What breaks?",
+   "promptVi": "Cái gì bị vỡ?",
+   "img": "💥",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🪟"
+    },
+    {
+     "img": "🏺"
+    },
+    {
+     "img": "📺"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-honest-q2",
+   "type": "choice",
+   "prompt": "Who breaks it?",
+   "promptVi": "Ai làm vỡ?",
+   "img": "🏺",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "👩"
+    },
+    {
+     "img": "🐶"
+    },
+    {
+     "img": "🐱"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-honest-q3",
+   "type": "choice",
+   "prompt": "What does Pu tell Mom?",
+   "promptVi": "Pu nói với mẹ điều gì?",
+   "img": "👩",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "❌"
+    },
+    {
+     "img": "✅"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "values"
+}

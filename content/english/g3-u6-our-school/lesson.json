@@ -1,0 +1,538 @@
+{
+ "id": "g3-u6",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 6,
+ "title": "Our school",
+ "titleVi": "Trường của chúng mình",
+ "emoji": "🏫",
+ "words": [
+  {
+   "word": "school",
+   "vi": "trường học",
+   "img": "🏫",
+   "audio": "audio/w-school.mp3",
+   "tags": []
+  },
+  {
+   "word": "classroom",
+   "vi": "lớp học",
+   "img": "🧑‍🏫",
+   "audio": "audio/w-classroom.mp3",
+   "tags": []
+  },
+  {
+   "word": "library",
+   "vi": "thư viện",
+   "img": "📚",
+   "audio": "audio/w-library.mp3",
+   "tags": []
+  },
+  {
+   "word": "playground",
+   "vi": "sân chơi",
+   "img": "🛝",
+   "audio": "audio/w-playground.mp3",
+   "tags": []
+  },
+  {
+   "word": "gym",
+   "vi": "phòng thể dục",
+   "img": "🤸",
+   "audio": "audio/w-gym.mp3",
+   "tags": []
+  },
+  {
+   "word": "computer room",
+   "vi": "phòng máy tính",
+   "img": "💻",
+   "audio": "audio/w-computer-room.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Is this our ___? – Yes, it is. / No, it isn't.",
+  "Let's go to the ___."
+ ],
+ "review": "Đi ngang trường, bố mẹ chỉ và hỏi \"Is this your school?\" để con trả lời \"Yes, it is!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "This is our school, big and new!",
+     "Here's the library, the gym too!",
+     "Let's go to the playground, run and play!",
+     "I love my school every day!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-school",
+     "type": "flashcard",
+     "word": "school",
+     "vi": "trường học",
+     "img": "🏫",
+     "audio": "audio/w-school.mp3"
+    },
+    {
+     "id": "fc-classroom",
+     "type": "flashcard",
+     "word": "classroom",
+     "vi": "lớp học",
+     "img": "🧑‍🏫",
+     "audio": "audio/w-classroom.mp3"
+    },
+    {
+     "id": "fc-library",
+     "type": "flashcard",
+     "word": "library",
+     "vi": "thư viện",
+     "img": "📚",
+     "audio": "audio/w-library.mp3"
+    },
+    {
+     "id": "fc-playground",
+     "type": "flashcard",
+     "word": "playground",
+     "vi": "sân chơi",
+     "img": "🛝",
+     "audio": "audio/w-playground.mp3"
+    },
+    {
+     "id": "fc-gym",
+     "type": "flashcard",
+     "word": "gym",
+     "vi": "phòng thể dục",
+     "img": "🤸",
+     "audio": "audio/w-gym.mp3"
+    },
+    {
+     "id": "fc-computer-room",
+     "type": "flashcard",
+     "word": "computer room",
+     "vi": "phòng máy tính",
+     "img": "💻",
+     "audio": "audio/w-computer-room.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏫"
+       },
+       "right": "school",
+       "audio": "audio/w-school.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🏫"
+       },
+       "right": "classroom",
+       "audio": "audio/w-classroom.mp3"
+      },
+      {
+       "left": {
+        "img": "📚"
+       },
+       "right": "library",
+       "audio": "audio/w-library.mp3"
+      },
+      {
+       "left": {
+        "img": "🛝"
+       },
+       "right": "playground",
+       "audio": "audio/w-playground.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-gym.mp3",
+     "choices": [
+      {
+       "img": "🤸"
+      },
+      {
+       "img": "🏫"
+      },
+      {
+       "img": "💻"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-computer-room.mp3",
+     "choices": [
+      {
+       "img": "🛝"
+      },
+      {
+       "img": "💻"
+      },
+      {
+       "img": "🧑‍🏫"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look, Lucky! This is our school.",
+     "vi": "Nhìn kìa Lucky! Đây là trường của chúng mình.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Wow! Is this our classroom?",
+     "vi": "Ồ! Đây là lớp học của chúng mình à?",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes, it is.",
+     "vi": "Đúng vậy.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Is that the library?",
+     "vi": "Kia là thư viện phải không?",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "No, it isn't. It's the gym.",
+     "vi": "Không phải. Đó là phòng thể dục.",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Let's go to the gym!",
+     "vi": "Cùng đến phòng thể dục nào!",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Is",
+      "this",
+      "our",
+      "classroom?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Let's",
+      "go",
+      "to",
+      "the",
+      "library."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "📚",
+     "sentence": "Let's go to the ___.",
+     "choices": [
+      "library",
+      "gym"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🛝",
+     "sentence": "Is this the playground? Yes, it ___.",
+     "choices": [
+      "is",
+      "isn't"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /l/ và /r/",
+   "note": "Phân biệt /l/ (library) và /r/ (room); /r/ không rung lưỡi như tiếng Việt.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-library.mp3",
+     "choices": [
+      {
+       "img": "🚪",
+       "text": "room"
+      },
+      {
+       "img": "📚",
+       "text": "library"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-look.mp3",
+     "choices": [
+      {
+       "img": "👀",
+       "text": "look"
+      },
+      {
+       "img": "🏃",
+       "text": "run"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-room.mp3",
+     "choices": [
+      {
+       "img": "🚪",
+       "text": "room"
+      },
+      {
+       "img": "📚",
+       "text": "library"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-run.mp3",
+     "choices": [
+      {
+       "img": "🏃",
+       "text": "run"
+      },
+      {
+       "img": "👀",
+       "text": "look"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👉",
+     "audio": "audio/p-let-s.mp3",
+     "say": "let's"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🔴",
+     "audio": "audio/p-red.mp3",
+     "say": "red"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🏫",
+     "audio": "audio/s1.mp3",
+     "say": "This is our school.",
+     "promptVi": "Giới thiệu: Đây là trường mình"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "📚",
+     "audio": "audio/s2.mp3",
+     "say": "Is this our library?",
+     "promptVi": "Hỏi: Đây là thư viện phải không?"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🙅",
+     "audio": "audio/s3.mp3",
+     "say": "No, it isn't.",
+     "promptVi": "Trả lời: Không phải"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🛝",
+     "audio": "audio/s4.mp3",
+     "say": "Let's go to the playground.",
+     "promptVi": "Rủ: Đi ra sân chơi nào"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Is this the gym?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🤸",
+     "choices": [
+      {
+       "text": "Yes, it is."
+      },
+      {
+       "text": "No, it isn't."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Is this the library?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "💻",
+     "choices": [
+      {
+       "text": "Yes, it is."
+      },
+      {
+       "text": "No, it isn't."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🤸"
+       },
+       "right": "gym",
+       "audio": "audio/w-gym.mp3"
+      },
+      {
+       "left": {
+        "img": "💻"
+       },
+       "right": "computer room",
+       "audio": "audio/w-computer-room.mp3"
+      },
+      {
+       "left": {
+        "img": "🏫"
+       },
+       "right": "school",
+       "audio": "audio/w-school.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🏫"
+       },
+       "right": "classroom",
+       "audio": "audio/w-classroom.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-computer-room.mp3",
+     "choices": [
+      {
+       "img": "💻"
+      },
+      {
+       "img": "🧑‍🏫"
+      },
+      {
+       "img": "📚"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,553 @@
+{
+ "id": "g5-u7",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 7,
+ "title": "Our favourite school activities",
+ "titleVi": "Hoạt động yêu thích ở trường",
+ "emoji": "🧪",
+ "words": [
+  {
+   "word": "play games",
+   "vi": "chơi trò chơi",
+   "img": "🎲",
+   "audio": "audio/w-play-games.mp3",
+   "tags": []
+  },
+  {
+   "word": "read books",
+   "vi": "đọc sách",
+   "img": "📚",
+   "audio": "audio/w-read-books.mp3",
+   "tags": []
+  },
+  {
+   "word": "solve maths problems",
+   "vi": "giải toán",
+   "img": "🧮",
+   "audio": "audio/w-solve-maths-problems.mp3",
+   "tags": []
+  },
+  {
+   "word": "sing songs",
+   "vi": "hát",
+   "img": "🎤",
+   "audio": "audio/w-sing-songs.mp3",
+   "tags": []
+  },
+  {
+   "word": "do projects",
+   "vi": "làm dự án",
+   "img": "🗂️",
+   "audio": "audio/w-do-projects.mp3",
+   "tags": []
+  },
+  {
+   "word": "fun",
+   "vi": "vui",
+   "img": "😄",
+   "audio": "audio/w-fun.mp3",
+   "tags": []
+  },
+  {
+   "word": "interesting",
+   "vi": "thú vị",
+   "img": "🤩",
+   "audio": "audio/w-interesting.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What school activity do you like? – I like ___.",
+  "Why do you like it? – Because it's ___."
+ ],
+ "review": "Hỏi con \"What school activity do you like? Why?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What do you like at school? Tell me now!",
+     "I like doing projects, wow, wow, wow!",
+     "Why do you like it? Because it's fun!",
+     "School activities for everyone!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-play-games",
+     "type": "flashcard",
+     "word": "play games",
+     "vi": "chơi trò chơi",
+     "img": "🎲",
+     "audio": "audio/w-play-games.mp3"
+    },
+    {
+     "id": "fc-read-books",
+     "type": "flashcard",
+     "word": "read books",
+     "vi": "đọc sách",
+     "img": "📚",
+     "audio": "audio/w-read-books.mp3"
+    },
+    {
+     "id": "fc-solve-maths-problems",
+     "type": "flashcard",
+     "word": "solve maths problems",
+     "vi": "giải toán",
+     "img": "🧮",
+     "audio": "audio/w-solve-maths-problems.mp3"
+    },
+    {
+     "id": "fc-sing-songs",
+     "type": "flashcard",
+     "word": "sing songs",
+     "vi": "hát",
+     "img": "🎤",
+     "audio": "audio/w-sing-songs.mp3"
+    },
+    {
+     "id": "fc-do-projects",
+     "type": "flashcard",
+     "word": "do projects",
+     "vi": "làm dự án",
+     "img": "🗂️",
+     "audio": "audio/w-do-projects.mp3"
+    },
+    {
+     "id": "fc-fun",
+     "type": "flashcard",
+     "word": "fun",
+     "vi": "vui",
+     "img": "😄",
+     "audio": "audio/w-fun.mp3"
+    },
+    {
+     "id": "fc-interesting",
+     "type": "flashcard",
+     "word": "interesting",
+     "vi": "thú vị",
+     "img": "🤩",
+     "audio": "audio/w-interesting.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎲"
+       },
+       "right": "play games",
+       "audio": "audio/w-play-games.mp3"
+      },
+      {
+       "left": {
+        "img": "📚"
+       },
+       "right": "read books",
+       "audio": "audio/w-read-books.mp3"
+      },
+      {
+       "left": {
+        "img": "🧮"
+       },
+       "right": "solve maths problems",
+       "audio": "audio/w-solve-maths-problems.mp3"
+      },
+      {
+       "left": {
+        "img": "🎤"
+       },
+       "right": "sing songs",
+       "audio": "audio/w-sing-songs.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-do-projects.mp3",
+     "choices": [
+      {
+       "img": "🎤"
+      },
+      {
+       "img": "🗂️"
+      },
+      {
+       "img": "🧮"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-fun.mp3",
+     "choices": [
+      {
+       "img": "🧮"
+      },
+      {
+       "img": "🎲"
+      },
+      {
+       "img": "😄"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "What school activity do you like, Pu?",
+     "vi": "Pu thích hoạt động nào ở trường?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I like solving maths problems.",
+     "vi": "Mình thích giải toán.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Why do you like it?",
+     "vi": "Sao bạn thích nó?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Because it's interesting.",
+     "vi": "Vì nó thú vị.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What about you?",
+     "vi": "Còn bạn?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I like reading books in the library.",
+     "vi": "Mình thích đọc sách ở thư viện.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "school",
+      "activity",
+      "do",
+      "you",
+      "like?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Because",
+      "it's",
+      "fun."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🧮",
+     "sentence": "I like solving maths ___.",
+     "choices": [
+      "problems",
+      "books"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🤩",
+     "sentence": "Because it's ___.",
+     "choices": [
+      "interesting",
+      "interest"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ŋ/ và /n/",
+   "note": "reading, singing /ŋ/; fun, fine /n/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-reading.mp3",
+     "choices": [
+      {
+       "img": "📚",
+       "text": "reading"
+      },
+      {
+       "img": "😄",
+       "text": "fun"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-singing.mp3",
+     "choices": [
+      {
+       "img": "👌",
+       "text": "fine"
+      },
+      {
+       "img": "🎤",
+       "text": "singing"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-fun.mp3",
+     "choices": [
+      {
+       "img": "📚",
+       "text": "reading"
+      },
+      {
+       "img": "😄",
+       "text": "fun"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-fine.mp3",
+     "choices": [
+      {
+       "img": "👌",
+       "text": "fine"
+      },
+      {
+       "img": "🎤",
+       "text": "singing"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🧮",
+     "audio": "audio/p-solving.mp3",
+     "say": "solving"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🖊️",
+     "audio": "audio/p-pen.mp3",
+     "say": "pen"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🧪",
+     "audio": "audio/s1.mp3",
+     "say": "What school activity do you like?",
+     "promptVi": "Hỏi: Bạn thích hoạt động nào?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🗂️",
+     "audio": "audio/s2.mp3",
+     "say": "I like doing projects.",
+     "promptVi": "Trả lời: Mình thích làm dự án"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s3.mp3",
+     "say": "Why do you like it?",
+     "promptVi": "Hỏi: Sao bạn thích?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "😄",
+     "audio": "audio/s4.mp3",
+     "say": "Because it's fun.",
+     "promptVi": "Trả lời: Vì nó vui"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What does she like?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "👧🎤",
+     "choices": [
+      {
+       "text": "Singing songs."
+      },
+      {
+       "text": "Solving maths problems."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Why does he like reading books?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "📚🤩",
+     "choices": [
+      {
+       "text": "Because it's interesting."
+      },
+      {
+       "text": "Because it's on Monday."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🗂️"
+       },
+       "right": "do projects",
+       "audio": "audio/w-do-projects.mp3"
+      },
+      {
+       "left": {
+        "img": "😄"
+       },
+       "right": "fun",
+       "audio": "audio/w-fun.mp3"
+      },
+      {
+       "left": {
+        "img": "🤩"
+       },
+       "right": "interesting",
+       "audio": "audio/w-interesting.mp3"
+      },
+      {
+       "left": {
+        "img": "🎲"
+       },
+       "right": "play games",
+       "audio": "audio/w-play-games.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-interesting.mp3",
+     "choices": [
+      {
+       "img": "🧮"
+      },
+      {
+       "img": "😄"
+      },
+      {
+       "img": "🤩"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,479 @@
+{
+ "id": "g1-u3",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 3,
+ "title": "At the street market",
+ "titleVi": "Ở chợ",
+ "emoji": "🍎",
+ "words": [
+  {
+   "word": "apple",
+   "vi": "quả táo",
+   "img": "🍎",
+   "audio": "audio/w-apple.mp3",
+   "tags": []
+  },
+  {
+   "word": "bag",
+   "vi": "cái túi",
+   "img": "👜",
+   "audio": "audio/w-bag.mp3",
+   "tags": []
+  },
+  {
+   "word": "hat",
+   "vi": "cái mũ",
+   "img": "👒",
+   "audio": "audio/w-hat.mp3",
+   "tags": []
+  },
+  {
+   "word": "can",
+   "vi": "cái lon",
+   "img": "🥫",
+   "audio": "audio/w-can.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Look! An apple.",
+  "I have a ___."
+ ],
+ "review": "Đi chợ cùng con, chỉ \"Look! An apple!\" và để con nói theo.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "A, a, apple, one for me!",
+     "A, a, hat, look and see!",
+     "A, a, bag, a can, a can!",
+     "At the market, here I am!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-apple",
+     "type": "flashcard",
+     "word": "apple",
+     "vi": "quả táo",
+     "img": "🍎",
+     "audio": "audio/w-apple.mp3"
+    },
+    {
+     "id": "fc-bag",
+     "type": "flashcard",
+     "word": "bag",
+     "vi": "cái túi",
+     "img": "👜",
+     "audio": "audio/w-bag.mp3"
+    },
+    {
+     "id": "fc-hat",
+     "type": "flashcard",
+     "word": "hat",
+     "vi": "cái mũ",
+     "img": "👒",
+     "audio": "audio/w-hat.mp3"
+    },
+    {
+     "id": "fc-can",
+     "type": "flashcard",
+     "word": "can",
+     "vi": "cái lon",
+     "img": "🥫",
+     "audio": "audio/w-can.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍎"
+       },
+       "right": "apple",
+       "audio": "audio/w-apple.mp3"
+      },
+      {
+       "left": {
+        "img": "👜"
+       },
+       "right": "bag",
+       "audio": "audio/w-bag.mp3"
+      },
+      {
+       "left": {
+        "img": "👒"
+       },
+       "right": "hat",
+       "audio": "audio/w-hat.mp3"
+      },
+      {
+       "left": {
+        "img": "🥫"
+       },
+       "right": "can",
+       "audio": "audio/w-can.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-apple.mp3",
+     "choices": [
+      {
+       "img": "🍎"
+      },
+      {
+       "img": "👜"
+      },
+      {
+       "img": "👒"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-bag.mp3",
+     "choices": [
+      {
+       "img": "🥫"
+      },
+      {
+       "img": "👜"
+      },
+      {
+       "img": "🍎"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look, Lucky! An apple!",
+     "vi": "Nhìn kìa Lucky! Một quả táo!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I like apples.",
+     "vi": "Mình thích táo.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look! A hat!",
+     "vi": "Nhìn kìa! Một cái mũ!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Wow!",
+     "vi": "Ồ!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "👒"
+      },
+      {
+       "img": "👜"
+      },
+      {
+       "img": "🍎"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "👒"
+      },
+      {
+       "img": "🍎"
+      },
+      {
+       "img": "🥫"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /æ/ – chữ a",
+   "note": "Mở miệng rộng /æ/ như \"e-a\": apple, hat, bag.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-apple.mp3",
+     "choices": [
+      {
+       "img": "🍎",
+       "text": "apple"
+      },
+      {
+       "img": "🥚",
+       "text": "egg"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-hat.mp3",
+     "choices": [
+      {
+       "img": "🖊️",
+       "text": "pen"
+      },
+      {
+       "img": "👒",
+       "text": "hat"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-egg.mp3",
+     "choices": [
+      {
+       "img": "🍎",
+       "text": "apple"
+      },
+      {
+       "img": "🥚",
+       "text": "egg"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-pen.mp3",
+     "choices": [
+      {
+       "img": "👒",
+       "text": "hat"
+      },
+      {
+       "img": "🖊️",
+       "text": "pen"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👜",
+     "audio": "audio/ps-bag.mp3",
+     "say": "bag"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🛏️",
+     "audio": "audio/p-bed.mp3",
+     "say": "bed"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🍎",
+     "audio": "audio/s1.mp3",
+     "say": "An apple.",
+     "promptVi": "Nói: Quả táo"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "👒",
+     "audio": "audio/s2.mp3",
+     "say": "A hat.",
+     "promptVi": "Nói: Cái mũ"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "👀",
+     "audio": "audio/s3.mp3",
+     "say": "Look!",
+     "promptVi": "Nói: Nhìn kìa!"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the apple?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "👜"
+      },
+      {
+       "text": "🍎"
+      },
+      {
+       "text": "👒"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the can?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🥫"
+      },
+      {
+       "text": "🍎"
+      },
+      {
+       "text": "👜"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍎"
+       },
+       "right": "apple",
+       "audio": "audio/w-apple.mp3"
+      },
+      {
+       "left": {
+        "img": "👜"
+       },
+       "right": "bag",
+       "audio": "audio/w-bag.mp3"
+      },
+      {
+       "left": {
+        "img": "👒"
+       },
+       "right": "hat",
+       "audio": "audio/w-hat.mp3"
+      },
+      {
+       "left": {
+        "img": "🥫"
+       },
+       "right": "can",
+       "audio": "audio/w-can.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-apple.mp3",
+     "choices": [
+      {
+       "img": "🍎"
+      },
+      {
+       "img": "🥫"
+      },
+      {
+       "img": "👒"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

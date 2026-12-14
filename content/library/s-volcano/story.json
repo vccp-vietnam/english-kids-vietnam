@@ -1,0 +1,203 @@
+{
+ "id": "s-volcano",
+ "pack": "lib-s-volcano",
+ "title": "Inside a Volcano",
+ "titleVi": "Bên trong núi lửa",
+ "emoji": "🌋",
+ "level": "g4",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The Earth is very hot inside. Volcanoes show us its power.",
+  "vi": "Bên trong Trái Đất rất nóng. Núi lửa cho ta thấy sức mạnh của nó.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "volcano",
+   "vi": "núi lửa",
+   "img": "🌋",
+   "audio": "audio/w-volcano.mp3"
+  },
+  {
+   "word": "lava",
+   "vi": "dung nham",
+   "img": "🔥",
+   "audio": "audio/w-lava.mp3"
+  },
+  {
+   "word": "rock",
+   "vi": "đá",
+   "img": "🪨",
+   "audio": "audio/w-rock.mp3"
+  },
+  {
+   "word": "erupt",
+   "vi": "phun trào",
+   "img": "💥",
+   "audio": "audio/w-erupt.mp3"
+  },
+  {
+   "word": "crust",
+   "vi": "vỏ Trái Đất",
+   "img": "🌍",
+   "audio": "audio/w-crust.mp3"
+  },
+  {
+   "word": "ash",
+   "vi": "tro",
+   "img": "🌫️",
+   "audio": "audio/w-ash.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "@lucky 📺 🌋+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky watched a film about a volcano. Hot red rock came out of the mountain!",
+     "vi": "Lucky xem một bộ phim về núi lửa. Đá đỏ rực nóng bỏng phun ra từ ngọn núi!",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "sam",
+     "en": "Dad, where does the hot rock come from?",
+     "vi": "Bố ơi, đá nóng đó từ đâu ra ạ?",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "🌍+ 🔥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Deep inside the Earth, it is very hot. Some rock melts,\" said Dad.",
+     "vi": "\"Sâu bên trong Trái Đất rất nóng. Một phần đá bị tan chảy,\" bố nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The melted rock pushes up. When it comes out of a volcano, we call it lava.\"",
+     "vi": "\"Đá nóng chảy bị đẩy lên. Khi phun ra khỏi núi lửa, ta gọi đó là dung nham.\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "🌋+ ^🌫️ ^🌫️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"A volcano can also send out ash and gas high into the sky.\"",
+     "vi": "\"Núi lửa còn phun tro và khí lên rất cao trên bầu trời.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Later, lava turns into new rock and rich soil. Plants grow well there.\"",
+     "vi": "\"Về sau, dung nham thành đá mới và đất màu mỡ. Cây cối mọc rất tốt.\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "👨 @lucky 🧪 ^🫧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They made a small \"volcano\" with baking soda and vinegar. Fizz!",
+     "vi": "Hai bố con làm một \"núi lửa\" nhỏ bằng muối nở và giấm. Xèo xèo!",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "sam",
+     "en": "It's only bubbles, Pu. Real lava is much, much hotter!",
+     "vi": "Chỉ là bọt thôi Pu. Dung nham thật nóng hơn nhiều lắm!",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Did you know? There are more than a thousand active volcanoes on Earth. Some are under the sea.",
+     "vi": "Con có biết? Trái Đất có hơn một nghìn núi lửa đang hoạt động. Có ngọn nằm dưới đáy biển.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Scientists watch volcanoes carefully to warn people before they erupt.",
+     "vi": "Các nhà khoa học theo dõi núi lửa cẩn thận để báo cho mọi người trước khi nó phun trào.",
+     "audio": "audio/l10.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-volcano-q1",
+   "type": "choice",
+   "prompt": "What is lava?",
+   "promptVi": "Dung nham là gì?",
+   "img": "🌋",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Cold water."
+    },
+    {
+     "text": "Ice."
+    },
+    {
+     "text": "Melted rock."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-volcano-q2",
+   "type": "choice",
+   "prompt": "Where does the heat come from?",
+   "promptVi": "Sức nóng đến từ đâu?",
+   "img": "🔥",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Deep inside the Earth."
+    },
+    {
+     "text": "The sea."
+    },
+    {
+     "text": "The Moon."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-volcano-q3",
+   "type": "choice",
+   "prompt": "What did they use for the small volcano?",
+   "promptVi": "Hai bố con dùng gì làm núi lửa nhỏ?",
+   "img": "🧪",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Sugar and milk."
+    },
+    {
+     "text": "Baking soda and vinegar."
+    },
+    {
+     "text": "Sand and salt."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "science"
+}

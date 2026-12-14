@@ -3,7 +3,10 @@
   "version": "0.1.0",
   "description": "VietKids English – PWA học tiếng Anh và Toán tiếng Anh cho trẻ 5–11 tuổi",
   "scripts": {
+    "pack": "node tools/pack.mjs",
+    "predev": "node tools/pack.mjs",
     "dev": "vite --host",
+    "prebuild": "node tools/pack.mjs",
     "build": "vite build",
     "preview": "vite preview --host",
     "test": "vitest run",
@@ -11,18 +14,20 @@
   },
   "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
-    "@fontsource/baloo-2": "^5.3.1",
-    "@fontsource/nunito": "^5.3.1",
-    "idb": "^8.0.4",
-    "preact": "^11.3.0"
+    "@fontsource/baloo-2": "5.3.1",
+    "@fontsource/nunito": "5.3.1",
+    "idb": "8.0.4",
+    "jsqr": "1.4.0",
+    "preact": "11.3.0",
+    "qrcode-generator": "2.0.4"
   },
   "devDependencies": {
-    "@preact/preset-vite": "^2.10.6",
-    "fake-indexeddb": "^6.2.9",
-    "happy-dom": "^21.0.4",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.2",
-    "vitest": "^5.1.2"
+    "@preact/preset-vite": "2.10.6",
+    "fake-indexeddb": "6.2.9",
+    "happy-dom": "21.0.4",
+    "typescript": "7.0.2",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
   },
   "private": true,
   "type": "module"

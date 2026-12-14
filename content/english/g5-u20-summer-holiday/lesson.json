@@ -1,0 +1,554 @@
+{
+ "id": "g5-u20",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 20,
+ "title": "Our summer holiday",
+ "titleVi": "Kỳ nghỉ hè của chúng mình",
+ "emoji": "🏖️",
+ "words": [
+  {
+   "word": "summer holiday",
+   "vi": "kỳ nghỉ hè",
+   "img": "🏖️",
+   "audio": "audio/w-summer-holiday.mp3",
+   "tags": []
+  },
+  {
+   "word": "seaside",
+   "vi": "bờ biển",
+   "img": "🌊",
+   "audio": "audio/w-seaside.mp3",
+   "tags": []
+  },
+  {
+   "word": "mountains",
+   "vi": "núi",
+   "img": "⛰️",
+   "audio": "audio/w-mountains.mp3",
+   "tags": []
+  },
+  {
+   "word": "build sandcastles",
+   "vi": "xây lâu đài cát",
+   "img": "🏰",
+   "audio": "audio/w-build-sandcastles.mp3",
+   "tags": []
+  },
+  {
+   "word": "learn to swim",
+   "vi": "học bơi",
+   "img": "🏊",
+   "audio": "audio/w-learn-to-swim.mp3",
+   "tags": []
+  },
+  {
+   "word": "go hiking",
+   "vi": "đi bộ đường dài",
+   "img": "🥾",
+   "audio": "audio/w-go-hiking.mp3",
+   "tags": []
+  },
+  {
+   "word": "will",
+   "vi": "sẽ",
+   "img": "➡️",
+   "audio": "audio/w-will.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Where will you go this summer? – I'll go to ___.",
+  "What will you do there? – I'll ___."
+ ],
+ "review": "Cùng con lên kế hoạch hè bằng tiếng Anh: \"This summer, I'll…\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Summer holiday, here it comes!",
+     "I'll go to the seaside, sun, sun, sun!",
+     "I'll build sandcastles, I'll learn to swim!",
+     "Summer holiday, let's begin!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-summer-holiday",
+     "type": "flashcard",
+     "word": "summer holiday",
+     "vi": "kỳ nghỉ hè",
+     "img": "🏖️",
+     "audio": "audio/w-summer-holiday.mp3"
+    },
+    {
+     "id": "fc-seaside",
+     "type": "flashcard",
+     "word": "seaside",
+     "vi": "bờ biển",
+     "img": "🌊",
+     "audio": "audio/w-seaside.mp3"
+    },
+    {
+     "id": "fc-mountains",
+     "type": "flashcard",
+     "word": "mountains",
+     "vi": "núi",
+     "img": "⛰️",
+     "audio": "audio/w-mountains.mp3"
+    },
+    {
+     "id": "fc-build-sandcastles",
+     "type": "flashcard",
+     "word": "build sandcastles",
+     "vi": "xây lâu đài cát",
+     "img": "🏰",
+     "audio": "audio/w-build-sandcastles.mp3"
+    },
+    {
+     "id": "fc-learn-to-swim",
+     "type": "flashcard",
+     "word": "learn to swim",
+     "vi": "học bơi",
+     "img": "🏊",
+     "audio": "audio/w-learn-to-swim.mp3"
+    },
+    {
+     "id": "fc-go-hiking",
+     "type": "flashcard",
+     "word": "go hiking",
+     "vi": "đi bộ đường dài",
+     "img": "🥾",
+     "audio": "audio/w-go-hiking.mp3"
+    },
+    {
+     "id": "fc-will",
+     "type": "flashcard",
+     "word": "will",
+     "vi": "sẽ",
+     "img": "➡️",
+     "audio": "audio/w-will.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏖️"
+       },
+       "right": "summer holiday",
+       "audio": "audio/w-summer-holiday.mp3"
+      },
+      {
+       "left": {
+        "img": "🌊"
+       },
+       "right": "seaside",
+       "audio": "audio/w-seaside.mp3"
+      },
+      {
+       "left": {
+        "img": "⛰️"
+       },
+       "right": "mountains",
+       "audio": "audio/w-mountains.mp3"
+      },
+      {
+       "left": {
+        "img": "🏰"
+       },
+       "right": "build sandcastles",
+       "audio": "audio/w-build-sandcastles.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-learn-to-swim.mp3",
+     "choices": [
+      {
+       "img": "🏊"
+      },
+      {
+       "img": "🥾"
+      },
+      {
+       "img": "🏰"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-go-hiking.mp3",
+     "choices": [
+      {
+       "img": "🥾"
+      },
+      {
+       "img": "⛰️"
+      },
+      {
+       "img": "➡️"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Where will you go this summer, Lucky?",
+     "vi": "Hè này Lucky sẽ đi đâu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'll go to the mountains.",
+     "vi": "Mình sẽ lên núi.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What will you do there?",
+     "vi": "Bạn sẽ làm gì ở đó?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'll go hiking with my family.",
+     "vi": "Mình sẽ đi bộ đường dài với gia đình.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And you, Pu?",
+     "vi": "Còn Pu?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I'll go to the seaside and build sandcastles!",
+     "vi": "Mình sẽ ra biển và xây lâu đài cát!",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Where",
+      "will",
+      "you",
+      "go",
+      "this",
+      "summer?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I'll",
+      "learn",
+      "to",
+      "swim."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🏰",
+     "sentence": "I'll build ___.",
+     "choices": [
+      "sandcastles",
+      "mountains"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "➡️",
+     "sentence": "I ___ go to the seaside.",
+     "choices": [
+      "will",
+      "did"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "I'll và I will",
+   "note": "I'll đọc nối /aɪl/; nghe rõ âm /l/ cuối.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-i-ll.mp3",
+     "choices": [
+      {
+       "img": "📅",
+       "text": "will"
+      },
+      {
+       "img": "➡️",
+       "text": "I'll"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-we-ll.mp3",
+     "choices": [
+      {
+       "img": "⛰️",
+       "text": "hill"
+      },
+      {
+       "img": "🙌",
+       "text": "we'll"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-will.mp3",
+     "choices": [
+      {
+       "img": "➡️",
+       "text": "I'll"
+      },
+      {
+       "img": "📅",
+       "text": "will"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-hill.mp3",
+     "choices": [
+      {
+       "img": "⛰️",
+       "text": "hill"
+      },
+      {
+       "img": "🙌",
+       "text": "we'll"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👧",
+     "audio": "audio/p-she-ll.mp3",
+     "say": "she'll"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🫗",
+     "audio": "audio/p-fill.mp3",
+     "say": "fill"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🏖️",
+     "audio": "audio/s1.mp3",
+     "say": "Where will you go this summer?",
+     "promptVi": "Hỏi: Hè này bạn sẽ đi đâu?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🌊",
+     "audio": "audio/s2.mp3",
+     "say": "I'll go to the seaside.",
+     "promptVi": "Trả lời: Mình sẽ ra biển"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s3.mp3",
+     "say": "What will you do there?",
+     "promptVi": "Hỏi: Bạn sẽ làm gì ở đó?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🏊",
+     "audio": "audio/s4.mp3",
+     "say": "I'll learn to swim.",
+     "promptVi": "Trả lời: Mình sẽ học bơi"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What will they do at the beach?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🏰",
+     "choices": [
+      {
+       "text": "Build sandcastles."
+      },
+      {
+       "text": "Go hiking."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where will he go hiking?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🥾⛰️",
+     "choices": [
+      {
+       "text": "To the mountains."
+      },
+      {
+       "text": "To the seaside."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏊"
+       },
+       "right": "learn to swim",
+       "audio": "audio/w-learn-to-swim.mp3"
+      },
+      {
+       "left": {
+        "img": "🥾"
+       },
+       "right": "go hiking",
+       "audio": "audio/w-go-hiking.mp3"
+      },
+      {
+       "left": {
+        "img": "➡️"
+       },
+       "right": "will",
+       "audio": "audio/w-will.mp3"
+      },
+      {
+       "left": {
+        "img": "🏖️"
+       },
+       "right": "summer holiday",
+       "audio": "audio/w-summer-holiday.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-will.mp3",
+     "choices": [
+      {
+       "img": "🏊"
+      },
+      {
+       "img": "🥾"
+      },
+      {
+       "img": "➡️"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,565 @@
+{
+ "id": "g4-u4",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 4,
+ "title": "My birthday party",
+ "titleVi": "Tiệc sinh nhật của em",
+ "emoji": "🎂",
+ "words": [
+  {
+   "word": "birthday",
+   "vi": "sinh nhật",
+   "img": "🎂",
+   "audio": "audio/w-birthday.mp3",
+   "tags": []
+  },
+  {
+   "word": "party",
+   "vi": "bữa tiệc",
+   "img": "🎉",
+   "audio": "audio/w-party.mp3",
+   "tags": []
+  },
+  {
+   "word": "January",
+   "vi": "tháng Một",
+   "img": "❄️",
+   "audio": "audio/w-january.mp3",
+   "tags": []
+  },
+  {
+   "word": "March",
+   "vi": "tháng Ba",
+   "img": "🌸",
+   "audio": "audio/w-march.mp3",
+   "tags": []
+  },
+  {
+   "word": "June",
+   "vi": "tháng Sáu",
+   "img": "🌞",
+   "audio": "audio/w-june.mp3",
+   "tags": []
+  },
+  {
+   "word": "October",
+   "vi": "tháng Mười",
+   "img": "🍂",
+   "audio": "audio/w-october.mp3",
+   "tags": []
+  },
+  {
+   "word": "chips",
+   "vi": "khoai tây chiên",
+   "img": "🍟",
+   "audio": "audio/w-chips.mp3",
+   "tags": []
+  },
+  {
+   "word": "lemonade",
+   "vi": "nước chanh",
+   "img": "🍋",
+   "audio": "audio/w-lemonade.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "When's your birthday? – It's in ___.",
+  "What would you like to eat / drink? – I'd like some ___."
+ ],
+ "review": "Hỏi con \"When's my birthday?\" về sinh nhật cả nhà; cùng đọc tên 12 tháng.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "When's your birthday? When's your birthday?",
+     "It's in June, it's in June!",
+     "Happy birthday, happy birthday!",
+     "Let's eat cake and sing a tune!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-birthday",
+     "type": "flashcard",
+     "word": "birthday",
+     "vi": "sinh nhật",
+     "img": "🎂",
+     "audio": "audio/w-birthday.mp3"
+    },
+    {
+     "id": "fc-party",
+     "type": "flashcard",
+     "word": "party",
+     "vi": "bữa tiệc",
+     "img": "🎉",
+     "audio": "audio/w-party.mp3"
+    },
+    {
+     "id": "fc-january",
+     "type": "flashcard",
+     "word": "January",
+     "vi": "tháng Một",
+     "img": "❄️",
+     "audio": "audio/w-january.mp3"
+    },
+    {
+     "id": "fc-march",
+     "type": "flashcard",
+     "word": "March",
+     "vi": "tháng Ba",
+     "img": "🌸",
+     "audio": "audio/w-march.mp3"
+    },
+    {
+     "id": "fc-june",
+     "type": "flashcard",
+     "word": "June",
+     "vi": "tháng Sáu",
+     "img": "🌞",
+     "audio": "audio/w-june.mp3"
+    },
+    {
+     "id": "fc-october",
+     "type": "flashcard",
+     "word": "October",
+     "vi": "tháng Mười",
+     "img": "🍂",
+     "audio": "audio/w-october.mp3"
+    },
+    {
+     "id": "fc-chips",
+     "type": "flashcard",
+     "word": "chips",
+     "vi": "khoai tây chiên",
+     "img": "🍟",
+     "audio": "audio/w-chips.mp3"
+    },
+    {
+     "id": "fc-lemonade",
+     "type": "flashcard",
+     "word": "lemonade",
+     "vi": "nước chanh",
+     "img": "🍋",
+     "audio": "audio/w-lemonade.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎂"
+       },
+       "right": "birthday",
+       "audio": "audio/w-birthday.mp3"
+      },
+      {
+       "left": {
+        "img": "🎉"
+       },
+       "right": "party",
+       "audio": "audio/w-party.mp3"
+      },
+      {
+       "left": {
+        "img": "❄️"
+       },
+       "right": "January",
+       "audio": "audio/w-january.mp3"
+      },
+      {
+       "left": {
+        "img": "🌸"
+       },
+       "right": "March",
+       "audio": "audio/w-march.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-june.mp3",
+     "choices": [
+      {
+       "img": "❄️"
+      },
+      {
+       "img": "🍟"
+      },
+      {
+       "img": "🌞"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-october.mp3",
+     "choices": [
+      {
+       "img": "🍂"
+      },
+      {
+       "img": "🌞"
+      },
+      {
+       "img": "❄️"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "When's your birthday, Lucky?",
+     "vi": "Sinh nhật của Lucky vào khi nào?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's in October.",
+     "vi": "Vào tháng Mười.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Mine is in March.",
+     "vi": "Của mình vào tháng Ba.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Come to my party! What would you like to eat?",
+     "vi": "Đến dự tiệc của mình nhé! Bạn muốn ăn gì?",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I'd like some chips, please.",
+     "vi": "Mình muốn ăn khoai tây chiên.",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And some lemonade?",
+     "vi": "Và nước chanh nhé?",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "When's",
+      "your",
+      "birthday?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "It's",
+      "in",
+      "January."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🎂🌞",
+     "sentence": "My birthday is ___ June.",
+     "choices": [
+      "in",
+      "on"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🍋",
+     "sentence": "I'd like some ___.",
+     "choices": [
+      "lemonade",
+      "chips"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /θ/ và /s/",
+   "note": "birthday, thank, three: lưỡi giữa hai răng, thổi hơi /θ/, không đọc thành \"s\" hay \"th\" Việt.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-birthday.mp3",
+     "choices": [
+      {
+       "img": "🎤",
+       "text": "sing"
+      },
+      {
+       "img": "🎂",
+       "text": "birthday"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-three.mp3",
+     "choices": [
+      {
+       "img": "6️⃣",
+       "text": "six"
+      },
+      {
+       "img": "3️⃣",
+       "text": "three"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sing.mp3",
+     "choices": [
+      {
+       "img": "🎤",
+       "text": "sing"
+      },
+      {
+       "img": "🎂",
+       "text": "birthday"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-six.mp3",
+     "choices": [
+      {
+       "img": "6️⃣",
+       "text": "six"
+      },
+      {
+       "img": "3️⃣",
+       "text": "three"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🙏",
+     "audio": "audio/p-thank-you.mp3",
+     "say": "thank you"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "☀️",
+     "audio": "audio/p-sun.mp3",
+     "say": "sun"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🎂",
+     "audio": "audio/s1.mp3",
+     "say": "When's your birthday?",
+     "promptVi": "Hỏi: Sinh nhật bạn khi nào?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🌸",
+     "audio": "audio/s2.mp3",
+     "say": "It's in March.",
+     "promptVi": "Trả lời: Vào tháng Ba"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🥤",
+     "audio": "audio/s3.mp3",
+     "say": "What would you like to drink?",
+     "promptVi": "Hỏi: Bạn muốn uống gì?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🎉",
+     "audio": "audio/s4.mp3",
+     "say": "Happy birthday to you!",
+     "promptVi": "Chúc mừng sinh nhật bạn"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "When's Mai's birthday?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🎂❄️",
+     "choices": [
+      {
+       "text": "It's in January."
+      },
+      {
+       "text": "It's in June."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What would you like to eat?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🍟",
+     "choices": [
+      {
+       "text": "I'd like some chips."
+      },
+      {
+       "text": "I'd like some lemonade."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌞"
+       },
+       "right": "June",
+       "audio": "audio/w-june.mp3"
+      },
+      {
+       "left": {
+        "img": "🍂"
+       },
+       "right": "October",
+       "audio": "audio/w-october.mp3"
+      },
+      {
+       "left": {
+        "img": "🍟"
+       },
+       "right": "chips",
+       "audio": "audio/w-chips.mp3"
+      },
+      {
+       "left": {
+        "img": "🍋"
+       },
+       "right": "lemonade",
+       "audio": "audio/w-lemonade.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-chips.mp3",
+     "choices": [
+      {
+       "img": "🍟"
+      },
+      {
+       "img": "🌞"
+      },
+      {
+       "img": "🍂"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

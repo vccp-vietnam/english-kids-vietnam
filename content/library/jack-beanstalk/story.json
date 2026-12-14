@@ -1,0 +1,209 @@
+{
+ "id": "jack-beanstalk",
+ "pack": "lib-jack-beanstalk",
+ "title": "Jack and the Beanstalk",
+ "titleVi": "Jack và cây đậu thần",
+ "emoji": "🌱",
+ "level": "g2",
+ "origin": "English fairy tale (Joseph Jacobs, 1890)",
+ "originVi": "Truyện cổ Anh (Joseph Jacobs, 1890)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Be brave, but don't take what is not yours.",
+  "vi": "Hãy dũng cảm, nhưng đừng lấy những gì không phải của mình.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "beans",
+   "vi": "hạt đậu",
+   "img": "🫘",
+   "audio": "audio/w-beans.mp3"
+  },
+  {
+   "word": "cow",
+   "vi": "con bò",
+   "img": "🐄",
+   "audio": "audio/w-cow.mp3"
+  },
+  {
+   "word": "giant",
+   "vi": "người khổng lồ",
+   "img": "👹",
+   "audio": "audio/w-giant.mp3"
+  },
+  {
+   "word": "castle",
+   "vi": "lâu đài",
+   "img": "🏰",
+   "audio": "audio/w-castle.mp3"
+  },
+  {
+   "word": "hen",
+   "vi": "con gà mái",
+   "img": "🐔",
+   "audio": "audio/w-hen.mp3"
+  },
+  {
+   "word": "climb",
+   "vi": "leo",
+   "img": "🧗",
+   "audio": "audio/w-climb.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "👦 🐄+ 👴 🫘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jack and his mother are poor. Jack sells their cow for five magic beans.",
+     "vi": "Jack và mẹ rất nghèo. Jack đổi con bò lấy năm hạt đậu thần.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👩 ~😠 🫘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "His mother is angry. She throws the beans out of the window.",
+     "vi": "Mẹ giận lắm. Mẹ ném những hạt đậu qua cửa sổ.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🌱+ 👦 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, there is a giant beanstalk. It goes up to the sky!",
+     "vi": "Sáng hôm sau, có một cây đậu khổng lồ. Nó cao đến tận trời!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "🏰+ 👦-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jack climbs up and up. At the top, there is a big castle.",
+     "vi": "Jack leo mãi, leo mãi. Trên đỉnh có một lâu đài lớn.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "palace",
+   "art": "👹+ 🐔 🥚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A giant lives there. He has a hen that lays golden eggs.",
+     "vi": "Ở đó có một người khổng lồ. Hắn có con gà đẻ trứng vàng.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fee-fi-fo-fum!\" shouts the giant.",
+     "vi": "\"Hừ hừ hừ!\" người khổng lồ quát lên.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👦 🐔 ^💨 🌱+ 👹",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jack takes the hen and climbs down fast. The giant comes after him!",
+     "vi": "Jack ôm con gà và leo xuống thật nhanh. Người khổng lồ đuổi theo!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👦 🪓 🌱- 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jack chops down the beanstalk. Crash! The giant can never come down.",
+     "vi": "Jack chặt đổ cây đậu. Rầm! Người khổng lồ không bao giờ xuống được nữa.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "jack-beanstalk-q1",
+   "type": "choice",
+   "prompt": "What does Jack get for the cow?",
+   "promptVi": "Jack đổi bò lấy gì?",
+   "img": "🐄",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🍎"
+    },
+    {
+     "img": "💰"
+    },
+    {
+     "img": "🫘"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "jack-beanstalk-q2",
+   "type": "choice",
+   "prompt": "Who lives in the castle?",
+   "promptVi": "Ai sống trong lâu đài?",
+   "img": "🏰",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "👸"
+    },
+    {
+     "img": "👹"
+    },
+    {
+     "img": "🐉"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "jack-beanstalk-q3",
+   "type": "choice",
+   "prompt": "What does the hen lay?",
+   "promptVi": "Con gà đẻ ra gì?",
+   "img": "🐔",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🍞"
+    },
+    {
+     "img": "🌱"
+    },
+    {
+     "img": "🥚"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "fairy"
+}

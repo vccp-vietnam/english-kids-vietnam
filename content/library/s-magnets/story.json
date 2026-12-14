@@ -1,0 +1,206 @@
+{
+ "id": "s-magnets",
+ "pack": "lib-s-magnets",
+ "title": "Magic Magnets",
+ "titleVi": "Nam châm kỳ diệu",
+ "emoji": "🧲",
+ "level": "g2",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Magnets pull things made of iron and steel.",
+  "vi": "Nam châm hút đồ làm bằng sắt và thép.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "magnet",
+   "vi": "nam châm",
+   "img": "🧲",
+   "audio": "audio/w-magnet.mp3"
+  },
+  {
+   "word": "pull",
+   "vi": "hút/kéo",
+   "img": "➡️",
+   "audio": "audio/w-pull.mp3"
+  },
+  {
+   "word": "metal",
+   "vi": "kim loại",
+   "img": "🔩",
+   "audio": "audio/w-metal.mp3"
+  },
+  {
+   "word": "paper",
+   "vi": "giấy",
+   "img": "📄",
+   "audio": "audio/w-paper.mp3"
+  },
+  {
+   "word": "wood",
+   "vi": "gỗ",
+   "img": "🪵",
+   "audio": "audio/w-wood.mp3"
+  },
+  {
+   "word": "push",
+   "vi": "đẩy",
+   "img": "⬅️",
+   "audio": "audio/w-push.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👴 🧲+ @lucky ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa gives Lucky a red magnet.",
+     "vi": "Ông đưa Lucky một cục nam châm đỏ.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧲+ 📎 ~❗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky puts it near a paper clip. Click! The clip jumps to the magnet.",
+     "vi": "Lucky đưa nó lại gần cái kẹp giấy. Cách! Kẹp nhảy lên dính vào nam châm.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧲+ 📄 ~❌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He tries a piece of paper. Nothing happens.",
+     "vi": "Lucky thử với tờ giấy. Không có gì xảy ra.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧲+ 🪵 ~❌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He tries a wooden spoon. Nothing happens.",
+     "vi": "Lucky thử với cái thìa gỗ. Không có gì cả.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧲+ 🔑 ~❗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He tries a key. Click! It sticks.",
+     "vi": "Lucky thử với chìa khóa. Cách! Dính luôn.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👴 @lucky ~🤔",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Why?",
+     "vi": "Tại sao ạ?",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Magnets pull iron and steel. They don't pull paper or wood,\" says Grandpa.",
+     "vi": "\"Nam châm hút sắt và thép. Không hút giấy hay gỗ,\" ông nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🧲 🖼️+ @lucky ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky puts his drawing on the fridge with the magnet.",
+     "vi": "Lucky dùng nam châm dán tranh vẽ lên tủ lạnh.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-magnets-q1",
+   "type": "choice",
+   "prompt": "Which one sticks to a magnet?",
+   "promptVi": "Cái nào dính vào nam châm?",
+   "img": "🧲",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "📎"
+    },
+    {
+     "img": "📄"
+    },
+    {
+     "img": "🪵"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-magnets-q2",
+   "type": "choice",
+   "prompt": "Does a magnet pull paper?",
+   "promptVi": "Nam châm có hút giấy không?",
+   "img": "📄",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "👎"
+    },
+    {
+     "img": "👍"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-magnets-q3",
+   "type": "choice",
+   "prompt": "Who gives Lucky the magnet?",
+   "promptVi": "Ai cho Lucky cục nam châm?",
+   "img": "🧲",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👩"
+    },
+    {
+     "img": "🐶"
+    },
+    {
+     "img": "👴"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "science"
+}

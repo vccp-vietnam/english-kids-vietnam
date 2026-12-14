@@ -1,0 +1,191 @@
+{
+ "id": "so-tet",
+ "pack": "lib-so-tet",
+ "title": "Tet Is Coming!",
+ "titleVi": "Tết đến rồi!",
+ "emoji": "🧧",
+ "level": "g2",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Tet is a time for family, thanks and new beginnings.",
+  "vi": "Tết là dịp đoàn tụ gia đình, biết ơn và khởi đầu mới.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "Tet",
+   "vi": "Tết",
+   "img": "🧧",
+   "audio": "audio/w-tet.mp3"
+  },
+  {
+   "word": "lucky money",
+   "vi": "tiền lì xì",
+   "img": "🧧",
+   "audio": "audio/w-lucky-money.mp3"
+  },
+  {
+   "word": "banh chung",
+   "vi": "bánh chưng",
+   "img": "🟩",
+   "audio": "audio/w-banh-chung.mp3"
+  },
+  {
+   "word": "peach blossom",
+   "vi": "hoa đào",
+   "img": "🌸",
+   "audio": "audio/w-peach-blossom.mp3"
+  },
+  {
+   "word": "wish",
+   "vi": "lời chúc",
+   "img": "✨",
+   "audio": "audio/w-wish.mp3"
+  },
+  {
+   "word": "clean",
+   "vi": "dọn dẹp",
+   "img": "🧹",
+   "audio": "audio/w-clean.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👦 🧹+ 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tet is coming! Minh and Lan help clean the house.",
+     "vi": "Tết sắp đến! Minh và Lan giúp dọn nhà.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "👴 🟩+ 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba and Minh wrap square banh chung with green leaves.",
+     "vi": "Ông Ba và Minh gói bánh chưng vuông bằng lá xanh.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🌸+ 🍊 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan puts peach blossoms and a kumquat tree in the living room.",
+     "vi": "Lan đặt cành đào và cây quất trong phòng khách.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^🎆 ^🎆 👨 👩 👦 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At midnight, the family watches fireworks. Happy New Year!",
+     "vi": "Nửa đêm, cả nhà ngắm pháo hoa. Chúc mừng năm mới!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👵 🧧+ 👦 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The children wish Grandma good health. She gives them lucky money.",
+     "vi": "Các cháu chúc bà mạnh khỏe. Bà mừng tuổi các cháu.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👦 ~😊 👧 ~😊 🧧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Thank you, Grandma! Happy New Year!\" says Lan.",
+     "vi": "\"Cháu cảm ơn bà! Chúc mừng năm mới ạ!\" Lan nói.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-tet-q1",
+   "type": "choice",
+   "prompt": "What do they wrap with green leaves?",
+   "promptVi": "Mọi người gói gì bằng lá xanh?",
+   "img": "🍃",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🍰"
+    },
+    {
+     "img": "🟩"
+    },
+    {
+     "img": "🍜"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-tet-q2",
+   "type": "choice",
+   "prompt": "What flowers do they have at Tet?",
+   "promptVi": "Ngày Tết có hoa gì?",
+   "img": "💐",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🌻"
+    },
+    {
+     "img": "🌹"
+    },
+    {
+     "img": "🌸"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-tet-q3",
+   "type": "choice",
+   "prompt": "What does Grandma give them?",
+   "promptVi": "Bà cho các cháu gì?",
+   "img": "👵",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🧸"
+    },
+    {
+     "img": "📚"
+    },
+    {
+     "img": "🧧"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "social"
+}

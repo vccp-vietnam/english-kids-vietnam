@@ -1,0 +1,307 @@
+{
+ "id": "m-g2-paths",
+ "strand": "C",
+ "grade": "g2",
+ "title": "Paths and directions",
+ "titleVi": "Đường đi, hướng",
+ "emoji": "🧭",
+ "region": "clock-tower-town",
+ "words": [
+  {
+   "word": "path",
+   "vi": "đường đi",
+   "img": "🛤️",
+   "audio": "audio/w-path.mp3"
+  },
+  {
+   "word": "turn left",
+   "vi": "rẽ trái",
+   "img": "⬅️",
+   "audio": "audio/w-turn-left.mp3"
+  },
+  {
+   "word": "turn right",
+   "vi": "rẽ phải",
+   "img": "➡️",
+   "audio": "audio/w-turn-right.mp3"
+  },
+  {
+   "word": "go straight",
+   "vi": "đi thẳng",
+   "img": "⬆️",
+   "audio": "audio/w-go-straight.mp3"
+  },
+  {
+   "word": "step",
+   "vi": "bước",
+   "img": "👣",
+   "audio": "audio/w-step.mp3"
+  }
+ ],
+ "patterns": [
+  "Go straight ___ steps.",
+  "Turn left / right."
+ ],
+ "review": "Chơi \"rô-bốt\": con ra lệnh \"Go straight! Turn left!\" để bố mẹ đi theo.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Go straight, go straight, one, two, three!",
+     "Turn left, turn right, follow me!",
+     "Step by step along the path!",
+     "Find the treasure, laugh, laugh, laugh!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "path",
+     "vi": "đường đi",
+     "img": "🛤️",
+     "audio": "audio/w-path.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "turn left",
+     "vi": "rẽ trái",
+     "img": "⬅️",
+     "audio": "audio/w-turn-left.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "turn right",
+     "vi": "rẽ phải",
+     "img": "➡️",
+     "audio": "audio/w-turn-right.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "go straight",
+     "vi": "đi thẳng",
+     "img": "⬆️",
+     "audio": "audio/w-go-straight.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "step",
+     "vi": "bước",
+     "img": "👣",
+     "audio": "audio/w-step.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "⬅️"
+       },
+       "right": "turn left"
+      },
+      {
+       "left": {
+        "text": "➡️"
+       },
+       "right": "turn right"
+      },
+      {
+       "left": {
+        "text": "⬆️"
+       },
+       "right": "go straight"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "How do I get to the treasure?",
+     "vi": "Làm sao để đến kho báu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Go straight three steps.",
+     "vi": "Đi thẳng ba bước.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Then turn right and go two steps.",
+     "vi": "Rồi rẽ phải và đi hai bước.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I found it!",
+     "vi": "Mình tìm thấy rồi!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Go",
+      "straight",
+      "and",
+      "turn",
+      "left."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Turn ___.",
+     "choices": [
+      "right",
+      "left"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "➡️"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "Go 3 steps, then 4 steps more. How many steps?",
+     "answer": 7,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "👣 3 + 4"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "The path has 10 steps. You walked 6. How many more?",
+     "answer": 4,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "👣 10 − 6"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which arrow means \"turn left\"?",
+     "choices": [
+      {
+       "text": "⬅️"
+      },
+      {
+       "text": "➡️"
+      },
+      {
+       "text": "⬆️"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which arrow means \"go straight\"?",
+     "choices": [
+      {
+       "text": "⬅️"
+      },
+      {
+       "text": "➡️"
+      },
+      {
+       "text": "⬆️"
+      }
+     ],
+     "answer": 2,
+     "audio": "audio/q-ch-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "The robot goes straight 5 steps, turns right and goes 3 steps.",
+    "vi": "Rô-bốt đi thẳng 5 bước, rẽ phải rồi đi 3 bước.",
+    "img": "🤖⬆️5 ➡️3",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many steps does the robot walk in all?",
+     "answer": 8,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "⬆️",
+     "say": "Go straight.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "go straight"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "➡️",
+     "say": "Turn right.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "turn right"
+     ]
+    }
+   ]
+  }
+ ]
+}

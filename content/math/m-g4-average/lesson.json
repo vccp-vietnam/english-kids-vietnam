@@ -1,0 +1,297 @@
+{
+ "id": "m-g4-average",
+ "strand": "C",
+ "grade": "g4",
+ "title": "Average",
+ "titleVi": "Trung bình cộng",
+ "emoji": "⚖️",
+ "region": "fraction-falls",
+ "words": [
+  {
+   "word": "average",
+   "vi": "trung bình cộng",
+   "img": "⚖️",
+   "audio": "audio/w-average.mp3"
+  },
+  {
+   "word": "total",
+   "vi": "tổng",
+   "img": "Σ",
+   "audio": "audio/w-total.mp3"
+  },
+  {
+   "word": "share equally",
+   "vi": "chia đều",
+   "img": "🟰",
+   "audio": "audio/w-share-equally.mp3"
+  },
+  {
+   "word": "score",
+   "vi": "điểm số",
+   "img": "💯",
+   "audio": "audio/w-score.mp3"
+  },
+  {
+   "word": "numbers",
+   "vi": "các số",
+   "img": "🔢",
+   "audio": "audio/w-numbers.mp3"
+  }
+ ],
+ "patterns": [
+  "The average of ___ is ___.",
+  "Add them all, then divide by ___."
+ ],
+ "review": "Tính trung bình số bước chân, số trang đọc mỗi ngày cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Add them all and then divide!",
+     "Share them equally side by side!",
+     "The average is fair, you'll see!",
+     "Average, average, one, two, three!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "average",
+     "vi": "trung bình cộng",
+     "img": "⚖️",
+     "audio": "audio/w-average.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "total",
+     "vi": "tổng",
+     "img": "Σ",
+     "audio": "audio/w-total.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "share equally",
+     "vi": "chia đều",
+     "img": "🟰",
+     "audio": "audio/w-share-equally.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "score",
+     "vi": "điểm số",
+     "img": "💯",
+     "audio": "audio/w-score.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "numbers",
+     "vi": "các số",
+     "img": "🔢",
+     "audio": "audio/w-numbers.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "Σ"
+       },
+       "right": "total"
+      },
+      {
+       "left": {
+        "text": "⚖️"
+       },
+       "right": "average"
+      },
+      {
+       "left": {
+        "text": "🟰"
+       },
+       "right": "share equally"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "My test scores are 8, 9 and 10.",
+     "vi": "Điểm kiểm tra của mình là 8, 9 và 10.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Add them: 8 plus 9 plus 10 is 27.",
+     "vi": "Cộng lại: 8 cộng 9 cộng 10 bằng 27.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Then divide by 3.",
+     "vi": "Rồi chia cho 3.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Your average is 9!",
+     "vi": "Điểm trung bình của bạn là 9!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "average",
+      "score",
+      "is",
+      "nine."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "(4 + 6) ÷ 2",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The ___ is five.",
+     "choices": [
+      "average",
+      "total"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "(4 + 6) ÷ 2"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "What is the average of 6 and 10?",
+     "answer": 8,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "(6 + 10) ÷ 2"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "What is the average of 3, 5 and 7?",
+     "answer": 5,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "(3 + 5 + 7) ÷ 3"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "What is the average of 20, 30, 40 and 50?",
+     "answer": 35,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "20 30 40 50"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "To find the average of 4 numbers, divide the total by…",
+     "choices": [
+      {
+       "text": "4"
+      },
+      {
+       "text": "2"
+      },
+      {
+       "text": "10"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Nam reads 12 pages on Monday, 15 pages on Tuesday and 18 pages on Wednesday.",
+    "vi": "Nam đọc 12 trang thứ Hai, 15 trang thứ Ba và 18 trang thứ Tư.",
+    "img": "📖 12, 15, 18",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "On average, how many pages does Nam read each day?",
+     "answer": 15,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "⚖️ 9",
+     "say": "The average is nine.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "average is 9"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "Σ ÷",
+     "say": "Add them all, then divide.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "add then divide"
+     ]
+    }
+   ]
+  }
+ ]
+}

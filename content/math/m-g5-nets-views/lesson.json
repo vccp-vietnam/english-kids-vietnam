@@ -1,0 +1,320 @@
+{
+ "id": "m-g5-nets-views",
+ "strand": "C",
+ "grade": "g5",
+ "title": "Nets and views",
+ "titleVi": "Hình khai triển, nhìn từ các phía",
+ "emoji": "📦",
+ "region": "decimal-space-station",
+ "words": [
+  {
+   "word": "net",
+   "vi": "hình khai triển",
+   "img": "✂️",
+   "audio": "audio/w-net.mp3"
+  },
+  {
+   "word": "front view",
+   "vi": "nhìn từ phía trước",
+   "img": "⬜",
+   "audio": "audio/w-front-view.mp3"
+  },
+  {
+   "word": "side view",
+   "vi": "nhìn từ bên cạnh",
+   "img": "▫️",
+   "audio": "audio/w-side-view.mp3"
+  },
+  {
+   "word": "top view",
+   "vi": "nhìn từ trên xuống",
+   "img": "🔝",
+   "audio": "audio/w-top-view.mp3"
+  },
+  {
+   "word": "fold",
+   "vi": "gấp",
+   "img": "📄",
+   "audio": "audio/w-fold.mp3"
+  }
+ ],
+ "patterns": [
+  "The net of a cube has ___ squares.",
+  "The top view is a ___."
+ ],
+ "review": "Cắt mở hộp giấy cũ thành hình khai triển rồi gấp lại cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Cut the box and lay it flat!",
+     "That's a net, imagine that!",
+     "Front view, side view, top view too!",
+     "Look from every side, it's new!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "net",
+     "vi": "hình khai triển",
+     "img": "✂️",
+     "audio": "audio/w-net.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "front view",
+     "vi": "nhìn từ phía trước",
+     "img": "⬜",
+     "audio": "audio/w-front-view.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "side view",
+     "vi": "nhìn từ bên cạnh",
+     "img": "▫️",
+     "audio": "audio/w-side-view.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "top view",
+     "vi": "nhìn từ trên xuống",
+     "img": "🔝",
+     "audio": "audio/w-top-view.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "fold",
+     "vi": "gấp",
+     "img": "📄",
+     "audio": "audio/w-fold.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "🔝"
+       },
+       "right": "top view"
+      },
+      {
+       "left": {
+        "text": "✂️"
+       },
+       "right": "net"
+      },
+      {
+       "left": {
+        "text": "📄"
+       },
+       "right": "fold"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "If we unfold a cube, what do we get?",
+     "vi": "Nếu mở một hình lập phương ra, ta được gì?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "A net with six squares.",
+     "vi": "Một hình khai triển gồm sáu hình vuông.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What's the top view of a cylinder?",
+     "vi": "Nhìn từ trên xuống hình trụ thì thấy gì?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "A circle!",
+     "vi": "Một hình tròn!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "net",
+      "of",
+      "a",
+      "cube",
+      "has",
+      "six",
+      "squares."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "🥫 top view",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The top view of a can is a ___.",
+     "choices": [
+      "circle",
+      "square"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🥫"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many squares are in the net of a cube?",
+     "answer": 6,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "✂️🧊"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "How many rectangles are in the net of a cuboid (not cube)?",
+     "answer": 6,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "✂️📦"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "The front view of a cube is a…",
+     "choices": [
+      {
+       "text": "square"
+      },
+      {
+       "text": "circle"
+      },
+      {
+       "text": "triangle"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🧊"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "The top view of a ball is a…",
+     "choices": [
+      {
+       "text": "circle"
+      },
+      {
+       "text": "square"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "⚽"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Lan cuts open a cereal box and lays it flat.",
+    "vi": "Lan cắt mở hộp ngũ cốc và trải phẳng ra.",
+    "img": "📦✂️",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "What does she get?",
+     "choices": [
+      {
+       "text": "a net"
+      },
+      {
+       "text": "a circle"
+      },
+      {
+       "text": "a line"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "✂️🧊",
+     "say": "The net of a cube has six squares.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "six squares"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🔝⭕",
+     "say": "The top view is a circle.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "top view circle"
+     ]
+    }
+   ]
+  }
+ ]
+}

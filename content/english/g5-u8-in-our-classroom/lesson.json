@@ -1,0 +1,545 @@
+{
+ "id": "g5-u8",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 8,
+ "title": "In our classroom",
+ "titleVi": "Trong lớp học",
+ "emoji": "🗺️",
+ "words": [
+  {
+   "word": "map",
+   "vi": "bản đồ",
+   "img": "🗺️",
+   "audio": "audio/w-map.mp3",
+   "tags": []
+  },
+  {
+   "word": "poster",
+   "vi": "áp phích",
+   "img": "🪧",
+   "audio": "audio/w-poster.mp3",
+   "tags": []
+  },
+  {
+   "word": "wall",
+   "vi": "bức tường",
+   "img": "🧱",
+   "audio": "audio/w-wall.mp3",
+   "tags": []
+  },
+  {
+   "word": "cupboard",
+   "vi": "tủ",
+   "img": "🗄️",
+   "audio": "audio/w-cupboard.mp3",
+   "tags": []
+  },
+  {
+   "word": "crayons",
+   "vi": "bút sáp màu",
+   "img": "🖍️",
+   "audio": "audio/w-crayons.mp3",
+   "tags": []
+  },
+  {
+   "word": "notebook",
+   "vi": "vở",
+   "img": "📓",
+   "audio": "audio/w-notebook.mp3",
+   "tags": []
+  },
+  {
+   "word": "board",
+   "vi": "bảng",
+   "img": "🧑‍🏫",
+   "audio": "audio/w-board.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Where's the ___? – It's on / in / under / next to the ___.",
+  "Where are the ___? – They're ___ the ___."
+ ],
+ "review": "Giấu đồ vật trong phòng, hỏi \"Where's the pen?\" để con tìm và nói vị trí.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Where's the map? It's on the wall!",
+     "Where are the crayons? In the cupboard, all!",
+     "Where's my notebook? Under the desk!",
+     "In our classroom, we're the best!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-map",
+     "type": "flashcard",
+     "word": "map",
+     "vi": "bản đồ",
+     "img": "🗺️",
+     "audio": "audio/w-map.mp3"
+    },
+    {
+     "id": "fc-poster",
+     "type": "flashcard",
+     "word": "poster",
+     "vi": "áp phích",
+     "img": "🪧",
+     "audio": "audio/w-poster.mp3"
+    },
+    {
+     "id": "fc-wall",
+     "type": "flashcard",
+     "word": "wall",
+     "vi": "bức tường",
+     "img": "🧱",
+     "audio": "audio/w-wall.mp3"
+    },
+    {
+     "id": "fc-cupboard",
+     "type": "flashcard",
+     "word": "cupboard",
+     "vi": "tủ",
+     "img": "🗄️",
+     "audio": "audio/w-cupboard.mp3"
+    },
+    {
+     "id": "fc-crayons",
+     "type": "flashcard",
+     "word": "crayons",
+     "vi": "bút sáp màu",
+     "img": "🖍️",
+     "audio": "audio/w-crayons.mp3"
+    },
+    {
+     "id": "fc-notebook",
+     "type": "flashcard",
+     "word": "notebook",
+     "vi": "vở",
+     "img": "📓",
+     "audio": "audio/w-notebook.mp3"
+    },
+    {
+     "id": "fc-board",
+     "type": "flashcard",
+     "word": "board",
+     "vi": "bảng",
+     "img": "🧑‍🏫",
+     "audio": "audio/w-board.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🗺️"
+       },
+       "right": "map",
+       "audio": "audio/w-map.mp3"
+      },
+      {
+       "left": {
+        "img": "🪧"
+       },
+       "right": "poster",
+       "audio": "audio/w-poster.mp3"
+      },
+      {
+       "left": {
+        "img": "🧱"
+       },
+       "right": "wall",
+       "audio": "audio/w-wall.mp3"
+      },
+      {
+       "left": {
+        "img": "🗄️"
+       },
+       "right": "cupboard",
+       "audio": "audio/w-cupboard.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-crayons.mp3",
+     "choices": [
+      {
+       "img": "📓"
+      },
+      {
+       "img": "🪧"
+      },
+      {
+       "img": "🖍️"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-notebook.mp3",
+     "choices": [
+      {
+       "img": "📓"
+      },
+      {
+       "img": "🧑‍🏫"
+      },
+      {
+       "img": "🪧"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Where's the map, Lucky?",
+     "vi": "Bản đồ ở đâu Lucky?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's on the wall, next to the board.",
+     "vi": "Ở trên tường, cạnh cái bảng.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Where are the crayons?",
+     "vi": "Bút sáp màu ở đâu?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "They're in the cupboard.",
+     "vi": "Ở trong tủ.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Thank you!",
+     "vi": "Cảm ơn bạn!",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Where's",
+      "the",
+      "poster?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "They're",
+      "in",
+      "the",
+      "cupboard."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🖍️🖍️",
+     "sentence": "Where ___ the crayons?",
+     "choices": [
+      "are",
+      "is"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🧱🗺️",
+     "sentence": "The map is ___ the wall.",
+     "choices": [
+      "on",
+      "under"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Giới từ in / on",
+   "note": "in /ɪn/ ngắn; not, hot /ɑ/ mở miệng rộng; under nhấn UN.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-in.mp3",
+     "choices": [
+      {
+       "img": "📥",
+       "text": "in"
+      },
+      {
+       "img": "🍲",
+       "text": "pot"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-pin.mp3",
+     "choices": [
+      {
+       "img": "📌",
+       "text": "pin"
+      },
+      {
+       "img": "🚫",
+       "text": "not"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-pot.mp3",
+     "choices": [
+      {
+       "img": "🍲",
+       "text": "pot"
+      },
+      {
+       "img": "📥",
+       "text": "in"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-not.mp3",
+     "choices": [
+      {
+       "img": "📌",
+       "text": "pin"
+      },
+      {
+       "img": "🚫",
+       "text": "not"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🥫",
+     "audio": "audio/p-tin.mp3",
+     "say": "tin"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🔥",
+     "audio": "audio/p-hot.mp3",
+     "say": "hot"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🪧",
+     "audio": "audio/s1.mp3",
+     "say": "Where's the poster?",
+     "promptVi": "Hỏi: Áp phích ở đâu?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🧱",
+     "audio": "audio/s2.mp3",
+     "say": "It's on the wall.",
+     "promptVi": "Trả lời: Ở trên tường"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "📓",
+     "audio": "audio/s3.mp3",
+     "say": "Where are the notebooks?",
+     "promptVi": "Hỏi: Vở ở đâu?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🗄️",
+     "audio": "audio/s4.mp3",
+     "say": "They're on the desk.",
+     "promptVi": "Trả lời: Ở trên bàn"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the cat?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🐱⬇️🪑",
+     "choices": [
+      {
+       "text": "It's under the chair."
+      },
+      {
+       "text": "It's on the chair."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where are the books?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "📚🗄️",
+     "choices": [
+      {
+       "text": "They're in the cupboard."
+      },
+      {
+       "text": "It's on the wall."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🖍️"
+       },
+       "right": "crayons",
+       "audio": "audio/w-crayons.mp3"
+      },
+      {
+       "left": {
+        "img": "📓"
+       },
+       "right": "notebook",
+       "audio": "audio/w-notebook.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🏫"
+       },
+       "right": "board",
+       "audio": "audio/w-board.mp3"
+      },
+      {
+       "left": {
+        "img": "🗺️"
+       },
+       "right": "map",
+       "audio": "audio/w-map.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-poster.mp3",
+     "choices": [
+      {
+       "img": "🪧"
+      },
+      {
+       "img": "📓"
+      },
+      {
+       "img": "🖍️"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

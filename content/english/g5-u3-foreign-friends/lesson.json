@@ -1,0 +1,550 @@
+{
+ "id": "g5-u3",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 3,
+ "title": "My foreign friends",
+ "titleVi": "Bạn nước ngoài của em",
+ "emoji": "🌍",
+ "words": [
+  {
+   "word": "Australian",
+   "vi": "người Úc",
+   "img": "🇦🇺",
+   "audio": "audio/w-australian.mp3",
+   "tags": []
+  },
+  {
+   "word": "American",
+   "vi": "người Mỹ",
+   "img": "🇺🇸",
+   "audio": "audio/w-american.mp3",
+   "tags": []
+  },
+  {
+   "word": "Japanese",
+   "vi": "người Nhật",
+   "img": "🇯🇵",
+   "audio": "audio/w-japanese.mp3",
+   "tags": []
+  },
+  {
+   "word": "Malaysian",
+   "vi": "người Ma-lai-xi-a",
+   "img": "🇲🇾",
+   "audio": "audio/w-malaysian.mp3",
+   "tags": []
+  },
+  {
+   "word": "Thai",
+   "vi": "người Thái",
+   "img": "🇹🇭",
+   "audio": "audio/w-thai.mp3",
+   "tags": []
+  },
+  {
+   "word": "British",
+   "vi": "người Anh",
+   "img": "🇬🇧",
+   "audio": "audio/w-british.mp3",
+   "tags": []
+  },
+  {
+   "word": "Vietnamese",
+   "vi": "người Việt Nam",
+   "img": "🇻🇳",
+   "audio": "audio/w-vietnamese.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What nationality is he / she? – He's / She's ___.",
+  "What's he / she like? – He's / She's ___."
+ ],
+ "review": "Xem lá cờ các nước, hỏi con \"What nationality is he/she?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What nationality? Tell me please!",
+     "She's Japanese, she's Japanese!",
+     "What's he like? He's friendly and kind!",
+     "Friends from far, friends of mine!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-australian",
+     "type": "flashcard",
+     "word": "Australian",
+     "vi": "người Úc",
+     "img": "🇦🇺",
+     "audio": "audio/w-australian.mp3"
+    },
+    {
+     "id": "fc-american",
+     "type": "flashcard",
+     "word": "American",
+     "vi": "người Mỹ",
+     "img": "🇺🇸",
+     "audio": "audio/w-american.mp3"
+    },
+    {
+     "id": "fc-japanese",
+     "type": "flashcard",
+     "word": "Japanese",
+     "vi": "người Nhật",
+     "img": "🇯🇵",
+     "audio": "audio/w-japanese.mp3"
+    },
+    {
+     "id": "fc-malaysian",
+     "type": "flashcard",
+     "word": "Malaysian",
+     "vi": "người Ma-lai-xi-a",
+     "img": "🇲🇾",
+     "audio": "audio/w-malaysian.mp3"
+    },
+    {
+     "id": "fc-thai",
+     "type": "flashcard",
+     "word": "Thai",
+     "vi": "người Thái",
+     "img": "🇹🇭",
+     "audio": "audio/w-thai.mp3"
+    },
+    {
+     "id": "fc-british",
+     "type": "flashcard",
+     "word": "British",
+     "vi": "người Anh",
+     "img": "🇬🇧",
+     "audio": "audio/w-british.mp3"
+    },
+    {
+     "id": "fc-vietnamese",
+     "type": "flashcard",
+     "word": "Vietnamese",
+     "vi": "người Việt Nam",
+     "img": "🇻🇳",
+     "audio": "audio/w-vietnamese.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🇦🇺"
+       },
+       "right": "Australian",
+       "audio": "audio/w-australian.mp3"
+      },
+      {
+       "left": {
+        "img": "🇺🇸"
+       },
+       "right": "American",
+       "audio": "audio/w-american.mp3"
+      },
+      {
+       "left": {
+        "img": "🇯🇵"
+       },
+       "right": "Japanese",
+       "audio": "audio/w-japanese.mp3"
+      },
+      {
+       "left": {
+        "img": "🇲🇾"
+       },
+       "right": "Malaysian",
+       "audio": "audio/w-malaysian.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-thai.mp3",
+     "choices": [
+      {
+       "img": "🇻🇳"
+      },
+      {
+       "img": "🇺🇸"
+      },
+      {
+       "img": "🇹🇭"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-british.mp3",
+     "choices": [
+      {
+       "img": "🇺🇸"
+      },
+      {
+       "img": "🇹🇭"
+      },
+      {
+       "img": "🇬🇧"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Who's your new friend, Lucky?",
+     "vi": "Bạn mới của Lucky là ai thế?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Her name is Lucy.",
+     "vi": "Bạn ấy tên là Lucy.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What nationality is she?",
+     "vi": "Bạn ấy là người nước nào?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "She's Australian.",
+     "vi": "Bạn ấy là người Úc.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What's she like?",
+     "vi": "Bạn ấy là người thế nào?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "She's friendly and clever.",
+     "vi": "Bạn ấy thân thiện và thông minh.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "nationality",
+      "is",
+      "he?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "She's",
+      "British."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🇯🇵",
+     "sentence": "Akio is ___.",
+     "choices": [
+      "Japanese",
+      "Thai"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🇻🇳",
+     "sentence": "I'm ___.",
+     "choices": [
+      "Vietnamese",
+      "Viet Nam"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Đuôi \"-ese\" và \"-an\"",
+   "note": "Japanese, Vietnamese nhấn âm cuối /iz/; American, Australian nhấn giữa.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-japanese.mp3",
+     "choices": [
+      {
+       "img": "🇺🇸",
+       "text": "American"
+      },
+      {
+       "img": "🇯🇵",
+       "text": "Japanese"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-vietnamese.mp3",
+     "choices": [
+      {
+       "img": "🇦🇺",
+       "text": "Australian"
+      },
+      {
+       "img": "🇻🇳",
+       "text": "Vietnamese"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-american.mp3",
+     "choices": [
+      {
+       "img": "🇯🇵",
+       "text": "Japanese"
+      },
+      {
+       "img": "🇺🇸",
+       "text": "American"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-australian.mp3",
+     "choices": [
+      {
+       "img": "🇦🇺",
+       "text": "Australian"
+      },
+      {
+       "img": "🇻🇳",
+       "text": "Vietnamese"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🇨🇳",
+     "audio": "audio/p-chinese.mp3",
+     "say": "Chinese"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🇲🇾",
+     "audio": "audio/p-malaysian.mp3",
+     "say": "Malaysian"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🌍",
+     "audio": "audio/s1.mp3",
+     "say": "What nationality is she?",
+     "promptVi": "Hỏi: Cô ấy người nước nào?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🇺🇸",
+     "audio": "audio/s2.mp3",
+     "say": "She's American.",
+     "promptVi": "Trả lời: Cô ấy là người Mỹ"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s3.mp3",
+     "say": "What's he like?",
+     "promptVi": "Hỏi: Bạn ấy là người thế nào?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🤗",
+     "audio": "audio/s4.mp3",
+     "say": "He's friendly.",
+     "promptVi": "Trả lời: Bạn ấy thân thiện"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Tom is from Britain. What nationality is he?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🇬🇧",
+     "choices": [
+      {
+       "text": "He's British."
+      },
+      {
+       "text": "He's Thai."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Mai is from Viet Nam. What nationality is she?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🇻🇳",
+     "choices": [
+      {
+       "text": "She's Vietnamese."
+      },
+      {
+       "text": "She's Japanese."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🇹🇭"
+       },
+       "right": "Thai",
+       "audio": "audio/w-thai.mp3"
+      },
+      {
+       "left": {
+        "img": "🇬🇧"
+       },
+       "right": "British",
+       "audio": "audio/w-british.mp3"
+      },
+      {
+       "left": {
+        "img": "🇻🇳"
+       },
+       "right": "Vietnamese",
+       "audio": "audio/w-vietnamese.mp3"
+      },
+      {
+       "left": {
+        "img": "🇦🇺"
+       },
+       "right": "Australian",
+       "audio": "audio/w-australian.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-malaysian.mp3",
+     "choices": [
+      {
+       "img": "🇹🇭"
+      },
+      {
+       "img": "🇺🇸"
+      },
+      {
+       "img": "🇲🇾"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

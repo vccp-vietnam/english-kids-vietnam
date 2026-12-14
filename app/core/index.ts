@@ -1,5 +1,5 @@
 /**
- * Lõi VietKids (M1) — danh sách hàm cố định mà mọi module được dùng.
+ * Lõi VietKids English (M1) — danh sách hàm cố định mà mọi module được dùng.
  * Xem app/core/MODULE.md. Module KHÔNG import thẳng các file khác trong core/.
  */
 import { openDb, get, put, defaultDbName, requestPersist, type OpenResult } from './db';

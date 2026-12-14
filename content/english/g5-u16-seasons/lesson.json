@@ -1,0 +1,554 @@
+{
+ "id": "g5-u16",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 16,
+ "title": "Seasons and the weather",
+ "titleVi": "Mùa và thời tiết",
+ "emoji": "🍂",
+ "words": [
+  {
+   "word": "spring",
+   "vi": "mùa xuân",
+   "img": "🌸",
+   "audio": "audio/w-spring.mp3",
+   "tags": []
+  },
+  {
+   "word": "summer",
+   "vi": "mùa hè",
+   "img": "☀️",
+   "audio": "audio/w-summer.mp3",
+   "tags": []
+  },
+  {
+   "word": "autumn",
+   "vi": "mùa thu",
+   "img": "🍂",
+   "audio": "audio/w-autumn.mp3",
+   "tags": []
+  },
+  {
+   "word": "winter",
+   "vi": "mùa đông",
+   "img": "❄️",
+   "audio": "audio/w-winter.mp3",
+   "tags": []
+  },
+  {
+   "word": "warm",
+   "vi": "ấm áp",
+   "img": "🌤️",
+   "audio": "audio/w-warm.mp3",
+   "tags": []
+  },
+  {
+   "word": "cool",
+   "vi": "mát mẻ",
+   "img": "🍃",
+   "audio": "audio/w-cool.mp3",
+   "tags": []
+  },
+  {
+   "word": "season",
+   "vi": "mùa",
+   "img": "🗓️",
+   "audio": "audio/w-season.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What's the weather like in ___? – It's ___.",
+  "What do you do in ___? – I ___."
+ ],
+ "review": "Hỏi con \"What's your favourite season? Why?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Spring is warm, summer is hot!",
+     "Autumn is cool, I like it a lot!",
+     "Winter is cold, wear your coat!",
+     "Four seasons, four seasons, sing every note!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-spring",
+     "type": "flashcard",
+     "word": "spring",
+     "vi": "mùa xuân",
+     "img": "🌸",
+     "audio": "audio/w-spring.mp3"
+    },
+    {
+     "id": "fc-summer",
+     "type": "flashcard",
+     "word": "summer",
+     "vi": "mùa hè",
+     "img": "☀️",
+     "audio": "audio/w-summer.mp3"
+    },
+    {
+     "id": "fc-autumn",
+     "type": "flashcard",
+     "word": "autumn",
+     "vi": "mùa thu",
+     "img": "🍂",
+     "audio": "audio/w-autumn.mp3"
+    },
+    {
+     "id": "fc-winter",
+     "type": "flashcard",
+     "word": "winter",
+     "vi": "mùa đông",
+     "img": "❄️",
+     "audio": "audio/w-winter.mp3"
+    },
+    {
+     "id": "fc-warm",
+     "type": "flashcard",
+     "word": "warm",
+     "vi": "ấm áp",
+     "img": "🌤️",
+     "audio": "audio/w-warm.mp3"
+    },
+    {
+     "id": "fc-cool",
+     "type": "flashcard",
+     "word": "cool",
+     "vi": "mát mẻ",
+     "img": "🍃",
+     "audio": "audio/w-cool.mp3"
+    },
+    {
+     "id": "fc-season",
+     "type": "flashcard",
+     "word": "season",
+     "vi": "mùa",
+     "img": "🗓️",
+     "audio": "audio/w-season.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌸"
+       },
+       "right": "spring",
+       "audio": "audio/w-spring.mp3"
+      },
+      {
+       "left": {
+        "img": "☀️"
+       },
+       "right": "summer",
+       "audio": "audio/w-summer.mp3"
+      },
+      {
+       "left": {
+        "img": "🍂"
+       },
+       "right": "autumn",
+       "audio": "audio/w-autumn.mp3"
+      },
+      {
+       "left": {
+        "img": "❄️"
+       },
+       "right": "winter",
+       "audio": "audio/w-winter.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-warm.mp3",
+     "choices": [
+      {
+       "img": "❄️"
+      },
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "🌤️"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cool.mp3",
+     "choices": [
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "🌤️"
+      },
+      {
+       "img": "🍃"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What's the weather like in spring here?",
+     "vi": "Mùa xuân ở đây thời tiết thế nào?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's warm and sunny.",
+     "vi": "Ấm áp và nắng.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What do you do in summer?",
+     "vi": "Mùa hè bạn làm gì?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I go swimming in the sea.",
+     "vi": "Mình đi bơi ở biển.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What's your favourite season?",
+     "vi": "Mùa yêu thích của bạn là gì?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Autumn. It's cool.",
+     "vi": "Mùa thu. Trời mát.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What's",
+      "the",
+      "weather",
+      "like",
+      "in",
+      "winter?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "It's",
+      "cool",
+      "in",
+      "autumn."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "❄️",
+     "sentence": "It's cold in ___.",
+     "choices": [
+      "winter",
+      "summer"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🍂",
+     "sentence": "My favourite ___ is autumn.",
+     "choices": [
+      "season",
+      "weather"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /u/ và /ʊ/",
+   "note": "cool, June /u/ dài; good, book /ʊ/ ngắn.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-cool.mp3",
+     "choices": [
+      {
+       "img": "👍",
+       "text": "good"
+      },
+      {
+       "img": "🍃",
+       "text": "cool"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-june.mp3",
+     "choices": [
+      {
+       "img": "📖",
+       "text": "book"
+      },
+      {
+       "img": "🌞",
+       "text": "June"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-good.mp3",
+     "choices": [
+      {
+       "img": "🍃",
+       "text": "cool"
+      },
+      {
+       "img": "👍",
+       "text": "good"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-book.mp3",
+     "choices": [
+      {
+       "img": "🌞",
+       "text": "June"
+      },
+      {
+       "img": "📖",
+       "text": "book"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🏫",
+     "audio": "audio/p-school.mp3",
+     "say": "school"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🦶",
+     "audio": "audio/p-foot.mp3",
+     "say": "foot"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "☀️",
+     "audio": "audio/s1.mp3",
+     "say": "What's the weather like in summer?",
+     "promptVi": "Hỏi: Mùa hè thời tiết thế nào?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🥵",
+     "audio": "audio/s2.mp3",
+     "say": "It's hot.",
+     "promptVi": "Trả lời: Trời nóng"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "❄️",
+     "audio": "audio/s3.mp3",
+     "say": "What do you do in winter?",
+     "promptVi": "Hỏi: Mùa đông bạn làm gì?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🧥",
+     "audio": "audio/s4.mp3",
+     "say": "I wear warm clothes.",
+     "promptVi": "Trả lời: Mình mặc quần áo ấm"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Which season has flowers?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🌸",
+     "choices": [
+      {
+       "text": "Spring."
+      },
+      {
+       "text": "Winter."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What's the weather like in winter?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "❄️",
+     "choices": [
+      {
+       "text": "It's cold."
+      },
+      {
+       "text": "It's hot."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌤️"
+       },
+       "right": "warm",
+       "audio": "audio/w-warm.mp3"
+      },
+      {
+       "left": {
+        "img": "🍃"
+       },
+       "right": "cool",
+       "audio": "audio/w-cool.mp3"
+      },
+      {
+       "left": {
+        "img": "🗓️"
+       },
+       "right": "season",
+       "audio": "audio/w-season.mp3"
+      },
+      {
+       "left": {
+        "img": "🌸"
+       },
+       "right": "spring",
+       "audio": "audio/w-spring.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-winter.mp3",
+     "choices": [
+      {
+       "img": "🍂"
+      },
+      {
+       "img": "🍃"
+      },
+      {
+       "img": "❄️"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

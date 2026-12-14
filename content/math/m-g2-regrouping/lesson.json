@@ -1,0 +1,298 @@
+{
+ "id": "m-g2-regrouping",
+ "strand": "C",
+ "grade": "g2",
+ "title": "Adding and subtracting to 100 with regrouping",
+ "titleVi": "Cộng, trừ có nhớ trong phạm vi 100",
+ "emoji": "🔄",
+ "region": "clock-tower-town",
+ "words": [
+  {
+   "word": "carry",
+   "vi": "nhớ (sang hàng chục)",
+   "img": "↗️",
+   "audio": "audio/w-carry.mp3"
+  },
+  {
+   "word": "regroup",
+   "vi": "đổi 10 đơn vị thành 1 chục",
+   "img": "🔄",
+   "audio": "audio/w-regroup.mp3"
+  },
+  {
+   "word": "plus",
+   "vi": "cộng",
+   "img": "➕",
+   "audio": "audio/w-plus.mp3"
+  },
+  {
+   "word": "minus",
+   "vi": "trừ",
+   "img": "➖",
+   "audio": "audio/w-minus.mp3"
+  },
+  {
+   "word": "total",
+   "vi": "tổng cộng",
+   "img": "Σ",
+   "audio": "audio/w-total.mp3"
+  }
+ ],
+ "patterns": [
+  "___ plus ___ is ___.",
+  "Write ___, carry 1."
+ ],
+ "review": "Cộng trừ có nhớ với tiền lẻ khi đi chợ cùng con.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Eight plus five, the ones are more!",
+     "Make a ten and carry it, sure!",
+     "Thirty-eight plus five, let's see!",
+     "Forty-three, as easy as can be!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "carry",
+     "vi": "nhớ (sang hàng chục)",
+     "img": "↗️",
+     "audio": "audio/w-carry.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "regroup",
+     "vi": "đổi 10 đơn vị thành 1 chục",
+     "img": "🔄",
+     "audio": "audio/w-regroup.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "plus",
+     "vi": "cộng",
+     "img": "➕",
+     "audio": "audio/w-plus.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "minus",
+     "vi": "trừ",
+     "img": "➖",
+     "audio": "audio/w-minus.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "total",
+     "vi": "tổng cộng",
+     "img": "Σ",
+     "audio": "audio/w-total.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "+"
+       },
+       "right": "plus"
+      },
+      {
+       "left": {
+        "text": "−"
+       },
+       "right": "minus"
+      },
+      {
+       "left": {
+        "text": "↗️"
+       },
+       "right": "carry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What's 38 plus 5?",
+     "vi": "38 cộng 5 bằng bao nhiêu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "8 plus 5 is 13. Write 3, carry 1.",
+     "vi": "8 cộng 5 bằng 13. Viết 3, nhớ 1.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "3 plus 1 is 4. So it's 43!",
+     "vi": "3 thêm 1 là 4. Vậy là 43!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Well done!",
+     "vi": "Giỏi lắm!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Write",
+      "three",
+      "and",
+      "carry",
+      "one."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "27 + 6",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Twenty-seven plus six is ___.",
+     "choices": [
+      "thirty-three",
+      "twenty-three"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "27 + 6 = ?"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "46 plus 37 equals…",
+     "answer": 83,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "46 + 37 = ?"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "52 minus 18 equals…",
+     "answer": 34,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "52 − 18 = ?"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "70 minus 25 equals…",
+     "answer": 45,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "70 − 25 = ?"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "39 plus 9 equals…",
+     "choices": [
+      {
+       "text": "48"
+      },
+      {
+       "text": "38"
+      },
+      {
+       "text": "49"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "39 + 9 = ?"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "There are 64 books on a shelf. Children borrow 27 books.",
+    "vi": "Trên giá có 64 quyển sách. Các bạn mượn 27 quyển.",
+    "img": "📚 64 ➖ 27",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many books are left on the shelf?",
+     "answer": 37,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "38 + 5 = 43",
+     "say": "Thirty-eight plus five is forty-three.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "38 plus 5 is 43"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "↗️",
+     "say": "Write three, carry one.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "write 3 carry 1"
+     ]
+    }
+   ]
+  }
+ ]
+}

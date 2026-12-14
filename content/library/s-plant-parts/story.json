@@ -1,0 +1,203 @@
+{
+ "id": "s-plant-parts",
+ "pack": "lib-s-plant-parts",
+ "title": "Parts of a Plant",
+ "titleVi": "Các bộ phận của cây",
+ "emoji": "🌻",
+ "level": "g2",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Every part of a plant has a job. Together, they help the plant live and grow.",
+  "vi": "Mỗi bộ phận của cây có một nhiệm vụ. Cùng nhau, chúng giúp cây sống và lớn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "roots",
+   "vi": "rễ",
+   "img": "🌱",
+   "audio": "audio/w-roots.mp3"
+  },
+  {
+   "word": "stem",
+   "vi": "thân",
+   "img": "🎋",
+   "audio": "audio/w-stem.mp3"
+  },
+  {
+   "word": "leaves",
+   "vi": "lá",
+   "img": "🍃",
+   "audio": "audio/w-leaves.mp3"
+  },
+  {
+   "word": "flower",
+   "vi": "hoa",
+   "img": "🌸",
+   "audio": "audio/w-flower.mp3"
+  },
+  {
+   "word": "seeds",
+   "vi": "hạt",
+   "img": "🌰",
+   "audio": "audio/w-seeds.mp3"
+  },
+  {
+   "word": "fruit",
+   "vi": "quả",
+   "img": "🍎",
+   "audio": "audio/w-fruit.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "👵 🌻+ 👧 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandma shows Lan a sunflower. \"Let's meet its family!\"",
+     "vi": "Bà cho Lan xem cây hướng dương. \"Mình làm quen cả nhà nó nhé!\"",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🟫+ 🌱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The roots are under the ground. They drink water and hold the plant.",
+     "vi": "Rễ ở dưới đất. Rễ hút nước và giữ cây đứng vững.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🎋+ 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The stem stands up tall. It carries water to the leaves.",
+     "vi": "Thân cây đứng thẳng. Thân đưa nước lên lá.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🍃+ ^☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The leaves catch the sunlight. They make food for the plant.",
+     "vi": "Lá hứng ánh nắng. Lá làm ra thức ăn cho cây.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🌸+ 🐝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The flower is pretty. Bees come to visit it.",
+     "vi": "Hoa thật đẹp. Ong đến thăm hoa.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🌻 🌰+ 🐦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The flower makes seeds. Birds love them!",
+     "vi": "Hoa tạo ra hạt. Chim rất thích ăn!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👧 🌰 🪴 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"I will plant a seed. A new sunflower will grow!\" says Lan.",
+     "vi": "\"Tớ sẽ gieo một hạt. Một cây hướng dương mới sẽ mọc!\" Lan nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-plant-parts-q1",
+   "type": "choice",
+   "prompt": "Which part drinks water?",
+   "promptVi": "Bộ phận nào hút nước?",
+   "img": "💧",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🍃"
+    },
+    {
+     "img": "🌸"
+    },
+    {
+     "img": "🌱"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-plant-parts-q2",
+   "type": "choice",
+   "prompt": "Which part makes food?",
+   "promptVi": "Bộ phận nào làm ra thức ăn?",
+   "img": "☀️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🌰"
+    },
+    {
+     "img": "🍃"
+    },
+    {
+     "img": "🌱"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-plant-parts-q3",
+   "type": "choice",
+   "prompt": "What does the flower make?",
+   "promptVi": "Hoa tạo ra gì?",
+   "img": "🌻",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🌰"
+    },
+    {
+     "img": "🪨"
+    },
+    {
+     "img": "💧"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

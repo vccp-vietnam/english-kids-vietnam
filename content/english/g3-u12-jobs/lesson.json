@@ -1,0 +1,544 @@
+{
+ "id": "g3-u12",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 12,
+ "title": "My friends' jobs",
+ "titleVi": "Nghề nghiệp",
+ "emoji": "👩‍⚕️",
+ "words": [
+  {
+   "word": "teacher",
+   "vi": "giáo viên",
+   "img": "🧑‍🏫",
+   "audio": "audio/w-teacher.mp3",
+   "tags": []
+  },
+  {
+   "word": "doctor",
+   "vi": "bác sĩ",
+   "img": "🧑‍⚕️",
+   "audio": "audio/w-doctor.mp3",
+   "tags": []
+  },
+  {
+   "word": "nurse",
+   "vi": "y tá",
+   "img": "👩‍⚕️",
+   "audio": "audio/w-nurse.mp3",
+   "tags": []
+  },
+  {
+   "word": "farmer",
+   "vi": "nông dân",
+   "img": "🧑‍🌾",
+   "audio": "audio/w-farmer.mp3",
+   "tags": []
+  },
+  {
+   "word": "driver",
+   "vi": "tài xế",
+   "img": "🧑‍✈️",
+   "audio": "audio/w-driver.mp3",
+   "tags": []
+  },
+  {
+   "word": "cook",
+   "vi": "đầu bếp",
+   "img": "🧑‍🍳",
+   "audio": "audio/w-cook.mp3",
+   "tags": []
+  },
+  {
+   "word": "singer",
+   "vi": "ca sĩ",
+   "img": "🧑‍🎤",
+   "audio": "audio/w-singer.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What's his / her job? – He's / She's a ___.",
+  "Is he / she a ___? – Yes, he / she is."
+ ],
+ "review": "Hỏi con \"What's my job?\" về nghề của bố mẹ, ông bà; cùng đoán nghề người trong tranh.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What's her job? What's her job?",
+     "She's a doctor, kind and nice!",
+     "What's his job? What's his job?",
+     "He's a farmer, growing rice!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-teacher",
+     "type": "flashcard",
+     "word": "teacher",
+     "vi": "giáo viên",
+     "img": "🧑‍🏫",
+     "audio": "audio/w-teacher.mp3"
+    },
+    {
+     "id": "fc-doctor",
+     "type": "flashcard",
+     "word": "doctor",
+     "vi": "bác sĩ",
+     "img": "🧑‍⚕️",
+     "audio": "audio/w-doctor.mp3"
+    },
+    {
+     "id": "fc-nurse",
+     "type": "flashcard",
+     "word": "nurse",
+     "vi": "y tá",
+     "img": "👩‍⚕️",
+     "audio": "audio/w-nurse.mp3"
+    },
+    {
+     "id": "fc-farmer",
+     "type": "flashcard",
+     "word": "farmer",
+     "vi": "nông dân",
+     "img": "🧑‍🌾",
+     "audio": "audio/w-farmer.mp3"
+    },
+    {
+     "id": "fc-driver",
+     "type": "flashcard",
+     "word": "driver",
+     "vi": "tài xế",
+     "img": "🧑‍✈️",
+     "audio": "audio/w-driver.mp3"
+    },
+    {
+     "id": "fc-cook",
+     "type": "flashcard",
+     "word": "cook",
+     "vi": "đầu bếp",
+     "img": "🧑‍🍳",
+     "audio": "audio/w-cook.mp3"
+    },
+    {
+     "id": "fc-singer",
+     "type": "flashcard",
+     "word": "singer",
+     "vi": "ca sĩ",
+     "img": "🧑‍🎤",
+     "audio": "audio/w-singer.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧑‍🏫"
+       },
+       "right": "teacher",
+       "audio": "audio/w-teacher.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍⚕️"
+       },
+       "right": "doctor",
+       "audio": "audio/w-doctor.mp3"
+      },
+      {
+       "left": {
+        "img": "👩‍⚕️"
+       },
+       "right": "nurse",
+       "audio": "audio/w-nurse.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🌾"
+       },
+       "right": "farmer",
+       "audio": "audio/w-farmer.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-driver.mp3",
+     "choices": [
+      {
+       "img": "👩‍⚕️"
+      },
+      {
+       "img": "🧑‍⚕️"
+      },
+      {
+       "img": "🧑‍✈️"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cook.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🍳"
+      },
+      {
+       "img": "🧑‍🌾"
+      },
+      {
+       "img": "🧑‍🎤"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look! That's my uncle.",
+     "vi": "Nhìn kìa! Đó là chú của mình.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What's his job?",
+     "vi": "Chú ấy làm nghề gì?",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "He's a driver.",
+     "vi": "Chú ấy là tài xế.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What's your mother's job?",
+     "vi": "Mẹ bạn làm nghề gì?",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "She's a nurse.",
+     "vi": "Mẹ mình là y tá.",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What's",
+      "her",
+      "job?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "He's",
+      "a",
+      "farmer."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🧑‍🍳",
+     "sentence": "He's a ___.",
+     "choices": [
+      "cook",
+      "doctor"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "👩‍⚕️",
+     "sentence": "___ is a nurse.",
+     "choices": [
+      "She",
+      "He"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ə/ cuối \"-er\"",
+   "note": "teacher, farmer, singer: đuôi -er đọc nhẹ /ə/, không đọc \"ơ-rờ\".",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-teacher.mp3",
+     "choices": [
+      {
+       "img": "🧑‍⚕️",
+       "text": "doctor"
+      },
+      {
+       "img": "🧑‍🏫",
+       "text": "teacher"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-farmer.mp3",
+     "choices": [
+      {
+       "img": "🚪",
+       "text": "door"
+      },
+      {
+       "img": "🧑‍🌾",
+       "text": "farmer"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-doctor.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🏫",
+       "text": "teacher"
+      },
+      {
+       "img": "🧑‍⚕️",
+       "text": "doctor"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-door.mp3",
+     "choices": [
+      {
+       "img": "🚪",
+       "text": "door"
+      },
+      {
+       "img": "🧑‍🌾",
+       "text": "farmer"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🧑‍🎤",
+     "audio": "audio/p-singer.mp3",
+     "say": "singer"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "4️⃣",
+     "audio": "audio/p-four.mp3",
+     "say": "four"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s1.mp3",
+     "say": "What's his job?",
+     "promptVi": "Hỏi: Ông ấy làm nghề gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🧑‍⚕️",
+     "audio": "audio/s2.mp3",
+     "say": "He's a doctor.",
+     "promptVi": "Trả lời: Ông ấy là bác sĩ"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🧑‍🏫",
+     "audio": "audio/s3.mp3",
+     "say": "She's a teacher.",
+     "promptVi": "Nói: Cô ấy là giáo viên"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🧑‍🎤",
+     "audio": "audio/s4.mp3",
+     "say": "Is she a singer?",
+     "promptVi": "Hỏi: Cô ấy là ca sĩ phải không?"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What's her job?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "🧑‍🌾",
+     "choices": [
+      {
+       "text": "She's a farmer."
+      },
+      {
+       "text": "She's a cook."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Is he a driver?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🧑‍🍳",
+     "choices": [
+      {
+       "text": "Yes, he is."
+      },
+      {
+       "text": "No, he isn't."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧑‍✈️"
+       },
+       "right": "driver",
+       "audio": "audio/w-driver.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🍳"
+       },
+       "right": "cook",
+       "audio": "audio/w-cook.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🎤"
+       },
+       "right": "singer",
+       "audio": "audio/w-singer.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🏫"
+       },
+       "right": "teacher",
+       "audio": "audio/w-teacher.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-farmer.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🍳"
+      },
+      {
+       "img": "🧑‍✈️"
+      },
+      {
+       "img": "🧑‍🌾"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

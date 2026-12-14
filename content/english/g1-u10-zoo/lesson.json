@@ -1,0 +1,480 @@
+{
+ "id": "g1-u10",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 10,
+ "title": "At the zoo",
+ "titleVi": "Ở vườn thú",
+ "emoji": "🐒",
+ "words": [
+  {
+   "word": "monkey",
+   "vi": "con khỉ",
+   "img": "🐒",
+   "audio": "audio/w-monkey.mp3",
+   "tags": []
+  },
+  {
+   "word": "mango",
+   "vi": "quả xoài",
+   "img": "🥭",
+   "audio": "audio/w-mango.mp3",
+   "tags": []
+  },
+  {
+   "word": "mother",
+   "vi": "mẹ",
+   "img": "👩",
+   "audio": "audio/w-mother.mp3",
+   "tags": []
+  },
+  {
+   "word": "mouse",
+   "vi": "con chuột",
+   "img": "🐭",
+   "audio": "audio/w-mouse.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "I see a ___.",
+  "The monkey likes mangoes."
+ ],
+ "review": "Xem tranh con vật, hỏi \"What's this?\" để con nói \"A monkey!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "M, m, monkey in a tree!",
+     "M, m, mango, one for me!",
+     "M, m, mouse, small and grey!",
+     "Mother and me at the zoo today!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-monkey",
+     "type": "flashcard",
+     "word": "monkey",
+     "vi": "con khỉ",
+     "img": "🐒",
+     "audio": "audio/w-monkey.mp3"
+    },
+    {
+     "id": "fc-mango",
+     "type": "flashcard",
+     "word": "mango",
+     "vi": "quả xoài",
+     "img": "🥭",
+     "audio": "audio/w-mango.mp3"
+    },
+    {
+     "id": "fc-mother",
+     "type": "flashcard",
+     "word": "mother",
+     "vi": "mẹ",
+     "img": "👩",
+     "audio": "audio/w-mother.mp3"
+    },
+    {
+     "id": "fc-mouse",
+     "type": "flashcard",
+     "word": "mouse",
+     "vi": "con chuột",
+     "img": "🐭",
+     "audio": "audio/w-mouse.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐒"
+       },
+       "right": "monkey",
+       "audio": "audio/w-monkey.mp3"
+      },
+      {
+       "left": {
+        "img": "🥭"
+       },
+       "right": "mango",
+       "audio": "audio/w-mango.mp3"
+      },
+      {
+       "left": {
+        "img": "👩"
+       },
+       "right": "mother",
+       "audio": "audio/w-mother.mp3"
+      },
+      {
+       "left": {
+        "img": "🐭"
+       },
+       "right": "mouse",
+       "audio": "audio/w-mouse.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-monkey.mp3",
+     "choices": [
+      {
+       "img": "🐒"
+      },
+      {
+       "img": "👩"
+      },
+      {
+       "img": "🐭"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-mango.mp3",
+     "choices": [
+      {
+       "img": "🐭"
+      },
+      {
+       "img": "🐒"
+      },
+      {
+       "img": "🥭"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Mother, look! A monkey!",
+     "vi": "Mẹ ơi, nhìn kìa! Con khỉ!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It has a mango!",
+     "vi": "Nó có quả xoài!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And a mouse!",
+     "vi": "Và một con chuột!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I like the zoo!",
+     "vi": "Mình thích vườn thú!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🐒"
+      },
+      {
+       "img": "🐭"
+      },
+      {
+       "img": "🥭"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "👩"
+      },
+      {
+       "img": "🐒"
+      },
+      {
+       "img": "🥭"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /m/ – chữ m",
+   "note": "Mím môi ngân /m/: monkey, mango, mouse.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-monkey.mp3",
+     "choices": [
+      {
+       "img": "🐒",
+       "text": "monkey"
+      },
+      {
+       "img": "🥜",
+       "text": "nut"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-mango.mp3",
+     "choices": [
+      {
+       "img": "9️⃣",
+       "text": "nine"
+      },
+      {
+       "img": "🥭",
+       "text": "mango"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-nut.mp3",
+     "choices": [
+      {
+       "img": "🐒",
+       "text": "monkey"
+      },
+      {
+       "img": "🥜",
+       "text": "nut"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-nine.mp3",
+     "choices": [
+      {
+       "img": "🥭",
+       "text": "mango"
+      },
+      {
+       "img": "9️⃣",
+       "text": "nine"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐭",
+     "audio": "audio/ps-mouse.mp3",
+     "say": "mouse"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👃",
+     "audio": "audio/p-nose.mp3",
+     "say": "nose"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🐒",
+     "audio": "audio/s1.mp3",
+     "say": "A monkey.",
+     "promptVi": "Nói: Con khỉ"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🥭",
+     "audio": "audio/s2.mp3",
+     "say": "A mango.",
+     "promptVi": "Nói: Quả xoài"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🐭",
+     "audio": "audio/s3.mp3",
+     "say": "I see a mouse.",
+     "promptVi": "Nói: Mình thấy con chuột"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the mouse?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🐭"
+      },
+      {
+       "text": "🐒"
+      },
+      {
+       "text": "🐱"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What does the monkey like?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🐒",
+     "choices": [
+      {
+       "text": "🥭"
+      },
+      {
+       "text": "🥛"
+      },
+      {
+       "text": "🐟"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐒"
+       },
+       "right": "monkey",
+       "audio": "audio/w-monkey.mp3"
+      },
+      {
+       "left": {
+        "img": "🥭"
+       },
+       "right": "mango",
+       "audio": "audio/w-mango.mp3"
+      },
+      {
+       "left": {
+        "img": "👩"
+       },
+       "right": "mother",
+       "audio": "audio/w-mother.mp3"
+      },
+      {
+       "left": {
+        "img": "🐭"
+       },
+       "right": "mouse",
+       "audio": "audio/w-mouse.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-mango.mp3",
+     "choices": [
+      {
+       "img": "🐭"
+      },
+      {
+       "img": "👩"
+      },
+      {
+       "img": "🥭"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

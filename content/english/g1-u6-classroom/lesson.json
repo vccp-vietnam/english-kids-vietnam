@@ -1,0 +1,479 @@
+{
+ "id": "g1-u6",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 6,
+ "title": "In the classroom",
+ "titleVi": "Trong lớp học",
+ "emoji": "🖍️",
+ "words": [
+  {
+   "word": "bell",
+   "vi": "cái chuông",
+   "img": "🔔",
+   "audio": "audio/w-bell.mp3",
+   "tags": []
+  },
+  {
+   "word": "pen",
+   "vi": "bút mực",
+   "img": "🖊️",
+   "audio": "audio/w-pen.mp3",
+   "tags": []
+  },
+  {
+   "word": "pencil",
+   "vi": "bút chì",
+   "img": "✏️",
+   "audio": "audio/w-pencil.mp3",
+   "tags": []
+  },
+  {
+   "word": "red",
+   "vi": "màu đỏ",
+   "img": "🔴",
+   "audio": "audio/w-red.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "This is a ___.",
+  "It's red."
+ ],
+ "review": "Chỉ đồ dùng học tập, nói \"This is a pen/pencil\" cho con nhắc lại.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Ding, dong, ding, the bell!",
+     "Red pen, red pen, write it well!",
+     "Pencil, pencil, one, two, three!",
+     "In the classroom, look at me!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-bell",
+     "type": "flashcard",
+     "word": "bell",
+     "vi": "cái chuông",
+     "img": "🔔",
+     "audio": "audio/w-bell.mp3"
+    },
+    {
+     "id": "fc-pen",
+     "type": "flashcard",
+     "word": "pen",
+     "vi": "bút mực",
+     "img": "🖊️",
+     "audio": "audio/w-pen.mp3"
+    },
+    {
+     "id": "fc-pencil",
+     "type": "flashcard",
+     "word": "pencil",
+     "vi": "bút chì",
+     "img": "✏️",
+     "audio": "audio/w-pencil.mp3"
+    },
+    {
+     "id": "fc-red",
+     "type": "flashcard",
+     "word": "red",
+     "vi": "màu đỏ",
+     "img": "🔴",
+     "audio": "audio/w-red.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🔔"
+       },
+       "right": "bell",
+       "audio": "audio/w-bell.mp3"
+      },
+      {
+       "left": {
+        "img": "🖊️"
+       },
+       "right": "pen",
+       "audio": "audio/w-pen.mp3"
+      },
+      {
+       "left": {
+        "img": "✏️"
+       },
+       "right": "pencil",
+       "audio": "audio/w-pencil.mp3"
+      },
+      {
+       "left": {
+        "img": "🔴"
+       },
+       "right": "red",
+       "audio": "audio/w-red.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-bell.mp3",
+     "choices": [
+      {
+       "img": "🖊️"
+      },
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "🔔"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-pen.mp3",
+     "choices": [
+      {
+       "img": "🔔"
+      },
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "🖊️"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "This is a pen.",
+     "vi": "Đây là bút mực.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "This is a pencil.",
+     "vi": "Đây là bút chì.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's red!",
+     "vi": "Nó màu đỏ!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Ding dong! The bell!",
+     "vi": "Reng reng! Chuông kêu!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🔔"
+      },
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "🖊️"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🖊️"
+      },
+      {
+       "img": "🔴"
+      },
+      {
+       "img": "🔔"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ɛ/ – chữ e",
+   "note": "Âm /ɛ/: bell, pen, red.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-bell.mp3",
+     "choices": [
+      {
+       "img": "🐷",
+       "text": "pig"
+      },
+      {
+       "img": "🔔",
+       "text": "bell"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-pen.mp3",
+     "choices": [
+      {
+       "img": "6️⃣",
+       "text": "six"
+      },
+      {
+       "img": "🖊️",
+       "text": "pen"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-pig.mp3",
+     "choices": [
+      {
+       "img": "🐷",
+       "text": "pig"
+      },
+      {
+       "img": "🔔",
+       "text": "bell"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-six.mp3",
+     "choices": [
+      {
+       "img": "🖊️",
+       "text": "pen"
+      },
+      {
+       "img": "6️⃣",
+       "text": "six"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🔴",
+     "audio": "audio/ps-red.mp3",
+     "say": "red"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐟",
+     "audio": "audio/p-fish.mp3",
+     "say": "fish"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🖊️",
+     "audio": "audio/s1.mp3",
+     "say": "A pen.",
+     "promptVi": "Nói: Bút mực"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "✏️",
+     "audio": "audio/s2.mp3",
+     "say": "A pencil.",
+     "promptVi": "Nói: Bút chì"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🔴",
+     "audio": "audio/s3.mp3",
+     "say": "It's red.",
+     "promptVi": "Nói: Nó màu đỏ"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the pencil?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🖊️"
+      },
+      {
+       "text": "🔔"
+      },
+      {
+       "text": "✏️"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Which one is red?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "🔴"
+      },
+      {
+       "text": "🔵"
+      },
+      {
+       "text": "🟢"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🔔"
+       },
+       "right": "bell",
+       "audio": "audio/w-bell.mp3"
+      },
+      {
+       "left": {
+        "img": "🖊️"
+       },
+       "right": "pen",
+       "audio": "audio/w-pen.mp3"
+      },
+      {
+       "left": {
+        "img": "✏️"
+       },
+       "right": "pencil",
+       "audio": "audio/w-pencil.mp3"
+      },
+      {
+       "left": {
+        "img": "🔴"
+       },
+       "right": "red",
+       "audio": "audio/w-red.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-bell.mp3",
+     "choices": [
+      {
+       "img": "🔴"
+      },
+      {
+       "img": "🔔"
+      },
+      {
+       "img": "🖊️"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

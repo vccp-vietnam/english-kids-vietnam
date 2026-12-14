@@ -1,0 +1,309 @@
+{
+ "id": "m-g1-word-problems",
+ "strand": "C",
+ "grade": "g1",
+ "title": "Word problems",
+ "titleVi": "Bài toán có lời văn",
+ "emoji": "🧩",
+ "region": "number-garden",
+ "words": [
+  {
+   "word": "in all",
+   "vi": "tất cả",
+   "img": "🧺",
+   "audio": "audio/w-in-all.mp3"
+  },
+  {
+   "word": "left",
+   "vi": "còn lại",
+   "img": "⬅️",
+   "audio": "audio/w-left.mp3"
+  },
+  {
+   "word": "more",
+   "vi": "thêm",
+   "img": "➕",
+   "audio": "audio/w-more.mp3"
+  },
+  {
+   "word": "how many",
+   "vi": "bao nhiêu",
+   "img": "❓",
+   "audio": "audio/w-how-many.mp3"
+  },
+  {
+   "word": "answer",
+   "vi": "đáp số",
+   "img": "✅",
+   "audio": "audio/w-answer.mp3"
+  }
+ ],
+ "patterns": [
+  "How many ___ in all?",
+  "How many ___ are left?"
+ ],
+ "review": "Đặt bài toán nhỏ từ đời sống: \"We have 6 eggs. We cook 2. How many are left?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Read the story, think it through!",
+     "Add or subtract, what will you do?",
+     "How many in all? How many go?",
+     "Solve the problem, now you know!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "in all",
+     "vi": "tất cả",
+     "img": "🧺",
+     "audio": "audio/w-in-all.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "left",
+     "vi": "còn lại",
+     "img": "⬅️",
+     "audio": "audio/w-left.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "more",
+     "vi": "thêm",
+     "img": "➕",
+     "audio": "audio/w-more.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "how many",
+     "vi": "bao nhiêu",
+     "img": "❓",
+     "audio": "audio/w-how-many.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "answer",
+     "vi": "đáp số",
+     "img": "✅",
+     "audio": "audio/w-answer.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "➕"
+       },
+       "right": "more"
+      },
+      {
+       "left": {
+        "text": "⬅️"
+       },
+       "right": "left"
+      },
+      {
+       "left": {
+        "text": "❓"
+       },
+       "right": "how many"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Mai has 5 pencils. Nam has 3 pencils.",
+     "vi": "Mai có 5 bút chì. Nam có 3 bút chì.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "How many pencils in all?",
+     "vi": "Tất cả có bao nhiêu bút chì?",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Five plus three is eight.",
+     "vi": "Năm cộng ba bằng tám.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "The answer is eight pencils!",
+     "vi": "Đáp số là tám bút chì!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "There",
+      "are",
+      "eight",
+      "pencils",
+      "in",
+      "all."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "in all → add",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "\"In all\" means we ___.",
+     "choices": [
+      "add",
+      "subtract"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "➕"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "4 red cars and 5 blue cars. How many cars in all?",
+     "answer": 9,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🚗🚗🚗🚗 🚙🚙🚙🚙🚙"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "10 birds. 4 fly away. How many are left?",
+     "answer": 6,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "🐦×10 ➖ 4"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "7 apples, eat 2. Add or subtract?",
+     "choices": [
+      {
+       "text": "subtract"
+      },
+      {
+       "text": "add"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🍎"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "3 cats and 3 dogs. How many animals?",
+     "choices": [
+      {
+       "text": "6"
+      },
+      {
+       "text": "0"
+      },
+      {
+       "text": "9"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "🐱🐱🐱 🐶🐶🐶"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "There are 8 children in the playground. 2 children go home.",
+    "vi": "Có 8 bạn ở sân chơi. 2 bạn về nhà.",
+    "img": "🧒×8 ➖ 🧒🧒",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many children are in the playground now?",
+     "answer": 6,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "✏️×8",
+     "say": "There are eight pencils in all.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "eight pencils",
+      "8 pencils in all"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "⬅️",
+     "say": "Six are left.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "6 left",
+      "six left"
+     ]
+    }
+   ]
+  }
+ ]
+}

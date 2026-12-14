@@ -1,0 +1,534 @@
+{
+ "id": "g4-u14",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 14,
+ "title": "Daily activities",
+ "titleVi": "Hoạt động hằng ngày",
+ "emoji": "🧹",
+ "words": [
+  {
+   "word": "wash the clothes",
+   "vi": "giặt quần áo",
+   "img": "👕",
+   "audio": "audio/w-wash-the-clothes.mp3",
+   "tags": []
+  },
+  {
+   "word": "cook dinner",
+   "vi": "nấu bữa tối",
+   "img": "🍲",
+   "audio": "audio/w-cook-dinner.mp3",
+   "tags": []
+  },
+  {
+   "word": "wash the dishes",
+   "vi": "rửa bát",
+   "img": "🍽️",
+   "audio": "audio/w-wash-the-dishes.mp3",
+   "tags": []
+  },
+  {
+   "word": "clean the floor",
+   "vi": "lau nhà",
+   "img": "🧹",
+   "audio": "audio/w-clean-the-floor.mp3",
+   "tags": []
+  },
+  {
+   "word": "water the flowers",
+   "vi": "tưới hoa",
+   "img": "🌷",
+   "audio": "audio/w-water-the-flowers.mp3",
+   "tags": []
+  },
+  {
+   "word": "make the bed",
+   "vi": "dọn giường",
+   "img": "🛏️",
+   "audio": "audio/w-make-the-bed.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What do you do in the morning / evening? – I ___.",
+  "What does he / she do? – He / She ___."
+ ],
+ "review": "Giao con một việc nhà nhỏ, hỏi \"What do you do?\" để con nói \"I water the flowers\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "In the morning, I make my bed!",
+     "In the evening, I cook dinner instead!",
+     "Wash the dishes, clean the floor!",
+     "Water the flowers, help some more!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-wash-the-clothes",
+     "type": "flashcard",
+     "word": "wash the clothes",
+     "vi": "giặt quần áo",
+     "img": "👕",
+     "audio": "audio/w-wash-the-clothes.mp3"
+    },
+    {
+     "id": "fc-cook-dinner",
+     "type": "flashcard",
+     "word": "cook dinner",
+     "vi": "nấu bữa tối",
+     "img": "🍲",
+     "audio": "audio/w-cook-dinner.mp3"
+    },
+    {
+     "id": "fc-wash-the-dishes",
+     "type": "flashcard",
+     "word": "wash the dishes",
+     "vi": "rửa bát",
+     "img": "🍽️",
+     "audio": "audio/w-wash-the-dishes.mp3"
+    },
+    {
+     "id": "fc-clean-the-floor",
+     "type": "flashcard",
+     "word": "clean the floor",
+     "vi": "lau nhà",
+     "img": "🧹",
+     "audio": "audio/w-clean-the-floor.mp3"
+    },
+    {
+     "id": "fc-water-the-flowers",
+     "type": "flashcard",
+     "word": "water the flowers",
+     "vi": "tưới hoa",
+     "img": "🌷",
+     "audio": "audio/w-water-the-flowers.mp3"
+    },
+    {
+     "id": "fc-make-the-bed",
+     "type": "flashcard",
+     "word": "make the bed",
+     "vi": "dọn giường",
+     "img": "🛏️",
+     "audio": "audio/w-make-the-bed.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👕"
+       },
+       "right": "wash the clothes",
+       "audio": "audio/w-wash-the-clothes.mp3"
+      },
+      {
+       "left": {
+        "img": "🍲"
+       },
+       "right": "cook dinner",
+       "audio": "audio/w-cook-dinner.mp3"
+      },
+      {
+       "left": {
+        "img": "🍽️"
+       },
+       "right": "wash the dishes",
+       "audio": "audio/w-wash-the-dishes.mp3"
+      },
+      {
+       "left": {
+        "img": "🧹"
+       },
+       "right": "clean the floor",
+       "audio": "audio/w-clean-the-floor.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-water-the-flowers.mp3",
+     "choices": [
+      {
+       "img": "🌷"
+      },
+      {
+       "img": "👕"
+      },
+      {
+       "img": "🍽️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-make-the-bed.mp3",
+     "choices": [
+      {
+       "img": "🧹"
+      },
+      {
+       "img": "🛏️"
+      },
+      {
+       "img": "🍽️"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "What do you do in the morning, Pu?",
+     "vi": "Buổi sáng Pu làm gì?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I make the bed and water the flowers.",
+     "vi": "Mình dọn giường và tưới hoa.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What does your mother do in the evening?",
+     "vi": "Buổi tối mẹ bạn làm gì?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "She cooks dinner.",
+     "vi": "Mẹ nấu bữa tối.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And I wash the dishes!",
+     "vi": "Còn mình rửa bát!",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "do",
+      "you",
+      "do",
+      "in",
+      "the",
+      "evening?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "wash",
+      "the",
+      "dishes."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🌷",
+     "sentence": "I ___ the flowers.",
+     "choices": [
+      "water",
+      "wash"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🍲",
+     "sentence": "She ___ dinner.",
+     "choices": [
+      "cooks",
+      "cook"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ʃ/ và /s/",
+   "note": "wash, dishes /ʃ/ chu môi; clean, cook không có /ʃ/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-wash.mp3",
+     "choices": [
+      {
+       "img": "🫧",
+       "text": "wash"
+      },
+      {
+       "img": "🧦",
+       "text": "sock"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-dishes.mp3",
+     "choices": [
+      {
+       "img": "☀️",
+       "text": "sun"
+      },
+      {
+       "img": "🍽️",
+       "text": "dishes"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sock.mp3",
+     "choices": [
+      {
+       "img": "🧦",
+       "text": "sock"
+      },
+      {
+       "img": "🫧",
+       "text": "wash"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sun.mp3",
+     "choices": [
+      {
+       "img": "☀️",
+       "text": "sun"
+      },
+      {
+       "img": "🍽️",
+       "text": "dishes"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👟",
+     "audio": "audio/p-shoes.mp3",
+     "say": "shoes"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🧼",
+     "audio": "audio/p-soap.mp3",
+     "say": "soap"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🌅",
+     "audio": "audio/s1.mp3",
+     "say": "What do you do in the morning?",
+     "promptVi": "Hỏi: Buổi sáng bạn làm gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🛏️",
+     "audio": "audio/s2.mp3",
+     "say": "I make the bed.",
+     "promptVi": "Trả lời: Mình dọn giường"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s3.mp3",
+     "say": "What does he do?",
+     "promptVi": "Hỏi: Anh ấy làm gì?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🧹",
+     "audio": "audio/s4.mp3",
+     "say": "He cleans the floor.",
+     "promptVi": "Trả lời: Anh ấy lau nhà"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What is she doing?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "👧🍽️",
+     "choices": [
+      {
+       "text": "She's washing the dishes."
+      },
+      {
+       "text": "She's cooking dinner."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What does he do in the morning?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🛏️",
+     "choices": [
+      {
+       "text": "He makes the bed."
+      },
+      {
+       "text": "He washes the clothes."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌷"
+       },
+       "right": "water the flowers",
+       "audio": "audio/w-water-the-flowers.mp3"
+      },
+      {
+       "left": {
+        "img": "🛏️"
+       },
+       "right": "make the bed",
+       "audio": "audio/w-make-the-bed.mp3"
+      },
+      {
+       "left": {
+        "img": "👕"
+       },
+       "right": "wash the clothes",
+       "audio": "audio/w-wash-the-clothes.mp3"
+      },
+      {
+       "left": {
+        "img": "🍲"
+       },
+       "right": "cook dinner",
+       "audio": "audio/w-cook-dinner.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-wash-the-clothes.mp3",
+     "choices": [
+      {
+       "img": "🛏️"
+      },
+      {
+       "img": "👕"
+      },
+      {
+       "img": "🧹"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

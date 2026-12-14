@@ -1,0 +1,203 @@
+{
+ "id": "h-sorry",
+ "pack": "lib-h-sorry",
+ "title": "I'm Sorry",
+ "titleVi": "Tớ xin lỗi",
+ "emoji": "🙏",
+ "level": "g1",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When you make a mistake, say sorry and make it right.",
+  "vi": "Khi làm sai, hãy xin lỗi và sửa lại.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "sorry",
+   "vi": "xin lỗi",
+   "img": "🙏",
+   "audio": "audio/w-sorry.mp3"
+  },
+  {
+   "word": "tower",
+   "vi": "tòa tháp",
+   "img": "🗼",
+   "audio": "audio/w-tower.mp3"
+  },
+  {
+   "word": "blocks",
+   "vi": "khối xếp hình",
+   "img": "🧱",
+   "audio": "audio/w-blocks.mp3"
+  },
+  {
+   "word": "sad",
+   "vi": "buồn",
+   "img": "😢",
+   "audio": "audio/w-sad.mp3"
+  },
+  {
+   "word": "friends",
+   "vi": "bạn bè",
+   "img": "🤝",
+   "audio": "audio/w-friends.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🐰 🧱+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Bunny makes a tall tower with blocks.",
+     "vi": "Thỏ xếp một tòa tháp cao bằng các khối.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu ^💨 ⚽ 🧱+ 🐰 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu runs and plays with his ball. Oh no!",
+     "vi": "Pu chạy chơi bóng. Ôi không!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu ~😳 🧱- 🧱- 🧱- 🐰 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The ball hits the tower. Crash! Bunny is sad.",
+     "vi": "Quả bóng đập vào tháp. Đổ rầm! Thỏ buồn quá.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu wants to run away. But he stops.",
+     "vi": "Pu muốn chạy đi. Nhưng Pu dừng lại.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu ~🙏 🐰",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "I'm sorry, Bunny. It's my fault.",
+     "vi": "Tớ xin lỗi Thỏ. Lỗi của tớ.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Can I help you make it again?",
+     "vi": "Tớ giúp cậu xếp lại nhé?",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu 🧱+ 🐰 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They make a new tower together. It is taller!",
+     "vi": "Hai bạn cùng xếp tháp mới. Còn cao hơn!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu ~🤝 🐰 ~🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"That's OK, Pu. You are my friend,\" says Bunny.",
+     "vi": "\"Không sao đâu Pu. Cậu là bạn tớ mà,\" Thỏ nói.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-sorry-q1",
+   "type": "choice",
+   "prompt": "Who makes the tower?",
+   "promptVi": "Ai xếp tòa tháp?",
+   "img": "🧱",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🐲"
+    },
+    {
+     "img": "🐰"
+    },
+    {
+     "img": "🐶"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-sorry-q2",
+   "type": "choice",
+   "prompt": "What does Pu say?",
+   "promptVi": "Pu nói gì?",
+   "img": "🐶",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🙏"
+    },
+    {
+     "img": "🏃"
+    },
+    {
+     "img": "😡"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "h-sorry-q3",
+   "type": "choice",
+   "prompt": "How is Bunny at the end?",
+   "promptVi": "Cuối truyện Thỏ thế nào?",
+   "img": "🐰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "😢"
+    },
+    {
+     "img": "😡"
+    },
+    {
+     "img": "😊"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "values"
+}

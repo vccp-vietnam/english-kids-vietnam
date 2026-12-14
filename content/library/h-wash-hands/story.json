@@ -1,0 +1,185 @@
+{
+ "id": "h-wash-hands",
+ "pack": "lib-h-wash-hands",
+ "title": "Wash Your Hands",
+ "titleVi": "Rửa tay thôi!",
+ "emoji": "🧼",
+ "level": "k",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Wash your hands before you eat and after you play.",
+  "vi": "Rửa tay trước khi ăn và sau khi chơi.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "hands",
+   "vi": "đôi tay",
+   "img": "🙌",
+   "audio": "audio/w-hands.mp3"
+  },
+  {
+   "word": "dirty",
+   "vi": "bẩn",
+   "img": "🟤",
+   "audio": "audio/w-dirty.mp3"
+  },
+  {
+   "word": "soap",
+   "vi": "xà phòng",
+   "img": "🧼",
+   "audio": "audio/w-soap.mp3"
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "wash",
+   "vi": "rửa",
+   "img": "🫧",
+   "audio": "audio/w-wash.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "@pu ~😄 🟤 ⚽",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu plays in the mud.",
+     "vi": "Pu nghịch bùn.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "@pu 🙌+ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "His hands are dirty.",
+     "vi": "Tay Pu bẩn quá.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@pu 🍰+ 👩 ~✋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Stop, Pu! Wash your hands first,\" says Mom.",
+     "vi": "\"Dừng lại Pu! Rửa tay trước đã,\" mẹ nói.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "@pu 🧼+ ~🫧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Water. Soap. Rub, rub, rub.",
+     "vi": "Nước. Xà phòng. Xoa, xoa, xoa.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "@pu 🙌+ ~✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now his hands are clean.",
+     "vi": "Giờ tay Pu sạch rồi.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@pu ~😋 🍰+",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Now I can eat my cake!",
+     "vi": "Giờ tớ ăn bánh được rồi!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-wash-hands-q1",
+   "type": "choice",
+   "prompt": "Pu's hands are dirty. What does he need?",
+   "promptVi": "Tay Pu bẩn. Pu cần gì?",
+   "img": "🙌",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "⚽"
+    },
+    {
+     "img": "🧼"
+    },
+    {
+     "img": "🍰"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-wash-hands-q2",
+   "type": "choice",
+   "prompt": "When do we wash our hands?",
+   "promptVi": "Khi nào mình rửa tay?",
+   "img": "🧼",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "💤"
+    },
+    {
+     "img": "🍰"
+    },
+    {
+     "img": "📺"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-wash-hands-q3",
+   "type": "choice",
+   "prompt": "Who says \"Wash your hands\"?",
+   "promptVi": "Ai nói \"Rửa tay đi\"?",
+   "img": "✋",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐱"
+    },
+    {
+     "img": "👴"
+    },
+    {
+     "img": "👩"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "values"
+}

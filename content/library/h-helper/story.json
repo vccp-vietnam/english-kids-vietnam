@@ -1,0 +1,203 @@
+{
+ "id": "h-helper",
+ "pack": "lib-h-helper",
+ "title": "Little Helpers",
+ "titleVi": "Những người giúp việc nhỏ",
+ "emoji": "🧹",
+ "level": "g2",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Help your family at home. Small hands can do big jobs!",
+  "vi": "Giúp đỡ gia đình việc nhà. Bàn tay nhỏ làm được việc lớn!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "help",
+   "vi": "giúp đỡ",
+   "img": "🤝",
+   "audio": "audio/w-help.mp3"
+  },
+  {
+   "word": "sweep",
+   "vi": "quét nhà",
+   "img": "🧹",
+   "audio": "audio/w-sweep.mp3"
+  },
+  {
+   "word": "dishes",
+   "vi": "bát đĩa",
+   "img": "🍽️",
+   "audio": "audio/w-dishes.mp3"
+  },
+  {
+   "word": "plants",
+   "vi": "cây cối",
+   "img": "🪴",
+   "audio": "audio/w-plants.mp3"
+  },
+  {
+   "word": "tired",
+   "vi": "mệt",
+   "img": "😩",
+   "audio": "audio/w-tired.mp3"
+  },
+  {
+   "word": "table",
+   "vi": "cái bàn",
+   "img": "🪑",
+   "audio": "audio/w-table.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👩 ~😩 🧺+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mom comes home from work. She is very tired.",
+     "vi": "Mẹ đi làm về. Mẹ rất mệt.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu ~💡 @lucky",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Lucky, let's help Mom!",
+     "vi": "Lucky ơi, mình giúp mẹ đi!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@pu 🧹+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu sweeps the floor. Swish, swish!",
+     "vi": "Pu quét nhà. Xoạt, xoạt!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "@lucky 🚿 🪴+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky waters the plants.",
+     "vi": "Lucky tưới cây.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@pu 🍽️ 🥢 @lucky",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They put the bowls and chopsticks on the table.",
+     "vi": "Hai bạn bày bát đũa lên bàn.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "👩 ~😊 @pu @lucky 🍲+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mom looks around. Her tired face becomes a big smile.",
+     "vi": "Mẹ nhìn quanh. Gương mặt mệt mỏi bỗng nở nụ cười tươi.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "👩 ~❤️ @pu @lucky ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"My little helpers! Thank you!\" says Mom. They have dinner together.",
+     "vi": "\"Những người giúp việc nhỏ của mẹ! Cảm ơn các con!\" Cả nhà cùng ăn tối.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-helper-q1",
+   "type": "choice",
+   "prompt": "How is Mom at first?",
+   "promptVi": "Lúc đầu mẹ thế nào?",
+   "img": "👩",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "😩"
+    },
+    {
+     "img": "😄"
+    },
+    {
+     "img": "😡"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "h-helper-q2",
+   "type": "choice",
+   "prompt": "What does Pu do?",
+   "promptVi": "Pu làm gì?",
+   "img": "🐶",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🧹"
+    },
+    {
+     "img": "🍳"
+    },
+    {
+     "img": "🪴"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "h-helper-q3",
+   "type": "choice",
+   "prompt": "What does Lucky do?",
+   "promptVi": "Lucky làm gì?",
+   "img": "🐲",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "📺"
+    },
+    {
+     "img": "🪴"
+    },
+    {
+     "img": "🧹"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "values"
+}

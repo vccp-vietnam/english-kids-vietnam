@@ -1,0 +1,307 @@
+{
+ "id": "m-g1-numbers-100",
+ "strand": "C",
+ "grade": "g1",
+ "title": "Numbers to 100",
+ "titleVi": "Các số đến 100",
+ "emoji": "💯",
+ "region": "number-garden",
+ "words": [
+  {
+   "word": "twenty",
+   "vi": "hai mươi",
+   "img": "2️⃣0️⃣",
+   "audio": "audio/w-twenty.mp3"
+  },
+  {
+   "word": "thirty",
+   "vi": "ba mươi",
+   "img": "3️⃣0️⃣",
+   "audio": "audio/w-thirty.mp3"
+  },
+  {
+   "word": "fifty",
+   "vi": "năm mươi",
+   "img": "5️⃣0️⃣",
+   "audio": "audio/w-fifty.mp3"
+  },
+  {
+   "word": "ninety",
+   "vi": "chín mươi",
+   "img": "9️⃣0️⃣",
+   "audio": "audio/w-ninety.mp3"
+  },
+  {
+   "word": "one hundred",
+   "vi": "một trăm",
+   "img": "💯",
+   "audio": "audio/w-one-hundred.mp3"
+  }
+ ],
+ "patterns": [
+  "Count by tens: ten, twenty, ___.",
+  "___ comes after ___."
+ ],
+ "review": "Đếm theo chục khi đếm tiền giấy 10 nghìn: \"ten, twenty, thirty…\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Ten, twenty, thirty, forty, fifty!",
+     "Sixty, seventy, eighty, nifty!",
+     "Ninety, one hundred, we did it, hooray!",
+     "Count by tens every day!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "twenty",
+     "vi": "hai mươi",
+     "img": "2️⃣0️⃣",
+     "audio": "audio/w-twenty.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "thirty",
+     "vi": "ba mươi",
+     "img": "3️⃣0️⃣",
+     "audio": "audio/w-thirty.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "fifty",
+     "vi": "năm mươi",
+     "img": "5️⃣0️⃣",
+     "audio": "audio/w-fifty.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "ninety",
+     "vi": "chín mươi",
+     "img": "9️⃣0️⃣",
+     "audio": "audio/w-ninety.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "one hundred",
+     "vi": "một trăm",
+     "img": "💯",
+     "audio": "audio/w-one-hundred.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "20"
+       },
+       "right": "twenty"
+      },
+      {
+       "left": {
+        "text": "50"
+       },
+       "right": "fifty"
+      },
+      {
+       "left": {
+        "text": "100"
+       },
+       "right": "one hundred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Let's count by tens!",
+     "vi": "Cùng đếm theo chục nào!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Ten, twenty, thirty, forty...",
+     "vi": "Mười, hai mươi, ba mươi, bốn mươi...",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "...fifty, sixty, seventy, eighty, ninety, one hundred!",
+     "vi": "...năm mươi, sáu mươi, bảy mươi, tám mươi, chín mươi, một trăm!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "One hundred!",
+     "vi": "Một trăm!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Fifty",
+      "comes",
+      "after",
+      "forty."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "30, 40, 50, ?",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Next is ___.",
+     "choices": [
+      "sixty",
+      "fifteen"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "30 40 50 ❓"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "What number comes after 39?",
+     "answer": 40,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "39 ➡️ ?"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "What number comes after 99?",
+     "answer": 100,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "99 ➡️ ?"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which number is seventy?",
+     "choices": [
+      {
+       "text": "17"
+      },
+      {
+       "text": "70"
+      },
+      {
+       "text": "7"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which number is the smallest?",
+     "choices": [
+      {
+       "text": "81"
+      },
+      {
+       "text": "18"
+      },
+      {
+       "text": "80"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A farmer has 60 chickens. He buys 10 more.",
+    "vi": "Bác nông dân có 60 con gà. Bác mua thêm 10 con.",
+    "img": "🐔 60 ➕ 10",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many chickens does he have now?",
+     "answer": 70,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🔟",
+     "say": "Ten, twenty, thirty, forty, fifty.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "10 20 30 40 50"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "💯",
+     "say": "One hundred.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "100",
+      "a hundred"
+     ]
+    }
+   ]
+  }
+ ]
+}

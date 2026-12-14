@@ -1,0 +1,203 @@
+{
+ "id": "r-beach",
+ "pack": "lib-r-beach",
+ "title": "A Day at the Beach",
+ "titleVi": "Một ngày ở biển",
+ "emoji": "🏖️",
+ "level": "g2",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Have fun at the beach, and always swim with a grown-up.",
+  "vi": "Đi biển thật vui, và luôn bơi cùng người lớn nhé.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "beach",
+   "vi": "bãi biển",
+   "img": "🏖️",
+   "audio": "audio/w-beach.mp3"
+  },
+  {
+   "word": "sand",
+   "vi": "cát",
+   "img": "⏳",
+   "audio": "audio/w-sand.mp3"
+  },
+  {
+   "word": "shell",
+   "vi": "vỏ sò",
+   "img": "🐚",
+   "audio": "audio/w-shell.mp3"
+  },
+  {
+   "word": "crab",
+   "vi": "con cua",
+   "img": "🦀",
+   "audio": "audio/w-crab.mp3"
+  },
+  {
+   "word": "wave",
+   "vi": "con sóng",
+   "img": "🌊",
+   "audio": "audio/w-wave.mp3"
+  },
+  {
+   "word": "sandcastle",
+   "vi": "lâu đài cát",
+   "img": "🏰",
+   "audio": "audio/w-sandcastle.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "beach",
+   "art": "@pu @lucky ~😄 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is summer. Pu and Lucky go to the beach with Dad.",
+     "vi": "Mùa hè. Pu và Lucky đi biển với bố.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "@pu 🏰+ @lucky",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They make a sandcastle.",
+     "vi": "Hai bạn xây lâu đài cát.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "🐚 🐚 @lucky ~😍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lucky finds three pretty shells.",
+     "vi": "Lucky nhặt được ba vỏ sò xinh.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "@pu ~😮 🦀+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pu sees a little crab. It walks sideways!",
+     "vi": "Pu thấy một chú cua nhỏ. Nó đi ngang!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "🌊+ 🏰-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Oh no! A big wave comes. The sandcastle falls down.",
+     "vi": "Ôi không! Một con sóng to ập tới. Lâu đài cát đổ mất.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "@pu ~😢 @lucky",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "My castle!",
+     "vi": "Lâu đài của tớ!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "@lucky ~😊 @pu 🏰+",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Don't worry. Let's make a new one, a bigger one!",
+     "vi": "Đừng lo. Mình xây cái mới, to hơn nhé!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "r-beach-q1",
+   "type": "choice",
+   "prompt": "Where are Pu and Lucky?",
+   "promptVi": "Pu và Lucky ở đâu?",
+   "img": "🐶",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🏖️"
+    },
+    {
+     "img": "🌲"
+    },
+    {
+     "img": "🏫"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "r-beach-q2",
+   "type": "choice",
+   "prompt": "What does Lucky find?",
+   "promptVi": "Lucky nhặt được gì?",
+   "img": "🐲",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🌊"
+    },
+    {
+     "img": "🦀"
+    },
+    {
+     "img": "🐚"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "r-beach-q3",
+   "type": "choice",
+   "prompt": "What knocks down the sandcastle?",
+   "promptVi": "Cái gì làm đổ lâu đài cát?",
+   "img": "🏰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🦀"
+    },
+    {
+     "img": "🌊"
+    },
+    {
+     "img": "🐶"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "reader"
+}

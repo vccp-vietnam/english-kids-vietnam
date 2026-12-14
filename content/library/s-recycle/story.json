@@ -1,0 +1,200 @@
+{
+ "id": "s-recycle",
+ "pack": "lib-s-recycle",
+ "title": "Reduce, Reuse, Recycle",
+ "titleVi": "Giảm, dùng lại, tái chế",
+ "emoji": "♻️",
+ "level": "g5",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Make less rubbish. Reduce, reuse and recycle to protect our planet.",
+  "vi": "Bớt rác thải. Giảm, dùng lại và tái chế để bảo vệ hành tinh.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rubbish",
+   "vi": "rác",
+   "img": "🗑️",
+   "audio": "audio/w-rubbish.mp3"
+  },
+  {
+   "word": "plastic",
+   "vi": "nhựa",
+   "img": "🧴",
+   "audio": "audio/w-plastic.mp3"
+  },
+  {
+   "word": "recycle",
+   "vi": "tái chế",
+   "img": "♻️",
+   "audio": "audio/w-recycle.mp3"
+  },
+  {
+   "word": "reuse",
+   "vi": "dùng lại",
+   "img": "🔁",
+   "audio": "audio/w-reuse.mp3"
+  },
+  {
+   "word": "reduce",
+   "vi": "giảm bớt",
+   "img": "⬇️",
+   "audio": "audio/w-reduce.mp3"
+  },
+  {
+   "word": "ocean",
+   "vi": "đại dương",
+   "img": "🌊",
+   "audio": "audio/w-ocean.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "beach",
+   "art": "🧴 🥤 🛍️ @lucky ~😟 @pu",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the beach, Pu and Lucky found plastic bottles, cups and bags.",
+     "vi": "Trên bãi biển, Pu và Lucky nhặt được chai, cốc và túi nhựa.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "sam",
+     "en": "Look! A turtle thinks the bag is a jellyfish. It wants to eat it!",
+     "vi": "Nhìn kìa! Con rùa tưởng cái túi là con sứa. Nó muốn ăn!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "ocean",
+   "art": "🐢 🛍️- ~❌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A plastic bag can stay in the ocean for hundreds of years. It can hurt sea animals.",
+     "vi": "Túi nhựa có thể tồn tại trong đại dương hàng trăm năm. Nó làm hại các loài vật biển.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Reduce: use less plastic. Take your own bag to the market.",
+     "vi": "Giảm: dùng ít nhựa hơn. Mang túi riêng khi đi chợ.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🫙 🌱 🧸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Reuse: use things again. An old jar can be a pot for a plant.",
+     "vi": "Dùng lại: dùng đồ nhiều lần. Lọ cũ có thể thành chậu trồng cây.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Recycle: put paper, cans and bottles in the right bins. Factories make new things from them.",
+     "vi": "Tái chế: bỏ giấy, lon, chai đúng thùng. Nhà máy làm ra đồ mới từ chúng.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "@pu @lucky 🗑️+ 🐢 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They picked up all the rubbish. The turtle swam back into the clean sea.",
+     "vi": "Hai bạn nhặt hết rác. Con rùa bơi về vùng biển sạch.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Did you know? Recycling one can saves enough energy to run a TV for three hours.",
+     "vi": "Con có biết? Tái chế một lon nhôm tiết kiệm đủ năng lượng để chạy ti vi ba tiếng.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Small changes every day can make a big difference!",
+     "vi": "Thay đổi nhỏ mỗi ngày có thể tạo nên khác biệt lớn!",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-recycle-q1",
+   "type": "choice",
+   "prompt": "Why is a plastic bag bad for turtles?",
+   "promptVi": "Vì sao túi nhựa có hại cho rùa?",
+   "img": "🐢",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "They think it is food."
+    },
+    {
+     "text": "It is too cold."
+    },
+    {
+     "text": "It is too heavy."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-recycle-q2",
+   "type": "choice",
+   "prompt": "What does \"reuse\" mean?",
+   "promptVi": "\"Dùng lại\" nghĩa là gì?",
+   "img": "🔁",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Buy new things."
+    },
+    {
+     "text": "Throw things away."
+    },
+    {
+     "text": "Use things again."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-recycle-q3",
+   "type": "choice",
+   "prompt": "What can we take to the market?",
+   "promptVi": "Mình có thể mang gì khi đi chợ?",
+   "img": "🛍️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👜",
+     "text": "Our own bag"
+    },
+    {
+     "img": "🧴",
+     "text": "Plastic bottles"
+    },
+    {
+     "img": "🥤",
+     "text": "Plastic cups"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

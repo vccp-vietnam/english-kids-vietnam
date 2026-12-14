@@ -1,0 +1,203 @@
+{
+ "id": "r-count",
+ "pack": "lib-r-count",
+ "title": "One, Two, Three",
+ "titleVi": "Một, hai, ba",
+ "emoji": "🔢",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Count with me. Numbers are fun!",
+  "vi": "Đếm cùng tớ nhé. Con số thật vui!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "one",
+   "vi": "một",
+   "img": "1️⃣",
+   "audio": "audio/w-one.mp3"
+  },
+  {
+   "word": "two",
+   "vi": "hai",
+   "img": "2️⃣",
+   "audio": "audio/w-two.mp3"
+  },
+  {
+   "word": "three",
+   "vi": "ba",
+   "img": "3️⃣",
+   "audio": "audio/w-three.mp3"
+  },
+  {
+   "word": "four",
+   "vi": "bốn",
+   "img": "4️⃣",
+   "audio": "audio/w-four.mp3"
+  },
+  {
+   "word": "five",
+   "vi": "năm",
+   "img": "5️⃣",
+   "audio": "audio/w-five.mp3"
+  },
+  {
+   "word": "ten",
+   "vi": "mười",
+   "img": "🔟",
+   "audio": "audio/w-ten.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "sky",
+   "art": "^☀️+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One sun.",
+     "vi": "Một ông mặt trời.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "^🐦 ^🐦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Two birds.",
+     "vi": "Hai chú chim.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐱 🐱 🐱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Three cats.",
+     "vi": "Ba chú mèo.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐟 🐟 🐟 🐟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Four fish.",
+     "vi": "Bốn chú cá.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐥 🐥 🐥 🐥 🐥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Five chicks.",
+     "vi": "Năm chú gà con.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^⭐ ^⭐ ^⭐ ^⭐ ^⭐ ^⭐ ^⭐ @pu ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "So many stars!",
+     "vi": "Thật nhiều sao!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "@pu @lucky ~😄",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Let's count them all, Pu!",
+     "vi": "Cùng đếm hết nhé, Pu!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "r-count-q1",
+   "type": "choice",
+   "prompt": "How many cats?",
+   "promptVi": "Có mấy con mèo?",
+   "img": "🐱",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "3️⃣"
+    },
+    {
+     "text": "5️⃣"
+    },
+    {
+     "text": "1️⃣"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "r-count-q2",
+   "type": "choice",
+   "prompt": "How many suns?",
+   "promptVi": "Có mấy ông mặt trời?",
+   "img": "☀️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "2️⃣"
+    },
+    {
+     "text": "4️⃣"
+    },
+    {
+     "text": "1️⃣"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "r-count-q3",
+   "type": "choice",
+   "prompt": "How many chicks?",
+   "promptVi": "Có mấy chú gà con?",
+   "img": "🐥",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "3️⃣"
+    },
+    {
+     "text": "2️⃣"
+    },
+    {
+     "text": "5️⃣"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "reader"
+}

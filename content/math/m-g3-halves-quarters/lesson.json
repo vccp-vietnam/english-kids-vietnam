@@ -1,0 +1,306 @@
+{
+ "id": "m-g3-halves-quarters",
+ "strand": "C",
+ "grade": "g3",
+ "title": "Halves, thirds, quarters",
+ "titleVi": "Một phần hai, ba, tư",
+ "emoji": "🍕",
+ "region": "multiplication-mountain",
+ "words": [
+  {
+   "word": "half",
+   "vi": "một phần hai",
+   "img": "🌓",
+   "audio": "audio/w-half.mp3"
+  },
+  {
+   "word": "third",
+   "vi": "một phần ba",
+   "img": "⅓",
+   "audio": "audio/w-third.mp3"
+  },
+  {
+   "word": "quarter",
+   "vi": "một phần tư",
+   "img": "◔",
+   "audio": "audio/w-quarter.mp3"
+  },
+  {
+   "word": "equal parts",
+   "vi": "các phần bằng nhau",
+   "img": "🟰",
+   "audio": "audio/w-equal-parts.mp3"
+  },
+  {
+   "word": "whole",
+   "vi": "cả cái",
+   "img": "⚪",
+   "audio": "audio/w-whole.mp3"
+  }
+ ],
+ "patterns": [
+  "The ___ is cut into ___ equal parts.",
+  "Each part is one ___."
+ ],
+ "review": "Khi chia bánh, hỏi \"Is it one half or one quarter?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Cut the pizza into two, a half for you!",
+     "Cut it into three, a third for me!",
+     "Cut it into four, a quarter, no more!",
+     "Equal parts, equal parts, let's share some more!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "half",
+     "vi": "một phần hai",
+     "img": "🌓",
+     "audio": "audio/w-half.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "third",
+     "vi": "một phần ba",
+     "img": "⅓",
+     "audio": "audio/w-third.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "quarter",
+     "vi": "một phần tư",
+     "img": "◔",
+     "audio": "audio/w-quarter.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "equal parts",
+     "vi": "các phần bằng nhau",
+     "img": "🟰",
+     "audio": "audio/w-equal-parts.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "whole",
+     "vi": "cả cái",
+     "img": "⚪",
+     "audio": "audio/w-whole.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "1/2"
+       },
+       "right": "one half"
+      },
+      {
+       "left": {
+        "text": "1/3"
+       },
+       "right": "one third"
+      },
+      {
+       "left": {
+        "text": "1/4"
+       },
+       "right": "one quarter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "I cut the cake into four equal parts.",
+     "vi": "Mình cắt bánh thành bốn phần bằng nhau.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "So each part is one quarter.",
+     "vi": "Vậy mỗi phần là một phần tư.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Take one quarter, Pu!",
+     "vi": "Pu lấy một phần tư nhé!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Thank you!",
+     "vi": "Cảm ơn bạn!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Each",
+      "part",
+      "is",
+      "one",
+      "quarter."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "One ___ is shaded.",
+     "choices": [
+      "half",
+      "quarter"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🌓"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "Half of 8 is…",
+     "answer": 4,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "8 ÷ 2"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "One quarter of 12 is…",
+     "answer": 3,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "12 ÷ 4"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "A cake is cut into 3 equal parts. Each part is…",
+     "choices": [
+      {
+       "text": "one third"
+      },
+      {
+       "text": "one half"
+      },
+      {
+       "text": "one quarter"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🍰"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which shows one quarter?",
+     "choices": [
+      {
+       "text": "◔"
+      },
+      {
+       "text": "◑"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Mai has 12 strawberries. She gives one third to Lan.",
+    "vi": "Mai có 12 quả dâu. Mai cho Lan một phần ba số dâu.",
+    "img": "🍓×12",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many strawberries does Lan get?",
+     "answer": 4,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "◔",
+     "say": "Each part is one quarter.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "one quarter",
+      "a quarter"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "8 ÷ 2 = 4",
+     "say": "Half of eight is four.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "half of 8 is 4"
+     ]
+    }
+   ]
+  }
+ ]
+}

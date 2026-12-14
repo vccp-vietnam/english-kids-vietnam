@@ -1,0 +1,308 @@
+{
+ "id": "m-g1-pictograms",
+ "strand": "C",
+ "grade": "g1",
+ "title": "Pictograms",
+ "titleVi": "Biểu đồ tranh",
+ "emoji": "📊",
+ "region": "number-garden",
+ "words": [
+  {
+   "word": "pictogram",
+   "vi": "biểu đồ tranh",
+   "img": "📊",
+   "audio": "audio/w-pictogram.mp3"
+  },
+  {
+   "word": "count",
+   "vi": "đếm",
+   "img": "🔢",
+   "audio": "audio/w-count.mp3"
+  },
+  {
+   "word": "most",
+   "vi": "nhiều nhất",
+   "img": "⬆️",
+   "audio": "audio/w-most.mp3"
+  },
+  {
+   "word": "fewest",
+   "vi": "ít nhất",
+   "img": "⬇️",
+   "audio": "audio/w-fewest.mp3"
+  },
+  {
+   "word": "favourite",
+   "vi": "yêu thích",
+   "img": "⭐",
+   "audio": "audio/w-favourite.mp3"
+  }
+ ],
+ "patterns": [
+  "How many children like ___?",
+  "___ is the most / fewest."
+ ],
+ "review": "Cùng con làm biểu đồ tranh món ăn yêu thích của cả nhà.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Count the pictures, row by row!",
+     "Which is the most? Let's go, go, go!",
+     "Which is the fewest? Count and see!",
+     "Pictograms are fun for me!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "pictogram",
+     "vi": "biểu đồ tranh",
+     "img": "📊",
+     "audio": "audio/w-pictogram.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "count",
+     "vi": "đếm",
+     "img": "🔢",
+     "audio": "audio/w-count.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "most",
+     "vi": "nhiều nhất",
+     "img": "⬆️",
+     "audio": "audio/w-most.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "fewest",
+     "vi": "ít nhất",
+     "img": "⬇️",
+     "audio": "audio/w-fewest.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "favourite",
+     "vi": "yêu thích",
+     "img": "⭐",
+     "audio": "audio/w-favourite.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "⬆️"
+       },
+       "right": "most"
+      },
+      {
+       "left": {
+        "text": "⬇️"
+       },
+       "right": "fewest"
+      },
+      {
+       "left": {
+        "text": "📊"
+       },
+       "right": "pictogram"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Look at the pictogram!",
+     "vi": "Nhìn biểu đồ tranh này!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Five children like apples.",
+     "vi": "Năm bạn thích táo.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Three children like bananas.",
+     "vi": "Ba bạn thích chuối.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Apples are the most popular!",
+     "vi": "Táo được thích nhất!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Five",
+      "children",
+      "like",
+      "apples."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ children like apples.",
+     "choices": [
+      "Five",
+      "Three"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🍎🍎🍎🍎🍎"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "How many children like bananas?",
+     "answer": 3,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🍌🍌🍌"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "How many children like grapes?",
+     "answer": 4,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "🍇🍇🍇🍇"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Which fruit is the most popular?",
+     "choices": [
+      {
+       "text": "apples"
+      },
+      {
+       "text": "bananas"
+      },
+      {
+       "text": "grapes"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🍎🍎🍎🍎🍎 🍌🍌🍌 🍇🍇🍇🍇"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Which fruit has the fewest?",
+     "choices": [
+      {
+       "text": "apples"
+      },
+      {
+       "text": "bananas"
+      },
+      {
+       "text": "grapes"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "🍎🍎🍎🍎🍎 🍌🍌🍌 🍇🍇🍇🍇"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "In class 1A, 6 children come by bike and 4 children come on foot.",
+    "vi": "Lớp 1A, 6 bạn đi xe đạp và 4 bạn đi bộ.",
+    "img": "🚲🚲🚲🚲🚲🚲 🚶🚶🚶🚶",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many children are there in all?",
+     "answer": 10,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🍎🍎🍎🍎🍎",
+     "say": "Five children like apples.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "5 children like apples"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "⬆️🍎",
+     "say": "Apples are the most.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "apples most"
+     ]
+    }
+   ]
+  }
+ ]
+}

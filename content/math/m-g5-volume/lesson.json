@@ -1,0 +1,321 @@
+{
+ "id": "m-g5-volume",
+ "strand": "C",
+ "grade": "g5",
+ "title": "Volume",
+ "titleVi": "Thể tích",
+ "emoji": "🧊",
+ "region": "decimal-space-station",
+ "words": [
+  {
+   "word": "volume",
+   "vi": "thể tích",
+   "img": "🧊",
+   "audio": "audio/w-volume.mp3"
+  },
+  {
+   "word": "cubic centimetre",
+   "vi": "xăng-ti-mét khối",
+   "img": "cm³",
+   "audio": "audio/w-cubic-centimetre.mp3"
+  },
+  {
+   "word": "cubic metre",
+   "vi": "mét khối",
+   "img": "m³",
+   "audio": "audio/w-cubic-metre.mp3"
+  },
+  {
+   "word": "length",
+   "vi": "chiều dài",
+   "img": "↔️",
+   "audio": "audio/w-length.mp3"
+  },
+  {
+   "word": "width",
+   "vi": "chiều rộng",
+   "img": "↕️",
+   "audio": "audio/w-width.mp3"
+  },
+  {
+   "word": "height",
+   "vi": "chiều cao",
+   "img": "⬆️",
+   "audio": "audio/w-height.mp3"
+  }
+ ],
+ "patterns": [
+  "The volume is ___ cubic centimetres.",
+  "Volume = length × width × height."
+ ],
+ "review": "Đo hộp giày, tính thể tích và hỏi \"How many cubic centimetres?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Length times width times height!",
+     "That's the volume, get it right!",
+     "Cubic centimetres, small and neat!",
+     "Cubic metres, big, can't be beat!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "volume",
+     "vi": "thể tích",
+     "img": "🧊",
+     "audio": "audio/w-volume.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "cubic centimetre",
+     "vi": "xăng-ti-mét khối",
+     "img": "cm³",
+     "audio": "audio/w-cubic-centimetre.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "cubic metre",
+     "vi": "mét khối",
+     "img": "m³",
+     "audio": "audio/w-cubic-metre.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "length",
+     "vi": "chiều dài",
+     "img": "↔️",
+     "audio": "audio/w-length.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "width",
+     "vi": "chiều rộng",
+     "img": "↕️",
+     "audio": "audio/w-width.mp3"
+    },
+    {
+     "id": "fc-5",
+     "type": "flashcard",
+     "word": "height",
+     "vi": "chiều cao",
+     "img": "⬆️",
+     "audio": "audio/w-height.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "cm³"
+       },
+       "right": "cubic centimetre"
+      },
+      {
+       "left": {
+        "text": "m³"
+       },
+       "right": "cubic metre"
+      },
+      {
+       "left": {
+        "text": "V"
+       },
+       "right": "volume"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "The box is 5 cm long, 4 cm wide and 3 cm high.",
+     "vi": "Cái hộp dài 5 cm, rộng 4 cm, cao 3 cm.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Volume is 5 times 4 times 3.",
+     "vi": "Thể tích là 5 nhân 4 nhân 3.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "That's 60 cubic centimetres!",
+     "vi": "Bằng 60 xăng-ti-mét khối!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Well done!",
+     "vi": "Giỏi lắm!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "The",
+      "volume",
+      "is",
+      "sixty",
+      "cubic",
+      "centimetres."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "V = l × w × h",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We multiply length, width and ___.",
+     "choices": [
+      "height",
+      "area"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "📦"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "A cuboid is 4 cm × 3 cm × 2 cm. Volume (cubic cm)?",
+     "answer": 24,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "📦 4 × 3 × 2"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "A cube has edges of 3 cm. Volume (cubic cm)?",
+     "answer": 27,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "🧊 3 cm"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "A cube has edges of 10 cm. Volume (cubic cm)?",
+     "answer": 1000,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "🧊 10 cm"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "1 litre is the same as…",
+     "choices": [
+      {
+       "text": "1 000 cm³"
+      },
+      {
+       "text": "100 cm³"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🧴 1 l"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A fish tank is 50 cm long, 30 cm wide and 40 cm high.",
+    "vi": "Bể cá dài 50 cm, rộng 30 cm, cao 40 cm.",
+    "img": "🐠 50 × 30 × 40",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "What is its volume?",
+     "choices": [
+      {
+       "text": "60 000 cm³"
+      },
+      {
+       "text": "6 000 cm³"
+      },
+      {
+       "text": "120 cm³"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "60 cm³",
+     "say": "The volume is sixty cubic centimetres.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "60 cubic centimetres"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "l × w × h",
+     "say": "Length times width times height.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "length times width times height"
+     ]
+    }
+   ]
+  }
+ ]
+}

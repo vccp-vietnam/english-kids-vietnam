@@ -1,0 +1,191 @@
+{
+ "id": "s-baby-animals",
+ "pack": "lib-s-baby-animals",
+ "title": "Animal Babies",
+ "titleVi": "Con của các con vật",
+ "emoji": "🐣",
+ "level": "k",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Babies grow up to be like their mothers and fathers.",
+  "vi": "Con non lớn lên giống bố mẹ chúng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "baby",
+   "vi": "em bé/con non",
+   "img": "👶",
+   "audio": "audio/w-baby.mp3"
+  },
+  {
+   "word": "puppy",
+   "vi": "cún con",
+   "img": "🐶",
+   "audio": "audio/w-puppy.mp3"
+  },
+  {
+   "word": "kitten",
+   "vi": "mèo con",
+   "img": "🐱",
+   "audio": "audio/w-kitten.mp3"
+  },
+  {
+   "word": "calf",
+   "vi": "bê con",
+   "img": "🐄",
+   "audio": "audio/w-calf.mp3"
+  },
+  {
+   "word": "chick",
+   "vi": "gà con",
+   "img": "🐥",
+   "audio": "audio/w-chick.mp3"
+  },
+  {
+   "word": "mother",
+   "vi": "mẹ",
+   "img": "👩",
+   "audio": "audio/w-mother.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "🐕+ 🐶-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A dog has a puppy.",
+     "vi": "Chó mẹ có cún con.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐈+ 🐱-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A cat has a kitten.",
+     "vi": "Mèo mẹ có mèo con.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐄+ 🐮-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A cow has a calf.",
+     "vi": "Bò mẹ có bê con.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐔+ 🐥-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A hen has a chick.",
+     "vi": "Gà mẹ có gà con.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐸+ ~💭 🐟-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A frog has a tadpole. It looks like a little fish!",
+     "vi": "Ếch mẹ có nòng nọc. Trông như con cá nhỏ!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👩 👶 🧒 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"And my mom has me!\" says An.",
+     "vi": "\"Còn mẹ tớ thì có tớ!\" An nói.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-baby-animals-q1",
+   "type": "choice",
+   "prompt": "What is a baby dog?",
+   "promptVi": "Con của chó gọi là gì?",
+   "img": "🐕",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🐥"
+    },
+    {
+     "img": "🐶"
+    },
+    {
+     "img": "🐱"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-baby-animals-q2",
+   "type": "choice",
+   "prompt": "Who is the chick's mother?",
+   "promptVi": "Ai là mẹ của gà con?",
+   "img": "🐥",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐈"
+    },
+    {
+     "img": "🐔"
+    },
+    {
+     "img": "🐄"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-baby-animals-q3",
+   "type": "choice",
+   "prompt": "A tadpole grows into a...",
+   "promptVi": "Nòng nọc lớn lên thành…",
+   "img": "🐟",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐸"
+    },
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🐢"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

@@ -1,4 +1,105 @@
 # Có gì mới
 
+## 14/12 — Biểu tượng VietKids English ngoài màn hình
+- Màn chọn con và bản đồ có thẻ "Tạo biểu tượng VietKids English ngoài màn hình": Chrome/Edge (máy tính, Android) bấm một nút là cài; iPhone, Firefox… mở hướng dẫn từng bước.
+- Máy tính Windows: biểu tượng Pu ra Desktop và menu Start, bấm chuột là vào học; hướng dẫn ghim xuống thanh tác vụ, kéo ổ khóa 🔒 ra Desktop cho trình duyệt khác.
+- Bấm "Để sau" thì 3 ngày sau mới nhắc lại; đã cài hoặc đang mở từ biểu tượng thì không hiện nữa.
+
+## 14/12 — Khóa chặn mã lạ chạy trong app
+- Trình duyệt chỉ chạy mã của chính VietKids English: chặn mã chèn vào trang, chặn tải mã từ nơi khác, app chỉ gửi dữ liệu tới máy nhận Góp ý.
+- Mỗi file mã có "dấu vân tay" (mã băm): file bị sửa dù một chữ thì trình duyệt từ chối chạy.
+- Máy đã cài app chỉ nhận bản mới khi tải đủ và đúng mã băm từng file; bản mới lỗi hay bị sửa thì giữ bản cũ đang chạy tốt.
+- Trang web khác không nhúng được app vào khung để lừa bé bấm.
+
+## 14/12 — Bản quyền và bảo vệ app
+- Trang Giới thiệu và màn chọn con ghi: "© 2026 Trần Sỹ Phúc – VietKids English. Dành tặng miễn phí các em học sinh Việt Nam."
+- Giấy phép: mã nguồn PolyForm Noncommercial 1.0.0, nội dung CC BY-NC-SA 4.0 (xem BAN-QUYEN.md).
+- Dấu ấn VietKids English trong mọi file mã phát hành, tranh và gói nội dung.
+- App bị đưa lên trang web khác: hiện băng đỏ "Bản gốc miễn phí tại …" để phụ huynh biết.
+- Góp ý: chặn gửi dồn (cách nhau 2 phút, tối đa 10 lần/ngày), làm sạch chữ trước khi gửi.
+- Khóa đúng phiên bản thư viện và GitHub Actions; tự đề xuất cập nhật khi có lỗ hổng.
+
+## 14/12 — Thư viện: 10 truyện dài cho lớp 3–5
+- Truyện Việt Nam: Con Rồng cháu Tiên, Thánh Gióng (lớp 3); Sơn Tinh Thủy Tinh, Bánh chưng bánh giầy (lớp 4); Tấm Cám, Sự tích Hồ Gươm (lớp 5). Tên riêng tiếng Việt được ép giọng đọc cho gần đúng.
+- Truyện nề nếp VietKids English tự sáng tác: Bãi biển đầy rác nhựa, Lời hứa của Pu (lớp 4); Lucky và chiếc máy tính bảng, Cậu bạn mới (lớp 5).
+- Mỗi truyện 25–40 câu, có tranh nhỏ, bài học và 3 câu hỏi.
+
+## 13/12 — Cô giáo AI Lucky (M18)
+- Nút tròn Lucky "Ask" ở góc mọi bài (Unit, Toán, Mầm non, truyện) và trên phiếu kết quả. Mở trang cô giáo trên claude.ai đã nạp đúng bài và bước đang học.
+- Cô chỉ nói trong bài, câu ngắn, có nút chọn cho bé nhỏ, đọc to câu hỏi, nghe con nói; mỗi buổi 6 câu ôn (khoảng 5 phút), con bấm chọn đáp án, không có ô trò chuyện tự do; xong cô viết nhận xét cho bố mẹ.
+- Bỏ công tắc Cô giáo AI trong Sổ liên lạc.
+
+## 13/12 — Thư viện: lớp 3–5 đọc truyện dài, ít tranh
+- Truyện lớp 3–5 hiện như sách chữ: mỗi màn gộp 2 trang (lớp 3) hoặc 3 trang (lớp 4–5), chữ chạy thành đoạn văn, chỉ một tranh nhỏ bên cạnh. Câu đang đọc vẫn sáng lên, chạm câu nào nghe câu đó. Mầm non – lớp 2 giữ chữ to, nhiều tranh.
+
+## 13/12 — Tủ quà 🎁 (M17)
+- Con tích 💎 ngọc chăm chỉ khi học bước mới, được sao mới, đọc truyện, nghe, học đều mỗi ngày (chuỗi ngày nhân thưởng tới ×3).
+- Tủ quà 20 món, 5 bậc Đồng → Huyền thoại; quà đẹp cần Cấp chăm chỉ theo số ngày học. Tủ của con trưng quà đã đổi.
+- Bố mẹ thêm quà thật (kem, đi công viên…) trong Sổ liên lạc → Tủ quà, bấm "Đã trao" khi trao tận tay.
+
+## 13/12 — Kiểm thử theo vai người dùng (đợt 2) + bài Review
+- Rương báu 🎁 Review trong danh sách Unit: lớp 1–2 sau Unit 4/8/12/16, lớp 3–5 sau Unit 5/10/15/20 (như sách Global Success). Mỗi lượt trộn ~12 câu từ vựng, âm, mẫu câu của các Unit trong cụm, có sao và ghi vào Sổ liên lạc.
+- Bé mầm non chưa biết chữ: chạm chủ đề Pu đọc tên chủ đề, vào bước Pu nói "Let's listen!", "Let's move!"…, học xong Pu khen.
+- Sửa giao diện: hàng nút bị dồn trái, chữ phụ/khung thông báo không màu, thanh lọc Sổ từ vựng.
+- Không kẹt bài: xếp câu sai nhiều thì dắt tay (từ đúng tiếp theo sáng lên); câu nào sai 6 lần tự sang câu sau.
+- Nhà nhiều con: hồ sơ mới tự chọn hình chưa ai dùng. Sổ liên lạc đếm truyện con đọc trong tuần.
+- Sổ liên lạc: tab Góp ý gửi lời nhắn tới đội ngũ VietKids English; bố mẹ có thể đồng ý chia sẻ tiến độ học tập của con (không gửi tên, giọng nói) để đội ngũ làm bài hợp với các con hơn. Mở khi chủ app gắn nơi nhận dữ liệu.
+
+## 13/12 — Thư viện truyện (đảo Story Tree) mở cửa: 18 truyện cổ tích, ngụ ngôn
+- 18 truyện kinh điển VietKids English tự viết lại bằng tiếng Anh đơn giản, chia theo cấp độ:
+  - Mầm non: Củ cà rốt khổng lồ (dân gian Nga), Chú bé Bánh Gừng (dân gian Anh).
+  - Lớp 1: Cô bé Tóc Vàng và ba chú gấu, Sư tử và chuột nhắt, Rùa và Thỏ.
+  - Lớp 2: Ba chú heo con, Cô Gà Mái Đỏ, Cáo và chùm nho.
+  - Lớp 3: Kiến và Châu Chấu, Cậu bé chăn cừu nói dối, Quạ và cái bình, Cây khế.
+  - Lớp 4: Vịt con xấu xí, Bác tiều phu thật thà, Ông thợ giày và những chú yêu tinh, Sự tích quả dưa hấu.
+  - Lớp 5: Bộ quần áo mới của hoàng đế, Cô bé Lọ Lem (bản Perrault).
+- Mỗi câu một giọng đọc chậm, chữ sáng dần theo giọng, chạm câu nào nghe câu đó; lời nhân vật đọc bằng giọng Pu / Lucky. Nút ẩn chữ (chỉ nghe), hiện nghĩa tiếng Việt, đọc chậm thêm. Tắt màn hình vẫn nghe tiếp.
+- Mỗi trang có tranh minh họa kiểu "Thế giới phát sáng": cảnh nền vẽ (đồng cỏ, rừng, trong nhà, bờ sông, đêm, tuyết, biển, đảo, cung điện, đồi), nhân vật đứng trên cảnh, bong bóng cảm xúc, nhún nhẹ khi đang đọc.
+- Cỡ chữ theo tuổi: Mầm non to nhất (30px) rồi nhỏ dần đến lớp 5 (19px). Mỗi truyện có nhãn loại: Ngụ ngôn, Cổ tích, Dân gian, Việt Nam.
+- Hết truyện có bài học rút ra (tiếng Anh + nghĩa) và 3 câu hỏi; xong được sao, từ mới vào Sổ từ vựng, Sổ liên lạc ghi tên truyện, tính vào huy hiệu Mọt sách.
+
+## 13/12 — Bạn Sam thành Lucky: rồng con do con trai anh Phúc vẽ
+- Thay chim chích bông bằng rồng con dạng mèo theo tranh của bé: thân xanh lá, tai to hồng có vân, sừng nhỏ trên đầu, mắt tím long lanh, mũi hồng, râu mèo, bụng có vân hình tim, đuôi có gai, móng vàng. Đổi tên thành Lucky (mọi lời thoại, nghĩa tiếng Việt và giọng đọc có tên đều đổi theo), vẫn giọng bạn gái. Mã nội bộ vẫn là "sam" để không vỡ dữ liệu cũ.
+- Áp dụng ở mọi chỗ có bạn ấy: hội thoại Talk và nút chọn vai, hướng dẫn trò chơi/Toán, phiếu kết quả bài Toán, các trang thử. Hình sinh bằng `tools/art/sam.py`.
+
+## 13/12 — Kiểm thử theo vai người dùng, sửa lỗi
+Đóng vai bé Mầm non, bé lớp 1–2 chưa biết đọc, bé lớp 3–5, phụ huynh (thiết lập, PIN, quên PIN, chuyển máy), người mở link từ Zalo, màn nhỏ 320px, mất mạng; soát tự động 173 bài.
+- Danh sách Unit: chọn tab lớp 4/5 rồi vào bài, quay lại không còn nhảy về lớp 3 (địa chỉ đổi theo tab). ⭐ đánh dấu lớp con học trên trường.
+- Bước "Say it" không còn kẹt: micro lỗi / máy không nghe được thì tự dừng sau ~9 giây và luôn có nút "Skip ➜ · Bỏ qua câu này".
+- Bé chưa biết đọc (Mầm non, lớp 1–2): trò nối hình–từ có tiếng (chạm hình hoặc chữ đều nghe đọc từ); lời đề không có tiếng thì hiện nghĩa tiếng Việt để bố mẹ đọc giúp; phương án là emoji vẽ to như hình.
+- Bài xếp trình độ: hạ tối đa một bậc; lớp 1 không bị hạ xuống Mầm non.
+- Toán lớp 4 "Cộng trừ phân số", lớp 5 "Vận tốc": phương án bị tách sai (5/7 thành "5", "7"; km/h thành "km", "h") đã sửa; bỏ phương án vô lý 3/0.
+- Lớp 2 Unit 14: "living room" và "sofa" cùng một hình 🛋️ → living room đổi sang 📺.
+- Chúc mừng huy hiệu không còn hiện hai lần chồng nhau trên bản đồ.
+- Mở lại phiếu kết quả của bài đã xong: hiện đúng số sao đã đạt (trước luôn hiện 3 sao).
+- Mất mạng: app lưu sẵn toàn bộ khung app ngay lần mở đầu, mở lại khi không có mạng vẫn vào được.
+- Xóa dữ liệu máy mượn ở bản thử không còn xóa nhầm cài đặt của bản chính (và ngược lại).
+- Màn thêm ra màn hình chính và trang giới thiệu: nói rõ dữ liệu nằm trong từng trình duyệt, đổi trình duyệt thì dùng Chuyển máy.
+
+## 13/12 — Soát và sửa phát âm toàn bộ câu đọc mẫu
+- Soát máy chuyển chữ → âm (misaki G2P) cho toàn bộ 4.684 dòng đọc; sửa các lỗi tìm thấy:
+  - Chant phonics lớp 1–2 đọc ÂM của chữ (/b/, /æ/, /k/...) thay vì tên chữ cái ("bee", "see"); "A, a" trước đây máy đọc thành mạo từ /ə/.
+  - Phonics "Listen and say": mẫu "/b/ – /b/ – ball" cho bài một âm.
+  - Đơn vị đo (cm, m, kg, km, ml, l) đọc thành chữ đầy đủ; số kiểu Việt "45 300" đọc đúng "forty-five thousand three hundred"; 1500 đọc "one thousand five hundred".
+  - Chữ viết tắt, số La Mã, tên điểm (AB, IT, PE, VII, point A) đọc từng chữ cái.
+  - Từ đồng hình: live/lives /lɪv/, close /kloʊz/, read hiện tại /riːd/.
+  - Tên riêng Việt (Hội An, Hà Nội, Hòa Bình, Lê Lợi, Trần Phú, Huế, bánh chưng, Việt Nam), "Shh".
+  - Từ đơn thêm dấu chấm để ngữ điệu tự nhiên, không bị cụt.
+- Mọi câu mẫu cho con nói theo dùng giọng chuẩn nhất (af_heart / af_bella); Pu chỉ còn ở hội thoại.
+- tools/tts.py: lớp chuẩn hóa phát âm dùng chung (normalize). tools/tts_qa.py: máy nghe lại (Whisper) từng file sau khi đọc, ghi tools/qa/tts-report.md.
+
+## 13/12 — Chant đọc chậm, ngắt nhịp, sửa vần
+- Mọi chant/bài thơ (Mầm non → lớp 5, Tiếng Anh + Toán) đọc chậm hơn: Mầm non/lớp 1 tốc độ 0.72, lớp 2 0.75, lớp 3 0.78, lớp 4–5 0.8; mỗi dòng đọc riêng, nghỉ 0.6–0.8 giây giữa các dòng để bé đọc theo.
+- tools/tts.py: khai "pause" (giây) → đọc từng dòng (ngắt bằng \n), chèn quãng lặng giữa dòng.
+- Thư viện nghe Mầm non: chant, từ, vận động (nghỉ 1.5 giây để bé làm theo), truyện đọc từng câu.
+- Viết lại lời ~80 chant cho đều nhịp (4 phách/dòng) và có vần cặp AABB; bỏ các câu mượn bài hát quen thuộc.
+- Màn chant tô sáng dòng đang đọc (karaoke).
+
 ## 0.1.0 · 12/12/2026
 - M1 Lõi (m01-v1.0): phần móng lưu dữ liệu trên máy, chuyển màn hình, cài đặt, công tắc tính năng, nâng cấp dữ liệu không mất, kênh báo sự kiện.
+
+## Bản thử /beta/ · 13/12/2026 (chờ duyệt)
+- M2 Âm thanh, M3 Giọng nói, M4 Gói nội dung, M5 Thiết lập + PIN, M6 Bộ trò chơi, M7 Hồ sơ con, M8 Bản đồ + thưởng, M9 Mầm non (chủ đề Animals), M10 Unit tiếng Anh (Lớp 3 Unit 16 My pets), M11 Toán tiếng Anh (6 bài mẫu Mầm non → lớp 5), M12 Sổ từ vựng (ôn ngắt quãng), M13 Sổ liên lạc (báo cáo, cài đặt, sao lưu), M14 ghép thành app hoàn chỉnh ở /beta/.
+- Mầm non đủ 12 chủ đề Thông tư 50 (sinh từ `tools/gen/preschool/topics.txt` bằng `tools/gen/preschool.py`), mỗi chủ đề có bài 4 bước + 4 bài nghe (chant, từ, vận động, truyện).
+- Toán tiếng Anh đủ 69 chủ đề Mầm non → lớp 5 (63 bài mới sinh từ `tools/gen/math/<lớp>.txt` bằng `tools/gen/math.py`).
+- Mọi lớp đều vào học được: bản đồ không còn đảo "đang ngủ" (lớp của con chỉ đánh dấu); danh sách Unit có thanh chọn Lớp 1–5 (⭐ = lớp của con), lớp trên nhắc "học vượt, có thể hơi khó".

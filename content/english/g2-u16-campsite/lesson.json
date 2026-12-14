@@ -1,0 +1,494 @@
+{
+ "id": "g2-u16",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 16,
+ "title": "At the campsite",
+ "titleVi": "Ở khu cắm trại",
+ "emoji": "⛺",
+ "words": [
+  {
+   "word": "tent",
+   "vi": "cái lều",
+   "img": "⛺",
+   "audio": "audio/w-tent.mp3",
+   "tags": []
+  },
+  {
+   "word": "torch",
+   "vi": "đèn pin",
+   "img": "🔦",
+   "audio": "audio/w-torch.mp3",
+   "tags": []
+  },
+  {
+   "word": "campfire",
+   "vi": "lửa trại",
+   "img": "🔥",
+   "audio": "audio/w-campfire.mp3",
+   "tags": []
+  },
+  {
+   "word": "star",
+   "vi": "ngôi sao",
+   "img": "⭐",
+   "audio": "audio/w-star.mp3",
+   "tags": []
+  },
+  {
+   "word": "moon",
+   "vi": "mặt trăng",
+   "img": "🌙",
+   "audio": "audio/w-moon.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "Look at the ___!",
+  "It's in the tent."
+ ],
+ "review": "Buổi tối cùng con ngắm trời, nói \"Look at the moon / stars\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Put up the tent, it's night!",
+     "Turn on the torch, so bright!",
+     "Stars and moon up in the sky!",
+     "Campfire, campfire, way up high!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-tent",
+     "type": "flashcard",
+     "word": "tent",
+     "vi": "cái lều",
+     "img": "⛺",
+     "audio": "audio/w-tent.mp3"
+    },
+    {
+     "id": "fc-torch",
+     "type": "flashcard",
+     "word": "torch",
+     "vi": "đèn pin",
+     "img": "🔦",
+     "audio": "audio/w-torch.mp3"
+    },
+    {
+     "id": "fc-campfire",
+     "type": "flashcard",
+     "word": "campfire",
+     "vi": "lửa trại",
+     "img": "🔥",
+     "audio": "audio/w-campfire.mp3"
+    },
+    {
+     "id": "fc-star",
+     "type": "flashcard",
+     "word": "star",
+     "vi": "ngôi sao",
+     "img": "⭐",
+     "audio": "audio/w-star.mp3"
+    },
+    {
+     "id": "fc-moon",
+     "type": "flashcard",
+     "word": "moon",
+     "vi": "mặt trăng",
+     "img": "🌙",
+     "audio": "audio/w-moon.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⛺"
+       },
+       "right": "tent",
+       "audio": "audio/w-tent.mp3"
+      },
+      {
+       "left": {
+        "img": "🔦"
+       },
+       "right": "torch",
+       "audio": "audio/w-torch.mp3"
+      },
+      {
+       "left": {
+        "img": "🔥"
+       },
+       "right": "campfire",
+       "audio": "audio/w-campfire.mp3"
+      },
+      {
+       "left": {
+        "img": "⭐"
+       },
+       "right": "star",
+       "audio": "audio/w-star.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-moon.mp3",
+     "choices": [
+      {
+       "img": "⛺"
+      },
+      {
+       "img": "🔥"
+      },
+      {
+       "img": "🌙"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-tent.mp3",
+     "choices": [
+      {
+       "img": "⭐"
+      },
+      {
+       "img": "🔦"
+      },
+      {
+       "img": "⛺"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look at the stars!",
+     "vi": "Nhìn những ngôi sao kìa!",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And the moon!",
+     "vi": "Và mặt trăng nữa!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Where's the torch?",
+     "vi": "Đèn pin đâu rồi?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's in the tent.",
+     "vi": "Nó ở trong lều.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🌙"
+      },
+      {
+       "img": "🔥"
+      },
+      {
+       "img": "⭐"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🔦"
+      },
+      {
+       "img": "⛺"
+      },
+      {
+       "img": "🌙"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /u/ – chữ oo",
+   "note": "oo trong moon, zoo đọc /u/ dài.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-moon.mp3",
+     "choices": [
+      {
+       "img": "🌙",
+       "text": "moon"
+      },
+      {
+       "img": "🔦",
+       "text": "torch"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-zoo.mp3",
+     "choices": [
+      {
+       "img": "🐶",
+       "text": "dog"
+      },
+      {
+       "img": "🦁",
+       "text": "zoo"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-torch.mp3",
+     "choices": [
+      {
+       "img": "🌙",
+       "text": "moon"
+      },
+      {
+       "img": "🔦",
+       "text": "torch"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-dog.mp3",
+     "choices": [
+      {
+       "img": "🦁",
+       "text": "zoo"
+      },
+      {
+       "img": "🐶",
+       "text": "dog"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🍲",
+     "audio": "audio/ps-food.mp3",
+     "say": "food"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "📦",
+     "audio": "audio/p-box.mp3",
+     "say": "box"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "⛺",
+     "audio": "audio/s1.mp3",
+     "say": "A tent.",
+     "promptVi": "Nói: Cái lều"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "⭐",
+     "audio": "audio/s2.mp3",
+     "say": "Look at the stars!",
+     "promptVi": "Nói: Nhìn ngôi sao kìa"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🔦",
+     "audio": "audio/s3.mp3",
+     "say": "Where's the torch?",
+     "promptVi": "Hỏi: Đèn pin đâu?"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where's the campfire?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🔥"
+      },
+      {
+       "text": "⛺"
+      },
+      {
+       "text": "🌙"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Where's the torch?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "choices": [
+      {
+       "text": "⭐"
+      },
+      {
+       "text": "🔦"
+      },
+      {
+       "text": "⛺"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌙"
+       },
+       "right": "moon",
+       "audio": "audio/w-moon.mp3"
+      },
+      {
+       "left": {
+        "img": "⛺"
+       },
+       "right": "tent",
+       "audio": "audio/w-tent.mp3"
+      },
+      {
+       "left": {
+        "img": "🔦"
+       },
+       "right": "torch",
+       "audio": "audio/w-torch.mp3"
+      },
+      {
+       "left": {
+        "img": "🔥"
+       },
+       "right": "campfire",
+       "audio": "audio/w-campfire.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-tent.mp3",
+     "choices": [
+      {
+       "img": "🔥"
+      },
+      {
+       "img": "⛺"
+      },
+      {
+       "img": "🔦"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

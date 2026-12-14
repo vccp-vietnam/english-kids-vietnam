@@ -1,0 +1,197 @@
+{
+ "id": "h-thank-you",
+ "pack": "lib-h-thank-you",
+ "title": "The Magic Words",
+ "titleVi": "Những lời kỳ diệu",
+ "emoji": "💖",
+ "level": "g1",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "\"Please\" and \"thank you\" are magic words. Use them every day!",
+  "vi": "\"Làm ơn\" và \"cảm ơn\" là những lời kỳ diệu. Hãy nói mỗi ngày!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "please",
+   "vi": "làm ơn/xin",
+   "img": "🙏",
+   "audio": "audio/w-please.mp3"
+  },
+  {
+   "word": "thank you",
+   "vi": "cảm ơn",
+   "img": "💖",
+   "audio": "audio/w-thank-you.mp3"
+  },
+  {
+   "word": "magic",
+   "vi": "phép màu",
+   "img": "✨",
+   "audio": "audio/w-magic.mp3"
+  },
+  {
+   "word": "give",
+   "vi": "đưa/cho",
+   "img": "🤲",
+   "audio": "audio/w-give.mp3"
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "@lucky ~😠 👩",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Water! Give me water!",
+     "vi": "Nước! Đưa nước đây!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "👩 ~🤔 @lucky",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mom does not move.",
+     "vi": "Mẹ không nhúc nhích.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@pu ~💡 @lucky",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "Lucky, say the magic word!",
+     "vi": "Lucky, nói lời kỳ diệu đi!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky ~🙏 👩",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Mom, can I have some water, please?",
+     "vi": "Mẹ ơi, cho con xin cốc nước ạ?",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "👩 ~😊 💧+ @lucky",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mom smiles and gives him a cup of water.",
+     "vi": "Mẹ mỉm cười và đưa Lucky một cốc nước.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "@lucky ~💖 👩 ~❤️",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Thank you, Mom!",
+     "vi": "Con cảm ơn mẹ ạ!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "^✨ ^✨ @pu @lucky ~😄",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "See? The magic words work!",
+     "vi": "Thấy chưa? Lời kỳ diệu linh nghiệm đấy!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-thank-you-q1",
+   "type": "choice",
+   "prompt": "What are the magic words?",
+   "promptVi": "Lời kỳ diệu là gì?",
+   "img": "✨",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "😠"
+    },
+    {
+     "img": "🙏"
+    },
+    {
+     "img": "🏃"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-thank-you-q2",
+   "type": "choice",
+   "prompt": "What does Lucky want?",
+   "promptVi": "Lucky muốn gì?",
+   "img": "🐲",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "💧"
+    },
+    {
+     "img": "🍰"
+    },
+    {
+     "img": "⚽"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "h-thank-you-q3",
+   "type": "choice",
+   "prompt": "How does Mom feel?",
+   "promptVi": "Mẹ thấy thế nào?",
+   "img": "👩",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "😢"
+    },
+    {
+     "img": "😊"
+    },
+    {
+     "img": "😠"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "values"
+}

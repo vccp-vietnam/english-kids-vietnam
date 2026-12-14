@@ -1,0 +1,325 @@
+{
+ "id": "m-g3-tables-chance",
+ "strand": "C",
+ "grade": "g3",
+ "title": "Tables and chance",
+ "titleVi": "Bảng số liệu, khả năng xảy ra",
+ "emoji": "🎲",
+ "region": "multiplication-mountain",
+ "words": [
+  {
+   "word": "table",
+   "vi": "bảng số liệu",
+   "img": "📋",
+   "audio": "audio/w-table.mp3"
+  },
+  {
+   "word": "data",
+   "vi": "số liệu",
+   "img": "📊",
+   "audio": "audio/w-data.mp3"
+  },
+  {
+   "word": "certain",
+   "vi": "chắc chắn",
+   "img": "✅",
+   "audio": "audio/w-certain.mp3"
+  },
+  {
+   "word": "possible",
+   "vi": "có thể",
+   "img": "🤔",
+   "audio": "audio/w-possible.mp3"
+  },
+  {
+   "word": "impossible",
+   "vi": "không thể",
+   "img": "❌",
+   "audio": "audio/w-impossible.mp3"
+  }
+ ],
+ "patterns": [
+  "It is certain / possible / impossible.",
+  "The table shows ___."
+ ],
+ "review": "Chơi bốc bóng/kẹo trong túi, đoán \"certain, possible or impossible?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Read the table, row by row!",
+     "Count the data, now you know!",
+     "Certain, possible, impossible too!",
+     "Chance and data, I know what to do!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "table",
+     "vi": "bảng số liệu",
+     "img": "📋",
+     "audio": "audio/w-table.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "data",
+     "vi": "số liệu",
+     "img": "📊",
+     "audio": "audio/w-data.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "certain",
+     "vi": "chắc chắn",
+     "img": "✅",
+     "audio": "audio/w-certain.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "possible",
+     "vi": "có thể",
+     "img": "🤔",
+     "audio": "audio/w-possible.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "impossible",
+     "vi": "không thể",
+     "img": "❌",
+     "audio": "audio/w-impossible.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "✅"
+       },
+       "right": "certain"
+      },
+      {
+       "left": {
+        "text": "🤔"
+       },
+       "right": "possible"
+      },
+      {
+       "left": {
+        "text": "❌"
+       },
+       "right": "impossible"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "There are 3 red balls and 2 blue balls in the bag.",
+     "vi": "Trong túi có 3 bóng đỏ và 2 bóng xanh.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "If I pick one, a red ball is possible.",
+     "vi": "Nếu lấy một quả, có thể lấy được bóng đỏ.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A green ball is impossible!",
+     "vi": "Lấy được bóng xanh lá là không thể!",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "That's right!",
+     "vi": "Đúng vậy!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "A",
+      "green",
+      "ball",
+      "is",
+      "impossible."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "🔴🔴🔴 only",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Picking a red ball is ___.",
+     "choices": [
+      "certain",
+      "impossible"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "🔴🔴🔴"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "Table: 3A has 32 pupils, 3B has 30. How many in all?",
+     "answer": 62,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "📋 3A 32, 3B 30"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "The bag has 🔴🔴🔵. Picking a blue ball is…",
+     "choices": [
+      {
+       "text": "possible"
+      },
+      {
+       "text": "impossible"
+      },
+      {
+       "text": "certain"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🔴🔴🔵"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "The sun rises tomorrow. It is…",
+     "choices": [
+      {
+       "text": "certain"
+      },
+      {
+       "text": "impossible"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "🌅"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "A cat can fly like a bird. It is…",
+     "choices": [
+      {
+       "text": "impossible"
+      },
+      {
+       "text": "certain"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3",
+     "img": "🐱"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "The table shows books read: Mai 7, Nam 5, Lan 9.",
+    "vi": "Bảng số sách đã đọc: Mai 7, Nam 5, Lan 9.",
+    "img": "📋 Mai 7 | Nam 5 | Lan 9",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "Who read the most books?",
+     "choices": [
+      {
+       "text": "Lan"
+      },
+      {
+       "text": "Mai"
+      },
+      {
+       "text": "Nam"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "❌",
+     "say": "It is impossible.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "impossible"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🔴🤔",
+     "say": "A red ball is possible.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "red ball possible"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,558 @@
+{
+ "id": "g5-u4",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 4,
+ "title": "Our free-time activities",
+ "titleVi": "Hoạt động lúc rảnh",
+ "emoji": "🎮",
+ "words": [
+  {
+   "word": "free time",
+   "vi": "thời gian rảnh",
+   "img": "🕹️",
+   "audio": "audio/w-free-time.mp3",
+   "tags": []
+  },
+  {
+   "word": "surf the Internet",
+   "vi": "lướt mạng",
+   "img": "🌐",
+   "audio": "audio/w-surf-the-internet.mp3",
+   "tags": []
+  },
+  {
+   "word": "go skating",
+   "vi": "đi trượt pa-tanh",
+   "img": "⛸️",
+   "audio": "audio/w-go-skating.mp3",
+   "tags": []
+  },
+  {
+   "word": "do puzzles",
+   "vi": "chơi giải đố",
+   "img": "🧩",
+   "audio": "audio/w-do-puzzles.mp3",
+   "tags": []
+  },
+  {
+   "word": "go to the cinema",
+   "vi": "đi xem phim",
+   "img": "🎬",
+   "audio": "audio/w-go-to-the-cinema.mp3",
+   "tags": []
+  },
+  {
+   "word": "water the flowers",
+   "vi": "tưới hoa",
+   "img": "🌷",
+   "audio": "audio/w-water-the-flowers.mp3",
+   "tags": []
+  },
+  {
+   "word": "once a week",
+   "vi": "một lần một tuần",
+   "img": "1️⃣",
+   "audio": "audio/w-once-a-week.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What do you do in your free time? – I ___.",
+  "How often do you ___? – Once / Twice a week."
+ ],
+ "review": "Hỏi con \"How often do you read books?\" và cùng đặt lịch đọc sách hằng tuần.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "In my free time, what do I do?",
+     "I do puzzles, I go skating too!",
+     "How often? How often? Once a week!",
+     "Free time, free time, fun to seek!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-free-time",
+     "type": "flashcard",
+     "word": "free time",
+     "vi": "thời gian rảnh",
+     "img": "🕹️",
+     "audio": "audio/w-free-time.mp3"
+    },
+    {
+     "id": "fc-surf-the-internet",
+     "type": "flashcard",
+     "word": "surf the Internet",
+     "vi": "lướt mạng",
+     "img": "🌐",
+     "audio": "audio/w-surf-the-internet.mp3"
+    },
+    {
+     "id": "fc-go-skating",
+     "type": "flashcard",
+     "word": "go skating",
+     "vi": "đi trượt pa-tanh",
+     "img": "⛸️",
+     "audio": "audio/w-go-skating.mp3"
+    },
+    {
+     "id": "fc-do-puzzles",
+     "type": "flashcard",
+     "word": "do puzzles",
+     "vi": "chơi giải đố",
+     "img": "🧩",
+     "audio": "audio/w-do-puzzles.mp3"
+    },
+    {
+     "id": "fc-go-to-the-cinema",
+     "type": "flashcard",
+     "word": "go to the cinema",
+     "vi": "đi xem phim",
+     "img": "🎬",
+     "audio": "audio/w-go-to-the-cinema.mp3"
+    },
+    {
+     "id": "fc-water-the-flowers",
+     "type": "flashcard",
+     "word": "water the flowers",
+     "vi": "tưới hoa",
+     "img": "🌷",
+     "audio": "audio/w-water-the-flowers.mp3"
+    },
+    {
+     "id": "fc-once-a-week",
+     "type": "flashcard",
+     "word": "once a week",
+     "vi": "một lần một tuần",
+     "img": "1️⃣",
+     "audio": "audio/w-once-a-week.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🕹️"
+       },
+       "right": "free time",
+       "audio": "audio/w-free-time.mp3"
+      },
+      {
+       "left": {
+        "img": "🌐"
+       },
+       "right": "surf the Internet",
+       "audio": "audio/w-surf-the-internet.mp3"
+      },
+      {
+       "left": {
+        "img": "⛸️"
+       },
+       "right": "go skating",
+       "audio": "audio/w-go-skating.mp3"
+      },
+      {
+       "left": {
+        "img": "🧩"
+       },
+       "right": "do puzzles",
+       "audio": "audio/w-do-puzzles.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-go-to-the-cinema.mp3",
+     "choices": [
+      {
+       "img": "🧩"
+      },
+      {
+       "img": "🌐"
+      },
+      {
+       "img": "🎬"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-water-the-flowers.mp3",
+     "choices": [
+      {
+       "img": "🌷"
+      },
+      {
+       "img": "🧩"
+      },
+      {
+       "img": "🎬"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "What do you do in your free time, Pu?",
+     "vi": "Lúc rảnh Pu làm gì?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I do puzzles.",
+     "vi": "Mình chơi giải đố.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "How often do you do puzzles?",
+     "vi": "Bạn chơi giải đố thường xuyên thế nào?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Twice a week.",
+     "vi": "Hai lần một tuần.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What about you?",
+     "vi": "Còn bạn?",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I go to the cinema once a week.",
+     "vi": "Mình đi xem phim mỗi tuần một lần.",
+     "audio": "audio/d6.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "do",
+      "you",
+      "do",
+      "in",
+      "your",
+      "free",
+      "time?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "go",
+      "skating",
+      "twice",
+      "a",
+      "week."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🧩",
+     "sentence": "I do ___ in my free time.",
+     "choices": [
+      "puzzles",
+      "skating"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "2️⃣",
+     "sentence": "I go swimming ___ a week.",
+     "choices": [
+      "twice",
+      "once"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /w/",
+   "note": "week, twice, water: chu môi tròn rồi mở ra, không đọc thành \"qu\".",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-week.mp3",
+     "choices": [
+      {
+       "img": "📅",
+       "text": "week"
+      },
+      {
+       "img": "💯",
+       "text": "very"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-twice.mp3",
+     "choices": [
+      {
+       "img": "🧳",
+       "text": "visit"
+      },
+      {
+       "img": "2️⃣",
+       "text": "twice"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-very.mp3",
+     "choices": [
+      {
+       "img": "📅",
+       "text": "week"
+      },
+      {
+       "img": "💯",
+       "text": "very"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-visit.mp3",
+     "choices": [
+      {
+       "img": "2️⃣",
+       "text": "twice"
+      },
+      {
+       "img": "🧳",
+       "text": "visit"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "💧",
+     "audio": "audio/p-water.mp3",
+     "say": "water"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🚐",
+     "audio": "audio/p-van.mp3",
+     "say": "van"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🕹️",
+     "audio": "audio/s1.mp3",
+     "say": "What do you do in your free time?",
+     "promptVi": "Hỏi: Lúc rảnh bạn làm gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🌐",
+     "audio": "audio/s2.mp3",
+     "say": "I surf the Internet.",
+     "promptVi": "Trả lời: Mình lướt mạng"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "⛸️",
+     "audio": "audio/s3.mp3",
+     "say": "How often do you go skating?",
+     "promptVi": "Hỏi: Bạn đi trượt pa-tanh thường xuyên không?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "1️⃣",
+     "audio": "audio/s4.mp3",
+     "say": "Once a week.",
+     "promptVi": "Trả lời: Một tuần một lần"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "How often is \"Monday and Thursday\"?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "📅",
+     "choices": [
+      {
+       "text": "Twice a week."
+      },
+      {
+       "text": "Once a week."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "What does she do in her free time?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "👧🌷",
+     "choices": [
+      {
+       "text": "She waters the flowers."
+      },
+      {
+       "text": "She goes skating."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎬"
+       },
+       "right": "go to the cinema",
+       "audio": "audio/w-go-to-the-cinema.mp3"
+      },
+      {
+       "left": {
+        "img": "🌷"
+       },
+       "right": "water the flowers",
+       "audio": "audio/w-water-the-flowers.mp3"
+      },
+      {
+       "left": {
+        "img": "1️⃣"
+       },
+       "right": "once a week",
+       "audio": "audio/w-once-a-week.mp3"
+      },
+      {
+       "left": {
+        "img": "🕹️"
+       },
+       "right": "free time",
+       "audio": "audio/w-free-time.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-once-a-week.mp3",
+     "choices": [
+      {
+       "img": "🌐"
+      },
+      {
+       "img": "1️⃣"
+      },
+      {
+       "img": "🧩"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

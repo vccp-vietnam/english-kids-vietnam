@@ -1,0 +1,284 @@
+{
+ "id": "k-weather",
+ "strand": "A",
+ "level": "k",
+ "title": "Weather",
+ "titleVi": "Thời tiết",
+ "emoji": "🌦️",
+ "parentTip": "Bố mẹ chơi cùng con: mỗi sáng nhìn trời hỏi \"Is it sunny or rainy?\". Khi mưa, cầm ô và nói \"It's rainy!\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-sunny",
+     "type": "flashcard",
+     "word": "sunny",
+     "vi": "nắng",
+     "img": "☀️",
+     "audio": "audio/w-sunny.mp3"
+    },
+    {
+     "id": "fl-rainy",
+     "type": "flashcard",
+     "word": "rainy",
+     "vi": "mưa",
+     "img": "🌧️",
+     "audio": "audio/w-rainy.mp3"
+    },
+    {
+     "id": "fl-windy",
+     "type": "flashcard",
+     "word": "windy",
+     "vi": "có gió",
+     "img": "🌬️",
+     "audio": "audio/w-windy.mp3"
+    },
+    {
+     "id": "fl-cloudy",
+     "type": "flashcard",
+     "word": "cloudy",
+     "vi": "nhiều mây",
+     "img": "☁️",
+     "audio": "audio/w-cloudy.mp3"
+    },
+    {
+     "id": "fl-hot",
+     "type": "flashcard",
+     "word": "hot",
+     "vi": "nóng",
+     "img": "🥵",
+     "audio": "audio/w-hot.mp3"
+    },
+    {
+     "id": "fl-cold",
+     "type": "flashcard",
+     "word": "cold",
+     "vi": "lạnh",
+     "img": "🥶",
+     "audio": "audio/w-cold.mp3"
+    },
+    {
+     "id": "fl-umbrella",
+     "type": "flashcard",
+     "word": "umbrella",
+     "vi": "cái ô",
+     "img": "☂️",
+     "audio": "audio/w-umbrella.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "It's sunny!",
+     "audio": "audio/s1.mp3",
+     "img": "☀️"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "It's rainy.",
+     "audio": "audio/s2.mp3",
+     "img": "🌧️"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I'm hot!",
+     "audio": "audio/s3.mp3",
+     "img": "🥵"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I'm cold!",
+     "audio": "audio/s4.mp3",
+     "img": "🥶"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "My umbrella.",
+     "audio": "audio/s5.mp3",
+     "img": "☂️"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "☀️",
+     "text": "Sun is up! Stretch up high!",
+     "audio": "audio/t1.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🌧️",
+     "text": "Rain is falling! Wiggle your fingers!",
+     "audio": "audio/t2.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🌬️",
+     "text": "The wind blows! Spin, spin, spin!",
+     "audio": "audio/t3.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-4",
+     "emoji": "☁️",
+     "text": "Float like a cloud!",
+     "audio": "audio/t4.mp3",
+     "move": "fly"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "listen",
+     "audio": "audio/w-rainy.mp3",
+     "choices": [
+      {
+       "img": "☂️"
+      },
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "🌧️"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "pl-2",
+     "type": "listen",
+     "audio": "audio/w-umbrella.mp3",
+     "choices": [
+      {
+       "img": "☂️"
+      },
+      {
+       "img": "☀️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-3",
+     "type": "choice",
+     "prompt": "Where is the windy?",
+     "promptVi": "Có gió đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "☁️"
+      },
+      {
+       "img": "🌬️"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "pl-4",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "☁️"
+       },
+       "right": "cloudy",
+       "audio": "audio/w-cloudy.mp3"
+      },
+      {
+       "left": {
+        "img": "🥵"
+       },
+       "right": "hot",
+       "audio": "audio/w-hot.mp3"
+      },
+      {
+       "left": {
+        "img": "🥶"
+       },
+       "right": "cold",
+       "audio": "audio/w-cold.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many clouds?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "☁️",
+     "n": 3,
+     "choices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "pl-6",
+     "type": "sort",
+     "prompt": "Hot or cold?",
+     "promptVi": "Nóng hay lạnh?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🥵 hot",
+      "🥶 cold"
+     ],
+     "items": [
+      {
+       "img": "☀️",
+       "bin": 0
+      },
+      {
+       "img": "❄️",
+       "bin": 1
+      },
+      {
+       "img": "🔥",
+       "bin": 0
+      },
+      {
+       "img": "⛄",
+       "bin": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "id": "g3-u18",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 18,
+ "title": "Playing and doing",
+ "titleVi": "Đang chơi, đang làm",
+ "emoji": "🎧",
+ "words": [
+  {
+   "word": "listening to music",
+   "vi": "nghe nhạc",
+   "img": "🎧",
+   "audio": "audio/w-listening-to-music.mp3",
+   "tags": []
+  },
+  {
+   "word": "reading",
+   "vi": "đọc sách",
+   "img": "📖",
+   "audio": "audio/w-reading.mp3",
+   "tags": []
+  },
+  {
+   "word": "drawing",
+   "vi": "vẽ",
+   "img": "✏️",
+   "audio": "audio/w-drawing.mp3",
+   "tags": []
+  },
+  {
+   "word": "singing",
+   "vi": "hát",
+   "img": "🎤",
+   "audio": "audio/w-singing.mp3",
+   "tags": []
+  },
+  {
+   "word": "cooking",
+   "vi": "nấu ăn",
+   "img": "🍳",
+   "audio": "audio/w-cooking.mp3",
+   "tags": []
+  },
+  {
+   "word": "watching TV",
+   "vi": "xem ti vi",
+   "img": "📺",
+   "audio": "audio/w-watching-tv.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "What are you doing? – I'm ___.",
+  "Are you ___? – Yes, I am. / No, I'm not."
+ ],
+ "review": "Lúc con đang chơi, hỏi \"What are you doing?\" để con trả lời \"I'm …ing\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "What are you doing? Come and look!",
+     "I'm reading, reading a book!",
+     "What are you doing in the kitchen, Mum?",
+     "I'm cooking, cooking, yum, yum, yum!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-listening-to-music",
+     "type": "flashcard",
+     "word": "listening to music",
+     "vi": "nghe nhạc",
+     "img": "🎧",
+     "audio": "audio/w-listening-to-music.mp3"
+    },
+    {
+     "id": "fc-reading",
+     "type": "flashcard",
+     "word": "reading",
+     "vi": "đọc sách",
+     "img": "📖",
+     "audio": "audio/w-reading.mp3"
+    },
+    {
+     "id": "fc-drawing",
+     "type": "flashcard",
+     "word": "drawing",
+     "vi": "vẽ",
+     "img": "✏️",
+     "audio": "audio/w-drawing.mp3"
+    },
+    {
+     "id": "fc-singing",
+     "type": "flashcard",
+     "word": "singing",
+     "vi": "hát",
+     "img": "🎤",
+     "audio": "audio/w-singing.mp3"
+    },
+    {
+     "id": "fc-cooking",
+     "type": "flashcard",
+     "word": "cooking",
+     "vi": "nấu ăn",
+     "img": "🍳",
+     "audio": "audio/w-cooking.mp3"
+    },
+    {
+     "id": "fc-watching-tv",
+     "type": "flashcard",
+     "word": "watching TV",
+     "vi": "xem ti vi",
+     "img": "📺",
+     "audio": "audio/w-watching-tv.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎧"
+       },
+       "right": "listening to music",
+       "audio": "audio/w-listening-to-music.mp3"
+      },
+      {
+       "left": {
+        "img": "📖"
+       },
+       "right": "reading",
+       "audio": "audio/w-reading.mp3"
+      },
+      {
+       "left": {
+        "img": "✏️"
+       },
+       "right": "drawing",
+       "audio": "audio/w-drawing.mp3"
+      },
+      {
+       "left": {
+        "img": "🎤"
+       },
+       "right": "singing",
+       "audio": "audio/w-singing.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cooking.mp3",
+     "choices": [
+      {
+       "img": "🍳"
+      },
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "📖"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-watching-tv.mp3",
+     "choices": [
+      {
+       "img": "📖"
+      },
+      {
+       "img": "🎧"
+      },
+      {
+       "img": "📺"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Hi, Lucky! What are you doing?",
+     "vi": "Chào Lucky! Bạn đang làm gì thế?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'm listening to music.",
+     "vi": "Mình đang nghe nhạc.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Are you reading?",
+     "vi": "Bạn đang đọc sách à?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "No, I'm not. I'm drawing.",
+     "vi": "Không phải. Mình đang vẽ.",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Nice picture!",
+     "vi": "Bức tranh đẹp quá!",
+     "audio": "audio/d5.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "are",
+      "you",
+      "doing?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I'm",
+      "watching",
+      "TV."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🍳",
+     "sentence": "I'm ___.",
+     "choices": [
+      "cooking",
+      "reading"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🙅",
+     "sentence": "Are you singing? No, I'm ___.",
+     "choices": [
+      "not",
+      "am"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ʊ/ và /u/",
+   "note": "book, cook /ʊ/ ngắn; music, school /u/ dài.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-book.mp3",
+     "choices": [
+      {
+       "img": "📖",
+       "text": "book"
+      },
+      {
+       "img": "🎵",
+       "text": "music"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-cook.mp3",
+     "choices": [
+      {
+       "img": "🏫",
+       "text": "school"
+      },
+      {
+       "img": "🍳",
+       "text": "cook"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-music.mp3",
+     "choices": [
+      {
+       "img": "🎵",
+       "text": "music"
+      },
+      {
+       "img": "📖",
+       "text": "book"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-school.mp3",
+     "choices": [
+      {
+       "img": "🏫",
+       "text": "school"
+      },
+      {
+       "img": "🍳",
+       "text": "cook"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "👀",
+     "audio": "audio/p-look.mp3",
+     "say": "look"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🌙",
+     "audio": "audio/p-moon.mp3",
+     "say": "moon"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s1.mp3",
+     "say": "What are you doing?",
+     "promptVi": "Hỏi: Bạn đang làm gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "📖",
+     "audio": "audio/s2.mp3",
+     "say": "I'm reading.",
+     "promptVi": "Trả lời: Mình đang đọc sách"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🍳",
+     "audio": "audio/s3.mp3",
+     "say": "Are you cooking?",
+     "promptVi": "Hỏi: Bạn đang nấu ăn à?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🙅",
+     "audio": "audio/s4.mp3",
+     "say": "No, I'm not.",
+     "promptVi": "Trả lời: Không phải"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "What is she doing?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "img": "👧📺",
+     "choices": [
+      {
+       "text": "She's watching TV."
+      },
+      {
+       "text": "She's cooking."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "Are you singing?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🎤",
+     "choices": [
+      {
+       "text": "Yes, I am."
+      },
+      {
+       "text": "No, I'm not."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍳"
+       },
+       "right": "cooking",
+       "audio": "audio/w-cooking.mp3"
+      },
+      {
+       "left": {
+        "img": "📺"
+       },
+       "right": "watching TV",
+       "audio": "audio/w-watching-tv.mp3"
+      },
+      {
+       "left": {
+        "img": "🎧"
+       },
+       "right": "listening to music",
+       "audio": "audio/w-listening-to-music.mp3"
+      },
+      {
+       "left": {
+        "img": "📖"
+       },
+       "right": "reading",
+       "audio": "audio/w-reading.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-drawing.mp3",
+     "choices": [
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "🎤"
+      },
+      {
+       "img": "📖"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

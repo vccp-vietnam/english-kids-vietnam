@@ -1,0 +1,284 @@
+{
+ "id": "k-colours",
+ "strand": "A",
+ "level": "k",
+ "title": "Colours",
+ "titleVi": "Màu sắc",
+ "emoji": "🎨",
+ "parentTip": "Bố mẹ chơi cùng con: đi quanh nhà tìm đồ vật theo màu, hỏi \"What colour is it?\" để con nói \"Red!\". Dùng bút màu tô cầu vồng cùng con.",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-red",
+     "type": "flashcard",
+     "word": "red",
+     "vi": "màu đỏ",
+     "img": "🔴",
+     "audio": "audio/w-red.mp3"
+    },
+    {
+     "id": "fl-blue",
+     "type": "flashcard",
+     "word": "blue",
+     "vi": "màu xanh dương",
+     "img": "🔵",
+     "audio": "audio/w-blue.mp3"
+    },
+    {
+     "id": "fl-yellow",
+     "type": "flashcard",
+     "word": "yellow",
+     "vi": "màu vàng",
+     "img": "🟡",
+     "audio": "audio/w-yellow.mp3"
+    },
+    {
+     "id": "fl-green",
+     "type": "flashcard",
+     "word": "green",
+     "vi": "màu xanh lá",
+     "img": "🟢",
+     "audio": "audio/w-green.mp3"
+    },
+    {
+     "id": "fl-orange",
+     "type": "flashcard",
+     "word": "orange",
+     "vi": "màu cam",
+     "img": "🟠",
+     "audio": "audio/w-orange.mp3"
+    },
+    {
+     "id": "fl-pink",
+     "type": "flashcard",
+     "word": "pink",
+     "vi": "màu hồng",
+     "img": "🩷",
+     "audio": "audio/w-pink.mp3"
+    },
+    {
+     "id": "fl-purple",
+     "type": "flashcard",
+     "word": "purple",
+     "vi": "màu tím",
+     "img": "🟣",
+     "audio": "audio/w-purple.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Red!",
+     "audio": "audio/s1.mp3",
+     "img": "🔴"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Blue!",
+     "audio": "audio/s2.mp3",
+     "img": "🔵"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "It's yellow.",
+     "audio": "audio/s3.mp3",
+     "img": "🟡"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "It's green.",
+     "audio": "audio/s4.mp3",
+     "img": "🟢"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I like pink!",
+     "audio": "audio/s5.mp3",
+     "img": "🩷"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🔴",
+     "text": "Touch something red!",
+     "audio": "audio/t1.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🔵",
+     "text": "Jump on blue! Jump, jump!",
+     "audio": "audio/t2.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🟡",
+     "text": "Fly like a yellow bird!",
+     "audio": "audio/t3.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🌈",
+     "text": "Spin like a rainbow!",
+     "audio": "audio/t4.mp3",
+     "move": "spin"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "listen",
+     "audio": "audio/w-blue.mp3",
+     "choices": [
+      {
+       "img": "🔴"
+      },
+      {
+       "img": "🟡"
+      },
+      {
+       "img": "🔵"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "pl-2",
+     "type": "listen",
+     "audio": "audio/w-purple.mp3",
+     "choices": [
+      {
+       "img": "🔵"
+      },
+      {
+       "img": "🟣"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-3",
+     "type": "choice",
+     "prompt": "Where is the yellow?",
+     "promptVi": "Màu vàng đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "🔴"
+      },
+      {
+       "img": "🟡"
+      },
+      {
+       "img": "🟣"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-4",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "🟢"
+       },
+       "right": "green",
+       "audio": "audio/w-green.mp3"
+      },
+      {
+       "left": {
+        "img": "🟠"
+       },
+       "right": "orange",
+       "audio": "audio/w-orange.mp3"
+      },
+      {
+       "left": {
+        "img": "🩷"
+       },
+       "right": "pink",
+       "audio": "audio/w-pink.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many green circles?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "🟢",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "id": "pl-6",
+     "type": "sort",
+     "prompt": "Red or blue?",
+     "promptVi": "Màu đỏ hay xanh dương?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🔴 red",
+      "🔵 blue"
+     ],
+     "items": [
+      {
+       "img": "🍎",
+       "bin": 0
+      },
+      {
+       "img": "🌊",
+       "bin": 1
+      },
+      {
+       "img": "🍓",
+       "bin": 0
+      },
+      {
+       "img": "🫐",
+       "bin": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

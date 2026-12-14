@@ -1,0 +1,360 @@
+/** 10 dạng hoạt động dùng chung cho Mầm non, Unit tiếng Anh và Toán (M6). */
+import { useEffect, useMemo, useState } from 'preact/hooks';
+import type { ComponentChildren } from 'preact';
+import { playClip, sfx } from '../m02-audio';
+import { emit } from '../../core';
+import * as Speech from '../m03-speech';
+import { shuffle, shuffleDifferent, type Activity, type Media, type PlayLevel } from './types';
+
+export interface Ctx {
+  level: PlayLevel;
+  /** Đổi đường dẫn trong gói thành URL (M4 fileUrl). */
+  resolve: (m: Media) => string;
+  /** Báo xong hoạt động: đúng ngay lần đầu?, số lần thử, từ phát âm chưa đúng. */
+  done: (firstTry: boolean, tries: number, missedWords?: string[]) => void;
+  /** Hiện chữ tiếng Anh trên lời đề (lớp 3–5) hay chỉ đọc (Mầm non, lớp 1–2). */
+  showText: boolean;
+  guide: 'pu' | 'sam';
+  /** Hoạt động đang chạy (để thống kê chỗ con bỏ cuộc). */
+  activityId?: string;
+  activityType?: string;
+}
+
+/** Đường dẫn file khi có đuôi file; còn lại là emoji/chữ vẽ trực tiếp (vd "3 × 4", "0.5"). */
+export const isEmoji = (m?: Media) => !!m && !/\.(svg|png|jpe?g|webp|gif|mp3|m4a|ogg)$/i.test(m);
+/** Cỡ chữ cho chuỗi nhiều emoji (vd 🍓🍓🍓🍓🍓🍓): xếp thành lưới gọn trong ô, không tràn. 0 = giữ cỡ CSS. */
+function emojiSize(m: string, size?: number): number {
+  const seg = typeof Intl !== 'undefined' && 'Segmenter' in Intl ? [...new (Intl as any).Segmenter().segment(m)].map((x: any) => x.segment) : [...m];
+  const n = seg.filter((g: string) => g.trim()).length;
+  if (n <= 1) return size ?? 0;
+  const base = size ?? 110;
+  const cols = n <= 4 ? n : Math.ceil(Math.sqrt(n) * 1.3);
+  const rows = Math.ceil(n / cols);
+  return Math.round(Math.min(base, (base * 2.2) / cols, (base * 1.6) / rows));
+}
+export function Pic({ m, ctx, size }: { m?: Media; ctx: Ctx; size?: number }) {
+  if (!m) return null;
+  if (isEmoji(m)) {
+    const txt = /[0-9a-z=+×÷?]/i.test(m);
+    const fs = txt ? 0 : emojiSize(m, size);
+    return <span class={txt ? 'emo mtxt' : 'emo'} style={fs ? { fontSize: `${fs}px`, lineHeight: '1.1' } : undefined}>{m}</span>;
+  }
+  return <img src={ctx.resolve(m)} alt="" style={size ? { width: `${size}px`, height: `${size}px` } : undefined} />;
+}
+/** Chuỗi chỉ gồm emoji (không chữ, không số): vẽ to như hình. */
+export const onlyEmoji = (t?: string) => !!t && !/[0-9A-Za-zÀ-ỹ=+×÷?<>.,/%-]/.test(t) && /\p{Extended_Pictographic}/u.test(t);
+export const say = (ctx: Ctx, m?: Media) => (m ? playClip(ctx.resolve(m)) : Promise.resolve());
+
+/** Lời đề: linh vật + chữ (tùy lớp) + nút nghe lại + chạm xem nghĩa tiếng Việt. */
+export function Ask({ a, ctx, children }: { a: Activity; ctx: Ctx; children?: ComponentChildren }) {
+  const [vi, setVi] = useState(false);
+  useEffect(() => { if (a.audio && a.type !== 'listen') say(ctx, a.audio); }, [a.id]);
+  const base = import.meta.env.BASE_URL;
+  return (
+    <div class="ask glass">
+      <img class="guide" src={`${base}img/${ctx.guide === 'pu' ? 'pu' : 'sam'}.svg`} alt="" />
+      <div class="txt" onClick={() => setVi((v) => !v)}>
+        {(ctx.showText || !a.audio) && a.prompt}
+        {!ctx.showText && a.audio && a.prompt && !children && <span>👂 Listen!</span>}
+        {children}
+        {/* Bé chưa đọc được (Mầm non, lớp 1–2) mà lời đề không có tiếng: hiện luôn nghĩa tiếng Việt để bố mẹ đọc giúp. */}
+        {a.promptVi && (vi || !a.prompt || (!ctx.showText && !a.audio)) && <span class="vi">{a.promptVi}</span>}
+      </div>
+      {a.audio && <button class="btn spk" aria-label="Nghe lại" onClick={() => say(ctx, a.audio)}>🔊</button>}
+    </div>
+  );
+}
+
+/** Theo dõi số lần thử của một hoạt động; Mầm non sai 2 lần thì gợi ý đáp án. */
+const GIVE_UP = 6;
+function useTries(ctx: Ctx) {
+  const [tries, setTries] = useState(0);
+  // Đã có gợi ý mà vẫn sai mãi (bé bấm lung tung, chán): sang câu sau, không kẹt bài. Câu này tính là chưa đạt.
+  const wrong = () => { sfx('sai'); setTries((t) => { if (t + 1 === GIVE_UP) setTimeout(() => { emit('activity:giveup', { activity: ctx.activityId ?? '', type: ctx.activityType ?? '' }); ctx.done(false, t + 1); }, 900); return t + 1; }); };
+  const right = (missed?: string[]) => { sfx('dung'); ctx.done(tries === 0, tries + 1, missed); };
+  const hint = tries >= (ctx.level === 'normal' ? 3 : 2);
+  return { tries, wrong, right, hint };
+}
+
+function FlashcardV({ a, ctx }: { a: Extract<Activity, { type: 'flashcard' }>; ctx: Ctx }) {
+  const [on, setOn] = useState(false);
+  useEffect(() => { setOn(false); say(ctx, a.audio); }, [a.id]);
+  return (
+    <>
+      <div class="card3d">
+        <div class={`flip ${on ? 'on' : ''}`} onClick={() => { setOn(!on); if (on) say(ctx, a.audio); }}>
+          <div class="face glass"><Pic m={a.img} ctx={ctx} size={120} /><b>{a.word}</b></div>
+          <div class="face back glass"><Pic m={a.img} ctx={ctx} size={90} /><b>{a.word}</b><span>{a.vi}</span></div>
+        </div>
+      </div>
+      <div class="row" style={{ justifyContent: 'center' }}>
+        <button class="btn" onClick={() => say(ctx, a.audio)}>🔊 Listen</button>
+        <button class="btn lime" onClick={() => ctx.done(true, 1)}>Next ➜</button>
+      </div>
+    </>
+  );
+}
+
+function ChoiceV({ a, ctx }: { a: Extract<Activity, { type: 'choice' | 'listen' }>; ctx: Ctx }) {
+  const t = useTries(ctx);
+  const order = useMemo(() => shuffle(a.choices.map((_, i) => i)), [a.id]);
+  const [bad, setBad] = useState<number[]>([]);
+  const [ok, setOk] = useState(-1);
+  useEffect(() => { setBad([]); setOk(-1); if (a.type === 'listen') say(ctx, a.audio); }, [a.id]);
+  const pick = (i: number) => {
+    if (ok >= 0) return;
+    if (i === a.answer) { setOk(i); setTimeout(() => t.right(), 700); }
+    else { setBad((b) => [...b, i]); t.wrong(); }
+  };
+  return (
+    <>
+      <Ask a={a} ctx={ctx}>{a.type === 'listen' && !a.prompt && <span>Listen and choose 👂</span>}</Ask>
+      {a.img && <div class="fig"><Pic m={a.img} ctx={ctx} size={110} /></div>}
+      <div class="opts">
+        {order.map((i) => {
+          const c = a.choices[i];
+          return (
+            <button class={`opt ${ok === i ? 'ok' : ''} ${bad.includes(i) ? 'bad done' : ''} ${t.hint && i === a.answer && ok < 0 ? 'hint' : ''}`} onClick={() => pick(i)}>
+              <Pic m={c.img ?? (onlyEmoji(c.text) ? c.text : undefined)} ctx={ctx} />
+              {c.text && !(!c.img && onlyEmoji(c.text)) && <span>{c.text}</span>}
+            </button>
+          );
+        })}
+      </div>
+    </>
+  );
+}
+
+function MatchV({ a, ctx }: { a: Extract<Activity, { type: 'match' }>; ctx: Ctx }) {
+  const t = useTries(ctx);
+  const right = useMemo(() => shuffle(a.pairs.map((_, i) => i)), [a.id]);
+  const [sel, setSel] = useState<number | null>(null);
+  const [done, setDone] = useState<number[]>([]);
+  const [bad, setBad] = useState(-1);
+  const hear = (i: number) => { const au = a.pairs[i].audio; if (au) say(ctx, au).catch(() => {}); };
+  const tapRight = (i: number) => {
+    hear(i);
+    if (sel == null) return;
+    if (sel === i) {
+      const d = [...done, i];
+      setDone(d); setSel(null); sfx('cham');
+      if (d.length === a.pairs.length) setTimeout(() => t.right(), 500);
+    } else { setBad(i); t.wrong(); setTimeout(() => setBad(-1), 450); }
+  };
+  return (
+    <>
+      <Ask a={a} ctx={ctx}>{!a.prompt && <span>Match! 🔗</span>}</Ask>
+      <div class="matchgrid">
+        <div class="col">{a.pairs.map((p, i) => (
+          <button class={`opt ${done.includes(i) ? 'ok done' : ''} ${sel === i ? 'sel' : ''}`} onClick={() => { setSel(i); hear(i); }}><Pic m={p.left.img} ctx={ctx} size={56} />{p.left.text && <span>{p.left.text}</span>}</button>
+        ))}</div>
+        <div class="col">{right.map((i) => (
+          <button class={`opt ${done.includes(i) ? 'ok done' : ''} ${bad === i ? 'bad' : ''} ${t.hint && sel === i ? 'hint' : ''}`} onClick={() => tapRight(i)}>{a.pairs[i].audio && !ctx.showText ? '🔊 ' : ''}{a.pairs[i].right}</button>
+        ))}</div>
+      </div>
+    </>
+  );
+}
+
+function OrderV({ a, ctx }: { a: Extract<Activity, { type: 'order' }>; ctx: Ctx }) {
+  const t = useTries(ctx);
+  const pool0 = useMemo(() => shuffleDifferent(a.words.map((w, i) => ({ w, i }))), [a.id]);
+  const [built, setBuilt] = useState<{ w: string; i: number }[]>([]);
+  const [shake, setShake] = useState(false);
+  const left = pool0.filter((p) => !built.includes(p));
+  const add = (p: { w: string; i: number }) => {
+    // Sai nhiều lần: chuyển sang dắt tay — chỉ nhận đúng từ tiếp theo (từ đó sáng lên), con không bị kẹt mãi.
+    if (t.hint && p.w !== a.words[built.length]) { sfx('sai'); return; }
+    const b = [...built, p];
+    setBuilt(b);
+    if (b.length === a.words.length) {
+      if (b.map((x) => x.w).join(' ') === a.words.join(' ')) setTimeout(() => t.right(), 400);
+      else { t.wrong(); setShake(true); setTimeout(() => { setShake(false); setBuilt([]); }, 600); }
+    }
+  };
+  return (
+    <>
+      <Ask a={a} ctx={ctx}>{!a.prompt && <span>Make a sentence ✍️</span>}</Ask>
+      <div class={`slots ${shake ? 'bad' : ''}`} style={shake ? { animation: 'shake .4s', borderColor: 'var(--pink)' } : undefined}>
+        {built.map((p) => <button class="chip ok" onClick={() => setBuilt(built.filter((x) => x !== p))}>{p.w}</button>)}
+        {t.hint && built.length === 0 && <span class="muted">{a.words[0]} …</span>}
+      </div>
+      <div class="pool">{left.map((p) => <button class={`chip ${t.hint && p.w === a.words[built.length] ? 'hint' : ''}`} onClick={() => add(p)}>{p.w}</button>)}</div>
+    </>
+  );
+}
+
+function SortV({ a, ctx }: { a: Extract<Activity, { type: 'sort' }>; ctx: Ctx }) {
+  const t = useTries(ctx);
+  const items = useMemo(() => shuffle(a.items.map((_, i) => i)), [a.id]);
+  const [placed, setPlaced] = useState<Record<number, number>>({});
+  const [sel, setSel] = useState<number | null>(null);
+  const [badBin, setBadBin] = useState(-1);
+  const drop = (bin: number, item = sel) => {
+    if (item == null) return;
+    if (a.items[item].bin === bin) {
+      const p = { ...placed, [item]: bin };
+      setPlaced(p); setSel(null); sfx('cham');
+      if (Object.keys(p).length === a.items.length) setTimeout(() => t.right(), 500);
+    } else { setBadBin(bin); t.wrong(); setTimeout(() => setBadBin(-1), 450); }
+  };
+  return (
+    <>
+      <Ask a={a} ctx={ctx}>{!a.prompt && <span>Put them in the right place 🧺</span>}</Ask>
+      <div class="pool">
+        {items.filter((i) => placed[i] == null).map((i) => (
+          <button class={`opt ${sel === i ? 'sel' : ''}`} style={{ minHeight: '80px', minWidth: '80px' }} draggable
+            onDragStart={(e) => e.dataTransfer?.setData('text', String(i))} onClick={() => setSel(i)}>
+            <Pic m={a.items[i].img} ctx={ctx} size={56} />{a.items[i].text && <span style={{ fontSize: '18px' }}>{a.items[i].text}</span>}
+          </button>
+        ))}
+      </div>
+      <div class="bins">
+        {a.bins.map((b, bi) => (
+          <div class={`bin ${sel != null ? 'sel' : ''}`} style={badBin === bi ? { animation: 'shake .4s', borderColor: 'var(--pink)' } : undefined}
+            onClick={() => drop(bi)} onDragOver={(e) => e.preventDefault()} onDrop={(e) => { e.preventDefault(); drop(bi, +(e.dataTransfer?.getData('text') ?? -1)); }}>
+            <h4>{b}</h4>
+            <div class="in">{Object.entries(placed).filter(([, v]) => v === bi).map(([k]) => <Pic m={a.items[+k].img} ctx={ctx} size={40} />)}</div>
+          </div>
+        ))}
+      </div>
+    </>
+  );
+}
+
+function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx }) {
+  const [tries, setTries] = useState(0);
+  const [live, setLive] = useState(false);
+  const [res, setRes] = useState<Speech.ListenResult | null>(null);
+  useEffect(() => { setTries(0); setRes(null); }, [a.id]);
+  useEffect(() => () => Speech.stop(), []); // thoát giữa chừng: tắt micro ngay
+  // Mầm non: không chấm, chỉ nhại rồi khen. Máy không có micro / chưa đồng ý: cũng vậy.
+  const scored = ctx.level !== 'kinder' && Speech.canUse();
+  const go = async () => {
+    if (live) return Speech.stop();
+    setLive(true); setRes(null);
+    const r = await Speech.listen({ expected: [a.say, ...(a.accept ?? [])], level: ctx.level === 'easy' ? 'easy' : 'normal' });
+    setLive(false); setRes(r);
+    if (r.reason) return;
+    const n = tries + 1;
+    setTries(n);
+    if (r.ok) { sfx('dung'); setTimeout(() => ctx.done(n === 1, n, r.words.filter((w) => !w.ok).map((w) => w.word)), 900); }
+    else if (n >= 3) { sfx('cham'); setTimeout(() => ctx.done(false, n, r.words.filter((w) => !w.ok).map((w) => w.word)), 1200); }
+    else { sfx('sai'); say(ctx, a.audio); }
+  };
+  return (
+    <>
+      <Ask a={a} ctx={ctx} />
+      {a.img && <div class="fig"><Pic m={a.img} ctx={ctx} size={110} /></div>}
+      <div class="glass" style={{ padding: '18px', borderRadius: '22px', textAlign: 'center' }}>
+        <div class="sentence">{a.say}</div>
+        {res && !res.reason && (
+          <p style={{ fontSize: '22px' }}>{res.words.map((w) => <span style={{ color: w.ok ? 'var(--lime)' : 'var(--pink)', marginRight: '6px' }}>{w.word}</span>)}</p>
+        )}
+        {res?.reason && <p class="muted">{Speech.REASON_VI[res.reason]}</p>}
+      </div>
+      {/* Micro lỗi / máy không nghe được / con nói mãi chưa được: luôn có lối đi tiếp, không kẹt bài. */}
+      {scored && !live && (res?.reason || tries > 0) && (
+        <button class="link" style={{ alignSelf: 'center' }} onClick={() => { sfx('cham'); ctx.done(false, Math.max(1, tries), res && !res.reason ? res.words.filter((w) => !w.ok).map((w) => w.word) : undefined); }}>Skip ➜ · Bỏ qua câu này</button>
+      )}
+      <div class="row" style={{ justifyContent: 'center' }}>
+        <button class="btn" onClick={() => say(ctx, a.audio)}>🔊 Listen</button>
+        {scored ? (
+          <button class={`btn pink ${live ? 'mic live' : ''}`} style={live ? { width: '80px', height: '80px', fontSize: '32px' } : undefined} onClick={go}>{live ? '👂' : '🎤 Say it!'}</button>
+        ) : (
+          <button class="btn pink" onClick={() => { sfx('sao'); ctx.done(true, 1); }}>🗣 I said it!</button>
+        )}
+      </div>
+    </>
+  );
+}
+
+function CountV({ a, ctx }: { a: Extract<Activity, { type: 'count' }>; ctx: Ctx }) {
+  const t = useTries(ctx);
+  const [tapped, setTapped] = useState<number[]>([]);
+  const [ok, setOk] = useState(false);
+  const choices = useMemo(() => a.choices ?? shuffle([...new Set([a.n, Math.max(1, a.n - 1), a.n + 1, a.n + 2])].slice(0, 3)), [a.id]);
+  const [bad, setBad] = useState<number[]>([]);
+  useEffect(() => { setTapped([]); setOk(false); setBad([]); }, [a.id]);
+  return (
+    <>
+      <Ask a={a} ctx={ctx}>{!a.prompt && <span>How many? 🔢</span>}</Ask>
+      <div class="things glass">
+        {Array.from({ length: a.n }, (_, i) => (
+          <div class={`t ${tapped.includes(i) ? 'c' : ''}`} onClick={() => { if (!tapped.includes(i)) { setTapped([...tapped, i]); sfx('cham'); } }}>
+            <Pic m={a.thing} ctx={ctx} size={isEmoji(a.thing) ? 44 : 56} />
+          </div>
+        ))}
+      </div>
+      <div class="numshow">{tapped.length || ''}</div>
+      <div class="opts" style={{ gridTemplateColumns: `repeat(${choices.length}, minmax(0,1fr))` }}>
+        {choices.map((c) => (
+          <button class={`opt ${ok && c === a.n ? 'ok' : ''} ${bad.includes(c) ? 'bad done' : ''} ${t.hint && c === a.n ? 'hint' : ''}`}
+            onClick={() => { if (ok) return; if (c === a.n) { setOk(true); setTimeout(() => t.right(), 700); } else { setBad([...bad, c]); t.wrong(); } }}>{c}</button>
+        ))}
+      </div>
+    </>
+  );
+}
+
+function NumberV({ a, ctx }: { a: Extract<Activity, { type: 'number' }>; ctx: Ctx }) {
+  const t = useTries(ctx);
+  const [v, setV] = useState('');
+  const [bad, setBad] = useState(false);
+  useEffect(() => setV(''), [a.id]);
+  const check = () => {
+    if (+v === a.answer && v !== '') t.right();
+    else { t.wrong(); setBad(true); setTimeout(() => { setBad(false); setV(''); }, 500); }
+  };
+  return (
+    <>
+      <Ask a={a} ctx={ctx} />
+      {a.img && <div class="fig"><Pic m={a.img} ctx={ctx} size={110} /></div>}
+      <div class="numshow" style={bad ? { color: 'var(--pink)', animation: 'shake .4s' } : undefined}>{v || '?'}</div>
+      {t.hint && <p class="muted" style={{ textAlign: 'center' }}>💡 {a.answer}</p>}
+      <div class="keypad">
+        {['1', '2', '3', '4', '5', '6', '7', '8', '9', '⌫', '0', '✓'].map((k) => (
+          <button style={k === '✓' ? { background: 'var(--lime)', color: '#062033' } : undefined}
+            onClick={() => (k === '⌫' ? setV(v.slice(0, -1)) : k === '✓' ? check() : v.length < 4 && setV(v + k))}>{k}</button>
+        ))}
+      </div>
+    </>
+  );
+}
+
+function FillV({ a, ctx }: { a: Extract<Activity, { type: 'fill' }>; ctx: Ctx }) {
+  const t = useTries(ctx);
+  const order = useMemo(() => shuffle(a.choices.map((_, i) => i)), [a.id]);
+  const [ok, setOk] = useState(false);
+  const [bad, setBad] = useState<number[]>([]);
+  useEffect(() => { setOk(false); setBad([]); }, [a.id]);
+  const [pre, post] = a.sentence.split('___');
+  return (
+    <>
+      <Ask a={a} ctx={ctx}>{!a.prompt && <span>Fill in the blank ✏️</span>}</Ask>
+      {a.img && <div class="fig"><Pic m={a.img} ctx={ctx} size={110} /></div>}
+      <div class="sentence glass" style={{ padding: '16px', borderRadius: '22px' }}>{pre}<u>{ok ? a.choices[a.answer] : '     '}</u>{post}</div>
+      <div class="pool">
+        {order.map((i) => (
+          <button class={`chip ${ok && i === a.answer ? 'ok' : ''} ${bad.includes(i) ? 'done' : ''} ${t.hint && i === a.answer ? 'opt hint' : ''}`} style={bad.includes(i) ? { opacity: 0.35 } : undefined}
+            onClick={() => { if (ok || bad.includes(i)) return; if (i === a.answer) { setOk(true); setTimeout(() => t.right(), 800); } else { setBad([...bad, i]); t.wrong(); } }}>{a.choices[i]}</button>
+        ))}
+      </div>
+    </>
+  );
+}
+
+/** Vẽ một hoạt động bất kỳ từ dữ liệu. */
+export function ActivityView({ a, ctx }: { a: Activity; ctx: Ctx }) {
+  switch (a.type) {
+    case 'flashcard': return <FlashcardV key={a.id} a={a} ctx={ctx} />;
+    case 'choice': case 'listen': return <ChoiceV key={a.id} a={a} ctx={ctx} />;
+    case 'match': return <MatchV key={a.id} a={a} ctx={ctx} />;
+    case 'order': return <OrderV key={a.id} a={a} ctx={ctx} />;
+    case 'sort': return <SortV key={a.id} a={a} ctx={ctx} />;
+    case 'speak': return <SpeakV key={a.id} a={a} ctx={ctx} />;
+    case 'count': return <CountV key={a.id} a={a} ctx={ctx} />;
+    case 'number': return <NumberV key={a.id} a={a} ctx={ctx} />;
+    case 'fill': return <FillV key={a.id} a={a} ctx={ctx} />;
+  }
+}

@@ -1,0 +1,480 @@
+{
+ "id": "g1-u13",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 13,
+ "title": "In the school canteen",
+ "titleVi": "Ở căng tin trường",
+ "emoji": "🍜",
+ "words": [
+  {
+   "word": "noodles",
+   "vi": "mì sợi",
+   "img": "🍜",
+   "audio": "audio/w-noodles.mp3",
+   "tags": []
+  },
+  {
+   "word": "nut",
+   "vi": "hạt",
+   "img": "🥜",
+   "audio": "audio/w-nut.mp3",
+   "tags": []
+  },
+  {
+   "word": "banana",
+   "vi": "quả chuối",
+   "img": "🍌",
+   "audio": "audio/w-banana.mp3",
+   "tags": []
+  },
+  {
+   "word": "nine",
+   "vi": "chín",
+   "img": "9️⃣",
+   "audio": "audio/w-nine.mp3",
+   "tags": []
+  }
+ ],
+ "patterns": [
+  "I like ___.",
+  "I have ___ today."
+ ],
+ "review": "Hỏi con hôm nay ăn gì ở trường; con đáp \"I have noodles today\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Nuts, nuts, crunch, crunch, crunch!",
+     "Bananas, bananas, yummy lunch!",
+     "Noodles, noodles, one to nine!",
+     "In the canteen, I feel fine!"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "fc-noodles",
+     "type": "flashcard",
+     "word": "noodles",
+     "vi": "mì sợi",
+     "img": "🍜",
+     "audio": "audio/w-noodles.mp3"
+    },
+    {
+     "id": "fc-nut",
+     "type": "flashcard",
+     "word": "nut",
+     "vi": "hạt",
+     "img": "🥜",
+     "audio": "audio/w-nut.mp3"
+    },
+    {
+     "id": "fc-banana",
+     "type": "flashcard",
+     "word": "banana",
+     "vi": "quả chuối",
+     "img": "🍌",
+     "audio": "audio/w-banana.mp3"
+    },
+    {
+     "id": "fc-nine",
+     "type": "flashcard",
+     "word": "nine",
+     "vi": "chín",
+     "img": "9️⃣",
+     "audio": "audio/w-nine.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍜"
+       },
+       "right": "noodles",
+       "audio": "audio/w-noodles.mp3"
+      },
+      {
+       "left": {
+        "img": "🥜"
+       },
+       "right": "nut",
+       "audio": "audio/w-nut.mp3"
+      },
+      {
+       "left": {
+        "img": "🍌"
+       },
+       "right": "banana",
+       "audio": "audio/w-banana.mp3"
+      },
+      {
+       "left": {
+        "img": "9️⃣"
+       },
+       "right": "nine",
+       "audio": "audio/w-nine.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-noodles.mp3",
+     "choices": [
+      {
+       "img": "🍜"
+      },
+      {
+       "img": "🍌"
+      },
+      {
+       "img": "🥜"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-nut.mp3",
+     "choices": [
+      {
+       "img": "9️⃣"
+      },
+      {
+       "img": "🥜"
+      },
+      {
+       "img": "🍜"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "I have noodles today.",
+     "vi": "Hôm nay mình ăn mì.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I like noodles!",
+     "vi": "Mình thích mì!",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I like bananas.",
+     "vi": "Mình thích chuối.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yummy!",
+     "vi": "Ngon quá!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🍌"
+      },
+      {
+       "img": "🥜"
+      },
+      {
+       "img": "🍜"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "9️⃣"
+      },
+      {
+       "img": "🍜"
+      },
+      {
+       "img": "🍌"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /n/ – chữ n",
+   "note": "Đầu lưỡi chạm lợi, ngân /n/: noodles, nut, nine.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-noodles.mp3",
+     "choices": [
+      {
+       "img": "🍜",
+       "text": "noodles"
+      },
+      {
+       "img": "🥛",
+       "text": "milk"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-nut.mp3",
+     "choices": [
+      {
+       "img": "🐭",
+       "text": "mouse"
+      },
+      {
+       "img": "🥜",
+       "text": "nut"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-milk.mp3",
+     "choices": [
+      {
+       "img": "🍜",
+       "text": "noodles"
+      },
+      {
+       "img": "🥛",
+       "text": "milk"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-mouse.mp3",
+     "choices": [
+      {
+       "img": "🐭",
+       "text": "mouse"
+      },
+      {
+       "img": "🥜",
+       "text": "nut"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "9️⃣",
+     "audio": "audio/ps-nine.mp3",
+     "say": "nine"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🐒",
+     "audio": "audio/p-monkey.mp3",
+     "say": "monkey"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🍜",
+     "audio": "audio/s1.mp3",
+     "say": "Noodles.",
+     "promptVi": "Nói: Mì"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🍌",
+     "audio": "audio/s2.mp3",
+     "say": "A banana.",
+     "promptVi": "Nói: Quả chuối"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🥜",
+     "audio": "audio/s3.mp3",
+     "say": "I like nuts.",
+     "promptVi": "Nói: Mình thích hạt"
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "ga-1",
+     "type": "choice",
+     "prompt": "Where are the noodles?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g1.mp3",
+     "choices": [
+      {
+       "text": "🍜"
+      },
+      {
+       "text": "🍌"
+      },
+      {
+       "text": "🥛"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ga-2",
+     "type": "choice",
+     "prompt": "How many?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g2.mp3",
+     "img": "🍌🍌🍌🍌🍌🍌🍌🍌🍌",
+     "choices": [
+      {
+       "text": "7"
+      },
+      {
+       "text": "8"
+      },
+      {
+       "text": "9"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ma-2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍜"
+       },
+       "right": "noodles",
+       "audio": "audio/w-noodles.mp3"
+      },
+      {
+       "left": {
+        "img": "🥜"
+       },
+       "right": "nut",
+       "audio": "audio/w-nut.mp3"
+      },
+      {
+       "left": {
+        "img": "🍌"
+       },
+       "right": "banana",
+       "audio": "audio/w-banana.mp3"
+      },
+      {
+       "left": {
+        "img": "9️⃣"
+       },
+       "right": "nine",
+       "audio": "audio/w-nine.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-nut.mp3",
+     "choices": [
+      {
+       "img": "🍜"
+      },
+      {
+       "img": "9️⃣"
+      },
+      {
+       "img": "🥜"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}
