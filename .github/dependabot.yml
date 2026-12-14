@@ -1,0 +1,14 @@
+# Cảnh báo + đề xuất cập nhật thư viện có lỗ hổng (A4). Đề xuất đi vào nhánh staging để thử trước.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    target-branch: staging
+    schedule: { interval: weekly, day: monday }
+    open-pull-requests-limit: 5
+    groups:
+      tat-ca: { patterns: ['*'] }
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: staging
+    schedule: { interval: monthly }

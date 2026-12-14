@@ -1,5 +1,13 @@
 # Có gì mới
 
+## 14/12 — Bản quyền và bảo vệ app
+- Trang Giới thiệu và màn chọn con ghi: "© 2026 Trần Sỹ Phúc – VietKids English. Dành tặng các em học sinh Việt Nam. Miễn phí, nghiêm cấm kinh doanh dưới mọi hình thức."
+- Giấy phép: mã nguồn PolyForm Noncommercial 1.0.0, nội dung CC BY-NC-SA 4.0 (xem BAN-QUYEN.md).
+- Dấu ấn VietKids English trong mọi file mã phát hành, tranh và gói nội dung.
+- App bị đưa lên trang web khác: hiện băng đỏ "Bản gốc miễn phí tại …" để phụ huynh biết.
+- Góp ý: chặn gửi dồn (cách nhau 2 phút, tối đa 10 lần/ngày), làm sạch chữ trước khi gửi.
+- Khóa đúng phiên bản thư viện và GitHub Actions; tự đề xuất cập nhật khi có lỗ hổng.
+
 ## 14/12 — Thư viện: 10 truyện dài cho lớp 3–5
 - Truyện Việt Nam: Con Rồng cháu Tiên, Thánh Gióng (lớp 3); Sơn Tinh Thủy Tinh, Bánh chưng bánh giầy (lớp 4); Tấm Cám, Sự tích Hồ Gươm (lớp 5). Tên riêng tiếng Việt được ép giọng đọc cho gần đúng.
 - Truyện nề nếp VietKids English tự sáng tác: Bãi biển đầy rác nhựa, Lời hứa của Pu (lớp 4); Lucky và chiếc máy tính bảng, Cậu bạn mới (lớp 5).

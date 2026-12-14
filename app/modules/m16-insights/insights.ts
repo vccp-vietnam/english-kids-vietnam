@@ -93,10 +93,34 @@ export async function flush(): Promise<void> {
   flushing = false;
 }
 
-/** Góp ý của bố mẹ: gửi ngay, không cần bật thống kê. */
-export async function sendFeedback(f: { rating: number; text: string; contact?: string; kids?: string }): Promise<boolean> {
+/** Chống gửi dồn (bấm liên tục hay bị lợi dụng làm spam): cách nhau ≥ 2 phút, tối đa 10 góp ý/ngày mỗi máy. */
+export const FB_GAP_MS = 2 * 60_000;
+export const FB_PER_DAY = 10;
+const FB_KEY = () => `vk${beta() ? '-beta' : ''}-fb-log`;
+function fbLog(): number[] {
+  try { const a = JSON.parse(localStorage.getItem(FB_KEY()) ?? '[]'); return Array.isArray(a) ? a.filter((t) => typeof t === 'number' && t > Date.now() - 86_400_000) : []; } catch { return []; }
+}
+/** Số phút phải chờ trước khi gửi góp ý tiếp (0 = gửi được). */
+export function feedbackWait(now = Date.now()): number {
+  const log = fbLog();
+  if (log.length >= FB_PER_DAY) return Math.ceil((Math.min(...log) + 86_400_000 - now) / 60_000);
+  const last = Math.max(0, ...log);
+  return last && now - last < FB_GAP_MS ? Math.ceil((last + FB_GAP_MS - now) / 60_000) : 0;
+}
+/** Làm sạch chữ trước khi gửi: bỏ ký tự điều khiển, cắt độ dài, chặn chữ đầu dòng bị bảng tính hiểu thành công thức. */
+export function clean(x: string | undefined, max: number): string {
+  const t = String(x ?? '').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f\u200b-\u200f\u202a-\u202e\u2066-\u2069]/g, '').trim().slice(0, max);
+  return /^[=+\-@\t\r]/.test(t) ? "'" + t : t;
+}
+
+/** Góp ý của bố mẹ: gửi ngay, không cần bật thống kê. 'wait' = vừa gửi, phải chờ (feedbackWait()). */
+export async function sendFeedback(f: { rating: number; text: string; contact?: string; kids?: string }): Promise<boolean | 'wait'> {
+  if (feedbackWait()) return 'wait';
   const s = load();
-  return post({ kind: 'feedback', inst: s.inst, prov: s.prov ?? '', v: APP_VERSION, beta: beta() ? 1 : 0, ...device(), ts: new Date().toISOString(), ...f });
+  const rating = Math.min(5, Math.max(0, Math.round(Number(f.rating) || 0)));
+  const ok = await post({ kind: 'feedback', inst: s.inst, prov: s.prov ?? '', v: APP_VERSION, beta: beta() ? 1 : 0, ...device(), ts: new Date().toISOString(), rating, text: clean(f.text, 2000), contact: clean(f.contact, 120) || undefined, kids: f.kids ? clean(f.kids, 60) : undefined });
+  if (ok) try { localStorage.setItem(FB_KEY(), JSON.stringify([...fbLog(), Date.now()])); } catch { /* đầy bộ nhớ */ }
+  return ok;
 }
 
 /** Xem trước những gì sẽ gửi (minh bạch cho bố mẹ). */

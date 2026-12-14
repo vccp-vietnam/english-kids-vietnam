@@ -12,6 +12,8 @@ import { createHash } from 'node:crypto';
 
 const ROOT = process.env.VK_CONTENT ?? new URL('../content/', import.meta.url).pathname;
 const ALLOWED = ['self', 'public-domain', 'cc0', 'cc-by', 'cc-by-sa', 'apache-2.0', 'suno-pro'];
+/** Dấu bản quyền gắn vào mọi manifest và danh mục gói (xem BAN-QUYEN.md). */
+const COPYRIGHT = '© 2026 Trần Sỹ Phúc – VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh';
 const REQUIRED = ['id', 'strand', 'level', 'title', 'version', 'sources'];
 const errors = [];
 const pending = new Set();
@@ -77,7 +79,7 @@ for (const file of walk(ROOT).filter((f) => f.endsWith(`${sep}pack.json`))) {
     .sort((a, b) => a.path.localeCompare(b.path));
   const bytes = files.reduce((s, f) => s + f.bytes, 0);
   const { tts, ...pub } = meta;
-  const manifest = { ...pub, path: rel, bytes, files };
+  const manifest = { ...pub, path: rel, bytes, files, copyright: COPYRIGHT };
   writeFileSync(join(dir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
   packs.push({ id: meta.id, path: rel, strand: meta.strand, level: meta.level, title: meta.title, titleVi: meta.titleVi, version: meta.version, bytes, files: files.length });
 }
@@ -89,6 +91,6 @@ if (errors.length) {
   process.exit(1);
 }
 packs.sort((a, b) => a.id.localeCompare(b.id));
-writeFileSync(join(ROOT, 'index.json'), JSON.stringify({ generatedBy: 'tools/pack.mjs', packs }, null, 2) + '\n');
+writeFileSync(join(ROOT, 'index.json'), JSON.stringify({ generatedBy: 'tools/pack.mjs', copyright: COPYRIGHT, origin: 'https://vccp-vietnam.github.io/english-kids-vietnam/', packs }, null, 2) + '\n');
 console.log(`✅ Đóng gói ${packs.length} gói nội dung`);
 if (pending.size) console.log(`⏳ ${pending.size} file âm thanh đang chờ máy đọc (chạy quy trình "Sinh giọng đọc")`);

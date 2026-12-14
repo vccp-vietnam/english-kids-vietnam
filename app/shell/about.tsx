@@ -1,5 +1,6 @@
 /** Trang giới thiệu cho phụ huynh và giáo viên: VietKids English bám sát chương trình của Bộ GD&ĐT. */
 import '../modules/m13-parent/book.css';
+import { COPYRIGHT, DEDICATION, ORIGINAL } from './copyright';
 
 const base = import.meta.env.BASE_URL;
 
@@ -50,6 +51,17 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
         <section class="bk-card bk-tip">
           <h3>ℹ️ Lưu ý</h3>
           <p>VietKids English là học liệu bổ trợ độc lập, không thay thế sách giáo khoa và không phải sản phẩm của Bộ GD&amp;ĐT hay NXB Giáo dục Việt Nam. Chúng tôi bám phạm vi kiến thức của chương trình; bài hát, hội thoại, hình và đề bài đều tự soạn, không sao chép sách. Tên sách được nêu chỉ để phụ huynh, giáo viên đối chiếu.</p>
+        </section>
+
+        <section class="bk-card">
+          <h3>©️ Bản quyền</h3>
+          <p><b>{COPYRIGHT}.</b> {DEDICATION}</p>
+          <ul>
+            <li>Nội dung (truyện, tranh, bài học, âm thanh) theo giấy phép <b>CC BY-NC-SA 4.0</b>: được chia sẻ cho việc học nếu ghi rõ nguồn, không dùng cho mục đích thương mại.</li>
+            <li>Mã nguồn theo giấy phép <b>PolyForm Noncommercial 1.0.0</b>: cấm mọi hình thức dùng để kinh doanh.</li>
+            <li>Bản gốc miễn phí duy nhất: <span class="prog">{ORIGINAL}</span>. Ai thu tiền để dùng VietKids English là vi phạm bản quyền.</li>
+            <li>Giọng đọc Kokoro (Apache 2.0), phông Baloo 2 và Nunito (SIL OFL 1.1), thư viện Preact, idb, jsQR, qrcode-generator: dùng đúng giấy phép của tác giả.</li>
+          </ul>
         </section>
 
         {p.onStart && <button class="bk-btn about-go" onClick={p.onStart}>Bắt đầu cho con học ➜</button>}

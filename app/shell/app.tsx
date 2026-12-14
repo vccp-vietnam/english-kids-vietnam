@@ -25,6 +25,7 @@ import { GiftRoom, GiftButton, startGifts } from '../modules/m17-gifts';
 import { AskLucky } from '../modules/m18-tutor';
 import { Labs } from './labs';
 import { About } from './about';
+import { CopyrightNote, NotOriginalBanner } from './copyright';
 import { InstallScreen } from './install-ui';
 import { asked as installAsked, platform, isEmbedded } from './install';
 import { OpenInBrowser } from './open-browser';
@@ -119,6 +120,7 @@ function App(p: { info: CoreInfo }) {
         <div class="scr" style={{ flexDirection: 'column' }}>
           <ProfilePicker onPick={pick} onParent={() => go('/parent')} onAdd={() => { parentUntil = 0; go('/add'); }} />
           <button class="about-link" onClick={() => go('/about')}>Giới thiệu: bám sát chương trình Bộ GD&amp;ĐT</button>
+          <CopyrightNote />
         </div>
       );
     case '/add':
@@ -185,5 +187,5 @@ function App(p: { info: CoreInfo }) {
   // Tắt màn hình không đổi màn hình nên bài nghe nền vẫn phát tiếp.
   on('route:changed', () => stopAll());
   if (import.meta.env.PROD) registerOffline();
-  render(<App info={info} />, document.getElementById('app')!);
+  render(<><NotOriginalBanner /><App info={info} /></>, document.getElementById('app')!);
 })();

@@ -42,6 +42,16 @@ describe('Thống kê ẩn danh', () => {
     expect(await I.sendFeedback({ rating: 5, text: 'Con rất thích' })).toBe(true);
     expect(posts[0]).toMatchObject({ kind: 'feedback', rating: 5, text: 'Con rất thích' });
   });
+  it('góp ý: chặn gửi dồn và làm sạch chữ', async () => {
+    expect(await I.sendFeedback({ rating: 4, text: 'Lần một' })).toBe(true);
+    expect(await I.sendFeedback({ rating: 4, text: 'Lần hai ngay sau' })).toBe('wait');
+    expect(I.feedbackWait()).toBeGreaterThan(0);
+    expect(I.feedbackWait(Date.now() + I.FB_GAP_MS + 1000)).toBe(0);
+    expect(I.clean('=IMPORTXML("http://x")', 100)).toBe('\'=IMPORTXML("http://x")');
+    expect(I.clean('  +84 912  ', 100)).toBe("'+84 912");
+    expect(I.clean('a\u0000b\u202ec', 100)).toBe('abc');
+    expect(I.clean('x'.repeat(50), 10)).toHaveLength(10);
+  });
 });
 
 describe('Đếm máy dùng', () => {

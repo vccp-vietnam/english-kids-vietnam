@@ -1,5 +1,6 @@
 import { defineConfig, type Plugin } from 'vite';
 import preact from '@preact/preset-vite';
+import { brand } from './tools/brand.mjs';
 import { resolve, join, extname } from 'node:path';
 import { readFileSync, readdirSync, existsSync, cpSync, createReadStream, writeFileSync } from 'node:fs';
 
@@ -69,8 +70,8 @@ const labs = Object.fromEntries(
 
 export default defineConfig({
   base: process.env.VITE_BASE ?? '/',
-  plugins: [preact(), csp(), content(), manifest(), precache()],
+  plugins: [preact(), csp(), content(), manifest(), precache(), brand()],
   define: { 'import.meta.env.VITE_APP_VERSION': JSON.stringify(pkg.version) },
-  build: { rollupOptions: { input: { main: resolve(root, 'index.html'), ...labs } } },
+  build: { sourcemap: false, rollupOptions: { input: { main: resolve(root, 'index.html'), ...labs } } },
   test: { environment: 'happy-dom', include: ['tests/**/*.test.ts'] },
 } as any);

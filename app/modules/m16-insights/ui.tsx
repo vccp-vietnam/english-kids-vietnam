@@ -46,13 +46,14 @@ export function FeedbackTab() {
   const [rating, setRating] = useState(0);
   const [text, setText] = useState('');
   const [contact, setContact] = useState('');
-  const [state, setState] = useState<'' | 'sending' | 'ok' | 'err'>('');
+  const [state, setState] = useState<'' | 'sending' | 'ok' | 'err' | 'wait'>('');
   if (!I.enabled()) return <section class="bk-card"><h3>💬 Góp ý</h3><p class="bk-muted">Phần góp ý sẽ mở trong bản cập nhật tới.</p></section>;
   if (state === 'ok') return <section class="bk-card"><h3>💚 Cảm ơn bố mẹ!</h3><p>Góp ý đã gửi tới đội ngũ VietKids English. {contact ? 'Chúng tôi sẽ liên hệ lại khi cần.' : ''}</p><button class="bk-btn ghost" onClick={() => { setText(''); setRating(0); setState(''); }}>Gửi góp ý khác</button></section>;
   const send = async () => {
     if (!rating && text.trim().length < 3) return;
     setState('sending');
-    setState((await I.sendFeedback({ rating, text: text.trim().slice(0, 2000), contact: contact.trim().slice(0, 120) || undefined })) ? 'ok' : 'err');
+    const r = await I.sendFeedback({ rating, text, contact });
+    setState(r === 'wait' ? 'wait' : r ? 'ok' : 'err');
   };
   return (
     <section class="bk-card">
@@ -64,6 +65,7 @@ export function FeedbackTab() {
       <input class="bk-input" placeholder="Zalo hoặc email (không bắt buộc, nếu muốn được trả lời)" value={contact} onInput={(e) => setContact((e.target as HTMLInputElement).value)} />
       <p class="bk-muted" style={{ fontSize: '12px' }}>Xin đừng ghi họ tên đầy đủ hay thông tin riêng của con.</p>
       <button class="bk-btn" disabled={state === 'sending' || (!rating && text.trim().length < 3)} onClick={send}>{state === 'sending' ? 'Đang gửi…' : 'Gửi góp ý'}</button>
+      {state === 'wait' && <p class="bk-msg">Bố mẹ vừa gửi góp ý rồi. Đợi khoảng {I.feedbackWait()} phút nữa rồi gửi tiếp nhé.</p>}
       {state === 'err' && <p class="bk-msg" style={{ background: '#fdecea', color: '#8a1c1c' }}>Chưa gửi được (mất mạng?). Bố mẹ thử lại sau nhé.</p>}
     </section>
   );
