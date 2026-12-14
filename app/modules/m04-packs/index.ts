@@ -148,11 +148,30 @@ export async function storage(): Promise<{ used: number; quota: number } | null>
   } catch { return null; }
 }
 
+/**
+ * Trusted Types (A3): trang chỉ cho nạp đúng một file mã từ địa chỉ do app tự tạo: sw.js của chính app.
+ * Chính sách 'vk-sw' là chính sách duy nhất CSP cho phép; mọi địa chỉ khác bị từ chối.
+ */
+type TT = { createPolicy(n: string, r: { createScriptURL(u: string): string }): { createScriptURL(u: string): unknown } };
+let swPolicy: { createScriptURL(u: string): unknown } | null | undefined;
+function swUrl(u: string): unknown {
+  const tt = (globalThis as unknown as { trustedTypes?: TT }).trustedTypes;
+  if (!tt) return u;
+  swPolicy ??= tt.createPolicy('vk-sw', {
+    createScriptURL: (x) => {
+      const url = new URL(x, location.href);
+      if (url.origin !== location.origin || url.pathname !== `${base}sw.js`) throw new TypeError('VietKids English: chặn nạp mã từ ' + x);
+      return url.href;
+    },
+  });
+  return swPolicy.createScriptURL(u);
+}
+
 /** Bật service worker cho phần app này (bản thử chỉ quản /beta/). */
 export async function registerOffline(): Promise<boolean> {
   if (!('serviceWorker' in navigator)) return false;
   try {
-    await navigator.serviceWorker.register(`${base}sw.js`, { scope: base });
+    await navigator.serviceWorker.register(swUrl(`${base}sw.js`) as unknown as string, { scope: base });
     return true;
   } catch { return false; }
 }

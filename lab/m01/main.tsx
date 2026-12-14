@@ -1,4 +1,5 @@
 /** Trang thử M1 · Lõi — anh bấm thử trên điện thoại theo "Cách thử" trong MODULE.md. */
+import '../../app/security/guard';
 import { render } from 'preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import '../../app/ui/theme.css';

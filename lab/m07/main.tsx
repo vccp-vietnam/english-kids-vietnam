@@ -1,3 +1,4 @@
+import '../../app/security/guard';
 import { render } from 'preact';
 import { useState } from 'preact/hooks';
 import '../../app/ui/theme.css';

@@ -1,4 +1,5 @@
 /** M14 · Ghép: app hoàn chỉnh. Thiết lập → chọn hồ sơ → bản đồ → các mảng học; Sổ liên lạc sau cổng PIN. */
+import '../security/guard';
 import { render } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
 import '../ui/theme.css';
