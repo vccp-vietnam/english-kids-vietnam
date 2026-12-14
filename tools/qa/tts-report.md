@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 10888 file, 245 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 11257 file, 250 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -28,6 +28,7 @@
 | 0.33 | content/library/k-in-on-under/audio/w-in.mp3 | in | then |
 | 0.33 | content/library/pp-mandela/audio/w-law.mp3 | law | lie |
 | 0.33 | content/library/r-where-pu/audio/w-in.mp3 | in | then |
+| 0.33 | content/library/vn-toad-sky/audio/w-bee.mp3 | bee | b b |
 | 0.35 | content/english/g1-u16-home/audio/ps-wash.mp3 | wash | where where we wash |
 | 0.36 | content/english/g1-u1-school-playground/audio/ps-book.mp3 | book | abaya abaya a book |
 | 0.36 | content/math/m-g2-kg-litres/audio/w-litre.mp3 | litre | leader |
@@ -52,6 +53,7 @@
 | 0.44 | content/library/s-bugs/audio/w-bee.mp3 | bee | abideh |
 | 0.44 | content/library/s-hot-cold/audio/w-melt.mp3 | melt | mount |
 | 0.44 | content/library/thumbelina/audio/w-mole.mp3 | mole | imaal |
+| 0.44 | content/library/vn-mouse-wedding/audio/w-wall.mp3 | wall | while |
 | 0.44 | content/math/m-g2-time/audio/w-hour.mp3 | hour | tower |
 | 0.44 | content/math/m-g3-minutes-months/audio/w-hour.mp3 | hour | tower |
 | 0.44 | content/math/m-g5-speed/audio/w-hour.mp3 | hour | tower |
@@ -130,6 +132,7 @@
 | 0.60 | content/library/s-butterfly/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/library/s-gravity/audio/w-weight.mp3 | weight | wait |
 | 0.60 | content/library/s-seeds-travel/audio/w-seed.mp3 | seed | see it |
+| 0.60 | content/library/vn-cuoi/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/library/wh-leaves/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/preschool/k-body/audio/w-mouth.mp3 | mouth | mouse |
 | 0.61 | content/math/m-g1-pictograms/audio/w-fewest.mp3 | fewest | viewist |
@@ -202,6 +205,7 @@
 | 0.67 | content/library/so-tet-k/audio/w-tet.mp3 | tet | tat |
 | 0.67 | content/library/so-tet/audio/w-tet.mp3 | tet | tat |
 | 0.67 | content/library/thanh-giong/audio/title.mp3 | saint | saint zong |
+| 0.67 | content/library/vn-sand-crab/audio/w-sea.mp3 | sea | see |
 | 0.67 | content/library/wh-sea-salty/audio/w-sea.mp3 | sea | see |
 | 0.67 | content/library/wh-sleep/audio/w-bed.mp3 | bed | bad |
 | 0.67 | content/library/wh-sneeze/audio/w-nose.mp3 | nose | knows |
@@ -218,6 +222,7 @@
 | 0.71 | content/english/g1-u10-zoo/audio/w-mother.mp3 | mother | your mother |
 | 0.71 | content/english/g3-u11-my-family/audio/w-mother.mp3 | mother | your mother |
 | 0.71 | content/library/k-bubbles/audio/l05.mp3 | the dog jumps pop pop pop | the dog jumps and pop and pop and pop |
+| 0.71 | content/library/vn-tich-chu/audio/title.mp3 | and grandma | tic choo and grandma |
 | 0.71 | content/english/g5-u18-transport/audio/d4.mp3 | by bus | bye boss |
 | 0.71 | content/library/so-vietnam/audio/title.mp3 | my country | my country vietnam |
 | 0.71 | content/math/m-g2-metres-money/audio/q-fi-1.mp3 | one m | one meter |
