@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 9433 file, 218 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 10202 file, 227 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -15,6 +15,7 @@
 | 0.25 | content/library/pl-amazon/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/s-plants-need/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/s-wind/audio/w-air.mp3 | air | there |
+| 0.25 | content/library/wh-stars/audio/w-air.mp3 | air | there |
 | 0.25 | content/math/m-g2-kg-litres/audio/w-weigh.mp3 | weigh | way |
 | 0.29 | content/library/son-tinh/audio/l18.mp3 | won | sunting one |
 | 0.33 | content/english/g1-u3-street-market/audio/ps-bag.mp3 | bag | huh huh the bag |
@@ -100,6 +101,7 @@
 | 0.57 | content/english/g4-u2-time-routines/audio/p-six.mp3 | six | sexa |
 | 0.57 | content/english/g4-u4-birthday-party/audio/p-six.mp3 | six | sexa |
 | 0.57 | content/english/g5-u3-foreign-friends/audio/w-thai.mp3 | thai | tie |
+| 0.57 | content/library/an-little-chick/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/library/henny-penny/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/library/jack-beanstalk/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/library/red-hen/audio/w-hen.mp3 | hen | hand |
@@ -122,6 +124,7 @@
 | 0.60 | content/library/s-butterfly/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/library/s-gravity/audio/w-weight.mp3 | weight | wait |
 | 0.60 | content/library/s-seeds-travel/audio/w-seed.mp3 | seed | see it |
+| 0.60 | content/library/wh-leaves/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/preschool/k-body/audio/w-mouth.mp3 | mouth | mouse |
 | 0.61 | content/math/m-g1-pictograms/audio/w-fewest.mp3 | fewest | viewist |
 | 0.64 | content/library/pl-son-doong/audio/q1.mp3 | where is | where is sun dong |
@@ -181,9 +184,14 @@
 | 0.67 | content/library/s-shadow/audio/w-shadow.mp3 | shadow | shadda |
 | 0.67 | content/library/s-tides/audio/w-high.mp3 | high | hi |
 | 0.67 | content/library/s-water-cycle/audio/w-sea.mp3 | sea | see |
+| 0.67 | content/library/so-market-mom/audio/w-buy.mp3 | buy | bye |
 | 0.67 | content/library/so-market/audio/w-buy.mp3 | buy | bye |
 | 0.67 | content/library/so-tet/audio/w-tet.mp3 | tet | tat |
 | 0.67 | content/library/thanh-giong/audio/title.mp3 | saint | saint zong |
+| 0.67 | content/library/wh-sea-salty/audio/w-sea.mp3 | sea | see |
+| 0.67 | content/library/wh-sleep/audio/w-bed.mp3 | bed | bad |
+| 0.67 | content/library/wh-sneeze/audio/w-nose.mp3 | nose | knows |
+| 0.67 | content/library/wh-zebra/audio/w-safe.mp3 | safe | stave |
 | 0.67 | content/math/m-g1-add10/audio/w-add.mp3 | add | dad |
 | 0.67 | content/math/m-g2-odd-even/audio/w-odd.mp3 | odd | nod |
 | 0.67 | content/math/m-g3-perimeter-area/audio/w-area.mp3 | area | zarya |
@@ -215,6 +223,7 @@
 | 0.73 | content/library/r-where-pu/audio/w-under.mp3 | under | zonder |
 | 0.73 | content/library/s-ants/audio/w-carry.mp3 | carry | carrie |
 | 0.73 | content/library/s-colors-mix/audio/w-yellow.mp3 | yellow | hello |
+| 0.73 | content/library/wh-leaves/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/math/m-g1-comparing/audio/w-fewer.mp3 | fewer | viewer |
 | 0.73 | content/math/m-g2-divide-2-5/audio/w-each.mp3 | each | we each |
 | 0.73 | content/math/m-g2-regrouping/audio/w-carry.mp3 | carry | carrie |
