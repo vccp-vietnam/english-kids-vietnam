@@ -1,0 +1,185 @@
+{
+ "id": "dog-shadow",
+ "pack": "lib-dog-shadow",
+ "title": "The Dog and His Reflection",
+ "titleVi": "Chú chó và cái bóng",
+ "emoji": "🐕",
+ "level": "g1",
+ "origin": "Aesop's fable",
+ "originVi": "Truyện ngụ ngôn Aesop",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "If you are greedy, you can lose what you already have.",
+  "vi": "Tham lam thì có thể mất cả những gì mình đang có.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "dog",
+   "vi": "con chó",
+   "img": "🐕",
+   "audio": "audio/w-dog.mp3"
+  },
+  {
+   "word": "bone",
+   "vi": "khúc xương",
+   "img": "🦴",
+   "audio": "audio/w-bone.mp3"
+  },
+  {
+   "word": "bridge",
+   "vi": "cây cầu",
+   "img": "🌉",
+   "audio": "audio/w-bridge.mp3"
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "greedy",
+   "vi": "tham lam",
+   "img": "🤑",
+   "audio": "audio/w-greedy.mp3"
+  },
+  {
+   "word": "lose",
+   "vi": "mất",
+   "img": "😢",
+   "audio": "audio/w-lose.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🐕 🦴+ ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A dog has a big bone. He is very happy.",
+     "vi": "Chú chó có một khúc xương to. Chú rất vui.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐕 🦴 🌉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He walks over a bridge. He looks down into the water.",
+     "vi": "Chú đi qua cầu. Chú nhìn xuống nước.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐕 💧+ 🐕- ~🤑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He sees another dog with another bone!",
+     "vi": "Chú thấy một con chó khác ngậm một khúc xương khác!",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want that bone too!\" he thinks.",
+     "vi": "\"Mình muốn cả khúc xương kia nữa!\" chú nghĩ.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐕 ^🦴 💧 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Woof!\" He opens his mouth. Splash! His bone falls in.",
+     "vi": "\"Gâu!\" Chú há miệng. Tõm! Khúc xương rơi xuống nước.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐕 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The other dog was just his reflection. Now he has no bone at all.",
+     "vi": "Con chó kia chỉ là cái bóng của chú. Giờ chú chẳng còn khúc xương nào.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "dog-shadow-q1",
+   "type": "choice",
+   "prompt": "What does the dog have?",
+   "promptVi": "Chú chó có gì?",
+   "img": "🐕",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🍎"
+    },
+    {
+     "img": "⚽"
+    },
+    {
+     "img": "🦴"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "dog-shadow-q2",
+   "type": "choice",
+   "prompt": "What does he see in the water?",
+   "promptVi": "Chú thấy gì dưới nước?",
+   "img": "💧",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A cat."
+    },
+    {
+     "text": "His reflection."
+    },
+    {
+     "text": "A fish."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "dog-shadow-q3",
+   "type": "choice",
+   "prompt": "What happens to his bone?",
+   "promptVi": "Khúc xương của chú ra sao?",
+   "img": "🦴",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He gives it away."
+    },
+    {
+     "text": "He eats it."
+    },
+    {
+     "text": "It falls in the water."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "fable"
+}

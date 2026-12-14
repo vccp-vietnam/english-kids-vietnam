@@ -1,0 +1,188 @@
+{
+ "id": "henny-penny",
+ "pack": "lib-henny-penny",
+ "title": "Henny Penny",
+ "titleVi": "Gà mái Henny Penny",
+ "emoji": "🐔",
+ "level": "k",
+ "origin": "English folk tale",
+ "originVi": "Truyện dân gian Anh",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Don't believe everything you hear. Stop and check first!",
+  "vi": "Đừng tin mọi điều con nghe thấy. Hãy dừng lại kiểm tra trước!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "hen",
+   "vi": "gà mái",
+   "img": "🐔",
+   "audio": "audio/w-hen.mp3"
+  },
+  {
+   "word": "acorn",
+   "vi": "quả sồi",
+   "img": "🌰",
+   "audio": "audio/w-acorn.mp3"
+  },
+  {
+   "word": "sky",
+   "vi": "bầu trời",
+   "img": "☁️",
+   "audio": "audio/w-sky.mp3"
+  },
+  {
+   "word": "falling",
+   "vi": "đang rơi",
+   "img": "⬇️",
+   "audio": "audio/w-falling.mp3"
+  },
+  {
+   "word": "king",
+   "vi": "nhà vua",
+   "img": "🤴",
+   "audio": "audio/w-king.mp3"
+  },
+  {
+   "word": "fox",
+   "vi": "con cáo",
+   "img": "🦊",
+   "audio": "audio/w-fox.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "🐔 🌳+ ^🌰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Bonk! An acorn falls on Henny Penny's head.",
+     "vi": "Cộp! Một quả sồi rơi trúng đầu gà mái Henny Penny.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐔 ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Oh no! The sky is falling! I must tell the king!\"",
+     "vi": "\"Ôi không! Trời sập rồi! Phải báo cho nhà vua!\"",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐔 🐓 🦆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She runs and runs. The rooster and the duck run with her.",
+     "vi": "Gà mái chạy mãi. Gà trống và vịt chạy theo.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🦊+ 🐔 🐓 🦆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They meet a fox. \"Come into my cave. It's a shortcut,\" he smiles.",
+     "vi": "Cả bọn gặp con cáo. \"Vào hang tôi đi. Đường tắt đấy,\" cáo cười.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐔 ~😮 🌰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Henny Penny stops. She looks at the acorn. \"The sky is not falling!\"",
+     "vi": "Henny Penny dừng lại. Gà nhìn quả sồi. \"Trời đâu có sập!\"",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐔 🐓 🦆 ^💨 ~😅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They all run home. The fox has no lunch today!",
+     "vi": "Cả bọn chạy về nhà. Hôm nay cáo nhịn đói!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "henny-penny-q1",
+   "type": "choice",
+   "prompt": "What falls on Henny Penny?",
+   "promptVi": "Cái gì rơi trúng Henny Penny?",
+   "img": "🐔",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "☁️"
+    },
+    {
+     "img": "🍎"
+    },
+    {
+     "img": "🌰"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "henny-penny-q2",
+   "type": "choice",
+   "prompt": "Is the sky falling?",
+   "promptVi": "Trời có sập không?",
+   "img": "☁️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "👎"
+    },
+    {
+     "img": "👍"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "henny-penny-q3",
+   "type": "choice",
+   "prompt": "Who wants to trick them?",
+   "promptVi": "Ai muốn lừa cả bọn?",
+   "img": "🦊",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🤴"
+    },
+    {
+     "img": "🦆"
+    },
+    {
+     "img": "🦊"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "folk"
+}

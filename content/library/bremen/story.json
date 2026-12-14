@@ -1,0 +1,209 @@
+{
+ "id": "bremen",
+ "pack": "lib-bremen",
+ "title": "The Bremen Town Musicians",
+ "titleVi": "Những nhạc sĩ thành Bremen",
+ "emoji": "🎺",
+ "level": "g2",
+ "origin": "Brothers Grimm (1819)",
+ "originVi": "Truyện cổ Grimm",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Old friends can still do great things together. Everyone has a talent.",
+  "vi": "Những người bạn già vẫn làm được việc lớn cùng nhau. Ai cũng có tài năng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "donkey",
+   "vi": "con lừa",
+   "img": "🫏",
+   "audio": "audio/w-donkey.mp3"
+  },
+  {
+   "word": "rooster",
+   "vi": "gà trống",
+   "img": "🐓",
+   "audio": "audio/w-rooster.mp3"
+  },
+  {
+   "word": "music",
+   "vi": "âm nhạc",
+   "img": "🎵",
+   "audio": "audio/w-music.mp3"
+  },
+  {
+   "word": "robber",
+   "vi": "tên cướp",
+   "img": "🦹",
+   "audio": "audio/w-robber.mp3"
+  },
+  {
+   "word": "window",
+   "vi": "cửa sổ",
+   "img": "🪟",
+   "audio": "audio/w-window.mp3"
+  },
+  {
+   "word": "together",
+   "vi": "cùng nhau",
+   "img": "🤝",
+   "audio": "audio/w-together.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "🫏+ ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A donkey is too old to work. \"I will go to Bremen and be a musician!\"",
+     "vi": "Một chú lừa đã quá già để làm việc. \"Mình sẽ đến Bremen làm nhạc sĩ!\"",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🫏 🐕 🐈 🐓 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the road, he meets an old dog, an old cat and an old rooster.",
+     "vi": "Trên đường, chú gặp một chú chó già, một cô mèo già và một chú gà trống già.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come with me!\" says the donkey. Now they are a band.",
+     "vi": "\"Đi cùng tôi nào!\" lừa nói. Giờ cả bọn thành một ban nhạc.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🏠+ 🪟 🦹 🦹 💰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At night, they see a house in the forest. Robbers are eating inside.",
+     "vi": "Ban đêm, cả bọn thấy một ngôi nhà trong rừng. Bọn cướp đang ăn uống bên trong.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🐓 🐈 🐕 🫏 🪟 ~🎵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The animals stand on top of each other at the window.",
+     "vi": "Các con vật đứng chồng lên nhau bên cửa sổ.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they sing! Hee-haw! Woof! Meow! Cock-a-doodle-doo!",
+     "vi": "Rồi chúng hát! Be-he! Gâu! Meo! Ò ó o!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🦹 🦹 ^💨 ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The robbers think it's a monster! They run away into the forest.",
+     "vi": "Bọn cướp tưởng có quái vật! Chúng chạy biến vào rừng.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🫏 🐕 🐈 🐓 🍗 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The four friends eat the dinner and stay in the cozy house.",
+     "vi": "Bốn người bạn ăn bữa tối và ở lại ngôi nhà ấm cúng.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They never get to Bremen, but they are happy together.",
+     "vi": "Chúng chẳng bao giờ đến Bremen, nhưng sống bên nhau vui vẻ.",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "bremen-q1",
+   "type": "choice",
+   "prompt": "Where does the donkey want to go?",
+   "promptVi": "Lừa muốn đi đâu?",
+   "img": "🫏",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "To school."
+    },
+    {
+     "text": "To Bremen."
+    },
+    {
+     "text": "To the sea."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "bremen-q2",
+   "type": "choice",
+   "prompt": "How do the animals scare the robbers?",
+   "promptVi": "Các con vật dọa bọn cướp thế nào?",
+   "img": "🎵",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "They sing together."
+    },
+    {
+     "text": "They call the police."
+    },
+    {
+     "text": "They fight."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "bremen-q3",
+   "type": "choice",
+   "prompt": "Who is not in the band?",
+   "promptVi": "Con nào không ở trong ban nhạc?",
+   "img": "🎺",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐘"
+    },
+    {
+     "img": "🐓"
+    },
+    {
+     "img": "🐈"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "fairy"
+}
