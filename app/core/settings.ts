@@ -17,6 +17,8 @@ export interface Settings {
   whatsNewSeen: string;
   /** Cờ tính năng phụ huynh/chủ app đã bật/tắt khác mặc định. */
   flags: Record<string, boolean>;
+  /** Lần sửa cuối (ISO) — để Mã gia đình biết bản nào mới hơn khi đồng bộ. */
+  updatedAt: string;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -27,14 +29,16 @@ export const DEFAULT_SETTINGS: Settings = {
   lastBackupAt: null,
   whatsNewSeen: '',
   flags: {},
+  updatedAt: '',
 };
 
 let cache: Settings = structuredClone(DEFAULT_SETTINGS);
 
 /** Đọc từ kho vào bộ nhớ (initCore gọi). Thiếu khóa nào thì lấy mặc định. */
-export async function loadSettings(): Promise<Settings> {
+export async function loadSettings(announce = false): Promise<Settings> {
   const saved = (await get<Partial<Settings>>('settings')) ?? {};
   cache = { ...structuredClone(DEFAULT_SETTINGS), ...saved };
+  if (announce) emit('settings:changed', { keys: Object.keys(cache) });
   return getSettings();
 }
 
@@ -55,6 +59,7 @@ export async function updateSettings(patch: Partial<Settings>): Promise<Settings
   if (!keys.length) return getSettings();
   const next = { ...cache };
   for (const k of keys) (next as any)[k] = structuredClone(patch[k]);
+  next.updatedAt = new Date().toISOString();
   await put('settings', next);
   cache = next;
   emit('settings:changed', { keys });

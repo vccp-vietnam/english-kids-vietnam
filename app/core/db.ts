@@ -121,7 +121,7 @@ export async function dumpAll(): Promise<Dump> {
 }
 
 /** Thay toàn bộ dữ liệu bằng bản sao lưu, trong MỘT giao dịch: lỗi thì không mất gì. */
-export async function restoreAll(dump: Dump): Promise<void> {
+export async function restoreAll(dump: Dump, reason: 'restore' | 'sync' = 'restore'): Promise<void> {
   if (dump?.app !== 'vietkids' || typeof dump.stores !== 'object') throw new Error('Mã sao lưu không hợp lệ');
   const d = need();
   if (dump.dataVersion > d.version) throw new Error('Mã sao lưu từ bản app mới hơn, hãy cập nhật app trước');
@@ -143,7 +143,7 @@ export async function restoreAll(dump: Dump): Promise<void> {
     try { tx.abort(); } catch {}
     throw e;
   }
-  emit('data:replaced', { reason: 'restore' });
+  emit('data:replaced', { reason });
 }
 
 /** Xóa sạch dữ liệu gia đình (giữ cấu trúc kho). */

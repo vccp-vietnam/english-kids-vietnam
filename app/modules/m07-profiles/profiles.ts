@@ -22,6 +22,8 @@ export interface Child {
   placedAt: string | null;
   color: number;
   createdAt: string;
+  /** Lần sửa cuối (đồng bộ Mã gia đình lấy bản sửa sau cùng). */
+  updatedAt?: string;
 }
 
 export const cleanName = (n: string) => n.replace(/\s+/g, ' ').trim().slice(0, 20);
@@ -49,7 +51,7 @@ export async function addChild(c: { name: string; avatar: string; grade: Grade }
 export async function updateChild(id: string, patch: Partial<Pick<Child, 'name' | 'avatar' | 'grade' | 'level'>>): Promise<Child> {
   const c = await getChild(id);
   if (!c) throw new Error('Không thấy hồ sơ');
-  const next = { ...c, ...patch, ...(patch.name != null ? { name: cleanName(patch.name) || c.name } : {}) };
+  const next = { ...c, ...patch, ...(patch.name != null ? { name: cleanName(patch.name) || c.name } : {}), updatedAt: new Date().toISOString() };
   // Đổi lớp lên thì mức học theo lên, trừ khi phụ huynh tự đặt mức
   if (patch.grade && !patch.level && GRADES.indexOf(next.level) > GRADES.indexOf(patch.grade)) next.level = patch.grade;
   await db.put('children', next);
@@ -97,7 +99,7 @@ export function placeFrom(grade: Grade, atGrade: boolean[], atBelow: boolean[]):
 export async function savePlacement(id: string, level: Grade): Promise<void> {
   const c = await getChild(id);
   if (!c) return;
-  await db.put('children', { ...c, level, placedAt: new Date().toISOString() });
+  await db.put('children', { ...c, level, placedAt: new Date().toISOString(), updatedAt: new Date().toISOString() });
   emit('child:changed', { id, what: 'placed' });
 }
 

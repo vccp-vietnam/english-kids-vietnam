@@ -24,6 +24,7 @@ import '../modules/m13-parent/book.css';
 import { startInsights } from '../modules/m16-insights';
 import { GiftRoom, GiftButton, startGifts } from '../modules/m17-gifts';
 import { AskMia } from '../modules/m18-tutor';
+import { startSync, JoinFamily } from '../modules/m19-sync';
 import { Labs } from './labs';
 import { About } from './about';
 import { CopyrightNote, NotOriginalBanner } from './copyright';
@@ -33,7 +34,7 @@ import { OpenInBrowser, InAppBanner, IconTip } from './open-browser';
 import { usedToday, addUsed, grantExtra, overLimit } from './time';
 
 const base = import.meta.env.BASE_URL;
-const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/review/:grade/:k', '/math', '/library', '/library/:id', '/words', '/words/review', '/gifts', '/parent', '/labs', '/about', '/install', '/receive'];
+const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/review/:grade/:k', '/math', '/library', '/library/:id', '/words', '/words/review', '/gifts', '/parent', '/labs', '/about', '/install', '/receive', '/join', '/join/:code'];
 ROUTES.forEach((r) => addRoute(r, null, 'm14'));
 
 /** Cổng PIN mở 5 phút cho mỗi lần vào Sổ liên lạc. */
@@ -72,7 +73,8 @@ function App(p: { info: CoreInfo }) {
   const [, force] = useState(0);
   const s = useSettings();
   const [used, setUsed] = useState(0);
-  useEffect(() => { isSetUp().then(setSetUp); }, []);
+  // Dữ liệu được thay (nhập Mã gia đình, đồng bộ, khôi phục): xem lại đã thiết lập chưa, kể cả khi trang chưa kịp tải lại.
+  useEffect(() => { isSetUp().then(setSetUp); return on('data:replaced', () => { isSetUp().then(setSetUp); }); }, []);
 
   // Đếm phút dùng app (chỉ khi đang mở và đang ở khu của con).
   useEffect(() => {
@@ -85,28 +87,40 @@ function App(p: { info: CoreInfo }) {
   // Điều hướng mặc định.
   useEffect(() => {
     if (setUp === null || child === undefined) return;
-    if (!setUp && !['/setup', '/about', '/receive'].includes(path)) return navigate('/about', true);
+    if (!setUp && !['/setup', '/about', '/receive', '/join', '/join/:code'].includes(path)) return navigate('/about', true);
     if (setUp && path === '/receive') return navigate('/parent', true);
     if (setUp && (path === '/' || path === '/setup')) return navigate(child ? '/map' : '/who', true);
     // Mở lại app (biểu tượng, tab cũ): luôn bắt đầu từ bản đồ, không nhảy thẳng vào bài đang dở.
-    if (setUp && !launched && !['/labs', '/about', '/install', '/parent'].includes(path)) navigate(child ? '/map' : '/who', true);
+    if (setUp && !launched && !['/labs', '/about', '/install', '/parent', '/join', '/join/:code'].includes(path)) navigate(child ? '/map' : '/who', true);
     launched = true;
   }, [setUp, child, path]);
   if (setUp === null || child === undefined) return <div class="scr"><p class="muted">Loading…</p></div>;
 
   // Máy/trình duyệt chưa có dữ liệu mà đang ở trình duyệt nhúng: không cho tạo dữ liệu ở đây.
-  if (!setUp && isEmbedded()) return <div class="scr"><OpenInBrowser /></div>;
+  // Ngoại lệ: nhập Mã gia đình (dữ liệu được đồng bộ lên máy chủ nên không sợ mất).
+  if (!setUp && isEmbedded() && !path.startsWith('/join')) return <div class="scr"><OpenInBrowser onJoin={() => navigate('/join')} /></div>;
   const go = (to: string) => navigate(to);
   const pick = (c: Child) => { selectChild(c.id); setChild(c); go('/map'); };
   const needChild = (el: (c: Child) => any) => (child ? el(child) : (navigate('/who', true), null));
-  const kidArea = !['/receive', '/install', '/about', '/setup', '/who', '/add', '/parent', '/labs', '/place/:id'].includes(path);
+  const kidArea = !['/receive', '/join', '/join/:code', '/install', '/about', '/setup', '/who', '/add', '/parent', '/labs', '/place/:id'].includes(path);
   if (child && kidArea && overLimit(used, s.screenLimitMin)) return <Rest child={child} onMore={() => { grantExtra(child.id, 15, p.info.beta); setUsed(usedToday(child.id, p.info.beta)); }} />;
 
   switch (path) {
     case '/setup':
       return <div class="scr"><SetupWizard onDone={() => { setSetUp(true); navigate('/add', true); }} /></div>;
     case '/about':
-      return setUp ? <About onBack={() => back('/who')} /> : <About onStart={() => go('/setup')} onReceive={() => go('/receive')} />;
+      return setUp ? <About onBack={() => back('/who')} /> : <About onStart={() => go('/setup')} onReceive={() => go('/receive')} onJoin={() => go('/join')} />;
+    case '/join':
+    case '/join/:code':
+      // Máy đã có dữ liệu: nhập mã sẽ gộp dữ liệu → cần PIN bố mẹ.
+      if (setUp && Date.now() >= parentUntil)
+        return <div class="scr"><PinGate onUnlock={() => { parentUntil = Date.now() + 30 * 60_000; force((x) => x + 1); }} onCancel={() => back('/who')} /></div>;
+      return (
+        <div class="book">
+          <header><button class="bk-x" aria-label="Quay lại" onClick={() => back(setUp ? '/parent' : '/about')}>←</button><h2>Mã gia đình</h2></header>
+          <main><JoinFamily code={prm.code} fresh={!setUp} onDone={() => restartApp()} onCancel={() => back(setUp ? '/parent' : '/about')} /></main>
+        </div>
+      );
     case '/receive':
       return (
         <div class="book">
@@ -193,7 +207,7 @@ function InAppBannerWhenSetUp() {
   const info = await initCore();
   registerSfx(Object.fromEntries(['dung', 'sai', 'sao', 'cham'].map((k) => [k, `${base}media/test/sfx-${k}.mp3`])));
   setSfxEnabled(true);
-  startRewards(); startVocab(); startLog(); startInsights(); startGifts();
+  startRewards(); startVocab(); startLog(); startInsights(); startGifts(); startSync();
   // Chuyển sang màn hình khác (kể cả bấm ← hay nút Back của máy): ngắt mọi tiếng đang phát, trước khi màn mới kịp đọc.
   // Tắt màn hình không đổi màn hình nên bài nghe nền vẫn phát tiếp.
   on('route:changed', () => stopAll());

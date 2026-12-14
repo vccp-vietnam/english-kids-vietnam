@@ -1,5 +1,11 @@
 # Có gì mới
 
+## 14/12 — Một hồ sơ cho mọi trình duyệt: Mã gia đình
+- Mở link VietKids English từ Zalo, Facebook, Messenger, TikTok…: app hiện màn hình to mời mở bằng Chrome (Android) hoặc Safari (iPhone), có nút một chạm, 3 bước bấm ⋯ và mũi tên chỉ chỗ bấm. Lỡ học trong Zalo thì có dải nhắc nhỏ trên cùng.
+- Máy đã có biểu tượng Pu mà lại mở bằng tab trình duyệt: nhắc nhẹ "lần sau chạm biểu tượng Pu".
+- Mới: **Mã gia đình** (Sổ liên lạc → Mã gia đình). Bật một lần, rồi nhập mã (hoặc quét QR) ở Chrome, Brave, Safari, máy tính bảng… là cùng một hồ sơ: sao, ngọc, bài đã học, tủ quà tự đồng bộ hai chiều. Không cần đăng nhập. Dữ liệu khóa bằng chính mã trước khi gửi, không ai khác đọc được.
+- Hai nơi cùng học: app tự gộp, luôn giữ tiến độ cao hơn; hồ sơ cùng tên được coi là một bé.
+
 ## 14/12 — 1.0.1: dọn dẹp sau bản chính
 - Không đổi tính năng. Xóa 34 file giọng đọc cũ không còn bài nào dùng (bản đọc từ lẻ "p-…" của tiếng Anh lớp 1–2 và vài Unit lớp 4–5, đã thay bằng bản mới).
 - Bộ kiểm thử theo vai (Playwright) đưa vào repo ở tools/qa/e2e để phiên sau dùng lại.

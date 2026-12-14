@@ -17,7 +17,7 @@ export interface CoreEvents {
   /** Màn hình vừa chuyển. */
   'route:changed': { path: string };
   /** Dữ liệu vừa được thay toàn bộ (nhập mã sao lưu, xóa sạch). */
-  'data:replaced': { reason: 'restore' | 'reset' };
+  'data:replaced': { reason: 'restore' | 'reset' | 'sync' };
 }
 
 export type EventName = keyof CoreEvents;
