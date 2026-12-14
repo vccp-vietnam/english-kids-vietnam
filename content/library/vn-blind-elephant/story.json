@@ -1,0 +1,203 @@
+{
+ "id": "vn-blind-elephant",
+ "pack": "lib-vn-blind-elephant",
+ "title": "The Blind Men and the Elephant",
+ "titleVi": "Thầy bói xem voi",
+ "emoji": "🐘",
+ "level": "g1",
+ "origin": "Vietnamese fable \"Thay boi xem voi\"",
+ "originVi": "Truyện ngụ ngôn Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Look at the whole thing before you decide. Listen to others, too!",
+  "vi": "Hãy nhìn toàn bộ sự việc trước khi kết luận. Và lắng nghe người khác nữa!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "elephant",
+   "vi": "con voi",
+   "img": "🐘",
+   "audio": "audio/w-elephant.mp3"
+  },
+  {
+   "word": "trunk",
+   "vi": "cái vòi",
+   "img": "〰️",
+   "audio": "audio/w-trunk.mp3"
+  },
+  {
+   "word": "ear",
+   "vi": "cái tai",
+   "img": "👂",
+   "audio": "audio/w-ear.mp3"
+  },
+  {
+   "word": "leg",
+   "vi": "cái chân",
+   "img": "🦵",
+   "audio": "audio/w-leg.mp3"
+  },
+  {
+   "word": "tail",
+   "vi": "cái đuôi",
+   "img": "🧹",
+   "audio": "audio/w-tail.mp3"
+  },
+  {
+   "word": "argue",
+   "vi": "cãi nhau",
+   "img": "😤",
+   "audio": "audio/w-argue.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🧓 🧓 🧓 🧓 🧓 🐘+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Five blind men have never seen an elephant. One day, an elephant comes to town.",
+     "vi": "Năm ông thầy bói mù chưa từng biết con voi. Một hôm, có con voi đến phố.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧓 〰️ 🐘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The first man touches the trunk. \"An elephant is like a snake!\"",
+     "vi": "Ông thứ nhất sờ vòi. \"Con voi giống con rắn!\"",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧓 👂 🐘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The second man touches an ear. \"No, it is like a big fan!\"",
+     "vi": "Ông thứ hai sờ tai. \"Không, nó như cái quạt to!\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧓 🦵 🐘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The third touches a leg. \"It is like a tree!\"",
+     "vi": "Ông thứ ba sờ chân. \"Nó như cái cột đình!\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧓 🧹 🐘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The fourth touches the tail. \"It is like a broom!\"",
+     "vi": "Ông thứ tư sờ đuôi. \"Nó như cái chổi sể!\"",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧓 🧓 🧓 🧓 ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They argue and argue. Nobody listens.",
+     "vi": "Các ông cãi nhau mãi. Chẳng ai chịu nghe ai.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧒 🐘 🧓 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A child laughs. \"You are all a little right. An elephant has all those parts!\"",
+     "vi": "Một em bé cười. \"Các ông đều đúng một chút. Con voi có đủ những thứ ấy!\"",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-blind-elephant-q1",
+   "type": "choice",
+   "prompt": "What does the first man touch?",
+   "promptVi": "Ông thứ nhất sờ vào đâu?",
+   "img": "🐘",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The trunk."
+    },
+    {
+     "text": "The tail."
+    },
+    {
+     "text": "An ear."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-blind-elephant-q2",
+   "type": "choice",
+   "prompt": "What is the tail like?",
+   "promptVi": "Cái đuôi giống cái gì?",
+   "img": "🧹",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A broom."
+    },
+    {
+     "text": "A tree."
+    },
+    {
+     "text": "A fan."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-blind-elephant-q3",
+   "type": "choice",
+   "prompt": "Why are they wrong?",
+   "promptVi": "Vì sao các ông sai?",
+   "img": "🤔",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The elephant runs away."
+    },
+    {
+     "text": "They are sleepy."
+    },
+    {
+     "text": "Each one touches only one part."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "vn"
+}

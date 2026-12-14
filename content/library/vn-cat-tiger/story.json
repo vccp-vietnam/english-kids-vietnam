@@ -1,0 +1,203 @@
+{
+ "id": "vn-cat-tiger",
+ "pack": "lib-vn-cat-tiger",
+ "title": "The Cat Teaches the Tiger",
+ "titleVi": "Mèo dạy hổ",
+ "emoji": "🐯",
+ "level": "k",
+ "origin": "Vietnamese folk tale \"Meo day ho\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A good teacher is wise. A good student is kind and thankful.",
+  "vi": "Thầy giỏi thì khôn ngoan. Trò ngoan thì tử tế và biết ơn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "cat",
+   "vi": "con mèo",
+   "img": "🐱",
+   "audio": "audio/w-cat.mp3"
+  },
+  {
+   "word": "tiger",
+   "vi": "con hổ",
+   "img": "🐯",
+   "audio": "audio/w-tiger.mp3"
+  },
+  {
+   "word": "teach",
+   "vi": "dạy",
+   "img": "👩‍🏫",
+   "audio": "audio/w-teach.mp3"
+  },
+  {
+   "word": "jump",
+   "vi": "nhảy",
+   "img": "🦘",
+   "audio": "audio/w-jump.mp3"
+  },
+  {
+   "word": "climb",
+   "vi": "leo",
+   "img": "🧗",
+   "audio": "audio/w-climb.mp3"
+  },
+  {
+   "word": "tree",
+   "vi": "cái cây",
+   "img": "🌳",
+   "audio": "audio/w-tree.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🐯+ 🐱- ~🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, Tiger is big but clumsy. Cat is a great hunter.",
+     "vi": "Ngày xưa, Hổ to xác mà vụng về. Mèo săn mồi rất giỏi.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐯 🐱 ~🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Please teach me, Cat!\" says Tiger.",
+     "vi": "\"Mèo ơi, dạy tôi với!\" Hổ nói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐱 🦘 🐯 🦘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Cat teaches Tiger to hide, to jump and to run.",
+     "vi": "Mèo dạy Hổ rình, vồ và chạy.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐯+ ~😈 🐱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tiger learns it all. Then he thinks, \"Now I can eat Cat!\"",
+     "vi": "Hổ học hết. Rồi Hổ nghĩ: \"Giờ ta ăn thịt Mèo được rồi!\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐯 🐱 🌳+ ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tiger jumps at Cat. But Cat runs up a tree!",
+     "vi": "Hổ vồ Mèo. Nhưng Mèo trèo vụt lên cây!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🌳+ 🐱 🐯 ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"You didn't teach me to climb!\" roars Tiger.",
+     "vi": "\"Sao Mèo không dạy tôi leo cây?\" Hổ gầm lên.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🌳 🐱 ~😏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"A good teacher keeps one trick for safety!\" says Cat.",
+     "vi": "\"Thầy khôn phải giữ lại một miếng để phòng thân!\" Mèo nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-cat-tiger-q1",
+   "type": "choice",
+   "prompt": "What does Tiger ask Cat to do?",
+   "promptVi": "Hổ nhờ Mèo làm gì?",
+   "img": "🐯",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Sing."
+    },
+    {
+     "text": "Cook for him."
+    },
+    {
+     "text": "Teach him."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-cat-tiger-q2",
+   "type": "choice",
+   "prompt": "Where does Cat run?",
+   "promptVi": "Mèo chạy đi đâu?",
+   "img": "🌳",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Up a tree."
+    },
+    {
+     "text": "Into a river."
+    },
+    {
+     "text": "Into a house."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-cat-tiger-q3",
+   "type": "choice",
+   "prompt": "What doesn't Cat teach Tiger?",
+   "promptVi": "Mèo không dạy Hổ điều gì?",
+   "img": "🧗",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "To run."
+    },
+    {
+     "text": "To climb."
+    },
+    {
+     "text": "To jump."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "vn"
+}

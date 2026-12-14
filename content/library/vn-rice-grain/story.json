@@ -1,0 +1,209 @@
+{
+ "id": "vn-rice-grain",
+ "pack": "lib-vn-rice-grain",
+ "title": "Why Rice Grains Are Small",
+ "titleVi": "Sự tích cây lúa",
+ "emoji": "🌾",
+ "level": "g2",
+ "origin": "Vietnamese folk tale \"Su tich cay lua\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Food comes from hard work. Respect farmers and never waste rice.",
+  "vi": "Thức ăn đến từ lao động vất vả. Hãy quý người nông dân và đừng lãng phí hạt gạo.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rice",
+   "vi": "lúa gạo",
+   "img": "🌾",
+   "audio": "audio/w-rice.mp3"
+  },
+  {
+   "word": "grain",
+   "vi": "hạt",
+   "img": "🍚",
+   "audio": "audio/w-grain.mp3"
+  },
+  {
+   "word": "field",
+   "vi": "cánh đồng",
+   "img": "🌾",
+   "audio": "audio/w-field.mp3"
+  },
+  {
+   "word": "harvest",
+   "vi": "gặt hái",
+   "img": "🧺",
+   "audio": "audio/w-harvest.mp3"
+  },
+  {
+   "word": "lazy",
+   "vi": "lười biếng",
+   "img": "😴",
+   "audio": "audio/w-lazy.mp3"
+  },
+  {
+   "word": "farmer",
+   "vi": "nông dân",
+   "img": "👨‍🌾",
+   "audio": "audio/w-farmer.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "🌾+ 🍚+ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, rice grains are as big as melons.",
+     "vi": "Ngày xưa, hạt lúa to bằng quả bưởi.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🍚+ 🏠 🧑 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When the rice is ready, the grains roll into people's homes by themselves!",
+     "vi": "Khi lúa chín, hạt lúa tự lăn về nhà mọi người!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👩 🏠 🧹 ~😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, a lazy woman has not cleaned her house.",
+     "vi": "Một hôm, có một người đàn bà lười biếng chưa quét dọn nhà cửa.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🍚+ 🏠 👩 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A rice grain rolls in. \"Not yet! Go away!\" she shouts.",
+     "vi": "Một hạt lúa lăn vào. \"Chưa được! Đi ra!\" bà ta quát.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She hits it with her broom.",
+     "vi": "Bà ta lấy chổi đập vào hạt lúa.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🍚- 🍚- 🍚- 💥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Crack! The big grain breaks into many tiny pieces.",
+     "vi": "Rắc! Hạt lúa to vỡ thành nhiều mảnh nhỏ.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🍚- ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"From now on, you must go to the field and get us yourselves!\" say the grains.",
+     "vi": "\"Từ nay, người phải ra đồng mà gặt lấy!\" những hạt lúa nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👨‍🌾 👩‍🌾 🌾 🧺 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That is why farmers work so hard to harvest the tiny rice.",
+     "vi": "Vì thế người nông dân phải vất vả gặt những hạt lúa bé nhỏ.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-rice-grain-q1",
+   "type": "choice",
+   "prompt": "How big are rice grains long ago?",
+   "promptVi": "Ngày xưa hạt lúa to bằng gì?",
+   "img": "🍚",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "As big as ants."
+    },
+    {
+     "text": "As big as melons."
+    },
+    {
+     "text": "As big as a car."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-rice-grain-q2",
+   "type": "choice",
+   "prompt": "What does the lazy woman do?",
+   "promptVi": "Người đàn bà lười làm gì?",
+   "img": "🧹",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Cooks it."
+    },
+    {
+     "text": "Hits the grain with a broom."
+    },
+    {
+     "text": "Plants it."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-rice-grain-q3",
+   "type": "choice",
+   "prompt": "Who harvests the rice now?",
+   "promptVi": "Bây giờ ai gặt lúa?",
+   "img": "👨‍🌾",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Birds."
+    },
+    {
+     "text": "The rice itself."
+    },
+    {
+     "text": "Farmers."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "vn"
+}

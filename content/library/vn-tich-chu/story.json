@@ -1,0 +1,203 @@
+{
+ "id": "vn-tich-chu",
+ "pack": "lib-vn-tich-chu",
+ "title": "Tich Chu and Grandma",
+ "titleVi": "Sự tích Tích Chu",
+ "emoji": "🕊️",
+ "level": "g1",
+ "origin": "Vietnamese folk tale \"Tich Chu\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Love and care for the people who love you, before it is too late.",
+  "vi": "Hãy yêu thương, chăm sóc người thân khi còn có thể.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "grandma",
+   "vi": "bà",
+   "img": "👵",
+   "audio": "audio/w-grandma.mp3"
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "thirsty",
+   "vi": "khát",
+   "img": "🥵",
+   "audio": "audio/w-thirsty.mp3"
+  },
+  {
+   "word": "bird",
+   "vi": "con chim",
+   "img": "🕊️",
+   "audio": "audio/w-bird.mp3"
+  },
+  {
+   "word": "fairy",
+   "vi": "bà tiên",
+   "img": "🧚",
+   "audio": "audio/w-fairy.mp3"
+  },
+  {
+   "word": "love",
+   "vi": "yêu thương",
+   "img": "💕",
+   "audio": "audio/w-love.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👵 👦 💕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tich Chu lives with his grandma. She loves him very much.",
+     "vi": "Tích Chu sống với bà. Bà rất thương cậu.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👦 ⚽ 👵 ~😔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But Tich Chu only wants to play. He forgets about Grandma.",
+     "vi": "Nhưng Tích Chu chỉ mải chơi. Cậu quên cả bà.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "👵 🛏️ ~🥵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One hot day, Grandma is sick. \"Water, please,\" she says. Nobody hears.",
+     "vi": "Một ngày nóng nực, bà bị ốm. \"Cho bà ngụm nước,\" bà nói. Không ai nghe thấy.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "^🕊️+ 👦 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandma turns into a bird and flies away. \"Grandma, come back!\"",
+     "vi": "Bà hóa thành chim và bay đi. \"Bà ơi, bà về đi!\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧚+ 👦 ~🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A fairy says, \"Bring water from the far mountain. Then Grandma can come back.\"",
+     "vi": "Bà tiên nói: \"Hãy lấy nước suối tiên ở ngọn núi xa. Bà sẽ trở về.\"",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "👦 ⛰️+ 💧 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tich Chu walks for many days. He finds the magic water.",
+     "vi": "Tích Chu đi nhiều ngày. Cậu tìm được nước suối tiên.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🕊️ 💧 👵 👦 ~💕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The bird drinks it and becomes Grandma again. Now Tich Chu takes good care of her.",
+     "vi": "Chim uống nước và hóa lại thành bà. Từ đó Tích Chu chăm sóc bà thật chu đáo.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-tich-chu-q1",
+   "type": "choice",
+   "prompt": "Who does Tich Chu live with?",
+   "promptVi": "Tích Chu sống với ai?",
+   "img": "👵",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A fairy."
+    },
+    {
+     "text": "His grandma."
+    },
+    {
+     "text": "A king."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-tich-chu-q2",
+   "type": "choice",
+   "prompt": "What does Grandma turn into?",
+   "promptVi": "Bà hóa thành gì?",
+   "img": "🕊️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A tree."
+    },
+    {
+     "text": "A fish."
+    },
+    {
+     "text": "A bird."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-tich-chu-q3",
+   "type": "choice",
+   "prompt": "What does Tich Chu bring back?",
+   "promptVi": "Tích Chu mang về gì?",
+   "img": "💧",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Magic water."
+    },
+    {
+     "text": "A cake."
+    },
+    {
+     "text": "Gold."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "vn"
+}

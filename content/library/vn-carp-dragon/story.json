@@ -1,0 +1,203 @@
+{
+ "id": "vn-carp-dragon",
+ "pack": "lib-vn-carp-dragon",
+ "title": "The Carp Becomes a Dragon",
+ "titleVi": "Cá chép hóa rồng",
+ "emoji": "🐉",
+ "level": "k",
+ "origin": "Vietnamese folk tale \"Ca chep hoa rong\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Never give up. Hard work can help you reach your dream!",
+  "vi": "Đừng bỏ cuộc. Chăm chỉ sẽ giúp con chạm tới ước mơ!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "carp",
+   "vi": "cá chép",
+   "img": "🐟",
+   "audio": "audio/w-carp.mp3"
+  },
+  {
+   "word": "dragon",
+   "vi": "con rồng",
+   "img": "🐉",
+   "audio": "audio/w-dragon.mp3"
+  },
+  {
+   "word": "jump",
+   "vi": "nhảy",
+   "img": "🦘",
+   "audio": "audio/w-jump.mp3"
+  },
+  {
+   "word": "waterfall",
+   "vi": "thác nước",
+   "img": "💦",
+   "audio": "audio/w-waterfall.mp3"
+  },
+  {
+   "word": "try",
+   "vi": "cố gắng",
+   "img": "💪",
+   "audio": "audio/w-try.mp3"
+  },
+  {
+   "word": "dream",
+   "vi": "ước mơ",
+   "img": "✨",
+   "audio": "audio/w-dream.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "🐟 🐟 🐟 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Many little carp swim in the river.",
+     "vi": "Nhiều chú cá chép nhỏ bơi trong sông.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "💦+ 🐟 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They come to a very tall waterfall.",
+     "vi": "Chúng đến một thác nước rất cao.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "💦+ ^✨ ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"If you jump to the top, you can become a dragon!\"",
+     "vi": "\"Ai nhảy được lên đỉnh thác sẽ hóa thành rồng!\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐟 💦 ~😣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jump! Splash! They fall down. Many fish give up.",
+     "vi": "Nhảy! Tõm! Chúng rơi xuống. Nhiều chú cá bỏ cuộc.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐟+ 💦 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One little carp tries again and again.",
+     "vi": "Một chú cá chép nhỏ cố gắng lần nữa, lần nữa.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "💦 🐟 ^✨ ~🦘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, one big jump. He reaches the top!",
+     "vi": "Cuối cùng, một cú nhảy thật cao. Cá lên tới đỉnh thác!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "^🐉+ ^✨ ^☁️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He becomes a beautiful dragon and flies into the sky!",
+     "vi": "Cá hóa thành một con rồng đẹp và bay lên trời!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-carp-dragon-q1",
+   "type": "choice",
+   "prompt": "Where do the carp come to?",
+   "promptVi": "Đàn cá chép bơi đến đâu?",
+   "img": "💦",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A tree."
+    },
+    {
+     "text": "A house."
+    },
+    {
+     "text": "A tall waterfall."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-carp-dragon-q2",
+   "type": "choice",
+   "prompt": "What does the little carp do?",
+   "promptVi": "Chú cá chép nhỏ làm gì?",
+   "img": "🐟",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "He tries again and again."
+    },
+    {
+     "text": "He sleeps."
+    },
+    {
+     "text": "He goes home."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-carp-dragon-q3",
+   "type": "choice",
+   "prompt": "What does he become?",
+   "promptVi": "Chú cá hóa thành gì?",
+   "img": "✨",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐉"
+    },
+    {
+     "img": "🐢"
+    },
+    {
+     "img": "🐦"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "vn"
+}

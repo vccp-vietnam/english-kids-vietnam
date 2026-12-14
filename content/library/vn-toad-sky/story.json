@@ -1,0 +1,203 @@
+{
+ "id": "vn-toad-sky",
+ "pack": "lib-vn-toad-sky",
+ "title": "The Toad Sues the Sky",
+ "titleVi": "Cóc kiện trời",
+ "emoji": "🐸",
+ "level": "g1",
+ "origin": "Vietnamese folk tale \"Coc kien troi\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Working together, even small friends can do big things.",
+  "vi": "Khi đoàn kết, những người bạn nhỏ cũng làm được việc lớn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "toad",
+   "vi": "con cóc",
+   "img": "🐸",
+   "audio": "audio/w-toad.mp3"
+  },
+  {
+   "word": "rain",
+   "vi": "mưa",
+   "img": "🌧️",
+   "audio": "audio/w-rain.mp3"
+  },
+  {
+   "word": "dry",
+   "vi": "khô hạn",
+   "img": "🏜️",
+   "audio": "audio/w-dry.mp3"
+  },
+  {
+   "word": "drum",
+   "vi": "cái trống",
+   "img": "🥁",
+   "audio": "audio/w-drum.mp3"
+  },
+  {
+   "word": "fox",
+   "vi": "con cáo",
+   "img": "🦊",
+   "audio": "audio/w-fox.mp3"
+  },
+  {
+   "word": "bee",
+   "vi": "con ong",
+   "img": "🐝",
+   "audio": "audio/w-bee.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "desert",
+   "art": "🏜️ ^☀️+ 🌾- ~🥵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There is no rain for a long time. The fields are dry. Animals are thirsty.",
+     "vi": "Lâu lắm trời không mưa. Ruộng đồng nứt nẻ. Muông thú khát khô.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "desert",
+   "art": "🐸 ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Little Toad says, \"I will go to the Sky King and ask for rain!\"",
+     "vi": "Cóc nhỏ nói: \"Tôi sẽ lên kiện Trời, đòi mưa!\"",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "desert",
+   "art": "🐸 🐝 🦊 🐻 🐯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the way, Bee, Fox, Bear and Tiger join him.",
+     "vi": "Dọc đường, Ong, Cáo, Gấu và Cọp đi theo.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "🏯+ 🥁 🐸 ^☁️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At the Sky Palace, Toad beats the big drum. Boom! Boom!",
+     "vi": "Đến cửa nhà Trời, Cóc đánh ba hồi trống. Tùng! Tùng!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "🐓 🦊 🐝 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The Sky King sends his soldiers. But Fox, Bee, Bear and Tiger chase them away!",
+     "vi": "Trời sai quân ra bắt. Nhưng Cáo, Ong, Gấu, Cọp đuổi chạy hết!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "👴 🐸 ~😅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The Sky King says, \"OK, OK! I will send rain right now!\"",
+     "vi": "Trời nói: \"Được rồi, được rồi! Ta cho mưa xuống ngay!\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^🌧️ 🐸 🌾+ ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Rain falls. Now, when the toad croaks, rain comes soon.",
+     "vi": "Mưa rơi. Từ đó, hễ cóc nghiến răng là trời sắp mưa.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-toad-sky-q1",
+   "type": "choice",
+   "prompt": "Why does Toad go to the Sky King?",
+   "promptVi": "Vì sao Cóc lên kiện Trời?",
+   "img": "🐸",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "To ask for rain."
+    },
+    {
+     "text": "To play."
+    },
+    {
+     "text": "To ask for gold."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-toad-sky-q2",
+   "type": "choice",
+   "prompt": "What does Toad beat?",
+   "promptVi": "Cóc đánh gì?",
+   "img": "🥁",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A pot."
+    },
+    {
+     "text": "A bell."
+    },
+    {
+     "text": "A drum."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-toad-sky-q3",
+   "type": "choice",
+   "prompt": "What happens when the toad croaks?",
+   "promptVi": "Khi cóc kêu thì sao?",
+   "img": "🌧️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The sun sets."
+    },
+    {
+     "text": "Rain comes soon."
+    },
+    {
+     "text": "It snows."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "vn"
+}

@@ -1,0 +1,203 @@
+{
+ "id": "vn-cuoi",
+ "pack": "lib-vn-cuoi",
+ "title": "Cuoi on the Moon",
+ "titleVi": "Chú Cuội cung trăng",
+ "emoji": "🌕",
+ "level": "g1",
+ "origin": "Vietnamese folk tale \"Chu Cuoi\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Remember what you are told, and follow the rules carefully.",
+  "vi": "Hãy nhớ lời dặn và làm theo cẩn thận.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "moon",
+   "vi": "Mặt Trăng",
+   "img": "🌕",
+   "audio": "audio/w-moon.mp3"
+  },
+  {
+   "word": "tree",
+   "vi": "cây đa",
+   "img": "🌳",
+   "audio": "audio/w-tree.mp3"
+  },
+  {
+   "word": "magic",
+   "vi": "thần kỳ",
+   "img": "✨",
+   "audio": "audio/w-magic.mp3"
+  },
+  {
+   "word": "leaf",
+   "vi": "lá cây",
+   "img": "🍃",
+   "audio": "audio/w-leaf.mp3"
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "Mid-Autumn",
+   "vi": "Trung thu",
+   "img": "🏮",
+   "audio": "audio/w-mid-autumn.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "👨 🌳+ 🐯-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Cuoi is a woodcutter. One day, he sees a magic banyan tree.",
+     "vi": "Cuội là chàng tiều phu. Một hôm, chàng thấy một cây đa thần.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🌳 🍃 ✨ 🧑 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Its leaves can make sick people well!",
+     "vi": "Lá cây chữa lành được bệnh!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👨 🌳 👩 ~☝️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Cuoi plants it at home. He tells his wife, \"Only water it with clean water!\"",
+     "vi": "Cuội đem cây về trồng. Chàng dặn vợ: \"Chỉ tưới cây bằng nước sạch thôi nhé!\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👩 💧 🌳 ~😥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But his wife forgets. She pours dirty water on the tree.",
+     "vi": "Nhưng vợ Cuội quên. Nàng tưới nước bẩn vào gốc cây.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "🌳 ^☁️ 👨 ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The tree starts to fly up to the sky! Cuoi grabs its roots.",
+     "vi": "Cây đa bỗng bay lên trời! Cuội níu lấy rễ cây.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^🌕+ 🌳 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Up, up, up! Cuoi and the tree land on the Moon.",
+     "vi": "Lên, lên, lên mãi! Cuội và cây đa bay lên cung trăng.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^🌕 🏮 🧒 👧 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At the Mid-Autumn Festival, look up. Can you see Cuoi under his tree?",
+     "vi": "Tết Trung thu, con hãy ngước nhìn. Con có thấy chú Cuội ngồi gốc cây đa không?",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-cuoi-q1",
+   "type": "choice",
+   "prompt": "What can the magic leaves do?",
+   "promptVi": "Lá cây đa thần làm được gì?",
+   "img": "🍃",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Make gold."
+    },
+    {
+     "text": "Sing."
+    },
+    {
+     "text": "Make sick people well."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-cuoi-q2",
+   "type": "choice",
+   "prompt": "What does Cuoi's wife forget?",
+   "promptVi": "Vợ Cuội quên điều gì?",
+   "img": "💧",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "To sleep."
+    },
+    {
+     "text": "To cook."
+    },
+    {
+     "text": "To use clean water."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-cuoi-q3",
+   "type": "choice",
+   "prompt": "Where does Cuoi go?",
+   "promptVi": "Cuội bay đi đâu?",
+   "img": "🌕",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "To the Moon."
+    },
+    {
+     "text": "To the forest."
+    },
+    {
+     "text": "To the sea."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "vn"
+}

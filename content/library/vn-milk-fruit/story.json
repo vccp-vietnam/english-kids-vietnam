@@ -1,0 +1,203 @@
+{
+ "id": "vn-milk-fruit",
+ "pack": "lib-vn-milk-fruit",
+ "title": "The Milk Fruit Tree",
+ "titleVi": "Sự tích cây vú sữa",
+ "emoji": "🍏",
+ "level": "g2",
+ "origin": "Vietnamese folk tale \"Su tich cay vu sua\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A mother's love is endless. Love your parents and come home to them.",
+  "vi": "Tình mẹ bao la. Hãy yêu thương cha mẹ và luôn trở về bên mẹ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "mother",
+   "vi": "người mẹ",
+   "img": "👩",
+   "audio": "audio/w-mother.mp3"
+  },
+  {
+   "word": "fruit",
+   "vi": "quả",
+   "img": "🍏",
+   "audio": "audio/w-fruit.mp3"
+  },
+  {
+   "word": "milk",
+   "vi": "sữa",
+   "img": "🥛",
+   "audio": "audio/w-milk.mp3"
+  },
+  {
+   "word": "tree",
+   "vi": "cái cây",
+   "img": "🌳",
+   "audio": "audio/w-tree.mp3"
+  },
+  {
+   "word": "wait",
+   "vi": "chờ đợi",
+   "img": "⏳",
+   "audio": "audio/w-wait.mp3"
+  },
+  {
+   "word": "home",
+   "vi": "nhà",
+   "img": "🏠",
+   "audio": "audio/w-home.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👩 👦 🏠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A boy lives with his mother. He is naughty and runs away from home.",
+     "vi": "Có một cậu bé sống cùng mẹ. Cậu ham chơi, bỏ nhà đi.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👩 🚪 ⏳ ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "His mother waits and waits for him. She grows sad and weak.",
+     "vi": "Mẹ cậu chờ mãi, chờ mãi. Bà buồn rầu, yếu dần.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👦 🥶 🍂 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, the boy is cold and hungry. He runs home. \"Mom!\"",
+     "vi": "Một hôm, cậu vừa đói vừa rét. Cậu chạy về nhà. \"Mẹ ơi!\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🏠 🌳+ 👦 ~😭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But his mother is gone. There is only a tree in the garden.",
+     "vi": "Nhưng mẹ không còn nữa. Trong vườn chỉ có một cái cây.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🌳 🍏+ 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A round, green fruit falls into his hands.",
+     "vi": "Một quả tròn, màu xanh rơi vào tay cậu.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🍏 🥛 👦 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He tastes it. The juice is white and sweet, like mother's milk!",
+     "vi": "Cậu nếm thử. Dòng nước trắng ngọt như sữa mẹ!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🌳+ 🍃 👦 ~💕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The leaves look like his mother's hands. He hugs the tree. He will never leave again.",
+     "vi": "Lá cây như bàn tay mẹ. Cậu ôm lấy cây. Cậu sẽ không bao giờ bỏ đi nữa.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-milk-fruit-q1",
+   "type": "choice",
+   "prompt": "Why does the mother grow sad?",
+   "promptVi": "Vì sao người mẹ buồn?",
+   "img": "👩",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It rains."
+    },
+    {
+     "text": "Her son runs away."
+    },
+    {
+     "text": "She is hungry."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-milk-fruit-q2",
+   "type": "choice",
+   "prompt": "What is the fruit's juice like?",
+   "promptVi": "Nước của quả giống gì?",
+   "img": "🥛",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Juice."
+    },
+    {
+     "text": "Mother's milk."
+    },
+    {
+     "text": "Tea."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-milk-fruit-q3",
+   "type": "choice",
+   "prompt": "What does the boy learn?",
+   "promptVi": "Cậu bé hiểu ra điều gì?",
+   "img": "💕",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "To run faster."
+    },
+    {
+     "text": "To climb trees."
+    },
+    {
+     "text": "To love his mother and stay home."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "vn"
+}

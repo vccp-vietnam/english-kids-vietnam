@@ -1,0 +1,203 @@
+{
+ "id": "vn-snail-fairy",
+ "pack": "lib-vn-snail-fairy",
+ "title": "The Snail Fairy",
+ "titleVi": "Nàng tiên Ốc",
+ "emoji": "🐚",
+ "level": "g1",
+ "origin": "Vietnamese folk tale \"Nang tien Oc\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Be kind to small creatures. Kindness comes back to you.",
+  "vi": "Hãy thương yêu cả những con vật bé nhỏ. Lòng tốt sẽ được đền đáp.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "snail",
+   "vi": "con ốc",
+   "img": "🐚",
+   "audio": "audio/w-snail.mp3"
+  },
+  {
+   "word": "fairy",
+   "vi": "nàng tiên",
+   "img": "🧚",
+   "audio": "audio/w-fairy.mp3"
+  },
+  {
+   "word": "jar",
+   "vi": "cái chum",
+   "img": "🏺",
+   "audio": "audio/w-jar.mp3"
+  },
+  {
+   "word": "cook",
+   "vi": "nấu cơm",
+   "img": "🍚",
+   "audio": "audio/w-cook.mp3"
+  },
+  {
+   "word": "clean",
+   "vi": "dọn dẹp",
+   "img": "🧹",
+   "audio": "audio/w-clean.mp3"
+  },
+  {
+   "word": "shell",
+   "vi": "vỏ ốc",
+   "img": "🐌",
+   "audio": "audio/w-shell.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👵 🏞️ 🐚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A poor old woman catches a beautiful snail in the field.",
+     "vi": "Một bà lão nghèo bắt được con ốc xinh xinh ngoài đồng.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👵 🏺 🐚 ~💕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She doesn't eat it. She puts it in a water jar.",
+     "vi": "Bà không nỡ ăn. Bà thả ốc vào chum nước.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👵 🍚 🧹 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Every day, she comes home. The house is clean, and rice is cooked!",
+     "vi": "Ngày nào đi làm về, nhà cửa cũng sạch sẽ, cơm nước đã nấu sẵn!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👵 🚪 👀 🏺",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, she hides behind the door to watch.",
+     "vi": "Một hôm, bà rình sau cánh cửa.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🏺 🧚+ ✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A lovely girl comes out of the snail shell!",
+     "vi": "Một nàng tiên xinh đẹp bước ra từ vỏ ốc!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👵 🐚 🔨 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The old woman breaks the empty shell. Now the girl can stay.",
+     "vi": "Bà lão đập vỡ vỏ ốc. Nàng tiên ở lại.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👵 🧚 🏠 ~💕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They live together like mother and daughter, happy forever.",
+     "vi": "Hai mẹ con sống bên nhau hạnh phúc mãi mãi.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-snail-fairy-q1",
+   "type": "choice",
+   "prompt": "Where does the woman put the snail?",
+   "promptVi": "Bà lão thả ốc vào đâu?",
+   "img": "🏺",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "In a pot."
+    },
+    {
+     "text": "In a water jar."
+    },
+    {
+     "text": "In the river."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-snail-fairy-q2",
+   "type": "choice",
+   "prompt": "Who cleans the house?",
+   "promptVi": "Ai dọn nhà cho bà?",
+   "img": "🧚",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A neighbor."
+    },
+    {
+     "text": "A cat."
+    },
+    {
+     "text": "The snail fairy."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-snail-fairy-q3",
+   "type": "choice",
+   "prompt": "How do they live at the end?",
+   "promptVi": "Cuối truyện họ sống thế nào?",
+   "img": "💕",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Far apart."
+    },
+    {
+     "text": "Like mother and daughter."
+    },
+    {
+     "text": "As enemies."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "vn"
+}
