@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 7488 file, 190 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 8002 file, 194 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -10,6 +10,7 @@
 | 0.19 | content/english/g1-u2-dining-room/audio/ps-cup.mp3 | cup | kah kah and carpet |
 | 0.22 | content/english/g2-u7-kitchen/audio/ps-juice.mp3 | juice | juh juh juhus |
 | 0.22 | content/library/h-wait-turn/audio/w-fair.mp3 | fair | there |
+| 0.22 | content/library/so-rules/audio/w-fair.mp3 | fair | there |
 | 0.25 | content/library/s-plants-need/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/s-wind/audio/w-air.mp3 | air | there |
 | 0.25 | content/math/m-g2-kg-litres/audio/w-weigh.mp3 | weigh | way |
@@ -38,6 +39,7 @@
 | 0.44 | content/english/g3-u13-my-house/audio/p-the.mp3 | the | though |
 | 0.44 | content/english/g4-u14-daily-activities/audio/p-sock.mp3 | sock | snark |
 | 0.44 | content/english/g5-u8-in-our-classroom/audio/w-wall.mp3 | wall | while |
+| 0.44 | content/library/n-camouflage/audio/w-spot.mp3 | spot | smart |
 | 0.44 | content/library/s-bugs/audio/w-bee.mp3 | bee | abideh |
 | 0.44 | content/library/s-hot-cold/audio/w-melt.mp3 | melt | mount |
 | 0.44 | content/math/m-g2-time/audio/w-hour.mp3 | hour | tower |
@@ -144,7 +146,9 @@
 | 0.67 | content/library/h-new-friend/audio/w-new.mp3 | new | now |
 | 0.67 | content/library/h-wash-hands/audio/w-soap.mp3 | soap | snope |
 | 0.67 | content/library/lion-mouse/audio/w-net.mp3 | net | nat |
+| 0.67 | content/library/n-birds-nest/audio/w-egg.mp3 | egg | zeg |
 | 0.67 | content/library/n-coral/audio/w-coral.mp3 | coral | coro |
+| 0.67 | content/library/n-garden/audio/w-weed.mp3 | weed | weird |
 | 0.67 | content/library/r-busy-day/audio/w-bed.mp3 | bed | bad |
 | 0.67 | content/library/r-lucky-hungry/audio/w-egg.mp3 | egg | zeg |
 | 0.67 | content/library/r-my-face/audio/w-nose.mp3 | nose | knows |
