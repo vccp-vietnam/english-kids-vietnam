@@ -10,7 +10,7 @@ const ROWS: [string, string, string][] = [
   ['Toán bằng tiếng Anh', 'Kiến thức theo bài Toán 1–5 bộ "Kết nối tri thức với cuộc sống"', 'Chia theo 8 mạch: Số, Phép tính, Phân số, Hình, Đo lường, Thời gian, Vị trí, Biểu đồ. Con học Toán ở trường bài nào thì làm quen thuật ngữ, mẫu câu tiếng Anh của bài đó.'],
 ];
 
-export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?: () => void }) {
+export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?: () => void; onShare?: () => void }) {
   return (
     <div class="book about">
       <header>
@@ -66,6 +66,14 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
             <li>Giọng đọc Kokoro (Apache 2.0), phông Baloo 2 và Nunito (SIL OFL 1.1), thư viện Preact, idb, jsQR, qrcode-generator: dùng đúng giấy phép của tác giả.</li>
           </ul>
         </section>
+
+        {p.onShare && (
+          <section class="bk-card">
+            <h3>📤 Giới thiệu cho bạn bè</h3>
+            <p>Có mã QR để bạn bè quét là vào học, cùng nút sao chép link và gửi qua Zalo, Facebook.</p>
+            <button class="bk-btn ghost" onClick={p.onShare}>Mở mã QR chia sẻ app</button>
+          </section>
+        )}
 
         {p.onStart && <button class="bk-btn about-go" onClick={p.onStart}>Bắt đầu cho con học ➜</button>}
         {p.onReceive && <button class="bk-btn ghost" onClick={p.onReceive}>📲 Đã dùng VietKids English ở máy hoặc trình duyệt khác? Nhận dữ liệu sang đây</button>}

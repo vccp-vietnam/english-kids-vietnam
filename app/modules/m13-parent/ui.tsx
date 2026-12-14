@@ -1,5 +1,6 @@
 /** Sổ liên lạc (M13): khu phụ huynh, nền sáng, tiếng Việt. Theo dõi từng con, cài đặt, sao lưu, có gì mới. */
 import { CopyrightNote } from '../../shell/copyright';
+import { ShareCard } from '../../shell/share';
 import { ConsentAsk, ConsentSwitch, FeedbackTab } from '../m16-insights';
 import { GiftsParent } from '../m17-gifts/parent';
 import { TUTOR_URL } from '../m18-tutor';
@@ -255,7 +256,7 @@ export function hasNews(seen: string) { return seen !== APP_VERSION; }
 export function ParentBook(p: { onExit: () => void; day?: string }) {
   const kids = useChildren();
   const s = useSettings();
-  const [tab, setTab] = useState<'kids' | 'settings' | 'move' | 'backup' | 'news' | 'feedback' | 'gifts'>('kids');
+  const [tab, setTab] = useState<'kids' | 'settings' | 'move' | 'backup' | 'news' | 'feedback' | 'gifts' | 'share'>('kids');
   const [kid, setKid] = useState<string | null>(null);
   const cur = kids?.find((c) => c.id === kid) ?? kids?.[0];
   return (
@@ -272,6 +273,7 @@ export function ParentBook(p: { onExit: () => void; day?: string }) {
         <button class={tab === 'backup' ? 'on' : ''} onClick={() => setTab('backup')}>Sao lưu{daysSince(s.lastBackupAt) == null && <i class="dot" />}</button>
         <button class={tab === 'news' ? 'on' : ''} onClick={() => setTab('news')}>Có gì mới{hasNews(s.whatsNewSeen) && <i class="dot" />}</button>
         <button class={tab === 'feedback' ? 'on' : ''} onClick={() => setTab('feedback')}>Góp ý</button>
+        <button class={tab === 'share' ? 'on' : ''} onClick={() => setTab('share')}>Chia sẻ app</button>
       </nav>
       <main>
         {tab === 'kids' && (
@@ -290,6 +292,7 @@ export function ParentBook(p: { onExit: () => void; day?: string }) {
         {tab === 'backup' && <BackupTab />}
         {tab === 'news' && <NewsTab />}
         {tab === 'feedback' && <FeedbackTab />}
+        {tab === 'share' && <ShareCard />}
         <CopyrightNote light />
       </main>
     </div>

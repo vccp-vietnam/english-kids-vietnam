@@ -1,5 +1,9 @@
 # Có gì mới
 
+## 14/12 — Chia sẻ app bằng mã QR
+- Nút mới "📤 Chia sẻ app cho bạn bè" ở màn chọn hồ sơ, trang Giới thiệu và Sổ liên lạc → tab Chia sẻ app: hiện mã QR (có Pu ở giữa) để bạn bè quét là vào học, nút gửi link qua Zalo/Facebook, gửi hoặc tải ảnh mã QR, sao chép link.
+- Mã QR luôn trỏ bản chính https://vccp-vietnam.github.io/english-kids-vietnam/, sinh ngay trên máy (không gọi dịch vụ ngoài).
+
 ## 14/12 — Mở bằng Chrome/Safari để giữ tiến độ của con
 - Mở link VietKids English từ Zalo, Facebook, Messenger, TikTok…: app hiện màn hình to mời mở bằng Chrome (Android) hoặc Safari (iPhone), có nút một chạm, 3 bước bấm ⋯ và mũi tên chỉ chỗ bấm. Lỡ học trong Zalo thì có dải nhắc nhỏ trên cùng.
 - Máy đã có biểu tượng Pu mà lại mở bằng tab trình duyệt: nhắc nhẹ "lần sau chạm biểu tượng Pu".

@@ -18,6 +18,7 @@ Mã: `app/shell/` (`app.tsx` điều hướng, `time.ts` giới hạn giờ, `la
 | `#/words`, `#/words/review` | Sổ từ vựng, lượt ôn hôm nay | M12 |
 | `#/parent` | Cổng PIN → Sổ liên lạc (mở 30 phút) | M5, M13 |
 | `#/library`, `#/library/:id` | Thư viện truyện | M15 |
+| `#/share` | Chia sẻ app: mã QR (mức H, Pu ở giữa ~5%), sao chép link, Web Share API (link + ảnh `public/share/vietkids-english-qr.jpg`). Link ở `#/who`, Giới thiệu, Sổ liên lạc → Chia sẻ app. Luôn trỏ bản chính (`ORIGINAL`). Mã: `share.tsx`, thử `tests/share.test.ts`. Ảnh in/gửi: thư mục dự án design/qr | — |
 | `#/labs` | Danh sách trang thử module | — |
 
 ## Khởi động
