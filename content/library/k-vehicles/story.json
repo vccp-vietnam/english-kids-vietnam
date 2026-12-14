@@ -1,0 +1,191 @@
+{
+ "id": "k-vehicles",
+ "pack": "lib-k-vehicles",
+ "title": "Go, Go, Go!",
+ "titleVi": "Đi nào, đi nào!",
+ "emoji": "🚌",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Buckle up and be safe when you travel!",
+  "vi": "Thắt dây an toàn và đi lại cẩn thận nhé!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "car",
+   "vi": "ô tô",
+   "img": "🚗",
+   "audio": "audio/w-car.mp3"
+  },
+  {
+   "word": "bus",
+   "vi": "xe buýt",
+   "img": "🚌",
+   "audio": "audio/w-bus.mp3"
+  },
+  {
+   "word": "train",
+   "vi": "tàu hỏa",
+   "img": "🚆",
+   "audio": "audio/w-train.mp3"
+  },
+  {
+   "word": "plane",
+   "vi": "máy bay",
+   "img": "✈️",
+   "audio": "audio/w-plane.mp3"
+  },
+  {
+   "word": "boat",
+   "vi": "con thuyền",
+   "img": "⛵",
+   "audio": "audio/w-boat.mp3"
+  },
+  {
+   "word": "bike",
+   "vi": "xe đạp",
+   "img": "🚲",
+   "audio": "audio/w-bike.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🚗+ 🧒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The car goes on the road.",
+     "vi": "Ô tô chạy trên đường.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🚌+ 🧒 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The bus takes us to school.",
+     "vi": "Xe buýt đưa chúng con đến trường.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🚆+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The train goes choo-choo on the track.",
+     "vi": "Tàu hỏa chạy xình xịch trên đường ray.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "✈️+ ^☁️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The plane flies in the sky.",
+     "vi": "Máy bay bay trên bầu trời.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sea",
+   "art": "⛵+ 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The boat sails on the sea.",
+     "vi": "Con thuyền đi trên biển.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🚲+ 🧒 ⛑️ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I ride my bike. I wear my helmet!",
+     "vi": "Con đạp xe. Con đội mũ bảo hiểm!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-vehicles-q1",
+   "type": "choice",
+   "prompt": "What flies in the sky?",
+   "promptVi": "Cái gì bay trên trời?",
+   "img": "✈️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "⛵"
+    },
+    {
+     "img": "🚆"
+    },
+    {
+     "img": "✈️"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-vehicles-q2",
+   "type": "choice",
+   "prompt": "What sails on the sea?",
+   "promptVi": "Cái gì đi trên biển?",
+   "img": "⛵",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "⛵"
+    },
+    {
+     "img": "🚲"
+    },
+    {
+     "img": "🚗"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k-vehicles-q3",
+   "type": "choice",
+   "prompt": "What do you wear on a bike?",
+   "promptVi": "Khi đạp xe con đội gì?",
+   "img": "🚲",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "⛑️"
+    },
+    {
+     "img": "👑"
+    },
+    {
+     "img": "🎩"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "reader"
+}

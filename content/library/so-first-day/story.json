@@ -1,0 +1,191 @@
+{
+ "id": "so-first-day",
+ "pack": "lib-so-first-day",
+ "title": "My First Day at School",
+ "titleVi": "Ngày đầu đến trường",
+ "emoji": "🎒",
+ "level": "k",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "New places can feel scary, but new friends are waiting for you.",
+  "vi": "Nơi mới có thể làm con sợ, nhưng những người bạn mới đang chờ con.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "school",
+   "vi": "trường học",
+   "img": "🏫",
+   "audio": "audio/w-school.mp3"
+  },
+  {
+   "word": "teacher",
+   "vi": "cô giáo",
+   "img": "👩‍🏫",
+   "audio": "audio/w-teacher.mp3"
+  },
+  {
+   "word": "friend",
+   "vi": "bạn",
+   "img": "🧒",
+   "audio": "audio/w-friend.mp3"
+  },
+  {
+   "word": "bag",
+   "vi": "cặp sách",
+   "img": "🎒",
+   "audio": "audio/w-bag.mp3"
+  },
+  {
+   "word": "shy",
+   "vi": "ngại ngùng",
+   "img": "😳",
+   "audio": "audio/w-shy.mp3"
+  },
+  {
+   "word": "wave",
+   "vi": "vẫy tay",
+   "img": "👋",
+   "audio": "audio/w-wave.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🧒 🎒 🏫+ ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today is An's first day at school. He feels shy.",
+     "vi": "Hôm nay là ngày đầu An đến trường. Bạn ấy thấy ngại ngùng.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 👩 🤗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mom gives him a hug. \"You will have fun!\"",
+     "vi": "Mẹ ôm An. \"Con sẽ chơi vui lắm!\"",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👩‍🏫 🧒 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Hello, An! I am Miss Hoa,\" says the teacher.",
+     "vi": "\"Chào An! Cô là cô Hoa,\" cô giáo nói.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 👧 🖍️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A girl sits next to him. \"I'm Lan. Let's draw!\"",
+     "vi": "Một bạn gái ngồi cạnh. \"Tớ là Lan. Mình cùng vẽ nhé!\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 👧 🎵 👩‍🏫 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They draw, sing and play together.",
+     "vi": "Hai bạn vẽ, hát và chơi cùng nhau.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 👋 👩 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Bye, Lan! See you tomorrow!\" School is fun!",
+     "vi": "\"Tạm biệt Lan! Mai gặp lại nhé!\" Đi học vui quá!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-first-day-q1",
+   "type": "choice",
+   "prompt": "How does An feel at first?",
+   "promptVi": "Lúc đầu An thấy thế nào?",
+   "img": "🧒",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Sleepy."
+    },
+    {
+     "text": "Shy."
+    },
+    {
+     "text": "Angry."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-first-day-q2",
+   "type": "choice",
+   "prompt": "Who is the teacher?",
+   "promptVi": "Cô giáo là ai?",
+   "img": "👩‍🏫",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Miss Hoa."
+    },
+    {
+     "text": "Lan."
+    },
+    {
+     "text": "Mom."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-first-day-q3",
+   "type": "choice",
+   "prompt": "What does Lan say?",
+   "promptVi": "Lan nói gì?",
+   "img": "🖍️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Go away!"
+    },
+    {
+     "text": "Let's draw!"
+    },
+    {
+     "text": "I'm hungry."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "social"
+}

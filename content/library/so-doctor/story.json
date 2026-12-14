@@ -1,0 +1,191 @@
+{
+ "id": "so-doctor",
+ "pack": "lib-so-doctor",
+ "title": "At the Doctor",
+ "titleVi": "Đi khám bác sĩ",
+ "emoji": "🩺",
+ "level": "k",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Doctors help us stay healthy. Be brave and tell them how you feel.",
+  "vi": "Bác sĩ giúp chúng ta khỏe mạnh. Hãy dũng cảm và kể cho bác sĩ con thấy thế nào.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "doctor",
+   "vi": "bác sĩ",
+   "img": "🧑‍⚕️",
+   "audio": "audio/w-doctor.mp3"
+  },
+  {
+   "word": "sick",
+   "vi": "bị ốm",
+   "img": "🤒",
+   "audio": "audio/w-sick.mp3"
+  },
+  {
+   "word": "cough",
+   "vi": "ho",
+   "img": "😷",
+   "audio": "audio/w-cough.mp3"
+  },
+  {
+   "word": "medicine",
+   "vi": "thuốc",
+   "img": "💊",
+   "audio": "audio/w-medicine.mp3"
+  },
+  {
+   "word": "brave",
+   "vi": "dũng cảm",
+   "img": "🦁",
+   "audio": "audio/w-brave.mp3"
+  },
+  {
+   "word": "better",
+   "vi": "khỏe hơn",
+   "img": "😊",
+   "audio": "audio/w-better.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "👧🏼 🤒 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia feels sick. She has a cough.",
+     "vi": "Mia thấy mệt. Bạn ấy bị ho.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🏥+ 👧🏼 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mom takes her to the doctor.",
+     "vi": "Mẹ đưa bạn ấy đi khám bác sĩ.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧑‍⚕️ 🩺 👧🏼 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Say ahh!\" The doctor looks in her mouth.",
+     "vi": "\"Há miệng nói 'a' nào!\" Bác sĩ nhìn vào miệng bạn ấy.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧑‍⚕️ 🩺 👧🏼 ~🦁",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The doctor listens to her chest. Mia is brave.",
+     "vi": "Bác sĩ nghe ngực bạn ấy. Mia rất dũng cảm.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "💊 🥤 🛏️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Take this medicine, drink water and rest,\" says the doctor.",
+     "vi": "\"Uống thuốc này, uống nước và nghỉ ngơi nhé,\" bác sĩ dặn.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "👧🏼 ⚽ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Three days later, Mia feels better!",
+     "vi": "Ba ngày sau, Mia khỏe lại rồi!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-doctor-q1",
+   "type": "choice",
+   "prompt": "What is wrong with Mia?",
+   "promptVi": "Mia bị sao?",
+   "img": "🤒",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "She has a cough."
+    },
+    {
+     "text": "She is hungry."
+    },
+    {
+     "text": "She is lost."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-doctor-q2",
+   "type": "choice",
+   "prompt": "Who takes Mia to the doctor?",
+   "promptVi": "Ai đưa Mia đi khám?",
+   "img": "👩",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Leo."
+    },
+    {
+     "text": "A cat."
+    },
+    {
+     "text": "Mom."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-doctor-q3",
+   "type": "choice",
+   "prompt": "What does the doctor say to do?",
+   "promptVi": "Bác sĩ dặn làm gì?",
+   "img": "💊",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Take medicine, drink water and rest."
+    },
+    {
+     "text": "Play all night."
+    },
+    {
+     "text": "Eat candy."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "social"
+}

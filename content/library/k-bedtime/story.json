@@ -1,0 +1,191 @@
+{
+ "id": "k-bedtime",
+ "pack": "lib-k-bedtime",
+ "title": "Time for Bed",
+ "titleVi": "Đến giờ đi ngủ",
+ "emoji": "🛏️",
+ "level": "k",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A bedtime routine helps you sleep well and wake up happy.",
+  "vi": "Nề nếp trước khi ngủ giúp con ngủ ngon và thức dậy vui vẻ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "bedtime",
+   "vi": "giờ đi ngủ",
+   "img": "🛏️",
+   "audio": "audio/w-bedtime.mp3"
+  },
+  {
+   "word": "pajamas",
+   "vi": "bộ đồ ngủ",
+   "img": "👕",
+   "audio": "audio/w-pajamas.mp3"
+  },
+  {
+   "word": "brush",
+   "vi": "đánh răng",
+   "img": "🪥",
+   "audio": "audio/w-brush.mp3"
+  },
+  {
+   "word": "story",
+   "vi": "câu chuyện",
+   "img": "📖",
+   "audio": "audio/w-story.mp3"
+  },
+  {
+   "word": "light",
+   "vi": "đèn",
+   "img": "💡",
+   "audio": "audio/w-light.mp3"
+  },
+  {
+   "word": "hug",
+   "vi": "ôm",
+   "img": "🤗",
+   "audio": "audio/w-hug.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "night",
+   "art": "🧒 📺 👵 ~😕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is eight o'clock. \"Time for bed, An,\" says Grandma.",
+     "vi": "Tám giờ rồi. \"Đến giờ đi ngủ rồi, An,\" bà nói.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🧒 📺 ~🚫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An turns off the TV.",
+     "vi": "An tắt ti vi.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "🧒 🪥 👕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He brushes his teeth and puts on his pajamas.",
+     "vi": "Bạn ấy đánh răng và mặc đồ ngủ.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🧒 👵 📖",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandma reads him a story.",
+     "vi": "Bà đọc cho bạn ấy nghe một câu chuyện.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🧒 👵 🤗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A big hug. \"Good night, Grandma!\"",
+     "vi": "Một cái ôm thật chặt. \"Chúc bà ngủ ngon!\"",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🧒 🛏️ 💡- ^🌙 ~😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lights off. Sweet dreams, An!",
+     "vi": "Tắt đèn. Chúc An ngủ thật ngon!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-bedtime-q1",
+   "type": "choice",
+   "prompt": "What does An turn off?",
+   "promptVi": "An tắt gì?",
+   "img": "📺",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The fan."
+    },
+    {
+     "text": "The TV."
+    },
+    {
+     "text": "The tap."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-bedtime-q2",
+   "type": "choice",
+   "prompt": "What does An do in the bathroom?",
+   "promptVi": "An làm gì trong nhà tắm?",
+   "img": "🪥",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Plays ball."
+    },
+    {
+     "text": "Eats."
+    },
+    {
+     "text": "Brushes his teeth."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-bedtime-q3",
+   "type": "choice",
+   "prompt": "What does Grandma read?",
+   "promptVi": "Bà đọc gì?",
+   "img": "📖",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A menu."
+    },
+    {
+     "text": "A story."
+    },
+    {
+     "text": "A map."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "values"
+}

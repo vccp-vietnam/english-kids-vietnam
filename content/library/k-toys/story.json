@@ -1,0 +1,191 @@
+{
+ "id": "k-toys",
+ "pack": "lib-k-toys",
+ "title": "My Toys",
+ "titleVi": "Đồ chơi của em",
+ "emoji": "🧸",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Play with your toys, then put them away.",
+  "vi": "Chơi đồ chơi xong thì cất gọn nhé.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "ball",
+   "vi": "quả bóng",
+   "img": "⚽",
+   "audio": "audio/w-ball.mp3"
+  },
+  {
+   "word": "doll",
+   "vi": "búp bê",
+   "img": "🪆",
+   "audio": "audio/w-doll.mp3"
+  },
+  {
+   "word": "car",
+   "vi": "ô tô",
+   "img": "🚗",
+   "audio": "audio/w-car.mp3"
+  },
+  {
+   "word": "teddy bear",
+   "vi": "gấu bông",
+   "img": "🧸",
+   "audio": "audio/w-teddy-bear.mp3"
+  },
+  {
+   "word": "kite",
+   "vi": "con diều",
+   "img": "🪁",
+   "audio": "audio/w-kite.mp3"
+  },
+  {
+   "word": "robot",
+   "vi": "người máy",
+   "img": "🤖",
+   "audio": "audio/w-robot.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "⚽+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my ball.",
+     "vi": "Đây là quả bóng của con.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧸+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my teddy bear.",
+     "vi": "Đây là gấu bông của con.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🚗+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my car. Vroom!",
+     "vi": "Đây là ô tô của con. Brừm!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🤖+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my robot. Beep, beep!",
+     "vi": "Đây là người máy của con. Bíp bíp!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "^🪁+ 🧒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my kite. Up, up, up!",
+     "vi": "Đây là con diều của con. Bay lên, lên, lên!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧒 📦 🧸 ⚽ 🚗 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now my toys go in the box.",
+     "vi": "Giờ đồ chơi vào hộp thôi.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-toys-q1",
+   "type": "choice",
+   "prompt": "What goes vroom?",
+   "promptVi": "Cái gì kêu brừm?",
+   "img": "🚗",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🚗"
+    },
+    {
+     "img": "🧸"
+    },
+    {
+     "img": "🪁"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k-toys-q2",
+   "type": "choice",
+   "prompt": "What flies up high?",
+   "promptVi": "Cái gì bay lên cao?",
+   "img": "🪁",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🤖"
+    },
+    {
+     "img": "🪁"
+    },
+    {
+     "img": "⚽"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-toys-q3",
+   "type": "choice",
+   "prompt": "Where do the toys go?",
+   "promptVi": "Đồ chơi được cất vào đâu?",
+   "img": "📦",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "In the pond."
+    },
+    {
+     "text": "In the box."
+    },
+    {
+     "text": "On the bed."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "reader"
+}

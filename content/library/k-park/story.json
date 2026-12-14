@@ -1,0 +1,191 @@
+{
+ "id": "k-park",
+ "pack": "lib-k-park",
+ "title": "At the Park",
+ "titleVi": "Ở công viên",
+ "emoji": "🛝",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Play nicely and take turns with your friends.",
+  "vi": "Chơi vui vẻ và thay phiên với bạn bè nhé.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "park",
+   "vi": "công viên",
+   "img": "🌳",
+   "audio": "audio/w-park.mp3"
+  },
+  {
+   "word": "slide",
+   "vi": "cầu trượt",
+   "img": "🛝",
+   "audio": "audio/w-slide.mp3"
+  },
+  {
+   "word": "swing",
+   "vi": "xích đu",
+   "img": "🎠",
+   "audio": "audio/w-swing.mp3"
+  },
+  {
+   "word": "run",
+   "vi": "chạy",
+   "img": "🏃",
+   "audio": "audio/w-run.mp3"
+  },
+  {
+   "word": "ball",
+   "vi": "quả bóng",
+   "img": "⚽",
+   "audio": "audio/w-ball.mp3"
+  },
+  {
+   "word": "turn",
+   "vi": "lượt",
+   "img": "🔁",
+   "audio": "audio/w-turn.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🌳+ 🧒 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "We go to the park.",
+     "vi": "Chúng con đi công viên.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🛝+ 🧒 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I go down the slide. Whee!",
+     "vi": "Con trượt cầu trượt. Vèo!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🎠+ 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan goes on the swing. Up and down!",
+     "vi": "Lan chơi xích đu. Lên rồi xuống!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "⚽ 🧒 👦🏾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo and I kick a ball.",
+     "vi": "Leo và con đá bóng.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🛝 👧🏼 🧒 🔁",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia wants a turn. Here you go, Mia!",
+     "vi": "Mia muốn đến lượt. Mời Mia nhé!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🧒 👧 👦🏾 👧🏼 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "We all play together!",
+     "vi": "Chúng con cùng chơi với nhau!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-park-q1",
+   "type": "choice",
+   "prompt": "What does the child go down?",
+   "promptVi": "Bạn nhỏ trượt xuống cái gì?",
+   "img": "🛝",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The tree."
+    },
+    {
+     "text": "The bike."
+    },
+    {
+     "text": "The slide."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-park-q2",
+   "type": "choice",
+   "prompt": "Who goes on the swing?",
+   "promptVi": "Ai chơi xích đu?",
+   "img": "🎠",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Leo."
+    },
+    {
+     "text": "Lan."
+    },
+    {
+     "text": "Grandpa."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-park-q3",
+   "type": "choice",
+   "prompt": "What does Mia want?",
+   "promptVi": "Mia muốn gì?",
+   "img": "🔁",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A nap."
+    },
+    {
+     "text": "A cake."
+    },
+    {
+     "text": "A turn."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "reader"
+}

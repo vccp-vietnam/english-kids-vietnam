@@ -1,0 +1,191 @@
+{
+ "id": "k-gentle-pets",
+ "pack": "lib-k-gentle-pets",
+ "title": "Be Gentle",
+ "titleVi": "Nhẹ nhàng nhé",
+ "emoji": "🐾",
+ "level": "k",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Animals have feelings too. Be gentle and kind to them.",
+  "vi": "Con vật cũng có cảm xúc. Hãy nhẹ nhàng và tử tế với chúng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "gentle",
+   "vi": "nhẹ nhàng",
+   "img": "🤲",
+   "audio": "audio/w-gentle.mp3"
+  },
+  {
+   "word": "pull",
+   "vi": "kéo",
+   "img": "✋",
+   "audio": "audio/w-pull.mp3"
+  },
+  {
+   "word": "tail",
+   "vi": "cái đuôi",
+   "img": "〰️",
+   "audio": "audio/w-tail.mp3"
+  },
+  {
+   "word": "pet",
+   "vi": "vuốt ve",
+   "img": "🫳",
+   "audio": "audio/w-pet.mp3"
+  },
+  {
+   "word": "scared",
+   "vi": "sợ hãi",
+   "img": "😨",
+   "audio": "audio/w-scared.mp3"
+  },
+  {
+   "word": "kind",
+   "vi": "tử tế",
+   "img": "💕",
+   "audio": "audio/w-kind.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👦 🐱 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh sees a kitten. He pulls its tail.",
+     "vi": "Minh thấy một chú mèo con. Bạn ấy kéo đuôi nó.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐱 ~😨 💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Meow!\" The kitten is scared. It runs away.",
+     "vi": "\"Meo!\" Mèo con sợ hãi. Nó chạy mất.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👴 👦 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Animals feel hurt, just like us,\" says Grandpa Ba.",
+     "vi": "\"Con vật cũng biết đau, giống như mình,\" ông Ba nói.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👦 🤲 🥛 🐱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh sits quietly. He puts out some milk.",
+     "vi": "Minh ngồi yên lặng. Bạn ấy để ra chút sữa.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐱 👦 🫳 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The kitten comes back. Minh pets it gently.",
+     "vi": "Mèo con quay lại. Minh vuốt ve nó thật nhẹ nhàng.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐱 👦 ~💕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Purr, purr. Now they are friends!",
+     "vi": "Rừ, rừ. Giờ hai bạn là bạn thân rồi!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-gentle-pets-q1",
+   "type": "choice",
+   "prompt": "Why does the kitten run away?",
+   "promptVi": "Vì sao mèo con chạy mất?",
+   "img": "🐱",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It is sleepy."
+    },
+    {
+     "text": "It is hungry."
+    },
+    {
+     "text": "It is scared."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-gentle-pets-q2",
+   "type": "choice",
+   "prompt": "How does Minh pet the kitten?",
+   "promptVi": "Minh vuốt ve mèo thế nào?",
+   "img": "🤲",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Gently."
+    },
+    {
+     "text": "Roughly."
+    },
+    {
+     "text": "With his feet."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k-gentle-pets-q3",
+   "type": "choice",
+   "prompt": "What does Minh put out?",
+   "promptVi": "Minh để ra cái gì?",
+   "img": "🥛",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A shoe."
+    },
+    {
+     "text": "Some milk."
+    },
+    {
+     "text": "A ball."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "values"
+}

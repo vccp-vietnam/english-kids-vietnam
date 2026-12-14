@@ -1,0 +1,191 @@
+{
+ "id": "an-sleepy-owl",
+ "pack": "lib-an-sleepy-owl",
+ "title": "Owl Is Awake!",
+ "titleVi": "Cú thức rồi!",
+ "emoji": "🦉",
+ "level": "k",
+ "origin": "VietKids English Animal (original)",
+ "originVi": "Truyện động vật VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Everyone is different. Some sleep in the day, and some sleep at night.",
+  "vi": "Mỗi người mỗi khác. Có bạn ngủ ngày, có bạn ngủ đêm.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "owl",
+   "vi": "con cú",
+   "img": "🦉",
+   "audio": "audio/w-owl.mp3"
+  },
+  {
+   "word": "day",
+   "vi": "ban ngày",
+   "img": "☀️",
+   "audio": "audio/w-day.mp3"
+  },
+  {
+   "word": "night",
+   "vi": "ban đêm",
+   "img": "🌙",
+   "audio": "audio/w-night.mp3"
+  },
+  {
+   "word": "sleep",
+   "vi": "ngủ",
+   "img": "😴",
+   "audio": "audio/w-sleep.mp3"
+  },
+  {
+   "word": "awake",
+   "vi": "thức",
+   "img": "👀",
+   "audio": "audio/w-awake.mp3"
+  },
+  {
+   "word": "friends",
+   "vi": "bạn bè",
+   "img": "🤝",
+   "audio": "audio/w-friends.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "^☀️ 🦉 ~😴 🐿️ 🐰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is morning. Squirrel and Rabbit want to play. But Owl is asleep.",
+     "vi": "Trời sáng. Sóc và Thỏ muốn chơi. Nhưng Cú đang ngủ.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐿️ 🐰 🦉 ~😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Wake up, Owl!\" Owl just snores.",
+     "vi": "\"Dậy đi Cú ơi!\" Cú chỉ ngáy khò khò.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^🌙 🦉 ~👀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At night, Owl wakes up. \"Let's play!\"",
+     "vi": "Ban đêm, Cú thức dậy. \"Mình chơi đi!\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🐿️ 🐰 ~😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But Squirrel and Rabbit are asleep!",
+     "vi": "Nhưng Sóc và Thỏ đã ngủ mất rồi!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "^🌅 🦉 🐿️ 🐰 ~🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "So they meet when the sun goes down.",
+     "vi": "Vậy là các bạn gặp nhau lúc mặt trời lặn.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "^🌅 🦉 🐿️ 🐰 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now everyone can play together!",
+     "vi": "Giờ thì cả nhóm cùng chơi được rồi!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "an-sleepy-owl-q1",
+   "type": "choice",
+   "prompt": "When does Owl sleep?",
+   "promptVi": "Cú ngủ lúc nào?",
+   "img": "🦉",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Never."
+    },
+    {
+     "text": "At night."
+    },
+    {
+     "text": "In the day."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "an-sleepy-owl-q2",
+   "type": "choice",
+   "prompt": "When do Squirrel and Rabbit sleep?",
+   "promptVi": "Sóc và Thỏ ngủ lúc nào?",
+   "img": "🐰",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "In the river."
+    },
+    {
+     "text": "At night."
+    },
+    {
+     "text": "In the day."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "an-sleepy-owl-q3",
+   "type": "choice",
+   "prompt": "When do they play together?",
+   "promptVi": "Các bạn chơi cùng nhau lúc nào?",
+   "img": "🌅",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "At noon."
+    },
+    {
+     "text": "At midnight."
+    },
+    {
+     "text": "When the sun goes down."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "animal"
+}
