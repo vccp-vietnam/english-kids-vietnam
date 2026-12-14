@@ -27,9 +27,9 @@ def slug(s):
 
 def speak_text(t):
     """Câu gửi máy đọc: tên riêng Việt Nam ép âm."""
-    for k in sorted(NAMES, key=len, reverse=True):
-        t = re.sub(r'(?<![\w\[])' + re.escape(k) + r'(?![\w\]])', f'[{k}](/{NAMES[k]}/)', t)
-    return t
+    # Một lượt duy nhất, tên dài ưu tiên: tránh thay lồng nhau (vd. "Dong" bên trong "Chu Dong Tu").
+    pat = '|'.join(re.escape(k) for k in sorted(NAMES, key=len, reverse=True))
+    return re.sub(r'(?<![\w\[])(' + pat + r')(?![\w\]])', lambda m: f'[{m.group(1)}](/{NAMES[m.group(1)]}/)', t)
 
 
 def split_en_vi(s, where):
