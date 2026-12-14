@@ -1,4 +1,5 @@
 /** Sổ liên lạc (M13): khu phụ huynh, nền sáng, tiếng Việt. Theo dõi từng con, cài đặt, sao lưu, có gì mới. */
+import { CopyrightNote } from '../../shell/copyright';
 import { ConsentAsk, ConsentSwitch, FeedbackTab } from '../m16-insights';
 import { GiftsParent } from '../m17-gifts/parent';
 import { TUTOR_URL } from '../m18-tutor';
@@ -289,6 +290,7 @@ export function ParentBook(p: { onExit: () => void; day?: string }) {
         {tab === 'backup' && <BackupTab />}
         {tab === 'news' && <NewsTab />}
         {tab === 'feedback' && <FeedbackTab />}
+        <CopyrightNote light />
       </main>
     </div>
   );

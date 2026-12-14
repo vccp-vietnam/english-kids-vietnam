@@ -1,6 +1,6 @@
 /** Trang giới thiệu cho phụ huynh và giáo viên: VietKids English bám sát chương trình của Bộ GD&ĐT. */
 import '../modules/m13-parent/book.css';
-import { COPYRIGHT, DEDICATION, LEGAL, ORIGINAL } from './copyright';
+import { COPYRIGHT, DEDICATION, LEGAL, ORIGINAL, CopyrightNote } from './copyright';
 
 const base = import.meta.env.BASE_URL;
 
@@ -25,6 +25,8 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
             <p>Dành cho trẻ 5–11 tuổi, phụ huynh và giáo viên. Miễn phí, không cần tài khoản, dữ liệu chỉ lưu trên máy của gia đình.</p>
           </div>
         </section>
+
+        <CopyrightNote light />
 
         <section class="bk-card">
           <h3>📚 Bám sát chương trình chính thức</h3>
@@ -55,8 +57,8 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
 
         <section class="bk-card">
           <h3>©️ Bản quyền</h3>
+          <p class="vk-legal-main">{LEGAL}</p>
           <p><b>{COPYRIGHT}.</b> {DEDICATION}</p>
-          <p><b>{LEGAL}</b></p>
           <ul>
             <li>Nội dung (truyện, tranh, bài học, âm thanh) theo giấy phép <b>CC BY-NC-SA 4.0</b>: được chia sẻ cho việc học nếu ghi rõ nguồn, không dùng để kinh doanh.</li>
             <li>Mã nguồn theo giấy phép <b>PolyForm Noncommercial 1.0.0</b>: chỉ dùng phi thương mại.</li>

@@ -22,11 +22,13 @@ export function isOriginal(loc: { hostname: string; pathname: string } = locatio
   return OK_PATH.test(loc.pathname);
 }
 
+/** Khối bản quyền nổi bật: câu bảo hộ chữ đậm trong khung, dòng © bên dưới. */
 export function CopyrightNote(p: { light?: boolean }) {
   return (
-    <p class={'vk-copy' + (p.light ? ' light' : '')}>
-      {COPYRIGHT}. {DEDICATION} {LEGAL}
-    </p>
+    <div class={'vk-legal' + (p.light ? ' light' : '')}>
+      <p class="vk-legal-main">⚖️ {LEGAL}</p>
+      <p class="vk-legal-sub">{COPYRIGHT}. {DEDICATION}</p>
+    </div>
   );
 }
 
