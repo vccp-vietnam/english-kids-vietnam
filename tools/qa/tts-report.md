@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 10202 file, 227 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 10542 file, 235 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -25,6 +25,7 @@
 | 0.33 | content/english/g5-u6-school-rooms/audio/w-gym.mp3 | gym | jim |
 | 0.33 | content/english/g5-u8-in-our-classroom/audio/p-in.mp3 | in | then |
 | 0.33 | content/library/jungle-book/audio/w-law.mp3 | law | lie |
+| 0.33 | content/library/k-in-on-under/audio/w-in.mp3 | in | then |
 | 0.33 | content/library/pp-mandela/audio/w-law.mp3 | law | lie |
 | 0.33 | content/library/r-where-pu/audio/w-in.mp3 | in | then |
 | 0.35 | content/english/g1-u16-home/audio/ps-wash.mp3 | wash | where where we wash |
@@ -117,6 +118,7 @@
 | 0.60 | content/english/g2-u4-countryside/audio/p-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g3-u4-our-bodies/audio/w-mouth.mp3 | mouth | mouse |
 | 0.60 | content/english/g5-u20-summer-holiday/audio/p-we-ll.mp3 | we'll | wheel |
+| 0.60 | content/library/n-caterpillar/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/library/pl-angkor/audio/w-moat.mp3 | moat | remote |
 | 0.60 | content/library/r-little-seed/audio/w-seed.mp3 | seed | see ya |
 | 0.60 | content/library/r-my-face/audio/w-mouth.mp3 | mouth | mouse |
@@ -165,8 +167,13 @@
 | 0.67 | content/library/goldilocks/audio/w-bed.mp3 | bed | bad |
 | 0.67 | content/library/h-new-friend/audio/w-new.mp3 | new | now |
 | 0.67 | content/library/h-wash-hands/audio/w-soap.mp3 | soap | snope |
+| 0.67 | content/library/k-breakfast/audio/w-egg.mp3 | egg | zeg |
+| 0.67 | content/library/k-in-on-under/audio/w-bed.mp3 | bed | bad |
+| 0.67 | content/library/k-in-on-under/audio/w-on.mp3 | on | john |
+| 0.67 | content/library/k-sun-safe/audio/w-sun.mp3 | sun | son |
 | 0.67 | content/library/lion-mouse/audio/w-net.mp3 | net | nat |
 | 0.67 | content/library/n-birds-nest/audio/w-egg.mp3 | egg | zeg |
+| 0.67 | content/library/n-caterpillar/audio/w-egg.mp3 | egg | zeg |
 | 0.67 | content/library/n-coral/audio/w-coral.mp3 | coral | coro |
 | 0.67 | content/library/n-garden/audio/w-weed.mp3 | weed | weird |
 | 0.67 | content/library/pl-eiffel/audio/w-iron.mp3 | iron | siren |
@@ -215,6 +222,7 @@
 | 0.73 | content/library/h-hello/audio/l06.mp3 | hi pu | hi poo |
 | 0.73 | content/library/hansel-gretel/audio/w-oven.mp3 | oven | love in |
 | 0.73 | content/library/honest-woodcutter/audio/w-greedy.mp3 | greedy | grady |
+| 0.73 | content/library/k-in-on-under/audio/w-under.mp3 | under | zonder |
 | 0.73 | content/library/king-midas/audio/w-greedy.mp3 | greedy | a grady |
 | 0.73 | content/library/pl-eiffel/audio/w-steps.mp3 | steps | stapsa |
 | 0.73 | content/library/pp-van-gogh/audio/w-yellow.mp3 | yellow | hello |
