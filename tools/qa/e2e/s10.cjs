@@ -1,0 +1,20 @@
+const L = require('./lib.cjs');
+(async () => {
+  const { b, p, ctx } = await L.open();
+  const reqs=[]; await ctx.route('https://script.google.com/**', r => { reqs.push(r.request().postData()); r.fulfill({status:200, body:'ok'}); });
+  await L.setup(p, { grade: 'Lớp 2', name: 'Bi' });
+  await p.goto(L.URL + '#/parent'); await p.waitForTimeout(500); await L.pin(p,'1234'); await p.waitForTimeout(700);
+  await p.screenshot({path:'/tmp/qa/shots/consent.png'});
+  await p.getByText('Đồng ý').click({force:true,timeout:3000}).catch(()=>{}); await p.waitForTimeout(300);
+  await p.locator('.bk-tabs button',{hasText:'Góp ý'}).click({force:true}); await p.waitForTimeout(400);
+  await p.locator('.bk-stars button').nth(4).click(); await p.locator('textarea').fill('Bé rất thích phần Move'); await p.screenshot({path:'/tmp/qa/shots/feedback.png'});
+  await p.getByText('Gửi góp ý').click({force:true}); await p.waitForTimeout(800); console.log('FB', (await L.text(p)).slice(-120));
+  await p.locator('.bk-x').click({force:true}); await p.waitForTimeout(400);
+  await p.goto(L.URL + '#/english/g2'); await p.waitForTimeout(300); await p.evaluate(()=>location.hash='#/english/g2'); await p.waitForTimeout(700);
+  await p.locator('.unit.open').first().click({force:true}); await p.waitForTimeout(800); await p.locator('.step7').nth(1).click({force:true}); await p.waitForTimeout(800); await p.locator('button.xbtn').first().click({force:true}); await p.waitForTimeout(500);
+  await p.evaluate(()=>document.dispatchEvent(new Event('visibilitychange'))); 
+  await p.evaluate(()=>{Object.defineProperty(document,'visibilityState',{value:'hidden',configurable:true}); document.dispatchEvent(new Event('visibilitychange'));}); await p.waitForTimeout(1500);
+  console.log('POSTS', reqs.length); reqs.forEach(r=>console.log(r.slice(0,600)));
+  console.log('ERRS', p.errs.filter(e=>!/404|Failed to load/.test(e)));
+  await b.close();
+})();

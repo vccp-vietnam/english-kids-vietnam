@@ -1,0 +1,20 @@
+const L = require('./lib.cjs');
+(async () => {
+  const { b, p } = await L.open();
+  await L.setup(p, { grade: 'Lớp 3', name: 'Su', mic: false });
+  await p.evaluate(() => location.hash = '#/lesson/g3-u1-hello'); await p.waitForTimeout(1000);
+  console.log('ask on list:', await p.locator('.ask-lucky').count());
+  await p.locator('.step7:not(.done):not(.chest)').nth(1).click({ force: true }); await p.waitForTimeout(1200);
+  await L.shot(p, 'ask-step');
+  await p.locator('.ask-lucky').click({ force: true }); await p.waitForTimeout(400);
+  console.log('href:', await p.locator('.sheet a.btn').getAttribute('href'));
+  await L.shot(p, 'ask-sheet');
+  await p.locator('.sheet button', { hasText: 'Để sau' }).click({ force: true });
+  await p.evaluate(() => location.hash = '#/library/h-honest'); await p.waitForTimeout(1000);
+  await p.locator('.ask-lucky').click({ force: true }); await p.waitForTimeout(300);
+  console.log('lib href:', await p.locator('.sheet a.btn').getAttribute('href'));
+  await p.evaluate(() => location.hash = '#/map'); await p.waitForTimeout(600);
+  console.log('ask on map:', await p.locator('.ask-lucky').count());
+  console.log(p.errs.filter((e) => !e.includes('TUNNEL')));
+  await b.close();
+})();
