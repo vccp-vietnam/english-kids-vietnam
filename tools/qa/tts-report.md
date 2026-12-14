@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 6637 file, 178 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 6962 file, 180 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -56,6 +56,7 @@
 | 0.50 | content/english/g5-u20-summer-holiday/audio/p-i-ll.mp3 | i'll | sile |
 | 0.50 | content/english/g5-u6-school-rooms/audio/p-second.mp3 | second | two nd |
 | 0.50 | content/english/g5-u9-outdoor-activities/audio/p-took.mp3 | took | okay |
+| 0.50 | content/library/sch-school-play/audio/w-stage.mp3 | stage | stay in |
 | 0.50 | content/math/m-g4-seconds-centuries/audio/w-second.mp3 | second | two nd |
 | 0.52 | content/english/g1-u15-football-match/audio/ps-father.mp3 | father | eva eva be father |
 | 0.53 | content/english/g1-u7-garden/audio/ps-gate.mp3 | gate | ga ga agate |
@@ -130,6 +131,7 @@
 | 0.67 | content/english/g4-u17-in-the-city/audio/p-sea.mp3 | sea | see |
 | 0.67 | content/english/g5-u15-our-health/audio/p-bed.mp3 | bed | bad |
 | 0.67 | content/english/g5-u8-in-our-classroom/audio/p-tin.mp3 | tin | ten |
+| 0.67 | content/library/an-langur/audio/w-langur.mp3 | langur | longer |
 | 0.67 | content/library/dragon-fairy/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/library/dragon-fairy/audio/w-sea.mp3 | sea | see |
 | 0.67 | content/library/goldilocks/audio/w-bed.mp3 | bed | bad |
