@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 11257 file, 250 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 11860 file, 274 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -15,6 +15,7 @@
 | 0.25 | content/library/pl-amazon/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/s-plants-need/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/s-wind/audio/w-air.mp3 | air | there |
+| 0.25 | content/library/vn-weigh-elephant/audio/w-weigh.mp3 | weigh | way |
 | 0.25 | content/library/wh-stars/audio/w-air.mp3 | air | there |
 | 0.25 | content/math/m-g2-kg-litres/audio/w-weigh.mp3 | weigh | way |
 | 0.29 | content/library/son-tinh/audio/l18.mp3 | won | sunting one |
@@ -29,6 +30,7 @@
 | 0.33 | content/library/pp-mandela/audio/w-law.mp3 | law | lie |
 | 0.33 | content/library/r-where-pu/audio/w-in.mp3 | in | then |
 | 0.33 | content/library/vn-toad-sky/audio/w-bee.mp3 | bee | b b |
+| 0.34 | content/library/vn-chu-dong-tu/audio/q2.mp3 | who marries tu u d t u | who marries dong two slash chesh stress ud stress open on ang t stress u slash |
 | 0.35 | content/english/g1-u16-home/audio/ps-wash.mp3 | wash | where where we wash |
 | 0.36 | content/english/g1-u1-school-playground/audio/ps-book.mp3 | book | abaya abaya a book |
 | 0.36 | content/math/m-g2-kg-litres/audio/w-litre.mp3 | litre | leader |
@@ -40,6 +42,8 @@
 | 0.40 | content/library/r-count/audio/w-two.mp3 | two | do |
 | 0.40 | content/library/s-tides/audio/w-bulge.mp3 | bulge | balls |
 | 0.40 | content/library/so-helpers/audio/w-cook.mp3 | cook | cucket |
+| 0.40 | content/library/vn-thach-sanh/audio/w-eagle.mp3 | eagle | legal |
+| 0.41 | content/library/vn-chu-dong-tu/audio/title.mp3 | tu u d t u and the princess | dong two slash chest stress ud stress opena ang t stress u slash and the princess |
 | 0.42 | content/english/g1-u5-fish-chips/audio/ps-milk.mp3 | milk | aye aye my milk |
 | 0.43 | content/library/tam-cam/audio/title.mp3 | and | tom and tom |
 | 0.44 | content/english/g1-u4-bedroom/audio/ps-door.mp3 | door | duh duh a door |
@@ -53,6 +57,7 @@
 | 0.44 | content/library/s-bugs/audio/w-bee.mp3 | bee | abideh |
 | 0.44 | content/library/s-hot-cold/audio/w-melt.mp3 | melt | mount |
 | 0.44 | content/library/thumbelina/audio/w-mole.mp3 | mole | imaal |
+| 0.44 | content/library/vn-co-loa/audio/w-wall.mp3 | wall | while |
 | 0.44 | content/library/vn-mouse-wedding/audio/w-wall.mp3 | wall | while |
 | 0.44 | content/math/m-g2-time/audio/w-hour.mp3 | hour | tower |
 | 0.44 | content/math/m-g3-minutes-months/audio/w-hour.mp3 | hour | tower |
@@ -63,6 +68,7 @@
 | 0.46 | content/library/thanh-giong/audio/w-iron.mp3 | iron | s i e r n |
 | 0.47 | content/english/g2-u16-campsite/audio/ps-food.mp3 | food | ew ew ew food |
 | 0.48 | content/english/g2-u9-grocery-store/audio/ps-yellow.mp3 | yellow | yeah yeah hello |
+| 0.48 | content/library/vn-chu-dong-tu/audio/q1.mp3 | why does tu u d t u hide in the sand | why does dong too slash chess stress ud stress open aw ang t stress u slash hide in the sand |
 | 0.50 | content/english/g1-u9-shop/audio/ps-pot.mp3 | pot | apart |
 | 0.50 | content/english/g2-u3-seaside/audio/ps-sun.mp3 | sun | s s a sun |
 | 0.50 | content/english/g4-u5-things-we-can-do/audio/w-cook.mp3 | cook | okay |
@@ -87,8 +93,10 @@
 | 0.55 | content/english/g2-u15-clothes-shop/audio/p-socks.mp3 | socks | snarks |
 | 0.55 | content/english/g2-u15-clothes-shop/audio/ps-shorts.mp3 | shorts | aj aj and shorts |
 | 0.55 | content/library/red-hen/audio/w-seeds.mp3 | seeds | see ya |
+| 0.55 | content/library/vn-betel/audio/w-areca.mp3 | areca | eureka |
 | 0.55 | content/preschool/k-festivals/audio/w-moon.mp3 | moon | come on |
 | 0.56 | content/english/g5-u3-foreign-friends/audio/p-malaysian.mp3 | malaysian | emolation |
+| 0.56 | content/library/vn-ly-ong-trong/audio/title.mp3 | the giant | li aung chang the giant |
 | 0.57 | content/english/g1-u16-home/audio/w-six.mp3 | six | sexa |
 | 0.57 | content/english/g1-u6-classroom/audio/p-six.mp3 | six | sexa |
 | 0.57 | content/english/g1-u9-shop/audio/p-cup.mp3 | cup | copy |
@@ -110,6 +118,7 @@
 | 0.57 | content/library/red-hen/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/library/s-egg-chicken/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/library/stone-soup/audio/w-pot.mp3 | pot | part |
+| 0.57 | content/library/vn-trang-quynh/audio/w-soy-sauce.mp3 | soy sauce | so we saw us |
 | 0.57 | content/math/m-g1-add-sub-100/audio/w-sum.mp3 | sum | some |
 | 0.57 | content/math/m-g5-ratio/audio/w-sum.mp3 | sum | some |
 | 0.57 | content/math/m-k-count10/audio/w-six.mp3 | six | sexa |
@@ -133,11 +142,15 @@
 | 0.60 | content/library/s-gravity/audio/w-weight.mp3 | weight | wait |
 | 0.60 | content/library/s-seeds-travel/audio/w-seed.mp3 | seed | see it |
 | 0.60 | content/library/vn-cuoi/audio/w-leaf.mp3 | leaf | belief |
+| 0.60 | content/library/vn-plough/audio/w-plough.mp3 | plough | plow |
 | 0.60 | content/library/wh-leaves/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/preschool/k-body/audio/w-mouth.mp3 | mouth | mouse |
 | 0.61 | content/math/m-g1-pictograms/audio/w-fewest.mp3 | fewest | viewist |
+| 0.62 | content/library/vn-weigh-elephant/audio/q2.mp3 | what did mark | what did lu and tei ving mark |
+| 0.63 | content/library/vn-weigh-elephant/audio/title.mp3 | weighs an elephant | luang tae ving wei is an elephant |
 | 0.64 | content/library/pl-son-doong/audio/q1.mp3 | where is | where is sun dong |
 | 0.64 | content/library/pl-uluru/audio/q1.mp3 | where is | where is ulereshu |
+| 0.65 | content/library/vn-quoc-toan/audio/title.mp3 | and the orange | john kwok twan and the orange |
 | 0.67 | content/english/g1-u10-zoo/audio/p-nut.mp3 | nut | not |
 | 0.67 | content/english/g1-u11-bus-stop/audio/w-sun.mp3 | sun | son |
 | 0.67 | content/english/g1-u13-canteen/audio/p-nut.mp3 | nut | not |
@@ -205,7 +218,10 @@
 | 0.67 | content/library/so-tet-k/audio/w-tet.mp3 | tet | tat |
 | 0.67 | content/library/so-tet/audio/w-tet.mp3 | tet | tat |
 | 0.67 | content/library/thanh-giong/audio/title.mp3 | saint | saint zong |
+| 0.67 | content/library/vn-coconut-boy/audio/w-egg.mp3 | egg | zeg |
+| 0.67 | content/library/vn-marble-mountains/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/library/vn-sand-crab/audio/w-sea.mp3 | sea | see |
+| 0.67 | content/library/vn-thach-sanh/audio/q1.mp3 | who tricks | who tricks talk song |
 | 0.67 | content/library/wh-sea-salty/audio/w-sea.mp3 | sea | see |
 | 0.67 | content/library/wh-sleep/audio/w-bed.mp3 | bed | bad |
 | 0.67 | content/library/wh-sneeze/audio/w-nose.mp3 | nose | knows |
@@ -218,6 +234,8 @@
 | 0.67 | content/preschool/k-food/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/preschool/k-me/audio/title.mp3 | me | made |
 | 0.69 | content/english/g4-u2-time-routines/audio/d2.mp3 | it's six thirty | it's six point three |
+| 0.69 | content/library/vn-my-chau/audio/q2.mp3 | what did do | what did chong tui do |
+| 0.70 | content/library/vn-ly-ong-trong/audio/q1.mp3 | what could do | what could leongchong do |
 | 0.70 | content/library/jungle-book/audio/q1.mp3 | who saved baby from | who saved baby mowgli from sharecon |
 | 0.71 | content/english/g1-u10-zoo/audio/w-mother.mp3 | mother | your mother |
 | 0.71 | content/english/g3-u11-my-family/audio/w-mother.mp3 | mother | your mother |
@@ -227,6 +245,7 @@
 | 0.71 | content/library/so-vietnam/audio/title.mp3 | my country | my country vietnam |
 | 0.71 | content/math/m-g2-metres-money/audio/q-fi-1.mp3 | one m | one meter |
 | 0.71 | content/math/m-g5-cubes-cuboids/audio/d3.mp3 | and a cuboid | and a cube by it |
+| 0.72 | content/library/vn-trang-quynh/audio/q2.mp3 | what did cook | what did chongqing cook |
 | 0.73 | content/english/g2-u9-grocery-store/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/english/g3-u9-colours/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/english/g5-u12-tet-holiday/audio/p-yellow.mp3 | yellow | hello |
@@ -246,11 +265,16 @@
 | 0.73 | content/library/r-where-pu/audio/w-under.mp3 | under | zonder |
 | 0.73 | content/library/s-ants/audio/w-carry.mp3 | carry | carrie |
 | 0.73 | content/library/s-colors-mix/audio/w-yellow.mp3 | yellow | hello |
+| 0.73 | content/library/vn-betel/audio/w-betel.mp3 | betel | a beetle |
+| 0.73 | content/library/vn-lady-trieu/audio/w-armor.mp3 | armor | varmer |
+| 0.73 | content/library/vn-yet-kieu/audio/w-enemy.mp3 | enemy | xenomy |
 | 0.73 | content/library/wh-leaves/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/math/m-g1-comparing/audio/w-fewer.mp3 | fewer | viewer |
 | 0.73 | content/math/m-g2-divide-2-5/audio/w-each.mp3 | each | we each |
 | 0.73 | content/math/m-g2-regrouping/audio/w-carry.mp3 | carry | carrie |
 | 0.73 | content/math/m-g5-ratio/audio/w-ratio.mp3 | ratio | eratia |
 | 0.73 | content/preschool/k-colours/audio/w-yellow.mp3 | yellow | hello |
+| 0.73 | content/library/vn-chu-dong-tu/audio/l01.mp3 | tu u d t u and his father are so poor that they share just one piece of cloth to wear | dong two slash chesh stress u d stress open aw ang tea stress u slash and his father are so poor that they share just one piece of cloth to wear |
 | 0.74 | content/library/red-hen/audio/l15.mp3 | me me me | mi mei meis |
 | 0.74 | content/library/don-quixote/audio/title.mp3 | and the windmills | don quixote and the windmills |
+| 0.74 | content/library/vn-tet-pole/audio/title.mp3 | the tet pole | with a tat pole |
