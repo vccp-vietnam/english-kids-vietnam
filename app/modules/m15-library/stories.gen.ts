@@ -1048,6 +1048,54 @@ export const STORIES: StoryMeta[] = [
   "lines": 10
  },
  {
+  "id": "sch-new-class",
+  "series": "school",
+  "pack": "lib-sch-new-class",
+  "title": "The New Girl in Class 3A",
+  "titleVi": "Bạn mới lớp 3A",
+  "emoji": "🎒",
+  "level": "g3",
+  "originVi": "Truyện học đường VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 18
+ },
+ {
+  "id": "adv-bottle-island",
+  "series": "adventure",
+  "pack": "lib-adv-bottle-island",
+  "title": "The Message in a Bottle",
+  "titleVi": "Lá thư trong chai",
+  "emoji": "🍾",
+  "level": "g3",
+  "originVi": "Truyện phiêu lưu VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 16
+ },
+ {
+  "id": "an-baby-elephant",
+  "series": "animal",
+  "pack": "lib-an-baby-elephant",
+  "title": "Little Elephant Finds His Way",
+  "titleVi": "Voi con tìm đường",
+  "emoji": "🐘",
+  "level": "g3",
+  "originVi": "Truyện động vật VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 14
+ },
+ {
+  "id": "an-city-cat",
+  "series": "animal",
+  "pack": "lib-an-city-cat",
+  "title": "Mun, the City Cat",
+  "titleVi": "Mèo Mun phố cổ",
+  "emoji": "🐈‍⬛",
+  "level": "g3",
+  "originVi": "Truyện động vật VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 13
+ },
+ {
   "id": "ugly-duckling",
   "series": "fairy",
   "pack": "lib-ugly-duckling",
@@ -1312,6 +1360,54 @@ export const STORIES: StoryMeta[] = [
   "lines": 12
  },
  {
+  "id": "sch-science-fair",
+  "series": "school",
+  "pack": "lib-sch-science-fair",
+  "title": "The Science Fair",
+  "titleVi": "Hội chợ khoa học",
+  "emoji": "🏆",
+  "level": "g4",
+  "originVi": "Truyện học đường VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 18
+ },
+ {
+  "id": "sch-school-play",
+  "series": "school",
+  "pack": "lib-sch-school-play",
+  "title": "Minh and the School Play",
+  "titleVi": "Minh và vở kịch của trường",
+  "emoji": "🎭",
+  "level": "g4",
+  "originVi": "Truyện học đường VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 15
+ },
+ {
+  "id": "adv-cave",
+  "series": "adventure",
+  "pack": "lib-adv-cave",
+  "title": "Lost in the Cave",
+  "titleVi": "Lạc trong hang động",
+  "emoji": "🦇",
+  "level": "g4",
+  "originVi": "Truyện phiêu lưu VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 19
+ },
+ {
+  "id": "an-turtle-journey",
+  "series": "animal",
+  "pack": "lib-an-turtle-journey",
+  "title": "Nana's Long Swim",
+  "titleVi": "Chuyến bơi dài của Nana",
+  "emoji": "🌊",
+  "level": "g4",
+  "originVi": "Truyện động vật VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 14
+ },
+ {
   "id": "emperor-clothes",
   "series": "fairy",
   "pack": "lib-emperor-clothes",
@@ -1526,5 +1622,53 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
   "pages": 5,
   "lines": 12
+ },
+ {
+  "id": "sch-big-match",
+  "series": "school",
+  "pack": "lib-sch-big-match",
+  "title": "The Big Match",
+  "titleVi": "Trận đấu lớn",
+  "emoji": "⚽",
+  "level": "g5",
+  "originVi": "Truyện học đường VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 17
+ },
+ {
+  "id": "adv-fansipan",
+  "series": "adventure",
+  "pack": "lib-adv-fansipan",
+  "title": "To the Roof of Indochina",
+  "titleVi": "Lên nóc nhà Đông Dương",
+  "emoji": "🏔️",
+  "level": "g5",
+  "originVi": "Truyện phiêu lưu VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 15
+ },
+ {
+  "id": "adv-turtle-beach",
+  "series": "adventure",
+  "pack": "lib-adv-turtle-beach",
+  "title": "Lights on Turtle Beach",
+  "titleVi": "Ánh đèn trên bãi rùa",
+  "emoji": "🐢",
+  "level": "g5",
+  "originVi": "Truyện phiêu lưu VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 18
+ },
+ {
+  "id": "an-langur",
+  "series": "animal",
+  "pack": "lib-an-langur",
+  "title": "The White-Trousered Langur",
+  "titleVi": "Voọc quần đùi trắng",
+  "emoji": "🐒",
+  "level": "g5",
+  "originVi": "Truyện động vật VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 16
  }
 ];
