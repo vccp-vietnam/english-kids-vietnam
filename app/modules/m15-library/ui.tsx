@@ -46,7 +46,7 @@ export function Library(props: { child: Child; onBack: () => void; onOpen: (id: 
   const read = STORIES.filter((s) => stars[s.pack]).length;
   const myLv = props.child.level ?? props.child.grade ?? 'k';
   const today = storyOfDay(STORIES, myLv, (s) => !!stars[s.pack]);
-  const order: Series[] = ['reader', 'values', 'science', 'nature', 'social', 'school', 'animal', 'fairy', 'fable', 'folk', 'vn', 'adventure'];
+  const order: Series[] = ['reader', 'values', 'science', 'nature', 'places', 'people', 'social', 'school', 'animal', 'fairy', 'fable', 'folk', 'vn', 'adventure'];
   const groups = order.map((g) => [g, list.filter((s) => s.series === g)] as const).filter(([, l]) => l.length);
   const open = (id: string) => { Audio.sfx('cham'); props.onOpen(id); };
   const Book = ({ s }: { s: StoryMeta }) => (

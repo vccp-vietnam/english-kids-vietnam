@@ -1,0 +1,179 @@
+{
+ "id": "pl-fuji",
+ "pack": "lib-pl-fuji",
+ "title": "Mount Fuji",
+ "titleVi": "Núi Phú Sĩ",
+ "emoji": "🗻",
+ "level": "k",
+ "origin": "VietKids English Places (original)",
+ "originVi": "Sách địa danh VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Mountains are big and beautiful. Climb slowly and enjoy the view!",
+  "vi": "Núi thật to và đẹp. Leo từ từ và ngắm cảnh nhé!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "mountain",
+   "vi": "ngọn núi",
+   "img": "🗻",
+   "audio": "audio/w-mountain.mp3"
+  },
+  {
+   "word": "Japan",
+   "vi": "Nhật Bản",
+   "img": "🇯🇵",
+   "audio": "audio/w-japan.mp3"
+  },
+  {
+   "word": "snow",
+   "vi": "tuyết",
+   "img": "❄️",
+   "audio": "audio/w-snow.mp3"
+  },
+  {
+   "word": "top",
+   "vi": "đỉnh",
+   "img": "⛰️",
+   "audio": "audio/w-top.mp3"
+  },
+  {
+   "word": "climb",
+   "vi": "leo",
+   "img": "🧗",
+   "audio": "audio/w-climb.mp3"
+  },
+  {
+   "word": "lake",
+   "vi": "hồ nước",
+   "img": "💧",
+   "audio": "audio/w-lake.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "🗻+ 🇯🇵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is Mount Fuji. It is in Japan.",
+     "vi": "Đây là núi Phú Sĩ. Núi ở Nhật Bản.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "🗻+ ^❄️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is the tallest mountain in Japan. Its top is white with snow.",
+     "vi": "Đây là ngọn núi cao nhất Nhật Bản. Đỉnh núi trắng tuyết.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "🌸 🗻 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In spring, pink cherry flowers grow near the lake.",
+     "vi": "Mùa xuân, hoa anh đào hồng nở bên hồ.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "🧗 👨 👧 🗻 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In summer, people climb to the top.",
+     "vi": "Mùa hè, mọi người leo lên đỉnh.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "☀️+ 🗻 👧 ~😍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They watch the sun come up. Good morning!",
+     "vi": "Họ ngắm mặt trời mọc. Chào buổi sáng!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pl-fuji-q1",
+   "type": "choice",
+   "prompt": "Where is Mount Fuji?",
+   "promptVi": "Núi Phú Sĩ ở đâu?",
+   "img": "🗻",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🇺🇸"
+    },
+    {
+     "img": "🇫🇷"
+    },
+    {
+     "img": "🇯🇵"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-fuji-q2",
+   "type": "choice",
+   "prompt": "What is on top of the mountain?",
+   "promptVi": "Trên đỉnh núi có gì?",
+   "img": "⛰️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🍎"
+    },
+    {
+     "img": "🔥"
+    },
+    {
+     "img": "❄️"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-fuji-q3",
+   "type": "choice",
+   "prompt": "What do people watch from the top?",
+   "promptVi": "Từ đỉnh núi mọi người ngắm gì?",
+   "img": "👀",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Fish."
+    },
+    {
+     "text": "TV."
+    },
+    {
+     "text": "The sun come up."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "places"
+}

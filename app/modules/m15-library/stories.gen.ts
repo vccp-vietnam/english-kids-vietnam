@@ -291,6 +291,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 6
  },
  {
+  "id": "pl-eiffel",
+  "series": "places",
+  "pack": "lib-pl-eiffel",
+  "title": "The Eiffel Tower",
+  "titleVi": "Tháp Eiffel",
+  "emoji": "🗼",
+  "level": "k",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 5
+ },
+ {
+  "id": "pl-niagara",
+  "series": "places",
+  "pack": "lib-pl-niagara",
+  "title": "Niagara Falls",
+  "titleVi": "Thác Niagara",
+  "emoji": "💦",
+  "level": "k",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 5
+ },
+ {
+  "id": "pl-fuji",
+  "series": "places",
+  "pack": "lib-pl-fuji",
+  "title": "Mount Fuji",
+  "titleVi": "Núi Phú Sĩ",
+  "emoji": "🗻",
+  "level": "k",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 5
+ },
+ {
   "id": "r-i-see",
   "series": "reader",
   "pack": "lib-r-i-see",
@@ -679,6 +715,42 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Truyện ngụ ngôn Aesop",
   "pages": 5,
   "lines": 6
+ },
+ {
+  "id": "pl-great-wall",
+  "series": "places",
+  "pack": "lib-pl-great-wall",
+  "title": "The Great Wall of China",
+  "titleVi": "Vạn Lý Trường Thành",
+  "emoji": "🧱",
+  "level": "g1",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 6
+ },
+ {
+  "id": "pl-pyramids",
+  "series": "places",
+  "pack": "lib-pl-pyramids",
+  "title": "The Pyramids of Egypt",
+  "titleVi": "Kim tự tháp Ai Cập",
+  "emoji": "🔺",
+  "level": "g1",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 5
+ },
+ {
+  "id": "pl-liberty",
+  "series": "places",
+  "pack": "lib-pl-liberty",
+  "title": "The Statue of Liberty",
+  "titleVi": "Tượng Nữ thần Tự do",
+  "emoji": "🗽",
+  "level": "g1",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 5
  },
  {
   "id": "r-at-the-zoo",
@@ -1079,6 +1151,42 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Truyện cổ Grimm",
   "pages": 6,
   "lines": 9
+ },
+ {
+  "id": "pl-amazon",
+  "series": "places",
+  "pack": "lib-pl-amazon",
+  "title": "The Amazon Rainforest",
+  "titleVi": "Rừng mưa Amazon",
+  "emoji": "🌳",
+  "level": "g2",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 8
+ },
+ {
+  "id": "pl-taj-mahal",
+  "series": "places",
+  "pack": "lib-pl-taj-mahal",
+  "title": "The Taj Mahal",
+  "titleVi": "Đền Taj Mahal",
+  "emoji": "🕌",
+  "level": "g2",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 6
+ },
+ {
+  "id": "pl-uluru",
+  "series": "places",
+  "pack": "lib-pl-uluru",
+  "title": "Uluru, the Big Red Rock",
+  "titleVi": "Uluru, tảng đá đỏ khổng lồ",
+  "emoji": "🪨",
+  "level": "g2",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 7
  },
  {
   "id": "r-busy-day",
@@ -1564,6 +1672,54 @@ export const STORIES: StoryMeta[] = [
   "lines": 20
  },
  {
+  "id": "pl-everest",
+  "series": "places",
+  "pack": "lib-pl-everest",
+  "title": "Mount Everest, the Top of the World",
+  "titleVi": "Đỉnh Everest, nóc nhà thế giới",
+  "emoji": "🏔️",
+  "level": "g3",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 14
+ },
+ {
+  "id": "pl-angkor",
+  "series": "places",
+  "pack": "lib-pl-angkor",
+  "title": "Angkor Wat",
+  "titleVi": "Đền Angkor Wat",
+  "emoji": "🛕",
+  "level": "g3",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 13
+ },
+ {
+  "id": "pl-galapagos",
+  "series": "places",
+  "pack": "lib-pl-galapagos",
+  "title": "The Galapagos Islands",
+  "titleVi": "Quần đảo Galápagos",
+  "emoji": "🐢",
+  "level": "g3",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 14
+ },
+ {
+  "id": "pl-son-doong",
+  "series": "places",
+  "pack": "lib-pl-son-doong",
+  "title": "Son Doong, the Biggest Cave",
+  "titleVi": "Sơn Đoòng, hang động lớn nhất",
+  "emoji": "🕳️",
+  "level": "g3",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 14
+ },
+ {
   "id": "ugly-duckling",
   "series": "fairy",
   "pack": "lib-ugly-duckling",
@@ -2008,6 +2164,54 @@ export const STORIES: StoryMeta[] = [
   "lines": 25
  },
  {
+  "id": "pl-grand-canyon",
+  "series": "places",
+  "pack": "lib-pl-grand-canyon",
+  "title": "The Grand Canyon",
+  "titleVi": "Hẻm núi Grand Canyon",
+  "emoji": "🏜️",
+  "level": "g4",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 20
+ },
+ {
+  "id": "pl-colosseum",
+  "series": "places",
+  "pack": "lib-pl-colosseum",
+  "title": "The Colosseum",
+  "titleVi": "Đấu trường La Mã",
+  "emoji": "🏟️",
+  "level": "g4",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 16
+ },
+ {
+  "id": "pl-machu-picchu",
+  "series": "places",
+  "pack": "lib-pl-machu-picchu",
+  "title": "Machu Picchu, the City in the Clouds",
+  "titleVi": "Machu Picchu, thành phố trên mây",
+  "emoji": "⛰️",
+  "level": "g4",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 16
+ },
+ {
+  "id": "pl-antarctica",
+  "series": "places",
+  "pack": "lib-pl-antarctica",
+  "title": "Antarctica, the Frozen Continent",
+  "titleVi": "Châu Nam Cực, lục địa băng giá",
+  "emoji": "🐧",
+  "level": "g4",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 17
+ },
+ {
   "id": "emperor-clothes",
   "series": "fairy",
   "pack": "lib-emperor-clothes",
@@ -2390,5 +2594,41 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Thần thoại Hy Lạp, trường ca Odyssey của Homer",
   "pages": 8,
   "lines": 28
+ },
+ {
+  "id": "pl-mariana",
+  "series": "places",
+  "pack": "lib-pl-mariana",
+  "title": "The Deepest Place on Earth",
+  "titleVi": "Nơi sâu nhất Trái Đất",
+  "emoji": "🌊",
+  "level": "g5",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 18
+ },
+ {
+  "id": "pl-stonehenge",
+  "series": "places",
+  "pack": "lib-pl-stonehenge",
+  "title": "The Mystery of Stonehenge",
+  "titleVi": "Bí ẩn Stonehenge",
+  "emoji": "🗿",
+  "level": "g5",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 18
+ },
+ {
+  "id": "pl-yellowstone",
+  "series": "places",
+  "pack": "lib-pl-yellowstone",
+  "title": "Yellowstone, the Bubbling Park",
+  "titleVi": "Yellowstone, công viên sôi sục",
+  "emoji": "🌋",
+  "level": "g5",
+  "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 16
  }
 ];

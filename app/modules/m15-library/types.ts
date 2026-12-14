@@ -26,11 +26,11 @@ export interface Story {
   series?: Series;
 }
 /** Dòng danh mục (sinh sẵn trong stories.gen.ts để hiện kệ sách mà không phải tải từng gói). */
-export type Series = 'reader' | 'values' | 'science' | 'social' | 'nature' | 'school' | 'animal' | 'fable' | 'fairy' | 'folk' | 'vn' | 'adventure';
-export const SERIES: Record<Series, string> = { reader: '📗 First reader', values: '🌱 Good habits', science: '🔬 Science', social: '🌏 Social', nature: '🌿 Nature', school: '🏫 School life', animal: '🐾 Animal tales', adventure: '🧭 Adventure', fable: '🦊 Fable', fairy: '🏰 Fairy tale', folk: '🌏 Folk tale', vn: '🇻🇳 Viet Nam' };
+export type Series = 'reader' | 'values' | 'science' | 'social' | 'nature' | 'school' | 'animal' | 'fable' | 'fairy' | 'folk' | 'vn' | 'adventure' | 'places' | 'people';
+export const SERIES: Record<Series, string> = { reader: '📗 First reader', values: '🌱 Good habits', science: '🔬 Science', social: '🌏 Social', nature: '🌿 Nature', school: '🏫 School life', animal: '🐾 Animal tales', adventure: '🧭 Adventure', places: '🗺️ World places', people: '⭐ Great people', fable: '🦊 Fable', fairy: '🏰 Fairy tale', folk: '🌏 Folk tale', vn: '🇻🇳 Viet Nam' };
 /** Tên nhóm trên kệ (tiếng Việt cho bố mẹ) — kệ xếp theo thứ tự này. */
 export const SERIES_VI: Record<Series, string> = {
-  reader: 'Sách tập đọc — mỗi trang một câu, tranh to', values: 'Nề nếp & đạo đức — Pu và Lucky', science: 'Khoa học — cùng Pu và Lucky khám phá thế giới', social: 'Xã hội — nghề nghiệp, cộng đồng, đất nước và thế giới', nature: 'Thiên nhiên — muôn loài, rừng, biển và cách bảo vệ', school: 'Truyện học đường — bạn bè, thầy cô, lớn lên', animal: 'Truyện động vật — những chuyến đi của các con vật', adventure: 'Phiêu lưu, thám hiểm — tiểu thuyết kinh điển kể lại và truyện VietKids English tự sáng tác', fable: 'Ngụ ngôn', fairy: 'Cổ tích thế giới', folk: 'Truyện dân gian', vn: 'Truyện Việt Nam',
+  reader: 'Sách tập đọc — mỗi trang một câu, tranh to', values: 'Nề nếp & đạo đức — Pu và Lucky', science: 'Khoa học — cùng Pu và Lucky khám phá thế giới', social: 'Xã hội — nghề nghiệp, cộng đồng, đất nước và thế giới', nature: 'Thiên nhiên — muôn loài, rừng, biển và cách bảo vệ', school: 'Truyện học đường — bạn bè, thầy cô, lớn lên', animal: 'Truyện động vật — những chuyến đi của các con vật', adventure: 'Phiêu lưu, thám hiểm — tiểu thuyết kinh điển kể lại và truyện VietKids English tự sáng tác', fable: 'Ngụ ngôn', fairy: 'Cổ tích thế giới', folk: 'Truyện dân gian', vn: 'Truyện Việt Nam', places: 'Địa danh thế giới — kỳ quan thiên nhiên và công trình nổi tiếng', people: 'Người nổi tiếng — những con người làm thay đổi thế giới',
 };
 export interface StoryMeta { id: string; series: Series; pack: string; title: string; titleVi: string; emoji: string; level: Grade; originVi: string; pages: number; lines: number; step?: number }
 
