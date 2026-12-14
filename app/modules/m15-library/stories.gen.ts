@@ -327,6 +327,42 @@ export const STORIES: StoryMeta[] = [
   "lines": 5
  },
  {
+  "id": "pp-wright",
+  "series": "people",
+  "pack": "lib-pp-wright",
+  "title": "The Wright Brothers Fly",
+  "titleVi": "Anh em nhà Wright bay lên trời",
+  "emoji": "✈️",
+  "level": "k",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 5
+ },
+ {
+  "id": "pp-mozart",
+  "series": "people",
+  "pack": "lib-pp-mozart",
+  "title": "Little Mozart",
+  "titleVi": "Cậu bé Mozart",
+  "emoji": "🎹",
+  "level": "k",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 5
+ },
+ {
+  "id": "pp-van-gogh",
+  "series": "people",
+  "pack": "lib-pp-van-gogh",
+  "title": "Vincent's Bright Colors",
+  "titleVi": "Những gam màu rực rỡ của Vincent",
+  "emoji": "🌻",
+  "level": "k",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 5
+ },
+ {
   "id": "r-i-see",
   "series": "reader",
   "pack": "lib-r-i-see",
@@ -749,6 +785,42 @@ export const STORIES: StoryMeta[] = [
   "emoji": "🗽",
   "level": "g1",
   "originVi": "Sách địa danh VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 5
+ },
+ {
+  "id": "pp-nightingale",
+  "series": "people",
+  "pack": "lib-pp-nightingale",
+  "title": "The Lady with the Lamp",
+  "titleVi": "Người phụ nữ cầm đèn",
+  "emoji": "🪔",
+  "level": "g1",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 8
+ },
+ {
+  "id": "pp-edison",
+  "series": "people",
+  "pack": "lib-pp-edison",
+  "title": "Thomas Edison's Light",
+  "titleVi": "Bóng đèn của Thomas Edison",
+  "emoji": "💡",
+  "level": "g1",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 7
+ },
+ {
+  "id": "pp-braille",
+  "series": "people",
+  "pack": "lib-pp-braille",
+  "title": "Louis Braille's Dots",
+  "titleVi": "Những dấu chấm của Louis Braille",
+  "emoji": "☝️",
+  "level": "g1",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
   "pages": 5,
   "lines": 5
  },
@@ -1187,6 +1259,42 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Sách địa danh VietKids English tự biên soạn",
   "pages": 5,
   "lines": 7
+ },
+ {
+  "id": "pp-helen-keller",
+  "series": "people",
+  "pack": "lib-pp-helen-keller",
+  "title": "Helen Keller Learns a Word",
+  "titleVi": "Helen Keller học chữ đầu tiên",
+  "emoji": "🖐️",
+  "level": "g2",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 11
+ },
+ {
+  "id": "pp-goodall",
+  "series": "people",
+  "pack": "lib-pp-goodall",
+  "title": "Jane and the Chimpanzees",
+  "titleVi": "Jane và những chú tinh tinh",
+  "emoji": "🐒",
+  "level": "g2",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 9
+ },
+ {
+  "id": "pp-newton",
+  "series": "people",
+  "pack": "lib-pp-newton",
+  "title": "Isaac Newton and the Apple",
+  "titleVi": "Isaac Newton và quả táo",
+  "emoji": "🍎",
+  "level": "g2",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 5,
+  "lines": 8
  },
  {
   "id": "r-busy-day",
@@ -1720,6 +1828,54 @@ export const STORIES: StoryMeta[] = [
   "lines": 14
  },
  {
+  "id": "pp-curie",
+  "series": "people",
+  "pack": "lib-pp-curie",
+  "title": "Marie Curie, the Glowing Scientist",
+  "titleVi": "Marie Curie, nhà khoa học tỏa sáng",
+  "emoji": "⚗️",
+  "level": "g3",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 15
+ },
+ {
+  "id": "pp-einstein",
+  "series": "people",
+  "pack": "lib-pp-einstein",
+  "title": "Albert Einstein's Big Questions",
+  "titleVi": "Những câu hỏi lớn của Albert Einstein",
+  "emoji": "🧠",
+  "level": "g3",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 13
+ },
+ {
+  "id": "pp-da-vinci",
+  "series": "people",
+  "pack": "lib-pp-da-vinci",
+  "title": "Leonardo da Vinci's Notebooks",
+  "titleVi": "Những cuốn sổ của Leonardo da Vinci",
+  "emoji": "🎨",
+  "level": "g3",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 12
+ },
+ {
+  "id": "pp-gandhi",
+  "series": "people",
+  "pack": "lib-pp-gandhi",
+  "title": "Gandhi's Peaceful Walk",
+  "titleVi": "Cuộc hành trình hòa bình của Gandhi",
+  "emoji": "🕊️",
+  "level": "g3",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 12
+ },
+ {
   "id": "ugly-duckling",
   "series": "fairy",
   "pack": "lib-ugly-duckling",
@@ -2212,6 +2368,54 @@ export const STORIES: StoryMeta[] = [
   "lines": 17
  },
  {
+  "id": "pp-armstrong",
+  "series": "people",
+  "pack": "lib-pp-armstrong",
+  "title": "First Steps on the Moon",
+  "titleVi": "Những bước chân đầu tiên trên Mặt Trăng",
+  "emoji": "👨‍🚀",
+  "level": "g4",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 15
+ },
+ {
+  "id": "pp-mandela",
+  "series": "people",
+  "pack": "lib-pp-mandela",
+  "title": "Nelson Mandela's Long Walk",
+  "titleVi": "Chặng đường dài của Nelson Mandela",
+  "emoji": "✊",
+  "level": "g4",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 16
+ },
+ {
+  "id": "pp-galileo",
+  "series": "people",
+  "pack": "lib-pp-galileo",
+  "title": "Galileo Looks Up",
+  "titleVi": "Galileo ngước nhìn bầu trời",
+  "emoji": "🔭",
+  "level": "g4",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 17
+ },
+ {
+  "id": "pp-shakespeare",
+  "series": "people",
+  "pack": "lib-pp-shakespeare",
+  "title": "William Shakespeare's Words",
+  "titleVi": "Những con chữ của William Shakespeare",
+  "emoji": "🎭",
+  "level": "g4",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 14
+ },
+ {
   "id": "emperor-clothes",
   "series": "fairy",
   "pack": "lib-emperor-clothes",
@@ -2630,5 +2834,41 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Sách địa danh VietKids English tự biên soạn",
   "pages": 6,
   "lines": 16
+ },
+ {
+  "id": "pp-hawking",
+  "series": "people",
+  "pack": "lib-pp-hawking",
+  "title": "Stephen Hawking's Universe",
+  "titleVi": "Vũ trụ của Stephen Hawking",
+  "emoji": "🌌",
+  "level": "g5",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 18
+ },
+ {
+  "id": "pp-mlk",
+  "series": "people",
+  "pack": "lib-pp-mlk",
+  "title": "Martin Luther King Jr.'s Dream",
+  "titleVi": "Giấc mơ của Martin Luther King Jr.",
+  "emoji": "🗣️",
+  "level": "g5",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 7,
+  "lines": 17
+ },
+ {
+  "id": "pp-lovelace",
+  "series": "people",
+  "pack": "lib-pp-lovelace",
+  "title": "Ada Lovelace, the First Programmer",
+  "titleVi": "Ada Lovelace, người lập trình đầu tiên",
+  "emoji": "💻",
+  "level": "g5",
+  "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+  "pages": 6,
+  "lines": 19
  }
 ];

@@ -1,0 +1,179 @@
+{
+ "id": "pp-mozart",
+ "pack": "lib-pp-mozart",
+ "title": "Little Mozart",
+ "titleVi": "Cậu bé Mozart",
+ "emoji": "🎹",
+ "level": "k",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Music makes people happy. Practice every day!",
+  "vi": "Âm nhạc làm mọi người vui. Hãy luyện tập mỗi ngày!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "music",
+   "vi": "âm nhạc",
+   "img": "🎵",
+   "audio": "audio/w-music.mp3"
+  },
+  {
+   "word": "piano",
+   "vi": "đàn piano",
+   "img": "🎹",
+   "audio": "audio/w-piano.mp3"
+  },
+  {
+   "word": "song",
+   "vi": "bài hát",
+   "img": "🎶",
+   "audio": "audio/w-song.mp3"
+  },
+  {
+   "word": "play",
+   "vi": "chơi đàn",
+   "img": "🎹",
+   "audio": "audio/w-play.mp3"
+  },
+  {
+   "word": "listen",
+   "vi": "lắng nghe",
+   "img": "👂",
+   "audio": "audio/w-listen.mp3"
+  },
+  {
+   "word": "violin",
+   "vi": "đàn vi-ô-lông",
+   "img": "🎻",
+   "audio": "audio/w-violin.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👦 🎹+ ^🎵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Wolfgang is a little boy. He loves the piano.",
+     "vi": "Wolfgang là một cậu bé. Cậu rất thích đàn piano.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👦 🎹 ^🎶 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He is only five, and he writes his own songs!",
+     "vi": "Cậu mới năm tuổi đã tự viết được bài hát!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👦 🎻 👧 🎹",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He plays with his big sister. Everyone listens.",
+     "vi": "Cậu chơi đàn cùng chị gái. Mọi người lắng nghe.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "palace",
+   "art": "👑 👦 🎹 ^🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He even plays for kings and queens!",
+     "vi": "Cậu còn chơi đàn cho cả vua và hoàng hậu nghe!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧒 🎧 ^🎵 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today, people all over the world still love Mozart's music.",
+     "vi": "Ngày nay, khắp thế giới vẫn yêu thích âm nhạc của Mozart.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-mozart-q1",
+   "type": "choice",
+   "prompt": "What does Wolfgang love?",
+   "promptVi": "Wolfgang thích gì?",
+   "img": "🎵",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🎹"
+    },
+    {
+     "img": "⚽"
+    },
+    {
+     "img": "🚗"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-mozart-q2",
+   "type": "choice",
+   "prompt": "How old is he when he writes songs?",
+   "promptVi": "Cậu viết bài hát khi mấy tuổi?",
+   "img": "🎶",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Twenty."
+    },
+    {
+     "text": "Five."
+    },
+    {
+     "text": "Fifty."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-mozart-q3",
+   "type": "choice",
+   "prompt": "Who does he play for?",
+   "promptVi": "Cậu chơi đàn cho ai nghe?",
+   "img": "👑",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Nobody."
+    },
+    {
+     "text": "Fish."
+    },
+    {
+     "text": "Kings and queens."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "people"
+}
