@@ -1,0 +1,197 @@
+{
+ "id": "so-library-visit",
+ "pack": "lib-so-library-visit",
+ "title": "At the Library",
+ "titleVi": "Ở thư viện",
+ "emoji": "📚",
+ "level": "g1",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A library shares books with everyone. Be quiet and take care of the books.",
+  "vi": "Thư viện chia sẻ sách cho mọi người. Hãy giữ yên lặng và giữ gìn sách.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "library",
+   "vi": "thư viện",
+   "img": "📚",
+   "audio": "audio/w-library.mp3"
+  },
+  {
+   "word": "book",
+   "vi": "quyển sách",
+   "img": "📖",
+   "audio": "audio/w-book.mp3"
+  },
+  {
+   "word": "borrow",
+   "vi": "mượn",
+   "img": "🤲",
+   "audio": "audio/w-borrow.mp3"
+  },
+  {
+   "word": "return",
+   "vi": "trả lại",
+   "img": "↩️",
+   "audio": "audio/w-return.mp3"
+  },
+  {
+   "word": "quiet",
+   "vi": "yên lặng",
+   "img": "🤫",
+   "audio": "audio/w-quiet.mp3"
+  },
+  {
+   "word": "card",
+   "vi": "thẻ",
+   "img": "🪪",
+   "audio": "audio/w-card.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "👩‍🏫 👦🏾 📚+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo goes to the library with Miss Hoa.",
+     "vi": "Leo đến thư viện cùng cô Hoa.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There are so many books!",
+     "vi": "Có thật nhiều sách!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 🤫 📖",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the library, we talk very quietly.",
+     "vi": "Trong thư viện, mình nói thật khẽ.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 📖+ 🦖 ~😍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo finds a book about dinosaurs.",
+     "vi": "Leo tìm thấy một cuốn sách về khủng long.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👩‍💼 🪪 👦🏾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He shows his library card and borrows the book.",
+     "vi": "Bạn ấy đưa thẻ thư viện và mượn sách.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👦🏾 📖 🛏️ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At home, Leo reads with clean hands. He does not fold the pages.",
+     "vi": "Ở nhà, Leo đọc sách với đôi tay sạch. Bạn ấy không gấp trang sách.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 ↩️ 📖 👩‍💼",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After one week, Leo returns the book. Now another child can read it!",
+     "vi": "Sau một tuần, Leo trả sách. Giờ một bạn khác có thể đọc!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-library-visit-q1",
+   "type": "choice",
+   "prompt": "How do we talk in the library?",
+   "promptVi": "Ở thư viện mình nói thế nào?",
+   "img": "📚",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Very quietly."
+    },
+    {
+     "text": "Very loudly."
+    },
+    {
+     "text": "We shout."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-library-visit-q2",
+   "type": "choice",
+   "prompt": "What book does Leo borrow?",
+   "promptVi": "Leo mượn sách gì?",
+   "img": "📖",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🦖"
+    },
+    {
+     "img": "🚀"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-library-visit-q3",
+   "type": "choice",
+   "prompt": "Why does Leo return the book?",
+   "promptVi": "Sao Leo trả sách?",
+   "img": "↩️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "To throw it away."
+    },
+    {
+     "text": "So another child can read it."
+    },
+    {
+     "text": "Because it is bad."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "social"
+}

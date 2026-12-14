@@ -1,0 +1,191 @@
+{
+ "id": "so-birthday",
+ "pack": "lib-so-birthday",
+ "title": "Happy Birthday, Mia!",
+ "titleVi": "Chúc mừng sinh nhật Mia!",
+ "emoji": "🎂",
+ "level": "g1",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Sharing a party with friends is fun. Say thank you for every gift.",
+  "vi": "Chung vui cùng bạn bè thật thích. Nhận quà nhớ nói cảm ơn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "birthday",
+   "vi": "sinh nhật",
+   "img": "🎂",
+   "audio": "audio/w-birthday.mp3"
+  },
+  {
+   "word": "party",
+   "vi": "bữa tiệc",
+   "img": "🎉",
+   "audio": "audio/w-party.mp3"
+  },
+  {
+   "word": "gift",
+   "vi": "món quà",
+   "img": "🎁",
+   "audio": "audio/w-gift.mp3"
+  },
+  {
+   "word": "candle",
+   "vi": "nến",
+   "img": "🕯️",
+   "audio": "audio/w-candle.mp3"
+  },
+  {
+   "word": "wish",
+   "vi": "điều ước",
+   "img": "🌠",
+   "audio": "audio/w-wish.mp3"
+  },
+  {
+   "word": "seven",
+   "vi": "bảy",
+   "img": "7️⃣",
+   "audio": "audio/w-seven.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👧🏼 🎂+ ^🎈 ^🎈",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today is Mia's birthday. She is seven!",
+     "vi": "Hôm nay là sinh nhật Mia. Bạn ấy tròn bảy tuổi!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👦 👧 👦🏾 🎁 🎁",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Her friends come to the party with gifts.",
+     "vi": "Các bạn đến dự tiệc, mang theo quà.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👧🏼 🎂 🕯️ ~🌠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia makes a wish and blows out the candles.",
+     "vi": "Mia ước một điều và thổi tắt nến.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Happy birthday to you!\" everyone sings.",
+     "vi": "\"Chúc mừng sinh nhật bạn!\" mọi người cùng hát.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👧🏼 🎁+ 👦🏾 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo gives her a book. \"Thank you, Leo!\" says Mia.",
+     "vi": "Leo tặng bạn ấy một cuốn sách. \"Cảm ơn Leo!\" Mia nói.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👧🏼 🍰 👧 👦 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia shares the cake with all her friends.",
+     "vi": "Mia chia bánh cho tất cả các bạn.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In Australia, we eat fairy bread too!\" she says.",
+     "vi": "\"Ở Úc, tớ còn ăn bánh mì rắc cốm màu nữa!\" bạn ấy nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-birthday-q1",
+   "type": "choice",
+   "prompt": "How old is Mia?",
+   "promptVi": "Mia bao nhiêu tuổi?",
+   "img": "🎂",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Three."
+    },
+    {
+     "text": "Seven."
+    },
+    {
+     "text": "Ten."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-birthday-q2",
+   "type": "choice",
+   "prompt": "What does Mia say for a gift?",
+   "promptVi": "Nhận quà Mia nói gì?",
+   "img": "🎁",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Goodbye!"
+    },
+    {
+     "text": "Thank you!"
+    },
+    {
+     "text": "Go away!"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-birthday-q3",
+   "type": "choice",
+   "prompt": "What does Mia share?",
+   "promptVi": "Mia chia gì cho các bạn?",
+   "img": "🍰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "📚"
+    },
+    {
+     "img": "🍰"
+    },
+    {
+     "img": "🎈"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "social"
+}

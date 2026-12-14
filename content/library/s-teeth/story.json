@@ -1,0 +1,197 @@
+{
+ "id": "s-teeth",
+ "pack": "lib-s-teeth",
+ "title": "Our Busy Teeth",
+ "titleVi": "Những chiếc răng chăm chỉ",
+ "emoji": "🦷",
+ "level": "g2",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Different teeth do different jobs. Look after them every day!",
+  "vi": "Mỗi loại răng làm một việc. Hãy chăm sóc răng mỗi ngày!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "tooth",
+   "vi": "răng",
+   "img": "🦷",
+   "audio": "audio/w-tooth.mp3"
+  },
+  {
+   "word": "bite",
+   "vi": "cắn",
+   "img": "😬",
+   "audio": "audio/w-bite.mp3"
+  },
+  {
+   "word": "chew",
+   "vi": "nhai",
+   "img": "😋",
+   "audio": "audio/w-chew.mp3"
+  },
+  {
+   "word": "front",
+   "vi": "phía trước",
+   "img": "⬆️",
+   "audio": "audio/w-front.mp3"
+  },
+  {
+   "word": "back",
+   "vi": "phía sau",
+   "img": "⬇️",
+   "audio": "audio/w-back.mp3"
+  },
+  {
+   "word": "dentist",
+   "vi": "nha sĩ",
+   "img": "🧑‍⚕️",
+   "audio": "audio/w-dentist.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🧒 🍎+ ~😁",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An's front tooth is wobbly.",
+     "vi": "Răng cửa của An bị lung lay.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why do I have different teeth?\" asks An.",
+     "vi": "\"Sao răng con lại khác nhau ạ?\" An hỏi.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👵 🧒 🪞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandma Tu smiles. \"Look in the mirror.\"",
+     "vi": "Bà Tư mỉm cười. \"Con nhìn vào gương nhé.\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your sharp front teeth bite, like scissors.\"",
+     "vi": "\"Răng cửa sắc ở phía trước để cắn, như cái kéo.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The pointy teeth next to them tear food.\"",
+     "vi": "\"Răng nanh nhọn bên cạnh để xé thức ăn.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your flat back teeth chew and crush food.\"",
+     "vi": "\"Răng hàm phẳng ở phía sau để nhai và nghiền.\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧒 ~😮 🦷+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pop! The front tooth comes out.",
+     "vi": "Bụp! Chiếc răng cửa rụng ra.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't worry. A new, big tooth will grow.\"",
+     "vi": "\"Đừng lo. Một chiếc răng mới, to hơn sẽ mọc.\"",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "🧒 🪥+ ^✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Brush twice a day and you can keep it for life!\"",
+     "vi": "\"Đánh răng ngày hai lần là con giữ được răng cả đời!\"",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-teeth-q1",
+   "type": "choice",
+   "prompt": "Which teeth bite food?",
+   "promptVi": "Răng nào dùng để cắn?",
+   "img": "🦷",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The front teeth."
+    },
+    {
+     "text": "The back teeth."
+    },
+    {
+     "text": "No teeth."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-teeth-q2",
+   "type": "choice",
+   "prompt": "What do the back teeth do?",
+   "promptVi": "Răng hàm làm gì?",
+   "img": "😋",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Bite like scissors."
+    },
+    {
+     "text": "Smile."
+    },
+    {
+     "text": "Chew food."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-teeth-q3",
+   "type": "choice",
+   "prompt": "How often should we brush?",
+   "promptVi": "Nên đánh răng mấy lần một ngày?",
+   "img": "🪥",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Once a week."
+    },
+    {
+     "text": "Never."
+    },
+    {
+     "text": "Twice a day."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "science"
+}

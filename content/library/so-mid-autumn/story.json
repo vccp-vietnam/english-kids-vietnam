@@ -1,0 +1,197 @@
+{
+ "id": "so-mid-autumn",
+ "pack": "lib-so-mid-autumn",
+ "title": "The Mid-Autumn Festival",
+ "titleVi": "Tết Trung thu",
+ "emoji": "🏮",
+ "level": "g2",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Festivals bring families and friends together. Share and enjoy them together!",
+  "vi": "Lễ hội gắn kết gia đình và bạn bè. Hãy cùng nhau chia sẻ và vui chơi!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "festival",
+   "vi": "lễ hội",
+   "img": "🎉",
+   "audio": "audio/w-festival.mp3"
+  },
+  {
+   "word": "lantern",
+   "vi": "đèn lồng",
+   "img": "🏮",
+   "audio": "audio/w-lantern.mp3"
+  },
+  {
+   "word": "mooncake",
+   "vi": "bánh trung thu",
+   "img": "🥮",
+   "audio": "audio/w-mooncake.mp3"
+  },
+  {
+   "word": "full moon",
+   "vi": "trăng tròn",
+   "img": "🌕",
+   "audio": "audio/w-full-moon.mp3"
+  },
+  {
+   "word": "lion dance",
+   "vi": "múa lân",
+   "img": "🦁",
+   "audio": "audio/w-lion-dance.mp3"
+  },
+  {
+   "word": "parade",
+   "vi": "đoàn rước",
+   "img": "🚶",
+   "audio": "audio/w-parade.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "👧🏼 👧 🏮+ ^🌕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tonight is the Mid-Autumn Festival. The moon is big and round.",
+     "vi": "Tối nay là Tết Trung thu. Trăng to và tròn.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia is new in Viet Nam. \"What happens tonight?\" she asks Lan.",
+     "vi": "Mia mới sang Việt Nam. \"Tối nay có gì thế?\" bạn ấy hỏi Lan.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👵 🥮+ 👧 👧🏼",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "First, Grandma Tu gives them mooncakes.",
+     "vi": "Đầu tiên, bà Tư cho các bạn bánh trung thu.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One has a salted egg inside! Mia thinks it is funny.",
+     "vi": "Một chiếc có trứng muối bên trong! Mia thấy thật thú vị.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "👧 🏮 👧🏼 ⭐ ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then they make lanterns. Lan makes a star lantern. Mia makes a fish.",
+     "vi": "Rồi các bạn làm đèn lồng. Lan làm đèn ông sao. Mia làm đèn cá chép.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🦁+ 🥁 ^🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Boom, boom, boom! The lion dance comes down the street.",
+     "vi": "Thùng, thùng, thùng! Đoàn múa lân đi xuống phố.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧒 👦 👧 👧🏼 🏮 🏮 ^🌕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "All the children walk in a lantern parade under the moon.",
+     "vi": "Các bạn nhỏ cùng rước đèn dưới trăng.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is my favorite festival!\" says Mia.",
+     "vi": "\"Đây là lễ hội tớ thích nhất!\" Mia nói.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-mid-autumn-q1",
+   "type": "choice",
+   "prompt": "What is big and round tonight?",
+   "promptVi": "Tối nay cái gì to và tròn?",
+   "img": "🌕",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A ball."
+    },
+    {
+     "text": "The moon."
+    },
+    {
+     "text": "The sun."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-mid-autumn-q2",
+   "type": "choice",
+   "prompt": "What lantern does Lan make?",
+   "promptVi": "Lan làm đèn gì?",
+   "img": "🏮",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A fish."
+    },
+    {
+     "text": "A car."
+    },
+    {
+     "text": "A star."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-mid-autumn-q3",
+   "type": "choice",
+   "prompt": "What do they eat?",
+   "promptVi": "Các bạn ăn gì?",
+   "img": "🥮",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🥮"
+    },
+    {
+     "img": "🍔"
+    },
+    {
+     "img": "🍕"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "social"
+}

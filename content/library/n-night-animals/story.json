@@ -1,0 +1,197 @@
+{
+ "id": "n-night-animals",
+ "pack": "lib-n-night-animals",
+ "title": "Who Is Awake at Night?",
+ "titleVi": "Ai thức ban đêm?",
+ "emoji": "🦉",
+ "level": "g1",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Some animals sleep in the day and wake up at night.",
+  "vi": "Có loài vật ngủ ban ngày và thức dậy ban đêm.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "night",
+   "vi": "ban đêm",
+   "img": "🌙",
+   "audio": "audio/w-night.mp3"
+  },
+  {
+   "word": "owl",
+   "vi": "con cú",
+   "img": "🦉",
+   "audio": "audio/w-owl.mp3"
+  },
+  {
+   "word": "firefly",
+   "vi": "đom đóm",
+   "img": "✨",
+   "audio": "audio/w-firefly.mp3"
+  },
+  {
+   "word": "awake",
+   "vi": "thức",
+   "img": "👀",
+   "audio": "audio/w-awake.mp3"
+  },
+  {
+   "word": "dark",
+   "vi": "tối",
+   "img": "🌑",
+   "audio": "audio/w-dark.mp3"
+  },
+  {
+   "word": "moth",
+   "vi": "con bướm đêm",
+   "img": "🦋",
+   "audio": "audio/w-moth.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "👦 👴 ^🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is night. Minh and Grandpa Ba sit in the garden.",
+     "vi": "Trời tối. Minh và ông Ba ngồi ngoài vườn.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who is awake at night?\" asks Minh.",
+     "vi": "\"Ai thức ban đêm hả ông?\" Minh hỏi.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🌳+ 🦉 ~👀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Hoo, hoo!\" An owl has big eyes. It can see in the dark.",
+     "vi": "\"Hú, hú!\" Con cú có đôi mắt to. Nó nhìn được trong bóng tối.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^✨ ^✨ ^✨ 👦 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tiny lights float in the air. They are fireflies!",
+     "vi": "Những đốm sáng nhỏ bay lơ lửng. Đó là đom đóm!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🦋 💡+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A moth flies around the lamp.",
+     "vi": "Một con bướm đêm bay quanh ngọn đèn.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🐸 🦗 ^🎵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The frogs and crickets sing a night song.",
+     "vi": "Ếch và dế hát bài ca đêm.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "👦 👴 🛏️ ~😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"And now it's time for Minh to sleep!\" says Grandpa.",
+     "vi": "\"Còn giờ là lúc Minh đi ngủ!\" ông nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-night-animals-q1",
+   "type": "choice",
+   "prompt": "Who has big eyes for the dark?",
+   "promptVi": "Con gì có mắt to nhìn trong tối?",
+   "img": "🌑",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🐔"
+    },
+    {
+     "img": "🐄"
+    },
+    {
+     "img": "🦉"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-night-animals-q2",
+   "type": "choice",
+   "prompt": "What are the tiny lights?",
+   "promptVi": "Những đốm sáng nhỏ là gì?",
+   "img": "✨",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Fireflies."
+    },
+    {
+     "text": "Stars."
+    },
+    {
+     "text": "Cars."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-night-animals-q3",
+   "type": "choice",
+   "prompt": "Who sings at night?",
+   "promptVi": "Ai hát ban đêm?",
+   "img": "🎵",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐌"
+    },
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🐸"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "nature"
+}

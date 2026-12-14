@@ -1,0 +1,194 @@
+{
+ "id": "s-sun-star",
+ "pack": "lib-s-sun-star",
+ "title": "The Sun Is a Star",
+ "titleVi": "Mặt Trời là một ngôi sao",
+ "emoji": "☀️",
+ "level": "g2",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The Sun is our star. It gives us light and heat.",
+  "vi": "Mặt Trời là ngôi sao của chúng ta. Nó cho ta ánh sáng và hơi ấm.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "star",
+   "vi": "ngôi sao",
+   "img": "⭐",
+   "audio": "audio/w-star.mp3"
+  },
+  {
+   "word": "sun",
+   "vi": "mặt trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3"
+  },
+  {
+   "word": "light",
+   "vi": "ánh sáng",
+   "img": "💡",
+   "audio": "audio/w-light.mp3"
+  },
+  {
+   "word": "heat",
+   "vi": "hơi nóng",
+   "img": "🔥",
+   "audio": "audio/w-heat.mp3"
+  },
+  {
+   "word": "far",
+   "vi": "xa",
+   "img": "🔭",
+   "audio": "audio/w-far.mp3"
+  },
+  {
+   "word": "huge",
+   "vi": "khổng lồ",
+   "img": "🐘",
+   "audio": "audio/w-huge.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "night",
+   "art": "👦 👴 ^⭐ ^⭐ ^🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh and Grandpa Ba look at the stars at night.",
+     "vi": "Minh và ông Ba ngắm sao ban đêm.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where is the Sun's star friend?\" asks Minh.",
+     "vi": "\"Bạn sao của Mặt Trời ở đâu ạ?\" Minh hỏi.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Sun is a star!\" says Grandpa.",
+     "vi": "\"Mặt Trời chính là một ngôi sao!\" ông nói.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "☀️+ 🌍-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The Sun is a huge ball of hot gas.",
+     "vi": "Mặt Trời là một quả cầu khí nóng khổng lồ.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is so big that a million Earths can fit inside!",
+     "vi": "Nó to đến mức một triệu Trái Đất có thể nằm gọn bên trong!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "⭐ ⭐- ⭐ 👦 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Then why are the other stars so small?\"",
+     "vi": "\"Thế sao những ngôi sao khác lại nhỏ thế ạ?\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They are very, very far away. The Sun is the closest star to us.\"",
+     "vi": "\"Vì chúng ở rất, rất xa. Mặt Trời là ngôi sao gần chúng ta nhất.\"",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🌻 🌾 👦 ^☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The Sun gives light and heat. Plants and animals need it to live.",
+     "vi": "Mặt Trời cho ánh sáng và hơi ấm. Cây cối và con vật cần nó để sống.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Never look right at the Sun. It can hurt your eyes!\"",
+     "vi": "\"Đừng bao giờ nhìn thẳng vào Mặt Trời. Nó có thể làm hại mắt con!\"",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-sun-star-q1",
+   "type": "choice",
+   "prompt": "What is the Sun?",
+   "promptVi": "Mặt Trời là gì?",
+   "img": "☀️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A planet."
+    },
+    {
+     "text": "A star."
+    },
+    {
+     "text": "A moon."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-sun-star-q2",
+   "type": "choice",
+   "prompt": "Why do other stars look small?",
+   "promptVi": "Sao các ngôi sao khác trông nhỏ?",
+   "img": "⭐",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "They are tiny."
+    },
+    {
+     "text": "They are sleeping."
+    },
+    {
+     "text": "They are very far away."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-sun-star-q3",
+   "type": "choice",
+   "prompt": "Should we look right at the Sun?",
+   "promptVi": "Có nên nhìn thẳng vào Mặt Trời không?",
+   "img": "☀️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👎"
+    },
+    {
+     "img": "👍"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "science"
+}

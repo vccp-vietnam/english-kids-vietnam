@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 6962 file, 180 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 8002 file, 194 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -10,6 +10,7 @@
 | 0.19 | content/english/g1-u2-dining-room/audio/ps-cup.mp3 | cup | kah kah and carpet |
 | 0.22 | content/english/g2-u7-kitchen/audio/ps-juice.mp3 | juice | juh juh juhus |
 | 0.22 | content/library/h-wait-turn/audio/w-fair.mp3 | fair | there |
+| 0.22 | content/library/so-rules/audio/w-fair.mp3 | fair | there |
 | 0.25 | content/library/s-plants-need/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/s-wind/audio/w-air.mp3 | air | there |
 | 0.25 | content/math/m-g2-kg-litres/audio/w-weigh.mp3 | weigh | way |
@@ -29,6 +30,7 @@
 | 0.40 | content/english/g2-u6-farm/audio/ps-six.mp3 | six | x x s x |
 | 0.40 | content/english/g3-u2-our-names/audio/p-mai.mp3 | mai | my |
 | 0.40 | content/library/r-count/audio/w-two.mp3 | two | do |
+| 0.40 | content/library/s-tides/audio/w-bulge.mp3 | bulge | balls |
 | 0.40 | content/library/so-helpers/audio/w-cook.mp3 | cook | cucket |
 | 0.42 | content/english/g1-u5-fish-chips/audio/ps-milk.mp3 | milk | aye aye my milk |
 | 0.43 | content/library/tam-cam/audio/title.mp3 | and | tom and tom |
@@ -37,6 +39,7 @@
 | 0.44 | content/english/g3-u13-my-house/audio/p-the.mp3 | the | though |
 | 0.44 | content/english/g4-u14-daily-activities/audio/p-sock.mp3 | sock | snark |
 | 0.44 | content/english/g5-u8-in-our-classroom/audio/w-wall.mp3 | wall | while |
+| 0.44 | content/library/n-camouflage/audio/w-spot.mp3 | spot | smart |
 | 0.44 | content/library/s-bugs/audio/w-bee.mp3 | bee | abideh |
 | 0.44 | content/library/s-hot-cold/audio/w-melt.mp3 | melt | mount |
 | 0.44 | content/math/m-g2-time/audio/w-hour.mp3 | hour | tower |
@@ -56,6 +59,10 @@
 | 0.50 | content/english/g5-u20-summer-holiday/audio/p-i-ll.mp3 | i'll | sile |
 | 0.50 | content/english/g5-u6-school-rooms/audio/p-second.mp3 | second | two nd |
 | 0.50 | content/english/g5-u9-outdoor-activities/audio/p-took.mp3 | took | okay |
+| 0.50 | content/library/s-rocks/audio/w-fossil.mp3 | fossil | vassal |
+| 0.50 | content/library/s-teeth/audio/w-chew.mp3 | chew | chuu |
+| 0.50 | content/library/s-tides/audio/w-low.mp3 | low | hello |
+| 0.50 | content/library/s-tides/audio/w-pull.mp3 | pull | well |
 | 0.50 | content/library/sch-school-play/audio/w-stage.mp3 | stage | stay in |
 | 0.50 | content/math/m-g4-seconds-centuries/audio/w-second.mp3 | second | two nd |
 | 0.52 | content/english/g1-u15-football-match/audio/ps-father.mp3 | father | eva eva be father |
@@ -100,6 +107,7 @@
 | 0.60 | content/library/s-bees/audio/w-bee.mp3 | bee | bye bye |
 | 0.60 | content/library/s-butterfly/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/library/s-gravity/audio/w-weight.mp3 | weight | wait |
+| 0.60 | content/library/s-seeds-travel/audio/w-seed.mp3 | seed | see it |
 | 0.60 | content/preschool/k-body/audio/w-mouth.mp3 | mouth | mouse |
 | 0.61 | content/math/m-g1-pictograms/audio/w-fewest.mp3 | fewest | viewist |
 | 0.67 | content/english/g1-u10-zoo/audio/p-nut.mp3 | nut | not |
@@ -138,7 +146,9 @@
 | 0.67 | content/library/h-new-friend/audio/w-new.mp3 | new | now |
 | 0.67 | content/library/h-wash-hands/audio/w-soap.mp3 | soap | snope |
 | 0.67 | content/library/lion-mouse/audio/w-net.mp3 | net | nat |
+| 0.67 | content/library/n-birds-nest/audio/w-egg.mp3 | egg | zeg |
 | 0.67 | content/library/n-coral/audio/w-coral.mp3 | coral | coro |
+| 0.67 | content/library/n-garden/audio/w-weed.mp3 | weed | weird |
 | 0.67 | content/library/r-busy-day/audio/w-bed.mp3 | bed | bad |
 | 0.67 | content/library/r-lucky-hungry/audio/w-egg.mp3 | egg | zeg |
 | 0.67 | content/library/r-my-face/audio/w-nose.mp3 | nose | knows |
@@ -147,7 +157,10 @@
 | 0.67 | content/library/s-day-night/audio/w-sun.mp3 | sun | son |
 | 0.67 | content/library/s-earth-spin/audio/w-sun.mp3 | sun | son |
 | 0.67 | content/library/s-egg-chicken/audio/w-egg.mp3 | egg | zeg |
+| 0.67 | content/library/s-frog-life/audio/w-egg.mp3 | egg | zeg |
+| 0.67 | content/library/s-ice-melt/audio/w-sun.mp3 | sun | son |
 | 0.67 | content/library/s-shadow/audio/w-shadow.mp3 | shadow | shadda |
+| 0.67 | content/library/s-tides/audio/w-high.mp3 | high | hi |
 | 0.67 | content/library/s-water-cycle/audio/w-sea.mp3 | sea | see |
 | 0.67 | content/library/so-market/audio/w-buy.mp3 | buy | bye |
 | 0.67 | content/library/so-tet/audio/w-tet.mp3 | tet | tat |
@@ -177,6 +190,7 @@
 | 0.73 | content/library/r-beach/audio/q1.mp3 | where are pu and lucky | wear a poo and luckies |
 | 0.73 | content/library/r-i-see/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/library/r-where-pu/audio/w-under.mp3 | under | zonder |
+| 0.73 | content/library/s-ants/audio/w-carry.mp3 | carry | carrie |
 | 0.73 | content/library/s-colors-mix/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/math/m-g1-comparing/audio/w-fewer.mp3 | fewer | viewer |
 | 0.73 | content/math/m-g2-divide-2-5/audio/w-each.mp3 | each | we each |

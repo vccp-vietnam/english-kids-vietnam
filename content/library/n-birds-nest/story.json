@@ -1,0 +1,203 @@
+{
+ "id": "n-birds-nest",
+ "pack": "lib-n-birds-nest",
+ "title": "The Bird's Nest",
+ "titleVi": "Tổ chim",
+ "emoji": "🪺",
+ "level": "g2",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Bird parents work hard to look after their babies. Watch birds, but never touch their nests.",
+  "vi": "Chim bố mẹ vất vả chăm con. Hãy ngắm chim, nhưng đừng bao giờ chạm vào tổ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "nest",
+   "vi": "tổ",
+   "img": "🪺",
+   "audio": "audio/w-nest.mp3"
+  },
+  {
+   "word": "twig",
+   "vi": "cành nhỏ",
+   "img": "🌿",
+   "audio": "audio/w-twig.mp3"
+  },
+  {
+   "word": "egg",
+   "vi": "trứng",
+   "img": "🥚",
+   "audio": "audio/w-egg.mp3"
+  },
+  {
+   "word": "chick",
+   "vi": "chim non",
+   "img": "🐣",
+   "audio": "audio/w-chick.mp3"
+  },
+  {
+   "word": "feed",
+   "vi": "cho ăn",
+   "img": "🐛",
+   "audio": "audio/w-feed.mp3"
+  },
+  {
+   "word": "fly",
+   "vi": "bay",
+   "img": "🕊️",
+   "audio": "audio/w-fly.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "👧 🌳+ 🐦 🌿",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In spring, Lan sees two birds carrying twigs to a tree.",
+     "vi": "Mùa xuân, Lan thấy hai con chim tha cành nhỏ lên cây.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They are building a nest,\" says Grandpa Ba.",
+     "vi": "\"Chúng đang làm tổ đấy,\" ông Ba nói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🪺+ 🐦 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They use twigs, grass, mud and soft feathers.",
+     "vi": "Chúng dùng cành cây, cỏ, bùn và lông mềm.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🪺 🥚 🥚 🥚 🐦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soon there are three blue eggs. The mother bird sits on them to keep them warm.",
+     "vi": "Ít lâu sau có ba quả trứng xanh. Chim mẹ ấp để giữ trứng ấm.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐣 🐣 🐣 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Two weeks later, the eggs hatch. Cheep, cheep! The chicks are hungry.",
+     "vi": "Hai tuần sau, trứng nở. Chiếp, chiếp! Chim non đói rồi.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐦 🐛 🐣 🐣 🐣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mom and Dad bring worms and bugs all day long.",
+     "vi": "Chim bố mẹ tha sâu và bọ cả ngày.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can I hold one?\" asks Lan. \"No. Just watch. The parents may be scared,\" says Grandpa.",
+     "vi": "\"Cháu bế một con được không ạ?\" Lan hỏi. \"Không. Chỉ ngắm thôi. Chim bố mẹ có thể sợ,\" ông nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "🕊️ 🕊️ 🕊️ 👧 ~👋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, the chicks fly away. \"Goodbye, little birds!\"",
+     "vi": "Một ngày, chim non bay đi. \"Tạm biệt các chú chim nhỏ!\"",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-birds-nest-q1",
+   "type": "choice",
+   "prompt": "What do birds use to build a nest?",
+   "promptVi": "Chim dùng gì làm tổ?",
+   "img": "🪺",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Bricks."
+    },
+    {
+     "text": "Paper."
+    },
+    {
+     "text": "Twigs, grass and mud."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-birds-nest-q2",
+   "type": "choice",
+   "prompt": "Why does the mother sit on the eggs?",
+   "promptVi": "Sao chim mẹ ngồi lên trứng?",
+   "img": "🥚",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "To keep them warm."
+    },
+    {
+     "text": "To break them."
+    },
+    {
+     "text": "To sleep."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-birds-nest-q3",
+   "type": "choice",
+   "prompt": "What should we do with nests?",
+   "promptVi": "Với tổ chim, mình nên làm gì?",
+   "img": "👀",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Take the eggs."
+    },
+    {
+     "text": "Just watch."
+    },
+    {
+     "text": "Shake the tree."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "nature"
+}

@@ -1,0 +1,179 @@
+{
+ "id": "so-family",
+ "pack": "lib-so-family",
+ "title": "My Family",
+ "titleVi": "Gia đình em",
+ "emoji": "👨‍👩‍👧‍👦",
+ "level": "k",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Families come in many shapes. Love makes a family.",
+  "vi": "Gia đình có nhiều kiểu khác nhau. Tình yêu thương làm nên gia đình.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "family",
+   "vi": "gia đình",
+   "img": "👨‍👩‍👧‍👦",
+   "audio": "audio/w-family.mp3"
+  },
+  {
+   "word": "mom",
+   "vi": "mẹ",
+   "img": "👩",
+   "audio": "audio/w-mom.mp3"
+  },
+  {
+   "word": "dad",
+   "vi": "bố",
+   "img": "👨",
+   "audio": "audio/w-dad.mp3"
+  },
+  {
+   "word": "brother",
+   "vi": "anh, em trai",
+   "img": "👦",
+   "audio": "audio/w-brother.mp3"
+  },
+  {
+   "word": "sister",
+   "vi": "chị, em gái",
+   "img": "👧",
+   "audio": "audio/w-sister.mp3"
+  },
+  {
+   "word": "love",
+   "vi": "yêu thương",
+   "img": "❤️",
+   "audio": "audio/w-love.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👦 👨 👩 🧒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is Minh's family. Dad, Mom, Minh and baby An.",
+     "vi": "Đây là gia đình Minh. Bố, mẹ, Minh và em An.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👧 👴 👵 🐔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is Lan's family. Lan lives with Grandpa and Grandma.",
+     "vi": "Đây là gia đình Lan. Lan sống cùng ông bà.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👧🏼 👩 🐕+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is Mia's family. Mia, Mom and a big dog!",
+     "vi": "Đây là gia đình Mia. Mia, mẹ và một chú chó to!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👦🏾 👨 👩 👶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is Leo's family. Leo has a baby sister!",
+     "vi": "Đây là gia đình Leo. Leo có một em gái nhỏ!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👦 👧 👧🏼 👦🏾 ^❤️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Big or small, every family has love.",
+     "vi": "Đông hay ít người, gia đình nào cũng có yêu thương.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-family-q1",
+   "type": "choice",
+   "prompt": "Who lives with Grandpa and Grandma?",
+   "promptVi": "Ai sống cùng ông bà?",
+   "img": "👴",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "👦"
+    },
+    {
+     "img": "👧"
+    },
+    {
+     "img": "🐕"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-family-q2",
+   "type": "choice",
+   "prompt": "What does every family have?",
+   "promptVi": "Gia đình nào cũng có gì?",
+   "img": "👨‍👩‍👧‍👦",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐕"
+    },
+    {
+     "img": "🚗"
+    },
+    {
+     "img": "❤️"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-family-q3",
+   "type": "choice",
+   "prompt": "Who is in Minh's family?",
+   "promptVi": "Gia đình Minh có ai?",
+   "img": "👦",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A big dog."
+    },
+    {
+     "text": "Dad, Mom and baby An."
+    },
+    {
+     "text": "Grandpa only."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "social"
+}
