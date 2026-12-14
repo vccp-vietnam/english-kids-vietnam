@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 6160 file, 172 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 6637 file, 178 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -29,6 +29,7 @@
 | 0.40 | content/english/g2-u6-farm/audio/ps-six.mp3 | six | x x s x |
 | 0.40 | content/english/g3-u2-our-names/audio/p-mai.mp3 | mai | my |
 | 0.40 | content/library/r-count/audio/w-two.mp3 | two | do |
+| 0.40 | content/library/so-helpers/audio/w-cook.mp3 | cook | cucket |
 | 0.42 | content/english/g1-u5-fish-chips/audio/ps-milk.mp3 | milk | aye aye my milk |
 | 0.43 | content/library/tam-cam/audio/title.mp3 | and | tom and tom |
 | 0.44 | content/english/g1-u4-bedroom/audio/ps-door.mp3 | door | duh duh a door |
@@ -135,6 +136,7 @@
 | 0.67 | content/library/h-new-friend/audio/w-new.mp3 | new | now |
 | 0.67 | content/library/h-wash-hands/audio/w-soap.mp3 | soap | snope |
 | 0.67 | content/library/lion-mouse/audio/w-net.mp3 | net | nat |
+| 0.67 | content/library/n-coral/audio/w-coral.mp3 | coral | coro |
 | 0.67 | content/library/r-busy-day/audio/w-bed.mp3 | bed | bad |
 | 0.67 | content/library/r-lucky-hungry/audio/w-egg.mp3 | egg | zeg |
 | 0.67 | content/library/r-my-face/audio/w-nose.mp3 | nose | knows |
@@ -145,6 +147,8 @@
 | 0.67 | content/library/s-egg-chicken/audio/w-egg.mp3 | egg | zeg |
 | 0.67 | content/library/s-shadow/audio/w-shadow.mp3 | shadow | shadda |
 | 0.67 | content/library/s-water-cycle/audio/w-sea.mp3 | sea | see |
+| 0.67 | content/library/so-market/audio/w-buy.mp3 | buy | bye |
+| 0.67 | content/library/so-tet/audio/w-tet.mp3 | tet | tat |
 | 0.67 | content/library/thanh-giong/audio/title.mp3 | saint | saint zong |
 | 0.67 | content/math/m-g1-add10/audio/w-add.mp3 | add | dad |
 | 0.67 | content/math/m-g2-odd-even/audio/w-odd.mp3 | odd | nod |
@@ -157,6 +161,7 @@
 | 0.71 | content/english/g1-u10-zoo/audio/w-mother.mp3 | mother | your mother |
 | 0.71 | content/english/g3-u11-my-family/audio/w-mother.mp3 | mother | your mother |
 | 0.71 | content/english/g5-u18-transport/audio/d4.mp3 | by bus | bye boss |
+| 0.71 | content/library/so-vietnam/audio/title.mp3 | my country | my country vietnam |
 | 0.71 | content/math/m-g2-metres-money/audio/q-fi-1.mp3 | one m | one meter |
 | 0.71 | content/math/m-g5-cubes-cuboids/audio/d3.mp3 | and a cuboid | and a cube by it |
 | 0.73 | content/english/g2-u9-grocery-store/audio/w-yellow.mp3 | yellow | hello |
@@ -170,6 +175,7 @@
 | 0.73 | content/library/r-beach/audio/q1.mp3 | where are pu and lucky | wear a poo and luckies |
 | 0.73 | content/library/r-i-see/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/library/r-where-pu/audio/w-under.mp3 | under | zonder |
+| 0.73 | content/library/s-colors-mix/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/math/m-g1-comparing/audio/w-fewer.mp3 | fewer | viewer |
 | 0.73 | content/math/m-g2-divide-2-5/audio/w-each.mp3 | each | we each |
 | 0.73 | content/math/m-g2-regrouping/audio/w-carry.mp3 | carry | carrie |
