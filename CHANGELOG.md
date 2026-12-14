@@ -1,5 +1,11 @@
 # Có gì mới
 
+## 14/12 — Khóa chặn mã lạ chạy trong app
+- Trình duyệt chỉ chạy mã của chính VietKids English: chặn mã chèn vào trang, chặn tải mã từ nơi khác, app chỉ gửi dữ liệu tới máy nhận Góp ý.
+- Mỗi file mã có "dấu vân tay" (mã băm): file bị sửa dù một chữ thì trình duyệt từ chối chạy.
+- Máy đã cài app chỉ nhận bản mới khi tải đủ và đúng mã băm từng file; bản mới lỗi hay bị sửa thì giữ bản cũ đang chạy tốt.
+- Trang web khác không nhúng được app vào khung để lừa bé bấm.
+
 ## 14/12 — Bản quyền và bảo vệ app
 - Trang Giới thiệu và màn chọn con ghi: "© 2026 Trần Sỹ Phúc – VietKids English. Dành tặng các em học sinh Việt Nam. Miễn phí, nghiêm cấm kinh doanh dưới mọi hình thức."
 - Giấy phép: mã nguồn PolyForm Noncommercial 1.0.0, nội dung CC BY-NC-SA 4.0 (xem BAN-QUYEN.md).

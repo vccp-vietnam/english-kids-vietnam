@@ -31,7 +31,13 @@ async function loadCurrent() {
 /** Tải một file và kiểm mã băm; lệch thì thử lại một lần bỏ qua mọi bộ nhớ đệm (CDN có thể chưa kịp đổi). */
 async function fetchVerified(f, want) {
   for (const cache of ['no-cache', 'no-store']) {
-    const res = await fetch(keyOf(f), { cache, credentials: 'same-origin' });
+    let res;
+    try {
+      res = await fetch(keyOf(f), { cache, credentials: 'same-origin' });
+    } catch {
+      if (cache === 'no-cache') continue; // mạng chập chờn: thử lại một lần
+      throw new Error(`không tải được ${f}`);
+    }
     if (!res.ok) throw new Error(`thiếu ${f} (${res.status})`);
     const buf = await res.arrayBuffer();
     if ((await sha256(buf)) === want) return new Response(buf, { headers: { 'Content-Type': res.headers.get('Content-Type') || '' } });
