@@ -10,7 +10,7 @@ import { APP_VERSION, CORE_VERSION } from './version';
 
 export * as db from './db';
 export { on, once, onAny, emit, type CoreEvents, type EventName } from './events';
-export { loadSettings, getSettings, getSetting, updateSettings, DEFAULT_SETTINGS, type Settings } from './settings';
+export { getSettings, getSetting, updateSettings, DEFAULT_SETTINGS, type Settings } from './settings';
 export { isOn, setFlag, listFlags, FLAGS, type FlagName } from './flags';
 export { addRoute, navigate, back, current, currentPath, match, onRoute, listRoutes, type Match } from './router';
 export { APP_VERSION, CORE_VERSION };

@@ -4,8 +4,7 @@ import { ConsentAsk, ConsentSwitch, FeedbackTab } from '../m16-insights';
 import { GiftsParent } from '../m17-gifts/parent';
 import { TUTOR_URL } from '../m18-tutor';
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { updateSettings, setFlag, APP_VERSION, navigate } from '../../core';
-import { FamilyCodeCard } from '../m19-sync/ui';
+import { updateSettings, setFlag, APP_VERSION } from '../../core';
 import { useSettings, useFlag } from '../../core/preact';
 import { listProgress, type Progress } from '../m06-games';
 import { ProfileEditor, useChildren } from '../m07-profiles';
@@ -231,7 +230,7 @@ function MoveTab() {
       {recv ? <ReceiveTransfer replaceWarning onDone={() => restartApp()} />
         : <section class="bk-card"><h3>📥 Nhận dữ liệu từ máy khác</h3><p>Máy này sẽ nhận dữ liệu của máy khác (thay dữ liệu hiện có).</p><button class="bk-btn ghost" onClick={() => setRecv(true)}>Nhận dữ liệu vào máy này</button></section>}
       <WipeDevice onDone={() => restartApp('#/')} />
-      <p class="bk-muted" style={{ fontSize: '13px' }}>Muốn nhiều máy/trình duyệt tự đồng bộ thường xuyên: dùng tab <b>Mã gia đình</b>.</p>
+      <p class="bk-muted" style={{ fontSize: '13px' }}>Đồng bộ tự động qua đám mây sẽ có ở bản sau.</p>
     </>
   );
 }
@@ -256,7 +255,7 @@ export function hasNews(seen: string) { return seen !== APP_VERSION; }
 export function ParentBook(p: { onExit: () => void; day?: string }) {
   const kids = useChildren();
   const s = useSettings();
-  const [tab, setTab] = useState<'kids' | 'settings' | 'family' | 'move' | 'backup' | 'news' | 'feedback' | 'gifts'>('kids');
+  const [tab, setTab] = useState<'kids' | 'settings' | 'move' | 'backup' | 'news' | 'feedback' | 'gifts'>('kids');
   const [kid, setKid] = useState<string | null>(null);
   const cur = kids?.find((c) => c.id === kid) ?? kids?.[0];
   return (
@@ -269,7 +268,6 @@ export function ParentBook(p: { onExit: () => void; day?: string }) {
         <button class={tab === 'kids' ? 'on' : ''} onClick={() => setTab('kids')}>Các con</button>
         <button class={tab === 'gifts' ? 'on' : ''} onClick={() => setTab('gifts')}>Tủ quà</button>
         <button class={tab === 'settings' ? 'on' : ''} onClick={() => setTab('settings')}>Cài đặt</button>
-        <button class={tab === 'family' ? 'on' : ''} onClick={() => setTab('family')}>Mã gia đình</button>
         <button class={tab === 'move' ? 'on' : ''} onClick={() => setTab('move')}>Chuyển máy</button>
         <button class={tab === 'backup' ? 'on' : ''} onClick={() => setTab('backup')}>Sao lưu{daysSince(s.lastBackupAt) == null && <i class="dot" />}</button>
         <button class={tab === 'news' ? 'on' : ''} onClick={() => setTab('news')}>Có gì mới{hasNews(s.whatsNewSeen) && <i class="dot" />}</button>
@@ -288,7 +286,6 @@ export function ParentBook(p: { onExit: () => void; day?: string }) {
         )}
         {tab === 'gifts' && <GiftsParent />}
         {tab === 'settings' && <SettingsTab />}
-        {tab === 'family' && <FamilyCodeCard onJoin={() => navigate('/join')} />}
         {tab === 'move' && <MoveTab />}
         {tab === 'backup' && <BackupTab />}
         {tab === 'news' && <NewsTab />}

@@ -6,7 +6,7 @@ import { db } from '../../core';
 import { exportFamily, importFamily, makePairCode, Collector } from './transfer';
 
 /** Vẽ một khung QR thành SVG. */
-export function Qr({ text }: { text: string }) {
+function Qr({ text }: { text: string }) {
   const q = qrcode(0, 'L');
   q.addData(text, 'Byte');
   q.make();
