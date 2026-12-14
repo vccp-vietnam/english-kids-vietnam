@@ -1,0 +1,203 @@
+{
+ "id": "g1-ask-help",
+ "pack": "lib-g1-ask-help",
+ "title": "Can You Help Me?",
+ "titleVi": "Giúp tớ với được không?",
+ "emoji": "🙋",
+ "level": "g1",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Asking for help is brave and smart. Everyone needs help sometimes.",
+  "vi": "Nhờ giúp đỡ là dũng cảm và thông minh. Ai cũng có lúc cần được giúp.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "help",
+   "vi": "giúp đỡ",
+   "img": "🤝",
+   "audio": "audio/w-help.mp3"
+  },
+  {
+   "word": "zip",
+   "vi": "khóa kéo",
+   "img": "🧥",
+   "audio": "audio/w-zip.mp3"
+  },
+  {
+   "word": "stuck",
+   "vi": "bị kẹt",
+   "img": "😣",
+   "audio": "audio/w-stuck.mp3"
+  },
+  {
+   "word": "ask",
+   "vi": "hỏi, nhờ",
+   "img": "🙋",
+   "audio": "audio/w-ask.mp3"
+  },
+  {
+   "word": "try",
+   "vi": "thử",
+   "img": "💪",
+   "audio": "audio/w-try.mp3"
+  },
+  {
+   "word": "thank you",
+   "vi": "cảm ơn",
+   "img": "🙏",
+   "audio": "audio/w-thank-you.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "👧🏼 🧥 ~😣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is home time. Mia's jacket zip is stuck.",
+     "vi": "Đến giờ về. Khóa áo khoác của Mia bị kẹt.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👧🏼 🧥 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She pulls and pulls. It won't move. Mia wants to cry.",
+     "vi": "Bạn ấy kéo mãi, kéo mãi. Khóa không nhúc nhích. Mia muốn khóc.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👧🏼 ~🤔 👩‍🏫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then she remembers. \"I can ask for help!\"",
+     "vi": "Rồi bạn ấy nhớ ra. \"Mình có thể nhờ giúp!\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👧🏼 🙋 👩‍🏫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Miss Hoa, can you help me, please?\"",
+     "vi": "\"Cô Hoa ơi, cô giúp con được không ạ?\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👩‍🏫 🧥 👧🏼 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Of course! Let's do it together,\" says Miss Hoa. Zip!",
+     "vi": "\"Tất nhiên rồi! Mình cùng làm nhé,\" cô Hoa nói. Xoẹt!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👧🏼 🙏 👩‍🏫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Thank you, Miss Hoa!\"",
+     "vi": "\"Con cảm ơn cô Hoa ạ!\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👧🏼 👦 🎒 ~🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next day, Minh can't open his bag. Mia says, \"I can help you!\"",
+     "vi": "Hôm sau, Minh không mở được cặp. Mia nói: \"Tớ giúp cậu nhé!\"",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "g1-ask-help-q1",
+   "type": "choice",
+   "prompt": "What is stuck?",
+   "promptVi": "Cái gì bị kẹt?",
+   "img": "🧥",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Mia's jacket zip."
+    },
+    {
+     "text": "A car."
+    },
+    {
+     "text": "A door."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g1-ask-help-q2",
+   "type": "choice",
+   "prompt": "Who does Mia ask for help?",
+   "promptVi": "Mia nhờ ai giúp?",
+   "img": "👩‍🏫",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A dog."
+    },
+    {
+     "text": "Miss Hoa."
+    },
+    {
+     "text": "Leo."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g1-ask-help-q3",
+   "type": "choice",
+   "prompt": "Who does Mia help the next day?",
+   "promptVi": "Hôm sau Mia giúp ai?",
+   "img": "🎒",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Miss Hoa."
+    },
+    {
+     "text": "Lan."
+    },
+    {
+     "text": "Minh."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "values"
+}

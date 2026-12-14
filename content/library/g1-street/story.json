@@ -1,0 +1,191 @@
+{
+ "id": "g1-street",
+ "pack": "lib-g1-street",
+ "title": "On My Street",
+ "titleVi": "Trên con phố của tớ",
+ "emoji": "🚦",
+ "level": "g1",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Hold a grown-up's hand and look both ways before you cross.",
+  "vi": "Nắm tay người lớn và nhìn hai bên trước khi sang đường.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "street",
+   "vi": "con phố",
+   "img": "🛣️",
+   "audio": "audio/w-street.mp3"
+  },
+  {
+   "word": "traffic light",
+   "vi": "đèn giao thông",
+   "img": "🚦",
+   "audio": "audio/w-traffic-light.mp3"
+  },
+  {
+   "word": "shop",
+   "vi": "cửa hàng",
+   "img": "🏪",
+   "audio": "audio/w-shop.mp3"
+  },
+  {
+   "word": "motorbike",
+   "vi": "xe máy",
+   "img": "🛵",
+   "audio": "audio/w-motorbike.mp3"
+  },
+  {
+   "word": "cross",
+   "vi": "sang đường",
+   "img": "🚶",
+   "audio": "audio/w-cross.mp3"
+  },
+  {
+   "word": "stop",
+   "vi": "dừng lại",
+   "img": "✋",
+   "audio": "audio/w-stop.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "👦 👨 🛣️+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh and Dad walk down the street.",
+     "vi": "Minh và bố đi bộ trên phố.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🛵 🛵 🚗 🚌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There are many motorbikes, cars and buses. Beep, beep!",
+     "vi": "Có nhiều xe máy, ô tô và xe buýt. Bíp, bíp!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🏪+ 🍞 🥛",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There is a shop. Dad buys some bread and milk.",
+     "vi": "Có một cửa hàng. Bố mua chút bánh mì và sữa.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🚦+ 👦 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now they want to cross. The light is red. Stop!",
+     "vi": "Giờ hai bố con muốn sang đường. Đèn đỏ. Dừng lại!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🚦 👦 👨 👀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The light turns green. Minh looks left and right.",
+     "vi": "Đèn chuyển xanh. Minh nhìn trái rồi nhìn phải.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🚶 👦 👨 🤝 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He holds Dad's hand, and they cross.",
+     "vi": "Cậu nắm tay bố, rồi hai bố con sang đường.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "g1-street-q1",
+   "type": "choice",
+   "prompt": "What does Dad buy?",
+   "promptVi": "Bố mua gì?",
+   "img": "🏪",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A hat."
+    },
+    {
+     "text": "Bread and milk."
+    },
+    {
+     "text": "A toy."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g1-street-q2",
+   "type": "choice",
+   "prompt": "What do you do at a red light?",
+   "promptVi": "Đèn đỏ thì làm gì?",
+   "img": "🚦",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Run."
+    },
+    {
+     "text": "Stop."
+    },
+    {
+     "text": "Jump."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g1-street-q3",
+   "type": "choice",
+   "prompt": "Whose hand does Minh hold?",
+   "promptVi": "Minh nắm tay ai?",
+   "img": "🤝",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A stranger's."
+    },
+    {
+     "text": "Dad's."
+    },
+    {
+     "text": "Lan's."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "reader"
+}

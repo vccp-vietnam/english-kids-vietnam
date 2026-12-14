@@ -1,0 +1,191 @@
+{
+ "id": "k-music",
+ "pack": "lib-k-music",
+ "title": "Let's Make Music!",
+ "titleVi": "Cùng chơi nhạc nào!",
+ "emoji": "🥁",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Music is better when we play together!",
+  "vi": "Âm nhạc hay hơn khi chúng ta cùng chơi!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "drum",
+   "vi": "cái trống",
+   "img": "🥁",
+   "audio": "audio/w-drum.mp3"
+  },
+  {
+   "word": "guitar",
+   "vi": "đàn ghi-ta",
+   "img": "🎸",
+   "audio": "audio/w-guitar.mp3"
+  },
+  {
+   "word": "bell",
+   "vi": "cái chuông",
+   "img": "🔔",
+   "audio": "audio/w-bell.mp3"
+  },
+  {
+   "word": "piano",
+   "vi": "đàn piano",
+   "img": "🎹",
+   "audio": "audio/w-piano.mp3"
+  },
+  {
+   "word": "sing",
+   "vi": "hát",
+   "img": "🎤",
+   "audio": "audio/w-sing.mp3"
+  },
+  {
+   "word": "music",
+   "vi": "âm nhạc",
+   "img": "🎵",
+   "audio": "audio/w-music.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🧒 🥁+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I play the drum. Boom, boom!",
+     "vi": "Con chơi trống. Tùng, tùng!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👧 🎸+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan plays the guitar. Strum, strum!",
+     "vi": "Lan chơi ghi-ta. Tưng, tưng!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 🔔+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo rings the bell. Ding, ding!",
+     "vi": "Leo rung chuông. Kinh, coong!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👧🏼 🎹+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia plays the piano. La, la, la!",
+     "vi": "Mia chơi piano. La, la, la!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👩‍🏫 🎤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Miss Hoa sings a song.",
+     "vi": "Cô Hoa hát một bài.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 👧 👦🏾 👧🏼 🎵 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "We make music together!",
+     "vi": "Chúng con cùng chơi nhạc!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-music-q1",
+   "type": "choice",
+   "prompt": "Who plays the drum?",
+   "promptVi": "Ai chơi trống?",
+   "img": "🥁",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Leo."
+    },
+    {
+     "text": "Mia."
+    },
+    {
+     "text": "I do."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-music-q2",
+   "type": "choice",
+   "prompt": "What does Leo play?",
+   "promptVi": "Leo chơi gì?",
+   "img": "🔔",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🎹"
+    },
+    {
+     "img": "🎸"
+    },
+    {
+     "img": "🔔"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-music-q3",
+   "type": "choice",
+   "prompt": "What does Miss Hoa do?",
+   "promptVi": "Cô Hoa làm gì?",
+   "img": "🎤",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "She sleeps."
+    },
+    {
+     "text": "She sings."
+    },
+    {
+     "text": "She cooks."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "reader"
+}

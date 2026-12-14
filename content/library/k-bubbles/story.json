@@ -1,0 +1,191 @@
+{
+ "id": "k-bubbles",
+ "pack": "lib-k-bubbles",
+ "title": "Bubbles!",
+ "titleVi": "Bong bóng xà phòng!",
+ "emoji": "🫧",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Small things can bring big joy!",
+  "vi": "Những điều nhỏ bé có thể mang lại niềm vui lớn!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "bubble",
+   "vi": "bong bóng",
+   "img": "🫧",
+   "audio": "audio/w-bubble.mp3"
+  },
+  {
+   "word": "blow",
+   "vi": "thổi",
+   "img": "🌬️",
+   "audio": "audio/w-blow.mp3"
+  },
+  {
+   "word": "big",
+   "vi": "to",
+   "img": "🔵",
+   "audio": "audio/w-big.mp3"
+  },
+  {
+   "word": "small",
+   "vi": "nhỏ",
+   "img": "🔹",
+   "audio": "audio/w-small.mp3"
+  },
+  {
+   "word": "pop",
+   "vi": "vỡ tan",
+   "img": "💥",
+   "audio": "audio/w-pop.mp3"
+  },
+  {
+   "word": "float",
+   "vi": "bay lơ lửng",
+   "img": "🎈",
+   "audio": "audio/w-float.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "👧 🫧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I blow bubbles.",
+     "vi": "Con thổi bong bóng.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^🫧+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A big bubble!",
+     "vi": "Một bong bóng to!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^🫧- ^🫧- ^🫧-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Small bubbles!",
+     "vi": "Những bong bóng nhỏ!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "^🫧 ^🫧 ^☁️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The bubbles float up, up, up.",
+     "vi": "Bong bóng bay lên, lên, lên.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐶 💥 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The dog jumps. Pop! Pop! Pop!",
+     "vi": "Chú chó nhảy lên. Bụp! Bụp! Bụp!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👧 🐶 🫧 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "More bubbles, please!",
+     "vi": "Thêm bong bóng nữa đi!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-bubbles-q1",
+   "type": "choice",
+   "prompt": "What does the girl blow?",
+   "promptVi": "Bạn gái thổi gì?",
+   "img": "🫧",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Bubbles."
+    },
+    {
+     "text": "A candle."
+    },
+    {
+     "text": "A whistle."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k-bubbles-q2",
+   "type": "choice",
+   "prompt": "Where do the bubbles go?",
+   "promptVi": "Bong bóng bay đi đâu?",
+   "img": "🎈",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Under the bed."
+    },
+    {
+     "text": "Up, up, up."
+    },
+    {
+     "text": "Into the box."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-bubbles-q3",
+   "type": "choice",
+   "prompt": "Who pops the bubbles?",
+   "promptVi": "Ai làm vỡ bong bóng?",
+   "img": "🐶",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The dog."
+    },
+    {
+     "text": "The fish."
+    },
+    {
+     "text": "The cat."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "reader"
+}

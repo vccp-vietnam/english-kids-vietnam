@@ -1,0 +1,191 @@
+{
+ "id": "an-frog-jump",
+ "pack": "lib-an-frog-jump",
+ "title": "I Can Jump!",
+ "titleVi": "Tớ nhảy được!",
+ "emoji": "🐸",
+ "level": "k",
+ "origin": "VietKids English Animal (original)",
+ "originVi": "Truyện động vật VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Everyone is good at something different. That is what makes us special.",
+  "vi": "Ai cũng giỏi một điều khác nhau. Đó là điều làm ta đặc biệt.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "frog",
+   "vi": "con ếch",
+   "img": "🐸",
+   "audio": "audio/w-frog.mp3"
+  },
+  {
+   "word": "jump",
+   "vi": "nhảy",
+   "img": "🦘",
+   "audio": "audio/w-jump.mp3"
+  },
+  {
+   "word": "fly",
+   "vi": "bay",
+   "img": "🐦",
+   "audio": "audio/w-fly.mp3"
+  },
+  {
+   "word": "swim",
+   "vi": "bơi",
+   "img": "🐟",
+   "audio": "audio/w-swim.mp3"
+  },
+  {
+   "word": "climb",
+   "vi": "leo",
+   "img": "🐒",
+   "audio": "audio/w-climb.mp3"
+  },
+  {
+   "word": "special",
+   "vi": "đặc biệt",
+   "img": "⭐",
+   "audio": "audio/w-special.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "🐸 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Little Frog feels sad. \"I can't do anything well.\"",
+     "vi": "Ếch Con buồn. \"Tớ chẳng làm giỏi được gì.\"",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "^🐦 🐸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Bird can fly. Little Frog can't fly.",
+     "vi": "Chim bay được. Ếch Con không bay được.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐟 🐸 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Fish can swim fast. Hmm.",
+     "vi": "Cá bơi nhanh. Hừm.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🌳 🐒 🐸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Monkey can climb trees. Little Frog can't.",
+     "vi": "Khỉ leo cây giỏi. Ếch Con thì không.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐸+ 🦘 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Little Frog jumps over the river. Boing!",
+     "vi": "Rồi Ếch Con nhảy qua sông. Ạch!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐦 🐟 🐒 🐸 ~🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Wow! What a big jump!\" say his friends. Little Frog smiles.",
+     "vi": "\"Ồ! Nhảy xa quá!\" các bạn nói. Ếch Con mỉm cười.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "an-frog-jump-q1",
+   "type": "choice",
+   "prompt": "How does Little Frog feel first?",
+   "promptVi": "Lúc đầu Ếch Con thấy thế nào?",
+   "img": "🐸",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Happy."
+    },
+    {
+     "text": "Angry."
+    },
+    {
+     "text": "Sad."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "an-frog-jump-q2",
+   "type": "choice",
+   "prompt": "Who can climb trees?",
+   "promptVi": "Ai leo cây giỏi?",
+   "img": "🌳",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐒"
+    },
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🐦"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "an-frog-jump-q3",
+   "type": "choice",
+   "prompt": "What can Little Frog do well?",
+   "promptVi": "Ếch Con giỏi điều gì?",
+   "img": "🦘",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Jump."
+    },
+    {
+     "text": "Fly."
+    },
+    {
+     "text": "Climb."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "animal"
+}

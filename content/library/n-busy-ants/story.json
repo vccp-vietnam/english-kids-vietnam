@@ -1,0 +1,191 @@
+{
+ "id": "n-busy-ants",
+ "pack": "lib-n-busy-ants",
+ "title": "Busy Ants",
+ "titleVi": "Đàn kiến chăm chỉ",
+ "emoji": "🐜",
+ "level": "k",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When we work together, big jobs become easy.",
+  "vi": "Khi cùng nhau làm, việc lớn cũng thành dễ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "ant",
+   "vi": "con kiến",
+   "img": "🐜",
+   "audio": "audio/w-ant.mp3"
+  },
+  {
+   "word": "line",
+   "vi": "hàng",
+   "img": "➖",
+   "audio": "audio/w-line.mp3"
+  },
+  {
+   "word": "crumb",
+   "vi": "mẩu vụn",
+   "img": "🍞",
+   "audio": "audio/w-crumb.mp3"
+  },
+  {
+   "word": "carry",
+   "vi": "mang, vác",
+   "img": "💪",
+   "audio": "audio/w-carry.mp3"
+  },
+  {
+   "word": "nest",
+   "vi": "tổ",
+   "img": "🕳️",
+   "audio": "audio/w-nest.mp3"
+  },
+  {
+   "word": "together",
+   "vi": "cùng nhau",
+   "img": "🤝",
+   "audio": "audio/w-together.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "👦 🐜 🐜 🐜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh sees a line of ants.",
+     "vi": "Minh thấy một hàng kiến.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐜 🍞+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One ant finds a big crumb.",
+     "vi": "Một chú kiến tìm thấy một mẩu bánh to.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐜 🍞 ~😣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is too big for one ant!",
+     "vi": "Mẩu bánh quá to với một chú kiến!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐜 🐜 🐜 🍞 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "More ants come. They carry it together.",
+     "vi": "Thêm nhiều kiến đến. Chúng cùng nhau khiêng.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐜 🐜 🕳️+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Into the nest it goes!",
+     "vi": "Mang vào tổ thôi!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👦 🐜 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Good teamwork, ants!\" says Minh.",
+     "vi": "\"Các bạn kiến làm việc nhóm giỏi quá!\" Minh nói.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-busy-ants-q1",
+   "type": "choice",
+   "prompt": "What does one ant find?",
+   "promptVi": "Một chú kiến tìm thấy gì?",
+   "img": "🍞",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A shoe."
+    },
+    {
+     "text": "A leaf."
+    },
+    {
+     "text": "A big crumb."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-busy-ants-q2",
+   "type": "choice",
+   "prompt": "How do the ants carry it?",
+   "promptVi": "Đàn kiến mang nó thế nào?",
+   "img": "🐜",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "In a car."
+    },
+    {
+     "text": "Alone."
+    },
+    {
+     "text": "Together."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-busy-ants-q3",
+   "type": "choice",
+   "prompt": "Where do they take it?",
+   "promptVi": "Chúng mang nó đi đâu?",
+   "img": "🕳️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "To the sea."
+    },
+    {
+     "text": "Into the nest."
+    },
+    {
+     "text": "To school."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "nature"
+}

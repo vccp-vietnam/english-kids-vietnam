@@ -1,0 +1,191 @@
+{
+ "id": "k-wait",
+ "pack": "lib-k-wait",
+ "title": "Wait a Minute",
+ "titleVi": "Đợi một chút nhé",
+ "emoji": "⏳",
+ "level": "k",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Waiting is hard, but good things come to those who wait.",
+  "vi": "Chờ đợi thật khó, nhưng điều tốt sẽ đến với người biết chờ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "wait",
+   "vi": "chờ đợi",
+   "img": "⏳",
+   "audio": "audio/w-wait.mp3"
+  },
+  {
+   "word": "cake",
+   "vi": "bánh",
+   "img": "🎂",
+   "audio": "audio/w-cake.mp3"
+  },
+  {
+   "word": "oven",
+   "vi": "lò nướng",
+   "img": "♨️",
+   "audio": "audio/w-oven.mp3"
+  },
+  {
+   "word": "hot",
+   "vi": "nóng",
+   "img": "🔥",
+   "audio": "audio/w-hot.mp3"
+  },
+  {
+   "word": "patient",
+   "vi": "kiên nhẫn",
+   "img": "😌",
+   "audio": "audio/w-patient.mp3"
+  },
+  {
+   "word": "ready",
+   "vi": "sẵn sàng",
+   "img": "✅",
+   "audio": "audio/w-ready.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "👵 🧒 🎂 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandma Tư makes a cake. An wants some now!",
+     "vi": "Bà Tư làm bánh. An muốn ăn ngay!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "👵 ♨️ ⏳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Wait a minute. The cake is in the oven,\" says Grandma.",
+     "vi": "\"Đợi chút nhé. Bánh đang trong lò,\" bà nói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🧒 ⏳ ~😣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An waits. It is hard to wait!",
+     "vi": "An đợi. Đợi khó quá!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🧒 🖍️ ~😌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An draws a picture while he waits.",
+     "vi": "An vẽ tranh trong lúc đợi.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🎂+ ✅ 👵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ding! The cake is ready.",
+     "vi": "Kinh! Bánh chín rồi.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🧒 👵 🎂 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Mmm! Waiting makes it taste even better!\" says An.",
+     "vi": "\"Ngon quá! Chờ đợi làm bánh còn ngon hơn!\" An nói.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-wait-q1",
+   "type": "choice",
+   "prompt": "What does Grandma make?",
+   "promptVi": "Bà làm gì?",
+   "img": "🎂",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Soup."
+    },
+    {
+     "text": "A cake."
+    },
+    {
+     "text": "A hat."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-wait-q2",
+   "type": "choice",
+   "prompt": "What does An do while he waits?",
+   "promptVi": "An làm gì trong lúc đợi?",
+   "img": "🖍️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "He draws."
+    },
+    {
+     "text": "He cries."
+    },
+    {
+     "text": "He shouts."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k-wait-q3",
+   "type": "choice",
+   "prompt": "How does the cake taste?",
+   "promptVi": "Bánh có vị thế nào?",
+   "img": "😋",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Even better!"
+    },
+    {
+     "text": "Bad."
+    },
+    {
+     "text": "Too salty."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "values"
+}

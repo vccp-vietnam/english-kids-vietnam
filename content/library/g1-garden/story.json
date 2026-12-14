@@ -1,0 +1,191 @@
+{
+ "id": "g1-garden",
+ "pack": "lib-g1-garden",
+ "title": "In the Garden",
+ "titleVi": "Trong khu vườn",
+ "emoji": "🌻",
+ "level": "g1",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Gardens are full of little lives. Look, but don't pick too many flowers!",
+  "vi": "Khu vườn đầy những sự sống nhỏ bé. Hãy ngắm, nhưng đừng hái nhiều hoa!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "garden",
+   "vi": "khu vườn",
+   "img": "🏡",
+   "audio": "audio/w-garden.mp3"
+  },
+  {
+   "word": "flower",
+   "vi": "bông hoa",
+   "img": "🌸",
+   "audio": "audio/w-flower.mp3"
+  },
+  {
+   "word": "tree",
+   "vi": "cái cây",
+   "img": "🌳",
+   "audio": "audio/w-tree.mp3"
+  },
+  {
+   "word": "bee",
+   "vi": "con ong",
+   "img": "🐝",
+   "audio": "audio/w-bee.mp3"
+  },
+  {
+   "word": "butterfly",
+   "vi": "con bướm",
+   "img": "🦋",
+   "audio": "audio/w-butterfly.mp3"
+  },
+  {
+   "word": "bird",
+   "vi": "con chim",
+   "img": "🐦",
+   "audio": "audio/w-bird.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "👧 👵 🏡+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan is in Grandma's garden.",
+     "vi": "Lan đang ở trong vườn của bà.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🌸+ 🌼 🌹",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She sees red, yellow and pink flowers.",
+     "vi": "Bạn ấy thấy những bông hoa đỏ, vàng và hồng.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🌸 🐝+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A bee is on a flower. Buzz, buzz!",
+     "vi": "Một chú ong đậu trên bông hoa. Vo ve, vo ve!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "^🦋 ^🦋 🌼",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Two butterflies fly around.",
+     "vi": "Hai chú bướm bay lượn quanh.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🌳+ 🐦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A bird sings in the tree. Tweet, tweet!",
+     "vi": "Một chú chim hót trên cây. Líu lo, líu lo!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👧 👵 🍅 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandma picks a tomato. \"Let's cook lunch!\"",
+     "vi": "Bà hái một quả cà chua. \"Mình nấu bữa trưa nào!\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "g1-garden-q1",
+   "type": "choice",
+   "prompt": "Whose garden is it?",
+   "promptVi": "Đây là vườn của ai?",
+   "img": "🏡",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Leo's."
+    },
+    {
+     "text": "The teacher's."
+    },
+    {
+     "text": "Grandma's."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g1-garden-q2",
+   "type": "choice",
+   "prompt": "What is on the flower?",
+   "promptVi": "Trên bông hoa có gì?",
+   "img": "🐝",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A cat."
+    },
+    {
+     "text": "A fish."
+    },
+    {
+     "text": "A bee."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g1-garden-q3",
+   "type": "choice",
+   "prompt": "What does Grandma pick?",
+   "promptVi": "Bà hái gì?",
+   "img": "🍅",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "An apple."
+    },
+    {
+     "text": "A tomato."
+    },
+    {
+     "text": "A flower."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "reader"
+}

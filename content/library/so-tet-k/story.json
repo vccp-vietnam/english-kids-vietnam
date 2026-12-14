@@ -1,0 +1,191 @@
+{
+ "id": "so-tet-k",
+ "pack": "lib-so-tet-k",
+ "title": "Happy Tet!",
+ "titleVi": "Chúc mừng năm mới!",
+ "emoji": "🧧",
+ "level": "k",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Tet is a time for family, thanks and good wishes.",
+  "vi": "Tết là dịp sum họp gia đình, biết ơn và chúc nhau điều tốt đẹp.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "Tet",
+   "vi": "Tết",
+   "img": "🧧",
+   "audio": "audio/w-tet.mp3"
+  },
+  {
+   "word": "flowers",
+   "vi": "hoa",
+   "img": "🌸",
+   "audio": "audio/w-flowers.mp3"
+  },
+  {
+   "word": "cake",
+   "vi": "bánh chưng",
+   "img": "🟩",
+   "audio": "audio/w-cake.mp3"
+  },
+  {
+   "word": "wish",
+   "vi": "lời chúc",
+   "img": "💬",
+   "audio": "audio/w-wish.mp3"
+  },
+  {
+   "word": "red envelope",
+   "vi": "lì xì",
+   "img": "🧧",
+   "audio": "audio/w-red-envelope.mp3"
+  },
+  {
+   "word": "family",
+   "vi": "gia đình",
+   "img": "👨‍👩‍👧",
+   "audio": "audio/w-family.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🏠 🌸+ 🧒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tet is here! The peach flowers are pink.",
+     "vi": "Tết đến rồi! Hoa đào nở hồng.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🟩+ 👵 🧒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "We eat banh chung with Grandma.",
+     "vi": "Cả nhà ăn bánh chưng cùng bà.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👕 🧒 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An wears new clothes.",
+     "vi": "An mặc quần áo mới.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧒 👴 👵 💬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Happy New Year, Grandpa and Grandma!\" says An.",
+     "vi": "\"Cháu chúc ông bà năm mới vui vẻ ạ!\" An nói.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👴 🧧 🧒 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa gives him a red envelope. \"Thank you, Grandpa!\"",
+     "vi": "Ông mừng tuổi An một bao lì xì. \"Cháu cảm ơn ông!\"",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👨‍👩‍👧 👴 👵 🧒 🌸 ~💕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Happy Tet, everyone!",
+     "vi": "Chúc mọi người Tết vui vẻ!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-tet-k-q1",
+   "type": "choice",
+   "prompt": "What color are the peach flowers?",
+   "promptVi": "Hoa đào màu gì?",
+   "img": "🌸",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Pink."
+    },
+    {
+     "text": "Blue."
+    },
+    {
+     "text": "Black."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-tet-k-q2",
+   "type": "choice",
+   "prompt": "What does An say to Grandpa and Grandma?",
+   "promptVi": "An chúc ông bà gì?",
+   "img": "💬",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Happy New Year!"
+    },
+    {
+     "text": "Go away!"
+    },
+    {
+     "text": "Good night!"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-tet-k-q3",
+   "type": "choice",
+   "prompt": "What does Grandpa give An?",
+   "promptVi": "Ông cho An gì?",
+   "img": "🧧",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A red envelope."
+    },
+    {
+     "text": "A fish."
+    },
+    {
+     "text": "A ball."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "social"
+}

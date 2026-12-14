@@ -1,0 +1,191 @@
+{
+ "id": "k-bath-time",
+ "pack": "lib-k-bath-time",
+ "title": "Bath Time",
+ "titleVi": "Giờ tắm",
+ "emoji": "🛁",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A clean body is a happy body!",
+  "vi": "Cơ thể sạch là cơ thể vui!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "bath",
+   "vi": "tắm",
+   "img": "🛁",
+   "audio": "audio/w-bath.mp3"
+  },
+  {
+   "word": "soap",
+   "vi": "xà phòng",
+   "img": "🧼",
+   "audio": "audio/w-soap.mp3"
+  },
+  {
+   "word": "bubbles",
+   "vi": "bong bóng",
+   "img": "🫧",
+   "audio": "audio/w-bubbles.mp3"
+  },
+  {
+   "word": "wash",
+   "vi": "rửa",
+   "img": "🚿",
+   "audio": "audio/w-wash.mp3"
+  },
+  {
+   "word": "towel",
+   "vi": "khăn tắm",
+   "img": "🧺",
+   "audio": "audio/w-towel.mp3"
+  },
+  {
+   "word": "clean",
+   "vi": "sạch",
+   "img": "✨",
+   "audio": "audio/w-clean.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "bath",
+   "art": "🧒 🛁+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is bath time!",
+     "vi": "Đến giờ tắm rồi!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "🧒 🧼+ 🫧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I wash my hands.",
+     "vi": "Con rửa tay.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "🧒 🫧+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I wash my face.",
+     "vi": "Con rửa mặt.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "🧒 🚿 🦶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I wash my feet.",
+     "vi": "Con rửa chân.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "🧒 🦆 🫧 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "My duck says quack in the bubbles!",
+     "vi": "Chú vịt của con kêu cạc cạc trong bong bóng!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "bath",
+   "art": "🧒 ✨ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now I am clean!",
+     "vi": "Giờ con sạch sẽ rồi!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-bath-time-q1",
+   "type": "choice",
+   "prompt": "What do you use to wash?",
+   "promptVi": "Con dùng gì để tắm rửa?",
+   "img": "🧼",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Juice."
+    },
+    {
+     "text": "Soap."
+    },
+    {
+     "text": "Sand."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-bath-time-q2",
+   "type": "choice",
+   "prompt": "What toy is in the bath?",
+   "promptVi": "Đồ chơi nào ở trong bồn tắm?",
+   "img": "🦆",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A kite."
+    },
+    {
+     "text": "A duck."
+    },
+    {
+     "text": "A car."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-bath-time-q3",
+   "type": "choice",
+   "prompt": "How do you feel after the bath?",
+   "promptVi": "Tắm xong con thế nào?",
+   "img": "✨",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Clean."
+    },
+    {
+     "text": "Dirty."
+    },
+    {
+     "text": "Wet and sad."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "reader"
+}
