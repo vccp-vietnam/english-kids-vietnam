@@ -108,7 +108,7 @@ export function tips(w: Week, sk: Skills, due: number): string[] {
 /** Danh sách "Có gì mới" hiện cho bố mẹ sau mỗi bản cập nhật. */
 export const WHATS_NEW: { version: string; date: string; items: string[] }[] = [
   { version: APP_VERSION, date: '13/12/2026', items: [
-    'Gia sư AI đổi thành Anh Mía (cậu bé mặc vest cầm micro): nút "Ask" ở góc mọi bài, mở Anh Mía trên claude.ai đã nạp sẵn đúng bài; anh Mía chỉ nói trong bài, bố mẹ ngồi cùng con.',
+    'Gia sư AI đổi thành Thầy Mía (mặc vest cầm micro, xưng "thầy", gọi con là "em"): nút "Ask" ở góc mọi bài, mở Thầy Mía trên claude.ai đã nạp sẵn đúng bài; thầy Mía chỉ nói trong bài, bố mẹ ngồi cùng con và chọn được giọng thầy.',
     'Tủ quà 🎁: con tích ngọc chăm chỉ để đổi quà, quà đẹp cần học đều nhiều ngày; bố mẹ thêm được quà thật trong Sổ liên lạc → Tủ quà.',
     'Bài ôn tập Review (rương báu 🎁) sau mỗi cụm Unit, như sách Global Success.',
     'Tab Góp ý trong Sổ liên lạc; bố mẹ có thể đồng ý chia sẻ tiến độ học tập của con với đội ngũ VietKids English.',

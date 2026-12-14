@@ -15,7 +15,7 @@ export interface FlagDef {
 }
 
 export const FLAGS = {
-  aiTutor: { on: false, label: 'Nút "Học cùng Anh Mía" (gia sư AI, mở trang claude.ai)' },
+  aiTutor: { on: false, label: 'Nút "Học cùng Thầy Mía" (gia sư AI, mở trang claude.ai)' },
   speech: { on: true, label: 'Luyện nói bằng micro (cần phụ huynh đồng ý)' },
   leaderboard: { on: false, label: 'Bảng vinh danh giữa các con' },
   backgroundAudio: { on: true, label: 'Phát nền khi tắt màn hình' },

@@ -9,7 +9,7 @@ Cần: M1, M2, M3, M4, M6, M7. Trang thử: `/beta/lab/m10/` · Mã: `app/module
 | `<LessonPlayer child packId onExit>` | Bảng 7 ô: 6 bước + Phiếu kết quả (rương). Bước tiếp theo nhấp nháy |
 | `<UnitList child grade onOpen onBack>`, `UNITS`, `REVIEW_AFTER` | Danh sách Unit; rương Review sau Unit 4/8/12/16 (lớp 1–2) hoặc 5/10/15/20 (lớp 3–5) |
 | `<ReviewPlayer child grade k onExit>`, `reviewAfter`, `reviewUnits`, `pickReview` | Bài Review: trộn ~12 câu từ hoạt động có sẵn của các Unit trong cụm (không cần gói riêng), lưu tiến độ `gN-reviewK` |
-| `<ResultCard>` | Sao, lời khen, thanh điểm từng bước, nút ôn bước yếu, ô "Cho bố mẹ", nút ôn cùng Anh Mía (M18) |
+| `<ResultCard>` | Sao, lời khen, thanh điểm từng bước, nút ôn bước yếu, ô "Cho bố mẹ", nút ôn cùng Thầy Mía (M18) |
 | `loadLesson(packId)`, kiểu `Lesson7`, `Step`, `Line`, `Word` | `lesson.json` trong gói |
 | `levelOf(grade)`, `showTextOf(grade)`, `rolePlay(lines, vai)`, `weakSteps(điểm, bước)`, `validateLesson` | |
 | `AI_TUTOR_URL` | Trang cô giáo AI trên claude.ai (đợt sau); trống thì nút báo "sắp có" |
@@ -26,7 +26,7 @@ Một bước có thể có phần mở đầu `chant` / `dialogue` / `story` (�
 ## Cách thử trên điện thoại
 1. Ô 1 → Unit 16 → làm lần lượt 6 bước. Bước Talk: nghe hết hội thoại, chọn Pu hoặc Lucky rồi nói lời của vai đó.
 2. Ô 2 bật micro → bước Speak dùng micro (Chrome Android / Safari iPhone); tắt → nút "I said it!".
-3. Xong → Phiếu kết quả; có nút "Em ôn bài này cùng anh Mía" (M18).
+3. Xong → Phiếu kết quả; có nút "Em ôn bài này cùng thầy Mía" (M18).
 
 ## Nội dung đầy đủ (13/12)
 Đủ 92 Unit: lớp 1–2 mỗi lớp 16 Unit, lớp 3–5 mỗi lớp 20 Unit. Sinh từ đặc tả `tools/gen/english/gN.txt` bằng `python3 tools/gen/english.py` (ghi `content/english/` + `units.gen.ts`). Lớp 1–2 dùng nghe – chọn hình thay cho xếp câu/điền từ. Tên Unit đã đối chiếu trên mạng; từ vựng, mẫu câu và âm từng Unit (nhất là lớp 2) cần đối chiếu sách. Đã có bài Review (rương báu 🎁) sau mỗi cụm Unit, xem `review.tsx`.
