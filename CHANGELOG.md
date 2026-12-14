@@ -1,5 +1,10 @@
 # Có gì mới
 
+## 14/12 — 1.0.1: dọn dẹp sau bản chính
+- Không đổi tính năng. Xóa 34 file giọng đọc cũ không còn bài nào dùng (bản đọc từ lẻ "p-…" của tiếng Anh lớp 1–2 và vài Unit lớp 4–5, đã thay bằng bản mới).
+- Bộ kiểm thử theo vai (Playwright) đưa vào repo ở tools/qa/e2e để phiên sau dùng lại.
+- Sửa ghi chú cũ trong tài liệu khung app (Thư viện truyện đã có, không còn "sắp ra mắt").
+
 ## 14/12 — Bản chính 1.0.0: toàn bộ app lên địa chỉ chính
 - Anh duyệt toàn bộ bản thử. Từ nay https://vccp-vietnam.github.io/english-kids-vietnam/ là app đầy đủ: thiết lập + PIN, hồ sơ con, bản đồ, Mầm non, tiếng Anh lớp 1–5, Toán tiếng Anh, Thư viện truyện, Sổ từ vựng, Tủ quà, Sổ liên lạc (Góp ý, chuyển máy QR), gia sư AI Anh Mía, khóa chặn mã lạ, bản quyền.
 - Dữ liệu học ở bản chính và bản thử (/beta/) vẫn tách riêng; máy đã mở bản chính trước đây giữ nguyên dữ liệu.

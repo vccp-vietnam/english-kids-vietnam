@@ -17,7 +17,7 @@ Mã: `app/shell/` (`app.tsx` điều hướng, `time.ts` giới hạn giờ, `la
 | `#/math` → `#/lesson/:gói` | Đảo Toán | M11 |
 | `#/words`, `#/words/review` | Sổ từ vựng, lượt ôn hôm nay | M12 |
 | `#/parent` | Cổng PIN → Sổ liên lạc (mở 30 phút) | M5, M13 |
-| `#/library` | Story Tree "Coming soon" (đợt sau) | — |
+| `#/library`, `#/library/:id` | Thư viện truyện | M15 |
 | `#/labs` | Danh sách trang thử module | — |
 
 ## Khởi động
@@ -38,3 +38,6 @@ Mỗi trình duyệt/ứng dụng có kho dữ liệu riêng, không máy chủ 
 ## Bản quyền + địa chỉ gốc (14/12)
 - `copyright.tsx`: dòng © (Giới thiệu, màn chọn con), `isOriginal()` so mã băm tên máy chủ với danh sách cho phép (vccp-vietnam.github.io/english-kids-vietnam/, localhost, 127.0.0.1). Sai địa chỉ thì `NotOriginalBanner` hiện băng đỏ "Bản gốc miễn phí tại …". **Đổi tên repo/tài khoản hay dùng tên miền riêng thì phải thêm vào `OK_HOSTS`/`OK_PATH`**, nếu không bản chính cũng hiện băng.
 - Dấu ấn build: `tools/brand.mjs` (dòng /*! … VKE-2026-TSP */ đầu mọi file JS/CSS, sửa ở generateBundle để mã băm SRI tính đúng); `tools/pack.mjs` ghi `copyright` vào mọi manifest; SVG có chú thích ©. Giấy phép: LICENSE (code), LICENSE-CONTENT.txt (nội dung), BAN-QUYEN.md.
+
+## Kiểm thử theo vai (14/12)
+Bộ script Playwright đóng vai bố mẹ/bé ở `tools/qa/e2e/` (xem README trong đó): build, phục vụ `dist/` ở cổng 8765, chạy `node tools/qa/e2e/<kịch bản>.cjs`; `QA_URL` đổi sang bản thử /beta/.
