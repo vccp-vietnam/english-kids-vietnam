@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 5840 file, 166 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 6160 file, 172 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -13,6 +13,7 @@
 | 0.25 | content/library/s-plants-need/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/s-wind/audio/w-air.mp3 | air | there |
 | 0.25 | content/math/m-g2-kg-litres/audio/w-weigh.mp3 | weigh | way |
+| 0.29 | content/library/son-tinh/audio/l18.mp3 | won | sunting one |
 | 0.33 | content/english/g1-u3-street-market/audio/ps-bag.mp3 | bag | huh huh the bag |
 | 0.33 | content/english/g3-u6-our-school/audio/w-gym.mp3 | gym | jim |
 | 0.33 | content/english/g4-u15-family-weekend/audio/p-in.mp3 | in | then |
@@ -29,6 +30,7 @@
 | 0.40 | content/english/g3-u2-our-names/audio/p-mai.mp3 | mai | my |
 | 0.40 | content/library/r-count/audio/w-two.mp3 | two | do |
 | 0.42 | content/english/g1-u5-fish-chips/audio/ps-milk.mp3 | milk | aye aye my milk |
+| 0.43 | content/library/tam-cam/audio/title.mp3 | and | tom and tom |
 | 0.44 | content/english/g1-u4-bedroom/audio/ps-door.mp3 | door | duh duh a door |
 | 0.44 | content/english/g2-u9-grocery-store/audio/p-juice.mp3 | juice | jews |
 | 0.44 | content/english/g3-u13-my-house/audio/p-the.mp3 | the | though |
@@ -42,6 +44,7 @@
 | 0.46 | content/english/g1-u10-zoo/audio/ps-mouse.mp3 | mouse | emma emma a mouse |
 | 0.46 | content/english/g1-u10-zoo/audio/p-nose.mp3 | nose | who knows |
 | 0.46 | content/english/g1-u8-park/audio/p-nose.mp3 | nose | who knows |
+| 0.46 | content/library/thanh-giong/audio/w-iron.mp3 | iron | s i e r n |
 | 0.47 | content/english/g2-u16-campsite/audio/ps-food.mp3 | food | ew ew ew food |
 | 0.48 | content/english/g2-u9-grocery-store/audio/ps-yellow.mp3 | yellow | yeah yeah hello |
 | 0.50 | content/english/g1-u9-shop/audio/ps-pot.mp3 | pot | apart |
@@ -126,6 +129,8 @@
 | 0.67 | content/english/g4-u17-in-the-city/audio/p-sea.mp3 | sea | see |
 | 0.67 | content/english/g5-u15-our-health/audio/p-bed.mp3 | bed | bad |
 | 0.67 | content/english/g5-u8-in-our-classroom/audio/p-tin.mp3 | tin | ten |
+| 0.67 | content/library/dragon-fairy/audio/w-egg.mp3 | egg | leg |
+| 0.67 | content/library/dragon-fairy/audio/w-sea.mp3 | sea | see |
 | 0.67 | content/library/goldilocks/audio/w-bed.mp3 | bed | bad |
 | 0.67 | content/library/h-new-friend/audio/w-new.mp3 | new | now |
 | 0.67 | content/library/h-wash-hands/audio/w-soap.mp3 | soap | snope |
@@ -140,6 +145,7 @@
 | 0.67 | content/library/s-egg-chicken/audio/w-egg.mp3 | egg | zeg |
 | 0.67 | content/library/s-shadow/audio/w-shadow.mp3 | shadow | shadda |
 | 0.67 | content/library/s-water-cycle/audio/w-sea.mp3 | sea | see |
+| 0.67 | content/library/thanh-giong/audio/title.mp3 | saint | saint zong |
 | 0.67 | content/math/m-g1-add10/audio/w-add.mp3 | add | dad |
 | 0.67 | content/math/m-g2-odd-even/audio/w-odd.mp3 | odd | nod |
 | 0.67 | content/math/m-g3-perimeter-area/audio/w-area.mp3 | area | zarya |
