@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 11860 file, 274 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 11860 file, 272 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -30,7 +30,6 @@
 | 0.33 | content/library/pp-mandela/audio/w-law.mp3 | law | lie |
 | 0.33 | content/library/r-where-pu/audio/w-in.mp3 | in | then |
 | 0.33 | content/library/vn-toad-sky/audio/w-bee.mp3 | bee | b b |
-| 0.34 | content/library/vn-chu-dong-tu/audio/q2.mp3 | who marries tu u d t u | who marries dong two slash chesh stress ud stress open on ang t stress u slash |
 | 0.35 | content/english/g1-u16-home/audio/ps-wash.mp3 | wash | where where we wash |
 | 0.36 | content/english/g1-u1-school-playground/audio/ps-book.mp3 | book | abaya abaya a book |
 | 0.36 | content/math/m-g2-kg-litres/audio/w-litre.mp3 | litre | leader |
@@ -43,7 +42,6 @@
 | 0.40 | content/library/s-tides/audio/w-bulge.mp3 | bulge | balls |
 | 0.40 | content/library/so-helpers/audio/w-cook.mp3 | cook | cucket |
 | 0.40 | content/library/vn-thach-sanh/audio/w-eagle.mp3 | eagle | legal |
-| 0.41 | content/library/vn-chu-dong-tu/audio/title.mp3 | tu u d t u and the princess | dong two slash chest stress ud stress opena ang t stress u slash and the princess |
 | 0.42 | content/english/g1-u5-fish-chips/audio/ps-milk.mp3 | milk | aye aye my milk |
 | 0.43 | content/library/tam-cam/audio/title.mp3 | and | tom and tom |
 | 0.44 | content/english/g1-u4-bedroom/audio/ps-door.mp3 | door | duh duh a door |
@@ -68,7 +66,6 @@
 | 0.46 | content/library/thanh-giong/audio/w-iron.mp3 | iron | s i e r n |
 | 0.47 | content/english/g2-u16-campsite/audio/ps-food.mp3 | food | ew ew ew food |
 | 0.48 | content/english/g2-u9-grocery-store/audio/ps-yellow.mp3 | yellow | yeah yeah hello |
-| 0.48 | content/library/vn-chu-dong-tu/audio/q1.mp3 | why does tu u d t u hide in the sand | why does dong too slash chess stress ud stress open aw ang t stress u slash hide in the sand |
 | 0.50 | content/english/g1-u9-shop/audio/ps-pot.mp3 | pot | apart |
 | 0.50 | content/english/g2-u3-seaside/audio/ps-sun.mp3 | sun | s s a sun |
 | 0.50 | content/english/g4-u5-things-we-can-do/audio/w-cook.mp3 | cook | okay |
@@ -218,6 +215,7 @@
 | 0.67 | content/library/so-tet-k/audio/w-tet.mp3 | tet | tat |
 | 0.67 | content/library/so-tet/audio/w-tet.mp3 | tet | tat |
 | 0.67 | content/library/thanh-giong/audio/title.mp3 | saint | saint zong |
+| 0.67 | content/library/vn-chu-dong-tu/audio/q2.mp3 | who marries | who marries judong too |
 | 0.67 | content/library/vn-coconut-boy/audio/w-egg.mp3 | egg | zeg |
 | 0.67 | content/library/vn-marble-mountains/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/library/vn-sand-crab/audio/w-sea.mp3 | sea | see |
@@ -274,7 +272,7 @@
 | 0.73 | content/math/m-g2-regrouping/audio/w-carry.mp3 | carry | carrie |
 | 0.73 | content/math/m-g5-ratio/audio/w-ratio.mp3 | ratio | eratia |
 | 0.73 | content/preschool/k-colours/audio/w-yellow.mp3 | yellow | hello |
-| 0.73 | content/library/vn-chu-dong-tu/audio/l01.mp3 | tu u d t u and his father are so poor that they share just one piece of cloth to wear | dong two slash chesh stress u d stress open aw ang tea stress u slash and his father are so poor that they share just one piece of cloth to wear |
 | 0.74 | content/library/red-hen/audio/l15.mp3 | me me me | mi mei meis |
 | 0.74 | content/library/don-quixote/audio/title.mp3 | and the windmills | don quixote and the windmills |
 | 0.74 | content/library/vn-tet-pole/audio/title.mp3 | the tet pole | with a tat pole |
+| 0.74 | content/library/vn-chu-dong-tu/audio/title.mp3 | and the princess | chudong tu and the princess |
