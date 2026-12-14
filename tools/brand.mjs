@@ -6,7 +6,7 @@
  * Mã đã được nén + đổi tên biến (minify mặc định của Vite) và không xuất sourcemap.
  */
 const SIG = 'VKE-2026-TSP';
-export const BANNER = `/*! VietKids English © 2026 Trần Sỹ Phúc · ${SIG} · Dành tặng các em học sinh Việt Nam. Miễn phí, nghiêm cấm kinh doanh dưới mọi hình thức. Mã: PolyForm Noncommercial 1.0.0 · Nội dung: CC BY-NC-SA 4.0 · Bản gốc: https://vccp-vietnam.github.io/english-kids-vietnam/ */\n`;
+export const BANNER = `/*! VietKids English © 2026 Trần Sỹ Phúc · ${SIG} · Dành tặng miễn phí các em học sinh Việt Nam. Được bảo hộ theo Luật Sở hữu trí tuệ Việt Nam; sao chép, kinh doanh trái phép sẽ bị xử lý theo pháp luật. Mã: PolyForm Noncommercial 1.0.0 · Nội dung: CC BY-NC-SA 4.0 · Bản gốc: https://vccp-vietnam.github.io/english-kids-vietnam/ */\n`;
 
 export const brand = () => ({
   name: 'vietkids-brand',

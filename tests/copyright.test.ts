@@ -18,6 +18,6 @@ describe('Bản quyền + kiểm tra địa chỉ gốc', () => {
   it('dòng bản quyền đầy đủ tên VietKids English, giữ được sau khi nén', () => {
     expect(BANNER.startsWith('/*!')).toBe(true);
     expect(BANNER).toContain('VietKids English © 2026 Trần Sỹ Phúc');
-    expect(BANNER).toContain('nghiêm cấm kinh doanh');
+    expect(BANNER).toContain('Luật Sở hữu trí tuệ Việt Nam');
   });
 });

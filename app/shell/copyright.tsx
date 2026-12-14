@@ -5,7 +5,7 @@
 import { useState } from 'preact/hooks';
 
 export const COPYRIGHT = '© 2026 Trần Sỹ Phúc – VietKids English';
-export const DEDICATION = 'Dành tặng các em học sinh Việt Nam. Miễn phí, nghiêm cấm kinh doanh dưới mọi hình thức.';
+export const DEDICATION = 'Dành tặng miễn phí các em học sinh Việt Nam.';
 export const LEGAL = 'VietKids English được bảo hộ theo Luật Sở hữu trí tuệ Việt Nam. Mọi hành vi sao chép, kinh doanh trái phép sẽ bị xử lý theo pháp luật.';
 export const ORIGINAL = 'https://vccp-vietnam.github.io/english-kids-vietnam/';
 

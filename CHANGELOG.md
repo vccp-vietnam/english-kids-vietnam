@@ -12,7 +12,7 @@
 - Trang web khác không nhúng được app vào khung để lừa bé bấm.
 
 ## 14/12 — Bản quyền và bảo vệ app
-- Trang Giới thiệu và màn chọn con ghi: "© 2026 Trần Sỹ Phúc – VietKids English. Dành tặng các em học sinh Việt Nam. Miễn phí, nghiêm cấm kinh doanh dưới mọi hình thức."
+- Trang Giới thiệu và màn chọn con ghi: "© 2026 Trần Sỹ Phúc – VietKids English. Dành tặng miễn phí các em học sinh Việt Nam."
 - Giấy phép: mã nguồn PolyForm Noncommercial 1.0.0, nội dung CC BY-NC-SA 4.0 (xem BAN-QUYEN.md).
 - Dấu ấn VietKids English trong mọi file mã phát hành, tranh và gói nội dung.
 - App bị đưa lên trang web khác: hiện băng đỏ "Bản gốc miễn phí tại …" để phụ huynh biết.
