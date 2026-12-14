@@ -2,6 +2,8 @@
 
 **© 2026 Trần Sỹ Phúc – VietKids English. Dành tặng các em học sinh Việt Nam. Miễn phí, nghiêm cấm kinh doanh dưới mọi hình thức.**
 
+**VietKids English được bảo hộ theo Luật Sở hữu trí tuệ Việt Nam. Mọi hành vi sao chép, kinh doanh trái phép sẽ bị xử lý theo pháp luật.**
+
 Bản gốc miễn phí: https://vccp-vietnam.github.io/english-kids-vietnam/
 
 ## Được làm gì, không được làm gì

@@ -1,6 +1,6 @@
 /** Trang giới thiệu cho phụ huynh và giáo viên: VietKids English bám sát chương trình của Bộ GD&ĐT. */
 import '../modules/m13-parent/book.css';
-import { COPYRIGHT, DEDICATION, ORIGINAL } from './copyright';
+import { COPYRIGHT, DEDICATION, LEGAL, ORIGINAL } from './copyright';
 
 const base = import.meta.env.BASE_URL;
 
@@ -56,6 +56,7 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
         <section class="bk-card">
           <h3>©️ Bản quyền</h3>
           <p><b>{COPYRIGHT}.</b> {DEDICATION}</p>
+          <p><b>{LEGAL}</b></p>
           <ul>
             <li>Nội dung (truyện, tranh, bài học, âm thanh) theo giấy phép <b>CC BY-NC-SA 4.0</b>: được chia sẻ cho việc học nếu ghi rõ nguồn, không dùng cho mục đích thương mại.</li>
             <li>Mã nguồn theo giấy phép <b>PolyForm Noncommercial 1.0.0</b>: cấm mọi hình thức dùng để kinh doanh.</li>

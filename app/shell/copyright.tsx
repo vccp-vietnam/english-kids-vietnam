@@ -6,6 +6,7 @@ import { useState } from 'preact/hooks';
 
 export const COPYRIGHT = '© 2026 Trần Sỹ Phúc – VietKids English';
 export const DEDICATION = 'Dành tặng các em học sinh Việt Nam. Miễn phí, nghiêm cấm kinh doanh dưới mọi hình thức.';
+export const LEGAL = 'VietKids English được bảo hộ theo Luật Sở hữu trí tuệ Việt Nam. Mọi hành vi sao chép, kinh doanh trái phép sẽ bị xử lý theo pháp luật.';
 export const ORIGINAL = 'https://vccp-vietnam.github.io/english-kids-vietnam/';
 
 /** Mã băm ngắn (FNV-1a) của tên máy chủ: so mã băm thay vì so chữ, để khó gỡ bằng tìm-thay thế. */
@@ -24,7 +25,7 @@ export function isOriginal(loc: { hostname: string; pathname: string } = locatio
 export function CopyrightNote(p: { light?: boolean }) {
   return (
     <p class={'vk-copy' + (p.light ? ' light' : '')}>
-      {COPYRIGHT}. {DEDICATION}
+      {COPYRIGHT}. {DEDICATION} {LEGAL}
     </p>
   );
 }
