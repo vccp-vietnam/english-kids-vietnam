@@ -16,6 +16,20 @@ export function isEmbedded(ua = navigator.userAgent): boolean {
   if (ios && !/Safari\//.test(ua) && !/CriOS|FxiOS|EdgiOS/.test(ua)) return true; // WKWebView trong app khác
   return false;
 }
+/** Tên ứng dụng đang nhúng trang (để lời nhắc nói đúng tên). */
+export function embeddedName(ua = navigator.userAgent): string {
+  if (/Zalo/i.test(ua)) return 'Zalo';
+  if (/Messenger|FB_IAB\/Orca|FBAN\/Messenger/i.test(ua)) return 'Messenger';
+  if (/FBAN|FBAV|FB_IAB|FBIOS/i.test(ua)) return 'Facebook';
+  if (/Instagram/i.test(ua)) return 'Instagram';
+  if (/TikTok|musical_ly|Bytedance/i.test(ua)) return 'TikTok';
+  if (/Telegram/i.test(ua)) return 'Telegram';
+  if (/MicroMessenger/i.test(ua)) return 'WeChat';
+  if (/Line\//i.test(ua)) return 'Line';
+  if (/Claude/i.test(ua)) return 'Claude';
+  if (/GSA\//i.test(ua)) return 'Google';
+  return 'ứng dụng khác';
+}
 export const isAndroid = (ua = navigator.userAgent) => /Android/i.test(ua);
 export const isIOS = (ua = navigator.userAgent) => /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
 /** Link mở thẳng trang hiện tại bằng Chrome trên Android. */
@@ -23,6 +37,23 @@ export function chromeIntent(href = location.href): string {
   const u = new URL(href);
   return `intent://${u.host}${u.pathname}${u.search}${u.hash}#Intent;scheme=${u.protocol.replace(':', '')};package=com.android.chrome;S.browser_fallback_url=${encodeURIComponent(href)};end`;
 }
+
+/** iPhone (iOS 17+): lược đồ x-safari-https:// mở thẳng trang bằng Safari từ trình duyệt nhúng. */
+export function safariUrl(href = location.href): string {
+  return 'x-safari-' + href;
+}
+
+/** Máy đã có biểu tượng ngoài màn hình (cài từ trình duyệt này) nhưng đang mở bằng tab trình duyệt. */
+export function hasIconButInTab(ua = navigator.userAgent): boolean {
+  return localStorage.getItem(KEY) === 'installed' && platform(ua) !== 'installed' && !isEmbedded(ua);
+}
+const TIP = KEY + '-tip';
+/** Lời nhắc "lần sau chạm biểu tượng": tắt thì 7 ngày sau mới nhắc lại. */
+export function shouldTipIcon(now = Date.now(), ua = navigator.userAgent): boolean {
+  if (!hasIconButInTab(ua)) return false;
+  return now - Number(localStorage.getItem(TIP) ?? 0) >= 7 * 86_400_000;
+}
+export const hideTipIcon = (now = Date.now()) => localStorage.setItem(TIP, String(now));
 
 export type Platform = 'installed' | 'prompt' | 'ios' | 'ios-other' | 'inapp' | 'android' | 'desktop';
 export function platform(ua = navigator.userAgent): Platform {

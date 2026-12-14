@@ -29,7 +29,7 @@ import { About } from './about';
 import { CopyrightNote, NotOriginalBanner } from './copyright';
 import { InstallScreen, InstallNudge } from './install-ui';
 import { asked as installAsked, platform, isEmbedded } from './install';
-import { OpenInBrowser } from './open-browser';
+import { OpenInBrowser, InAppBanner, IconTip } from './open-browser';
 import { usedToday, addUsed, grantExtra, overLimit } from './time';
 
 const base = import.meta.env.BASE_URL;
@@ -120,6 +120,7 @@ function App(p: { info: CoreInfo }) {
       return (
         <div class="scr" style={{ flexDirection: 'column' }}>
           <InstallNudge onGuide={() => go('/install')} />
+          <IconTip />
           <ProfilePicker onPick={pick} onParent={() => go('/parent')} onAdd={() => { parentUntil = 0; go('/add'); }} />
           <button class="about-link" onClick={() => go('/about')}>Giới thiệu: bám sát chương trình Bộ GD&amp;ĐT</button>
           <CopyrightNote />
@@ -181,6 +182,13 @@ function App(p: { info: CoreInfo }) {
   }
 }
 
+/** Dải nhắc "mở bằng Chrome/Safari" chỉ khi trình duyệt nhúng đã có dữ liệu (chưa có thì App hiện màn OpenInBrowser). */
+function InAppBannerWhenSetUp() {
+  const [on, setOn] = useState(false);
+  useEffect(() => { isSetUp().then(setOn); }, []);
+  return on ? <InAppBanner /> : null;
+}
+
 (async () => {
   const info = await initCore();
   registerSfx(Object.fromEntries(['dung', 'sai', 'sao', 'cham'].map((k) => [k, `${base}media/test/sfx-${k}.mp3`])));
@@ -190,5 +198,5 @@ function App(p: { info: CoreInfo }) {
   // Tắt màn hình không đổi màn hình nên bài nghe nền vẫn phát tiếp.
   on('route:changed', () => stopAll());
   if (import.meta.env.PROD) registerOffline();
-  render(<><NotOriginalBanner /><App info={info} /></>, document.getElementById('app')!);
+  render(<><NotOriginalBanner />{isEmbedded() && <InAppBannerWhenSetUp />}<App info={info} /></>, document.getElementById('app')!);
 })();
