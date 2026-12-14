@@ -27,7 +27,7 @@ import { AskLucky } from '../modules/m18-tutor';
 import { Labs } from './labs';
 import { About } from './about';
 import { CopyrightNote, NotOriginalBanner } from './copyright';
-import { InstallScreen } from './install-ui';
+import { InstallScreen, InstallNudge } from './install-ui';
 import { asked as installAsked, platform, isEmbedded } from './install';
 import { OpenInBrowser } from './open-browser';
 import { usedToday, addUsed, grantExtra, overLimit } from './time';
@@ -119,6 +119,7 @@ function App(p: { info: CoreInfo }) {
     case '/who':
       return (
         <div class="scr" style={{ flexDirection: 'column' }}>
+          <InstallNudge onGuide={() => go('/install')} />
           <ProfilePicker onPick={pick} onParent={() => go('/parent')} onAdd={() => { parentUntil = 0; go('/add'); }} />
           <button class="about-link" onClick={() => go('/about')}>Giới thiệu: bám sát chương trình Bộ GD&amp;ĐT</button>
           <CopyrightNote />
@@ -144,6 +145,7 @@ function App(p: { info: CoreInfo }) {
             <button class="btn star round" aria-label="Sổ từ vựng" onClick={() => go('/words')}>📒</button>
             <GiftButton child={c} onOpen={() => go('/gifts')} />
           </div>
+          <InstallNudge floating onGuide={() => go('/install')} />
         </div>
       ));
     case '/kinder':

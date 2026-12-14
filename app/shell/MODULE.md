@@ -7,7 +7,7 @@ Mã: `app/shell/` (`app.tsx` điều hướng, `time.ts` giới hạn giờ, `la
 | Đường dẫn | Màn | Module |
 |---|---|---|
 | `#/about` | Giới thiệu cho phụ huynh, giáo viên: bám chương trình Bộ GD&ĐT (hiện đầu tiên khi mở lần đầu; link ở màn chọn hồ sơ) | — |
-| `#/install` | Thêm ra màn hình chính: tự hiện một lần sau khi tạo hồ sơ đầu tiên; Android Chrome có nút cài 1 chạm, iPhone hướng dẫn Safari → Chia sẻ → Thêm vào MH chính, Zalo/Facebook hướng dẫn mở bằng trình duyệt; mở lại được từ Sổ liên lạc → Cài đặt | — |
+| `#/install` | Thêm ra màn hình chính: tự hiện một lần sau khi tạo hồ sơ đầu tiên; Android Chrome có nút cài 1 chạm, iPhone hướng dẫn Safari → Chia sẻ → Thêm vào MH chính, Zalo/Facebook hướng dẫn mở bằng trình duyệt; mở lại được từ Sổ liên lạc → Cài đặt. Máy tính: hướng dẫn theo Chrome/Edge/Safari/Firefox (`desktopBrowser()`), kéo ổ khóa ra Desktop. Thẻ nhắc `<InstallNudge>` ở `#/who` và đáy `#/map` khi chưa cài; "Để sau" lưu `later:<thời điểm>`, nhắc lại sau `SNOOZE_DAYS`=3 ngày (`shouldNudge()`, thử ở `tests/install.test.ts`) | — |
 | `#/setup` | Lần đầu: chào mừng → PIN → câu hỏi bảo mật → mã khôi phục → micro | M5 |
 | `#/add` → `#/place/:id` | Tạo hồ sơ con → trò chơi xếp trình độ (từ con thứ 2 cần PIN) | M7 |
 | `#/who` | "Who's playing today?" mỗi con một đảo; nút Sổ liên lạc | M7 |

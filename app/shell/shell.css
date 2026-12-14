@@ -9,6 +9,16 @@
 .install .steps li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 16px; background: rgba(255,255,255,.07); }
 .install .steps li > b { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--star); color: #3a2a00; }
 .install .ico { display: inline-block; padding: 0 6px; border-radius: 6px; background: rgba(125,249,255,.2); }
+.install-big { min-height: 64px; }
+.install-nudge { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; width: 100%; max-width: 528px; margin: 0 auto 16px; padding: 12px 14px; border-radius: 22px; text-align: left; border: 2px solid rgba(190,255,90,.55); box-shadow: 0 0 24px rgba(190,255,90,.25); }
+.install-nudge img { flex: none; border-radius: 14px; }
+.install-nudge .txt { flex: 1 1 200px; display: flex; flex-direction: column; gap: 2px; font: 500 14px/1.4 var(--font-body); }
+.install-nudge .txt b { font: 800 16px/1.3 var(--font-title); }
+.install-nudge .acts { display: flex; gap: 8px; width: 100%; }
+.install-nudge .acts .btn { min-height: 52px; font-size: 18px; }
+.install-nudge .acts .lime { flex: 2; }
+.install-nudge .acts .ghost { flex: 1; }
+.install-nudge.floating { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(12px + env(safe-area-inset-bottom)); width: calc(100% - 24px); margin: 0; z-index: 30; background: rgba(6,16,48,.92); }
 .install .ok { color: var(--lime); font-weight: 800; }
 /* Bản quyền + băng cảnh báo bản sao không chính thức */
 .vk-copy { margin: 14px auto 0; max-width: 520px; text-align: center; font: 500 12px/1.5 var(--font-body); color: var(--muted); opacity: .85; }

@@ -43,6 +43,28 @@ export async function promptInstall(): Promise<boolean> {
   return r.outcome === 'accepted';
 }
 export function onInstallChange(f: () => void) { subs.add(f); return () => subs.delete(f); }
-/** Đã hỏi sau thiết lập chưa (chỉ tự hiện một lần). */
+/** Đã hỏi sau thiết lập chưa (màn hướng dẫn to chỉ tự hiện một lần). */
 export const asked = () => !!localStorage.getItem(KEY);
 export const markAsked = () => { if (!localStorage.getItem(KEY)) localStorage.setItem(KEY, 'asked'); };
+
+/** Bố mẹ bấm "Để sau": nhắc lại sau ngần này ngày. */
+export const SNOOZE_DAYS = 3;
+export const snooze = (now = Date.now()) => { if (localStorage.getItem(KEY) !== 'installed') localStorage.setItem(KEY, `later:${now}`); };
+/** Có nên hiện thẻ nhỏ "Tạo biểu tượng ngoài màn hình" không (màn chọn con, bản đồ). */
+export function shouldNudge(now = Date.now(), ua = navigator.userAgent): boolean {
+  const pf = platform(ua);
+  if (pf === 'installed' || pf === 'inapp') return false;
+  const v = localStorage.getItem(KEY) ?? '';
+  if (v === 'installed') return false;
+  const m = /^later:(\d+)$/.exec(v);
+  return !m || now - Number(m[1]) >= SNOOZE_DAYS * 86_400_000;
+}
+/** Trình duyệt máy tính, để hướng dẫn đúng menu. */
+export type Desktop = 'edge' | 'chrome' | 'firefox' | 'safari' | 'other';
+export function desktopBrowser(ua = navigator.userAgent): Desktop {
+  if (/Edg\//.test(ua)) return 'edge';
+  if (/Firefox\//.test(ua)) return 'firefox';
+  if (/Chrome\/|Chromium\//.test(ua)) return /OPR\/|YaBrowser|SamsungBrowser/.test(ua) ? 'other' : 'chrome';
+  if (/Safari\//.test(ua) && /Macintosh/.test(ua)) return 'safari';
+  return 'other';
+}

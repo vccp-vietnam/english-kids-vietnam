@@ -1,5 +1,10 @@
 # Có gì mới
 
+## 14/12 — Biểu tượng VietKids English ngoài màn hình
+- Màn chọn con và bản đồ có thẻ "Tạo biểu tượng VietKids English ngoài màn hình": Chrome/Edge (máy tính, Android) bấm một nút là cài; iPhone, Firefox… mở hướng dẫn từng bước.
+- Máy tính Windows: biểu tượng Pu ra Desktop và menu Start, bấm chuột là vào học; hướng dẫn ghim xuống thanh tác vụ, kéo ổ khóa 🔒 ra Desktop cho trình duyệt khác.
+- Bấm "Để sau" thì 3 ngày sau mới nhắc lại; đã cài hoặc đang mở từ biểu tượng thì không hiện nữa.
+
 ## 14/12 — Khóa chặn mã lạ chạy trong app
 - Trình duyệt chỉ chạy mã của chính VietKids English: chặn mã chèn vào trang, chặn tải mã từ nơi khác, app chỉ gửi dữ liệu tới máy nhận Góp ý.
 - Mỗi file mã có "dấu vân tay" (mã băm): file bị sửa dù một chữ thì trình duyệt từ chối chạy.
