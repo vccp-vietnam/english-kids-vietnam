@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 10542 file, 235 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 10888 file, 245 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -118,7 +118,11 @@
 | 0.60 | content/english/g2-u4-countryside/audio/p-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g3-u4-our-bodies/audio/w-mouth.mp3 | mouth | mouse |
 | 0.60 | content/english/g5-u20-summer-holiday/audio/p-we-ll.mp3 | we'll | wheel |
+| 0.60 | content/library/g1-garden/audio/w-bee.mp3 | bee | bye bye |
 | 0.60 | content/library/n-caterpillar/audio/w-leaf.mp3 | leaf | belief |
+| 0.60 | content/library/n-coconut/audio/w-leaf.mp3 | leaf | belief |
+| 0.60 | content/library/n-grow-seed/audio/w-seed.mp3 | seed | see it |
+| 0.60 | content/library/n-recycle/audio/w-earth.mp3 | earth | murth |
 | 0.60 | content/library/pl-angkor/audio/w-moat.mp3 | moat | remote |
 | 0.60 | content/library/r-little-seed/audio/w-seed.mp3 | seed | see ya |
 | 0.60 | content/library/r-my-face/audio/w-mouth.mp3 | mouth | mouse |
@@ -161,12 +165,14 @@
 | 0.67 | content/english/g5-u15-our-health/audio/p-bed.mp3 | bed | bad |
 | 0.67 | content/english/g5-u8-in-our-classroom/audio/p-tin.mp3 | tin | ten |
 | 0.67 | content/library/an-langur/audio/w-langur.mp3 | langur | longer |
+| 0.67 | content/library/an-squirrel-nuts/audio/w-nut.mp3 | nut | not |
 | 0.67 | content/library/dragon-fairy/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/library/dragon-fairy/audio/w-sea.mp3 | sea | see |
 | 0.67 | content/library/golden-goose/audio/w-goose.mp3 | goose | goes |
 | 0.67 | content/library/goldilocks/audio/w-bed.mp3 | bed | bad |
 | 0.67 | content/library/h-new-friend/audio/w-new.mp3 | new | now |
 | 0.67 | content/library/h-wash-hands/audio/w-soap.mp3 | soap | snope |
+| 0.67 | content/library/k-bath-time/audio/w-soap.mp3 | soap | snope |
 | 0.67 | content/library/k-breakfast/audio/w-egg.mp3 | egg | zeg |
 | 0.67 | content/library/k-in-on-under/audio/w-bed.mp3 | bed | bad |
 | 0.67 | content/library/k-in-on-under/audio/w-on.mp3 | on | john |
@@ -193,6 +199,7 @@
 | 0.67 | content/library/s-water-cycle/audio/w-sea.mp3 | sea | see |
 | 0.67 | content/library/so-market-mom/audio/w-buy.mp3 | buy | bye |
 | 0.67 | content/library/so-market/audio/w-buy.mp3 | buy | bye |
+| 0.67 | content/library/so-tet-k/audio/w-tet.mp3 | tet | tat |
 | 0.67 | content/library/so-tet/audio/w-tet.mp3 | tet | tat |
 | 0.67 | content/library/thanh-giong/audio/title.mp3 | saint | saint zong |
 | 0.67 | content/library/wh-sea-salty/audio/w-sea.mp3 | sea | see |
@@ -210,6 +217,7 @@
 | 0.70 | content/library/jungle-book/audio/q1.mp3 | who saved baby from | who saved baby mowgli from sharecon |
 | 0.71 | content/english/g1-u10-zoo/audio/w-mother.mp3 | mother | your mother |
 | 0.71 | content/english/g3-u11-my-family/audio/w-mother.mp3 | mother | your mother |
+| 0.71 | content/library/k-bubbles/audio/l05.mp3 | the dog jumps pop pop pop | the dog jumps and pop and pop and pop |
 | 0.71 | content/english/g5-u18-transport/audio/d4.mp3 | by bus | bye boss |
 | 0.71 | content/library/so-vietnam/audio/title.mp3 | my country | my country vietnam |
 | 0.71 | content/math/m-g2-metres-money/audio/q-fi-1.mp3 | one m | one meter |
@@ -222,8 +230,10 @@
 | 0.73 | content/library/h-hello/audio/l06.mp3 | hi pu | hi poo |
 | 0.73 | content/library/hansel-gretel/audio/w-oven.mp3 | oven | love in |
 | 0.73 | content/library/honest-woodcutter/audio/w-greedy.mp3 | greedy | grady |
+| 0.73 | content/library/k-hide-seek/audio/w-under.mp3 | under | zonder |
 | 0.73 | content/library/k-in-on-under/audio/w-under.mp3 | under | zonder |
 | 0.73 | content/library/king-midas/audio/w-greedy.mp3 | greedy | a grady |
+| 0.73 | content/library/n-busy-ants/audio/w-carry.mp3 | carry | carrie |
 | 0.73 | content/library/pl-eiffel/audio/w-steps.mp3 | steps | stapsa |
 | 0.73 | content/library/pp-van-gogh/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/library/r-beach/audio/q1.mp3 | where are pu and lucky | wear a poo and luckies |
