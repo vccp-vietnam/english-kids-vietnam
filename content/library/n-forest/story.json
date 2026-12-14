@@ -1,0 +1,191 @@
+{
+ "id": "n-forest",
+ "pack": "lib-n-forest",
+ "title": "In the Forest",
+ "titleVi": "Trong khu rừng",
+ "emoji": "🌲",
+ "level": "k",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The forest is home to many animals. Be quiet and kind there.",
+  "vi": "Rừng là nhà của nhiều con vật. Hãy nhẹ nhàng và tử tế ở đó.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "forest",
+   "vi": "khu rừng",
+   "img": "🌲",
+   "audio": "audio/w-forest.mp3"
+  },
+  {
+   "word": "owl",
+   "vi": "con cú",
+   "img": "🦉",
+   "audio": "audio/w-owl.mp3"
+  },
+  {
+   "word": "squirrel",
+   "vi": "con sóc",
+   "img": "🐿️",
+   "audio": "audio/w-squirrel.mp3"
+  },
+  {
+   "word": "deer",
+   "vi": "con hươu",
+   "img": "🦌",
+   "audio": "audio/w-deer.mp3"
+  },
+  {
+   "word": "mushroom",
+   "vi": "cây nấm",
+   "img": "🍄",
+   "audio": "audio/w-mushroom.mp3"
+  },
+  {
+   "word": "quiet",
+   "vi": "yên lặng",
+   "img": "🤫",
+   "audio": "audio/w-quiet.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🧒 ~🤫 🌲+ 🌲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Shh! An walks into the forest.",
+     "vi": "Suỵt! An đi vào rừng.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🌳+ 🦉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An owl sits in a tree. Hoo, hoo!",
+     "vi": "Một chú cú đậu trên cây. Hú, hú!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐿️+ 🌰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A squirrel eats a nut.",
+     "vi": "Một chú sóc ăn hạt.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🦌+ 🌿",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A deer eats green leaves.",
+     "vi": "Một chú hươu ăn lá xanh.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🍄+ 🍄 🐌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A snail sits on a mushroom.",
+     "vi": "Một chú ốc sên ngồi trên cây nấm.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🧒 ~😊 🦉 🐿️ 🦌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Goodbye, forest friends!\" says An.",
+     "vi": "\"Tạm biệt các bạn trong rừng!\" An nói.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-forest-q1",
+   "type": "choice",
+   "prompt": "Who says \"hoo, hoo\"?",
+   "promptVi": "Ai kêu \"hú, hú\"?",
+   "img": "🌳",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🦉"
+    },
+    {
+     "img": "🐿️"
+    },
+    {
+     "img": "🦌"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-forest-q2",
+   "type": "choice",
+   "prompt": "What does the squirrel eat?",
+   "promptVi": "Sóc ăn gì?",
+   "img": "🐿️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🌰"
+    },
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🍄"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-forest-q3",
+   "type": "choice",
+   "prompt": "Who sits on the mushroom?",
+   "promptVi": "Ai ngồi trên cây nấm?",
+   "img": "🍄",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🦌"
+    },
+    {
+     "img": "🐌"
+    },
+    {
+     "img": "🦉"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "nature"
+}

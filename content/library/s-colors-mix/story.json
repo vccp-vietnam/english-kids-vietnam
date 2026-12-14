@@ -1,0 +1,197 @@
+{
+ "id": "s-colors-mix",
+ "pack": "lib-s-colors-mix",
+ "title": "Mixing Colors",
+ "titleVi": "Pha màu",
+ "emoji": "🎨",
+ "level": "g1",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Mix two colors and you can make a new one!",
+  "vi": "Pha hai màu với nhau là được một màu mới!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "red",
+   "vi": "đỏ",
+   "img": "🔴",
+   "audio": "audio/w-red.mp3"
+  },
+  {
+   "word": "yellow",
+   "vi": "vàng",
+   "img": "🟡",
+   "audio": "audio/w-yellow.mp3"
+  },
+  {
+   "word": "blue",
+   "vi": "xanh dương",
+   "img": "🔵",
+   "audio": "audio/w-blue.mp3"
+  },
+  {
+   "word": "orange",
+   "vi": "cam",
+   "img": "🟠",
+   "audio": "audio/w-orange.mp3"
+  },
+  {
+   "word": "green",
+   "vi": "xanh lá",
+   "img": "🟢",
+   "audio": "audio/w-green.mp3"
+  },
+  {
+   "word": "purple",
+   "vi": "tím",
+   "img": "🟣",
+   "audio": "audio/w-purple.mp3"
+  },
+  {
+   "word": "mix",
+   "vi": "pha trộn",
+   "img": "🎨",
+   "audio": "audio/w-mix.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "👧 🎨+ ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan has red, yellow and blue paint. She wants more colors.",
+     "vi": "Lan có màu đỏ, vàng và xanh dương. Bạn ấy muốn có thêm màu.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🔴 🟡 ~➕ 🟠+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Red and yellow make orange.",
+     "vi": "Đỏ pha vàng thành cam.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🟡 🔵 ~➕ 🟢+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Yellow and blue make green.",
+     "vi": "Vàng pha xanh dương thành xanh lá.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🔴 🔵 ~➕ 🟣+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Red and blue make purple.",
+     "vi": "Đỏ pha xanh dương thành tím.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 ~😮 🟤+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An mixes all the colors. Oh no, it's brown!",
+     "vi": "An pha tất cả các màu. Ôi không, thành màu nâu!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👧 🖼️+ 🧒 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They paint a rainbow with all their new colors.",
+     "vi": "Hai bạn vẽ cầu vồng bằng những màu mới.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-colors-mix-q1",
+   "type": "choice",
+   "prompt": "Red and yellow make...",
+   "promptVi": "Đỏ pha vàng thành…",
+   "img": "🎨",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🟢"
+    },
+    {
+     "img": "🟠"
+    },
+    {
+     "img": "🟣"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-colors-mix-q2",
+   "type": "choice",
+   "prompt": "Yellow and blue make...",
+   "promptVi": "Vàng pha xanh dương thành…",
+   "img": "🎨",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🟠"
+    },
+    {
+     "img": "🟢"
+    },
+    {
+     "img": "🔴"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-colors-mix-q3",
+   "type": "choice",
+   "prompt": "All the colors together make...",
+   "promptVi": "Pha tất cả các màu thành…",
+   "img": "🎨",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "⚪"
+    },
+    {
+     "img": "🟤"
+    },
+    {
+     "img": "🟡"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "science"
+}

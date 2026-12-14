@@ -135,6 +135,54 @@ export const STORIES: StoryMeta[] = [
   "lines": 6
  },
  {
+  "id": "s-baby-animals",
+  "series": "science",
+  "pack": "lib-s-baby-animals",
+  "title": "Animal Babies",
+  "titleVi": "Con của các con vật",
+  "emoji": "🐣",
+  "level": "k",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "so-helpers",
+  "series": "social",
+  "pack": "lib-so-helpers",
+  "title": "People Who Help Us",
+  "titleVi": "Những người giúp đỡ chúng ta",
+  "emoji": "🧑‍🚒",
+  "level": "k",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "so-my-family-home",
+  "series": "social",
+  "pack": "lib-so-my-family-home",
+  "title": "My Home, My Street",
+  "titleVi": "Nhà em, phố em",
+  "emoji": "🏘️",
+  "level": "k",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "n-forest",
+  "series": "nature",
+  "pack": "lib-n-forest",
+  "title": "In the Forest",
+  "titleVi": "Trong khu rừng",
+  "emoji": "🌲",
+  "level": "k",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
   "id": "r-i-see",
   "series": "reader",
   "pack": "lib-r-i-see",
@@ -369,6 +417,54 @@ export const STORIES: StoryMeta[] = [
   "lines": 7
  },
  {
+  "id": "s-colors-mix",
+  "series": "science",
+  "pack": "lib-s-colors-mix",
+  "title": "Mixing Colors",
+  "titleVi": "Pha màu",
+  "emoji": "🎨",
+  "level": "g1",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "s-push-pull",
+  "series": "science",
+  "pack": "lib-s-push-pull",
+  "title": "Push and Pull",
+  "titleVi": "Đẩy và kéo",
+  "emoji": "🛒",
+  "level": "g1",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "so-market",
+  "series": "social",
+  "pack": "lib-so-market",
+  "title": "At the Market",
+  "titleVi": "Đi chợ",
+  "emoji": "🧺",
+  "level": "g1",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 7
+ },
+ {
+  "id": "n-pond",
+  "series": "nature",
+  "pack": "lib-n-pond",
+  "title": "Life in a Pond",
+  "titleVi": "Cuộc sống trong ao",
+  "emoji": "🪷",
+  "level": "g1",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
   "id": "r-at-the-zoo",
   "series": "reader",
   "pack": "lib-r-at-the-zoo",
@@ -587,6 +683,66 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Truyện khoa học VietKids English tự sáng tác",
   "pages": 7,
   "lines": 7
+ },
+ {
+  "id": "s-light",
+  "series": "science",
+  "pack": "lib-s-light",
+  "title": "Where Does Light Come From?",
+  "titleVi": "Ánh sáng từ đâu đến?",
+  "emoji": "💡",
+  "level": "g2",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 7
+ },
+ {
+  "id": "s-plant-parts",
+  "series": "science",
+  "pack": "lib-s-plant-parts",
+  "title": "Parts of a Plant",
+  "titleVi": "Các bộ phận của cây",
+  "emoji": "🌻",
+  "level": "g2",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 7
+ },
+ {
+  "id": "so-tet",
+  "series": "social",
+  "pack": "lib-so-tet",
+  "title": "Tet Is Coming!",
+  "titleVi": "Tết đến rồi!",
+  "emoji": "🧧",
+  "level": "g2",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "so-map",
+  "series": "social",
+  "pack": "lib-so-map",
+  "title": "Leo's Treasure Map",
+  "titleVi": "Bản đồ kho báu của Leo",
+  "emoji": "🗺️",
+  "level": "g2",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
+ },
+ {
+  "id": "n-coral",
+  "series": "nature",
+  "pack": "lib-n-coral",
+  "title": "The Coral Reef",
+  "titleVi": "Rạn san hô",
+  "emoji": "🪸",
+  "level": "g2",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 6,
+  "lines": 6
  },
  {
   "id": "r-busy-day",
@@ -832,6 +988,66 @@ export const STORIES: StoryMeta[] = [
   "lines": 20
  },
  {
+  "id": "s-weather-tools",
+  "series": "science",
+  "pack": "lib-s-weather-tools",
+  "title": "Little Weather Reporter",
+  "titleVi": "Phóng viên thời tiết nhí",
+  "emoji": "🌡️",
+  "level": "g3",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 14
+ },
+ {
+  "id": "so-vietnam",
+  "series": "social",
+  "pack": "lib-so-vietnam",
+  "title": "My Country, Viet Nam",
+  "titleVi": "Đất nước em, Việt Nam",
+  "emoji": "🇻🇳",
+  "level": "g3",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 12
+ },
+ {
+  "id": "so-world-hello",
+  "series": "social",
+  "pack": "lib-so-world-hello",
+  "title": "Hello, World!",
+  "titleVi": "Xin chào thế giới!",
+  "emoji": "🌍",
+  "level": "g3",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 9
+ },
+ {
+  "id": "n-desert",
+  "series": "nature",
+  "pack": "lib-n-desert",
+  "title": "Life in the Desert",
+  "titleVi": "Sự sống ở sa mạc",
+  "emoji": "🌵",
+  "level": "g3",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 11
+ },
+ {
+  "id": "n-rainforest",
+  "series": "nature",
+  "pack": "lib-n-rainforest",
+  "title": "The Rainforest",
+  "titleVi": "Rừng mưa nhiệt đới",
+  "emoji": "🦜",
+  "level": "g3",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 10
+ },
+ {
   "id": "ugly-duckling",
   "series": "fairy",
   "pack": "lib-ugly-duckling",
@@ -1072,6 +1288,30 @@ export const STORIES: StoryMeta[] = [
   "lines": 18
  },
  {
+  "id": "s-earthquake",
+  "series": "science",
+  "pack": "lib-s-earthquake",
+  "title": "When the Ground Shakes",
+  "titleVi": "Khi mặt đất rung chuyển",
+  "emoji": "🫨",
+  "level": "g4",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 4,
+  "lines": 14
+ },
+ {
+  "id": "n-polar",
+  "series": "nature",
+  "pack": "lib-n-polar",
+  "title": "At the Ends of the Earth",
+  "titleVi": "Ở hai đầu Trái Đất",
+  "emoji": "🐧",
+  "level": "g4",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 12
+ },
+ {
   "id": "emperor-clothes",
   "series": "fairy",
   "pack": "lib-emperor-clothes",
@@ -1238,5 +1478,53 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Truyện nề nếp VietKids English tự sáng tác",
   "pages": 8,
   "lines": 21
+ },
+ {
+  "id": "s-inventions",
+  "series": "science",
+  "pack": "lib-s-inventions",
+  "title": "Great Inventions",
+  "titleVi": "Những phát minh vĩ đại",
+  "emoji": "⚙️",
+  "level": "g5",
+  "originVi": "Truyện khoa học VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 14
+ },
+ {
+  "id": "so-heritage",
+  "series": "social",
+  "pack": "lib-so-heritage",
+  "title": "Treasures of Viet Nam",
+  "titleVi": "Báu vật của Việt Nam",
+  "emoji": "🏯",
+  "level": "g5",
+  "originVi": "Truyện xã hội VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 11
+ },
+ {
+  "id": "n-migration",
+  "series": "nature",
+  "pack": "lib-n-migration",
+  "title": "The Long Journey",
+  "titleVi": "Hành trình dài",
+  "emoji": "🕊️",
+  "level": "g5",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 13
+ },
+ {
+  "id": "n-endangered",
+  "series": "nature",
+  "pack": "lib-n-endangered",
+  "title": "Save the Saola",
+  "titleVi": "Cứu lấy sao la",
+  "emoji": "🦌",
+  "level": "g5",
+  "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+  "pages": 5,
+  "lines": 12
  }
 ];

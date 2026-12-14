@@ -1,0 +1,191 @@
+{
+ "id": "so-map",
+ "pack": "lib-so-map",
+ "title": "Leo's Treasure Map",
+ "titleVi": "Bản đồ kho báu của Leo",
+ "emoji": "🗺️",
+ "level": "g2",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A map helps us find places. North, south, east and west show the way.",
+  "vi": "Bản đồ giúp ta tìm nơi chốn. Bắc, nam, đông, tây chỉ đường cho ta.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "map",
+   "vi": "bản đồ",
+   "img": "🗺️",
+   "audio": "audio/w-map.mp3"
+  },
+  {
+   "word": "north",
+   "vi": "hướng bắc",
+   "img": "⬆️",
+   "audio": "audio/w-north.mp3"
+  },
+  {
+   "word": "south",
+   "vi": "hướng nam",
+   "img": "⬇️",
+   "audio": "audio/w-south.mp3"
+  },
+  {
+   "word": "east",
+   "vi": "hướng đông",
+   "img": "➡️",
+   "audio": "audio/w-east.mp3"
+  },
+  {
+   "word": "west",
+   "vi": "hướng tây",
+   "img": "⬅️",
+   "audio": "audio/w-west.mp3"
+  },
+  {
+   "word": "compass",
+   "vi": "la bàn",
+   "img": "🧭",
+   "audio": "audio/w-compass.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "👦🏾 🗺️+ 👩‍🏫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo loves maps. Ms. Hoa gives the class a treasure map of the school.",
+     "vi": "Leo rất thích bản đồ. Cô Hoa đưa cả lớp tấm bản đồ kho báu của trường.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧭+ 👦🏾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"A compass shows north, south, east and west,\" says Ms. Hoa.",
+     "vi": "\"La bàn chỉ hướng bắc, nam, đông, tây,\" cô Hoa nói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👦🏾 👧🏼 ⬆️ 🌳+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo and Mia walk north to the big tree.",
+     "vi": "Leo và Mia đi về phía bắc tới cái cây to.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👦🏾 👧🏼 ➡️ 🛝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then they walk east to the slide.",
+     "vi": "Rồi các bạn đi về phía đông tới cầu trượt.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👧🏼 ~👀 📦+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They look under the slide. There is a box with a red X!",
+     "vi": "Các bạn nhìn dưới cầu trượt. Có một cái hộp đánh dấu X đỏ!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "📦 📚+ 👦🏾 ~😄 👧🏼",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Inside, there are new books for the class library. Hooray!",
+     "vi": "Bên trong là sách mới cho thư viện lớp. Hoan hô!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-map-q1",
+   "type": "choice",
+   "prompt": "What shows north, south, east and west?",
+   "promptVi": "Cái gì chỉ bắc, nam, đông, tây?",
+   "img": "🗺️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🧭"
+    },
+    {
+     "img": "📚"
+    },
+    {
+     "img": "⏰"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-map-q2",
+   "type": "choice",
+   "prompt": "Where do they go first?",
+   "promptVi": "Đầu tiên các bạn đi đâu?",
+   "img": "⬆️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🛝"
+    },
+    {
+     "img": "🏫"
+    },
+    {
+     "img": "🌳"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-map-q3",
+   "type": "choice",
+   "prompt": "What is in the box?",
+   "promptVi": "Trong hộp có gì?",
+   "img": "📦",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "💰"
+    },
+    {
+     "img": "🍰"
+    },
+    {
+     "img": "📚"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "social"
+}

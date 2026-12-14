@@ -17,7 +17,7 @@ SPEED = {'k': 0.74, 'g1': 0.76, 'g2': 0.78, 'g3': 0.8, 'g4': 0.84, 'g5': 0.86}
 # Tên riêng tiếng Việt: ép máy đọc gần đúng (ký hiệu misaki, Anh-Mỹ).
 NAMES = {'Mai An Tiem': 'mˈI ˈɑn tˈiəm', 'An Tiem': 'ˈɑn tˈiəm', 'King Hung': 'kˈɪŋ hˈʊŋ', 'Viet Nam': 'vjˈɛt nˈɑm', 'Lac Long Quan': 'lˈɑk lˈɔŋ kwˈɑn', 'Au Co': 'ˈW kˈʌ', 'Van Lang': 'vˈɑn lˈɑŋ', 'Giong': 'zˈɔŋ', 'Son Tinh': 'sˈʌn tˈɪŋ', 'Thuy Tinh': 'twˈi tˈɪŋ', 'My Nuong': 'mˈi nˈuəŋ', 'Lang Lieu': 'lˈɑŋ ljˈu', 'banh day': 'bˈæn zˈI', 'banh chung': 'bˈæn ʧˈʊŋ', 'Tam': 'tˈɑm', 'Cam': 'kˈɑm', 'Le Loi': 'lˈA lˈY', 'Thuan Thien': 'twˈɑn tjˈɛn', 'Ho Hoan Kiem': 'hˈO hwˈɑn kˈiəm', 'Ha Noi': 'hˈɑ nˈY', 'Minh': 'mˈɪŋ'}
 VERSION = '0.1.0'
-SCENES = {'field', 'forest', 'home', 'river', 'night', 'snow', 'sea', 'island', 'palace', 'hill', 'sky', 'school', 'town', 'bath', 'kitchen', 'beach', 'zoo', 'space', 'ocean', 'ship'}
+SCENES = {'field', 'forest', 'home', 'river', 'night', 'snow', 'sea', 'island', 'palace', 'hill', 'sky', 'school', 'town', 'bath', 'kitchen', 'beach', 'zoo', 'space', 'ocean', 'ship', 'desert', 'cave', 'farm'}
 EMOJI = re.compile(r'^[^\w\s"\'.,!?]+$')
 
 
@@ -157,7 +157,7 @@ def build(s):
                      f'Thư viện truyện. Cốt truyện: {s["originVi"]} (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.'),
             'tts': tts}
     o = s['origin']
-    series = 'reader' if 'Easy Reader' in o else 'values' if 'Good Habits' in o else 'science' if 'English Science' in o else 'adventure' if 'novel' in o else 'vn' if 'Vietnam' in o else 'fable' if 'Aesop' in o else 'fairy' if re.search(r'Grimm|Andersen|Perrault|Southey|Jacobs', o) else 'folk'
+    series = 'reader' if 'Easy Reader' in o else 'values' if 'Good Habits' in o else 'science' if 'English Science' in o else 'social' if 'English Social' in o else 'nature' if 'English Nature' in o else 'school' if 'English School' in o else 'animal' if 'English Animal' in o else 'adventure' if ('novel' in o or 'English Adventure' in o) else 'vn' if 'Vietnam' in o else 'fable' if 'Aesop' in o else 'fairy' if re.search(r'Grimm|Andersen|Perrault|Southey|Jacobs', o) else 'folk'
     story['series'] = series
     meta = {'id': s['id'], 'series': series, 'pack': pid, 'title': s['title'], 'titleVi': s['titleVi'], 'emoji': s['emoji'], 'level': s['level'],
             'originVi': s['originVi'], 'pages': len(pages), 'lines': n_lines}

@@ -1,0 +1,191 @@
+{
+ "id": "so-helpers",
+ "pack": "lib-so-helpers",
+ "title": "People Who Help Us",
+ "titleVi": "Những người giúp đỡ chúng ta",
+ "emoji": "🧑‍🚒",
+ "level": "k",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Many people help us every day. Say thank you to them!",
+  "vi": "Nhiều người giúp ta mỗi ngày. Hãy nói cảm ơn họ nhé!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "doctor",
+   "vi": "bác sĩ",
+   "img": "🧑‍⚕️",
+   "audio": "audio/w-doctor.mp3"
+  },
+  {
+   "word": "firefighter",
+   "vi": "lính cứu hỏa",
+   "img": "🧑‍🚒",
+   "audio": "audio/w-firefighter.mp3"
+  },
+  {
+   "word": "police officer",
+   "vi": "công an",
+   "img": "👮",
+   "audio": "audio/w-police-officer.mp3"
+  },
+  {
+   "word": "farmer",
+   "vi": "nông dân",
+   "img": "🧑‍🌾",
+   "audio": "audio/w-farmer.mp3"
+  },
+  {
+   "word": "teacher",
+   "vi": "giáo viên",
+   "img": "👩‍🏫",
+   "audio": "audio/w-teacher.mp3"
+  },
+  {
+   "word": "cook",
+   "vi": "đầu bếp",
+   "img": "🧑‍🍳",
+   "audio": "audio/w-cook.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🧑‍⚕️+ 🧒 ~🤒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A doctor helps us when we are sick.",
+     "vi": "Bác sĩ giúp ta khi bị ốm.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧑‍🚒+ 🚒 🔥-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A firefighter puts out fires.",
+     "vi": "Lính cứu hỏa dập lửa.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "👮+ 🚦 🧒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A police officer keeps us safe.",
+     "vi": "Chú công an giữ cho ta an toàn.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🧑‍🌾+ 🌾 🍚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A farmer grows rice for us.",
+     "vi": "Bác nông dân trồng lúa cho ta.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👩‍🏫+ 📚 🧒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A teacher helps us learn.",
+     "vi": "Cô giáo giúp ta học.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧑‍⚕️ 🧑‍🚒 👮 🧑‍🌾 🧒 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Thank you, helpers!\" says An.",
+     "vi": "\"Cảm ơn các cô chú!\" An nói.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-helpers-q1",
+   "type": "choice",
+   "prompt": "Who puts out fires?",
+   "promptVi": "Ai dập lửa?",
+   "img": "🔥",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🧑‍🚒"
+    },
+    {
+     "img": "🧑‍🌾"
+    },
+    {
+     "img": "👩‍🏫"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-helpers-q2",
+   "type": "choice",
+   "prompt": "Who helps us when we are sick?",
+   "promptVi": "Ai giúp ta khi ốm?",
+   "img": "🤒",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🧑‍⚕️"
+    },
+    {
+     "img": "👮"
+    },
+    {
+     "img": "🧑‍🍳"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-helpers-q3",
+   "type": "choice",
+   "prompt": "Who grows rice?",
+   "promptVi": "Ai trồng lúa?",
+   "img": "🍚",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🧑‍🌾"
+    },
+    {
+     "img": "🧑‍🚒"
+    },
+    {
+     "img": "👮"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "social"
+}

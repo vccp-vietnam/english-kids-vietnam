@@ -1,0 +1,191 @@
+{
+ "id": "n-pond",
+ "pack": "lib-n-pond",
+ "title": "Life in a Pond",
+ "titleVi": "Cuộc sống trong ao",
+ "emoji": "🪷",
+ "level": "g1",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A small pond is a big home for many living things.",
+  "vi": "Một cái ao nhỏ là ngôi nhà lớn của nhiều sinh vật.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "pond",
+   "vi": "cái ao",
+   "img": "🪷",
+   "audio": "audio/w-pond.mp3"
+  },
+  {
+   "word": "lotus",
+   "vi": "hoa sen",
+   "img": "🪷",
+   "audio": "audio/w-lotus.mp3"
+  },
+  {
+   "word": "frog",
+   "vi": "con ếch",
+   "img": "🐸",
+   "audio": "audio/w-frog.mp3"
+  },
+  {
+   "word": "duck",
+   "vi": "con vịt",
+   "img": "🦆",
+   "audio": "audio/w-duck.mp3"
+  },
+  {
+   "word": "dragonfly",
+   "vi": "chuồn chuồn",
+   "img": "🪰",
+   "audio": "audio/w-dragonfly.mp3"
+  },
+  {
+   "word": "fish",
+   "vi": "con cá",
+   "img": "🐟",
+   "audio": "audio/w-fish.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "👴 🧒 🪷+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba and An sit by the pond.",
+     "vi": "Ông Ba và An ngồi bên bờ ao.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🪷+ 🪷 🌸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pink lotus flowers float on the water.",
+     "vi": "Những bông sen hồng nổi trên mặt nước.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐸+ 🪷 ^🪰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A frog sits on a lotus leaf. It wants to catch a fly.",
+     "vi": "Một chú ếch ngồi trên lá sen. Nó muốn bắt ruồi.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🦆+ 🦆- 🦆-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A mother duck swims with her ducklings.",
+     "vi": "Vịt mẹ bơi cùng đàn vịt con.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐟 🐟+ 🐟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Under the water, little fish swim.",
+     "vi": "Dưới nước, những chú cá nhỏ bơi lội.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "👴 🧒 ~😊 🪷",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Many friends live in one pond!\" says An.",
+     "vi": "\"Bao nhiêu bạn sống chung một cái ao!\" An nói.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-pond-q1",
+   "type": "choice",
+   "prompt": "What flowers float on the pond?",
+   "promptVi": "Hoa gì nổi trên ao?",
+   "img": "🪷",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🌻"
+    },
+    {
+     "img": "🌹"
+    },
+    {
+     "img": "🪷"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-pond-q2",
+   "type": "choice",
+   "prompt": "Who swims with her babies?",
+   "promptVi": "Ai bơi cùng đàn con?",
+   "img": "🦆",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐸"
+    },
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🦆"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-pond-q3",
+   "type": "choice",
+   "prompt": "Where do the fish swim?",
+   "promptVi": "Cá bơi ở đâu?",
+   "img": "🐟",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "💧"
+    },
+    {
+     "img": "🌤️"
+    },
+    {
+     "img": "🌳"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "nature"
+}

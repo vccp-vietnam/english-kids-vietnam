@@ -56,7 +56,7 @@ const SKY: Record<Scene, [string, string]> = {
   night: ['#030820', '#0b2a4a'], snow: ['#27477a', '#86b4dc'], sea: ['#0b2a4a', '#2a8aa8'], island: ['#0b2a4a', '#2a8aa8'],
   palace: ['#140a33', '#3a1f6a'], hill: ['#0b2a4a', '#2a8a8a'], sky: ['#1b5a9a', '#8fe9ff'],
   school: ['#1d3f5e', '#2f6a7a'], town: ['#0b2a4a', '#2a6a9a'], bath: ['#0f4a66', '#3a9ab8'], kitchen: ['#4a2a1a', '#7a4a2a'],
-  beach: ['#1b5a9a', '#8fe9ff'], zoo: ['#0b3a4a', '#2a8a6a'], space: ['#02030f', '#120a3a'], ocean: ['#0a4a7a', '#031a3a'], ship: ['#0b2a4a', '#2a8aa8'],
+  beach: ['#1b5a9a', '#8fe9ff'], zoo: ['#0b3a4a', '#2a8a6a'], space: ['#02030f', '#120a3a'], desert: ['#2a4a8a', '#ffb86b'], cave: ['#0a0614', '#2a1a3a'], farm: ['#0b2a4a', '#3a9a8a'], ocean: ['#0a4a7a', '#031a3a'], ship: ['#0b2a4a', '#2a8aa8'],
 };
 const DOTS = [[30, 40], [90, 22], [150, 52], [212, 18], [262, 44], [318, 26], [372, 50], [60, 88], [352, 92]];
 
@@ -64,7 +64,7 @@ const DOTS = [[30, 40], [90, 22], [150, 52], [212, 18], [262, 44], [318, 26], [3
 function Backdrop({ s, uid }: { s: Scene; uid: string }) {
   const [a, b] = SKY[s];
   const g = (n: string) => `${uid}-${n}`;
-  const outdoor = !['home', 'palace', 'school', 'bath', 'kitchen', 'space', 'ocean'].includes(s);
+  const outdoor = !['home', 'palace', 'school', 'bath', 'kitchen', 'space', 'ocean', 'cave'].includes(s);
   const dark = s === 'night' || s === 'forest' || s === 'palace';
   return (
     <g>
@@ -151,6 +151,33 @@ function Backdrop({ s, uid }: { s: Scene; uid: string }) {
         </g>
       )}
 
+      {s === 'desert' && (
+        <g>
+          <circle cx="320" cy="60" r="28" fill="#fff4c2" /><circle cx="320" cy="60" r="60" fill={`url(#${g('sun')})`} opacity=".5" />
+          <path d="M0 170q90-50 180-10t220-20v110H0z" fill="#e0a85a" stroke="#ffd66b" stroke-opacity=".6" stroke-width="2" />
+          <path d="M0 196q120-24 240 0t160-6v60H0z" fill="#f0c27a" />
+          {[[70, 196], [350, 188]].map(([x, y]) => <path d={`M${x} ${y}v-44M${x} ${y - 30}h-12v-12M${x} ${y - 22}h12v-14`} stroke="#3fa86a" stroke-width="8" fill="none" stroke-linecap="round" />)}
+        </g>
+      )}
+      {s === 'cave' && (
+        <g>
+          <path d="M0 0h400v250H0z" fill="#1a1028" />
+          <path d="M0 0q60 70 120 20t120 40 160-50V0z" fill="#0a0614" />
+          {[[60, 30], [150, 50], [260, 40], [340, 34]].map(([x, y]) => <path d={`M${x - 10} 0l10 ${y}l10-${y}z`} fill="#2a1a3a" />)}
+          {[[90, 120], [300, 100], [200, 80]].map(([x, y]) => <circle cx={x} cy={y} r="3" fill="#7df9ff" opacity=".8" />)}
+          <path d="M0 190q100-20 200 0t200 0v60H0z" fill="#2a1a3a" stroke="#ff7be5" stroke-opacity=".35" stroke-width="2" />
+          <path d="M40 190l14-30 14 30M320 192l10-24 10 24" fill="#7df9ff" opacity=".5" />
+        </g>
+      )}
+      {s === 'farm' && (
+        <g>
+          <path d="M0 150q80-46 170-10t230-24v134H0z" fill="#1d7a62" stroke="#b6ff6b" stroke-opacity=".45" stroke-width="2.5" />
+          <path d="M290 120v-40l30-24 30 24v40z" fill="#b3264f" stroke="#ffd66b" stroke-width="2" /><rect x="310" y="96" width="20" height="24" fill="#ffd66b" opacity=".8" />
+          {[0, 1, 2, 3, 4, 5].map((i) => <path d={`M${10 + i * 40} 200l60-40`} stroke="#b6ff6b" stroke-opacity=".35" stroke-width="3" />)}
+          <path d="M0 184q110-26 220-4t180-6v76H0z" fill="#2a9a6a" stroke="#b6ff6b" stroke-opacity=".6" stroke-width="2.5" />
+          <path d="M0 176h260" stroke="#c98a4a" stroke-width="4" />{[0, 1, 2, 3, 4, 5, 6].map((i) => <path d={`M${i * 40 + 6} 164v20`} stroke="#c98a4a" stroke-width="4" />)}
+        </g>
+      )}
       {s === 'space' && (
         <g>
           {DOTS.concat([[120, 120], [240, 100], [40, 150], [300, 160], [190, 70], [380, 140], [20, 200], [140, 180]]).map(([x, y], i) => <circle cx={x} cy={y} r={i % 3 ? 1.4 : 2.4} fill="#eaf6ff" opacity=".9" />)}

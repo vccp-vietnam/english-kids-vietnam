@@ -1,0 +1,191 @@
+{
+ "id": "so-market",
+ "pack": "lib-so-market",
+ "title": "At the Market",
+ "titleVi": "Đi chợ",
+ "emoji": "🧺",
+ "level": "g1",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "We use money to buy things. Be polite when you shop.",
+  "vi": "Mình dùng tiền để mua đồ. Hãy lịch sự khi mua hàng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "market",
+   "vi": "chợ",
+   "img": "🧺",
+   "audio": "audio/w-market.mp3"
+  },
+  {
+   "word": "money",
+   "vi": "tiền",
+   "img": "💵",
+   "audio": "audio/w-money.mp3"
+  },
+  {
+   "word": "buy",
+   "vi": "mua",
+   "img": "🛍️",
+   "audio": "audio/w-buy.mp3"
+  },
+  {
+   "word": "how much",
+   "vi": "bao nhiêu tiền",
+   "img": "❓",
+   "audio": "audio/w-how-much.mp3"
+  },
+  {
+   "word": "fish",
+   "vi": "cá",
+   "img": "🐟",
+   "audio": "audio/w-fish.mp3"
+  },
+  {
+   "word": "vegetables",
+   "vi": "rau",
+   "img": "🥬",
+   "audio": "audio/w-vegetables.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "👩 🧒+ 🧺",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An goes to the market with Mom.",
+     "vi": "An đi chợ với mẹ.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🥬 🥕 🍅 👵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There are vegetables, fruit and fish. It is busy and noisy!",
+     "vi": "Có rau, hoa quả và cá. Chợ đông vui và ồn ào!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧒 🍊+ 👨 ~❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"How much are the oranges, please?\" asks An.",
+     "vi": "\"Cam bao nhiêu tiền ạ?\" An hỏi.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Twenty thousand dong a kilo,\" says the man.",
+     "vi": "\"Hai mươi nghìn đồng một cân,\" chú bán hàng nói.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧒 💵 👨 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An gives him the money.",
+     "vi": "An đưa tiền cho chú.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you!\" they both say.",
+     "vi": "\"Cảm ơn!\" cả hai cùng nói.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧒 ~😊 🍊 🧺 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At home, An helps Mom put the food away.",
+     "vi": "Về nhà, An giúp mẹ cất đồ ăn.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-market-q1",
+   "type": "choice",
+   "prompt": "Where does An go?",
+   "promptVi": "An đi đâu?",
+   "img": "🧒",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🧺"
+    },
+    {
+     "img": "🏖️"
+    },
+    {
+     "img": "🏫"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-market-q2",
+   "type": "choice",
+   "prompt": "What does An buy?",
+   "promptVi": "An mua gì?",
+   "img": "🛍️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🍊"
+    },
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🥬"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-market-q3",
+   "type": "choice",
+   "prompt": "What do we give to buy things?",
+   "promptVi": "Mình đưa gì để mua đồ?",
+   "img": "🛍️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "💵"
+    },
+    {
+     "img": "🍬"
+    },
+    {
+     "img": "📚"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "social"
+}
