@@ -1,0 +1,197 @@
+{
+ "id": "pp-newton",
+ "pack": "lib-pp-newton",
+ "title": "Isaac Newton and the Apple",
+ "titleVi": "Isaac Newton và quả táo",
+ "emoji": "🍎",
+ "level": "g2",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Ask \"why?\" about everyday things. Big discoveries start with small questions.",
+  "vi": "Hãy hỏi \"vì sao?\" về những điều hằng ngày. Khám phá lớn bắt đầu từ câu hỏi nhỏ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "apple",
+   "vi": "quả táo",
+   "img": "🍎",
+   "audio": "audio/w-apple.mp3"
+  },
+  {
+   "word": "fall",
+   "vi": "rơi",
+   "img": "⬇️",
+   "audio": "audio/w-fall.mp3"
+  },
+  {
+   "word": "gravity",
+   "vi": "trọng lực",
+   "img": "🧲",
+   "audio": "audio/w-gravity.mp3"
+  },
+  {
+   "word": "moon",
+   "vi": "mặt trăng",
+   "img": "🌙",
+   "audio": "audio/w-moon.mp3"
+  },
+  {
+   "word": "question",
+   "vi": "câu hỏi",
+   "img": "❓",
+   "audio": "audio/w-question.mp3"
+  },
+  {
+   "word": "rainbow",
+   "vi": "cầu vồng",
+   "img": "🌈",
+   "audio": "audio/w-rainbow.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "👨 🌳+ 🍎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Isaac Newton was sitting under an apple tree in his garden in England.",
+     "vi": "Isaac Newton ngồi dưới cây táo trong vườn nhà ở nước Anh.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🍎 ⬇️ 👨 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Plop! An apple fell to the ground.",
+     "vi": "Bộp! Một quả táo rơi xuống đất.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why does it fall down? Why not up or sideways?\" he wondered.",
+     "vi": "\"Sao nó rơi xuống? Sao không bay lên hay sang ngang?\" ông tự hỏi.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "👨 🌙+ 🌍 ~💭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He thought: an invisible pull brings the apple to the Earth.",
+     "vi": "Ông nghĩ: một lực kéo vô hình kéo quả táo về Trái Đất.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Maybe the same pull keeps the Moon going around the Earth!",
+     "vi": "Có lẽ cũng lực kéo ấy giữ Mặt Trăng quay quanh Trái Đất!",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He called it gravity.",
+     "vi": "Ông gọi nó là trọng lực.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👨 🔺 🌈 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Newton also used a glass prism to split sunlight into a rainbow.",
+     "vi": "Newton còn dùng một lăng kính thủy tinh để tách ánh nắng thành cầu vồng.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👧 🍎 ❓ ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today, children all over the world learn Newton's ideas in science class.",
+     "vi": "Ngày nay, trẻ em khắp thế giới học ý tưởng của Newton trong giờ Khoa học.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-newton-q1",
+   "type": "choice",
+   "prompt": "What fell from the tree?",
+   "promptVi": "Cái gì rơi từ trên cây?",
+   "img": "🌳",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🍎"
+    },
+    {
+     "img": "🥥"
+    },
+    {
+     "img": "🍌"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-newton-q2",
+   "type": "choice",
+   "prompt": "What did Newton call the invisible pull?",
+   "promptVi": "Newton gọi lực kéo vô hình là gì?",
+   "img": "🧲",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Magic."
+    },
+    {
+     "text": "Wind."
+    },
+    {
+     "text": "Gravity."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-newton-q3",
+   "type": "choice",
+   "prompt": "What did he make with a prism?",
+   "promptVi": "Ông tạo ra gì bằng lăng kính?",
+   "img": "🔺",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "❄️"
+    },
+    {
+     "img": "🔥"
+    },
+    {
+     "img": "🌈"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "people"
+}

@@ -1,0 +1,191 @@
+{
+ "id": "wh-zebra",
+ "pack": "lib-wh-zebra",
+ "title": "Why Do Zebras Have Stripes?",
+ "titleVi": "Vì sao ngựa vằn có sọc?",
+ "emoji": "🦓",
+ "level": "k",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Every animal has a body that helps it live.",
+  "vi": "Mỗi con vật đều có cơ thể giúp nó sống tốt.",
+  "audio": "audio/l06.mp3"
+ },
+ "words": [
+  {
+   "word": "stripes",
+   "vi": "sọc vằn",
+   "img": "🦓",
+   "audio": "audio/w-stripes.mp3"
+  },
+  {
+   "word": "neck",
+   "vi": "cái cổ",
+   "img": "🦒",
+   "audio": "audio/w-neck.mp3"
+  },
+  {
+   "word": "trunk",
+   "vi": "cái vòi",
+   "img": "🐘",
+   "audio": "audio/w-trunk.mp3"
+  },
+  {
+   "word": "shell",
+   "vi": "cái mai",
+   "img": "🐢",
+   "audio": "audio/w-shell.mp3"
+  },
+  {
+   "word": "fly",
+   "vi": "con ruồi",
+   "img": "🪰",
+   "audio": "audio/w-fly.mp3"
+  },
+  {
+   "word": "safe",
+   "vi": "an toàn",
+   "img": "🛡️",
+   "audio": "audio/w-safe.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "zoo",
+   "art": "🦓+ 👦🏾 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why does a zebra have stripes?\" asks Leo.",
+     "vi": "\"Vì sao ngựa vằn có sọc?\" Leo hỏi.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🦓+ 🪰- ~🚫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The stripes may help keep biting flies away.",
+     "vi": "Sọc vằn có thể giúp đuổi ruồi cắn đi.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🦒+ 🌳+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Why does a giraffe have a long neck? It can reach leaves up high.",
+     "vi": "Vì sao hươu cao cổ có cổ dài? Nó với tới lá trên cao.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🐘+ 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Why does an elephant have a trunk? It drinks and eats with it.",
+     "vi": "Vì sao voi có vòi? Voi dùng vòi để uống và ăn.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🐢+ 🛡️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Why does a turtle have a shell? The hard shell keeps it safe.",
+     "vi": "Vì sao rùa có mai? Cái mai cứng giữ cho rùa an toàn.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "zoo",
+   "art": "🦓 🦒 🐘 🐢 👦🏾 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Every animal has a body that helps it live.",
+     "vi": "Con vật nào cũng có cơ thể giúp nó sống tốt.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-zebra-q1",
+   "type": "choice",
+   "prompt": "What may the stripes keep away?",
+   "promptVi": "Sọc vằn có thể đuổi gì đi?",
+   "img": "🦓",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🐟"
+    },
+    {
+     "img": "🌧️"
+    },
+    {
+     "img": "🪰"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-zebra-q2",
+   "type": "choice",
+   "prompt": "Why does a giraffe have a long neck?",
+   "promptVi": "Vì sao hươu cao cổ có cổ dài?",
+   "img": "🦒",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "To swim."
+    },
+    {
+     "text": "To sleep."
+    },
+    {
+     "text": "To reach leaves up high."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-zebra-q3",
+   "type": "choice",
+   "prompt": "What keeps a turtle safe?",
+   "promptVi": "Cái gì giữ cho rùa an toàn?",
+   "img": "🐢",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Its long neck."
+    },
+    {
+     "text": "Its trunk."
+    },
+    {
+     "text": "Its hard shell."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "why"
+}

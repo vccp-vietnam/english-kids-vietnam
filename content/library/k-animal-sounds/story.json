@@ -1,0 +1,191 @@
+{
+ "id": "k-animal-sounds",
+ "pack": "lib-k-animal-sounds",
+ "title": "What Do Animals Say?",
+ "titleVi": "Con vật kêu thế nào?",
+ "emoji": "🐄",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Listen carefully. The world is full of sounds!",
+  "vi": "Lắng nghe kỹ nhé. Thế giới đầy âm thanh!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "cow",
+   "vi": "con bò",
+   "img": "🐄",
+   "audio": "audio/w-cow.mp3"
+  },
+  {
+   "word": "duck",
+   "vi": "con vịt",
+   "img": "🦆",
+   "audio": "audio/w-duck.mp3"
+  },
+  {
+   "word": "dog",
+   "vi": "con chó",
+   "img": "🐕",
+   "audio": "audio/w-dog.mp3"
+  },
+  {
+   "word": "cat",
+   "vi": "con mèo",
+   "img": "🐈",
+   "audio": "audio/w-cat.mp3"
+  },
+  {
+   "word": "rooster",
+   "vi": "gà trống",
+   "img": "🐓",
+   "audio": "audio/w-rooster.mp3"
+  },
+  {
+   "word": "say",
+   "vi": "kêu, nói",
+   "img": "💬",
+   "audio": "audio/w-say.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "🐄+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The cow says moo.",
+     "vi": "Con bò kêu ò ò.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🦆+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The duck says quack.",
+     "vi": "Con vịt kêu cạc cạc.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐕+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The dog says woof.",
+     "vi": "Con chó kêu gâu gâu.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐈+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The cat says meow.",
+     "vi": "Con mèo kêu meo meo.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "^🌅 🐓+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The rooster says cock-a-doodle-doo!",
+     "vi": "Gà trống gáy ò ó o!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👧 ~😄 🐄 🦆 🐕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "And I say hello!",
+     "vi": "Còn con nói xin chào!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-animal-sounds-q1",
+   "type": "choice",
+   "prompt": "What does the cow say?",
+   "promptVi": "Con bò kêu thế nào?",
+   "img": "🐄",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Moo."
+    },
+    {
+     "text": "Woof."
+    },
+    {
+     "text": "Quack."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k-animal-sounds-q2",
+   "type": "choice",
+   "prompt": "Who says quack?",
+   "promptVi": "Con nào kêu cạc cạc?",
+   "img": "🦆",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🦆"
+    },
+    {
+     "img": "🐈"
+    },
+    {
+     "img": "🐄"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k-animal-sounds-q3",
+   "type": "choice",
+   "prompt": "Who says woof?",
+   "promptVi": "Con nào kêu gâu gâu?",
+   "img": "🐕",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐕"
+    },
+    {
+     "img": "🦆"
+    },
+    {
+     "img": "🐓"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "reader"
+}

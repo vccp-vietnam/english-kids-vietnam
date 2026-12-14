@@ -1,0 +1,203 @@
+{
+ "id": "an-little-chick",
+ "pack": "lib-an-little-chick",
+ "title": "Where Is Mama Hen?",
+ "titleVi": "Mẹ gà đâu rồi?",
+ "emoji": "🐥",
+ "level": "k",
+ "origin": "VietKids English Animal (original)",
+ "originVi": "Truyện động vật VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "If you get lost, stay calm and ask for help. Kind friends will help you.",
+  "vi": "Nếu bị lạc, hãy bình tĩnh và nhờ giúp đỡ. Những người bạn tốt sẽ giúp con.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "chick",
+   "vi": "gà con",
+   "img": "🐥",
+   "audio": "audio/w-chick.mp3"
+  },
+  {
+   "word": "hen",
+   "vi": "gà mái",
+   "img": "🐔",
+   "audio": "audio/w-hen.mp3"
+  },
+  {
+   "word": "lost",
+   "vi": "bị lạc",
+   "img": "❓",
+   "audio": "audio/w-lost.mp3"
+  },
+  {
+   "word": "help",
+   "vi": "giúp đỡ",
+   "img": "🤝",
+   "audio": "audio/w-help.mp3"
+  },
+  {
+   "word": "cow",
+   "vi": "con bò",
+   "img": "🐄",
+   "audio": "audio/w-cow.mp3"
+  },
+  {
+   "word": "pig",
+   "vi": "con lợn",
+   "img": "🐖",
+   "audio": "audio/w-pig.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "🐥 🦋 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A little chick chases a butterfly.",
+     "vi": "Một chú gà con đuổi theo con bướm.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐥 ~😢 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Oh no! Where is Mama Hen? The chick is lost.",
+     "vi": "Ôi không! Mẹ gà đâu rồi? Gà con bị lạc.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐥 🐄+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Are you my mama?\" \"No, I am a cow. Moo!\"",
+     "vi": "\"Bác có phải mẹ cháu không?\" \"Không, bác là bò. Ò ò!\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐥 🐖+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Are you my mama?\" \"No, I am a pig. Oink!\"",
+     "vi": "\"Bác có phải mẹ cháu không?\" \"Không, bác là lợn. Ụt ịt!\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐥 🐖 🐄 ~🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Let's find her together,\" says the pig.",
+     "vi": "\"Mình cùng đi tìm mẹ nhé,\" bác lợn nói.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐔+ 🐥 🐣 ~💕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Cluck, cluck!\" There is Mama Hen! The chick runs to her.",
+     "vi": "\"Cục tác!\" Mẹ gà kia rồi! Gà con chạy ào đến bên mẹ.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐔 🐥 🐄 🐖 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Thank you, friends!\" says the little chick.",
+     "vi": "\"Cảm ơn các bác!\" gà con nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "an-little-chick-q1",
+   "type": "choice",
+   "prompt": "What does the chick chase?",
+   "promptVi": "Gà con đuổi theo gì?",
+   "img": "🦋",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A ball."
+    },
+    {
+     "text": "A fish."
+    },
+    {
+     "text": "A butterfly."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "an-little-chick-q2",
+   "type": "choice",
+   "prompt": "Who helps the chick?",
+   "promptVi": "Ai giúp gà con?",
+   "img": "🤝",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A fox."
+    },
+    {
+     "text": "The cow and the pig."
+    },
+    {
+     "text": "Nobody."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "an-little-chick-q3",
+   "type": "choice",
+   "prompt": "What should you do if you get lost?",
+   "promptVi": "Nếu bị lạc con nên làm gì?",
+   "img": "❓",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Hide."
+    },
+    {
+     "text": "Run away."
+    },
+    {
+     "text": "Stay calm and ask for help."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "animal"
+}

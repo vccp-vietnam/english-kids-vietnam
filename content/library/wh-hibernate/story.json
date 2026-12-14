@@ -1,0 +1,209 @@
+{
+ "id": "wh-hibernate",
+ "pack": "lib-wh-hibernate",
+ "title": "Why Do Some Animals Sleep All Winter?",
+ "titleVi": "Vì sao có con vật ngủ suốt mùa đông?",
+ "emoji": "🐻",
+ "level": "g2",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Every animal has its own clever way to get through hard times.",
+  "vi": "Mỗi con vật có cách thông minh riêng để vượt qua thời gian khó khăn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "hibernate",
+   "vi": "ngủ đông",
+   "img": "💤",
+   "audio": "audio/w-hibernate.mp3"
+  },
+  {
+   "word": "winter",
+   "vi": "mùa đông",
+   "img": "⛄",
+   "audio": "audio/w-winter.mp3"
+  },
+  {
+   "word": "bear",
+   "vi": "con gấu",
+   "img": "🐻",
+   "audio": "audio/w-bear.mp3"
+  },
+  {
+   "word": "den",
+   "vi": "hang ổ",
+   "img": "🕳️",
+   "audio": "audio/w-den.mp3"
+  },
+  {
+   "word": "fat",
+   "vi": "mỡ",
+   "img": "🍯",
+   "audio": "audio/w-fat.mp3"
+  },
+  {
+   "word": "migrate",
+   "vi": "di cư",
+   "img": "🦆",
+   "audio": "audio/w-migrate.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "snow",
+   "art": "🐻+ 🕳️ 👧🏼 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In Mia's book, a bear sleeps in a den all winter.",
+     "vi": "Trong sách của Mia, một con gấu ngủ trong hang suốt mùa đông.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why does it do that?\" asks Mia.",
+     "vi": "\"Sao nó làm vậy?\" Mia hỏi.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "⛄ 🌳 🍃-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"In cold places, winter has very little food,\" says Dr. Kim.",
+     "vi": "\"Ở nơi lạnh, mùa đông có rất ít thức ăn,\" dì Kim nói.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐻 🍯 🐟 🫐",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"So in autumn, the bear eats and eats. It gets big and fat.\"",
+     "vi": "\"Vì vậy mùa thu, gấu ăn thật nhiều. Nó trở nên to và béo.\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "cave",
+   "art": "🐻 💤+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"In winter, it sleeps in its den. Its body uses the fat slowly.\"",
+     "vi": "\"Mùa đông, nó ngủ trong hang. Cơ thể nó dùng mỡ dần dần.\"",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "🦔 🐸 🦇 💤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Hedgehogs, some frogs and bats also sleep through the cold.\"",
+     "vi": "\"Nhím, một số loài ếch và dơi cũng ngủ qua mùa lạnh.\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "^🦆 ^🦆 ^🦆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Some birds don't sleep. They fly far away to warm places. That is called migrating.\"",
+     "vi": "\"Một số loài chim không ngủ. Chúng bay đi xa đến nơi ấm áp. Đó gọi là di cư.\"",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐻 🌸 ^☀️ 👧🏼 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"In spring, the bear wakes up thin and hungry,\" says Dr. Kim. \"Time for breakfast!\"",
+     "vi": "\"Sang xuân, gấu thức dậy gầy và đói,\" dì Kim nói. \"Đến giờ ăn sáng rồi!\"",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-hibernate-q1",
+   "type": "choice",
+   "prompt": "Why do bears sleep in winter?",
+   "promptVi": "Vì sao gấu ngủ vào mùa đông?",
+   "img": "🐻",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "They are bored."
+    },
+    {
+     "text": "They like snow."
+    },
+    {
+     "text": "There is little food."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-hibernate-q2",
+   "type": "choice",
+   "prompt": "What does the bear's body use while it sleeps?",
+   "promptVi": "Khi ngủ, cơ thể gấu dùng gì?",
+   "img": "🍯",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Its fat."
+    },
+    {
+     "text": "Leaves."
+    },
+    {
+     "text": "Snow."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-hibernate-q3",
+   "type": "choice",
+   "prompt": "What do some birds do in winter?",
+   "promptVi": "Mùa đông một số loài chim làm gì?",
+   "img": "🦆",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Dig holes."
+    },
+    {
+     "text": "Fly to warm places."
+    },
+    {
+     "text": "Sleep in dens."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "why"
+}

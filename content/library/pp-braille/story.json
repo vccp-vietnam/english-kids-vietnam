@@ -1,0 +1,179 @@
+{
+ "id": "pp-braille",
+ "pack": "lib-pp-braille",
+ "title": "Louis Braille's Dots",
+ "titleVi": "Những dấu chấm của Louis Braille",
+ "emoji": "☝️",
+ "level": "g1",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A good idea can open the world for many people. Age doesn't matter!",
+  "vi": "Một ý tưởng hay có thể mở ra thế giới cho nhiều người. Tuổi tác không quan trọng!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "blind",
+   "vi": "khiếm thị",
+   "img": "🦯",
+   "audio": "audio/w-blind.mp3"
+  },
+  {
+   "word": "dot",
+   "vi": "dấu chấm",
+   "img": "⚫",
+   "audio": "audio/w-dot.mp3"
+  },
+  {
+   "word": "finger",
+   "vi": "ngón tay",
+   "img": "☝️",
+   "audio": "audio/w-finger.mp3"
+  },
+  {
+   "word": "read",
+   "vi": "đọc",
+   "img": "📖",
+   "audio": "audio/w-read.mp3"
+  },
+  {
+   "word": "book",
+   "vi": "sách",
+   "img": "📚",
+   "audio": "audio/w-book.mp3"
+  },
+  {
+   "word": "touch",
+   "vi": "chạm, sờ",
+   "img": "✋",
+   "audio": "audio/w-touch.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "👦 🦯 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Louis lived in France. When he was three, he hurt his eyes. He became blind.",
+     "vi": "Louis sống ở nước Pháp. Năm ba tuổi, cậu bị thương ở mắt. Cậu bị mù.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦 📚+ ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At school, books for blind children were big and heavy. They were hard to read.",
+     "vi": "Ở trường, sách cho trẻ khiếm thị to và nặng. Rất khó đọc.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦 ⚫ ⚫ ⚫ ☝️ ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Louis had an idea: little raised dots that you can feel with your fingers!",
+     "vi": "Louis nảy ra một ý: những dấu chấm nổi nhỏ có thể sờ bằng ngón tay!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦 📖 ✋ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He was only fifteen years old.",
+     "vi": "Khi ấy cậu mới mười lăm tuổi.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👧 📖 ☝️ 🧑 📖 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today, blind people everywhere read with Braille.",
+     "vi": "Ngày nay, người khiếm thị khắp nơi đọc bằng chữ Braille.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-braille-q1",
+   "type": "choice",
+   "prompt": "How did Louis read?",
+   "promptVi": "Louis đọc bằng cách nào?",
+   "img": "📖",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "With his nose."
+    },
+    {
+     "text": "With his fingers."
+    },
+    {
+     "text": "With a phone."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-braille-q2",
+   "type": "choice",
+   "prompt": "What did he use for letters?",
+   "promptVi": "Ông dùng gì làm chữ?",
+   "img": "⚫",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Raised dots."
+    },
+    {
+     "text": "Pictures."
+    },
+    {
+     "text": "Colors."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-braille-q3",
+   "type": "choice",
+   "prompt": "How old was he?",
+   "promptVi": "Lúc đó cậu bao nhiêu tuổi?",
+   "img": "👦",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Fifteen."
+    },
+    {
+     "text": "Fifty."
+    },
+    {
+     "text": "Five."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "people"
+}

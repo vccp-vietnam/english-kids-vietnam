@@ -1,0 +1,191 @@
+{
+ "id": "k-weather",
+ "pack": "lib-k-weather",
+ "title": "What's the Weather?",
+ "titleVi": "Thời tiết thế nào?",
+ "emoji": "🌦️",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Every kind of weather is fun when you dress for it!",
+  "vi": "Thời tiết nào cũng vui nếu con mặc đồ phù hợp!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "sunny",
+   "vi": "nắng",
+   "img": "☀️",
+   "audio": "audio/w-sunny.mp3"
+  },
+  {
+   "word": "rainy",
+   "vi": "mưa",
+   "img": "🌧️",
+   "audio": "audio/w-rainy.mp3"
+  },
+  {
+   "word": "windy",
+   "vi": "có gió",
+   "img": "🌬️",
+   "audio": "audio/w-windy.mp3"
+  },
+  {
+   "word": "cloudy",
+   "vi": "nhiều mây",
+   "img": "☁️",
+   "audio": "audio/w-cloudy.mp3"
+  },
+  {
+   "word": "snowy",
+   "vi": "có tuyết",
+   "img": "❄️",
+   "audio": "audio/w-snowy.mp3"
+  },
+  {
+   "word": "hat",
+   "vi": "cái mũ",
+   "img": "👒",
+   "audio": "audio/w-hat.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "^☀️+ 👧 👒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is sunny. I wear my hat.",
+     "vi": "Trời nắng. Con đội mũ.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^🌧️ 👧 ☂️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is rainy. I take my umbrella.",
+     "vi": "Trời mưa. Con mang ô.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^🌬️ 👧 🪁+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is windy. I fly my kite.",
+     "vi": "Trời có gió. Con thả diều.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^☁️+ ^☁️ 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is cloudy. Where is the sun?",
+     "vi": "Trời nhiều mây. Mặt trời đâu rồi?",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "^❄️ 👧🏼 ⛄+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is snowy in Mia's town. She makes a snowman!",
+     "vi": "Ở thị trấn của Mia có tuyết. Bạn ấy nặn người tuyết!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^🌈 👧 👧🏼 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "What's the weather today?",
+     "vi": "Hôm nay thời tiết thế nào?",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-weather-q1",
+   "type": "choice",
+   "prompt": "What do you wear when it is sunny?",
+   "promptVi": "Trời nắng con đội gì?",
+   "img": "☀️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🧤"
+    },
+    {
+     "img": "🧣"
+    },
+    {
+     "img": "👒"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-weather-q2",
+   "type": "choice",
+   "prompt": "What do you take when it is rainy?",
+   "promptVi": "Trời mưa con mang gì?",
+   "img": "🌧️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "☂️"
+    },
+    {
+     "img": "🪁"
+    },
+    {
+     "img": "⛄"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k-weather-q3",
+   "type": "choice",
+   "prompt": "What can you fly when it is windy?",
+   "promptVi": "Trời có gió con thả gì?",
+   "img": "🌬️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🪁"
+    },
+    {
+     "img": "☂️"
+    },
+    {
+     "img": "👒"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "reader"
+}

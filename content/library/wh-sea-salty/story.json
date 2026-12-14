@@ -1,0 +1,209 @@
+{
+ "id": "wh-sea-salty",
+ "pack": "lib-wh-sea-salty",
+ "title": "Why Is the Sea Salty?",
+ "titleVi": "Vì sao nước biển mặn?",
+ "emoji": "🌊",
+ "level": "g1",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Water travels a long way, from the rain to the rivers to the sea.",
+  "vi": "Nước đi một chặng đường dài, từ mưa xuống sông rồi ra biển.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "sea",
+   "vi": "biển",
+   "img": "🌊",
+   "audio": "audio/w-sea.mp3"
+  },
+  {
+   "word": "salty",
+   "vi": "mặn",
+   "img": "🧂",
+   "audio": "audio/w-salty.mp3"
+  },
+  {
+   "word": "rain",
+   "vi": "mưa",
+   "img": "🌧️",
+   "audio": "audio/w-rain.mp3"
+  },
+  {
+   "word": "river",
+   "vi": "dòng sông",
+   "img": "🏞️",
+   "audio": "audio/w-river.mp3"
+  },
+  {
+   "word": "rock",
+   "vi": "hòn đá",
+   "img": "🪨",
+   "audio": "audio/w-rock.mp3"
+  },
+  {
+   "word": "thirsty",
+   "vi": "khát nước",
+   "img": "🥵",
+   "audio": "audio/w-thirsty.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "beach",
+   "art": "👦 🌊+ ~😝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh swims in the sea. \"Yuck! The water is salty!\"",
+     "vi": "Minh bơi ở biển. \"Ối! Nước mặn quá!\"",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "👦 👴 🌊 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why is the sea salty?\" he asks Grandpa Ba.",
+     "vi": "\"Vì sao nước biển mặn hả ông?\" cậu hỏi ông Ba.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "🌧️ 🪨+ 🧂-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Rain falls on the land. It washes tiny bits of salt from the rocks,\" says Grandpa.",
+     "vi": "\"Mưa rơi xuống đất. Mưa cuốn theo những hạt muối li ti từ đá,\" ông nói.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🏞️+ 🧂- 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Rivers carry the salt to the sea.\"",
+     "vi": "\"Sông chở muối ra biển.\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "^☀️ 🌊 ^💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"The sun warms the sea. Water goes up into the air, but the salt stays.\"",
+     "vi": "\"Mặt trời sưởi ấm biển. Nước bay lên không trung, nhưng muối ở lại.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Over a very long time, more and more salt stays in the sea.\"",
+     "vi": "\"Qua rất nhiều năm, muối ở lại biển ngày càng nhiều.\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🏞️ 💧 👦 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"River water has very little salt. We call it fresh water.\"",
+     "vi": "\"Nước sông có rất ít muối. Ta gọi đó là nước ngọt.\"",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "👦 🥤 🌊 ~🚫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Never drink sea water. It makes you more thirsty!\"",
+     "vi": "\"Đừng bao giờ uống nước biển. Uống vào còn khát hơn!\"",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-sea-salty-q1",
+   "type": "choice",
+   "prompt": "Where does the salt come from?",
+   "promptVi": "Muối đến từ đâu?",
+   "img": "🧂",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The sky."
+    },
+    {
+     "text": "Fish."
+    },
+    {
+     "text": "Rocks on the land."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-sea-salty-q2",
+   "type": "choice",
+   "prompt": "What carries the salt to the sea?",
+   "promptVi": "Cái gì chở muối ra biển?",
+   "img": "🌊",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Rivers."
+    },
+    {
+     "text": "Birds."
+    },
+    {
+     "text": "Boats."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-sea-salty-q3",
+   "type": "choice",
+   "prompt": "What do we call river water?",
+   "promptVi": "Ta gọi nước sông là gì?",
+   "img": "🏞️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Hot water."
+    },
+    {
+     "text": "Salty water."
+    },
+    {
+     "text": "Fresh water."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "why"
+}

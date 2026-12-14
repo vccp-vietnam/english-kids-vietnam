@@ -1,0 +1,176 @@
+{
+ "id": "pp-van-gogh",
+ "pack": "lib-pp-van-gogh",
+ "title": "Vincent's Bright Colors",
+ "titleVi": "Những gam màu rực rỡ của Vincent",
+ "emoji": "🌻",
+ "level": "k",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Paint what you feel. Your art is special!",
+  "vi": "Hãy vẽ điều con cảm nhận. Tranh của con thật đặc biệt!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "paint",
+   "vi": "vẽ, sơn màu",
+   "img": "🎨",
+   "audio": "audio/w-paint.mp3"
+  },
+  {
+   "word": "sunflower",
+   "vi": "hoa hướng dương",
+   "img": "🌻",
+   "audio": "audio/w-sunflower.mp3"
+  },
+  {
+   "word": "star",
+   "vi": "ngôi sao",
+   "img": "⭐",
+   "audio": "audio/w-star.mp3"
+  },
+  {
+   "word": "yellow",
+   "vi": "màu vàng",
+   "img": "🟡",
+   "audio": "audio/w-yellow.mp3"
+  },
+  {
+   "word": "blue",
+   "vi": "màu xanh",
+   "img": "🔵",
+   "audio": "audio/w-blue.mp3"
+  },
+  {
+   "word": "artist",
+   "vi": "họa sĩ",
+   "img": "👨‍🎨",
+   "audio": "audio/w-artist.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "👨‍🎨 🎨+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Vincent van Gogh is an artist. He loves to paint.",
+     "vi": "Vincent van Gogh là một họa sĩ. Ông rất thích vẽ.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👨‍🎨 🌻+ 🌻 🟡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He paints big yellow sunflowers.",
+     "vi": "Ông vẽ những bông hướng dương vàng thật to.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "👨‍🎨 ^⭐ ^⭐ ^🌙 🔵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He paints the night sky with swirly stars.",
+     "vi": "Ông vẽ bầu trời đêm với những ngôi sao xoáy tròn.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👨‍🎨 ~😢 🖼️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Not many people buy his paintings. But he keeps painting.",
+     "vi": "Không nhiều người mua tranh của ông. Nhưng ông vẫn tiếp tục vẽ.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🖼️+ 👧 🧒 ~😍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now his paintings are in big museums. Everyone loves them!",
+     "vi": "Giờ tranh của ông ở những bảo tàng lớn. Ai cũng yêu thích!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-van-gogh-q1",
+   "type": "choice",
+   "prompt": "What flowers does Vincent paint?",
+   "promptVi": "Vincent vẽ hoa gì?",
+   "img": "🎨",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🌻"
+    },
+    {
+     "img": "🌷"
+    },
+    {
+     "img": "🌹"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-van-gogh-q2",
+   "type": "choice",
+   "prompt": "What is in his night sky?",
+   "promptVi": "Bầu trời đêm của ông có gì?",
+   "img": "🌙",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "⭐"
+    },
+    {
+     "img": "🌈"
+    },
+    {
+     "img": "☀️"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-van-gogh-q3",
+   "type": "choice",
+   "prompt": "Does he stop painting?",
+   "promptVi": "Ông có bỏ vẽ không?",
+   "img": "🖼️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👍"
+    },
+    {
+     "img": "👎"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "people"
+}

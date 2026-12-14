@@ -1,0 +1,197 @@
+{
+ "id": "pp-nightingale",
+ "pack": "lib-pp-nightingale",
+ "title": "The Lady with the Lamp",
+ "titleVi": "Người phụ nữ cầm đèn",
+ "emoji": "🪔",
+ "level": "g1",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Caring for others is a great job. Keep things clean to stay healthy.",
+  "vi": "Chăm sóc người khác là công việc cao quý. Giữ sạch sẽ để luôn khỏe mạnh.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "nurse",
+   "vi": "y tá",
+   "img": "🧑‍⚕️",
+   "audio": "audio/w-nurse.mp3"
+  },
+  {
+   "word": "hospital",
+   "vi": "bệnh viện",
+   "img": "🏥",
+   "audio": "audio/w-hospital.mp3"
+  },
+  {
+   "word": "lamp",
+   "vi": "cái đèn",
+   "img": "🪔",
+   "audio": "audio/w-lamp.mp3"
+  },
+  {
+   "word": "clean",
+   "vi": "sạch sẽ",
+   "img": "🧼",
+   "audio": "audio/w-clean.mp3"
+  },
+  {
+   "word": "sick",
+   "vi": "ốm",
+   "img": "🤒",
+   "audio": "audio/w-sick.mp3"
+  },
+  {
+   "word": "care",
+   "vi": "chăm sóc",
+   "img": "🤲",
+   "audio": "audio/w-care.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👧 🐕 🩹 ~🥺",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Florence Nightingale loves to help sick animals and people.",
+     "vi": "Florence Nightingale thích giúp đỡ người và vật bị ốm.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want to be a nurse,\" she says.",
+     "vi": "\"Con muốn làm y tá,\" cô nói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🏥+ 🛏️ 🤒 🤒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In a war, she goes to a big hospital.",
+     "vi": "Trong một cuộc chiến, cô đến một bệnh viện lớn.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is dirty, and many soldiers are sick.",
+     "vi": "Nơi đó bẩn thỉu và nhiều người lính bị ốm.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👩 🧼 🧹 🪟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She and her nurses clean everything. They wash, open windows and cook good food.",
+     "vi": "Cô và các y tá dọn sạch mọi thứ. Họ giặt giũ, mở cửa sổ và nấu đồ ăn ngon.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "👩 🪔 🛏️ 😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At night, she walks with her lamp to check on every soldier.",
+     "vi": "Ban đêm, cô cầm đèn đi thăm từng người lính.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They call her \"the Lady with the Lamp.\"",
+     "vi": "Họ gọi cô là \"Người phụ nữ cầm đèn\".",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🏫 🧑‍⚕️ 🧑‍⚕️ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, she starts a school for nurses. Her ideas still help hospitals today.",
+     "vi": "Sau này, cô mở một trường đào tạo y tá. Ý tưởng của cô vẫn giúp các bệnh viện ngày nay.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-nightingale-q1",
+   "type": "choice",
+   "prompt": "What job does Florence want?",
+   "promptVi": "Florence muốn làm nghề gì?",
+   "img": "🧑‍⚕️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A chef."
+    },
+    {
+     "text": "A nurse."
+    },
+    {
+     "text": "A pilot."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-nightingale-q2",
+   "type": "choice",
+   "prompt": "What does she carry at night?",
+   "promptVi": "Ban đêm cô cầm gì?",
+   "img": "🌙",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🪔"
+    },
+    {
+     "img": "🎈"
+    },
+    {
+     "img": "📱"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-nightingale-q3",
+   "type": "choice",
+   "prompt": "How does she make the hospital better?",
+   "promptVi": "Cô làm bệnh viện tốt hơn bằng cách nào?",
+   "img": "🏥",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "She closes it."
+    },
+    {
+     "text": "She makes it clean."
+    },
+    {
+     "text": "She paints it red."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "people"
+}

@@ -1,0 +1,182 @@
+{
+ "id": "pl-great-wall",
+ "pack": "lib-pl-great-wall",
+ "title": "The Great Wall of China",
+ "titleVi": "Vạn Lý Trường Thành",
+ "emoji": "🧱",
+ "level": "g1",
+ "origin": "VietKids English Places (original)",
+ "originVi": "Sách địa danh VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Many people working together can build amazing things.",
+  "vi": "Nhiều người cùng chung sức có thể xây nên những điều kỳ diệu.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "wall",
+   "vi": "bức tường",
+   "img": "🧱",
+   "audio": "audio/w-wall.mp3"
+  },
+  {
+   "word": "long",
+   "vi": "dài",
+   "img": "📏",
+   "audio": "audio/w-long.mp3"
+  },
+  {
+   "word": "China",
+   "vi": "Trung Quốc",
+   "img": "🇨🇳",
+   "audio": "audio/w-china.mp3"
+  },
+  {
+   "word": "tower",
+   "vi": "tháp canh",
+   "img": "🗼",
+   "audio": "audio/w-tower.mp3"
+  },
+  {
+   "word": "smoke",
+   "vi": "khói",
+   "img": "💨",
+   "audio": "audio/w-smoke.mp3"
+  },
+  {
+   "word": "build",
+   "vi": "xây",
+   "img": "🔨",
+   "audio": "audio/w-build.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "🧱+ 🧱+ ⛰️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The Great Wall is in China. It goes up and down the mountains.",
+     "vi": "Vạn Lý Trường Thành ở Trung Quốc. Bức tường chạy lên xuống qua núi.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "🧱 🧱 🧱 🧱 🧱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is very long. It is thousands of kilometers long!",
+     "vi": "Bức tường rất dài. Dài hàng nghìn ki-lô-mét!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "👷 👷 👷 🔨 🧱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People started building it more than two thousand years ago.",
+     "vi": "Người ta bắt đầu xây nó từ hơn hai nghìn năm trước.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "🗼 💂 ^💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soldiers watched from the towers. They made smoke to send messages.",
+     "vi": "Lính canh đứng trên tháp. Họ đốt khói để báo tin.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "👦 👴 🧱 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Can you see it from space?\" asks Minh.",
+     "vi": "\"Từ vũ trụ có nhìn thấy nó không ạ?\" Minh hỏi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not really. It is long, but very thin,\" says Grandpa Ba.",
+     "vi": "\"Không hẳn. Nó dài nhưng rất mảnh,\" ông Ba nói.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pl-great-wall-q1",
+   "type": "choice",
+   "prompt": "Where is the Great Wall?",
+   "promptVi": "Vạn Lý Trường Thành ở đâu?",
+   "img": "🧱",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🇨🇳"
+    },
+    {
+     "img": "🇫🇷"
+    },
+    {
+     "img": "🇺🇸"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-great-wall-q2",
+   "type": "choice",
+   "prompt": "How did soldiers send messages?",
+   "promptVi": "Lính canh báo tin bằng cách nào?",
+   "img": "💨",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "With smoke."
+    },
+    {
+     "text": "With birds."
+    },
+    {
+     "text": "With phones."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-great-wall-q3",
+   "type": "choice",
+   "prompt": "Is the wall long or short?",
+   "promptVi": "Bức tường dài hay ngắn?",
+   "img": "📏",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Very short."
+    },
+    {
+     "text": "Very long."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "places"
+}

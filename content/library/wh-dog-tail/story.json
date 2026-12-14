@@ -1,0 +1,191 @@
+{
+ "id": "wh-dog-tail",
+ "pack": "lib-wh-dog-tail",
+ "title": "Why Do Dogs Wag Their Tails?",
+ "titleVi": "Vì sao chó vẫy đuôi?",
+ "emoji": "🐕",
+ "level": "k",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Animals can't talk, but they tell us how they feel. Be gentle and watch them kindly.",
+  "vi": "Con vật không biết nói, nhưng chúng cho ta biết cảm xúc. Hãy nhẹ nhàng và quan sát chúng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "dog",
+   "vi": "con chó",
+   "img": "🐕",
+   "audio": "audio/w-dog.mp3"
+  },
+  {
+   "word": "tail",
+   "vi": "cái đuôi",
+   "img": "〰️",
+   "audio": "audio/w-tail.mp3"
+  },
+  {
+   "word": "wag",
+   "vi": "vẫy",
+   "img": "👋",
+   "audio": "audio/w-wag.mp3"
+  },
+  {
+   "word": "happy",
+   "vi": "vui",
+   "img": "😊",
+   "audio": "audio/w-happy.mp3"
+  },
+  {
+   "word": "scared",
+   "vi": "sợ hãi",
+   "img": "😨",
+   "audio": "audio/w-scared.mp3"
+  },
+  {
+   "word": "gentle",
+   "vi": "nhẹ nhàng",
+   "img": "🤲",
+   "audio": "audio/w-gentle.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🐕+ 🧒 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why does the dog wag his tail?\" asks An.",
+     "vi": "\"Vì sao chú chó vẫy đuôi?\" An hỏi.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐕+ 👴 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"He is happy to see you!\" says Grandpa Ba.",
+     "vi": "\"Nó vui vì gặp cháu đấy!\" ông Ba nói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐕 〰️ 😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A dog with its tail down may feel scared.",
+     "vi": "Chó cụp đuôi có thể đang sợ.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐕 👂 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why does he put his ears up?\" He is listening!",
+     "vi": "\"Sao nó dựng tai lên?\" Nó đang lắng nghe đấy!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐕 👃+ 🦴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why does he sniff and sniff?\" His nose tells him a lot.",
+     "vi": "\"Sao nó cứ hít hít?\" Cái mũi cho nó biết nhiều điều.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧒 🤲 🐕 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An pets the dog gently. Wag, wag, wag!",
+     "vi": "An vuốt ve chú chó thật nhẹ nhàng. Vẫy, vẫy, vẫy!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-dog-tail-q1",
+   "type": "choice",
+   "prompt": "Why does a dog wag its tail?",
+   "promptVi": "Vì sao chó vẫy đuôi?",
+   "img": "🐕",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It is happy."
+    },
+    {
+     "text": "It is cold."
+    },
+    {
+     "text": "It is hungry."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-dog-tail-q2",
+   "type": "choice",
+   "prompt": "What does a dog do with its ears up?",
+   "promptVi": "Chó dựng tai lên để làm gì?",
+   "img": "👂",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It eats."
+    },
+    {
+     "text": "It listens."
+    },
+    {
+     "text": "It sleeps."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-dog-tail-q3",
+   "type": "choice",
+   "prompt": "How should you pet a dog?",
+   "promptVi": "Con nên vuốt ve chó thế nào?",
+   "img": "🤲",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Roughly."
+    },
+    {
+     "text": "With a stick."
+    },
+    {
+     "text": "Gently."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "why"
+}

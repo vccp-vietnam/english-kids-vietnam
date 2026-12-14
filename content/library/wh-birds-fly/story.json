@@ -1,0 +1,203 @@
+{
+ "id": "wh-birds-fly",
+ "pack": "lib-wh-birds-fly",
+ "title": "How Do Birds Fly?",
+ "titleVi": "Chim bay như thế nào?",
+ "emoji": "🐦",
+ "level": "g1",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Every body is special. You can't fly, but you can run, sing and think!",
+  "vi": "Cơ thể nào cũng đặc biệt. Con không bay được, nhưng con chạy, hát và suy nghĩ được!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "bird",
+   "vi": "con chim",
+   "img": "🐦",
+   "audio": "audio/w-bird.mp3"
+  },
+  {
+   "word": "wing",
+   "vi": "cánh",
+   "img": "🪽",
+   "audio": "audio/w-wing.mp3"
+  },
+  {
+   "word": "flap",
+   "vi": "vỗ cánh",
+   "img": "👐",
+   "audio": "audio/w-flap.mp3"
+  },
+  {
+   "word": "bone",
+   "vi": "xương",
+   "img": "🦴",
+   "audio": "audio/w-bone.mp3"
+  },
+  {
+   "word": "feather",
+   "vi": "lông vũ",
+   "img": "🪶",
+   "audio": "audio/w-feather.mp3"
+  },
+  {
+   "word": "penguin",
+   "vi": "chim cánh cụt",
+   "img": "🐧",
+   "audio": "audio/w-penguin.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "^🐦 ^🐦 👧🏼 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"How can birds fly?\" asks Mia. \"I can't fly!\"",
+     "vi": "\"Sao chim bay được nhỉ?\" Mia hỏi. \"Mình không bay được!\"",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^🐦+ ^🪽",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Birds have strong wings. They flap them up and down.",
+     "vi": "Chim có đôi cánh khỏe. Chim vỗ cánh lên xuống.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🦴+ 🥤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Their bones are very light. Many bones are hollow inside, like a straw.",
+     "vi": "Xương chim rất nhẹ. Nhiều chiếc xương rỗng bên trong, như ống hút.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🪶+ ^🌬️ ^🦅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Their feathers are light too. They help birds glide on the wind.",
+     "vi": "Lông vũ cũng nhẹ. Lông giúp chim lượn trên gió.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "🐧+ 🐧 👧🏼 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Can all birds fly?\" No! Penguins can't fly, but they swim very well.",
+     "vi": "\"Chim nào cũng bay được à?\" Không! Chim cánh cụt không bay, nhưng bơi rất giỏi.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "desert",
+   "art": "🐦+ 💨 ~🏃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ostriches can't fly either, but they run very fast.",
+     "vi": "Đà điểu cũng không bay được, nhưng chạy rất nhanh.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👧🏼 👐 ^🐦 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia flaps her arms. \"I still can't fly!\" She laughs and runs instead.",
+     "vi": "Mia vỗ vỗ hai tay. \"Mình vẫn không bay được!\" Cô bé cười rồi chạy thay vì bay.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-birds-fly-q1",
+   "type": "choice",
+   "prompt": "How do birds move their wings?",
+   "promptVi": "Chim cử động cánh thế nào?",
+   "img": "🐦",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Up and down."
+    },
+    {
+     "text": "Round and round."
+    },
+    {
+     "text": "Not at all."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-birds-fly-q2",
+   "type": "choice",
+   "prompt": "What are many bird bones like?",
+   "promptVi": "Nhiều xương chim giống cái gì?",
+   "img": "🦴",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A rock."
+    },
+    {
+     "text": "A straw."
+    },
+    {
+     "text": "A spoon."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-birds-fly-q3",
+   "type": "choice",
+   "prompt": "Which bird can't fly but swims well?",
+   "promptVi": "Chim nào không bay nhưng bơi giỏi?",
+   "img": "🐧",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🦜"
+    },
+    {
+     "img": "🐧"
+    },
+    {
+     "img": "🦅"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "why"
+}

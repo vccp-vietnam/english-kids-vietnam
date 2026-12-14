@@ -1,0 +1,185 @@
+{
+ "id": "pl-taj-mahal",
+ "pack": "lib-pl-taj-mahal",
+ "title": "The Taj Mahal",
+ "titleVi": "Đền Taj Mahal",
+ "emoji": "🕌",
+ "level": "g2",
+ "origin": "VietKids English Places (original)",
+ "originVi": "Sách địa danh VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Love can inspire people to create beautiful things.",
+  "vi": "Tình yêu có thể khiến con người tạo nên những điều tuyệt đẹp.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "India",
+   "vi": "Ấn Độ",
+   "img": "🇮🇳",
+   "audio": "audio/w-india.mp3"
+  },
+  {
+   "word": "emperor",
+   "vi": "hoàng đế",
+   "img": "👑",
+   "audio": "audio/w-emperor.mp3"
+  },
+  {
+   "word": "marble",
+   "vi": "đá cẩm thạch",
+   "img": "⬜",
+   "audio": "audio/w-marble.mp3"
+  },
+  {
+   "word": "garden",
+   "vi": "khu vườn",
+   "img": "🌷",
+   "audio": "audio/w-garden.mp3"
+  },
+  {
+   "word": "workers",
+   "vi": "thợ",
+   "img": "👷",
+   "audio": "audio/w-workers.mp3"
+  },
+  {
+   "word": "reflection",
+   "vi": "bóng phản chiếu",
+   "img": "🪞",
+   "audio": "audio/w-reflection.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "palace",
+   "art": "🕌+ 🇮🇳 🌷",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The Taj Mahal is in India. It is made of shiny white marble.",
+     "vi": "Đền Taj Mahal ở Ấn Độ. Đền làm bằng đá cẩm thạch trắng bóng.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "palace",
+   "art": "👑 👸 ❤️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An emperor loved his wife very much. When she died, he was very sad.",
+     "vi": "Một vị hoàng đế rất yêu vợ. Khi bà mất, ông vô cùng đau buồn.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He built the Taj Mahal to remember her.",
+     "vi": "Ông xây đền Taj Mahal để tưởng nhớ bà.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "palace",
+   "art": "👷 👷 👷 🐘 ⬜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "About twenty thousand workers and many elephants helped. It took about twenty years.",
+     "vi": "Khoảng hai mươi nghìn người thợ và nhiều con voi đã giúp sức. Mất khoảng hai mươi năm.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "palace",
+   "art": "🕌 💧+ 🪞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In front, there is a long pool. You can see the Taj Mahal in the water.",
+     "vi": "Phía trước có một hồ nước dài. Bạn có thể thấy đền Taj Mahal dưới nước.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "palace",
+   "art": "🕌 ^🌅 ^🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning it looks pink. At night under the moon, it looks silver!",
+     "vi": "Buổi sáng đền trông hồng hồng. Đêm dưới trăng, đền trông như bạc!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pl-taj-mahal-q1",
+   "type": "choice",
+   "prompt": "Where is the Taj Mahal?",
+   "promptVi": "Đền Taj Mahal ở đâu?",
+   "img": "🕌",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🇫🇷"
+    },
+    {
+     "img": "🇮🇳"
+    },
+    {
+     "img": "🇪🇬"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-taj-mahal-q2",
+   "type": "choice",
+   "prompt": "Why did the emperor build it?",
+   "promptVi": "Vì sao hoàng đế xây đền?",
+   "img": "❤️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "To remember his wife."
+    },
+    {
+     "text": "To keep elephants."
+    },
+    {
+     "text": "To sell marble."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-taj-mahal-q3",
+   "type": "choice",
+   "prompt": "What is it made of?",
+   "promptVi": "Đền làm bằng gì?",
+   "img": "⬜",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Ice."
+    },
+    {
+     "text": "Wood."
+    },
+    {
+     "text": "White marble."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "places"
+}

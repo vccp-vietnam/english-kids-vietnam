@@ -1,0 +1,188 @@
+{
+ "id": "pp-edison",
+ "pack": "lib-pp-edison",
+ "title": "Thomas Edison's Light",
+ "titleVi": "Bóng đèn của Thomas Edison",
+ "emoji": "💡",
+ "level": "g1",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Mistakes help you learn. Don't give up!",
+  "vi": "Sai lầm giúp ta học hỏi. Đừng bỏ cuộc!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "light bulb",
+   "vi": "bóng đèn",
+   "img": "💡",
+   "audio": "audio/w-light-bulb.mp3"
+  },
+  {
+   "word": "inventor",
+   "vi": "nhà phát minh",
+   "img": "🧑‍🔬",
+   "audio": "audio/w-inventor.mp3"
+  },
+  {
+   "word": "try",
+   "vi": "thử",
+   "img": "🔁",
+   "audio": "audio/w-try.mp3"
+  },
+  {
+   "word": "dark",
+   "vi": "tối",
+   "img": "🌑",
+   "audio": "audio/w-dark.mp3"
+  },
+  {
+   "word": "electricity",
+   "vi": "điện",
+   "img": "⚡",
+   "audio": "audio/w-electricity.mp3"
+  },
+  {
+   "word": "idea",
+   "vi": "ý tưởng",
+   "img": "💭",
+   "audio": "audio/w-idea.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "night",
+   "art": "🕯️ 🏠 🌑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, homes were dark at night. People used candles.",
+     "vi": "Ngày xưa, nhà cửa tối om ban đêm. Mọi người dùng nến.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👨 🔬 💭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Thomas Edison was an inventor. He wanted to make a safe, long-lasting electric light.",
+     "vi": "Thomas Edison là một nhà phát minh. Ông muốn làm ra một chiếc đèn điện an toàn và bền lâu.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "💡- 💥 👨 ~😅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He tried and tried. Pop! It didn't work.",
+     "vi": "Ông thử mãi. Bụp! Không được.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He tried thousands of things.",
+     "vi": "Ông đã thử hàng nghìn thứ.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "💡+ ^✨ 👨 ~🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, his light bulb glowed for many hours!",
+     "vi": "Cuối cùng, bóng đèn của ông sáng suốt nhiều giờ liền!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🏠 💡 👧 📚 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"I didn't fail. I just found ways that don't work,\" he said.",
+     "vi": "\"Tôi không thất bại. Tôi chỉ tìm ra những cách không hiệu quả,\" ông nói.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now we can read at night!",
+     "vi": "Giờ ta có thể đọc sách vào ban đêm!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-edison-q1",
+   "type": "choice",
+   "prompt": "What did people use before light bulbs?",
+   "promptVi": "Trước khi có bóng đèn, người ta dùng gì?",
+   "img": "🌑",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "📱"
+    },
+    {
+     "img": "🕯️"
+    },
+    {
+     "img": "💡"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-edison-q2",
+   "type": "choice",
+   "prompt": "Did Edison give up?",
+   "promptVi": "Edison có bỏ cuộc không?",
+   "img": "💡",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "👎"
+    },
+    {
+     "img": "👍"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-edison-q3",
+   "type": "choice",
+   "prompt": "What did he make?",
+   "promptVi": "Ông làm ra gì?",
+   "img": "💭",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A cake."
+    },
+    {
+     "text": "A long-lasting light bulb."
+    },
+    {
+     "text": "A car."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "people"
+}

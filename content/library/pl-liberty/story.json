@@ -1,0 +1,179 @@
+{
+ "id": "pl-liberty",
+ "pack": "lib-pl-liberty",
+ "title": "The Statue of Liberty",
+ "titleVi": "Tượng Nữ thần Tự do",
+ "emoji": "🗽",
+ "level": "g1",
+ "origin": "VietKids English Places (original)",
+ "originVi": "Sách địa danh VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Friendship between countries is a wonderful gift.",
+  "vi": "Tình hữu nghị giữa các nước là món quà tuyệt vời.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "statue",
+   "vi": "bức tượng",
+   "img": "🗽",
+   "audio": "audio/w-statue.mp3"
+  },
+  {
+   "word": "gift",
+   "vi": "món quà",
+   "img": "🎁",
+   "audio": "audio/w-gift.mp3"
+  },
+  {
+   "word": "torch",
+   "vi": "ngọn đuốc",
+   "img": "🔥",
+   "audio": "audio/w-torch.mp3"
+  },
+  {
+   "word": "crown",
+   "vi": "vương miện",
+   "img": "👑",
+   "audio": "audio/w-crown.mp3"
+  },
+  {
+   "word": "green",
+   "vi": "xanh lá",
+   "img": "🟢",
+   "audio": "audio/w-green.mp3"
+  },
+  {
+   "word": "island",
+   "vi": "hòn đảo",
+   "img": "🏝️",
+   "audio": "audio/w-island.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "sea",
+   "art": "🗽+ 🌊 🏙️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is the Statue of Liberty. It stands on an island in New York.",
+     "vi": "Đây là tượng Nữ thần Tự do. Tượng đứng trên một hòn đảo ở New York.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sea",
+   "art": "🎁+ 🇫🇷 🇺🇸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a gift from France to the United States.",
+     "vi": "Đây là món quà nước Pháp tặng nước Mỹ.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sea",
+   "art": "🗽 🔥 👑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She holds a torch up high. She wears a crown with seven points.",
+     "vi": "Tượng giơ cao ngọn đuốc. Tượng đội vương miện có bảy cánh.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sea",
+   "art": "🟤 ➡️ 🟢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She was brown at first. Rain and air slowly turned her green!",
+     "vi": "Lúc đầu tượng màu nâu. Mưa và không khí dần biến tượng thành màu xanh!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "ship",
+   "art": "⛴️ 👦🏾 👨 🗽 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo visits by boat. He climbs up inside to the crown.",
+     "vi": "Leo đến thăm bằng thuyền. Bạn ấy leo lên bên trong đến tận vương miện.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pl-liberty-q1",
+   "type": "choice",
+   "prompt": "Who gave the statue as a gift?",
+   "promptVi": "Ai tặng bức tượng?",
+   "img": "🎁",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Japan."
+    },
+    {
+     "text": "Egypt."
+    },
+    {
+     "text": "France."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-liberty-q2",
+   "type": "choice",
+   "prompt": "What does she hold?",
+   "promptVi": "Tượng cầm gì?",
+   "img": "🗽",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🔥"
+    },
+    {
+     "img": "🌂"
+    },
+    {
+     "img": "🍦"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-liberty-q3",
+   "type": "choice",
+   "prompt": "What color is she now?",
+   "promptVi": "Bây giờ tượng màu gì?",
+   "img": "🗽",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🟢"
+    },
+    {
+     "img": "🟡"
+    },
+    {
+     "img": "🔴"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "places"
+}

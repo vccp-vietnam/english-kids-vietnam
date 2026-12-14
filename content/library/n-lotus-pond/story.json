@@ -1,0 +1,191 @@
+{
+ "id": "n-lotus-pond",
+ "pack": "lib-n-lotus-pond",
+ "title": "At the Pond",
+ "titleVi": "Bên hồ sen",
+ "emoji": "🪷",
+ "level": "k",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A little pond is home to many animals. Keep it clean and quiet.",
+  "vi": "Một cái ao nhỏ là nhà của nhiều con vật. Hãy giữ ao sạch và yên tĩnh.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "pond",
+   "vi": "cái ao",
+   "img": "💧",
+   "audio": "audio/w-pond.mp3"
+  },
+  {
+   "word": "lotus",
+   "vi": "hoa sen",
+   "img": "🪷",
+   "audio": "audio/w-lotus.mp3"
+  },
+  {
+   "word": "frog",
+   "vi": "con ếch",
+   "img": "🐸",
+   "audio": "audio/w-frog.mp3"
+  },
+  {
+   "word": "duck",
+   "vi": "con vịt",
+   "img": "🦆",
+   "audio": "audio/w-duck.mp3"
+  },
+  {
+   "word": "dragonfly",
+   "vi": "chuồn chuồn",
+   "img": "🦋",
+   "audio": "audio/w-dragonfly.mp3"
+  },
+  {
+   "word": "fish",
+   "vi": "con cá",
+   "img": "🐟",
+   "audio": "audio/w-fish.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "💧+ 🪷 🪷 👧 👴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan and Grandpa Ba walk to the pond.",
+     "vi": "Lan và ông Ba đi ra ao.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🪷+ ^☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pink lotus flowers open in the sun.",
+     "vi": "Hoa sen hồng nở dưới nắng.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐸+ 🪷",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A green frog sits on a big leaf. Ribbit!",
+     "vi": "Một chú ếch xanh ngồi trên chiếc lá to. Ộp ộp!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🦆 🦆- 🦆-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A mother duck swims with her babies.",
+     "vi": "Vịt mẹ bơi cùng đàn con.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🐟 🐟 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Little fish swim under the water.",
+     "vi": "Những chú cá nhỏ bơi dưới nước.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "👧 🗑️ 💧 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan picks up a plastic bag. \"Our pond must stay clean!\"",
+     "vi": "Lan nhặt một chiếc túi ni-lông. \"Ao của mình phải luôn sạch!\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-lotus-pond-q1",
+   "type": "choice",
+   "prompt": "What flowers are in the pond?",
+   "promptVi": "Trong ao có hoa gì?",
+   "img": "🪷",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Roses."
+    },
+    {
+     "text": "Lotus flowers."
+    },
+    {
+     "text": "Sunflowers."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-lotus-pond-q2",
+   "type": "choice",
+   "prompt": "Who sits on the leaf?",
+   "promptVi": "Ai ngồi trên lá?",
+   "img": "🐸",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🦆"
+    },
+    {
+     "img": "🐸"
+    },
+    {
+     "img": "🐟"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-lotus-pond-q3",
+   "type": "choice",
+   "prompt": "What does Lan pick up?",
+   "promptVi": "Lan nhặt gì?",
+   "img": "🗑️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A fish."
+    },
+    {
+     "text": "A plastic bag."
+    },
+    {
+     "text": "A flower."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "nature"
+}

@@ -1,0 +1,215 @@
+{
+ "id": "wh-thunder",
+ "pack": "lib-wh-thunder",
+ "title": "Why Is There Thunder?",
+ "titleVi": "Vì sao có sấm?",
+ "emoji": "⛈️",
+ "level": "g2",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Storms are loud but you can be brave. Know the safety rules and stay inside.",
+  "vi": "Bão giông ồn ào nhưng con có thể dũng cảm. Hãy nhớ quy tắc an toàn và ở trong nhà.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "thunder",
+   "vi": "sấm",
+   "img": "🔊",
+   "audio": "audio/w-thunder.mp3"
+  },
+  {
+   "word": "lightning",
+   "vi": "tia chớp",
+   "img": "⚡",
+   "audio": "audio/w-lightning.mp3"
+  },
+  {
+   "word": "storm",
+   "vi": "cơn giông",
+   "img": "⛈️",
+   "audio": "audio/w-storm.mp3"
+  },
+  {
+   "word": "spark",
+   "vi": "tia lửa điện",
+   "img": "✨",
+   "audio": "audio/w-spark.mp3"
+  },
+  {
+   "word": "sound",
+   "vi": "âm thanh",
+   "img": "👂",
+   "audio": "audio/w-sound.mp3"
+  },
+  {
+   "word": "count",
+   "vi": "đếm",
+   "img": "🔢",
+   "audio": "audio/w-count.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "night",
+   "art": "^⚡ 👦 🛏️ ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Flash! Boom! Minh hides under his blanket. \"Why is there thunder?\"",
+     "vi": "Lóe! Ầm! Minh trốn trong chăn. \"Vì sao lại có sấm hả ông?\"",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "👴 👦 ^⛈️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"First comes lightning,\" says Grandpa Ba. \"It is a giant spark in the clouds.\"",
+     "vi": "\"Đầu tiên là tia chớp,\" ông Ba nói. \"Đó là một tia lửa điện khổng lồ trong mây.\"",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^⚡+ ^💥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Lightning is very hot. It heats the air so fast that the air bursts.\"",
+     "vi": "\"Tia chớp rất nóng. Nó làm không khí nóng lên nhanh đến mức nổ bung.\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Boom! That is thunder.\"",
+     "vi": "\"Ầm! Đó là tiếng sấm.\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "👦 ~🤔 ^⚡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why do I see the flash before I hear the boom?\" asks Minh.",
+     "vi": "\"Vì sao con thấy chớp trước khi nghe tiếng sấm?\" Minh hỏi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Light travels much faster than sound,\" says Grandpa.",
+     "vi": "\"Ánh sáng đi nhanh hơn âm thanh rất nhiều,\" ông nói.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🔢+ 👴 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Count the seconds from the flash to the boom. Three seconds is about one kilometer.\"",
+     "vi": "\"Đếm số giây từ lúc chớp đến lúc sấm. Ba giây là khoảng một ki-lô-mét.\"",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🏠+ 🌳 ~🚫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"In a storm, stay inside. Stay away from tall trees and water.\"",
+     "vi": "\"Khi có giông, hãy ở trong nhà. Tránh xa cây cao và chỗ có nước.\"",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^⚡ 👦 🔢 ~😎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Flash! Minh counts. \"One, two, three, four, five, six. Boom! The storm is two kilometers away!\"",
+     "vi": "Lóe! Minh đếm. \"Một, hai, ba, bốn, năm, sáu. Ầm! Cơn giông cách hai ki-lô-mét!\"",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-thunder-q1",
+   "type": "choice",
+   "prompt": "What makes thunder?",
+   "promptVi": "Cái gì tạo ra tiếng sấm?",
+   "img": "🔊",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Wind in the trees."
+    },
+    {
+     "text": "Lightning heating the air."
+    },
+    {
+     "text": "Clouds hitting each other."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-thunder-q2",
+   "type": "choice",
+   "prompt": "Which is faster, light or sound?",
+   "promptVi": "Cái nào nhanh hơn, ánh sáng hay âm thanh?",
+   "img": "⚡",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Sound."
+    },
+    {
+     "text": "They are the same."
+    },
+    {
+     "text": "Light."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-thunder-q3",
+   "type": "choice",
+   "prompt": "Where should you stay in a storm?",
+   "promptVi": "Khi có giông con nên ở đâu?",
+   "img": "⛈️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Inside."
+    },
+    {
+     "text": "Under a tall tree."
+    },
+    {
+     "text": "In the river."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "why"
+}
