@@ -1,0 +1,191 @@
+{
+ "id": "vn-show-off",
+ "pack": "lib-vn-show-off",
+ "title": "The New Shirt and the Wedding Pig",
+ "titleVi": "Lợn cưới, áo mới",
+ "emoji": "👕",
+ "level": "g3",
+ "origin": "Vietnamese funny tale \"Lon cuoi ao moi\"",
+ "originVi": "Truyện cười Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Showing off makes people laugh at you. Be proud quietly!",
+  "vi": "Khoe khoang chỉ khiến người khác cười chê. Hãy khiêm tốn nhé!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "shirt",
+   "vi": "cái áo",
+   "img": "👕",
+   "audio": "audio/w-shirt.mp3"
+  },
+  {
+   "word": "pig",
+   "vi": "con lợn",
+   "img": "🐖",
+   "audio": "audio/w-pig.mp3"
+  },
+  {
+   "word": "wedding",
+   "vi": "đám cưới",
+   "img": "💒",
+   "audio": "audio/w-wedding.mp3"
+  },
+  {
+   "word": "show off",
+   "vi": "khoe khoang",
+   "img": "😎",
+   "audio": "audio/w-show-off.mp3"
+  },
+  {
+   "word": "run",
+   "vi": "chạy",
+   "img": "🏃",
+   "audio": "audio/w-run.mp3"
+  },
+  {
+   "word": "laugh",
+   "vi": "cười",
+   "img": "😆",
+   "audio": "audio/w-laugh.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🧑 👕+ ~😎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A man has a new shirt. He wants everyone to see it, so he stands at the gate all morning.",
+     "vi": "Một anh có chiếc áo mới. Anh muốn ai cũng thấy, nên đứng ở cổng từ sáng.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧑 👕 ~😩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nobody asks about his shirt. He waits and waits.",
+     "vi": "Chẳng ai hỏi đến cái áo. Anh đứng chờ mãi.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧔 🏃 🐖 ~😰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Another man runs by. \"Did you see my wedding pig? It ran away!\"",
+     "vi": "Một anh khác chạy qua. \"Có thấy con lợn cưới của tôi chạy qua đây không?\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He shouts \"wedding pig\" so everyone knows he has a big pig for his wedding.",
+     "vi": "Anh hét \"lợn cưới\" để ai cũng biết anh có con lợn to làm đám cưới.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧑 👕+ 💪 ~😎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The man in the new shirt raises his arms and swings his shirt.",
+     "vi": "Anh áo mới liền giơ vạt áo ra khoe.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Since I put on this new shirt, I haven't seen any pig run by!\"",
+     "vi": "\"Từ lúc tôi mặc cái áo mới này, tôi chẳng thấy con lợn nào chạy qua cả!\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🧑 🧔 🧑 🧓 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Everyone laughs at the two show-offs!",
+     "vi": "Ai nghe cũng phì cười hai anh khoe của!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-show-off-q1",
+   "type": "choice",
+   "prompt": "What does the first man want to show?",
+   "promptVi": "Anh thứ nhất muốn khoe gì?",
+   "img": "👕",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "His new shirt."
+    },
+    {
+     "text": "His pig."
+    },
+    {
+     "text": "His house."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-show-off-q2",
+   "type": "choice",
+   "prompt": "What is the second man looking for?",
+   "promptVi": "Anh thứ hai tìm gì?",
+   "img": "🐖",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "His dog."
+    },
+    {
+     "text": "His wedding pig."
+    },
+    {
+     "text": "His shirt."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-show-off-q3",
+   "type": "choice",
+   "prompt": "What is the lesson?",
+   "promptVi": "Bài học là gì?",
+   "img": "😎",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Buy new shirts."
+    },
+    {
+     "text": "Don't show off."
+    },
+    {
+     "text": "Run fast."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "vn"
+}

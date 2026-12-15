@@ -1,0 +1,191 @@
+{
+ "id": "k-pets",
+ "pack": "lib-k-pets",
+ "title": "My Pets",
+ "titleVi": "Thú cưng của em",
+ "emoji": "🐶",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Pets are friends. Love them and take care of them.",
+  "vi": "Thú cưng là bạn. Hãy yêu thương và chăm sóc chúng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "dog",
+   "vi": "con chó",
+   "img": "🐶",
+   "audio": "audio/w-dog.mp3"
+  },
+  {
+   "word": "cat",
+   "vi": "con mèo",
+   "img": "🐱",
+   "audio": "audio/w-cat.mp3"
+  },
+  {
+   "word": "fish",
+   "vi": "con cá",
+   "img": "🐠",
+   "audio": "audio/w-fish.mp3"
+  },
+  {
+   "word": "bird",
+   "vi": "con chim",
+   "img": "🐦",
+   "audio": "audio/w-bird.mp3"
+  },
+  {
+   "word": "rabbit",
+   "vi": "con thỏ",
+   "img": "🐰",
+   "audio": "audio/w-rabbit.mp3"
+  },
+  {
+   "word": "pet",
+   "vi": "thú cưng",
+   "img": "🏠",
+   "audio": "audio/w-pet.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🐶+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I have a dog.",
+     "vi": "Con có một chú chó.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐱+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I have a cat.",
+     "vi": "Con có một chú mèo.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐠+ 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I have a fish.",
+     "vi": "Con có một chú cá.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐦+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I have a bird.",
+     "vi": "Con có một chú chim.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐰+ 🥕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I have a rabbit.",
+     "vi": "Con có một chú thỏ.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🧒 🐶 🐱 🐰 ~😍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I love my pets!",
+     "vi": "Con yêu thú cưng của con!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-pets-q1",
+   "type": "choice",
+   "prompt": "Which pet lives in water?",
+   "promptVi": "Con vật nào sống dưới nước?",
+   "img": "💧",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🐰"
+    },
+    {
+     "img": "🐠"
+    },
+    {
+     "img": "🐶"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-pets-q2",
+   "type": "choice",
+   "prompt": "What does the rabbit eat?",
+   "promptVi": "Thỏ ăn gì?",
+   "img": "🐰",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🍕"
+    },
+    {
+     "img": "🥕"
+    },
+    {
+     "img": "🍦"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-pets-q3",
+   "type": "choice",
+   "prompt": "Which one is a cat?",
+   "promptVi": "Con nào là mèo?",
+   "img": "🐱",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐦"
+    },
+    {
+     "img": "🐱"
+    },
+    {
+     "img": "🐶"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "reader"
+}

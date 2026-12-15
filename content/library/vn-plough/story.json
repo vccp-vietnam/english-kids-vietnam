@@ -1,0 +1,197 @@
+{
+ "id": "vn-plough",
+ "pack": "lib-vn-plough",
+ "title": "Carving a Plough by the Road",
+ "titleVi": "Đẽo cày giữa đường",
+ "emoji": "🪓",
+ "level": "g2",
+ "origin": "Vietnamese fable \"Deo cay giua duong\"",
+ "originVi": "Truyện ngụ ngôn Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Listen to advice, but think for yourself. You can't please everyone!",
+  "vi": "Hãy lắng nghe góp ý, nhưng phải tự suy nghĩ. Không thể làm vừa lòng tất cả mọi người!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "plough",
+   "vi": "cái cày",
+   "img": "🪓",
+   "audio": "audio/w-plough.mp3"
+  },
+  {
+   "word": "wood",
+   "vi": "gỗ",
+   "img": "🪵",
+   "audio": "audio/w-wood.mp3"
+  },
+  {
+   "word": "advice",
+   "vi": "lời khuyên",
+   "img": "💬",
+   "audio": "audio/w-advice.mp3"
+  },
+  {
+   "word": "tall",
+   "vi": "cao",
+   "img": "⬆️",
+   "audio": "audio/w-tall.mp3"
+  },
+  {
+   "word": "short",
+   "vi": "thấp",
+   "img": "⬇️",
+   "audio": "audio/w-short.mp3"
+  },
+  {
+   "word": "think",
+   "vi": "suy nghĩ",
+   "img": "🤔",
+   "audio": "audio/w-think.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "👨 🪵+ 💰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A man spends all his money on good wood to make a plough.",
+     "vi": "Một anh nông dân bỏ hết vốn liếng mua gỗ tốt để đẽo cày.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👨 🪓 🪵 🛣️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He sits by the road and starts to carve.",
+     "vi": "Anh ngồi bên đường bắt đầu đẽo.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🧓 💬 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An old man says, \"Make it taller. It will be easier to use.\"",
+     "vi": "Một ông cụ bảo: \"Đẽo cao lên cho dễ cày.\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The man makes it taller.",
+     "vi": "Anh đẽo cao lên.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👩 💬 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A woman says, \"No, shorter is better!\" He makes it shorter.",
+     "vi": "Một bà bảo: \"Không, thấp hơn mới tốt!\" Anh đẽo thấp xuống.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🧑 💬 👨 🐘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A young man says, \"Make it huge, so elephants can pull it!\" He makes it huge.",
+     "vi": "Một chàng trai bảo: \"Đẽo thật to cho voi kéo!\" Anh đẽo thật to.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👨 🪵- 🪵- ~😭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Everyone has a different idea. At the end, the wood is just small, useless pieces.",
+     "vi": "Mỗi người một ý. Cuối cùng, khúc gỗ chỉ còn là những mẩu vụn vô dụng.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-plough-q1",
+   "type": "choice",
+   "prompt": "What does the man want to make?",
+   "promptVi": "Anh nông dân muốn làm gì?",
+   "img": "🪓",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A boat."
+    },
+    {
+     "text": "A chair."
+    },
+    {
+     "text": "A plough."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-plough-q2",
+   "type": "choice",
+   "prompt": "Why does he keep changing it?",
+   "promptVi": "Vì sao anh cứ đẽo đi đẽo lại?",
+   "img": "💬",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "He is bored."
+    },
+    {
+     "text": "It rains."
+    },
+    {
+     "text": "He follows everyone's advice."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-plough-q3",
+   "type": "choice",
+   "prompt": "What is left at the end?",
+   "promptVi": "Cuối cùng còn lại gì?",
+   "img": "🪵",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Small useless pieces."
+    },
+    {
+     "text": "A great plough."
+    },
+    {
+     "text": "A house."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "vn"
+}

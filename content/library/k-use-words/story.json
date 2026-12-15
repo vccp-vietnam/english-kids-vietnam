@@ -1,0 +1,191 @@
+{
+ "id": "k-use-words",
+ "pack": "lib-k-use-words",
+ "title": "Use Your Words",
+ "titleVi": "Hãy nói bằng lời",
+ "emoji": "💬",
+ "level": "k",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When you feel upset, use your words, not your hands.",
+  "vi": "Khi con bực bội, hãy nói bằng lời, đừng dùng tay.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "angry",
+   "vi": "tức giận",
+   "img": "😠",
+   "audio": "audio/w-angry.mp3"
+  },
+  {
+   "word": "push",
+   "vi": "xô đẩy",
+   "img": "✋",
+   "audio": "audio/w-push.mp3"
+  },
+  {
+   "word": "words",
+   "vi": "lời nói",
+   "img": "💬",
+   "audio": "audio/w-words.mp3"
+  },
+  {
+   "word": "share",
+   "vi": "chia sẻ",
+   "img": "🤝",
+   "audio": "audio/w-share.mp3"
+  },
+  {
+   "word": "calm",
+   "vi": "bình tĩnh",
+   "img": "😌",
+   "audio": "audio/w-calm.mp3"
+  },
+  {
+   "word": "breathe",
+   "vi": "hít thở",
+   "img": "🌬️",
+   "audio": "audio/w-breathe.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🧒 👦🏾 🧱 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo takes An's blocks. An feels angry!",
+     "vi": "Leo lấy khối gỗ của An. An thấy tức giận!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 ✋ ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An wants to push Leo. But he stops.",
+     "vi": "An muốn xô Leo. Nhưng bạn ấy dừng lại.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 🌬️ ~😌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He breathes in and out, slowly.",
+     "vi": "Bạn ấy hít vào, thở ra, thật chậm.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 💬 👦🏾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Leo, I am using those blocks. Can you wait, please?\"",
+     "vi": "\"Leo ơi, tớ đang dùng khối gỗ đó. Cậu đợi chút được không?\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 ~😳 🧱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Oh, sorry!\" says Leo. He gives the blocks back.",
+     "vi": "\"Ồ, xin lỗi nhé!\" Leo nói. Bạn ấy trả lại khối gỗ.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 👦🏾 🧱 🏰 ~🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then they build a tower together!",
+     "vi": "Rồi hai bạn cùng xây một tòa tháp!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-use-words-q1",
+   "type": "choice",
+   "prompt": "How does An feel?",
+   "promptVi": "An thấy thế nào?",
+   "img": "😠",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Sleepy."
+    },
+    {
+     "text": "Angry."
+    },
+    {
+     "text": "Hungry."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-use-words-q2",
+   "type": "choice",
+   "prompt": "What does An do to calm down?",
+   "promptVi": "An làm gì để bình tĩnh?",
+   "img": "🌬️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "He shouts."
+    },
+    {
+     "text": "He breathes slowly."
+    },
+    {
+     "text": "He pushes."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-use-words-q3",
+   "type": "choice",
+   "prompt": "What do they build together?",
+   "promptVi": "Hai bạn cùng xây gì?",
+   "img": "🏰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A boat."
+    },
+    {
+     "text": "A cake."
+    },
+    {
+     "text": "A tower."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "values"
+}

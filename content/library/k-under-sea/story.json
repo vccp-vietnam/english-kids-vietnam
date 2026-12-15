@@ -1,0 +1,191 @@
+{
+ "id": "k-under-sea",
+ "pack": "lib-k-under-sea",
+ "title": "Under the Sea",
+ "titleVi": "Dưới đáy biển",
+ "emoji": "🐠",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The sea is home to many friends. Keep it clean!",
+  "vi": "Biển là nhà của nhiều bạn nhỏ. Hãy giữ biển sạch!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "fish",
+   "vi": "con cá",
+   "img": "🐠",
+   "audio": "audio/w-fish.mp3"
+  },
+  {
+   "word": "crab",
+   "vi": "con cua",
+   "img": "🦀",
+   "audio": "audio/w-crab.mp3"
+  },
+  {
+   "word": "octopus",
+   "vi": "bạch tuộc",
+   "img": "🐙",
+   "audio": "audio/w-octopus.mp3"
+  },
+  {
+   "word": "whale",
+   "vi": "cá voi",
+   "img": "🐳",
+   "audio": "audio/w-whale.mp3"
+  },
+  {
+   "word": "turtle",
+   "vi": "con rùa",
+   "img": "🐢",
+   "audio": "audio/w-turtle.mp3"
+  },
+  {
+   "word": "starfish",
+   "vi": "sao biển",
+   "img": "⭐",
+   "audio": "audio/w-starfish.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "ocean",
+   "art": "🐠+ 🐠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I see a fish.",
+     "vi": "Con thấy một chú cá.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "ocean",
+   "art": "🦀+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I see a crab.",
+     "vi": "Con thấy một chú cua.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "ocean",
+   "art": "🐙+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I see an octopus.",
+     "vi": "Con thấy một chú bạch tuộc.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "ocean",
+   "art": "🐢+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I see a turtle.",
+     "vi": "Con thấy một chú rùa.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "ocean",
+   "art": "🐳+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I see a big whale!",
+     "vi": "Con thấy một chú cá voi to!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "ocean",
+   "art": "🐠 🦀 🐙 🐢 🐳 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hello, sea friends!",
+     "vi": "Xin chào các bạn biển!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-under-sea-q1",
+   "type": "choice",
+   "prompt": "Which one has eight arms?",
+   "promptVi": "Con nào có tám cái tay?",
+   "img": "🐙",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🦀"
+    },
+    {
+     "img": "🐙"
+    },
+    {
+     "img": "🐠"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-under-sea-q2",
+   "type": "choice",
+   "prompt": "Which one is very big?",
+   "promptVi": "Con nào rất to?",
+   "img": "🐳",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🦀"
+    },
+    {
+     "img": "🐠"
+    },
+    {
+     "img": "🐳"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-under-sea-q3",
+   "type": "choice",
+   "prompt": "Which one has a shell?",
+   "promptVi": "Con nào có mai?",
+   "img": "🐢",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐢"
+    },
+    {
+     "img": "🐙"
+    },
+    {
+     "img": "🐳"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "reader"
+}

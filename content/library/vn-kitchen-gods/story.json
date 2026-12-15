@@ -1,0 +1,191 @@
+{
+ "id": "vn-kitchen-gods",
+ "pack": "lib-vn-kitchen-gods",
+ "title": "The Kitchen Gods",
+ "titleVi": "Sự tích ông Công ông Táo",
+ "emoji": "🔥",
+ "level": "g3",
+ "origin": "Vietnamese folk tale \"Ong Cong ong Tao\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Keep a warm, honest home. Every year is a chance to look back and do better.",
+  "vi": "Hãy giữ mái ấm gia đình chân thành. Mỗi năm là dịp nhìn lại và làm tốt hơn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "kitchen",
+   "vi": "gian bếp",
+   "img": "🍳",
+   "audio": "audio/w-kitchen.mp3"
+  },
+  {
+   "word": "god",
+   "vi": "vị thần",
+   "img": "✨",
+   "audio": "audio/w-god.mp3"
+  },
+  {
+   "word": "carp",
+   "vi": "cá chép",
+   "img": "🐟",
+   "audio": "audio/w-carp.mp3"
+  },
+  {
+   "word": "heaven",
+   "vi": "thiên đình",
+   "img": "☁️",
+   "audio": "audio/w-heaven.mp3"
+  },
+  {
+   "word": "report",
+   "vi": "báo cáo",
+   "img": "📜",
+   "audio": "audio/w-report.mp3"
+  },
+  {
+   "word": "fire",
+   "vi": "bếp lửa",
+   "img": "🔥",
+   "audio": "audio/w-fire.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "👨 👩 👨 🔥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, there are three good people who love one another very much: one woman and two men.",
+     "vi": "Ngày xưa, có ba người tốt bụng rất thương yêu nhau: một người phụ nữ và hai người đàn ông.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🔥+ ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, there is a sad accident with a fire. All three are lost in the flames.",
+     "vi": "Một ngày nọ, xảy ra một tai nạn buồn với ngọn lửa. Cả ba người đều mất trong đám cháy.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "^☁️ 👑 ✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The Jade Emperor in heaven is moved by their love. He makes them the Kitchen Gods.",
+     "vi": "Ngọc Hoàng trên thiên đình cảm động trước tình nghĩa của họ. Ngài phong họ làm Táo Quân.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🔥 ✨ 🏠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Their job is to watch over every family's kitchen and home.",
+     "vi": "Nhiệm vụ của họ là trông coi gian bếp và mái nhà của mọi gia đình.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "art": "🐟+ ^☁️ ✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Every year, a week before Tet, they ride carp fish up to heaven. They report on each family's year.",
+     "vi": "Hằng năm, một tuần trước Tết, các ông cưỡi cá chép lên trời. Các ông báo cáo mọi việc của từng nhà trong năm.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "👧 👴 🐟 🐟 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On that day, many Vietnamese families release live carp into a river or lake to help them on their trip.",
+     "vi": "Vào ngày ấy, nhiều gia đình Việt thả cá chép sống xuống sông hồ để tiễn các ông lên trời.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-kitchen-gods-q1",
+   "type": "choice",
+   "prompt": "Who are the Kitchen Gods?",
+   "promptVi": "Táo Quân là ai?",
+   "img": "✨",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Three dragons."
+    },
+    {
+     "text": "Three people who loved one another."
+    },
+    {
+     "text": "Three kings."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-kitchen-gods-q2",
+   "type": "choice",
+   "prompt": "What do they ride to heaven?",
+   "promptVi": "Các ông cưỡi gì lên trời?",
+   "img": "🐟",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Carp fish."
+    },
+    {
+     "text": "Clouds."
+    },
+    {
+     "text": "Horses."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-kitchen-gods-q3",
+   "type": "choice",
+   "prompt": "When do they go to heaven?",
+   "promptVi": "Khi nào các ông lên trời?",
+   "img": "📅",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Every night."
+    },
+    {
+     "text": "A week before Tet."
+    },
+    {
+     "text": "On birthdays."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "vn"
+}

@@ -1,0 +1,203 @@
+{
+ "id": "so-countryside",
+ "pack": "lib-so-countryside",
+ "title": "A Trip to the Countryside",
+ "titleVi": "Về quê",
+ "emoji": "🌾",
+ "level": "g1",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The food on our table comes from the hard work of farmers. Thank them!",
+  "vi": "Thức ăn trên bàn đến từ công sức của người nông dân. Hãy biết ơn họ!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "countryside",
+   "vi": "miền quê",
+   "img": "🌾",
+   "audio": "audio/w-countryside.mp3"
+  },
+  {
+   "word": "farmer",
+   "vi": "nông dân",
+   "img": "👨‍🌾",
+   "audio": "audio/w-farmer.mp3"
+  },
+  {
+   "word": "rice",
+   "vi": "lúa gạo",
+   "img": "🌾",
+   "audio": "audio/w-rice.mp3"
+  },
+  {
+   "word": "buffalo",
+   "vi": "con trâu",
+   "img": "🐃",
+   "audio": "audio/w-buffalo.mp3"
+  },
+  {
+   "word": "chicken",
+   "vi": "con gà",
+   "img": "🐔",
+   "audio": "audio/w-chicken.mp3"
+  },
+  {
+   "word": "fresh",
+   "vi": "tươi",
+   "img": "🥬",
+   "audio": "audio/w-fresh.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "👧 🚌 🌾 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan takes the bus to the countryside to see Grandma Tư.",
+     "vi": "Lan đi xe buýt về quê thăm bà Tư.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🌾+ 🐃 👨‍🌾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She sees green rice fields and a big buffalo.",
+     "vi": "Bạn ấy thấy cánh đồng lúa xanh và một chú trâu to.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👨‍🌾 🌾 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Farmers work hard in the field.",
+     "vi": "Các bác nông dân làm việc chăm chỉ trên đồng.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐔 🐥 🐥 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the yard, a hen walks with her chicks.",
+     "vi": "Trong sân, gà mái dẫn đàn gà con đi dạo.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👧 👵 🥬 🥚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan helps Grandma pick vegetables and find eggs.",
+     "vi": "Lan giúp bà hái rau và nhặt trứng.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👧 👵 🍚 🥬 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At dinner, they eat rice and fresh vegetables.",
+     "vi": "Bữa tối, hai bà cháu ăn cơm với rau tươi.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👧 🍚 ~🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Thank you, farmers, for our food!\" says Lan.",
+     "vi": "\"Cảm ơn các bác nông dân đã làm ra thức ăn!\" Lan nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-countryside-q1",
+   "type": "choice",
+   "prompt": "How does Lan go to the countryside?",
+   "promptVi": "Lan về quê bằng gì?",
+   "img": "🚌",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "By plane."
+    },
+    {
+     "text": "By boat."
+    },
+    {
+     "text": "By bus."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-countryside-q2",
+   "type": "choice",
+   "prompt": "What animal does Lan see in the field?",
+   "promptVi": "Lan thấy con gì trên đồng?",
+   "img": "🐃",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A lion."
+    },
+    {
+     "text": "A buffalo."
+    },
+    {
+     "text": "A whale."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-countryside-q3",
+   "type": "choice",
+   "prompt": "Who does Lan thank?",
+   "promptVi": "Lan cảm ơn ai?",
+   "img": "👨‍🌾",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Doctors."
+    },
+    {
+     "text": "Farmers."
+    },
+    {
+     "text": "Pilots."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "social"
+}

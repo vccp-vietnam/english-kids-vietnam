@@ -1,0 +1,191 @@
+{
+ "id": "g1-bedroom",
+ "pack": "lib-g1-bedroom",
+ "title": "My Bedroom",
+ "titleVi": "Phòng ngủ của tớ",
+ "emoji": "🛏️",
+ "level": "g1",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A tidy room is a happy room.",
+  "vi": "Phòng gọn gàng là phòng vui vẻ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "bedroom",
+   "vi": "phòng ngủ",
+   "img": "🛏️",
+   "audio": "audio/w-bedroom.mp3"
+  },
+  {
+   "word": "lamp",
+   "vi": "đèn bàn",
+   "img": "💡",
+   "audio": "audio/w-lamp.mp3"
+  },
+  {
+   "word": "desk",
+   "vi": "bàn học",
+   "img": "🪑",
+   "audio": "audio/w-desk.mp3"
+  },
+  {
+   "word": "window",
+   "vi": "cửa sổ",
+   "img": "🪟",
+   "audio": "audio/w-window.mp3"
+  },
+  {
+   "word": "clock",
+   "vi": "đồng hồ",
+   "img": "⏰",
+   "audio": "audio/w-clock.mp3"
+  },
+  {
+   "word": "shelf",
+   "vi": "giá sách",
+   "img": "📚",
+   "audio": "audio/w-shelf.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👧 🛏️+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my bedroom. I love it!",
+     "vi": "Đây là phòng ngủ của tớ. Tớ rất thích nó!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🛏️+ 🧸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "My bed is soft. My teddy bear is on it.",
+     "vi": "Giường của tớ êm. Gấu bông nằm trên giường.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🪑 💡+ 📘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my desk. There is a lamp on it.",
+     "vi": "Đây là bàn học của tớ. Trên bàn có một cái đèn.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "📚+ 📕 📗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "My books are on the shelf.",
+     "vi": "Sách của tớ ở trên giá.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🪟+ ^☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I can see the sun from my window.",
+     "vi": "Tớ nhìn thấy mặt trời qua cửa sổ.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "⏰+ 👧 ~😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "My clock says it is time to sleep. Good night, room!",
+     "vi": "Đồng hồ báo đến giờ ngủ rồi. Chúc phòng ngủ ngon!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "g1-bedroom-q1",
+   "type": "choice",
+   "prompt": "Where is the teddy bear?",
+   "promptVi": "Gấu bông ở đâu?",
+   "img": "🧸",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Under the desk."
+    },
+    {
+     "text": "On the bed."
+    },
+    {
+     "text": "On the shelf."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g1-bedroom-q2",
+   "type": "choice",
+   "prompt": "What is on the desk?",
+   "promptVi": "Trên bàn học có gì?",
+   "img": "💡",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A cat."
+    },
+    {
+     "text": "A lamp."
+    },
+    {
+     "text": "A bed."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g1-bedroom-q3",
+   "type": "choice",
+   "prompt": "Where are the books?",
+   "promptVi": "Sách ở đâu?",
+   "img": "📚",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "In the window."
+    },
+    {
+     "text": "On the shelf."
+    },
+    {
+     "text": "On the bed."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "reader"
+}

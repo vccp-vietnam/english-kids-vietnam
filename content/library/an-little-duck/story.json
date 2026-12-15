@@ -1,0 +1,191 @@
+{
+ "id": "an-little-duck",
+ "pack": "lib-an-little-duck",
+ "title": "Little Duck Learns to Swim",
+ "titleVi": "Vịt con tập bơi",
+ "emoji": "🦆",
+ "level": "k",
+ "origin": "VietKids English Animal (original)",
+ "originVi": "Truyện động vật VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Being scared is okay. Try a little at a time, and you will get there!",
+  "vi": "Sợ cũng không sao. Thử từng chút một, rồi con sẽ làm được!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "duck",
+   "vi": "con vịt",
+   "img": "🦆",
+   "audio": "audio/w-duck.mp3"
+  },
+  {
+   "word": "swim",
+   "vi": "bơi",
+   "img": "🏊",
+   "audio": "audio/w-swim.mp3"
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "scared",
+   "vi": "sợ",
+   "img": "😨",
+   "audio": "audio/w-scared.mp3"
+  },
+  {
+   "word": "try",
+   "vi": "thử",
+   "img": "💪",
+   "audio": "audio/w-try.mp3"
+  },
+  {
+   "word": "mama",
+   "vi": "mẹ",
+   "img": "💕",
+   "audio": "audio/w-mama.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "🦆+ 🦆- 🦆- 🦆- 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mama Duck and her ducklings go to the river.",
+     "vi": "Vịt mẹ và đàn vịt con ra sông.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🦆- 🦆- 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Splash! Splash! The ducklings jump in.",
+     "vi": "Tõm! Tõm! Đàn vịt con nhảy xuống nước.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🦆- ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But Little Duck is scared. \"The water is too big!\"",
+     "vi": "Nhưng Vịt Út sợ. \"Nước to quá!\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🦆+ 🦆- ~💕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Just put one foot in,\" says Mama.",
+     "vi": "\"Con thử thò một chân thôi,\" mẹ nói.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🦆- 💧 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Little Duck puts one foot in. Then two feet.",
+     "vi": "Vịt Út thò một chân. Rồi hai chân.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🦆- 💧 🦆 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Paddle, paddle! \"Look, Mama! I can swim!\"",
+     "vi": "Quạt, quạt! \"Mẹ nhìn này! Con bơi được rồi!\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "an-little-duck-q1",
+   "type": "choice",
+   "prompt": "Who is scared?",
+   "promptVi": "Ai sợ?",
+   "img": "😨",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Little Duck."
+    },
+    {
+     "text": "The fish."
+    },
+    {
+     "text": "Mama Duck."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "an-little-duck-q2",
+   "type": "choice",
+   "prompt": "What does Mama say?",
+   "promptVi": "Mẹ nói gì?",
+   "img": "🦆",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Go home."
+    },
+    {
+     "text": "Just put one foot in."
+    },
+    {
+     "text": "Fly away."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "an-little-duck-q3",
+   "type": "choice",
+   "prompt": "What can Little Duck do at the end?",
+   "promptVi": "Cuối truyện Vịt Út làm được gì?",
+   "img": "💧",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Fly."
+    },
+    {
+     "text": "Sing."
+    },
+    {
+     "text": "Swim."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "animal"
+}

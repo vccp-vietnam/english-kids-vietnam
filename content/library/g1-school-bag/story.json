@@ -1,0 +1,203 @@
+{
+ "id": "g1-school-bag",
+ "pack": "lib-g1-school-bag",
+ "title": "In My School Bag",
+ "titleVi": "Trong cặp sách của tớ",
+ "emoji": "🎒",
+ "level": "g1",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Pack your bag the night before. Then you are ready for school!",
+  "vi": "Soạn cặp từ tối hôm trước. Thế là sẵn sàng đi học!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "bag",
+   "vi": "cặp sách",
+   "img": "🎒",
+   "audio": "audio/w-bag.mp3"
+  },
+  {
+   "word": "book",
+   "vi": "quyển sách",
+   "img": "📘",
+   "audio": "audio/w-book.mp3"
+  },
+  {
+   "word": "pencil",
+   "vi": "bút chì",
+   "img": "✏️",
+   "audio": "audio/w-pencil.mp3"
+  },
+  {
+   "word": "ruler",
+   "vi": "thước kẻ",
+   "img": "📏",
+   "audio": "audio/w-ruler.mp3"
+  },
+  {
+   "word": "eraser",
+   "vi": "cục tẩy",
+   "img": "🧽",
+   "audio": "audio/w-eraser.mp3"
+  },
+  {
+   "word": "crayon",
+   "vi": "bút sáp",
+   "img": "🖍️",
+   "audio": "audio/w-crayon.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "👦 🎒+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is my school bag. What is in it?",
+     "vi": "Đây là cặp sách của tớ. Trong cặp có gì nhỉ?",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "📘+ 📗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I have two books. A blue book and a green book.",
+     "vi": "Tớ có hai quyển sách. Một quyển xanh dương và một quyển xanh lá.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "✏️+ ✏️ ✏️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I have three pencils.",
+     "vi": "Tớ có ba cái bút chì.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "📏+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I have a ruler. It is long.",
+     "vi": "Tớ có một cái thước kẻ. Nó dài.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧽+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I have an eraser. It is small.",
+     "vi": "Tớ có một cục tẩy. Nó nhỏ.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🖍️ 🖍️ 🖍️ 🖍️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "And I have lots of crayons! Red, yellow, blue!",
+     "vi": "Và tớ có rất nhiều bút sáp! Đỏ, vàng, xanh!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦 🎒 🏫 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "My bag is ready. Let's go to school!",
+     "vi": "Cặp của tớ đã sẵn sàng. Đi học thôi!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "g1-school-bag-q1",
+   "type": "choice",
+   "prompt": "How many books are in the bag?",
+   "promptVi": "Trong cặp có mấy quyển sách?",
+   "img": "📘",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "1"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g1-school-bag-q2",
+   "type": "choice",
+   "prompt": "How many pencils are there?",
+   "promptVi": "Có mấy cái bút chì?",
+   "img": "✏️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "3"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g1-school-bag-q3",
+   "type": "choice",
+   "prompt": "Which one is long?",
+   "promptVi": "Cái nào dài?",
+   "img": "📏",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The eraser."
+    },
+    {
+     "text": "The crayon."
+    },
+    {
+     "text": "The ruler."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "reader"
+}

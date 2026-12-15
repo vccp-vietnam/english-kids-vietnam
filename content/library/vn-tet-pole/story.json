@@ -1,0 +1,221 @@
+{
+ "id": "vn-tet-pole",
+ "pack": "lib-vn-tet-pole",
+ "title": "The Tet Pole",
+ "titleVi": "Sự tích cây nêu ngày Tết",
+ "emoji": "🎋",
+ "level": "g2",
+ "origin": "Vietnamese folk tale \"Su tich cay neu\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Clever thinking can solve hard problems. Work together to protect your home.",
+  "vi": "Suy nghĩ thông minh có thể giải quyết việc khó. Hãy cùng nhau bảo vệ quê hương.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "pole",
+   "vi": "cây nêu",
+   "img": "🎋",
+   "audio": "audio/w-pole.mp3"
+  },
+  {
+   "word": "demon",
+   "vi": "con quỷ",
+   "img": "👹",
+   "audio": "audio/w-demon.mp3"
+  },
+  {
+   "word": "field",
+   "vi": "ruộng",
+   "img": "🌾",
+   "audio": "audio/w-field.mp3"
+  },
+  {
+   "word": "root",
+   "vi": "củ, rễ",
+   "img": "🥔",
+   "audio": "audio/w-root.mp3"
+  },
+  {
+   "word": "top",
+   "vi": "ngọn",
+   "img": "🌿",
+   "audio": "audio/w-top.mp3"
+  },
+  {
+   "word": "robe",
+   "vi": "áo cà sa",
+   "img": "🧥",
+   "audio": "audio/w-robe.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "👹+ 🌾 👨‍🌾 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, greedy demons own all the land. People must give them most of their crops.",
+     "vi": "Ngày xưa, quỷ chiếm hết đất đai. Người phải nộp cho quỷ gần hết hoa màu.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👴 ^✨ 👨‍🌾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A kind wise man helps the farmers.",
+     "vi": "Một ông Bụt hiền lành giúp người.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ask the demons: do they want the tops or the roots?\"",
+     "vi": "\"Hãy hỏi quỷ muốn lấy ngọn hay lấy gốc?\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👹 🌿 🥔 👨‍🌾 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The demons choose the tops. So the farmers plant sweet potatoes and keep the roots!",
+     "vi": "Quỷ đòi lấy ngọn. Người trồng khoai, giữ phần củ!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "👹 🥔 🌾 👨‍🌾 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next year, the demons choose the roots. So the farmers plant rice and keep the tops!",
+     "vi": "Năm sau, quỷ đòi lấy gốc. Người trồng lúa, giữ phần bông!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🎋+ 🧥 ^✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The demons are angry.",
+     "vi": "Quỷ tức giận.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The wise man says, \"Put up a tall bamboo pole with a robe on top.\"",
+     "vi": "Bụt bảo người dựng một cây tre cao, treo áo cà sa trên ngọn.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🧥+ 👹 🏃 ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The robe's shadow grows and grows. It covers all the land.",
+     "vi": "Bóng áo cà sa tỏa rộng, phủ kín đất đai.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The demons must go far away!",
+     "vi": "Quỷ phải bỏ đi thật xa!",
+     "audio": "audio/l09.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🎋 🧧 🏠 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today, some families still put up a Tet pole to keep bad luck away.",
+     "vi": "Ngày nay, nhiều nhà vẫn dựng cây nêu ngày Tết để xua điều xui rủi.",
+     "audio": "audio/l10.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-tet-pole-q1",
+   "type": "choice",
+   "prompt": "Who owns the land at first?",
+   "promptVi": "Lúc đầu ai chiếm đất?",
+   "img": "👹",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The king."
+    },
+    {
+     "text": "The farmers."
+    },
+    {
+     "text": "The demons."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-tet-pole-q2",
+   "type": "choice",
+   "prompt": "What do farmers plant when demons want the tops?",
+   "promptVi": "Khi quỷ đòi ngọn, người trồng gì?",
+   "img": "🥔",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Sweet potatoes."
+    },
+    {
+     "text": "Rice."
+    },
+    {
+     "text": "Flowers."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-tet-pole-q3",
+   "type": "choice",
+   "prompt": "What is on top of the pole?",
+   "promptVi": "Trên ngọn cây nêu treo gì?",
+   "img": "🧥",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A fish."
+    },
+    {
+     "text": "A robe."
+    },
+    {
+     "text": "A lantern."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "vn"
+}

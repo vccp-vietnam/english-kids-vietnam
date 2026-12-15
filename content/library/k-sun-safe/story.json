@@ -1,0 +1,191 @@
+{
+ "id": "k-sun-safe",
+ "pack": "lib-k-sun-safe",
+ "title": "Hats On in the Sun",
+ "titleVi": "Đội mũ khi trời nắng",
+ "emoji": "👒",
+ "level": "k",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Protect yourself from strong sun: hat, shade and water!",
+  "vi": "Bảo vệ mình khỏi nắng gắt: đội mũ, ngồi bóng râm và uống nước!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "sun",
+   "vi": "mặt trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3"
+  },
+  {
+   "word": "hat",
+   "vi": "cái mũ",
+   "img": "👒",
+   "audio": "audio/w-hat.mp3"
+  },
+  {
+   "word": "shade",
+   "vi": "bóng râm",
+   "img": "⛱️",
+   "audio": "audio/w-shade.mp3"
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "sunglasses",
+   "vi": "kính râm",
+   "img": "🕶️",
+   "audio": "audio/w-sunglasses.mp3"
+  },
+  {
+   "word": "hot",
+   "vi": "nóng",
+   "img": "🥵",
+   "audio": "audio/w-hot.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "beach",
+   "art": "^☀️+ 👧 👩 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan and Mom go to the beach. The sun is very hot.",
+     "vi": "Lan và mẹ đi biển. Nắng rất gắt.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "👧 👒+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Hat on!\" says Mom. Lan puts on her hat.",
+     "vi": "\"Đội mũ vào nhé!\" mẹ nói. Lan đội mũ.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "👧 🕶️+ ~😎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan wears her sunglasses too.",
+     "vi": "Lan đeo cả kính râm nữa.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "👧 💧 🥤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She drinks lots of water.",
+     "vi": "Bạn ấy uống thật nhiều nước.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "⛱️+ 👧 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At noon, they sit in the shade.",
+     "vi": "Buổi trưa, hai mẹ con ngồi trong bóng râm.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "👧 🏖️ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan has fun and stays safe in the sun!",
+     "vi": "Lan chơi vui và vẫn an toàn dưới nắng!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-sun-safe-q1",
+   "type": "choice",
+   "prompt": "What does Lan put on first?",
+   "promptVi": "Lan đội gì trước?",
+   "img": "👒",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A crown."
+    },
+    {
+     "text": "A helmet."
+    },
+    {
+     "text": "A hat."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-sun-safe-q2",
+   "type": "choice",
+   "prompt": "Where do they sit at noon?",
+   "promptVi": "Buổi trưa họ ngồi đâu?",
+   "img": "⛱️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "In the sea."
+    },
+    {
+     "text": "In the sun."
+    },
+    {
+     "text": "In the shade."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-sun-safe-q3",
+   "type": "choice",
+   "prompt": "What does Lan drink?",
+   "promptVi": "Lan uống gì?",
+   "img": "💧",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Water."
+    },
+    {
+     "text": "Nothing."
+    },
+    {
+     "text": "Soda."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "values"
+}

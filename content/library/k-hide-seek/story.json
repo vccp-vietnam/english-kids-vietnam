@@ -1,0 +1,191 @@
+{
+ "id": "k-hide-seek",
+ "pack": "lib-k-hide-seek",
+ "title": "Hide and Seek",
+ "titleVi": "Trốn tìm",
+ "emoji": "🙈",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Counting games are fun with friends!",
+  "vi": "Trò chơi đếm số vui hơn khi chơi cùng bạn!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "hide",
+   "vi": "trốn",
+   "img": "🙈",
+   "audio": "audio/w-hide.mp3"
+  },
+  {
+   "word": "seek",
+   "vi": "tìm",
+   "img": "🔍",
+   "audio": "audio/w-seek.mp3"
+  },
+  {
+   "word": "count",
+   "vi": "đếm",
+   "img": "🔢",
+   "audio": "audio/w-count.mp3"
+  },
+  {
+   "word": "behind",
+   "vi": "phía sau",
+   "img": "🔙",
+   "audio": "audio/w-behind.mp3"
+  },
+  {
+   "word": "under",
+   "vi": "bên dưới",
+   "img": "⬇️",
+   "audio": "audio/w-under.mp3"
+  },
+  {
+   "word": "found",
+   "vi": "tìm thấy",
+   "img": "🎉",
+   "audio": "audio/w-found.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👦🏾 🙈 🔢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo counts. One, two, three, four, five!",
+     "vi": "Leo đếm. Một, hai, ba, bốn, năm!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👦🏾 🔢 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Six, seven, eight, nine, ten! Ready or not!",
+     "vi": "Sáu, bảy, tám, chín, mười! Tớ đi tìm đây!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🛋️+ 👧- ~🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Is Lan behind the sofa? Yes! Found you!",
+     "vi": "Lan có sau ghế sofa không? Có! Thấy rồi nhé!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🛏️+ 🧒- ~🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Is An under the bed? Yes! Found you!",
+     "vi": "An có dưới gầm giường không? Có! Thấy rồi nhé!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🚪 ❓ 👦🏾 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Where is Mia?",
+     "vi": "Mia đâu nhỉ?",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "📦+ 👧🏼 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia is in the big box! Now it is Mia's turn.",
+     "vi": "Mia ở trong cái hộp to! Giờ đến lượt Mia đi tìm.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-hide-seek-q1",
+   "type": "choice",
+   "prompt": "Who counts?",
+   "promptVi": "Ai đếm?",
+   "img": "🔢",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Lan."
+    },
+    {
+     "text": "Mia."
+    },
+    {
+     "text": "Leo."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-hide-seek-q2",
+   "type": "choice",
+   "prompt": "Where is An?",
+   "promptVi": "An trốn ở đâu?",
+   "img": "🛏️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "In the box."
+    },
+    {
+     "text": "Behind the sofa."
+    },
+    {
+     "text": "Under the bed."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-hide-seek-q3",
+   "type": "choice",
+   "prompt": "Where is Mia?",
+   "promptVi": "Mia trốn ở đâu?",
+   "img": "📦",
+   "audio": "audio/l05.mp3",
+   "choices": [
+    {
+     "text": "In the tree."
+    },
+    {
+     "text": "In the big box."
+    },
+    {
+     "text": "Under the bed."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "reader"
+}

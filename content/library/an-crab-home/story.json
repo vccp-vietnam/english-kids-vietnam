@@ -1,0 +1,191 @@
+{
+ "id": "an-crab-home",
+ "pack": "lib-an-crab-home",
+ "title": "Little Crab's New Home",
+ "titleVi": "Ngôi nhà mới của cua nhỏ",
+ "emoji": "🦀",
+ "level": "k",
+ "origin": "VietKids English Animal (original)",
+ "originVi": "Truyện động vật VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When something doesn't fit anymore, it's time to grow and try something new.",
+  "vi": "Khi thứ gì không còn vừa nữa, đó là lúc lớn lên và thử điều mới.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "crab",
+   "vi": "con cua",
+   "img": "🦀",
+   "audio": "audio/w-crab.mp3"
+  },
+  {
+   "word": "shell",
+   "vi": "vỏ ốc",
+   "img": "🐚",
+   "audio": "audio/w-shell.mp3"
+  },
+  {
+   "word": "small",
+   "vi": "nhỏ",
+   "img": "🤏",
+   "audio": "audio/w-small.mp3"
+  },
+  {
+   "word": "big",
+   "vi": "to",
+   "img": "🐋",
+   "audio": "audio/w-big.mp3"
+  },
+  {
+   "word": "can",
+   "vi": "lon",
+   "img": "🥫",
+   "audio": "audio/w-can.mp3"
+  },
+  {
+   "word": "perfect",
+   "vi": "vừa vặn",
+   "img": "👌",
+   "audio": "audio/w-perfect.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "beach",
+   "art": "🦀 🐚- ~😣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Little Crab is growing. His shell is too small!",
+     "vi": "Cua nhỏ đang lớn. Vỏ ốc của bạn ấy chật quá!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "🦀 🐚+ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He finds a big shell. Too big!",
+     "vi": "Bạn ấy tìm thấy một vỏ ốc to. To quá!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "🦀 🥫 ~🚫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He finds a can. No! That is trash.",
+     "vi": "Bạn ấy thấy một cái lon. Không được! Đó là rác.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "🦀 🐚 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He finds a pretty shell. Is it just right?",
+     "vi": "Bạn ấy thấy một vỏ ốc xinh. Có vừa không nhỉ?",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "🦀 🐚 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In he goes. It's perfect!",
+     "vi": "Chui vào nào. Vừa khít luôn!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "beach",
+   "art": "🦀 🦀 🐟 ~🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Look at my new home!\" says Little Crab.",
+     "vi": "\"Nhìn nhà mới của tớ này!\" Cua nhỏ nói.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "an-crab-home-q1",
+   "type": "choice",
+   "prompt": "Why does Little Crab need a new shell?",
+   "promptVi": "Vì sao cua nhỏ cần vỏ mới?",
+   "img": "🦀",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He is cold."
+    },
+    {
+     "text": "He is sad."
+    },
+    {
+     "text": "His shell is too small."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "an-crab-home-q2",
+   "type": "choice",
+   "prompt": "What is the can?",
+   "promptVi": "Cái lon là gì?",
+   "img": "🥫",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Trash."
+    },
+    {
+     "text": "Food."
+    },
+    {
+     "text": "A home."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "an-crab-home-q3",
+   "type": "choice",
+   "prompt": "How is the last shell?",
+   "promptVi": "Vỏ ốc cuối cùng thế nào?",
+   "img": "🐚",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Too big."
+    },
+    {
+     "text": "Too small."
+    },
+    {
+     "text": "Perfect."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "animal"
+}

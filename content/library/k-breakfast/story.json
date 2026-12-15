@@ -1,0 +1,191 @@
+{
+ "id": "k-breakfast",
+ "pack": "lib-k-breakfast",
+ "title": "Yummy Breakfast",
+ "titleVi": "Bữa sáng ngon lành",
+ "emoji": "🍳",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A good breakfast gives you energy for the day!",
+  "vi": "Bữa sáng ngon cho con năng lượng cả ngày!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "breakfast",
+   "vi": "bữa sáng",
+   "img": "🍳",
+   "audio": "audio/w-breakfast.mp3"
+  },
+  {
+   "word": "egg",
+   "vi": "quả trứng",
+   "img": "🥚",
+   "audio": "audio/w-egg.mp3"
+  },
+  {
+   "word": "milk",
+   "vi": "sữa",
+   "img": "🥛",
+   "audio": "audio/w-milk.mp3"
+  },
+  {
+   "word": "bread",
+   "vi": "bánh mì",
+   "img": "🍞",
+   "audio": "audio/w-bread.mp3"
+  },
+  {
+   "word": "noodles",
+   "vi": "phở, mì",
+   "img": "🍜",
+   "audio": "audio/w-noodles.mp3"
+  },
+  {
+   "word": "banana",
+   "vi": "quả chuối",
+   "img": "🍌",
+   "audio": "audio/w-banana.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "🧒 🍳+ ^☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is time for breakfast!",
+     "vi": "Đến giờ ăn sáng rồi!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🥚+ 🍞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I eat an egg and some bread.",
+     "vi": "Con ăn một quả trứng và chút bánh mì.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🥛+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "I drink a glass of milk.",
+     "vi": "Con uống một cốc sữa.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "👴 🍜+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa eats a bowl of pho.",
+     "vi": "Ông ăn một bát phở.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🍌+ 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "My sister eats a banana.",
+     "vi": "Em gái con ăn một quả chuối.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "kitchen",
+   "art": "🧒 👴 👧 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Yum, yum! Now we are ready to go!",
+     "vi": "Ngon quá! Giờ cả nhà sẵn sàng đi thôi!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-breakfast-q1",
+   "type": "choice",
+   "prompt": "What does the child drink?",
+   "promptVi": "Bạn nhỏ uống gì?",
+   "img": "🥛",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Milk."
+    },
+    {
+     "text": "Juice."
+    },
+    {
+     "text": "Tea."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k-breakfast-q2",
+   "type": "choice",
+   "prompt": "What does Grandpa eat?",
+   "promptVi": "Ông ăn gì?",
+   "img": "🍜",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Cake."
+    },
+    {
+     "text": "Pho."
+    },
+    {
+     "text": "Rice."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "k-breakfast-q3",
+   "type": "choice",
+   "prompt": "What does the sister eat?",
+   "promptVi": "Em gái ăn gì?",
+   "img": "🍌",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "An egg."
+    },
+    {
+     "text": "A banana."
+    },
+    {
+     "text": "An apple."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "reader"
+}

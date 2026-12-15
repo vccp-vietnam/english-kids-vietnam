@@ -1,0 +1,209 @@
+{
+ "id": "vn-peacock-crow",
+ "pack": "lib-vn-peacock-crow",
+ "title": "The Peacock and the Crow",
+ "titleVi": "Sự tích con công và con quạ",
+ "emoji": "🦚",
+ "level": "k",
+ "origin": "Vietnamese folk tale \"Su tich con cong va con qua\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Take your time and do things carefully. Rushing can spoil everything!",
+  "vi": "Hãy từ từ làm cẩn thận. Vội vàng dễ hỏng việc!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "peacock",
+   "vi": "con công",
+   "img": "🦚",
+   "audio": "audio/w-peacock.mp3"
+  },
+  {
+   "word": "crow",
+   "vi": "con quạ",
+   "img": "🐦‍⬛",
+   "audio": "audio/w-crow.mp3"
+  },
+  {
+   "word": "paint",
+   "vi": "tô màu",
+   "img": "🎨",
+   "audio": "audio/w-paint.mp3"
+  },
+  {
+   "word": "feathers",
+   "vi": "lông",
+   "img": "🪶",
+   "audio": "audio/w-feathers.mp3"
+  },
+  {
+   "word": "rush",
+   "vi": "vội vàng",
+   "img": "⏩",
+   "audio": "audio/w-rush.mp3"
+  },
+  {
+   "word": "black",
+   "vi": "màu đen",
+   "img": "⚫",
+   "audio": "audio/w-black.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🦚 🐦‍⬛ ⚪ ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, Peacock and Crow are both white.",
+     "vi": "Ngày xưa, Công và Quạ đều có bộ lông trắng.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🎨+ 🦚 🐦‍⬛",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Let's paint each other,\" says Crow.",
+     "vi": "\"Mình tô màu cho nhau nhé,\" Quạ nói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐦‍⬛ 🎨 🦚+ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Crow paints Peacock slowly. Blue, green, gold!",
+     "vi": "Quạ tô cho Công thật chậm rãi. Xanh lam, xanh lục, vàng óng!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🦚+ ✨ ~😍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Peacock is so beautiful!",
+     "vi": "Công đẹp lộng lẫy!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🦚 ⚫ 🐦‍⬛ ~⏩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now it is Crow's turn. But Crow hears a party.",
+     "vi": "Giờ đến lượt Quạ. Nhưng Quạ nghe thấy có tiệc.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hurry! Just pour it all on me!\"",
+     "vi": "\"Nhanh lên! Cứ dội hết lên người tôi!\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🦚 ~😟 ⚫+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "So Peacock pours the black paint all over Crow. Splash!",
+     "vi": "Thế là Công dội cả lọ màu đen lên người Quạ. Ào!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐦‍⬛+ ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That is why crows are black today.",
+     "vi": "Vì thế mà ngày nay quạ có màu đen.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-peacock-crow-q1",
+   "type": "choice",
+   "prompt": "What color are they at first?",
+   "promptVi": "Lúc đầu chúng màu gì?",
+   "img": "🪶",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Red."
+    },
+    {
+     "text": "Black."
+    },
+    {
+     "text": "White."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-peacock-crow-q2",
+   "type": "choice",
+   "prompt": "How does Crow paint Peacock?",
+   "promptVi": "Quạ tô cho Công thế nào?",
+   "img": "🎨",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Very fast."
+    },
+    {
+     "text": "With mud."
+    },
+    {
+     "text": "Slowly and carefully."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-peacock-crow-q3",
+   "type": "choice",
+   "prompt": "Why is Crow black?",
+   "promptVi": "Vì sao Quạ màu đen?",
+   "img": "🐦‍⬛",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Crow likes black."
+    },
+    {
+     "text": "Crow was in a hurry."
+    },
+    {
+     "text": "It is night."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "vn"
+}

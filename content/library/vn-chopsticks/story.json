@@ -1,0 +1,197 @@
+{
+ "id": "vn-chopsticks",
+ "pack": "lib-vn-chopsticks",
+ "title": "The Bundle of Chopsticks",
+ "titleVi": "Câu chuyện bó đũa",
+ "emoji": "🥢",
+ "level": "g3",
+ "origin": "Vietnamese folk tale \"Cau chuyen bo dua\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Brothers and sisters must love and help each other. Together, we are strong.",
+  "vi": "Anh chị em phải thương yêu, đùm bọc nhau. Đoàn kết thì sẽ mạnh.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "chopsticks",
+   "vi": "đôi đũa",
+   "img": "🥢",
+   "audio": "audio/w-chopsticks.mp3"
+  },
+  {
+   "word": "bundle",
+   "vi": "bó",
+   "img": "🪢",
+   "audio": "audio/w-bundle.mp3"
+  },
+  {
+   "word": "break",
+   "vi": "bẻ gãy",
+   "img": "💥",
+   "audio": "audio/w-break.mp3"
+  },
+  {
+   "word": "together",
+   "vi": "cùng nhau",
+   "img": "🤝",
+   "audio": "audio/w-together.mp3"
+  },
+  {
+   "word": "quarrel",
+   "vi": "cãi nhau",
+   "img": "😠",
+   "audio": "audio/w-quarrel.mp3"
+  },
+  {
+   "word": "father",
+   "vi": "người cha",
+   "img": "👴",
+   "audio": "audio/w-father.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👦 👦 👧 👧 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An old father has several children. They are grown up, but they always quarrel.",
+     "vi": "Một ông cụ có mấy người con. Các con đã lớn nhưng hay va chạm, cãi cọ.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👴 🥢+ 🪢 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, he calls them together. He puts a bundle of chopsticks on the table, tied with a string.",
+     "vi": "Một hôm, ông gọi các con lại. Ông đặt lên bàn một bó đũa buộc chặt.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👦 🥢 ~😣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Whoever can break this bundle gets a bag of gold,\" he says.",
+     "vi": "\"Ai bẻ gãy được bó đũa này, cha thưởng cho một túi vàng,\" ông nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Each child tries as hard as they can. Nobody can break it.",
+     "vi": "Từng người cố hết sức. Không ai bẻ gãy được.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👴 🥢 💥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then the father unties the bundle. He breaks the chopsticks one by one, easily. Snap, snap, snap!",
+     "vi": "Người cha cởi bó đũa ra. Ông bẻ từng chiếc một cách dễ dàng. Rắc, rắc, rắc!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👴 👦 👦 👧 👧 ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Alone, each of you is weak, like one chopstick. Together, you are strong, like the bundle.\"",
+     "vi": "\"Đứng riêng lẻ, các con yếu như từng chiếc đũa. Đoàn kết lại, các con mạnh như cả bó đũa.\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👦 👦 👧 👧 🤝 ~💕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The children understand. From that day, they help each other.",
+     "vi": "Các con hiểu ra. Từ đó, họ thương yêu, giúp đỡ nhau.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-chopsticks-q1",
+   "type": "choice",
+   "prompt": "Can the children break the bundle?",
+   "promptVi": "Các con có bẻ gãy được bó đũa không?",
+   "img": "🪢",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Only the youngest."
+    },
+    {
+     "text": "No."
+    },
+    {
+     "text": "Yes, easily."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-chopsticks-q2",
+   "type": "choice",
+   "prompt": "How does the father break them?",
+   "promptVi": "Người cha bẻ đũa thế nào?",
+   "img": "🥢",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "With an axe."
+    },
+    {
+     "text": "One by one."
+    },
+    {
+     "text": "All at once."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-chopsticks-q3",
+   "type": "choice",
+   "prompt": "What is the lesson?",
+   "promptVi": "Bài học là gì?",
+   "img": "🤝",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Together we are strong."
+    },
+    {
+     "text": "Gold is best."
+    },
+    {
+     "text": "Chopsticks are weak."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "vn"
+}

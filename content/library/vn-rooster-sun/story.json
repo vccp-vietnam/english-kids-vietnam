@@ -1,0 +1,203 @@
+{
+ "id": "vn-rooster-sun",
+ "pack": "lib-vn-rooster-sun",
+ "title": "The Rooster Calls the Sun",
+ "titleVi": "Gà trống gọi Mặt Trời",
+ "emoji": "🐓",
+ "level": "k",
+ "origin": "Vietnamese folk tale (Hmong legend)",
+ "originVi": "Truyện cổ tích Việt Nam (dân tộc Mông)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A kind, clear voice can bring light back to the world.",
+  "vi": "Một giọng nói hiền hòa, rõ ràng có thể mang ánh sáng trở lại.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rooster",
+   "vi": "gà trống",
+   "img": "🐓",
+   "audio": "audio/w-rooster.mp3"
+  },
+  {
+   "word": "sun",
+   "vi": "Mặt Trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3"
+  },
+  {
+   "word": "hide",
+   "vi": "trốn",
+   "img": "🙈",
+   "audio": "audio/w-hide.mp3"
+  },
+  {
+   "word": "call",
+   "vi": "gọi",
+   "img": "📣",
+   "audio": "audio/w-call.mp3"
+  },
+  {
+   "word": "dark",
+   "vi": "tối",
+   "img": "🌑",
+   "audio": "audio/w-dark.mp3"
+  },
+  {
+   "word": "crow",
+   "vi": "gáy",
+   "img": "🎵",
+   "audio": "audio/w-crow.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "^☀️+ 🔥 ~😰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, there are too many suns. It is too hot!",
+     "vi": "Ngày xưa, trên trời có quá nhiều mặt trời. Nóng quá!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "^🌑 ⛰️+ 🙈",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The last sun is scared. It hides behind the mountains.",
+     "vi": "Mặt Trời cuối cùng sợ hãi. Nó trốn sau núi.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🌑 🧑 🐘 🐅 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now it is dark and cold. Nobody can see!",
+     "vi": "Giờ trời tối và lạnh. Chẳng ai nhìn thấy gì!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🐅 🐮 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tiger roars. Cow moos. The sun does not come.",
+     "vi": "Hổ gầm. Bò rống. Mặt Trời không ra.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "night",
+   "art": "🐓+ 🎵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Rooster sings, \"Cock-a-doodle-doo! Please come out!\"",
+     "vi": "Rồi Gà Trống cất tiếng gáy: \"Ò ó o! Mặt Trời ơi, ra đi!\"",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "^☀️ 🐓 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "His voice is so sweet. The sun peeks out.",
+     "vi": "Tiếng gáy ngọt ngào quá. Mặt Trời ló ra.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "hill",
+   "art": "^☀️+ 🐓 🧑 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now every morning, Rooster calls the sun to wake up!",
+     "vi": "Từ đó, sáng nào Gà Trống cũng gọi Mặt Trời thức dậy!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-rooster-sun-q1",
+   "type": "choice",
+   "prompt": "Where does the sun hide?",
+   "promptVi": "Mặt Trời trốn ở đâu?",
+   "img": "☀️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Behind the mountains."
+    },
+    {
+     "text": "In the sea."
+    },
+    {
+     "text": "In a box."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-rooster-sun-q2",
+   "type": "choice",
+   "prompt": "Who calls the sun out?",
+   "promptVi": "Ai gọi được Mặt Trời ra?",
+   "img": "🐓",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🐓"
+    },
+    {
+     "img": "🐮"
+    },
+    {
+     "img": "🐅"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-rooster-sun-q3",
+   "type": "choice",
+   "prompt": "When does Rooster call the sun?",
+   "promptVi": "Gà Trống gọi Mặt Trời lúc nào?",
+   "img": "🌅",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Every morning."
+    },
+    {
+     "text": "Never."
+    },
+    {
+     "text": "Every night."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "vn"
+}

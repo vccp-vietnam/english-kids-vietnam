@@ -1,0 +1,209 @@
+{
+ "id": "vn-white-daisy",
+ "pack": "lib-vn-white-daisy",
+ "title": "The White Daisy",
+ "titleVi": "Sự tích hoa cúc trắng",
+ "emoji": "🌼",
+ "level": "g2",
+ "origin": "Vietnamese folk tale \"Su tich hoa cuc trang\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Love and clever care can do wonderful things for our family.",
+  "vi": "Tình yêu thương và sự khéo léo có thể làm nên điều kỳ diệu cho gia đình.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "daisy",
+   "vi": "hoa cúc",
+   "img": "🌼",
+   "audio": "audio/w-daisy.mp3"
+  },
+  {
+   "word": "petal",
+   "vi": "cánh hoa",
+   "img": "🌸",
+   "audio": "audio/w-petal.mp3"
+  },
+  {
+   "word": "sick",
+   "vi": "ốm",
+   "img": "🤒",
+   "audio": "audio/w-sick.mp3"
+  },
+  {
+   "word": "mother",
+   "vi": "người mẹ",
+   "img": "👩",
+   "audio": "audio/w-mother.mp3"
+  },
+  {
+   "word": "doctor",
+   "vi": "thầy thuốc",
+   "img": "🧓",
+   "audio": "audio/w-doctor.mp3"
+  },
+  {
+   "word": "year",
+   "vi": "năm",
+   "img": "📅",
+   "audio": "audio/w-year.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "👩 🛏️ 👧 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A poor girl lives with her mother. One day, her mother gets very sick.",
+     "vi": "Có một cô bé nghèo sống với mẹ. Một hôm, mẹ cô bị ốm nặng.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "👧 🧓 ~🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The girl walks far to find a wise old man. \"Please help my mother!\"",
+     "vi": "Cô bé đi thật xa tìm một ông cụ thông thái. \"Xin ông cứu mẹ cháu!\"",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🧓 🌼+ 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He gives her a flower with five petals.",
+     "vi": "Ông đưa cho cô một bông hoa có năm cánh.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Each petal is one more year for your mother,\" he says.",
+     "vi": "\"Mỗi cánh hoa là thêm một năm sống cho mẹ cháu,\" ông nói.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👧 🌼 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Only five years?\" The girl wants her mother to live much longer.",
+     "vi": "\"Chỉ năm năm thôi sao?\" Cô bé muốn mẹ sống lâu hơn nữa.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👧 🌼+ ✂️ ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "So she gently tears each petal into many thin strips.",
+     "vi": "Cô bé khéo léo xé mỗi cánh hoa thành thật nhiều sợi nhỏ.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🌼+ ✨ 👧 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now the flower has too many petals to count!",
+     "vi": "Giờ bông hoa có nhiều cánh đến không đếm xuể!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "👩 👧 🏠 ~💕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Her mother gets well and lives for many, many years. That flower is the white daisy.",
+     "vi": "Mẹ cô khỏi bệnh và sống thêm rất nhiều năm. Bông hoa ấy chính là hoa cúc trắng.",
+     "audio": "audio/l08.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-white-daisy-q1",
+   "type": "choice",
+   "prompt": "How many petals does the flower have first?",
+   "promptVi": "Lúc đầu bông hoa có mấy cánh?",
+   "img": "🌸",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "10"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-white-daisy-q2",
+   "type": "choice",
+   "prompt": "What does each petal mean?",
+   "promptVi": "Mỗi cánh hoa có ý nghĩa gì?",
+   "img": "📅",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "One more song."
+    },
+    {
+     "text": "One more year."
+    },
+    {
+     "text": "One more coin."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-white-daisy-q3",
+   "type": "choice",
+   "prompt": "What does the girl do to the petals?",
+   "promptVi": "Cô bé làm gì với cánh hoa?",
+   "img": "✂️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Tears them into thin strips."
+    },
+    {
+     "text": "Throws them away."
+    },
+    {
+     "text": "Eats them."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "vn"
+}

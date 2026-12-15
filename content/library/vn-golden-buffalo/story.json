@@ -1,0 +1,203 @@
+{
+ "id": "vn-golden-buffalo",
+ "pack": "lib-vn-golden-buffalo",
+ "title": "The Golden Buffalo of West Lake",
+ "titleVi": "Trâu vàng Hồ Tây",
+ "emoji": "🐃",
+ "level": "g3",
+ "origin": "Vietnamese legend \"Trau vang Ho Tay\"",
+ "originVi": "Truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Many places have a story. Learn the legends of your own city!",
+  "vi": "Mỗi nơi đều có câu chuyện riêng. Hãy tìm hiểu truyền thuyết của thành phố mình!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "buffalo",
+   "vi": "con trâu",
+   "img": "🐃",
+   "audio": "audio/w-buffalo.mp3"
+  },
+  {
+   "word": "gold",
+   "vi": "vàng",
+   "img": "🥇",
+   "audio": "audio/w-gold.mp3"
+  },
+  {
+   "word": "bell",
+   "vi": "chuông",
+   "img": "🔔",
+   "audio": "audio/w-bell.mp3"
+  },
+  {
+   "word": "lake",
+   "vi": "cái hồ",
+   "img": "🏞️",
+   "audio": "audio/w-lake.mp3"
+  },
+  {
+   "word": "monk",
+   "vi": "nhà sư",
+   "img": "🧘",
+   "audio": "audio/w-monk.mp3"
+  },
+  {
+   "word": "sound",
+   "vi": "âm thanh",
+   "img": "🎵",
+   "audio": "audio/w-sound.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🧘 🎒 ⛵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, a wise monk travels far to the north. He asks the emperor there for a little bronze.",
+     "vi": "Ngày xưa, một nhà sư tài giỏi sang phương Bắc. Ngài xin nhà vua ở đó một ít đồng.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🧘 🎒+ ✨ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "His bag is magic. It holds all the bronze in that kingdom!",
+     "vi": "Chiếc túi của ngài có phép lạ. Nó đựng được hết đồng của cả nước ấy!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🔔+ 🧘 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back home, he makes a giant bell. When it rings, the sound travels very, very far.",
+     "vi": "Về nước, ngài đúc một quả chuông khổng lồ. Khi chuông ngân, tiếng vang đi rất, rất xa.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐃+ 🥇 🎵 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Far away, a golden buffalo calf hears the bell. It thinks its mother is calling!",
+     "vi": "Ở xa, một chú nghé vàng nghe tiếng chuông. Nó tưởng mẹ đang gọi!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐃 💨 🌀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It runs toward the sound. It runs around and around, stamping the ground.",
+     "vi": "Nghé chạy theo tiếng chuông. Nó chạy vòng quanh, vòng quanh, giẫm nát mặt đất.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🏞️+ 🐃 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The ground sinks and fills with water. That is how the big lake is made.",
+     "vi": "Đất lún xuống và ngập nước. Thế là thành một cái hồ lớn.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "art": "🏞️ 🏙️ 🌅 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today, this lake is West Lake in Ha Noi. People still tell the story of the golden buffalo.",
+     "vi": "Ngày nay, cái hồ ấy là Hồ Tây ở Hà Nội. Người ta vẫn kể chuyện trâu vàng.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-golden-buffalo-q1",
+   "type": "choice",
+   "prompt": "What does the monk make?",
+   "promptVi": "Nhà sư đúc gì?",
+   "img": "🔔",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A giant bell."
+    },
+    {
+     "text": "A statue."
+    },
+    {
+     "text": "A boat."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-golden-buffalo-q2",
+   "type": "choice",
+   "prompt": "Why does the golden buffalo run?",
+   "promptVi": "Vì sao trâu vàng chạy?",
+   "img": "🐃",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It is hungry."
+    },
+    {
+     "text": "It is scared of a tiger."
+    },
+    {
+     "text": "It thinks its mother is calling."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-golden-buffalo-q3",
+   "type": "choice",
+   "prompt": "Which lake is this?",
+   "promptVi": "Đó là hồ nào?",
+   "img": "🏞️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "West Lake in Ha Noi."
+    },
+    {
+     "text": "Ha Long Bay."
+    },
+    {
+     "text": "Ba Be Lake."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "vn"
+}

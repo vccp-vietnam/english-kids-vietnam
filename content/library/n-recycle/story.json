@@ -1,0 +1,203 @@
+{
+ "id": "n-recycle",
+ "pack": "lib-n-recycle",
+ "title": "Reuse and Recycle",
+ "titleVi": "Tái sử dụng và tái chế",
+ "emoji": "♻️",
+ "level": "g1",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Less trash means a cleaner Earth. Reuse, recycle and say no to waste!",
+  "vi": "Ít rác hơn là Trái Đất sạch hơn. Hãy tái sử dụng, tái chế và nói không với lãng phí!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "trash",
+   "vi": "rác",
+   "img": "🗑️",
+   "audio": "audio/w-trash.mp3"
+  },
+  {
+   "word": "bottle",
+   "vi": "chai",
+   "img": "🍾",
+   "audio": "audio/w-bottle.mp3"
+  },
+  {
+   "word": "paper",
+   "vi": "giấy",
+   "img": "📄",
+   "audio": "audio/w-paper.mp3"
+  },
+  {
+   "word": "reuse",
+   "vi": "tái sử dụng",
+   "img": "🔁",
+   "audio": "audio/w-reuse.mp3"
+  },
+  {
+   "word": "recycle",
+   "vi": "tái chế",
+   "img": "♻️",
+   "audio": "audio/w-recycle.mp3"
+  },
+  {
+   "word": "Earth",
+   "vi": "Trái Đất",
+   "img": "🌍",
+   "audio": "audio/w-earth.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👦🏾 🗑️+ ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo's trash bin is full. Bottles, paper, boxes!",
+     "vi": "Thùng rác nhà Leo đầy rồi. Chai, giấy, hộp!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👩‍🔬 👦🏾 ♻️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Wait! Many things can be used again,\" says Dr. Kim.",
+     "vi": "\"Khoan đã! Nhiều thứ có thể dùng lại được,\" dì Kim nói.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🥤 🪴+ 👦🏾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They make a flower pot from a plastic bottle.",
+     "vi": "Hai dì cháu làm chậu hoa từ chai nhựa.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "📦 🚗 👦🏾 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo makes a toy car from a box.",
+     "vi": "Leo làm một chiếc ô tô đồ chơi từ cái hộp.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "♻️+ 📄 🍾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Paper and cans go in the recycling bin. They become new things!",
+     "vi": "Giấy và lon cho vào thùng tái chế. Chúng sẽ thành đồ mới!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🛍️ 👦🏾 👩‍🔬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At the market, they bring their own bags.",
+     "vi": "Đi chợ, hai dì cháu mang theo túi riêng.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🌍+ 👦🏾 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Less trash. A happy Earth!\" says Leo.",
+     "vi": "\"Ít rác hơn. Trái Đất vui hơn!\" Leo nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-recycle-q1",
+   "type": "choice",
+   "prompt": "What do they make from a bottle?",
+   "promptVi": "Họ làm gì từ chai nhựa?",
+   "img": "🍾",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A flower pot."
+    },
+    {
+     "text": "A cake."
+    },
+    {
+     "text": "A hat."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-recycle-q2",
+   "type": "choice",
+   "prompt": "What does Leo make from a box?",
+   "promptVi": "Leo làm gì từ cái hộp?",
+   "img": "📦",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A toy car."
+    },
+    {
+     "text": "A shoe."
+    },
+    {
+     "text": "A boat."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-recycle-q3",
+   "type": "choice",
+   "prompt": "What do they bring to the market?",
+   "promptVi": "Họ mang gì đi chợ?",
+   "img": "🛍️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Trash."
+    },
+    {
+     "text": "Their own bags."
+    },
+    {
+     "text": "A dog."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "nature"
+}

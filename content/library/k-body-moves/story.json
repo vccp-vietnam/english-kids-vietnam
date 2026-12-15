@@ -1,0 +1,191 @@
+{
+ "id": "k-body-moves",
+ "pack": "lib-k-body-moves",
+ "title": "Clap and Stamp!",
+ "titleVi": "Vỗ tay và dậm chân!",
+ "emoji": "👏",
+ "level": "k",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Moving your body is fun and healthy!",
+  "vi": "Vận động cơ thể vừa vui vừa khỏe!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "clap",
+   "vi": "vỗ tay",
+   "img": "👏",
+   "audio": "audio/w-clap.mp3"
+  },
+  {
+   "word": "stamp",
+   "vi": "dậm chân",
+   "img": "🦶",
+   "audio": "audio/w-stamp.mp3"
+  },
+  {
+   "word": "wave",
+   "vi": "vẫy tay",
+   "img": "👋",
+   "audio": "audio/w-wave.mp3"
+  },
+  {
+   "word": "nod",
+   "vi": "gật đầu",
+   "img": "🙂",
+   "audio": "audio/w-nod.mp3"
+  },
+  {
+   "word": "jump",
+   "vi": "nhảy",
+   "img": "🦘",
+   "audio": "audio/w-jump.mp3"
+  },
+  {
+   "word": "spin",
+   "vi": "xoay vòng",
+   "img": "🌀",
+   "audio": "audio/w-spin.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🧒 👏+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Clap your hands!",
+     "vi": "Vỗ tay nào!",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 🦶+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Stamp your feet!",
+     "vi": "Dậm chân nào!",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 👋+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Wave your arms!",
+     "vi": "Vẫy tay nào!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 🙂+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nod your head!",
+     "vi": "Gật đầu nào!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 🦘+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jump up high!",
+     "vi": "Nhảy thật cao!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "🧒 👧 👦🏾 🌀 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Spin around and sit down!",
+     "vi": "Xoay một vòng rồi ngồi xuống!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "k-body-moves-q1",
+   "type": "choice",
+   "prompt": "What do you clap?",
+   "promptVi": "Con vỗ cái gì?",
+   "img": "👏",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Your feet."
+    },
+    {
+     "text": "Your head."
+    },
+    {
+     "text": "Your hands."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "k-body-moves-q2",
+   "type": "choice",
+   "prompt": "What do you stamp?",
+   "promptVi": "Con dậm cái gì?",
+   "img": "🦶",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Your feet."
+    },
+    {
+     "text": "Your hands."
+    },
+    {
+     "text": "Your nose."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k-body-moves-q3",
+   "type": "choice",
+   "prompt": "What do you nod?",
+   "promptVi": "Con gật cái gì?",
+   "img": "🙂",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Your head."
+    },
+    {
+     "text": "Your arms."
+    },
+    {
+     "text": "Your feet."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "reader"
+}

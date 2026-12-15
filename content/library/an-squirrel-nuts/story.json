@@ -1,0 +1,203 @@
+{
+ "id": "an-squirrel-nuts",
+ "pack": "lib-an-squirrel-nuts",
+ "title": "Squirrel Saves Nuts",
+ "titleVi": "Sóc để dành hạt dẻ",
+ "emoji": "🐿️",
+ "level": "g1",
+ "origin": "VietKids English Animal (original)",
+ "originVi": "Truyện động vật VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Plan ahead and save a little for later. And always share with friends in need.",
+  "vi": "Hãy biết lo xa và để dành cho sau này. Và luôn chia sẻ với bạn bè khi họ cần.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "squirrel",
+   "vi": "con sóc",
+   "img": "🐿️",
+   "audio": "audio/w-squirrel.mp3"
+  },
+  {
+   "word": "nut",
+   "vi": "hạt dẻ",
+   "img": "🌰",
+   "audio": "audio/w-nut.mp3"
+  },
+  {
+   "word": "save",
+   "vi": "để dành",
+   "img": "📦",
+   "audio": "audio/w-save.mp3"
+  },
+  {
+   "word": "hole",
+   "vi": "cái hốc",
+   "img": "🕳️",
+   "audio": "audio/w-hole.mp3"
+  },
+  {
+   "word": "winter",
+   "vi": "mùa đông",
+   "img": "⛄",
+   "audio": "audio/w-winter.mp3"
+  },
+  {
+   "word": "share",
+   "vi": "chia sẻ",
+   "img": "🤝",
+   "audio": "audio/w-share.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🐿️ 🌰 🌰 🌳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is autumn. Squirrel finds lots of nuts.",
+     "vi": "Trời đã sang thu. Sóc tìm được thật nhiều hạt dẻ.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐿️ 🌰 ~😋 🐦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She eats one. \"Yum!\" Then she hides the rest in a hole.",
+     "vi": "Sóc ăn một hạt. \"Ngon!\" Rồi sóc giấu số còn lại vào một cái hốc.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐇 🐿️ ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why don't you eat them all?\" asks Rabbit.",
+     "vi": "\"Sao cậu không ăn hết đi?\" Thỏ hỏi.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "forest",
+   "art": "🐿️ ~😊 ⛄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Winter is coming. There will be no nuts then,\" says Squirrel.",
+     "vi": "\"Mùa đông sắp đến. Lúc đó sẽ không còn hạt dẻ,\" Sóc nói.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "⛄ 🌳 🐇 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Winter comes. Snow covers the ground. Rabbit is hungry.",
+     "vi": "Mùa đông đến. Tuyết phủ kín mặt đất. Thỏ đói bụng.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "🐿️ 🌰 🐇 ~🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Squirrel opens her hole. \"Here, have some nuts!\"",
+     "vi": "Sóc mở hốc ra. \"Đây, cậu ăn ít hạt dẻ này!\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "art": "🐿️ 🐇 🌰 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Thank you! Next autumn, I will save food too,\" says Rabbit.",
+     "vi": "\"Cảm ơn cậu! Mùa thu tới, tớ cũng sẽ để dành thức ăn,\" Thỏ nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "an-squirrel-nuts-q1",
+   "type": "choice",
+   "prompt": "Where does Squirrel hide the nuts?",
+   "promptVi": "Sóc giấu hạt dẻ ở đâu?",
+   "img": "🕳️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "In the river."
+    },
+    {
+     "text": "In a hole."
+    },
+    {
+     "text": "In a car."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "an-squirrel-nuts-q2",
+   "type": "choice",
+   "prompt": "Why does Squirrel save nuts?",
+   "promptVi": "Vì sao Sóc để dành hạt dẻ?",
+   "img": "⛄",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Winter is coming."
+    },
+    {
+     "text": "She is full."
+    },
+    {
+     "text": "She is sad."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "an-squirrel-nuts-q3",
+   "type": "choice",
+   "prompt": "What does Squirrel do in winter?",
+   "promptVi": "Mùa đông Sóc làm gì?",
+   "img": "🤝",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "She hides."
+    },
+    {
+     "text": "She shares nuts with Rabbit."
+    },
+    {
+     "text": "She sleeps all day."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "animal"
+}

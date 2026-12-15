@@ -1,0 +1,203 @@
+{
+ "id": "vn-mouse-wedding",
+ "pack": "lib-vn-mouse-wedding",
+ "title": "The Mouse Looks for the Strongest",
+ "titleVi": "Chuột tìm chồng",
+ "emoji": "🐭",
+ "level": "k",
+ "origin": "Vietnamese folk tale \"Chuot tim chong\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Everyone has strengths and weaknesses. Be proud of who you are!",
+  "vi": "Ai cũng có điểm mạnh và điểm yếu. Hãy tự hào là chính mình!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "mouse",
+   "vi": "con chuột",
+   "img": "🐭",
+   "audio": "audio/w-mouse.mp3"
+  },
+  {
+   "word": "strong",
+   "vi": "mạnh",
+   "img": "💪",
+   "audio": "audio/w-strong.mp3"
+  },
+  {
+   "word": "sun",
+   "vi": "Mặt Trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3"
+  },
+  {
+   "word": "cloud",
+   "vi": "đám mây",
+   "img": "☁️",
+   "audio": "audio/w-cloud.mp3"
+  },
+  {
+   "word": "wind",
+   "vi": "gió",
+   "img": "🌬️",
+   "audio": "audio/w-wind.mp3"
+  },
+  {
+   "word": "wall",
+   "vi": "bức tường",
+   "img": "🧱",
+   "audio": "audio/w-wall.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🐭+ 🐭 🐭- ~💕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mama and Papa Mouse want the strongest friend for their daughter.",
+     "vi": "Bố mẹ Chuột muốn tìm người mạnh nhất để kết bạn trăm năm với con gái.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^☀️+ 🐭 ~🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Sun, you are the strongest!\" \"No. Cloud can cover me.\"",
+     "vi": "\"Ông Mặt Trời mạnh nhất!\" \"Không. Mây che được ta.\"",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "^☁️+ 🐭 ~🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Cloud, you are the strongest!\" \"No. Wind can blow me away.\"",
+     "vi": "\"Ông Mây mạnh nhất!\" \"Không. Gió thổi bay được ta.\"",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🌬️+ 🐭 ~🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Wind, you are the strongest!\" \"No. Wall can stop me.\"",
+     "vi": "\"Ông Gió mạnh nhất!\" \"Không. Tường chặn được ta.\"",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🧱+ 🐭 ~🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Wall, you are the strongest!\" \"No. Mice can make holes in me!\"",
+     "vi": "\"Ông Tường mạnh nhất!\" \"Không. Chuột khoét thủng được ta!\"",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐭 🐭 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"A mouse is the strongest?\"",
+     "vi": "\"Chuột mới là mạnh nhất sao?\"",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐭 🐭+ 🎉 ~💕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "So their daughter marries a fine young mouse!",
+     "vi": "Thế là con gái Chuột kết duyên với một chàng chuột khỏe mạnh!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-mouse-wedding-q1",
+   "type": "choice",
+   "prompt": "Who can cover the sun?",
+   "promptVi": "Ai che được Mặt Trời?",
+   "img": "☀️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🐭"
+    },
+    {
+     "img": "🧱"
+    },
+    {
+     "img": "☁️"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-mouse-wedding-q2",
+   "type": "choice",
+   "prompt": "Who can stop the wind?",
+   "promptVi": "Ai chặn được gió?",
+   "img": "🌬️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "☀️"
+    },
+    {
+     "img": "☁️"
+    },
+    {
+     "img": "🧱"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-mouse-wedding-q3",
+   "type": "choice",
+   "prompt": "Who can make holes in the wall?",
+   "promptVi": "Ai khoét thủng được tường?",
+   "img": "🧱",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🌬️"
+    },
+    {
+     "img": "🐭"
+    },
+    {
+     "img": "☀️"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "vn"
+}

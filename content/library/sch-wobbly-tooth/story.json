@@ -1,0 +1,203 @@
+{
+ "id": "sch-wobbly-tooth",
+ "pack": "lib-sch-wobbly-tooth",
+ "title": "My Wobbly Tooth",
+ "titleVi": "Chiếc răng lung lay",
+ "emoji": "🦷",
+ "level": "g1",
+ "origin": "VietKids English School (original)",
+ "originVi": "Truyện học đường VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Losing a baby tooth means you are growing up!",
+  "vi": "Rụng răng sữa nghĩa là con đang lớn!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "tooth",
+   "vi": "chiếc răng",
+   "img": "🦷",
+   "audio": "audio/w-tooth.mp3"
+  },
+  {
+   "word": "wobbly",
+   "vi": "lung lay",
+   "img": "〰️",
+   "audio": "audio/w-wobbly.mp3"
+  },
+  {
+   "word": "baby tooth",
+   "vi": "răng sữa",
+   "img": "🍼",
+   "audio": "audio/w-baby-tooth.mp3"
+  },
+  {
+   "word": "new",
+   "vi": "mới",
+   "img": "✨",
+   "audio": "audio/w-new.mp3"
+  },
+  {
+   "word": "grow",
+   "vi": "mọc, lớn",
+   "img": "📏",
+   "audio": "audio/w-grow.mp3"
+  },
+  {
+   "word": "brave",
+   "vi": "dũng cảm",
+   "img": "🦁",
+   "audio": "audio/w-brave.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "👦🏾 🦷 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo's front tooth is wobbly. It moves when he eats.",
+     "vi": "Răng cửa của Leo lung lay. Nó động đậy khi cậu ăn.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 🍎 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Will it hurt?\" Leo asks Miss Hoa.",
+     "vi": "\"Có đau không cô?\" Leo hỏi cô Hoa.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👩‍🏫 👦🏾 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"It is a baby tooth. A big tooth is growing under it,\" says Miss Hoa.",
+     "vi": "\"Đó là răng sữa. Một chiếc răng lớn đang mọc bên dưới,\" cô Hoa nói.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 🍎 🦷 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At lunch, Leo bites an apple. Pop! Out comes the tooth!",
+     "vi": "Bữa trưa, Leo cắn quả táo. Bụp! Chiếc răng rơi ra!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 🦷 👧 👦 ~😁",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo smiles a big gap smile. His friends cheer.",
+     "vi": "Leo cười toe với chỗ răng trống. Các bạn reo hò.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "👦🏾 🦷 🏠 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At home, Leo keeps the tooth in a little box.",
+     "vi": "Về nhà, Leo cất chiếc răng vào một chiếc hộp nhỏ.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 ✨ 🦷 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Weeks later, a new tooth grows in. \"I'm growing up!\"",
+     "vi": "Vài tuần sau, răng mới mọc lên. \"Mình đang lớn rồi!\"",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "sch-wobbly-tooth-q1",
+   "type": "choice",
+   "prompt": "Which tooth is wobbly?",
+   "promptVi": "Răng nào lung lay?",
+   "img": "🦷",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A back tooth."
+    },
+    {
+     "text": "No tooth."
+    },
+    {
+     "text": "A front tooth."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "sch-wobbly-tooth-q2",
+   "type": "choice",
+   "prompt": "What is under the baby tooth?",
+   "promptVi": "Bên dưới răng sữa có gì?",
+   "img": "📏",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A big tooth."
+    },
+    {
+     "text": "A seed."
+    },
+    {
+     "text": "A bug."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "sch-wobbly-tooth-q3",
+   "type": "choice",
+   "prompt": "What does Leo bite?",
+   "promptVi": "Leo cắn gì?",
+   "img": "🍎",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A rock."
+    },
+    {
+     "text": "An apple."
+    },
+    {
+     "text": "A pencil."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "school"
+}
