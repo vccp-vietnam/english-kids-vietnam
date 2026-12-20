@@ -30,6 +30,19 @@ def frames(x, ms=10):
     return np.array(out)
 
 
+def periodicity(x, win=0.03, hop=0.01):
+    """Độ tuần hoàn (0..1) của từng khung: đỉnh tự tương quan ở chu kỳ 2,5–12 ms. Có giọng ≳0,6; tiếng xì/bật hơi ≲0,35."""
+    n, h = int(win * SR), int(hop * SR)
+    lo, hi = int(SR / 400), int(SR / 80)
+    out = []
+    for i in range(0, len(x) - n + 1, h):
+        s = x[i:i + n] - x[i:i + n].mean()
+        e = float((s ** 2).sum()) + 1e-9
+        ac = np.correlate(s, s, 'full')[n - 1:]
+        out.append(float(ac[lo:hi].max() / e))
+    return np.array(out)
+
+
 # (độ dài tối thiểu, tối đa) giây của âm khi đọc riêng
 LEN = {'s': (0.5, 1.0), 't': (0.04, 0.2), 'p': (0.04, 0.2), 'a': (0.35, 0.9), 'i': (0.35, 0.9), 'n': (0.4, 0.9)}
 
@@ -47,8 +60,10 @@ def check(l, f):
     if first * 0.01 > 0.03: e.append(f'{l}: lặng đầu {first * 10} ms (tối đa 30)')
     if (len(act) - 1 - last) * 0.01 > 0.06: e.append(f'{l}: lặng cuối {(len(act) - 1 - last) * 10} ms (tối đa 60)')
     A = F[first:last + 1]
-    voiced = (A[:, 1] < 0.15) & (A[:, 2] < 0.5)       # có giọng: ít cắt 0, ít năng lượng cao
-    noisy = (A[:, 1] > 0.2) & (A[:, 2] > 0.5)         # tiếng xì / bật hơi (không có giọng)
+    P = periodicity(x)[first:first + len(A)]
+    P = np.pad(P, (0, len(A) - len(P)), constant_values=0)
+    voiced = (P > 0.6) & (A[:, 0] > 0.03)             # có giọng: tuần hoàn rõ
+    noisy = (P < 0.5) & (A[:, 0] > 0.02) & (A[:, 2] > (0.15 if l == 'p' else 0.5))  # tiếng xì / bật hơi: không tuần hoàn
     if l in 'stp':
         if voiced[:max(1, len(A))].mean() > 0.1: e.append(f'{l}: có đoạn có giọng ({voiced.mean():.0%} khung): máy thêm nguyên âm → nghe "ơ/ét"')
         if noisy.mean() < 0.7: e.append(f'{l}: chỉ {noisy.mean():.0%} khung là tiếng xì/bật hơi, phải ≥70%')

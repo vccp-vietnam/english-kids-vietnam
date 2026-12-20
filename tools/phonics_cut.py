@@ -63,25 +63,56 @@ def stretch_noise(h, target, seed=1):
     return out[:int(target * SR)]
 
 
-def stretch_voiced(seg, target):
-    """Âm có giọng (nguyên âm, /n/): lặp đúng số chu kỳ cao độ ở giữa đoạn → kéo dài mà không đổi âm sắc."""
+def pitch_period(seg):
     n = len(seg)
     mid = seg[n // 3:n // 3 + int(0.04 * SR)]
     ac = np.correlate(mid, mid, 'full')[len(mid) - 1:]
     lo, hi = int(SR / 400), int(SR / 80)
-    T = lo + int(np.argmax(ac[lo:hi]))
-    m = max(4, int(0.05 * SR / T))
-    L = m * T
-    k = n // 3
-    if k + L > n - T:
-        k = max(0, n - T - L)
-    unit = seg[k:k + L]
-    out = seg[:k + L].copy()
-    tail = seg[k + L - T:]
-    need = int(target * SR) - len(tail)
-    while len(out) < need:
-        out = xfade(out, unit, T)
-    return xfade(out, tail, T)[:int(target * SR) if int(target * SR) > len(seg) else len(seg)]
+    return lo + int(np.argmax(ac[lo:hi]))
+
+
+def f0(seg): return SR / pitch_period(seg)
+
+
+def retune(seg, ratio):
+    """Đổi cao độ bằng nội suy (ratio>1 cao hơn); chỉ dùng cho chênh vừa phải (âm mũi sát nguyên âm)."""
+    m = int(len(seg) / ratio)
+    return np.interp(np.linspace(0, len(seg) - 1, m), np.arange(len(seg)), seg).astype(np.float32)
+
+
+def flatten(x, win=0.015, smooth=0.15):
+    """San phẳng nhịp phập phồng do hòa chéo lặp chu kỳ: chia cho đường bao nhanh, nhân đường bao chậm."""
+    w = int(win * SR)
+    env = np.sqrt(np.convolve(x ** 2, np.ones(w) / w, 'same')) + 1e-6
+    k = int(smooth * SR)
+    slow = np.sqrt(np.convolve(env ** 2, np.ones(k) / k, 'same'))
+    return x * np.clip(slow / env, 0.5, 2.0)
+
+
+def stretch_voiced(seg, target):
+    """Âm có giọng: lặp đoạn đúng bội số chu kỳ cao độ, chọn độ dài khớp pha nhất, hòa chéo 2 chu kỳ, rồi san phẳng biên độ."""
+    n = len(seg)
+    T = pitch_period(seg)
+    ov = 2 * T
+    k = n // 4
+    best, L = -2, int(0.05 * SR)
+    ref = seg[k:k + ov]
+    for cand in range(int(0.05 * SR), min(int(0.11 * SR), n - k - ov)):
+        c = float(np.dot(ref, seg[k + cand:k + cand + ov]) / (np.linalg.norm(ref) * np.linalg.norm(seg[k + cand:k + cand + ov]) + 1e-9))
+        if c > best: best, L = c, cand
+    unit = seg[k:k + L + ov]
+    out = seg[:k + L + ov].copy()
+    goal = int(target * SR)
+    while len(out) < goal:
+        out = xfade(out, unit, ov)
+    return flatten(out[:max(goal, len(seg))])
+
+
+def lowpass(x, fc):
+    X = np.fft.rfft(x)
+    f = np.fft.rfftfreq(len(x), 1 / SR)
+    X *= 1 / (1 + (f / fc) ** 4)
+    return np.fft.irfft(X, len(x)).astype(np.float32)
 
 
 # Nguồn cắt: (từ mẫu, từ giây, đến giây, kiểu, độ dài mong muốn khi đọc riêng, độ dài khi ghép từ)
@@ -93,12 +124,14 @@ SRC = {
     'i': ('pin', 0.345, 0.505, 'voiced', 0.55, 0.28),   # nguyên âm /ɪ/ giữa "pin"
     'n': ('pin', 0.525, 0.680, 'voiced', 0.60, 0.32),   # /n/ cuối "pin"
 }
-LOUD = {'noise': 0.06, 'burst': 0.07, 'voiced': 0.10}
+LOUD = {'noise': 0.13, 'burst': 0.13, 'voiced': 0.11}
 
 
-def make(l, short=False):
+def make(l, short=False, tune=None):
     w, t0, t1, kind, tl, ts = SRC[l]
     x = cut(w, t0, t1)
+    if l == 'p': x = lowpass(x, 2200)  # tiếng bật môi trầm hơn tiếng bật lưỡi /t/ để hai âm khác nhau
+    if tune and kind == 'voiced': x = retune(x, tune / f0(x))
     tgt = ts if short else tl
     if kind == 'noise': x = stretch_noise(x, tgt)
     elif kind == 'voiced': x = stretch_voiced(x, tgt)
@@ -107,15 +140,21 @@ def make(l, short=False):
 
 
 def blend(word):
-    parts = [make(c, short=True) for c in word]
-    out, marks = parts[0], []
-    pos = len(parts[0])
+    v = {c: make(c, short=True) for c in 'ai'}
+    fv = {c: f0(cut(SRC[c][0], SRC[c][1], SRC[c][2])) for c in 'ai'}
+    parts = []
+    for k, c in enumerate(word):
+        tune = None
+        if c == 'n':  # âm mũi sát nguyên âm: kéo cao độ về cao độ nguyên âm bên cạnh để không nghe đổi giọng giữa từ
+            nb = [word[j] for j in (k - 1, k + 1) if 0 <= j < len(word) and word[j] in 'ai']
+            if nb: tune = fv[nb[0]]
+        parts.append(make(c, short=True, tune=tune))
+    out = parts[0]
     ends = [len(parts[0])]
     for p in parts[1:]:
         ov = int((0.03 if len(p) > 0.15 * SR else 0.004) * SR)
-        out = xfade(out, p, ov)
-        pos = len(out)
-        ends.append(pos)
+        out = xfade(out, p, ov, power=True)
+        ends.append(len(out))
     return fade(out, 0.004, 0.03), [round(e / SR, 3) for e in ends]
 
 
