@@ -1,8 +1,13 @@
 /** Tranh minh họa trang truyện (M15): cảnh nền vẽ SVG kiểu "Thế giới phát sáng" + nhân vật, đồ vật đặt lên cảnh. */
 import type { Scene } from './types';
 
-export interface Sprite { e: string; x: number; y: number; size: number; kind: 'ground' | 'sky' | 'bubble'; hue?: number }
+export interface Sprite { e: string; x: number; y: number; size: number; kind: 'ground' | 'sky' | 'bubble'; fx?: string }
 
+/** Đổi màu hình: %số = xoay màu; k = đen, n = nâu, b = xanh dương, p = hồng. */
+const FX: Record<string, string> = {
+  k: 'grayscale(1) brightness(.25)', n: 'sepia(1) saturate(1.6) brightness(.6)',
+  b: 'sepia(1) saturate(6) hue-rotate(170deg)', p: 'sepia(1) saturate(3) hue-rotate(300deg) brightness(1.1)',
+};
 const VW = 400, VH = 250, GROUND = 218;
 
 /** Đọc chuỗi hình của trang ("👴 ~💪 🥕+ ^✨") thành vị trí trên cảnh 400×250. */
@@ -10,13 +15,13 @@ export function layoutArt(art: string, scene?: Scene): Sprite[] {
   const toks = art.trim().split(/\s+/).filter(Boolean);
   const ground: { e: string; m: number; bub?: { e: string } }[] = [];
   const sky: { e: string; m: number }[] = [];
-  const hue: Record<string, number> = {};
+  const fxOf: Record<string, string> = {};
   for (const t of toks) {
     const mod = t.endsWith('+') ? 1.35 : t.endsWith('-') ? 0.62 : 1;
     let e = t.replace(/^[~^]/, '').replace(/[+-]$/, '');
     // "🎈%200" = đổi màu hình theo góc màu (quả bóng bay đỏ thành xanh dương) để tranh khớp chữ.
-    const hm = /%(\d+)$/.exec(e);
-    if (hm) { hue[e.replace(/%\d+$/, '')] = Number(hm[1]); e = e.replace(/%\d+$/, ''); }
+    const hm = /%(\d+|[kbnp])$/.exec(e);
+    if (hm) { e = e.replace(/%(\d+|[kbnp])$/, ''); fxOf[e] = /^\d+$/.test(hm[1]) ? `hue-rotate(${hm[1]}deg)` : FX[hm[1]]; }
     if (!e) continue;
     if (t.startsWith('^')) sky.push({ e, m: mod });
     else if (t.startsWith('~') && ground.length) ground[ground.length - 1].bub = { e };
@@ -43,7 +48,7 @@ export function layoutArt(art: string, scene?: Scene): Sprite[] {
   const one = scene === 'home' || scene === 'school' || scene === 'kitchen' ? 175 : scene === 'night' || scene === 'palace' || scene === 'forest' ? 220 : 328;
   const skyX = sky.length === 1 ? [one] : sky.map((_, i) => { const r = scene === 'home' ? 230 : one === 220 ? 280 : 340; return 50 + (i * (r - 50)) / Math.max(1, sky.length - 1); });
   sky.forEach((s, i) => out.push({ e: s.e, x: skyX[i], y: 74 + (i % 2) * 14, size: 44 * s.m, kind: 'sky' }));
-  for (const o of out) if (hue[o.e] !== undefined) o.hue = hue[o.e];
+  for (const o of out) if (fxOf[o.e]) o.fx = fxOf[o.e];
   return out;
 }
 
@@ -279,7 +284,7 @@ export function SceneView({ scene, art, active }: { scene: Scene; art: string; a
   const uid = `sc${++uidN}`;
   const sprites = layoutArt(art, scene);
   return (
-    <svg class={`scene ${active ? 'live' : ''}`} viewBox={`0 0 ${VW} ${VH}`} role="img" aria-label={art.replace(/%\d+/g, '').replace(/[~^+-]/g, '')}>
+    <svg class={`scene ${active ? 'live' : ''}`} viewBox={`0 0 ${VW} ${VH}`} role="img" aria-label={art.replace(/%(\d+|[kbnp])/g, '').replace(/[~^+-]/g, '')}>
       <Backdrop s={scene} uid={uid} />
       {sprites.map((p, i) => (
         <g class={`sp ${p.kind}`} style={{ animationDelay: `${(i % 4) * 0.35}s` }}>
@@ -287,7 +292,7 @@ export function SceneView({ scene, art, active }: { scene: Scene; art: string; a
           {p.kind === 'ground' && <ellipse cx={p.x} cy={p.y + 4} rx={p.size * 0.42} ry={p.size * 0.08} fill="#000" opacity=".25" />}
           {MASCOT[p.e]
             ? <image href={`${import.meta.env.BASE_URL}img/${MASCOT[p.e]}.svg`} x={p.x - p.size * 0.66} y={p.y - p.size * 1.22} width={p.size * 1.32} height={p.size * 1.32} />
-            : <text x={p.x} y={p.y} font-size={p.size} text-anchor="middle" style={p.hue !== undefined ? { filter: `hue-rotate(${p.hue}deg)` } : undefined}>{p.e}</text>}
+            : <text x={p.x} y={p.y} font-size={p.size} text-anchor="middle" style={p.fx ? { filter: p.fx } : undefined}>{p.e}</text>}
         </g>
       ))}
     </svg>
