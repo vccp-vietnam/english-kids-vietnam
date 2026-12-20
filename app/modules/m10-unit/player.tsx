@@ -1,4 +1,6 @@
 /** Trình chạy bài 7 bước (M10): bảng bước, từng bước (hát nói, hội thoại + nhập vai, đoạn đề, hoạt động M6), phiếu kết quả. */
+import { Reward } from '../m19-cheer/fx';
+import { currentChildId } from '../m07-profiles';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import * as Audio from '../m02-audio';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
@@ -138,6 +140,7 @@ export function ResultCard(p: { lesson: Lesson7; stars: 1 | 2 | 3; scores: Recor
         <img class="mascot" src={`${base}img/${p.lesson.strand === 'C' ? 'sam' : 'pu'}.svg`} alt="" />
         <h2 style={{ fontSize: '34px', color: 'var(--glow)' }}>{praise}</h2>
         <div class="stars">{[1, 2, 3].map((k) => <i class={k <= p.stars ? '' : 'off'} style={{ animationDelay: `${k * 0.2}s` }}>⭐</i>)}</div>
+        <Reward childId={currentChildId()} stars={p.stars} big />
       </div>
       <div class="glass" style={{ padding: '14px 16px', borderRadius: '22px' }}>
         {p.lesson.steps.map((s) => (

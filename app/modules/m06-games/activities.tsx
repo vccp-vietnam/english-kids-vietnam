@@ -1,4 +1,5 @@
 /** 10 dạng hoạt động dùng chung cho Mầm non, Unit tiếng Anh và Toán (M6). */
+import { cheerWrong } from '../m19-cheer/cheer';
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { playClip, sfx } from '../m02-audio';
@@ -70,7 +71,7 @@ const GIVE_UP = 6;
 function useTries(ctx: Ctx) {
   const [tries, setTries] = useState(0);
   // Đã có gợi ý mà vẫn sai mãi (bé bấm lung tung, chán): sang câu sau, không kẹt bài. Câu này tính là chưa đạt.
-  const wrong = () => { sfx('sai'); setTries((t) => { if (t + 1 === GIVE_UP) setTimeout(() => { emit('activity:giveup', { activity: ctx.activityId ?? '', type: ctx.activityType ?? '' }); ctx.done(false, t + 1); }, 900); return t + 1; }); };
+  const wrong = () => { void cheerWrong(); setTries((t) => { if (t + 1 === GIVE_UP) setTimeout(() => { emit('activity:giveup', { activity: ctx.activityId ?? '', type: ctx.activityType ?? '' }); ctx.done(false, t + 1); }, 900); return t + 1; }); };
   const right = (missed?: string[]) => { sfx('dung'); ctx.done(tries === 0, tries + 1, missed); };
   const hint = tries >= (ctx.level === 'normal' ? 3 : 2);
   return { tries, wrong, right, hint };
@@ -164,7 +165,7 @@ function OrderV({ a, ctx }: { a: Extract<Activity, { type: 'order' }>; ctx: Ctx 
   const left = pool0.filter((p) => !built.includes(p));
   const add = (p: { w: string; i: number }) => {
     // Sai nhiều lần: chuyển sang dắt tay — chỉ nhận đúng từ tiếp theo (từ đó sáng lên), con không bị kẹt mãi.
-    if (t.hint && p.w !== a.words[built.length]) { sfx('sai'); return; }
+    if (t.hint && p.w !== a.words[built.length]) { void cheerWrong(); return; }
     const b = [...built, p];
     setBuilt(b);
     if (b.length === a.words.length) {
@@ -240,7 +241,7 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
     setTries(n);
     if (r.ok) { sfx('dung'); setTimeout(() => ctx.done(n === 1, n, r.words.filter((w) => !w.ok).map((w) => w.word)), 900); }
     else if (n >= 3) { sfx('cham'); setTimeout(() => ctx.done(false, n, r.words.filter((w) => !w.ok).map((w) => w.word)), 1200); }
-    else { sfx('sai'); say(ctx, a.audio); }
+    else { cheerWrong().then(() => say(ctx, a.audio)); }
   };
   return (
     <>

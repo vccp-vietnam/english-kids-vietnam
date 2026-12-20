@@ -1,4 +1,5 @@
 /** M14 · Ghép: app hoàn chỉnh. Thiết lập → chọn hồ sơ → bản đồ → các mảng học; Sổ liên lạc sau cổng PIN. */
+import { Hello } from '../modules/m19-cheer/greeting';
 import '../security/guard';
 import { render } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
@@ -151,6 +152,7 @@ function App(p: { info: CoreInfo }) {
             <GiftButton child={c} onOpen={() => go('/gifts')} />
           </div>
           <InstallNudge floating onGuide={() => go('/install')} />
+          <Hello child={c} onGo={go} />
         </div>
       ));
     case '/kinder':
