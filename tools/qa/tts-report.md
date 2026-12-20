@@ -1,11 +1,12 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 11860 file, 272 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 12002 file, 279 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
 | 0.00 | content/english/g5-u19-places-of-interest/audio/w-hue.mp3 | hue | way |
 | 0.00 | content/math/m-g3-roman/audio/w-i.mp3 | i | bye |
+| 0.00 | content/phonics/ph-1/audio/t-I.mp3 | i | bye |
 | 0.07 | content/english/g2-u2-backyard/audio/ps-key.mp3 | key | kuh kuh kuh kuh kuh kuh kuh |
 | 0.19 | content/english/g1-u2-dining-room/audio/ps-cup.mp3 | cup | kah kah and carpet |
 | 0.22 | content/english/g2-u7-kitchen/audio/ps-juice.mp3 | juice | juh juh juhus |
@@ -83,6 +84,8 @@
 | 0.50 | content/library/s-tides/audio/w-pull.mp3 | pull | well |
 | 0.50 | content/library/sch-school-play/audio/w-stage.mp3 | stage | stay in |
 | 0.50 | content/math/m-g4-seconds-centuries/audio/w-second.mp3 | second | two nd |
+| 0.50 | content/phonics/ph-1/audio/t-a.mp3 | a | nay |
+| 0.50 | content/phonics/ph-1/audio/w-tis.mp3 | tis | tease |
 | 0.52 | content/english/g1-u15-football-match/audio/ps-father.mp3 | father | eva eva be father |
 | 0.53 | content/english/g1-u7-garden/audio/ps-gate.mp3 | gate | ga ga agate |
 | 0.53 | content/english/g5-u8-in-our-classroom/audio/w-cupboard.mp3 | cupboard | covered |
@@ -228,6 +231,10 @@
 | 0.67 | content/math/m-g2-odd-even/audio/w-odd.mp3 | odd | nod |
 | 0.67 | content/math/m-g3-perimeter-area/audio/w-area.mp3 | area | zarya |
 | 0.67 | content/math/m-k-in-on-under/audio/w-on.mp3 | on | none |
+| 0.67 | content/phonics/ph-1/audio/t-the.mp3 | the | thy |
+| 0.67 | content/phonics/ph-1/audio/w-pas.mp3 | pas | pah |
+| 0.67 | content/phonics/ph-1/audio/w-sun.mp3 | sun | son |
+| 0.67 | content/phonics/ph-1/audio/w-tin.mp3 | tin | ten |
 | 0.67 | content/preschool/k-body/audio/w-ears.mp3 | ears | deers |
 | 0.67 | content/preschool/k-food/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/preschool/k-me/audio/title.mp3 | me | made |
