@@ -25,7 +25,7 @@ import '../modules/m13-parent/book.css';
 import { startInsights } from '../modules/m16-insights';
 import { GiftRoom, GiftButton, startGifts } from '../modules/m17-gifts';
 import { AskMia } from '../modules/m18-tutor';
-import { PhonicsCorner, PhonicsLesson } from '../modules/m19-phonics';
+import { PhonicsCorner, PhonicsLesson, PhonicsGate } from '../modules/m19-phonics';
 import { Labs } from './labs';
 import { About } from './about';
 import { SharePage } from './share';
@@ -164,11 +164,11 @@ function App(p: { info: CoreInfo }) {
     case '/kinder':
       return needChild((c) => <KinderVillage child={c} onBack={() => go('/map')} onOpen={(pack, mode) => go(`/kinder/${pack}/${mode}`)} />);
     case '/kinder/:pack/:mode':
-      return needChild((c) => (prm.mode === 'listen' ? <KinderListen child={c} packId={prm.pack} onExit={() => back('/kinder')} /> : <><KinderLesson child={c} packId={prm.pack} onExit={() => back('/kinder')} /><AskMia pack={prm.pack} /></>));
+      return needChild((c) => (prm.mode === 'listen' ? <KinderListen child={c} packId={prm.pack} onExit={() => back('/kinder')} /> : <PhonicsGate child={c} onBack={() => back('/kinder')}><KinderLesson child={c} packId={prm.pack} onExit={() => back('/kinder')} /><AskMia pack={prm.pack} /></PhonicsGate>));
     case '/english/:grade':
       return needChild((c) => <UnitList child={c} grade={prm.grade as any} onBack={() => go('/map')} onOpen={(pack) => go(`/lesson/${pack}`)} />);
     case '/lesson/:pack':
-      return needChild((c) => <><LessonPlayer child={c} packId={prm.pack} onExit={() => back('/map')} /><AskMia pack={prm.pack} /></>);
+      return needChild((c) => (/^g[12]-/.test(prm.pack) ? <PhonicsGate child={c} onBack={() => back('/map')}><LessonPlayer child={c} packId={prm.pack} onExit={() => back('/map')} /><AskMia pack={prm.pack} /></PhonicsGate> : <><LessonPlayer child={c} packId={prm.pack} onExit={() => back('/map')} /><AskMia pack={prm.pack} /></>));
     case '/review/:grade/:k':
       return needChild((c) => <ReviewPlayer child={c} grade={prm.grade as any} k={+prm.k} onExit={() => back(`/english/${prm.grade}`)} />);
     case '/math':

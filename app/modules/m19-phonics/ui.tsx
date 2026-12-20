@@ -60,7 +60,7 @@ export function PhonicsCorner(props: { child: Child; onBack: () => void; onOpen:
 }
 
 /** Bài một âm: 1 Nghe → 2 Tô chữ → 3 Chọn âm + nói. */
-function LetterLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics>>; letter: PLetter; onExit: () => void }) {
+export function LetterLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics>>; letter: PLetter; onExit: () => void; onFinished?: () => void }) {
   const { lesson, resolve } = p.d;
   const L = p.letter;
   const lid = `ph-1-${L.l}`;
@@ -101,13 +101,14 @@ function LetterLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonic
       onFinish={async (r) => {
         await saveStep(p.child.id, lid, 'B', 'sound', r.score);
         await finishLesson({ childId: p.child.id, lessonId: lid, strand: 'B', stars: r.stars, score: r.score, results: r.results, minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
+        p.onFinished?.();
         p.onExit();
       }} />
   );
 }
 
 /** Ghép âm: chạm từng âm rồi bấm Blend → nghe cả từ; sau đó nghe từ chọn hình. */
-function BlendLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics>>; onExit: () => void }) {
+export function BlendLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics>>; onExit: () => void; onFinished?: () => void }) {
   const { lesson, resolve } = p.d;
   const words = lesson.blends.filter((b) => b.real);
   const [i, setI] = useState(0);
@@ -147,13 +148,14 @@ function BlendLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics
       onFinish={async (r) => {
         await saveStep(p.child.id, 'ph-1-blend', 'B', 'blend', r.score);
         await finishLesson({ childId: p.child.id, lessonId: 'ph-1-blend', strand: 'B', stars: r.stars, score: r.score, results: r.results, minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
+        p.onFinished?.();
         p.onExit();
       }} />
   );
 }
 
 /** Kiểm tra cuối chặng: bé tự ĐỌC chữ viết sẵn (từ vô nghĩa) rồi chọn đúng tiếng đọc trong hai tiếng; kết quả ghi vào Sổ liên lạc. */
-function CheckLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics>>; onExit: () => void }) {
+export function CheckLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics>>; onExit: () => void; onFinished?: () => void }) {
   const { lesson, resolve } = p.d;
   const qs = useRef(shuffle(lesson.nonsense).slice(0, 5).map((n) => ({ n, flip: Math.random() < 0.5 }))).current;
   const [i, setI] = useState(0);
@@ -168,7 +170,7 @@ function CheckLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics
     return (
       <div class="ph">
         <div class="cap">{'⭐'.repeat(end.stars)}</div>
-        <button class="btn lime wide" onClick={p.onExit}>Continue ➜</button>
+        <button class="btn lime wide" onClick={() => { p.onFinished?.(); p.onExit(); }}>Continue ➜</button>
       </div>
     );
   const opts = q.flip ? [q.n.d, q.n.w] : [q.n.w, q.n.d];

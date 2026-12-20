@@ -3,6 +3,7 @@ import { Reward } from '../m19-cheer/fx';
 import { currentChildId } from '../m07-profiles';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import * as Audio from '../m02-audio';
+import { PhonicsStep } from '../m19-phonics';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
 import { Runner, finishLesson, saveStep, getProgress, summarize, type ActivityResult, type Media } from '../m06-games';
 import type { Child } from '../m07-profiles';
@@ -19,7 +20,11 @@ export const AI_TUTOR_URL = TUTOR_URL;
 export async function loadLesson(packId: string): Promise<{ pack: PackInfo; lesson: Lesson7 }> {
   const pack = (await listPacks()).find((p) => p.id === packId);
   if (!pack) throw new Error('Chưa có gói ' + packId);
-  return { pack, lesson: await readJson<Lesson7>(pack, 'lesson.json') };
+  const lesson = await readJson<Lesson7>(pack, 'lesson.json');
+  // Lớp 1–2: bước âm của Unit thành bước "Chữ & âm" dùng bộ phonics chung (xem StepRun)
+  if (lesson.strand === 'B' && (lesson.grade === 'g1' || lesson.grade === 'g2'))
+    lesson.steps = lesson.steps.map((x) => (x.kind === 'phonics' ? { ...x, title: 'Letters', vi: 'Chữ & âm', note: 'Ôn âm đã học (âm hay sai quay lại thường xuyên), theo chặng phonics của bé.' } : x));
+  return { pack, lesson };
 }
 
 /** Dòng đang đọc: chia thời lượng clip theo độ dài từng dòng (mỗi dòng còn có quãng nghỉ cố định). */
@@ -113,6 +118,8 @@ function StoryView(p: { story: NonNullable<Step['story']>; resolve: (m: Media) =
 function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Media) => string; onFinish: (r: ActivityResult[], score: number) => void; onExit: () => void }) {
   useEffect(() => () => Audio.stopClip(), []); // rời bước/màn hình: ngắt tiếng đang đọc
   const s = p.step;
+  // Lớp 1–2: bước "Chữ & âm" dùng bộ phonics chung (âm sạch, ôn theo hộp nhớ), không dùng bài âm riêng của Unit
+  if (s.kind === 'phonics' && p.lesson.strand === 'B' && (p.lesson.grade === 'g1' || p.lesson.grade === 'g2')) return <PhonicsStep child={p.child} onFinish={p.onFinish} onExit={p.onExit} />;
   const [stage, setStage] = useState<'intro' | 'acts'>(s.chant || s.dialogue || s.story ? 'intro' : 'acts');
   const [extra, setExtra] = useState<any[]>([]);
   const acts = [...extra, ...(s.activities ?? [])];

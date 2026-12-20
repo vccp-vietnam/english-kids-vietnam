@@ -1,6 +1,7 @@
 /** Giao diện Mầm non (M9): Làng Mầm Non, bài 4 bước nghe – nhại – vận động – chơi, thư viện nghe phát liên tục. */
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { setTutorStep } from '../m18-tutor';
+import { PhonicsStep } from '../m19-phonics';
 import * as Audio from '../m02-audio';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
 import { Runner, finishLesson, saveStep, getProgress, summarize, type ActivityResult } from '../m06-games';
@@ -17,6 +18,8 @@ export async function loadTopic(packId: string): Promise<{ pack: PackInfo; lesso
   const pack = (await listPacks()).find((p) => p.id === packId);
   if (!pack) throw new Error('Chưa có gói ' + packId);
   const [lesson, tracks] = await Promise.all([readJson<KLesson>(pack, 'lesson.json'), readJson<Track[]>(pack, 'listening.json')]);
+  // Phonics là phần bắt buộc: mọi chủ đề Mầm non có thêm bước "Chữ & âm" cuối bài
+  if (!lesson.steps.some((x) => x.kind === 'phonics')) lesson.steps = [...lesson.steps, { kind: 'phonics', title: 'Letters', vi: 'Chữ & âm', activities: [] }];
   return { pack, lesson, tracks };
 }
 
@@ -153,6 +156,7 @@ export function KinderLesson(props: { child: Child; packId: string; onExit: () =
     const s = L.steps[step];
     setTutorStep(s.kind);
     if (s.kind === 'move') return <TprView items={s.tpr} resolve={resolve} onDone={() => finishStep(s, 1)} />;
+    if (s.kind === 'phonics') return <PhonicsStep child={props.child} onExit={() => setStep(null)} onFinish={(r, score) => { results.current.push(...r); finishStep(s, score); }} />;
     return (
       <Runner activities={s.activities} level="kinder" resolve={resolve} guide={s.kind === 'play' ? 'sam' : 'pu'} onExit={() => setStep(null)}
         onFinish={(r) => { results.current.push(...r.results); finishStep(s, r.score); }} />

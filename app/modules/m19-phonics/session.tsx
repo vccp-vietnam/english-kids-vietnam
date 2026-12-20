@@ -1,0 +1,143 @@
+/** Khởi động phonics bắt buộc mỗi buổi + bước "Chữ & âm" trong bài (Mầm non, lớp 1, lớp 2). */
+import { useEffect, useRef, useState } from 'preact/hooks';
+import * as Audio from '../m02-audio';
+import { Runner, listProgress, shuffle, type Activity, type ActivityResult } from '../m06-games';
+import type { Child } from '../m07-profiles';
+import { BlendLesson, CheckLesson, LetterLesson, loadPhonics } from './ui';
+import { applyResult, getPhState, nextWork, passedCheck, pickReview, savePhState, split, today, usesPhonics, type PhState } from './engine';
+import type { PLesson } from './data';
+import '../../ui/kit.css';
+import '../../ui/play.css';
+import './phonics.css';
+
+type D = Awaited<ReturnType<typeof loadPhonics>>;
+const SEP = '|';
+
+/** Câu ôn cho từng âm: nghe âm chọn chữ → nghe âm chọn hình → nghe từ ghép chọn hình (khi đủ âm) hoặc nói từ. */
+export function reviewActivities(sounds: string[], lesson: PLesson, learned: string[]): Activity[] {
+  const by = new Map(lesson.letters.map((l) => [l.l, l]));
+  const blends = lesson.blends.filter((b) => [...b.w].every((c) => learned.includes(c)));
+  return sounds.map((x, i): Activity => {
+    const L = by.get(x)!;
+    const pool = lesson.letters.filter((o) => o.l !== x && learned.includes(o.l));
+    const others = shuffle(pool.length >= 2 ? pool : lesson.letters.filter((o) => o.l !== x)).slice(0, 2);
+    const kind = i % 3;
+    if (kind === 0) {
+      const o = shuffle([L, ...others]);
+      return { id: ['r', x, 'letter', i].join(SEP), type: 'listen', prompt: 'Which sound?', promptVi: 'Nghe âm, chọn chữ đúng.', audio: `audio/s-${x}.mp3`, choices: o.map((q) => ({ text: q.l })), answer: o.indexOf(L) };
+    }
+    if (kind === 1 || blends.length < 2) {
+      if (kind === 2) return { id: ['r', x, 'say', i].join(SEP), type: 'speak', prompt: 'Say it!', promptVi: 'Nói theo.', img: L.emoji, audio: `audio/w-${L.word}.mp3`, say: L.word };
+      const o = shuffle([L, ...others]);
+      return { id: ['r', x, 'pic', i].join(SEP), type: 'listen', prompt: 'Which picture?', promptVi: 'Nghe âm, chọn hình có từ bắt đầu bằng âm này.', audio: `audio/s-${x}.mp3`, choices: o.map((q) => ({ img: q.emoji })), answer: o.indexOf(L) };
+    }
+    const w = shuffle(blends.filter((b) => b.w.includes(x)).length ? blends.filter((b) => b.w.includes(x)) : blends)[0];
+    const o = shuffle([w, ...shuffle(blends.filter((b) => b.w !== w.w)).slice(0, 1)]);
+    return { id: ['r', x, 'blend', i].join(SEP), type: 'listen', prompt: 'Which word?', promptVi: 'Nghe từ ghép, chọn hình đúng.', audio: `audio/b-${w.w}.mp3`, choices: o.map((q) => ({ img: q.emoji })), answer: o.indexOf(w) };
+  });
+}
+
+async function load(child: Child) {
+  const [d, st, prog] = await Promise.all([loadPhonics('ph-1'), getPhState(child.id), listProgress(child.id)]);
+  const stars = (id: string) => prog.find((p) => p.lessonId === id)?.stars ?? 0;
+  const learned = d.lesson.letters.map((l) => l.l).filter((l) => stars(`ph-1-${l}`) > 0);
+  return { d, st, stars, learned };
+}
+
+const levelOf = (c: Child) => (c.level === 'k' ? 'kinder' : 'easy') as 'kinder' | 'easy';
+
+/** Chạy bài ôn (Runner) rồi ghi hộp nhớ. `size` câu; `focus` = âm mới học gần nhất để ôn nhiều hơn. */
+function ReviewRun(p: { child: Child; ctx: Awaited<ReturnType<typeof load>>; size: number; fresh: number; onDone: (score: number) => void; onExit: () => void; title?: string }) {
+  const { d, st, learned } = p.ctx;
+  const sounds = useRef(pickReview(learned, st.box, p.size - p.fresh)).current;
+  const acts = useRef(reviewActivities(sounds, d.lesson, learned)).current;
+  if (!acts.length) { setTimeout(() => p.onDone(1), 0); return null; }
+  return (
+    <Runner activities={acts} level={levelOf(p.child)} showText resolve={d.resolve} guide="pu" title={p.title} onExit={p.onExit}
+      onFinish={async (r) => {
+        const st2 = await getPhState(p.child.id);
+        for (const x of r.results as ActivityResult[]) { const s = x.id.split(SEP)[1]; if (s) applyResult(st2.box, s, x.firstTry); }
+        await savePhState(st2);
+        p.onDone(r.score);
+      }} />
+  );
+}
+
+/** Khởi động mỗi buổi: ôn ~70% âm đã học, rồi ~30% âm mới (hoặc ghép âm / kiểm tra cuối chặng khi đã đủ âm). */
+export function PhonicsWarmup(p: { child: Child; onDone: () => void; onExit: () => void }) {
+  const [c, setC] = useState<Awaited<ReturnType<typeof load>> | null>(null);
+  const [phase, setPhase] = useState<'intro' | 'review' | 'new'>('intro');
+  const [err, setErr] = useState('');
+  useEffect(() => { load(p.child).then(setC, (e) => setErr(e.message)); return () => Audio.stopClip(); }, [p.child.id]);
+  if (err) return <div class="ph"><p>{err}</p><button class="btn" onClick={p.onExit}>←</button></div>;
+  if (!c) return <div class="ph"><p>…</p></div>;
+  const next = nextWork(c.d.lesson.letters.map((l) => l.l), c.stars, 1, c.st.passed);
+  const sp = split(8, next.kind !== 'review-only');
+  const finishDay = async () => {
+    const st = await getPhState(p.child.id);
+    st.warmDay = today();
+    await savePhState(st);
+    p.onDone();
+  };
+  const afterNew = async () => {
+    const prog = await listProgress(p.child.id);
+    const check = prog.find((x) => x.lessonId === 'ph-1-check')?.stars ?? 0;
+    if (next.kind === 'check' && passedCheck(check)) { const st = await getPhState(p.child.id); st.passed = Math.max(st.passed, 1); await savePhState(st); }
+    await finishDay();
+  };
+  const fin = useRef(false);
+  const exit = () => { if (!fin.current) p.onExit(); }; // xong bài thì onFinished đã mở tiếp bài chủ đề, không quay về bản đồ nữa
+  const done = () => { fin.current = true; afterNew(); };
+  const startNew = () => (next.kind === 'review-only' ? finishDay() : setPhase('new'));
+  if (phase === 'intro')
+    return (
+      <div class="ph">
+        <div class="play-top"><button class="xbtn" aria-label="Về bản đồ" onClick={p.onExit}>←</button><h2>🔤 Sound warm-up</h2></div>
+        <div class="pic">🐶</div>
+        <div class="cap">Let's warm up our sounds!</div>
+        <div class="tip">👨‍👩‍👧 Khởi động âm 10 phút mỗi buổi trước khi vào bài: ôn âm đã học, rồi học thêm một âm mới.</div>
+        <button class="btn lime wide" style={{ fontSize: '24px' }} onClick={() => (c.learned.length ? setPhase('review') : startNew())}>▶ Start</button>
+      </div>
+    );
+  if (phase === 'review')
+    return <ReviewRun child={p.child} ctx={c} size={Math.max(sp.review, 4)} fresh={0} title="Sounds" onExit={p.onExit} onDone={startNew} />;
+  if (next.kind === 'letter') {
+    const L = c.d.lesson.letters.find((x) => x.l === next.letter)!;
+    return <LetterLesson child={p.child} d={c.d} letter={L} onExit={exit} onFinished={done} />;
+  }
+  if (next.kind === 'blend') return <BlendLesson child={p.child} d={c.d} onExit={exit} onFinished={done} />;
+  if (next.kind === 'check') return <CheckLesson child={p.child} d={c.d} onExit={exit} onFinished={done} />;
+  return null;
+}
+
+/** Bước "Chữ & âm" trong chủ đề Mầm non / Unit lớp 1–2: 4 câu ôn, ưu tiên âm hay sai. Chưa học âm nào thì mời qua khởi động. */
+export function PhonicsStep(p: { child: Child; onFinish: (r: ActivityResult[], score: number) => void; onExit: () => void }) {
+  const [c, setC] = useState<Awaited<ReturnType<typeof load>> | null>(null);
+  useEffect(() => { load(p.child).then(setC, () => p.onFinish([], 1)); return () => Audio.stopClip(); }, [p.child.id]);
+  if (!c) return <div class="ph"><p>…</p></div>;
+  if (!c.learned.length) { setTimeout(() => p.onFinish([], 1), 0); return null; }
+  const { d, st, learned } = c;
+  const sounds = pickReview(learned, st.box, 4);
+  const acts = reviewActivities(sounds, d.lesson, learned);
+  return (
+    <Runner activities={acts} level={levelOf(p.child)} showText resolve={d.resolve} guide="pu" title="Letters & Sounds" onExit={p.onExit}
+      onFinish={async (r) => {
+        const st2 = await getPhState(p.child.id);
+        for (const x of r.results) { const s = x.id.split(SEP)[1]; if (s) applyResult(st2.box, s, x.firstTry); }
+        await savePhState(st2);
+        p.onFinish(r.results, r.score);
+      }} />
+  );
+}
+
+/** Cổng bắt buộc: Mầm non, lớp 1, lớp 2 phải làm khởi động phonics trong ngày trước khi vào bài. */
+export function PhonicsGate(p: { child: Child; onBack: () => void; children: any }) {
+  const [need, setNeed] = useState<boolean | null>(null);
+  useEffect(() => {
+    if (!usesPhonics(p.child.level)) return setNeed(false);
+    getPhState(p.child.id).then((s: PhState) => setNeed(s.warmDay !== today()), () => setNeed(false));
+  }, [p.child.id]);
+  if (need === null) return <div class="ph"><p>…</p></div>;
+  if (need) return <PhonicsWarmup child={p.child} onExit={p.onBack} onDone={() => setNeed(false)} />;
+  return p.children;
+}
