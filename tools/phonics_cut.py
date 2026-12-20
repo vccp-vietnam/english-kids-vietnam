@@ -187,17 +187,17 @@ SRC = {
     # Chặng 3 (nguồn đã đo bằng phổ; cắt bỏ ~50 ms ngân giọng giả đầu từ của giọng máy)
     'f': ('fish', 0.200, 0.258, 'noise', 0.60, 0.30),  # /f/ đầu "fish": tiếng xì nhẹ, kéo dài
     'h': ('hen', 0.226, 0.300, 'noise', 0.35, 0.22),   # /h/ đầu "hen": hơi thở
-    'b': ('bag', 0.222, 0.284, 'vstop', 0, 0),          # /b/ đầu "bag": ngân giọng khi đóng + tiếng bật
-    'e': ('egg', 0.285, 0.385, 'tempo', 0.40, 0.28),    # /ɛ/ đầu "egg": nguyên âm không trước âm mũi
-    'u': ('cup', 0.300, 0.400, 'tempo', 0.40, 0.28),    # /ʌ/ trong "cup"
-    'r': ('run', 0.205, 0.300, 'tempo', 0.40, 0.26),    # /r/ đầu "run"
+    'b': ('bag', 0.215, 0.287, 'vstop', 0, 0),          # /b/ đầu "bag": ngân giọng khi đóng + tiếng bật
+    'e': ('bed', 0.300, 0.395, 'tempo', 0.40, 0.28),    # /ɛ/ đầu "egg": nguyên âm không trước âm mũi
+    'u': ('cup', 0.305, 0.402, 'tempo', 0.40, 0.28),    # /ʌ/ trong "cup"
+    'r': ('run', 0.196, 0.312, 'tempo', 0.40, 0.26),    # /r/ đầu "run"
     'l': ('leg', 0.200, 0.282, 'tempo', 0.40, 0.26),    # /l/ đầu "leg"
 }
 STAGE_LETTERS = {1: 'satpin', 2: 'mdgock', 3: 'ebfhlru'}
 SRC_ORIGIN = {  # nguồn chặng 2: từ mẫu Kokoro đã có sẵn trong các gói khác (chép một lần vào ph-2/audio/src-*.mp3, không đổi)
     'map': 'library/so-map/audio/w-map.mp3', 'dad': 'english/g3-u3-our-friends/audio/p-dad.mp3', 'pot': 'english/g1-u11-bus-stop/audio/p-pot.mp3',
     'cup': 'english/g1-u2-dining-room/audio/w-cup.mp3', 'goat': 'english/g1-u2-dining-room/audio/p-goat.mp3',
-    'fish': 'english/g1-u5-fish-chips/audio/p-fish.mp3', 'hen': 'english/g2-u6-farm/audio/w-hen.mp3', 'bag': 'english/g1-u1-school-playground/audio/w-bag.mp3',
+    'fish': 'english/g1-u5-fish-chips/audio/p-fish.mp3', 'hen': 'english/g2-u6-farm/audio/w-hen.mp3', 'bag': 'english/g1-u1-school-playground/audio/w-bag.mp3', 'bed': 'english/g1-u3-street-market/audio/p-bed.mp3',
     'egg': 'english/g1-u3-street-market/audio/p-egg.mp3', 'run': 'english/g1-u11-bus-stop/audio/w-run.mp3', 'leg': 'library/s-frog-life/audio/w-leg.mp3',
 }
 LOUD = {'vstop': 0.17, 'noise': 0.13, 'burst': 0.13, 'voiced': 0.11, 'tempo': 0.11}
@@ -209,7 +209,13 @@ NASAL = 'nmlr'  # âm vang: kéo cao độ khớp nguyên âm bên cạnh
 
 def make(l, short=False, tune=None, initial=False):
     w, t0, t1, kind, tl, ts = SRC[l]
-    if kind == 'vstop' and (tune or initial):
+    if l == 'b':
+        # /b/: ngân giọng khi đóng môi (rất to so với tiếng bật) + tiếng bật môi (yếu): hạ tiếng ngân, nâng tiếng bật để nghe rõ "b"
+        a = cut(w, t0, 0.258)
+        if initial: a = a[-int(0.015 * SR):]
+        if tune: a = retune(a, tune / f0(cut(w, t0, 0.258)))
+        x = xfade(a * (0.4 if (tune or initial) else 0.5), cut(w, 0.262, t1) * 1.2, int(0.004 * SR))
+    elif kind == 'vstop' and (tune or initial):
         # ghép trong từ: đoạn ngân giọng (trước 0,25 s) kéo cho khớp cao độ nguyên âm bên cạnh, nhỏ hơn và (đầu từ) chỉ giữ ~15 ms; tiếng bật giữ nguyên
         mid = 0.250 if l in 'dg' else t0 + 0.02
         a = cut(w, t0 + (0.035 if initial and l in 'dg' else 0), mid)
@@ -219,6 +225,7 @@ def make(l, short=False, tune=None, initial=False):
     else:
         x = cut(w, t0, t1)
     if l == 'p': x = lowpass(x, 2200)
+    if l == 'f': x = highpass(x, 600)  # bỏ tiếng ồn trầm có giọng (dễ nghe thành v)
     if l in 'ck': x = lowpass(highpass(x, 1400), 4200)  # /k/ nhiều năng lượng 2–4 kHz, khác /p/ (trầm) và /t/ (sáng)  # tiếng bật môi trầm hơn tiếng bật lưỡi /t/ để hai âm khác nhau
     if tune and kind in ('voiced', 'tempo'): x = retune(x, tune / f0(x))
     tgt = ts if short else tl
@@ -279,6 +286,7 @@ def main(stage=1):
     for l in letters:
         tune = None
         if l == 'n': tune = nas_ref
+        if l == 'r': tune = f0(cut(*SRC['i'][:3]))  # r giọng máy hơi trầm: kéo cho cùng tầm giọng các âm khác
         save(make(l, tune=tune), os.path.join(AUD, f's-{l}.mp3'))
     for st in range(1, stage):  # bé chạm chữ trong từ ghép phải nghe được MỌI âm đã học: chép âm các chặng trước vào gói này
         for f in os.listdir(os.path.join(ROOT, f'ph-{st}', 'audio')):
