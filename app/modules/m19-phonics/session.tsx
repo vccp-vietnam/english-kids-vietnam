@@ -69,7 +69,9 @@ export function PhonicsWarmup(p: { child: Child; onDone: () => void; onExit: () 
   const [phase, setPhase] = useState<'intro' | 'review' | 'new'>('intro');
   const [err, setErr] = useState('');
   useEffect(() => { load(p.child).then(setC, (e) => setErr(e.message)); return () => Audio.stopClip(); }, [p.child.id]);
-  if (err) return <div class="ph"><p>{err}</p><button class="btn" onClick={p.onExit}>←</button></div>;
+  // Không tải được gói phonics (mất mạng, chưa lưu máy): cho bé học tiếp, không khóa bài; khởi động lại lần sau
+  useEffect(() => { if (err) p.onDone(); }, [err]);
+  if (err) return null;
   if (!c) return <div class="ph"><p>…</p></div>;
   const next = nextWork(c.d.lesson.letters.map((l) => l.l), c.stars, 1, c.st.passed);
   const sp = split(8, next.kind !== 'review-only');
@@ -96,11 +98,11 @@ export function PhonicsWarmup(p: { child: Child; onDone: () => void; onExit: () 
         <div class="pic">🐶</div>
         <div class="cap">Let's warm up our sounds!</div>
         <div class="tip">👨‍👩‍👧 Khởi động âm 10 phút mỗi buổi trước khi vào bài: ôn âm đã học, rồi học thêm một âm mới.</div>
-        <button class="btn lime wide" style={{ fontSize: '24px' }} onClick={() => (c.learned.length ? setPhase('review') : startNew())}>▶ Start</button>
+        <button class="btn lime wide" style={{ fontSize: '24px' }} onClick={() => (c.learned.length && c.st.reviewDay !== today() ? setPhase('review') : startNew())}>▶ Start</button>
       </div>
     );
   if (phase === 'review')
-    return <ReviewRun child={p.child} ctx={c} size={Math.max(sp.review, 4)} fresh={0} title="Sounds" onExit={p.onExit} onDone={startNew} />;
+    return <ReviewRun child={p.child} ctx={c} size={Math.max(sp.review, 4)} fresh={0} title="Sounds" onExit={p.onExit} onDone={async () => { const st = await getPhState(p.child.id); st.reviewDay = today(); await savePhState(st); startNew(); }} />;
   if (next.kind === 'letter') {
     const L = c.d.lesson.letters.find((x) => x.l === next.letter)!;
     return <LetterLesson child={p.child} d={c.d} letter={L} onExit={exit} onFinished={done} />;
@@ -113,14 +115,16 @@ export function PhonicsWarmup(p: { child: Child; onDone: () => void; onExit: () 
 /** Bước "Chữ & âm" trong chủ đề Mầm non / Unit lớp 1–2: 4 câu ôn, ưu tiên âm hay sai. Chưa học âm nào thì mời qua khởi động. */
 export function PhonicsStep(p: { child: Child; onFinish: (r: ActivityResult[], score: number) => void; onExit: () => void }) {
   const [c, setC] = useState<Awaited<ReturnType<typeof load>> | null>(null);
-  useEffect(() => { load(p.child).then(setC, () => p.onFinish([], 1)); return () => Audio.stopClip(); }, [p.child.id]);
-  if (!c) return <div class="ph"><p>…</p></div>;
-  if (!c.learned.length) { setTimeout(() => p.onFinish([], 1), 0); return null; }
+  const acts = useRef<Activity[] | null>(null);
+  const skipped = useRef(false);
+  useEffect(() => { load(p.child).then(setC, () => { if (!skipped.current) { skipped.current = true; p.onFinish([], 1); } }); return () => Audio.stopClip(); }, [p.child.id]);
+  // Chưa học âm nào (hoặc gói không tải được): bước này chưa có gì để ôn, cho qua một lần, không cộng điểm
+  useEffect(() => { if (c && !c.learned.length && !skipped.current) { skipped.current = true; p.onFinish([], 1); } }, [c]);
+  if (!c || !c.learned.length) return <div class="ph"><p>…</p></div>;
   const { d, st, learned } = c;
-  const sounds = pickReview(learned, st.box, 4);
-  const acts = reviewActivities(sounds, d.lesson, learned);
+  if (!acts.current) acts.current = reviewActivities(pickReview(learned, st.box, 4), d.lesson, learned);
   return (
-    <Runner activities={acts} level={levelOf(p.child)} showText resolve={d.resolve} guide="pu" title="Letters & Sounds" onExit={p.onExit}
+    <Runner activities={acts.current} level={levelOf(p.child)} showText resolve={d.resolve} guide="pu" title="Letters & Sounds" onExit={p.onExit}
       onFinish={async (r) => {
         const st2 = await getPhState(p.child.id);
         for (const x of r.results) { const s = x.id.split(SEP)[1]; if (s) applyResult(st2.box, s, x.firstTry); }
@@ -134,6 +138,7 @@ export function PhonicsStep(p: { child: Child; onFinish: (r: ActivityResult[], s
 export function PhonicsGate(p: { child: Child; onBack: () => void; children: any }) {
   const [need, setNeed] = useState<boolean | null>(null);
   useEffect(() => {
+    setNeed(null); // đổi bé: không để thoáng thấy trạng thái của bé trước
     if (!usesPhonics(p.child.level)) return setNeed(false);
     getPhState(p.child.id).then((s: PhState) => setNeed(s.warmDay !== today()), () => setNeed(false));
   }, [p.child.id]);

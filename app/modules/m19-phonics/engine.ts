@@ -11,6 +11,8 @@ export interface PhState {
   childId: string; lessonId: 'ph-state'; strand: 'B'; stars: 0; bestScore: 0; tries: 0; steps: Record<string, number>; missedWords: string[]; firstDoneAt: string; lastDoneAt: string;
   /** Ngày (yyyy-mm-dd) đã làm khởi động. */
   warmDay: string;
+  /** Ngày đã ôn xong phần ôn (thoát giữa phần âm mới thì không phải ôn lại). */
+  reviewDay?: string;
   /** Hộp nhớ từng âm: b 1..5 (5 = vững). */
   box: Record<string, SoundBox>;
   /** Số chặng đã qua kiểm tra cuối chặng. */
