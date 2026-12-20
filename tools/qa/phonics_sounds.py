@@ -1,0 +1,79 @@
+"""
+Phép đo âm đơn phonics (s a t p i n): bắt đúng loại lỗi đã lọt qua máy nghe lại Whisper:
+  - phụ âm kèm nguyên âm ("ess", "tơ", "pơ"), nguyên âm trượt thành nguyên âm đôi, khoảng lặng thừa đầu/cuối.
+Chạy: python3 tools/qa/phonics_sounds.py [thư mục audio]  → in lỗi, thoát 1 nếu có.
+"""
+import os, subprocess, sys
+import numpy as np
+
+SR = 24000
+
+
+def load(f):
+    b = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', f, '-f', 's16le', '-ac', '1', '-ar', str(SR), '-'])
+    return np.frombuffer(b, dtype=np.int16).astype(np.float32) / 32768
+
+
+def frames(x, ms=10):
+    n = int(SR * ms / 1000)
+    out = []
+    for i in range(0, len(x) - n + 1, n):
+        s = x[i:i + n]
+        r = float(np.sqrt((s ** 2).mean()))
+        z = float((np.diff(np.sign(s)) != 0).mean())
+        sp = np.abs(np.fft.rfft(s * np.hanning(n)))
+        fr = np.fft.rfftfreq(n, 1 / SR)
+        hi = float(sp[fr > 1500].sum() / (sp.sum() + 1e-9))
+        cen = float((sp * fr).sum() / (sp.sum() + 1e-9))
+        low = float(sp[(fr > 200) & (fr < 1000)].sum() / (sp.sum() + 1e-9))
+        out.append((r, z, hi, cen, low))
+    return np.array(out)
+
+
+# (độ dài tối thiểu, tối đa) giây của âm khi đọc riêng
+LEN = {'s': (0.5, 1.0), 't': (0.04, 0.2), 'p': (0.04, 0.2), 'a': (0.35, 0.9), 'i': (0.35, 0.9), 'n': (0.4, 0.9)}
+
+
+def check(l, f):
+    e = []
+    x = load(f)
+    d = len(x) / SR
+    lo, hi = LEN[l]
+    if not lo <= d <= hi: e.append(f'{l}: dài {d:.2f}s, phải {lo}–{hi}s')
+    F = frames(x)
+    act = F[:, 0] > 0.02 * F[:, 0].max()
+    if not act.any(): return [f'{l}: câm']
+    first = int(np.argmax(act)); last = len(act) - 1 - int(np.argmax(act[::-1]))
+    if first * 0.01 > 0.03: e.append(f'{l}: lặng đầu {first * 10} ms (tối đa 30)')
+    if (len(act) - 1 - last) * 0.01 > 0.06: e.append(f'{l}: lặng cuối {(len(act) - 1 - last) * 10} ms (tối đa 60)')
+    A = F[first:last + 1]
+    voiced = (A[:, 1] < 0.15) & (A[:, 2] < 0.5)       # có giọng: ít cắt 0, ít năng lượng cao
+    noisy = (A[:, 1] > 0.2) & (A[:, 2] > 0.5)         # tiếng xì / bật hơi (không có giọng)
+    if l in 'stp':
+        if voiced[:max(1, len(A))].mean() > 0.1: e.append(f'{l}: có đoạn có giọng ({voiced.mean():.0%} khung): máy thêm nguyên âm → nghe "ơ/ét"')
+        if noisy.mean() < 0.7: e.append(f'{l}: chỉ {noisy.mean():.0%} khung là tiếng xì/bật hơi, phải ≥70%')
+    else:
+        body = A[int(len(A) * 0.1):int(len(A) * 0.9)]
+        if (body[:, 1] < 0.15).mean() < 0.9: e.append(f'{l}: không phải âm có giọng đều')
+        if l == 'n' and body[:, 2].mean() > 0.3: e.append(f'{l}: nhiều năng lượng cao ({body[:, 2].mean():.2f}), không giống âm mũi')
+        if l in 'ai':
+            cen = body[:, 3]
+            drift = float(np.abs(np.polyfit(np.arange(len(cen)), cen, 1)[0]) * len(cen) / (cen.mean() + 1e-9))
+            if drift > 0.25: e.append(f'{l}: âm sắc trượt {drift:.0%} (nguyên âm đôi), phải đứng yên')
+            if cen.std() / cen.mean() > 0.2: e.append(f'{l}: âm sắc dao động {cen.std() / cen.mean():.0%}')
+    return e
+
+
+def check_all(audio_dir):
+    bad = []
+    for l in 'satpin':
+        f = os.path.join(audio_dir, f's-{l}.mp3')
+        bad += check(l, f) if os.path.exists(f) else [f'{l}: thiếu file']
+    return bad
+
+
+if __name__ == '__main__':
+    d = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), '..', '..', 'content', 'phonics', 'ph-1', 'audio')
+    b = check_all(d)
+    print('\n'.join(b) or 'Đạt: 6 âm đơn')
+    sys.exit(1 if b else 0)

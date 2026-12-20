@@ -2,9 +2,9 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import * as Audio from '../m02-audio';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
-import { Runner, finishLesson, saveStep, getProgress, shuffle, type Activity } from '../m06-games';
+import { Runner, finishLesson, saveStep, getProgress, shuffle, type Activity, type ActivityResult, type PlayLevel } from '../m06-games';
 import type { Child } from '../m07-profiles';
-import { STAGES, lookalike, type PLesson, type PLetter } from './data';
+import { STAGES, type PLesson, type PLetter } from './data';
 import { Trace } from './trace';
 import '../../ui/kit.css';
 import '../../ui/play.css';
@@ -18,6 +18,7 @@ export async function loadPhonics(packId: string): Promise<{ pack: PackInfo; les
 }
 const play = (resolve: (m: string) => string, f: string) => Audio.playClip(resolve(`audio/${f}.mp3`)).catch(() => {});
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+const levelFor = (c: Child): PlayLevel => (c.level === 'k' ? 'kinder' : 'easy');
 
 /** Góc chữ cái: các chặng; chặng có nội dung mở được. */
 export function PhonicsCorner(props: { child: Child; onBack: () => void; onOpen: (pack: string, what: string) => void }) {
@@ -65,13 +66,15 @@ function LetterLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonic
   const lid = `ph-1-${L.l}`;
   const [step, setStep] = useState(0);
   const t0 = useRef(Date.now());
-  useEffect(() => { if (step === 0) { play(resolve, 'cue-hear').then(() => play(resolve, `s-${L.l}`)); } if (step === 1) play(resolve, 'cue-trace'); }, [step]);
+  useEffect(() => { if (step === 0) play(resolve, `s-${L.l}`); if (step === 1) play(resolve, 'cue-trace'); }, [step]);
   const others = lesson.letters.filter((x) => x.l !== L.l);
+  // 3 câu hỏi khác nhau: âm của chữ này, một âm khác, rồi lại chữ này (bé phải nghe thật, không bấm lặp)
+  const asks = [L, shuffle(others)[0], L];
   const acts: Activity[] = [
-    ...[0, 1, 2].map((i) => ({
-      id: `pick-${i}`, type: 'listen' as const, prompt: 'Which sound?', promptVi: 'Nghe âm, chọn chữ đúng.', audio: `audio/s-${L.l}.mp3`,
-      choices: shuffle([L, ...shuffle(others).slice(0, 2)]).map((x) => ({ text: x.l })), answer: 0,
-    })).map((a) => { const t = a.choices.findIndex((c) => c.text === L.l); return { ...a, answer: t }; }),
+    ...asks.map((q, i) => {
+      const opts = shuffle([q, ...shuffle(lesson.letters.filter((x) => x.l !== q.l)).slice(0, 2)]);
+      return { id: `pick-${i}`, type: 'listen' as const, prompt: 'Which sound?', promptVi: 'Nghe âm, chọn chữ đúng.', audio: `audio/s-${q.l}.mp3`, choices: opts.map((x) => ({ text: x.l })), answer: opts.indexOf(q) };
+    }),
     { id: 'say', type: 'speak', prompt: 'Say it!', promptVi: 'Nói theo.', img: L.emoji, audio: `audio/w-${L.word}.mp3`, say: L.word },
   ];
   if (step === 0)
@@ -94,7 +97,7 @@ function LetterLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonic
       </div>
     );
   return (
-    <Runner activities={acts} level="easy" showText resolve={resolve} guide="pu" onExit={p.onExit}
+    <Runner activities={acts} level={levelFor(p.child)} showText resolve={resolve} guide="pu" onExit={p.onExit}
       onFinish={async (r) => {
         await saveStep(p.child.id, lid, 'B', 'sound', r.score);
         await finishLesson({ childId: p.child.id, lessonId: lid, strand: 'B', stars: r.stars, score: r.score, results: r.results, minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
@@ -106,7 +109,7 @@ function LetterLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonic
 /** Ghép âm: chạm từng âm rồi bấm Blend → nghe cả từ; sau đó nghe từ chọn hình. */
 function BlendLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics>>; onExit: () => void }) {
   const { lesson, resolve } = p.d;
-  const words = lesson.blends.filter((b) => b.real).slice(0, 6);
+  const words = lesson.blends.filter((b) => b.real);
   const [i, setI] = useState(0);
   const [lit, setLit] = useState(-1);
   const [merged, setMerged] = useState(false);
@@ -114,10 +117,14 @@ function BlendLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics
   const t0 = useRef(Date.now());
   const b = words[i];
   const blend = async () => {
-    for (let k = 0; k < b.w.length; k++) { setLit(k); await play(resolve, `s-${b.w[k]}`); await wait(120); }
-    setLit(-1); setMerged(true); await play(resolve, `w-${b.w}`);
+    // đọc LIỀN một hơi (file b-<từ>.mp3 đã ghép sẵn), chữ sáng lần lượt theo mốc thời gian, rồi mới đọc cả từ
+    const ends = b.t ?? [];
+    const timers = ends.map((_, k) => setTimeout(() => setLit(k), k === 0 ? 0 : ends[k - 1] * 1000));
+    await play(resolve, `b-${b.w}`);
+    timers.forEach(clearTimeout);
+    setLit(-1); setMerged(true); await wait(150); await play(resolve, `w-${b.w}`);
   };
-  useEffect(() => { setMerged(false); setLit(-1); if (!quiz) play(resolve, 'cue-blend'); }, [i, quiz]);
+  useEffect(() => { setMerged(false); setLit(-1); }, [i, quiz]);
   if (!quiz)
     return (
       <div class="ph">
@@ -136,7 +143,7 @@ function BlendLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics
     return { id: `bl-${k}`, type: 'listen' as const, prompt: 'Which word?', promptVi: 'Nghe từ, chọn hình đúng.', audio: `audio/w-${w.w}.mp3`, choices: opts.map((o) => ({ img: o.emoji })), answer: opts.indexOf(w) };
   });
   return (
-    <Runner activities={acts} level="easy" showText resolve={resolve} guide="sam" onExit={p.onExit}
+    <Runner activities={acts} level={levelFor(p.child)} showText resolve={resolve} guide="sam" onExit={p.onExit}
       onFinish={async (r) => {
         await saveStep(p.child.id, 'ph-1-blend', 'B', 'blend', r.score);
         await finishLesson({ childId: p.child.id, lessonId: 'ph-1-blend', strand: 'B', stars: r.stars, score: r.score, results: r.results, minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
@@ -145,21 +152,49 @@ function BlendLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics
   );
 }
 
-/** Kiểm tra cuối chặng: nghe từ không nghĩa, chọn cách viết đúng. Điểm ghi vào Sổ liên lạc. */
+/** Kiểm tra cuối chặng: bé tự ĐỌC chữ viết sẵn (từ vô nghĩa) rồi chọn đúng tiếng đọc trong hai tiếng; kết quả ghi vào Sổ liên lạc. */
 function CheckLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics>>; onExit: () => void }) {
   const { lesson, resolve } = p.d;
+  const qs = useRef(shuffle(lesson.nonsense).slice(0, 5).map((n) => ({ n, flip: Math.random() < 0.5 }))).current;
+  const [i, setI] = useState(0);
+  const [bad, setBad] = useState<number | null>(null);
+  const [end, setEnd] = useState<{ score: number; stars: 1 | 2 | 3 } | null>(null);
+  const tries = useRef(0);
+  const results = useRef<ActivityResult[]>([]);
   const t0 = useRef(Date.now());
-  const acts: Activity[] = lesson.nonsense.map((w, k) => {
-    const opts = shuffle([w, lookalike(w)]);
-    return { id: `ns-${k}`, type: 'listen' as const, prompt: 'Which word?', promptVi: 'Từ lạ (không có nghĩa). Nghe và chọn cách viết đúng.', audio: `audio/w-${w}.mp3`, choices: opts.map((o) => ({ text: o })), answer: opts.indexOf(w) };
-  });
+  const q = qs[i];
+  useEffect(() => { tries.current = 0; setBad(null); }, [i]);
+  if (end)
+    return (
+      <div class="ph">
+        <div class="cap">{'⭐'.repeat(end.stars)}</div>
+        <button class="btn lime wide" onClick={p.onExit}>Continue ➜</button>
+      </div>
+    );
+  const opts = q.flip ? [q.n.d, q.n.w] : [q.n.w, q.n.d];
+  const pick = async (k: number) => {
+    const ok = opts[k] === q.n.w;
+    play(resolve, `w-${opts[k]}`);
+    if (!ok) { tries.current++; setBad(k); return; }
+    results.current.push({ id: `ns-${i}`, type: 'listen', firstTry: tries.current === 0, tries: tries.current + 1 });
+    Audio.sfx('sao');
+    await wait(900);
+    if (i + 1 < qs.length) return setI(i + 1);
+    const sc = results.current.reduce((a, r) => a + (r.firstTry ? 1 : r.tries <= 2 ? 0.6 : 0.3), 0) / results.current.length;
+    const stars = (sc >= 0.9 ? 3 : sc >= 0.6 ? 2 : 1) as 1 | 2 | 3;
+    await saveStep(p.child.id, 'ph-1-check', 'B', 'check', sc);
+    await finishLesson({ childId: p.child.id, lessonId: 'ph-1-check', strand: 'B', stars, score: sc, results: results.current, minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
+    setEnd({ score: sc, stars });
+  };
   return (
-    <Runner activities={acts} level="easy" showText resolve={resolve} guide="pu" onExit={p.onExit}
-      onFinish={async (r) => {
-        await saveStep(p.child.id, 'ph-1-check', 'B', 'check', r.score);
-        await finishLesson({ childId: p.child.id, lessonId: 'ph-1-check', strand: 'B', stars: r.stars, score: r.score, results: r.results, minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
-        p.onExit();
-      }} />
+    <div class="ph">
+      <div class="play-top"><button class="xbtn" onClick={p.onExit}>←</button><div class="pbar"><i style={{ width: `${(i / qs.length) * 100}%` }} /></div></div>
+      <div class="tip">Read the word. Which one says it?</div>
+      <div class="big" style={{ fontSize: '96px' }}>{q.n.w}</div>
+      <div class="opts">
+        {opts.map((w, k) => <button key={w + k} class={'opt' + (bad === k ? ' bad' : '')} aria-label={`Nghe ${k + 1}`} onClick={() => pick(k)}>🔊 {k + 1}</button>)}
+      </div>
+    </div>
   );
 }
 
