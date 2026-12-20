@@ -180,16 +180,22 @@ def make(l, short=False, tune=None):
     return fade(x, 0.003 if kind == 'burst' else 0.015, 0.008 if kind == 'burst' else 0.04)
 
 
+def f0_at(x, start):
+    """Cao độ (Hz) ở một đoạn 40 ms; start là giây (âm = tính từ cuối)."""
+    n = int(0.04 * SR)
+    i = int(start * SR) if start >= 0 else len(x) + int(start * SR)
+    return f0(np.concatenate([x[i:i + n]] * 3))
+
+
 def blend(word):
-    v = {c: make(c, short=True) for c in 'ai'}
-    fv = {c: f0(cut(SRC[c][0], SRC[c][1], SRC[c][2])) for c in 'ai'}
+    cache = {c: make(c, short=True) for c in 'ai'}
     parts = []
     for k, c in enumerate(word):
         tune = None
-        if c == 'n':  # âm mũi sát nguyên âm: kéo cao độ về cao độ nguyên âm bên cạnh để không nghe đổi giọng giữa từ
-            nb = [word[j] for j in (k - 1, k + 1) if 0 <= j < len(word) and word[j] in 'ai']
-            if nb: tune = fv[nb[0]]
-        parts.append(make(c, short=True, tune=tune))
+        if c == 'n':  # âm mũi sát nguyên âm: kéo cao độ khớp điểm cuối nguyên âm đứng trước (hoặc điểm đầu nguyên âm đứng sau)
+            if k > 0 and word[k - 1] in 'ai': tune = f0_at(cache[word[k - 1]], -0.09)
+            elif k + 1 < len(word) and word[k + 1] in 'ai': tune = f0_at(cache[word[k + 1]], 0.03)
+        parts.append(cache[c] if c in 'ai' else make(c, short=True, tune=tune))
     out = parts[0]
     ends = [len(parts[0])]
     for p in parts[1:]:
