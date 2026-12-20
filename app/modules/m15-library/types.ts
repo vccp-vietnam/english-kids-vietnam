@@ -89,7 +89,9 @@ export function compactForLevel(s: Story): Story {
   const pages: StoryPage[] = [];
   for (let i = 0; i < s.pages.length; i += k) {
     const grp = s.pages.slice(i, i + k);
-    pages.push({ scene: grp[0].scene, art: grp[0].art, lines: grp.flatMap((p) => p.lines) });
+    // Trang có hình đã chỉnh màu cho khớp chữ (hậu tố %) thì giữ hình đó, để gộp trang không làm tranh lệch chữ.
+    const pick = grp.find((q) => /%(\d+|[kbnp])/.test(q.art)) ?? grp[0];
+    pages.push({ scene: pick.scene, art: pick.art, lines: grp.flatMap((p) => p.lines) });
   }
   return { ...s, pages };
 }

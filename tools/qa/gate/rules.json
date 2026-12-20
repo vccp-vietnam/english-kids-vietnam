@@ -1,0 +1,20 @@
+{
+  "_ghi_chu": "Siết quy tắc ở đây: chỉnh số hoặc thêm từ khoá, không cần sửa code.",
+  "levels": { "k": "Mầm non", "g1": "Lớp 1", "g2": "Lớp 2", "g3": "Lớp 3", "g4": "Lớp 4", "g5": "Lớp 5" },
+  "phonicsLevels": ["k", "g1", "g2"],
+  "phonicsStepKinds": ["phonics"],
+  "phonicsTitleRegex": "phonics|âm |chữ cái|letter|sound",
+  "writingActivityTypes": ["spell", "write", "type", "trace", "dictation", "unscramble"],
+  "readingLevels": ["g2", "g3", "g4", "g5"],
+  "readingStepKinds": ["reading", "read", "story", "passage"],
+  "minStepsPerUnit": { "k": 4, "g1": 6, "g2": 6, "g3": 6, "g4": 6, "g5": 6 },
+  "minWordsPerUnit": { "k": 4, "g1": 6, "g2": 6, "g3": 8, "g4": 8, "g5": 8 },
+  "colourWords": ["red", "blue", "green", "yellow", "pink", "purple", "orange", "black", "white", "brown", "grey", "gray"],
+  "ui": {
+    "minFontPx": 14,
+    "minTapPx": 44,
+    "maxTapsToLesson": { "k": 3, "g3": 4 },
+    "pin": "1234"
+  },
+  "ignoreConsoleRegex": "ERR_TUNNEL_CONNECTION_FAILED|ERR_NAME_NOT_RESOLVED|ERR_INTERNET_DISCONNECTED|ERR_CONNECTION"
+}

@@ -12,7 +12,7 @@ Cần: M2 (tiếng, đọc), M3 (nói). Trang thử: `/beta/lab/m06/` · Mã: `a
 | `match` | `pairs[{left{img?,text?}, right}]` | Chạm trái rồi chạm phải |
 | `order` | `words[]` | Xếp từ thành câu, luôn xáo khác thứ tự đúng |
 | `sort` | `bins[], items[{img?, text?, bin}]` | Kéo thả (máy tính) hoặc chạm vật → chạm nhóm (điện thoại) |
-| `speak` | `say, accept?[]` | Mầm non / chưa có micro: "I said it!" và khen. Lớp 1–5: chấm bằng M3, tối đa 3 lần |
+| `speak` | `say, accept?[]` | Mầm non / chưa có micro: nút 🎤 Say it! (không chấm, nghe 2,5 giây) rồi khen. Lớp 1–5: chấm bằng M3, tối đa 3 lần |
 | `count` | `thing, n, choices?` | Chạm từng vật để đếm |
 | `number` | `answer` | Bàn phím số |
 | `fill` | `sentence` có `___`, `choices, answer` | |
