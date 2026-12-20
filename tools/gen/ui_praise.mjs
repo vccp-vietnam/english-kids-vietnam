@@ -11,7 +11,7 @@ const PRAISE = [['excellent', 'Excellent!'], ['goodjob', 'Good job!'], ['super',
 PRAISE.forEach(([k, x], i) => add(`p-${k}`, x, i % 2 ? 'sam' : 'pu'));
 add('p-star', "You're a star!", 'pu'); add('p-try', 'Try again!', 'sam');
 add('g-morning', 'Good morning!', 'sam'); add('g-afternoon', 'Good afternoon!', 'sam'); add('g-evening', 'Good evening!', 'sam');
-add('g-todayis', 'Today is', 'sam'); add('g-learning', 'Today we are learning', 'sam'); add('g-welcome', 'Welcome back! I missed you!', 'sam');
+add('g-todayis', 'Today is', 'sam'); add('g-learning', 'Today we are learning', 'sam', 0.72); add('g-welcome', 'Welcome back! I missed you!', 'sam');
 add('g-letsgo', "Let's go!", 'sam'); add('g-big', 'Hooray! You did it!', 'sam');
 ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].forEach((d) => add(`d-${d.toLowerCase()}`, d, 'sam'));
 for (const [g, us] of Object.entries(data)) for (const u of us) add(`u-${g}-${u.n}`, `Unit ${u.n}, ${u.title}`, 'sam');

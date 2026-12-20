@@ -6,7 +6,7 @@ import { listProgress } from '../m06-games/progress';
 import { unitsOf } from '../m10-unit/units';
 import { TOPICS } from '../m09-kinder/data';
 import type { Child, Grade } from '../m07-profiles';
-import { say, stopVoice } from './voice';
+import { say, stopVoice, warm } from './voice';
 import './cheer.css';
 
 const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -48,6 +48,7 @@ export function Hello(p: { child: Child; onGo: (route: string) => void }) {
       if (stop()) return;
       const back = !!g.lastDay && dayDiff(g.lastDay, now) >= 3;
       setD({ unit, back });
+      warm([back ? 'g-welcome' : `g-${part}`, 'g-todayis', `d-${day.toLowerCase()}`, 'g-learning', ...(unit ? [unit.clip ?? `u-${unit.grade}-${unit.n}`] : [])]);
       // đọc nối nhau: chào → tên → hôm nay là thứ mấy → bài hôm nay
       if (back) await say('g-welcome', 'Welcome back! I missed you!', stop);
       else await say(`g-${part}`, `Good ${part}!`, stop);

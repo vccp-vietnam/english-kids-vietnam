@@ -45,3 +45,6 @@ export async function say(key: string, text: string, cancelled: () => boolean = 
 export function stopVoice() {
   try { speechSynthesis?.cancel(); } catch { /* không có giọng máy */ }
 }
+
+/** Kiểm trước các file sắp đọc (chạy song song) để chuỗi chào không phải chờ mạng giữa các mảnh. */
+export function warm(keys: string[]) { keys.forEach((k) => void hasClip(contentUrl(`${PACK}/audio/${k}.mp3`))); }
