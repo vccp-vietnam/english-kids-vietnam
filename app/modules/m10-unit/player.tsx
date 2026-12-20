@@ -34,7 +34,8 @@ export { chantLineAt };
 function ChantView(p: { chant: NonNullable<Step['chant']>; words?: Lesson7['words']; resolve: (m: Media) => string; onDone: () => void; onExit: () => void }) {
   const [on, setOn] = useState(false);
   const [cur, setCur] = useState(-1);
-  const play = async () => { setOn(true); try { await Audio.playClip(p.resolve(p.chant.audio)); } catch {} setOn(false); setCur(-1); };
+  const run = useRef(0);
+  const play = async () => { const id = ++run.current; setOn(true); try { await Audio.playClip(p.resolve(p.chant.audio)); } catch {} if (run.current === id) { setOn(false); setCur(-1); } };
   useEffect(() => { play(); }, []);
   useEffect(() => {
     if (!on) return;
@@ -50,7 +51,7 @@ function ChantView(p: { chant: NonNullable<Step['chant']>; words?: Lesson7['word
       </div>
       <div class="row" style={{ justifyContent: 'center' }}>
         <button class="btn" onClick={play}>🔁 Again</button>
-        <button class="btn lime" onClick={() => { Audio.sfx('sao'); p.onDone(); }}>Next ➜</button>
+        <button class="btn lime" onClick={() => { run.current++; Audio.stopClip(); Audio.sfx('sao'); p.onDone(); }}>Next ➜</button>
       </div>
     </div>
   );

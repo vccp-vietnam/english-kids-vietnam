@@ -45,7 +45,7 @@ function place(layout: Layout, n: number): { x: number; y: number }[] {
   return Array.from({ length: n }, (_, i) => {
     if (layout === 'tree') { const two = n > 4, col = two ? i % 2 : 0, rows = two ? Math.ceil(n / 2) : n, r = two ? Math.floor(i / 2) : i; return { x: two ? 58 + col * 28 : 76, y: rows === 1 ? 50 : 12 + (76 * r) / (rows - 1) }; }
     const a = -Math.PI / 2 + (2 * Math.PI * i) / n;
-    const r = layout === 'sun' ? 1 : i % 2 ? 0.62 : 1;
+    const r = layout === 'sun' ? 1 : i % 2 ? 0.7 : 1;
     return { x: 50 + 38 * r * Math.cos(a), y: 50 + 36 * r * Math.sin(a) };
   });
 }
@@ -67,7 +67,7 @@ export function MindMapView(p: { lesson: Lesson7; resolve: (m: Media) => string;
      if (alive.current && run.current === id) { setNow(-1); setAuto(false); }
   };
   useEffect(() => { alive.current = true; tour(); return () => { alive.current = false; run.current++; Audio.stopClip(); }; }, []);
-  const tap = (i: number) => { run.current++; setAuto(false); setNow(i); hear(i).then(() => alive.current && setNow(-1)); };
+  const tap = (i: number) => { const id = ++run.current; setAuto(false); setNow(i); hear(i).then(() => alive.current && run.current === id && setNow(-1)); };
   return (
     <div class="play">
       <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">{auto ? 'Từ nào sáng, nghe từ đó nhé!' : 'Chạm vào từng hình để nghe lại'}</span></div>
