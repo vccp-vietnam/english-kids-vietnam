@@ -130,6 +130,14 @@ def retune(seg, ratio):
     return np.interp(np.linspace(0, len(seg) - 1, m), np.arange(len(seg)), seg).astype(np.float32)
 
 
+def pitch_rb(x, ratio):
+    """Đổi cao độ GIỮ NGUYÊN formant (rubberband của ffmpeg): đổi tốc độ mẫu sẽ đẩy formant lên theo (r nghe như w/ơ)."""
+    pcm = (np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes()
+    b = subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-filter:a',
+                        f'rubberband=pitch={ratio:.4f}:formant=preserved:pitchq=quality', '-f', 's16le', '-'], input=pcm, capture_output=True, check=True).stdout
+    return np.frombuffer(b, dtype=np.int16).astype(np.float32) / 32768
+
+
 def flatten(x, win=0.015, smooth=0.15):
     """San phẳng nhịp phập phồng do hòa chéo lặp chu kỳ: chia cho đường bao nhanh, nhân đường bao chậm."""
     w = int(win * SR)
@@ -214,7 +222,7 @@ def make(l, short=False, tune=None, initial=False):
         a = cut(w, t0, 0.258)
         if initial: a = a[-int(0.015 * SR):]
         if tune: a = retune(a, tune / f0(cut(w, t0, 0.258)))
-        x = xfade(a * (0.4 if (tune or initial) else 0.5), cut(w, 0.262, t1) * 1.2, int(0.004 * SR))
+        x = xfade(a * (0.3 if (tune or initial) else 0.2), cut(w, 0.262, t1) * 1.2, int(0.004 * SR))
     elif kind == 'vstop' and (tune or initial):
         # ghép trong từ: đoạn ngân giọng (trước 0,25 s) kéo cho khớp cao độ nguyên âm bên cạnh, nhỏ hơn và (đầu từ) chỉ giữ ~15 ms; tiếng bật giữ nguyên
         mid = 0.250 if l in 'dg' else t0 + 0.02
@@ -227,11 +235,12 @@ def make(l, short=False, tune=None, initial=False):
     if l == 'p': x = lowpass(x, 2200)
     if l == 'f': x = highpass(x, 600)  # bỏ tiếng ồn trầm có giọng (dễ nghe thành v)
     if l in 'ck': x = lowpass(highpass(x, 1400), 4200)  # /k/ nhiều năng lượng 2–4 kHz, khác /p/ (trầm) và /t/ (sáng)  # tiếng bật môi trầm hơn tiếng bật lưỡi /t/ để hai âm khác nhau
-    if tune and kind in ('voiced', 'tempo'): x = retune(x, tune / f0(x))
+    if tune and kind in ('voiced', 'tempo'): x = pitch_rb(x, tune / f0(x)) if l in 'rl' else retune(x, tune / f0(x))
     tgt = ts if short else tl
     if kind == 'noise': x = stretch_noise(x, tgt)
     elif kind == 'voiced': x = stretch_voiced(x, tgt)
     elif kind == 'tempo': x = atempo(x, tgt)
+    if l == 'b': x = np.tanh(3 * x / float(np.abs(x).max())).astype(np.float32)  # nén: tiếng bật to hơn ngân giọng, không bị đỉnh nhọn ép nhỏ cả âm
     x = level(x, LOUD[kind])
     return fade(x, 0.003 if kind in ('burst', 'vstop') else 0.015, 0.008 if kind == 'burst' else 0.02 if kind == 'vstop' else 0.04)
 
@@ -253,7 +262,7 @@ def blend(word):
             elif k + 1 < len(word) and word[k + 1] in VOWELS: tune = f0_at(cache[word[k + 1]], 0.03)
         if c in 'dgb':
             if k + 1 < len(word) and word[k + 1] in VOWELS: tune = f0_at(cache[word[k + 1]], 0.03)
-            elif k > 0 and word[k - 1] in VOWELS: tune = f0_at(cache[word[k - 1]], -0.02) * 0.95  # đúng cao độ cuối nguyên âm rồi hạ nhẹ
+            elif k > 0 and word[k - 1] in VOWELS: tune = f0_at(cache[word[k - 1]], -0.03) * 0.93  # đúng cao độ cuối nguyên âm rồi hạ nhẹ
         parts.append(cache[c] if c in VOWELS else make(c, short=True, tune=tune, initial=(k == 0)))
     out = parts[0]
     ends = [len(parts[0])]
