@@ -29,6 +29,7 @@ BLENDS = [
 # Từ VÔ NGHĨA thật sự (kiểm tra cuối chặng); mỗi từ có từ gần giống cũng vô nghĩa làm đáp án nhiễu. ph = âm ép đọc đúng.
 NONSENSE = [dict(w='tas', ph='tˈæs', d='pas'), dict(w='pas', ph='pˈæs', d='tas'), dict(w='nis', ph='nˈɪs', d='pis'),
             dict(w='pis', ph='pˈɪs', d='nis'), dict(w='nin', ph='nˈɪn', d='nis')]
+CUT_WORDS = ['tas']  # đọc bằng cách ghép âm đã đạt (tools/phonics_cut.py): máy đọc 'tas' ra nguyên âm lệch /ɛ/
 SOURCE_WORDS = ['sat']  # chỉ để cắt âm /s/
 CAST = 'narrator'
 
@@ -40,7 +41,8 @@ def main():
     for L in LETTERS: add(f'w-{L["word"]}', L['word'])
     for b in BLENDS: add(f'w-{b["w"]}', b['w'])
     for w in SOURCE_WORDS + ['pan']: add(f'w-{w}', w)
-    for n in NONSENSE: add(f'w-{n["w"]}', f'[{n["w"]}](/{n["ph"]}/)')
+    for n in NONSENSE:
+        if n['w'] not in CUT_WORDS: add(f'w-{n["w"]}', f'[{n["w"]}](/{n["ph"]}/)')
     add('cue-hear', 'Listen to the sound!'); add('cue-trace', 'Trace the letter!'); add('cue-pick', 'Which sound?'); add('cue-blend', "Let's blend!")
     seen, uniq = set(), []
     for t in tts:

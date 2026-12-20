@@ -40,8 +40,21 @@ describe('M19 Phonics chặng 1', () => {
       for (const w of [n.w, n.d]) { expect([...w].every((c: string) => learned.has(c))).toBe(true); expect(ban.has(w)).toBe(false); expect(lesson.blends.some((b: { w: string }) => b.w === w)).toBe(false); }
       expect(n.w).not.toBe(n.d);
       const t = pack.tts.find((x: { file: string }) => x.file === `audio/w-${n.w}.mp3`);
-      expect(t.text).toContain(`[${n.w}](/`);
+      if (t) expect(t.text).toContain(`[${n.w}](/`); // từ ghép bằng phonics_cut.py (tas) không có dòng đọc máy
+      else expect(existsSync(join(dir, `audio/w-${n.w}.mp3`))).toBe(true);
     }
+  });
+  it('từ và câu nhắc không có lặng thừa đầu/cuối (>0,1 s làm bé chờ)', () => {
+    const r = spawnSync('python3', ['-I', '-c', `
+import subprocess,sys,numpy as np,os
+d=sys.argv[1];bad=[]
+for f in sorted(os.listdir(d)):
+    if not f.startswith(('w-','cue-','s-','b-')): continue
+    x=np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',os.path.join(d,f),'-f','s16le','-ac','1','-ar','24000','-']),dtype=np.int16).astype(float)/32768
+    l=np.where(abs(x)>0.02*abs(x).max())[0]
+    if l[0]/24000>0.1 or (len(x)-l[-1])/24000>0.12: bad.append(f)
+print('BAD',bad)`, join(dir, 'audio')], { encoding: 'utf8' });
+    expect(r.stdout.trim()).toBe('BAD []');
   });
   it('có 5 chặng, chặng 1 có gói', () => { expect(STAGES.length).toBe(5); expect(STAGES[0].pack).toBe('ph-1'); });
   const ff = spawnSync('ffmpeg', ['-version']);

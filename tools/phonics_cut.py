@@ -198,6 +198,9 @@ def main():
         b['t'] = t
     json.dump(lesson, open(lesson_f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     trim_silence()
+    for w in ('tas',):  # từ vô nghĩa đọc bằng đúng các âm đã đạt
+        x, _ = blend(w)
+        save(np.concatenate([np.zeros(int(0.06 * SR), dtype=np.float32), x, np.zeros(int(0.06 * SR), dtype=np.float32)]), os.path.join(AUD, f'w-{w}.mp3'))
     import qa.phonics_sounds as Q
     bad = Q.check_all(AUD)
     print('Đã làm 6 âm + %d từ ghép;' % len(lesson['blends']), 'lỗi đo:', bad or 'không')
