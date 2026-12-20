@@ -4,7 +4,7 @@ không nhờ máy đọc ký hiệu âm lẻ (máy tự chèn nguyên âm: "ess"
 Chạy: python3 tools/phonics_cut.py (cũng cắt lặng thừa của w-*, cue-*)   (cần ffmpeg, numpy). Sau mỗi lần từ mẫu được đọc lại (đổi dấu vân tay) phải chạy lại.
 Kết quả: content/phonics/ph-1/audio/s-*.mp3, b-*.mp3; ghi mốc thời gian từng âm vào lesson.json → blends[].t
 """
-import json, os, subprocess, sys
+import json, os, shutil, subprocess, sys
 import numpy as np
 
 SR = 24000
@@ -33,7 +33,8 @@ def save(x, f):
 
 def cut(w, t0, t1):
     f = os.path.join(AUD, f'src-{w}.mp3')
-    if not os.path.exists(f): f = os.path.join(ROOT, 'ph-1', 'audio', f'src-{w}.mp3')  # chặng sau dùng lại nguồn âm đã đạt của chặng 1
+    for st in (1, 2, 3):  # chặng sau dùng lại nguồn âm đã đạt của chặng trước
+        if not os.path.exists(f): f = os.path.join(ROOT, f'ph-{st}', 'audio', f'src-{w}.mp3')
     return load(f)[int(t0 * SR):int(t1 * SR)].copy()
 
 
@@ -183,25 +184,35 @@ SRC = {
     'o': ('pot', 0.305, 0.390, 'tempo', 0.40, 0.28),    # /ɑ/ trong "pot": nguyên âm giữa từ, không trước âm mũi
     'c': ('cup', 0.205, 0.268, 'burst', 0, 0),          # /k/ đầu "cup": tiếng bật hơi
     'k': ('cup', 0.205, 0.268, 'burst', 0, 0),          # c và k cùng MỘT âm /k/ (dùng chung một cách cắt)
+    # Chặng 3 (nguồn đã đo bằng phổ; cắt bỏ ~50 ms ngân giọng giả đầu từ của giọng máy)
+    'f': ('fish', 0.200, 0.258, 'noise', 0.60, 0.30),  # /f/ đầu "fish": tiếng xì nhẹ, kéo dài
+    'h': ('hen', 0.226, 0.300, 'noise', 0.35, 0.22),   # /h/ đầu "hen": hơi thở
+    'b': ('bag', 0.222, 0.284, 'vstop', 0, 0),          # /b/ đầu "bag": ngân giọng khi đóng + tiếng bật
+    'e': ('egg', 0.285, 0.385, 'tempo', 0.40, 0.28),    # /ɛ/ đầu "egg": nguyên âm không trước âm mũi
+    'u': ('cup', 0.300, 0.400, 'tempo', 0.40, 0.28),    # /ʌ/ trong "cup"
+    'r': ('run', 0.205, 0.300, 'tempo', 0.40, 0.26),    # /r/ đầu "run"
+    'l': ('leg', 0.200, 0.282, 'tempo', 0.40, 0.26),    # /l/ đầu "leg"
 }
-STAGE_LETTERS = {1: 'satpin', 2: 'mdgock'}
+STAGE_LETTERS = {1: 'satpin', 2: 'mdgock', 3: 'ebfhlru'}
 SRC_ORIGIN = {  # nguồn chặng 2: từ mẫu Kokoro đã có sẵn trong các gói khác (chép một lần vào ph-2/audio/src-*.mp3, không đổi)
     'map': 'library/so-map/audio/w-map.mp3', 'dad': 'english/g3-u3-our-friends/audio/p-dad.mp3', 'pot': 'english/g1-u11-bus-stop/audio/p-pot.mp3',
     'cup': 'english/g1-u2-dining-room/audio/w-cup.mp3', 'goat': 'english/g1-u2-dining-room/audio/p-goat.mp3',
+    'fish': 'english/g1-u5-fish-chips/audio/p-fish.mp3', 'hen': 'english/g2-u6-farm/audio/w-hen.mp3', 'bag': 'english/g1-u1-school-playground/audio/w-bag.mp3',
+    'egg': 'english/g1-u3-street-market/audio/p-egg.mp3', 'run': 'english/g1-u11-bus-stop/audio/w-run.mp3', 'leg': 'library/s-frog-life/audio/w-leg.mp3',
 }
 LOUD = {'vstop': 0.17, 'noise': 0.13, 'burst': 0.13, 'voiced': 0.11, 'tempo': 0.11}
 
 
-VOWELS = 'aio'
-NASAL = 'nm'
+VOWELS = 'aioeu'
+NASAL = 'nmlr'  # âm vang: kéo cao độ khớp nguyên âm bên cạnh
 
 
 def make(l, short=False, tune=None, initial=False):
     w, t0, t1, kind, tl, ts = SRC[l]
     if kind == 'vstop' and (tune or initial):
         # ghép trong từ: đoạn ngân giọng (trước 0,25 s) kéo cho khớp cao độ nguyên âm bên cạnh, nhỏ hơn và (đầu từ) chỉ giữ ~15 ms; tiếng bật giữ nguyên
-        mid = 0.250
-        a = cut(w, t0 + (0.035 if initial else 0), mid)
+        mid = 0.250 if l in 'dg' else t0 + 0.02
+        a = cut(w, t0 + (0.035 if initial and l in 'dg' else 0), mid)
         if tune: a = retune(a, tune / f0(cut(w, t0, mid)))
         a = a * 0.6
         x = xfade(a, cut(w, mid, t1), int(0.004 * SR))
@@ -233,7 +244,7 @@ def blend(word):
         if c in NASAL:  # âm mũi sát nguyên âm: kéo cao độ khớp điểm cuối nguyên âm đứng trước (hoặc điểm đầu nguyên âm đứng sau)
             if k > 0 and word[k - 1] in VOWELS: tune = f0_at(cache[word[k - 1]], -0.09)
             elif k + 1 < len(word) and word[k + 1] in VOWELS: tune = f0_at(cache[word[k + 1]], 0.03)
-        if c in 'dg':
+        if c in 'dgb':
             if k + 1 < len(word) and word[k + 1] in VOWELS: tune = f0_at(cache[word[k + 1]], 0.03)
             elif k > 0 and word[k - 1] in VOWELS: tune = f0_at(cache[word[k - 1]], -0.02) * 0.95  # đúng cao độ cuối nguyên âm rồi hạ nhẹ
         parts.append(cache[c] if c in VOWELS else make(c, short=True, tune=tune, initial=(k == 0)))
@@ -246,10 +257,11 @@ def blend(word):
     return fade(out, 0.004, 0.03), [round(e / SR, 3) for e in ends]
 
 
-def ensure_stage2_sources():
-    import shutil
+def ensure_stage_sources(letters):
     os.makedirs(AUD, exist_ok=True)
+    need = {SRC[l][0] for l in letters}
     for w, rel in SRC_ORIGIN.items():
+        if w not in need: continue
         dst = os.path.join(AUD, f'src-{w}.mp3')
         if not os.path.exists(dst): shutil.copy(os.path.join(ROOT, '..', rel), dst)
 
@@ -262,12 +274,16 @@ def main(stage=1):
         ensure_sources()
         for w in EXTRA: assert os.path.exists(os.path.join(AUD, f'src-{w}.mp3')), f'thiếu src-{w}.mp3'
     else:
-        ensure_stage2_sources()
+        ensure_stage_sources(letters)
     nas_ref = f0(cut(*SRC['i'][:3])) if stage == 1 else None
     for l in letters:
         tune = None
         if l == 'n': tune = nas_ref
         save(make(l, tune=tune), os.path.join(AUD, f's-{l}.mp3'))
+    for st in range(1, stage):  # bé chạm chữ trong từ ghép phải nghe được MỌI âm đã học: chép âm các chặng trước vào gói này
+        for f in os.listdir(os.path.join(ROOT, f'ph-{st}', 'audio')):
+            if f.startswith('s-') and not os.path.exists(os.path.join(AUD, f)): shutil.copy(os.path.join(ROOT, f'ph-{st}', 'audio', f), os.path.join(AUD, f))
+    if stage == 3: shutil.copy(os.path.join(ROOT, 'ph-2', 'audio', 's-k.mp3'), os.path.join(AUD, 's-ck.mp3'))  # ck đọc /k/
     lesson_f = os.path.join(PACK, 'lesson.json')
     lesson = json.load(open(lesson_f, encoding='utf-8'))
     for b in lesson['blends']:
