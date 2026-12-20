@@ -29,6 +29,7 @@ def cut(w, t0, t1):
 
 
 SOURCES = ['sat', 'tap', 'pin', 'pan']
+EXTRA = ['cat', 'pig', 'nut']  # nguồn nguyên âm /i/ (pig), âm mũi /n/ (đầu từ nut): đã chép sẵn từ các gói khác, không đổi
 
 
 def ensure_sources():
@@ -77,6 +78,18 @@ def xfade(a, b, ov, power=False):
     t = np.linspace(0, 1, ov, dtype=np.float32)
     wa, wb = (np.cos(t * np.pi / 2), np.sin(t * np.pi / 2)) if power else (1 - t, t)
     return np.concatenate([a[:-ov], a[-ov:] * wa + b[:ov] * wb, b[ov:]])
+
+
+def atempo(x, target):
+    """Giãn/nén thời gian giữ nguyên cao độ và âm sắc (WSOLA của ffmpeg atempo), nghe tự nhiên hơn lặp chu kỳ."""
+    f = len(x) / SR / target
+    fl = []
+    while f < 0.5: fl.append(0.5); f /= 0.5
+    fl.append(f)
+    pcm = (np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes()
+    b = subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-filter:a',
+                        ','.join(f'atempo={v:.4f}' for v in fl), '-f', 's16le', '-'], input=pcm, capture_output=True, check=True).stdout
+    return np.frombuffer(b, dtype=np.int16).astype(np.float32) / 32768
 
 
 def stretch_noise(h, target, seed=1):
@@ -147,21 +160,22 @@ SRC = {
     's': ('sat', 0.208, 0.290, 'noise', 0.70, 0.38),   # tiếng xì đầu "sat"
     't': ('tap', 0.190, 0.262, 'burst', 0, 0),          # tiếng bật đầu "tap", không kéo dài
     'p': ('pan', 0.238, 0.332, 'burst', 0, 0),          # tiếng bật hơi đầu "pan" (bỏ đoạn rung giọng trước đó)
-    'a': ('tap', 0.292, 0.352, 'voiced', 0.55, 0.30),   # /æ/ đầu "tap" (không có âm mũi đứng sau, F1 cao nhất, cao độ ~250 Hz)
-    'i': ('pin', 0.345, 0.505, 'voiced', 0.55, 0.28),   # nguyên âm /ɪ/ giữa "pin"
-    'n': ('pin', 0.525, 0.680, 'voiced', 0.60, 0.32),   # /n/ cuối "pin"
+    'a': ('tap', 0.290, 0.430, 'tempo', 0.40, 0.28),    # /æ/ trong "tap": cả nguyên âm tự nhiên, giãn mềm (anh Phúc chọn a-2)
+    'i': ('pig', 0.325, 0.450, 'tempo', 0.40, 0.26),    # /ɪ/ trong "pig" (chọn i-3)
+    'n': ('nut', 0.190, 0.270, 'tempo', 0.40, 0.26),    # /n/ đầu "nut": âm mũi thật, 90% năng lượng <400 Hz (chọn n-3)
 }
-LOUD = {'noise': 0.13, 'burst': 0.13, 'voiced': 0.11}
+LOUD = {'noise': 0.13, 'burst': 0.13, 'voiced': 0.11, 'tempo': 0.11}
 
 
 def make(l, short=False, tune=None):
     w, t0, t1, kind, tl, ts = SRC[l]
     x = cut(w, t0, t1)
     if l == 'p': x = lowpass(x, 2200)  # tiếng bật môi trầm hơn tiếng bật lưỡi /t/ để hai âm khác nhau
-    if tune and kind == 'voiced': x = retune(x, tune / f0(x))
+    if tune and kind in ('voiced', 'tempo'): x = retune(x, tune / f0(x))
     tgt = ts if short else tl
     if kind == 'noise': x = stretch_noise(x, tgt)
     elif kind == 'voiced': x = stretch_voiced(x, tgt)
+    elif kind == 'tempo': x = atempo(x, tgt)
     x = level(x, LOUD[kind])
     return fade(x, 0.003 if kind == 'burst' else 0.015, 0.008 if kind == 'burst' else 0.04)
 
@@ -188,6 +202,7 @@ def blend(word):
 def main():
     sys.path.insert(0, HERE)
     ensure_sources()
+    for w in EXTRA: assert os.path.exists(os.path.join(AUD, f'src-{w}.mp3')), f'thiếu src-{w}.mp3'
     for l in SRC:
         save(make(l, tune=f0(cut(*SRC['i'][:3])) if l == 'n' else None), os.path.join(AUD, f's-{l}.mp3'))
     lesson_f = os.path.join(PACK, 'lesson.json')
