@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 12006 file, 274 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 12023 file, 274 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
