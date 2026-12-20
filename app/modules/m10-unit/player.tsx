@@ -23,7 +23,7 @@ export async function loadLesson(packId: string): Promise<{ pack: PackInfo; less
   const lesson = await readJson<Lesson7>(pack, 'lesson.json');
   // Lớp 1–2: bước âm của Unit thành bước "Chữ & âm" dùng bộ phonics chung (xem StepRun)
   if (lesson.strand === 'B' && (lesson.grade === 'g1' || lesson.grade === 'g2'))
-    lesson.steps = lesson.steps.map((x) => (x.kind === 'phonics' ? { ...x, title: 'Letters', vi: 'Chữ & âm', note: 'Ôn âm đã học (âm hay sai quay lại thường xuyên), theo chặng phonics của bé.' } : x));
+    lesson.steps = lesson.steps.map((x) => (x.kind === 'phonics' ? { ...x, title: 'Letters & Sounds', vi: 'Chữ & âm', note: `${x.note ?? ''} Sau đó ôn các âm bé đã học (âm hay sai quay lại thường xuyên).`.trim() } : x));
   return { pack, lesson };
 }
 
@@ -114,12 +114,24 @@ function StoryView(p: { story: NonNullable<Step['story']>; resolve: (m: Media) =
   );
 }
 
+/** Bước "Chữ & âm" lớp 1–2: phần 1 âm riêng của Unit theo sách (Runner), phần 2 ôn phonics theo chặng của bé (hộp nhớ). */
+function UnitSounds(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Media) => string; onFinish: (r: ActivityResult[], score: number) => void; onExit: () => void }) {
+  const [part, setPart] = useState<'unit' | 'review'>(p.step.activities?.length ? 'unit' : 'review');
+  const got = useRef<{ r: ActivityResult[]; score: number } | null>(null);
+  if (part === 'unit')
+    return (
+      <Runner activities={p.step.activities!} level={levelOf(p.lesson.grade)} showText={showTextOf(p.lesson.grade)} resolve={p.resolve} title={p.step.vi} guide="pu" onExit={p.onExit}
+        onFinish={(r) => { got.current = { r: r.results, score: r.score }; setPart('review'); }} />
+    );
+  return <PhonicsStep child={p.child} onExit={p.onExit} onFinish={(r, score) => { const g = got.current; p.onFinish([...(g?.r ?? []), ...r], g ? (g.score + (r.length ? score : g.score)) / 2 : score); }} />;
+}
+
 /** Chạy một bước: phần mở đầu (chant / hội thoại / đề) rồi các hoạt động. */
 function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Media) => string; onFinish: (r: ActivityResult[], score: number) => void; onExit: () => void }) {
   useEffect(() => () => Audio.stopClip(), []); // rời bước/màn hình: ngắt tiếng đang đọc
   const s = p.step;
   // Lớp 1–2: bước "Chữ & âm" dùng bộ phonics chung (âm sạch, ôn theo hộp nhớ), không dùng bài âm riêng của Unit
-  if (s.kind === 'phonics' && p.lesson.strand === 'B' && (p.lesson.grade === 'g1' || p.lesson.grade === 'g2')) return <PhonicsStep child={p.child} onFinish={p.onFinish} onExit={p.onExit} />;
+  if (s.kind === 'phonics' && p.lesson.strand === 'B' && (p.lesson.grade === 'g1' || p.lesson.grade === 'g2')) return <UnitSounds {...p} />;
   const [stage, setStage] = useState<'intro' | 'acts'>(s.chant || s.dialogue || s.story ? 'intro' : 'acts');
   const [extra, setExtra] = useState<any[]>([]);
   const acts = [...extra, ...(s.activities ?? [])];
