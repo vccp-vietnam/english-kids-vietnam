@@ -231,6 +231,12 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
   // Mầm non: không chấm, chỉ nhại rồi khen. Máy không có micro / chưa đồng ý: cũng vậy.
   const scored = ctx.level !== 'kinder' && Speech.canUse();
   const go = async () => {
+    // Không chấm điểm (Mầm non / chưa cho micro): vẫn hiện nút 🎤 cho bé nói to, nghe 2,5 giây rồi khen. Không ghi âm.
+    if (!scored) {
+      if (live) return;
+      setLive(true); sfx('cham');
+      return void setTimeout(() => { setLive(false); sfx('sao'); ctx.done(true, 1); }, 2500);
+    }
     if (live) return Speech.stop();
     setLive(true); setRes(null);
     const r = await Speech.listen({ expected: [a.say, ...(a.accept ?? [])], level: ctx.level === 'easy' ? 'easy' : 'normal' });
@@ -259,11 +265,7 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
       )}
       <div class="row" style={{ justifyContent: 'center' }}>
         <button class="btn" onClick={() => say(ctx, a.audio)}>🔊 Listen</button>
-        {scored ? (
-          <button class={`btn pink ${live ? 'mic live' : ''}`} style={live ? { width: '80px', height: '80px', fontSize: '32px' } : undefined} onClick={go}>{live ? '👂' : '🎤 Say it!'}</button>
-        ) : (
-          <button class="btn pink" onClick={() => { sfx('sao'); ctx.done(true, 1); }}>🗣 I said it!</button>
-        )}
+        <button class={`btn pink ${live ? 'mic live' : ''}`} style={live ? { width: '80px', height: '80px', fontSize: '32px' } : undefined} onClick={go}>{live ? '👂' : '🎤 Say it!'}</button>
       </div>
     </>
   );

@@ -26,8 +26,8 @@ function declareAll() {
   L.declare(P, 'b-done-g3', 'Bé lớp 3 đi hết các bước của 1 Unit', 'nặng');
 }
 
-async function newPage(browser, url, vp) {
-  const ctx = await browser.newContext({ viewport: { width: vp.w, height: vp.h }, deviceScaleFactor: 1, hasTouch: true, isMobile: true, locale: 'vi-VN', permissions: ['microphone'] });
+async function newPage(browser, url, vp, noPerm) {
+  const ctx = await browser.newContext({ viewport: { width: vp.w, height: vp.h }, deviceScaleFactor: 1, hasTouch: true, isMobile: true, locale: 'vi-VN', permissions: noPerm ? [] : ['microphone'] });
   const p = await ctx.newPage(); L.attachErrors(p, rules.ignoreConsoleRegex);
   return { ctx, p };
 }
@@ -97,9 +97,10 @@ async function role5(browser, url, vp) {
   await ctx.close(); return tapsToStart;
 }
 
-async function role3(browser, url, vp) {
-  const tag = `g3-${vp.w}`; const { ctx, p } = await newPage(browser, url, vp);
-  await L.setup(p, url, { grade: 'Lớp 3' });
+// opts.nomic: bố mẹ CHƯA cho dùng micro + trình duyệt CHƯA cấp quyền (mục 19: bước Speak vẫn phải có nút 🎤).
+async function role3(browser, url, vp, opts = {}) {
+  const tag = `g3-${opts.nomic ? 'nomic-' : ''}${vp.w}`; const { ctx, p } = await newPage(browser, url, vp, opts.nomic);
+  await L.setup(p, url, { grade: 'Lớp 3', mic: !opts.nomic });
   await L.toMap(p); await L.audit(p, P, `${tag}-map`);
   const n = await p.locator('.hot').count();
   for (let i = 0; i < n; i++) {
@@ -143,7 +144,8 @@ async function run(url) {
   const browser = await chromium.launch({ args: ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'] });
   const out = { taps: {} };
   for (const vp of VPS) {
-    for (const [name, fn] of [['bé 5 tuổi', role5], ['bé lớp 3', role3], ['bố mẹ', roleParent]]) {
+    for (const [name, fn] of [['bé 5 tuổi', role5], ['bé lớp 3', role3], ['bé lớp 3 chưa cấp micro', (b, u, v) => role3(b, u, v, { nomic: true })], ['bố mẹ', roleParent]]) {
+      if (name === 'bé lớp 3 chưa cấp micro' && vp !== VPS[0]) continue;
       if (process.env.QA_ONLY && !process.env.QA_ONLY.split(',').includes(name)) continue;
       const t0 = Date.now();
       try { const r = await fn(browser, url, vp); if (name === 'bé 5 tuổi') out.taps[vp.w] = r; }
