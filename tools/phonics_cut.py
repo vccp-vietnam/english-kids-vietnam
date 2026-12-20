@@ -1,7 +1,7 @@
 """
 Làm âm phonics đơn (s a t p i n) và âm ghép (b-<từ>.mp3) bằng cách CẮT từ các từ mẫu Kokoro đã đọc đúng,
 không nhờ máy đọc ký hiệu âm lẻ (máy tự chèn nguyên âm: "ess", "tơ", "pơ").
-Chạy: python3 tools/phonics_cut.py   (cần ffmpeg, numpy). Sau mỗi lần từ mẫu được đọc lại (đổi dấu vân tay) phải chạy lại.
+Chạy: python3 tools/phonics_cut.py (cũng cắt lặng thừa của w-*, cue-*)   (cần ffmpeg, numpy). Sau mỗi lần từ mẫu được đọc lại (đổi dấu vân tay) phải chạy lại.
 Kết quả: content/phonics/ph-1/audio/s-*.mp3, b-*.mp3; ghi mốc thời gian từng âm vào lesson.json → blends[].t
 """
 import json, os, subprocess, sys
@@ -25,7 +25,34 @@ def save(x, f):
 
 
 def cut(w, t0, t1):
-    return load(os.path.join(AUD, f'w-{w}.mp3'))[int(t0 * SR):int(t1 * SR)].copy()
+    return load(os.path.join(AUD, f'src-{w}.mp3'))[int(t0 * SR):int(t1 * SR)].copy()
+
+
+SOURCES = ['sat', 'tap', 'pin', 'pan']
+
+
+def ensure_sources():
+    """Bản gốc chưa cắt lặng của 4 từ nguồn (src-*.mp3): mốc giây trong SRC tính trên bản này. Chép một lần từ w-*.mp3 còn nguyên lặng đầu 0,2 s."""
+    import shutil
+    for w in SOURCES:
+        dst = os.path.join(AUD, f'src-{w}.mp3')
+        if not os.path.exists(dst):
+            x = load(os.path.join(AUD, f'w-{w}.mp3'))
+            assert np.argmax(np.abs(x) > 0.02) / SR > 0.15, f'w-{w}.mp3 đã bị cắt lặng; cần bản gốc để cắt âm'
+            shutil.copy(os.path.join(AUD, f'w-{w}.mp3'), dst)
+
+
+def trim_silence(keep=0.06):
+    """Từ và câu nhắc đọc kèm 0,2 s lặng đầu và ~0,8 s lặng cuối → trễ khi bé bấm. Cắt còn ~60 ms mỗi đầu (làm lặp lại được)."""
+    for f in sorted(os.listdir(AUD)):
+        if not f.endswith('.mp3') or not f.startswith(('w-', 'cue-')): continue
+        x = load(os.path.join(AUD, f))
+        loud = np.where(np.abs(x) > 0.02 * float(np.abs(x).max()))[0]
+        if not len(loud): continue
+        k = int(keep * SR)
+        a, b = max(0, loud[0] - k), min(len(x), loud[-1] + k)
+        if a > int(0.01 * SR) or len(x) - b > int(0.01 * SR):
+            save(fade(x[a:b], 0.005, 0.02), os.path.join(AUD, f))
 
 
 def fade(x, fin=0.004, fout=0.02):
@@ -160,6 +187,7 @@ def blend(word):
 
 def main():
     sys.path.insert(0, HERE)
+    ensure_sources()
     for l in SRC:
         save(make(l, tune=f0(cut(*SRC['i'][:3])) if l == 'n' else None), os.path.join(AUD, f's-{l}.mp3'))
     lesson_f = os.path.join(PACK, 'lesson.json')
@@ -169,6 +197,7 @@ def main():
         save(x, os.path.join(AUD, f'b-{b["w"]}.mp3'))
         b['t'] = t
     json.dump(lesson, open(lesson_f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    trim_silence()
     import qa.phonics_sounds as Q
     bad = Q.check_all(AUD)
     print('Đã làm 6 âm + %d từ ghép;' % len(lesson['blends']), 'lỗi đo:', bad or 'không')
