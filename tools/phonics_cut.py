@@ -235,7 +235,7 @@ def blend(word):
             elif k + 1 < len(word) and word[k + 1] in VOWELS: tune = f0_at(cache[word[k + 1]], 0.03)
         if c in 'dg':
             if k + 1 < len(word) and word[k + 1] in VOWELS: tune = f0_at(cache[word[k + 1]], 0.03)
-            elif k > 0 and word[k - 1] in VOWELS: tune = f0_at(cache[word[k - 1]], -0.09)
+            elif k > 0 and word[k - 1] in VOWELS: tune = f0_at(cache[word[k - 1]], -0.045) * 0.97  # đúng cao độ cuối nguyên âm rồi hạ nhẹ
         parts.append(cache[c] if c in VOWELS else make(c, short=True, tune=tune, initial=(k == 0)))
     out = parts[0]
     ends = [len(parts[0])]
