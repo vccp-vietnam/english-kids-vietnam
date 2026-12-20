@@ -43,6 +43,24 @@ def periodicity(x, win=0.03, hop=0.01):
     return np.array(out)
 
 
+def f1_median(x):
+    """F1 trung vị (Hz) bằng LPC bậc 12 trên các khung 30 ms. Chỉ dùng cho /æ/ (kiểm F1 ≥ 800 Hz, tránh /ɛ/)."""
+    order, w = 12, int(0.03 * SR)
+    out = []
+    for i in range(int(0.08 * SR), len(x) - w, w // 3):
+        s = x[i:i + w] * np.hamming(w)
+        s = np.append(s[0], s[1:] - 0.97 * s[:-1])
+        r = np.correlate(s, s, 'full')[w - 1:w + order]
+        if r[0] < 1e-6: continue
+        R = np.array([[r[abs(a - b)] for b in range(order)] for a in range(order)])
+        a = np.linalg.solve(R + 1e-9 * np.eye(order), r[1:order + 1])
+        z = [v for v in np.roots(np.concatenate([[1], -a])) if v.imag > 0.01]
+        f = sorted(np.angle(v) * SR / (2 * np.pi) for v in z if -np.log(abs(v)) * SR / np.pi < 500)
+        f = [v for v in f if v > 250]
+        if f: out.append(f[0])
+    return float(np.median(out)) if out else 0.0
+
+
 # (độ dài tối thiểu, tối đa) giây của âm khi đọc riêng
 LEN = {'s': (0.5, 1.0), 't': (0.04, 0.2), 'p': (0.04, 0.2), 'a': (0.35, 0.9), 'i': (0.35, 0.9), 'n': (0.4, 0.9)}
 
@@ -71,6 +89,7 @@ def check(l, f):
         body = A[int(len(A) * 0.1):int(len(A) * 0.9)]
         if (body[:, 1] < 0.15).mean() < 0.9: e.append(f'{l}: không phải âm có giọng đều')
         if l == 'n' and body[:, 2].mean() > 0.3: e.append(f'{l}: nhiều năng lượng cao ({body[:, 2].mean():.2f}), không giống âm mũi')
+        if l == 'a' and f1_median(x) < 800: e.append(f'a: F1 {f1_median(x):.0f} Hz < 800: nghe như /ɛ/, không phải /æ/')
         if l in 'ai':
             cen = body[:, 3]
             drift = float(np.abs(np.polyfit(np.arange(len(cen)), cen, 1)[0]) * len(cen) / (cen.mean() + 1e-9))

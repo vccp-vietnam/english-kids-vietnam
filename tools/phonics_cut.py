@@ -94,10 +94,10 @@ def stretch_voiced(seg, target):
     n = len(seg)
     T = pitch_period(seg)
     ov = 2 * T
-    k = n // 4
-    best, L = -2, int(0.05 * SR)
+    k = n // 5
+    best, L = -2, max(3 * T, int(0.015 * SR))
     ref = seg[k:k + ov]
-    for cand in range(int(0.05 * SR), min(int(0.11 * SR), n - k - ov)):
+    for cand in range(max(3 * T, int(0.015 * SR)), min(int(0.11 * SR), n - k - ov)):
         c = float(np.dot(ref, seg[k + cand:k + cand + ov]) / (np.linalg.norm(ref) * np.linalg.norm(seg[k + cand:k + cand + ov]) + 1e-9))
         if c > best: best, L = c, cand
     unit = seg[k:k + L + ov]
@@ -120,7 +120,7 @@ SRC = {
     's': ('sat', 0.208, 0.290, 'noise', 0.70, 0.38),   # tiếng xì đầu "sat"
     't': ('tap', 0.190, 0.262, 'burst', 0, 0),          # tiếng bật đầu "tap", không kéo dài
     'p': ('pan', 0.238, 0.332, 'burst', 0, 0),          # tiếng bật hơi đầu "pan" (bỏ đoạn rung giọng trước đó)
-    'a': ('pan', 0.335, 0.445, 'voiced', 0.55, 0.30),   # nguyên âm /æ/ giữa "pan" (cao độ đứng yên ~250 Hz)
+    'a': ('tap', 0.292, 0.352, 'voiced', 0.55, 0.30),   # /æ/ đầu "tap" (không có âm mũi đứng sau, F1 cao nhất, cao độ ~250 Hz)
     'i': ('pin', 0.345, 0.505, 'voiced', 0.55, 0.28),   # nguyên âm /ɪ/ giữa "pin"
     'n': ('pin', 0.525, 0.680, 'voiced', 0.60, 0.32),   # /n/ cuối "pin"
 }
