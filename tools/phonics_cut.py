@@ -157,6 +157,10 @@ def stretch_voiced(seg, target):
     return flatten(out[:max(goal, len(seg))])
 
 
+def highpass(x, fc):
+    return x - lowpass(x, fc)
+
+
 def lowpass(x, fc):
     X = np.fft.rfft(x)
     f = np.fft.rfftfreq(len(x), 1 / SR)
@@ -174,18 +178,18 @@ SRC = {
     'n': ('nut', 0.190, 0.270, 'tempo', 0.40, 0.26),    # /n/ đầu "nut": âm mũi thật, 90% năng lượng <400 Hz (chọn n-3)
     # Chặng 2. Mốc đo bằng tools/qa phổ: phụ âm bật của giọng máy có 50 ms ngân giọng trước khi bật (200–250 ms), nên chỉ cắt đúng tiếng bật.
     'm': ('map', 0.195, 0.285, 'tempo', 0.40, 0.26),    # /m/ đầu "map": âm mũi, ngân đều
-    'd': ('dad', 0.260, 0.300, 'burst', 0, 0),          # tiếng bật lưỡi có giọng nhẹ đầu "dad"
-    'g': ('girl', 0.260, 0.300, 'burst', 0, 0),         # tiếng bật cuống lưỡi đầu "girl"
+    'd': ('dad', 0.200, 0.300, 'vstop', 0, 0),          # /d/ trọn vẹn đầu "dad": tiếng ngân giọng khi đóng + tiếng bật
+    'g': ('goat', 0.200, 0.290, 'vstop', 0, 0),         # /g/ trọn vẹn đầu "goat": tiếng ngân giọng khi đóng + tiếng bật
     'o': ('pot', 0.305, 0.390, 'tempo', 0.40, 0.28),    # /ɑ/ trong "pot": nguyên âm giữa từ, không trước âm mũi
     'c': ('cup', 0.205, 0.268, 'burst', 0, 0),          # /k/ đầu "cup": tiếng bật hơi
-    'k': ('kite', 0.222, 0.285, 'burst', 0, 0),         # /k/ đầu "kite" (c và k cùng một âm)
+    'k': ('cup', 0.205, 0.268, 'burst', 0, 0),          # c và k cùng MỘT âm /k/ (dùng chung một cách cắt)
 }
 STAGE_LETTERS = {1: 'satpin', 2: 'mdgock'}
 SRC_ORIGIN = {  # nguồn chặng 2: từ mẫu Kokoro đã có sẵn trong các gói khác (chép một lần vào ph-2/audio/src-*.mp3, không đổi)
     'map': 'library/so-map/audio/w-map.mp3', 'dad': 'english/g3-u3-our-friends/audio/p-dad.mp3', 'pot': 'english/g1-u11-bus-stop/audio/p-pot.mp3',
-    'cup': 'english/g1-u2-dining-room/audio/w-cup.mp3', 'girl': 'english/g1-u2-dining-room/audio/p-girl.mp3', 'kite': 'english/g2-u11-playground/audio/w-kite.mp3',
+    'cup': 'english/g1-u2-dining-room/audio/w-cup.mp3', 'goat': 'english/g1-u2-dining-room/audio/p-goat.mp3',
 }
-LOUD = {'noise': 0.13, 'burst': 0.13, 'voiced': 0.11, 'tempo': 0.11}
+LOUD = {'vstop': 0.17, 'noise': 0.13, 'burst': 0.13, 'voiced': 0.11, 'tempo': 0.11}
 
 
 VOWELS = 'aio'
@@ -196,14 +200,14 @@ def make(l, short=False, tune=None):
     w, t0, t1, kind, tl, ts = SRC[l]
     x = cut(w, t0, t1)
     if l == 'p': x = lowpass(x, 2200)
-    if l in 'gk': x = lowpass(x, 3500)  # tiếng bật cuống lưỡi trầm hơn tiếng bật lưỡi  # tiếng bật môi trầm hơn tiếng bật lưỡi /t/ để hai âm khác nhau
+    if l in 'ck': x = lowpass(highpass(x, 1400), 4200)  # /k/ nhiều năng lượng 2–4 kHz, khác /p/ (trầm) và /t/ (sáng)  # tiếng bật môi trầm hơn tiếng bật lưỡi /t/ để hai âm khác nhau
     if tune and kind in ('voiced', 'tempo'): x = retune(x, tune / f0(x))
     tgt = ts if short else tl
     if kind == 'noise': x = stretch_noise(x, tgt)
     elif kind == 'voiced': x = stretch_voiced(x, tgt)
     elif kind == 'tempo': x = atempo(x, tgt)
     x = level(x, LOUD[kind])
-    return fade(x, 0.003 if kind == 'burst' else 0.015, 0.008 if kind == 'burst' else 0.04)
+    return fade(x, 0.003 if kind in ('burst', 'vstop') else 0.015, 0.008 if kind == 'burst' else 0.02 if kind == 'vstop' else 0.04)
 
 
 def f0_at(x, start):
@@ -252,7 +256,6 @@ def main(stage=1):
     for l in letters:
         tune = None
         if l == 'n': tune = nas_ref
-        if l == 'm': tune = f0(cut(*SRC['o'][:3]))  # /m/ khớp cao độ nguyên âm /ɑ/ của chặng
         save(make(l, tune=tune), os.path.join(AUD, f's-{l}.mp3'))
     lesson_f = os.path.join(PACK, 'lesson.json')
     lesson = json.load(open(lesson_f, encoding='utf-8'))

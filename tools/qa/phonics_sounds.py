@@ -63,7 +63,7 @@ def f1_median(x):
 
 # (độ dài tối thiểu, tối đa) giây của âm khi đọc riêng
 LEN = {'s': (0.5, 1.0), 't': (0.04, 0.2), 'p': (0.04, 0.2), 'a': (0.3, 0.9), 'i': (0.3, 0.9), 'n': (0.3, 0.9),
-       'm': (0.3, 0.9), 'o': (0.3, 0.9), 'd': (0.03, 0.2), 'g': (0.03, 0.2), 'c': (0.03, 0.2), 'k': (0.03, 0.2)}
+       'm': (0.3, 0.9), 'o': (0.3, 0.9), 'd': (0.06, 0.2), 'g': (0.06, 0.2), 'c': (0.03, 0.2), 'k': (0.03, 0.2)}
 
 
 def check(l, f):
@@ -84,8 +84,8 @@ def check(l, f):
     voiced = (P > 0.6) & (A[:, 0] > 0.03)             # có giọng: tuần hoàn rõ
     noisy = (P < 0.5) & (A[:, 0] > 0.02) & (A[:, 2] > (0.15 if l == 'p' else 0.5))  # tiếng xì / bật hơi: không tuần hoàn
     if l in 'stpdgck':
-        if voiced[:max(1, len(A))].mean() > (0.5 if l in 'dg' else 0.1): e.append(f'{l}: có đoạn có giọng ({voiced.mean():.0%} khung): máy thêm nguyên âm → nghe "ơ/ét"')
-        if noisy.mean() < (0.5 if l in 'dgk' else 0.7): e.append(f'{l}: chỉ {noisy.mean():.0%} khung là tiếng xì/bật hơi, phải ≥{0.5 if l in "dgk" else 0.7:.0%}')
+        if voiced[:max(1, len(A))].mean() > (0.9 if l in 'dg' else 0.1): e.append(f'{l}: có đoạn có giọng ({voiced.mean():.0%} khung): máy thêm nguyên âm → nghe "ơ/ét"')
+        if noisy.mean() < (0.15 if l in 'dg' else 0.7): e.append(f'{l}: chỉ {noisy.mean():.0%} khung là tiếng xì/bật hơi, phải ≥{0.15 if l in "dg" else 0.7:.0%}')
     else:
         body = A[int(len(A) * 0.1):int(len(A) * 0.9)]
         if (body[:, 1] < 0.15).mean() < 0.9: e.append(f'{l}: không phải âm có giọng đều')

@@ -36,7 +36,7 @@ CAST = 'narrator'
 LETTERS2 = [
     dict(l='m', word='moon', emoji='🌙', vi='mặt trăng', hint='Khép hai môi, ngân qua mũi: mmmm (không đọc "mờ").',
          strokes=['M30 80 L30 36', 'M30 52 C32 30 52 30 52 52 L52 80', 'M52 52 C54 30 74 30 74 52 L74 80']),
-    dict(l='d', word='dog', emoji='🐶', vi='con chó', hint='Đầu lưỡi chạm lợi trên rồi bật nhẹ, có rung giọng: d (không đọc "đờ").',
+    dict(l='d', word='duck', emoji='🦆', vi='con vịt', hint='Đầu lưỡi chạm lợi trên rồi bật nhẹ, có rung giọng: d (không đọc "đờ").',
          strokes=['M62 54 C62 34 32 34 32 56 C32 78 62 78 62 58', 'M62 14 L62 82']),
     dict(l='g', word='goat', emoji='🐐', vi='con dê', hint='Cuống lưỡi chạm vòm miệng rồi bật nhẹ, có rung giọng: g (không đọc "gờ").',
          strokes=['M62 54 C62 34 32 34 32 56 C32 78 62 78 62 58', 'M62 36 L62 80 C62 94 44 96 34 88']),
@@ -48,13 +48,13 @@ LETTERS2 = [
          strokes=['M34 14 L34 82', 'M66 36 L34 60', 'M46 52 L68 82']),
 ]
 BLENDS2 = [
-    dict(w='map', emoji='🗺️', vi='bản đồ', real=True), dict(w='mop', emoji='🧹', vi='cây lau nhà', real=True),
-    dict(w='dog', emoji='🐶', vi='con chó', real=True), dict(w='cat', emoji='🐱', vi='con mèo', real=True),
+    dict(w='map', emoji='🗺️', vi='bản đồ', real=True), dict(w='dig', emoji='⛏️', vi='đào', real=True),
+    dict(w='dot', emoji='⚫', vi='chấm tròn', real=True), dict(w='cat', emoji='🐱', vi='con mèo', real=True),
     dict(w='pig', emoji='🐷', vi='con heo', real=True), dict(w='pot', emoji='🍲', vi='cái nồi', real=True),
     dict(w='cap', emoji='🧢', vi='cái mũ lưỡi trai', real=True), dict(w='kid', emoji='🧒', vi='em bé', real=True),
 ]
 # Từ vô nghĩa chặng 2: đọc bằng cách ghép âm đã đạt (tools/phonics_cut.py), không dùng máy đọc
-NONSENSE2 = [dict(w='mip', d='mig'), dict(w='gom', d='gop'), dict(w='kot', d='kat'), dict(w='dop', d='dom'), dict(w='nok', d='nik')]
+NONSENSE2 = [dict(w='mip', d='pim'), dict(w='gom', d='gop'), dict(w='cag', d='kag'), dict(w='dop', d='nop'), dict(w='nok', d='pok')]
 
 
 def main(stage):
