@@ -1,5 +1,5 @@
 /** 10 dạng hoạt động dùng chung cho Mầm non, Unit tiếng Anh và Toán (M6). */
-import { useEffect, useMemo, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { playClip, sfx } from '../m02-audio';
 import { emit } from '../../core';
@@ -227,7 +227,8 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
   const [live, setLive] = useState(false);
   const [res, setRes] = useState<Speech.ListenResult | null>(null);
   useEffect(() => { setTries(0); setRes(null); }, [a.id]);
-  useEffect(() => () => Speech.stop(), []); // thoát giữa chừng: tắt micro ngay
+  const idle = useRef<any>(0);
+  useEffect(() => () => { Speech.stop(); clearTimeout(idle.current); }, []); // thoát giữa chừng: tắt micro, hủy hẹn giờ
   // Mầm non: không chấm, chỉ nhại rồi khen. Máy không có micro / chưa đồng ý: cũng vậy.
   const scored = ctx.level !== 'kinder' && Speech.canUse();
   const go = async () => {
@@ -235,7 +236,8 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
     if (!scored) {
       if (live) return;
       setLive(true); sfx('cham');
-      return void setTimeout(() => { setLive(false); sfx('sao'); ctx.done(true, 1); }, 2500);
+      idle.current = setTimeout(() => { setLive(false); sfx('sao'); ctx.done(true, 1); }, 2500);
+      return;
     }
     if (live) return Speech.stop();
     setLive(true); setRes(null);
