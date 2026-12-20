@@ -120,7 +120,7 @@ SRC = {
     's': ('sat', 0.208, 0.290, 'noise', 0.70, 0.38),   # tiếng xì đầu "sat"
     't': ('tap', 0.190, 0.262, 'burst', 0, 0),          # tiếng bật đầu "tap", không kéo dài
     'p': ('pan', 0.238, 0.332, 'burst', 0, 0),          # tiếng bật hơi đầu "pan" (bỏ đoạn rung giọng trước đó)
-    'a': ('tap', 0.300, 0.490, 'voiced', 0.55, 0.30),   # nguyên âm /æ/ giữa "tap"
+    'a': ('pan', 0.335, 0.445, 'voiced', 0.55, 0.30),   # nguyên âm /æ/ giữa "pan" (cao độ đứng yên ~250 Hz)
     'i': ('pin', 0.345, 0.505, 'voiced', 0.55, 0.28),   # nguyên âm /ɪ/ giữa "pin"
     'n': ('pin', 0.525, 0.680, 'voiced', 0.60, 0.32),   # /n/ cuối "pin"
 }
@@ -161,7 +161,7 @@ def blend(word):
 def main():
     sys.path.insert(0, HERE)
     for l in SRC:
-        save(make(l), os.path.join(AUD, f's-{l}.mp3'))
+        save(make(l, tune=f0(cut(*SRC['i'][:3])) if l == 'n' else None), os.path.join(AUD, f's-{l}.mp3'))
     lesson_f = os.path.join(PACK, 'lesson.json')
     lesson = json.load(open(lesson_f, encoding='utf-8'))
     for b in lesson['blends']:
