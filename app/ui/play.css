@@ -165,3 +165,27 @@
 .seg { display: flex; gap: 6px; flex-wrap: wrap; }
 .seg button { flex: 1 1 auto; min-height: 44px; padding: 8px 12px; border-radius: 999px; border: 2px solid var(--glass-line); background: rgba(255,255,255,.06); color: var(--text); font: 800 15px var(--font-title); cursor: pointer; }
 .seg button.on { border-color: var(--glow); background: color-mix(in srgb, var(--glow) 22%, transparent); }
+/* Chant có ảnh (mục 18) */
+.chant-pics { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-bottom: 6px; }
+.chant-stage { height: 120px; display: grid; place-items: center; }
+.chant-pic { font-size: 88px; line-height: 1; animation: chantpop .5s cubic-bezier(.3,1.6,.5,1); filter: drop-shadow(0 6px 14px rgba(0,0,0,.35)); }
+.chant-pic img { width: 100px; height: 100px; object-fit: contain; }
+.chant-pic.wait { opacity: .5; animation: float 1.6s ease-in-out infinite; }
+@keyframes chantpop { from { transform: scale(.2) rotate(-18deg); opacity: 0; } }
+.chant-strip { display: flex; gap: 8px; min-height: 34px; align-items: center; }
+.chant-strip i { font-style: normal; font-size: 26px; opacity: .35; }
+.chant-strip i.on { opacity: 1; animation: pop2 .3s; }
+.chant-strip img { width: 28px; height: 28px; }
+/* Sơ đồ tư duy (mục 13) */
+.mm { position: relative; width: 100%; aspect-ratio: 4 / 5; max-height: 62vh; min-height: 330px; margin: 0 auto; }
+.mm svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.mm line { stroke: rgba(125,249,255,.45); stroke-width: .9; vector-effect: non-scaling-stroke; stroke-linecap: round; transition: stroke .25s, stroke-width .25s; }
+.mm.focus line { stroke: rgba(255,255,255,.12); }
+.mm line.on { stroke: var(--star, #FFD66B); stroke-width: 3; }
+.mm-c { position: absolute; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; padding: 10px 14px; border-radius: 26px; background: rgba(255,255,255,.12); border: 2px solid var(--glass-line); max-width: 30%; text-align: center; }
+.mm-c span { font-size: 34px; } .mm-c b { font: 800 13px var(--font-title); }
+.mm-n { position: absolute; max-width: 27%; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 8px; border-radius: 20px; border: 2px solid var(--glass-line); background: rgba(255,255,255,.1); color: var(--text); cursor: pointer; transition: transform .3s, opacity .3s, box-shadow .3s; }
+.mm-i { font-size: 30px; line-height: 1.1; } .mm-i img { width: 40px; height: 40px; object-fit: contain; }
+.mm-n b { font: 800 14px var(--font-title); }
+.mm.focus .mm-n:not(.now) { opacity: .3; transform: translate(-50%, -50%) scale(.85); }
+.mm-n.now { transform: translate(-50%, -50%) scale(1.45); z-index: 3; border-color: var(--star, #FFD66B); background: color-mix(in srgb, var(--star, #FFD66B) 25%, transparent); box-shadow: 0 0 22px rgba(255,214,107,.8); }
