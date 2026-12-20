@@ -54,12 +54,12 @@ BLENDS2 = [
     dict(w='cap', emoji='🧢', vi='cái mũ lưỡi trai', real=True), dict(w='kid', emoji='🧒', vi='em bé', real=True),
 ]
 # Từ vô nghĩa chặng 2: đọc bằng cách ghép âm đã đạt (tools/phonics_cut.py), không dùng máy đọc
-NONSENSE2 = [dict(w='mip', d='pim'), dict(w='gom', d='gop'), dict(w='cag', d='kag'), dict(w='dop', d='nop'), dict(w='nok', d='pok')]
+NONSENSE2 = [dict(w='mip', d='pim'), dict(w='gom', d='gop'), dict(w='cag', d='com'), dict(w='dop', d='nop'), dict(w='nok', d='pok')]
 
 
 def main(stage):
     if stage == 1: letters, blends, nonsense, cut_words, source_words, extra = LETTERS, BLENDS, NONSENSE, CUT_WORDS, SOURCE_WORDS + ['pan'], []
-    else: letters, blends, nonsense, cut_words, source_words = LETTERS2, BLENDS2, NONSENSE2, [n['w'] for n in NONSENSE2], []
+    else: letters, blends, nonsense, cut_words, source_words = LETTERS2, BLENDS2, NONSENSE2, [n['w'] for n in NONSENSE2] + [n['d'] for n in NONSENSE2], []
     out = os.path.join(ROOT, f'ph-{stage}')
     os.makedirs(out, exist_ok=True)
     tts = []

@@ -196,9 +196,17 @@ VOWELS = 'aio'
 NASAL = 'nm'
 
 
-def make(l, short=False, tune=None):
+def make(l, short=False, tune=None, initial=False):
     w, t0, t1, kind, tl, ts = SRC[l]
-    x = cut(w, t0, t1)
+    if kind == 'vstop' and (tune or initial):
+        # ghép trong từ: đoạn ngân giọng (trước 0,25 s) kéo cho khớp cao độ nguyên âm bên cạnh, nhỏ hơn và (đầu từ) chỉ giữ ~15 ms; tiếng bật giữ nguyên
+        mid = 0.250
+        a = cut(w, t0 + (0.035 if initial else 0), mid)
+        if tune: a = retune(a, tune / f0(cut(w, t0, mid)))
+        a = a * 0.6
+        x = xfade(a, cut(w, mid, t1), int(0.004 * SR))
+    else:
+        x = cut(w, t0, t1)
     if l == 'p': x = lowpass(x, 2200)
     if l in 'ck': x = lowpass(highpass(x, 1400), 4200)  # /k/ nhiều năng lượng 2–4 kHz, khác /p/ (trầm) và /t/ (sáng)  # tiếng bật môi trầm hơn tiếng bật lưỡi /t/ để hai âm khác nhau
     if tune and kind in ('voiced', 'tempo'): x = retune(x, tune / f0(x))
@@ -225,7 +233,10 @@ def blend(word):
         if c in NASAL:  # âm mũi sát nguyên âm: kéo cao độ khớp điểm cuối nguyên âm đứng trước (hoặc điểm đầu nguyên âm đứng sau)
             if k > 0 and word[k - 1] in VOWELS: tune = f0_at(cache[word[k - 1]], -0.09)
             elif k + 1 < len(word) and word[k + 1] in VOWELS: tune = f0_at(cache[word[k + 1]], 0.03)
-        parts.append(cache[c] if c in VOWELS else make(c, short=True, tune=tune))
+        if c in 'dg':
+            if k + 1 < len(word) and word[k + 1] in VOWELS: tune = f0_at(cache[word[k + 1]], 0.03)
+            elif k > 0 and word[k - 1] in VOWELS: tune = f0_at(cache[word[k - 1]], -0.09)
+        parts.append(cache[c] if c in VOWELS else make(c, short=True, tune=tune, initial=(k == 0)))
     out = parts[0]
     ends = [len(parts[0])]
     for p in parts[1:]:
@@ -265,7 +276,7 @@ def main(stage=1):
         b['t'] = t
     json.dump(lesson, open(lesson_f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     trim_silence()
-    cut_words = ['tas'] if stage == 1 else [n['w'] for n in lesson['nonsense']]
+    cut_words = ['tas'] if stage == 1 else [n[k] for n in lesson['nonsense'] for k in ('w', 'd')]  # kể cả đáp án nhiễu (bé bấm nghe)
     for w in cut_words:  # từ vô nghĩa đọc bằng đúng các âm đã đạt
         x, _ = blend(w)
         save(np.concatenate([np.zeros(int(0.06 * SR), dtype=np.float32), x, np.zeros(int(0.06 * SR), dtype=np.float32)]), os.path.join(AUD, f'w-{w}.mp3'))
