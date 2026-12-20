@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 12023 file, 274 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 12043 file, 276 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -119,6 +119,7 @@
 | 0.57 | content/math/m-g1-add-sub-100/audio/w-sum.mp3 | sum | some |
 | 0.57 | content/math/m-g5-ratio/audio/w-sum.mp3 | sum | some |
 | 0.57 | content/math/m-k-count10/audio/w-six.mp3 | six | sexa |
+| 0.57 | content/phonics/ph-3/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/preschool/k-numbers/audio/w-six.mp3 | six | sexa |
 | 0.58 | content/english/g2-u8-village/audio/ps-village.mp3 | village | evo evo a village |
 | 0.60 | content/english/g1-u12-lake/audio/p-leaf.mp3 | leaf | belief |
@@ -230,6 +231,7 @@
 | 0.67 | content/math/m-k-in-on-under/audio/w-on.mp3 | on | none |
 | 0.67 | content/phonics/ph-1/audio/w-sun.mp3 | sun | son |
 | 0.67 | content/phonics/ph-1/audio/w-tin.mp3 | tin | ten |
+| 0.67 | content/phonics/ph-3/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/preschool/k-body/audio/w-ears.mp3 | ears | deers |
 | 0.67 | content/preschool/k-food/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/preschool/k-me/audio/title.mp3 | me | made |
