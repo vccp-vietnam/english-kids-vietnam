@@ -5,7 +5,7 @@ import { Runner, listProgress, shuffle, type Activity, type ActivityResult } fro
 import type { Child } from '../m07-profiles';
 import { BlendLesson, CheckLesson, LetterLesson, loadPhonics } from './ui';
 import { applyResult, getPhState, nextWork, passedCheck, pickReview, savePhState, split, today, usesPhonics, type PhState } from './engine';
-import type { PLesson } from './data';
+import { STAGES, type PLesson } from './data';
 import '../../ui/kit.css';
 import '../../ui/play.css';
 import './phonics.css';
@@ -24,36 +24,47 @@ export function reviewActivities(sounds: string[], lesson: PLesson, learned: str
     const kind = i % 3;
     if (kind === 0) {
       const o = shuffle([L, ...others]);
-      return { id: ['r', x, 'letter', i].join(SEP), type: 'listen', prompt: 'Which sound?', promptVi: 'Nghe âm, chọn chữ đúng.', audio: `audio/s-${x}.mp3`, choices: o.map((q) => ({ text: q.l })), answer: o.indexOf(L) };
+      return { id: ['r', x, 'letter', i].join(SEP), type: 'listen', prompt: 'Which sound?', promptVi: 'Nghe âm, chọn chữ đúng.', audio: `${L.pk}:audio/s-${x}.mp3`, choices: o.map((q) => ({ text: q.l })), answer: o.indexOf(L) };
     }
     if (kind === 1 || blends.length < 2) {
-      if (kind === 2) return { id: ['r', x, 'say', i].join(SEP), type: 'speak', prompt: 'Say it!', promptVi: 'Nói theo.', img: L.emoji, audio: `audio/w-${L.word}.mp3`, say: L.word };
+      if (kind === 2) return { id: ['r', x, 'say', i].join(SEP), type: 'speak', prompt: 'Say it!', promptVi: 'Nói theo.', img: L.emoji, audio: `${L.pk}:audio/w-${L.word}.mp3`, say: L.word };
       const o = shuffle([L, ...others]);
-      return { id: ['r', x, 'pic', i].join(SEP), type: 'listen', prompt: 'Which picture?', promptVi: 'Nghe âm, chọn hình có từ bắt đầu bằng âm này.', audio: `audio/s-${x}.mp3`, choices: o.map((q) => ({ img: q.emoji })), answer: o.indexOf(L) };
+      return { id: ['r', x, 'pic', i].join(SEP), type: 'listen', prompt: 'Which picture?', promptVi: 'Nghe âm, chọn hình có từ bắt đầu bằng âm này.', audio: `${L.pk}:audio/s-${x}.mp3`, choices: o.map((q) => ({ img: q.emoji })), answer: o.indexOf(L) };
     }
     const w = shuffle(blends.filter((b) => b.w.includes(x)).length ? blends.filter((b) => b.w.includes(x)) : blends)[0];
     const o = shuffle([w, ...shuffle(blends.filter((b) => b.w !== w.w)).slice(0, 1)]);
-    return { id: ['r', x, 'blend', i].join(SEP), type: 'listen', prompt: 'Which word?', promptVi: 'Nghe từ ghép, chọn hình đúng.', audio: `audio/b-${w.w}.mp3`, choices: o.map((q) => ({ img: q.emoji })), answer: o.indexOf(w) };
+    return { id: ['r', x, 'blend', i].join(SEP), type: 'listen', prompt: 'Which word?', promptVi: 'Nghe từ ghép, chọn hình đúng.', audio: `${w.pk}:audio/b-${w.w}.mp3`, choices: o.map((q) => ({ img: q.emoji })), answer: o.indexOf(w) };
   });
 }
 
 async function load(child: Child) {
-  const [d, st, prog] = await Promise.all([loadPhonics('ph-1'), getPhState(child.id), listProgress(child.id)]);
+  const packs = STAGES.filter((s) => s.pack);
+  const [loaded, st, prog] = await Promise.all([Promise.all(packs.map((s) => loadPhonics(s.pack!).catch(() => null))), getPhState(child.id), listProgress(child.id)]);
+  const ds: Record<string, D> = {};
+  for (const d of loaded) if (d) ds[d.lesson.id] = d;
+  if (!ds['ph-1']) throw new Error('Chưa có gói ph-1');
   const stars = (id: string) => prog.find((p) => p.lessonId === id)?.stars ?? 0;
-  const learned = d.lesson.letters.map((l) => l.l).filter((l) => stars(`ph-1-${l}`) > 0);
-  return { d, st, stars, learned };
+  // gộp mọi chặng đã có để ôn xuyên suốt; mỗi âm/từ nhớ gói của nó để phát đúng file
+  const lesson: PLesson = { id: 'ph-all', stage: 0, title: 'All', titleVi: 'Tất cả', nonsense: [],
+    letters: Object.values(ds).flatMap((d) => d.lesson.letters.map((l) => ({ ...l, pk: d.lesson.id }))),
+    blends: Object.values(ds).flatMap((d) => d.lesson.blends.map((b) => ({ ...b, pk: d.lesson.id }))) };
+  const learned = lesson.letters.filter((l) => stars(`${l.pk}-${l.l}`) > 0).map((l) => l.l);
+  const resolve = (m: string) => { const i = m.indexOf(':'); return i > 0 && ds[m.slice(0, i)] ? ds[m.slice(0, i)].resolve(m.slice(i + 1)) : ds['ph-1'].resolve(m); };
+  const stage = st.passed + 1;
+  const cur = ds[`ph-${stage}`] ?? null; // null: đã qua hết các chặng có nội dung → chỉ ôn
+  return { ds, lesson, resolve, st, stars, learned, stage, cur };
 }
 
 const levelOf = (c: Child) => (c.level === 'k' ? 'kinder' : 'easy') as 'kinder' | 'easy';
 
 /** Chạy bài ôn (Runner) rồi ghi hộp nhớ. `size` câu; `focus` = âm mới học gần nhất để ôn nhiều hơn. */
 function ReviewRun(p: { child: Child; ctx: Awaited<ReturnType<typeof load>>; size: number; fresh: number; onDone: (score: number) => void; onExit: () => void; title?: string }) {
-  const { d, st, learned } = p.ctx;
+  const { st, learned, lesson, resolve } = p.ctx;
   const sounds = useRef(pickReview(learned, st.box, p.size - p.fresh)).current;
-  const acts = useRef(reviewActivities(sounds, d.lesson, learned)).current;
+  const acts = useRef(reviewActivities(sounds, lesson, learned)).current;
   if (!acts.length) { setTimeout(() => p.onDone(1), 0); return null; }
   return (
-    <Runner activities={acts} level={levelOf(p.child)} showText resolve={d.resolve} guide="pu" title={p.title} onExit={p.onExit}
+    <Runner activities={acts} level={levelOf(p.child)} showText resolve={resolve} guide="pu" title={p.title} onExit={p.onExit}
       onFinish={async (r) => {
         const st2 = await getPhState(p.child.id);
         for (const x of r.results as ActivityResult[]) { const s = x.id.split(SEP)[1]; if (s) applyResult(st2.box, s, x.firstTry); }
@@ -73,7 +84,7 @@ export function PhonicsWarmup(p: { child: Child; onDone: () => void; onExit: () 
   useEffect(() => { if (err) p.onDone(); }, [err]);
   if (err) return null;
   if (!c) return <div class="ph"><p>…</p></div>;
-  const next = nextWork(c.d.lesson.letters.map((l) => l.l), c.stars, 1, c.st.passed);
+  const next: ReturnType<typeof nextWork> = c.cur ? nextWork(c.cur.lesson.letters.map((l) => l.l), c.stars, c.stage, c.st.passed) : { kind: 'review-only' };
   const sp = split(8, next.kind !== 'review-only');
   const finishDay = async () => {
     const st = await getPhState(p.child.id);
@@ -83,8 +94,8 @@ export function PhonicsWarmup(p: { child: Child; onDone: () => void; onExit: () 
   };
   const afterNew = async () => {
     const prog = await listProgress(p.child.id);
-    const check = prog.find((x) => x.lessonId === 'ph-1-check')?.stars ?? 0;
-    if (next.kind === 'check' && passedCheck(check)) { const st = await getPhState(p.child.id); st.passed = Math.max(st.passed, 1); await savePhState(st); }
+    const check = prog.find((x) => x.lessonId === `ph-${c.stage}-check`)?.stars ?? 0;
+    if (next.kind === 'check' && passedCheck(check)) { const st = await getPhState(p.child.id); st.passed = Math.max(st.passed, c.stage); await savePhState(st); }
     await finishDay();
   };
   const fin = useRef(false);
@@ -104,11 +115,11 @@ export function PhonicsWarmup(p: { child: Child; onDone: () => void; onExit: () 
   if (phase === 'review')
     return <ReviewRun child={p.child} ctx={c} size={Math.max(sp.review, 4)} fresh={0} title="Sounds" onExit={p.onExit} onDone={async () => { const st = await getPhState(p.child.id); st.reviewDay = today(); await savePhState(st); startNew(); }} />;
   if (next.kind === 'letter') {
-    const L = c.d.lesson.letters.find((x) => x.l === next.letter)!;
-    return <LetterLesson child={p.child} d={c.d} letter={L} onExit={exit} onFinished={done} />;
+    const L = c.cur!.lesson.letters.find((x) => x.l === next.letter)!;
+    return <LetterLesson child={p.child} d={c.cur!} letter={L} onExit={exit} onFinished={done} />;
   }
-  if (next.kind === 'blend') return <BlendLesson child={p.child} d={c.d} onExit={exit} onFinished={done} />;
-  if (next.kind === 'check') return <CheckLesson child={p.child} d={c.d} onExit={exit} onFinished={done} />;
+  if (next.kind === 'blend') return <BlendLesson child={p.child} d={c.cur!} onExit={exit} onFinished={done} />;
+  if (next.kind === 'check') return <CheckLesson child={p.child} d={c.cur!} onExit={exit} onFinished={done} />;
   return null;
 }
 
@@ -121,10 +132,10 @@ export function PhonicsStep(p: { child: Child; onFinish: (r: ActivityResult[], s
   // Chưa học âm nào (hoặc gói không tải được): bước này chưa có gì để ôn, cho qua một lần, không cộng điểm
   useEffect(() => { if (c && !c.learned.length && !skipped.current) { skipped.current = true; p.onFinish([], 1); } }, [c]);
   if (!c || !c.learned.length) return <div class="ph"><p>…</p></div>;
-  const { d, st, learned } = c;
-  if (!acts.current) acts.current = reviewActivities(pickReview(learned, st.box, 4), d.lesson, learned);
+  const { st, learned, lesson, resolve } = c;
+  if (!acts.current) acts.current = reviewActivities(pickReview(learned, st.box, 4), lesson, learned);
   return (
-    <Runner activities={acts.current} level={levelOf(p.child)} showText resolve={d.resolve} guide="pu" title="Letters & Sounds" onExit={p.onExit}
+    <Runner activities={acts.current} level={levelOf(p.child)} showText resolve={resolve} guide="pu" title="Letters & Sounds" onExit={p.onExit}
       onFinish={async (r) => {
         const st2 = await getPhState(p.child.id);
         for (const x of r.results) { const s = x.id.split(SEP)[1]; if (s) applyResult(st2.box, s, x.firstTry); }

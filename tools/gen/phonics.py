@@ -1,8 +1,8 @@
-"""Sinh gói Phonics chặng 1 (s a t p i n): content/phonics/ph-1/{pack.json,lesson.json}. Chạy: python3 tools/gen/phonics.py
+"""Sinh gói Phonics chặng 1 và 2: content/phonics/ph-N/{pack.json,lesson.json}. Chạy: python3 tools/gen/phonics.py [1|2] (mặc định cả hai)
 Từ: giọng máy Kokoro (Mỹ). Âm đơn: tools/phonics_cut.py cắt từ từ mẫu, tools/qa/phonics_sounds.py đo."""
 import json, os
 
-OUT = os.path.join(os.path.dirname(__file__), '..', '..', 'content', 'phonics', 'ph-1')
+ROOT = os.path.join(os.path.dirname(__file__), '..', '..', 'content', 'phonics')
 # l: chữ · word/emoji/vi: từ mẫu · hint: gợi ý miệng cho bố mẹ · strokes: nét tô (khung 100×100, theo thứ tự)
 # Âm đơn KHÔNG sinh bằng máy: cắt từ từ mẫu bằng tools/phonics_cut.py (máy đọc ký hiệu âm lẻ sẽ chèn nguyên âm).
 LETTERS = [
@@ -33,26 +33,59 @@ CUT_WORDS = ['tas']  # đọc bằng cách ghép âm đã đạt (tools/phonics_
 SOURCE_WORDS = ['sat']  # chỉ để cắt âm /s/
 CAST = 'narrator'
 
+LETTERS2 = [
+    dict(l='m', word='moon', emoji='🌙', vi='mặt trăng', hint='Khép hai môi, ngân qua mũi: mmmm (không đọc "mờ").',
+         strokes=['M30 80 L30 36', 'M30 52 C32 30 52 30 52 52 L52 80', 'M52 52 C54 30 74 30 74 52 L74 80']),
+    dict(l='d', word='dog', emoji='🐶', vi='con chó', hint='Đầu lưỡi chạm lợi trên rồi bật nhẹ, có rung giọng: d (không đọc "đờ").',
+         strokes=['M62 54 C62 34 32 34 32 56 C32 78 62 78 62 58', 'M62 14 L62 82']),
+    dict(l='g', word='goat', emoji='🐐', vi='con dê', hint='Cuống lưỡi chạm vòm miệng rồi bật nhẹ, có rung giọng: g (không đọc "gờ").',
+         strokes=['M62 54 C62 34 32 34 32 56 C32 78 62 78 62 58', 'M62 36 L62 80 C62 94 44 96 34 88']),
+    dict(l='o', word='octopus', emoji='🐙', vi='con bạch tuộc', hint='Mở miệng tròn vừa, lưỡi hạ thấp: ɑɑɑ ("o" ngắn như trong "pot").',
+         strokes=['M50 34 C26 34 26 80 50 80 C74 80 74 34 50 34']),
+    dict(l='c', word='cat', emoji='🐱', vi='con mèo', hint='Cuống lưỡi chạm vòm miệng rồi bật hơi: k (chữ c đọc như k, không đọc "cờ").',
+         strokes=['M68 42 C56 28 30 34 30 56 C30 80 56 84 68 70']),
+    dict(l='k', word='kite', emoji='🪁', vi='cái diều', hint='Giống chữ c: bật hơi k (không đọc "ca").',
+         strokes=['M34 14 L34 82', 'M66 36 L34 60', 'M46 52 L68 82']),
+]
+BLENDS2 = [
+    dict(w='map', emoji='🗺️', vi='bản đồ', real=True), dict(w='mop', emoji='🧹', vi='cây lau nhà', real=True),
+    dict(w='dog', emoji='🐶', vi='con chó', real=True), dict(w='cat', emoji='🐱', vi='con mèo', real=True),
+    dict(w='pig', emoji='🐷', vi='con heo', real=True), dict(w='pot', emoji='🍲', vi='cái nồi', real=True),
+    dict(w='cap', emoji='🧢', vi='cái mũ lưỡi trai', real=True), dict(w='kid', emoji='🧒', vi='em bé', real=True),
+]
+# Từ vô nghĩa chặng 2: đọc bằng cách ghép âm đã đạt (tools/phonics_cut.py), không dùng máy đọc
+NONSENSE2 = [dict(w='mip', d='mig'), dict(w='gom', d='gop'), dict(w='kot', d='kat'), dict(w='dop', d='dom'), dict(w='nok', d='nik')]
 
-def main():
-    os.makedirs(OUT, exist_ok=True)
+
+def main(stage):
+    if stage == 1: letters, blends, nonsense, cut_words, source_words, extra = LETTERS, BLENDS, NONSENSE, CUT_WORDS, SOURCE_WORDS + ['pan'], []
+    else: letters, blends, nonsense, cut_words, source_words = LETTERS2, BLENDS2, NONSENSE2, [n['w'] for n in NONSENSE2], []
+    out = os.path.join(ROOT, f'ph-{stage}')
+    os.makedirs(out, exist_ok=True)
     tts = []
     def add(f, text, speed=0.8, voice=CAST): tts.append(dict(file=f'audio/{f}.mp3', text=text, voice=voice, speed=speed))
-    for L in LETTERS: add(f'w-{L["word"]}', L['word'])
-    for b in BLENDS: add(f'w-{b["w"]}', b['w'])
-    for w in SOURCE_WORDS + ['pan']: add(f'w-{w}', w)
-    for n in NONSENSE:
-        if n['w'] not in CUT_WORDS: add(f'w-{n["w"]}', f'[{n["w"]}](/{n["ph"]}/)')
+    for L in letters: add(f'w-{L["word"]}', L['word'])
+    for b in blends: add(f'w-{b["w"]}', b['w'])
+    for w in source_words: add(f'w-{w}', w)
+    for n in nonsense:
+        if n['w'] not in cut_words: add(f'w-{n["w"]}', f'[{n["w"]}](/{n["ph"]}/)')
     add('cue-hear', 'Listen to the sound!'); add('cue-trace', 'Trace the letter!'); add('cue-pick', 'Which sound?'); add('cue-blend', "Let's blend!")
     seen, uniq = set(), []
     for t in tts:
         if t['file'] not in seen: seen.add(t['file']); uniq.append(t)
-    pack = dict(id='ph-1', strand='B', level='k', title='Phonics · Stage 1', titleVi='Chữ & âm · Chặng 1 (s a t p i n)', version='0.1.0',
+    sounds = 's a t p i n' if stage == 1 else 'm d g o c k'
+    pack = dict(id=f'ph-{stage}', strand='B', level='k', title=f'Phonics · Stage {stage}', titleVi=f'Chữ & âm · Chặng {stage} ({sounds})', version='0.1.0',
                 sources=['vk-self-001', 'kokoro-82m'],
                 note='Phonics tổng hợp kiểu Anh, giọng Mỹ máy Kokoro. Âm dạy trước, tên chữ sau. Lời, từ, bài tự soạn.', tts=uniq)
-    lesson = dict(id='ph-1', stage=1, title='Stage 1', titleVi='Chặng 1', letters=LETTERS, blends=BLENDS, nonsense=NONSENSE)
-    json.dump(pack, open(f'{OUT}/pack.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    json.dump(lesson, open(f'{OUT}/lesson.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print(len(uniq), 'câu')
+    lf = f'{out}/lesson.json'
+    old = {b['w']: b.get('t') for b in json.load(open(lf, encoding='utf-8')).get('blends', [])} if os.path.exists(lf) else {}
+    for b in blends:
+        if old.get(b['w']): b['t'] = old[b['w']]  # mốc thời gian do tools/phonics_cut.py ghi
+    lesson = dict(id=f'ph-{stage}', stage=stage, title=f'Stage {stage}', titleVi=f'Chặng {stage}', letters=letters, blends=blends, nonsense=nonsense)
+    json.dump(pack, open(f'{out}/pack.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(lesson, open(lf, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(stage, len(uniq), 'câu')
 
-main()
+
+import sys
+for st in ([int(sys.argv[1])] if len(sys.argv) > 1 else [1, 2]): main(st)

@@ -9,8 +9,15 @@ import numpy as np
 
 SR = 24000
 HERE = os.path.dirname(os.path.abspath(__file__))
-PACK = os.path.join(HERE, '..', 'content', 'phonics', 'ph-1')
-AUD = os.path.join(PACK, 'audio')
+ROOT = os.path.join(HERE, '..', 'content', 'phonics')
+PACK = os.path.join(ROOT, 'ph-1')
+AUD = os.path.join(PACK, 'audio')   # chặng đang làm (đổi bằng use_stage)
+
+
+def use_stage(n):
+    global PACK, AUD
+    PACK = os.path.join(ROOT, f'ph-{n}')
+    AUD = os.path.join(PACK, 'audio')
 
 
 def load(f):
@@ -25,7 +32,9 @@ def save(x, f):
 
 
 def cut(w, t0, t1):
-    return load(os.path.join(AUD, f'src-{w}.mp3'))[int(t0 * SR):int(t1 * SR)].copy()
+    f = os.path.join(AUD, f'src-{w}.mp3')
+    if not os.path.exists(f): f = os.path.join(ROOT, 'ph-1', 'audio', f'src-{w}.mp3')  # chặng sau dùng lại nguồn âm đã đạt của chặng 1
+    return load(f)[int(t0 * SR):int(t1 * SR)].copy()
 
 
 SOURCES = ['sat', 'tap', 'pin', 'pan']
@@ -163,14 +172,31 @@ SRC = {
     'a': ('tap', 0.290, 0.430, 'tempo', 0.40, 0.28),    # /æ/ trong "tap": cả nguyên âm tự nhiên, giãn mềm (anh Phúc chọn a-2)
     'i': ('pig', 0.325, 0.450, 'tempo', 0.40, 0.26),    # /ɪ/ trong "pig" (chọn i-3)
     'n': ('nut', 0.190, 0.270, 'tempo', 0.40, 0.26),    # /n/ đầu "nut": âm mũi thật, 90% năng lượng <400 Hz (chọn n-3)
+    # Chặng 2. Mốc đo bằng tools/qa phổ: phụ âm bật của giọng máy có 50 ms ngân giọng trước khi bật (200–250 ms), nên chỉ cắt đúng tiếng bật.
+    'm': ('map', 0.195, 0.285, 'tempo', 0.40, 0.26),    # /m/ đầu "map": âm mũi, ngân đều
+    'd': ('dad', 0.260, 0.300, 'burst', 0, 0),          # tiếng bật lưỡi có giọng nhẹ đầu "dad"
+    'g': ('girl', 0.260, 0.300, 'burst', 0, 0),         # tiếng bật cuống lưỡi đầu "girl"
+    'o': ('pot', 0.305, 0.390, 'tempo', 0.40, 0.28),    # /ɑ/ trong "pot": nguyên âm giữa từ, không trước âm mũi
+    'c': ('cup', 0.205, 0.268, 'burst', 0, 0),          # /k/ đầu "cup": tiếng bật hơi
+    'k': ('kite', 0.222, 0.285, 'burst', 0, 0),         # /k/ đầu "kite" (c và k cùng một âm)
+}
+STAGE_LETTERS = {1: 'satpin', 2: 'mdgock'}
+SRC_ORIGIN = {  # nguồn chặng 2: từ mẫu Kokoro đã có sẵn trong các gói khác (chép một lần vào ph-2/audio/src-*.mp3, không đổi)
+    'map': 'library/so-map/audio/w-map.mp3', 'dad': 'english/g3-u3-our-friends/audio/p-dad.mp3', 'pot': 'english/g1-u11-bus-stop/audio/p-pot.mp3',
+    'cup': 'english/g1-u2-dining-room/audio/w-cup.mp3', 'girl': 'english/g1-u2-dining-room/audio/p-girl.mp3', 'kite': 'english/g2-u11-playground/audio/w-kite.mp3',
 }
 LOUD = {'noise': 0.13, 'burst': 0.13, 'voiced': 0.11, 'tempo': 0.11}
+
+
+VOWELS = 'aio'
+NASAL = 'nm'
 
 
 def make(l, short=False, tune=None):
     w, t0, t1, kind, tl, ts = SRC[l]
     x = cut(w, t0, t1)
-    if l == 'p': x = lowpass(x, 2200)  # tiếng bật môi trầm hơn tiếng bật lưỡi /t/ để hai âm khác nhau
+    if l == 'p': x = lowpass(x, 2200)
+    if l in 'gk': x = lowpass(x, 3500)  # tiếng bật cuống lưỡi trầm hơn tiếng bật lưỡi  # tiếng bật môi trầm hơn tiếng bật lưỡi /t/ để hai âm khác nhau
     if tune and kind in ('voiced', 'tempo'): x = retune(x, tune / f0(x))
     tgt = ts if short else tl
     if kind == 'noise': x = stretch_noise(x, tgt)
@@ -188,14 +214,14 @@ def f0_at(x, start):
 
 
 def blend(word):
-    cache = {c: make(c, short=True) for c in 'ai'}
+    cache = {c: make(c, short=True) for c in VOWELS}
     parts = []
     for k, c in enumerate(word):
         tune = None
-        if c == 'n':  # âm mũi sát nguyên âm: kéo cao độ khớp điểm cuối nguyên âm đứng trước (hoặc điểm đầu nguyên âm đứng sau)
-            if k > 0 and word[k - 1] in 'ai': tune = f0_at(cache[word[k - 1]], -0.09)
-            elif k + 1 < len(word) and word[k + 1] in 'ai': tune = f0_at(cache[word[k + 1]], 0.03)
-        parts.append(cache[c] if c in 'ai' else make(c, short=True, tune=tune))
+        if c in NASAL:  # âm mũi sát nguyên âm: kéo cao độ khớp điểm cuối nguyên âm đứng trước (hoặc điểm đầu nguyên âm đứng sau)
+            if k > 0 and word[k - 1] in VOWELS: tune = f0_at(cache[word[k - 1]], -0.09)
+            elif k + 1 < len(word) and word[k + 1] in VOWELS: tune = f0_at(cache[word[k + 1]], 0.03)
+        parts.append(cache[c] if c in VOWELS else make(c, short=True, tune=tune))
     out = parts[0]
     ends = [len(parts[0])]
     for p in parts[1:]:
@@ -205,12 +231,29 @@ def blend(word):
     return fade(out, 0.004, 0.03), [round(e / SR, 3) for e in ends]
 
 
-def main():
+def ensure_stage2_sources():
+    import shutil
+    os.makedirs(AUD, exist_ok=True)
+    for w, rel in SRC_ORIGIN.items():
+        dst = os.path.join(AUD, f'src-{w}.mp3')
+        if not os.path.exists(dst): shutil.copy(os.path.join(ROOT, '..', rel), dst)
+
+
+def main(stage=1):
     sys.path.insert(0, HERE)
-    ensure_sources()
-    for w in EXTRA: assert os.path.exists(os.path.join(AUD, f'src-{w}.mp3')), f'thiếu src-{w}.mp3'
-    for l in SRC:
-        save(make(l, tune=f0(cut(*SRC['i'][:3])) if l == 'n' else None), os.path.join(AUD, f's-{l}.mp3'))
+    use_stage(stage)
+    letters = STAGE_LETTERS[stage]
+    if stage == 1:
+        ensure_sources()
+        for w in EXTRA: assert os.path.exists(os.path.join(AUD, f'src-{w}.mp3')), f'thiếu src-{w}.mp3'
+    else:
+        ensure_stage2_sources()
+    nas_ref = f0(cut(*SRC['i'][:3])) if stage == 1 else None
+    for l in letters:
+        tune = None
+        if l == 'n': tune = nas_ref
+        if l == 'm': tune = f0(cut(*SRC['o'][:3]))  # /m/ khớp cao độ nguyên âm /ɑ/ của chặng
+        save(make(l, tune=tune), os.path.join(AUD, f's-{l}.mp3'))
     lesson_f = os.path.join(PACK, 'lesson.json')
     lesson = json.load(open(lesson_f, encoding='utf-8'))
     for b in lesson['blends']:
@@ -219,14 +262,15 @@ def main():
         b['t'] = t
     json.dump(lesson, open(lesson_f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     trim_silence()
-    for w in ('tas',):  # từ vô nghĩa đọc bằng đúng các âm đã đạt
+    cut_words = ['tas'] if stage == 1 else [n['w'] for n in lesson['nonsense']]
+    for w in cut_words:  # từ vô nghĩa đọc bằng đúng các âm đã đạt
         x, _ = blend(w)
         save(np.concatenate([np.zeros(int(0.06 * SR), dtype=np.float32), x, np.zeros(int(0.06 * SR), dtype=np.float32)]), os.path.join(AUD, f'w-{w}.mp3'))
     import qa.phonics_sounds as Q
-    bad = Q.check_all(AUD)
-    print('Đã làm 6 âm + %d từ ghép;' % len(lesson['blends']), 'lỗi đo:', bad or 'không')
+    bad = Q.check_all(AUD, letters)
+    print(f'Đã làm {len(letters)} âm + {len(lesson["blends"])} từ ghép (chặng {stage});', 'lỗi đo:', bad or 'không')
     sys.exit(1 if bad else 0)
 
 
 if __name__ == '__main__':
-    main()
+    main(int(sys.argv[1]) if len(sys.argv) > 1 else 1)

@@ -5,6 +5,7 @@ import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
 import { Runner, finishLesson, saveStep, getProgress, shuffle, type Activity, type ActivityResult, type PlayLevel } from '../m06-games';
 import type { Child } from '../m07-profiles';
 import { STAGES, type PLesson, type PLetter } from './data';
+import { getPhState } from './engine';
 import { Trace } from './trace';
 import '../../ui/kit.css';
 import '../../ui/play.css';
@@ -22,34 +23,43 @@ const levelFor = (c: Child): PlayLevel => (c.level === 'k' ? 'kinder' : 'easy');
 
 /** Góc chữ cái: các chặng; chặng có nội dung mở được. */
 export function PhonicsCorner(props: { child: Child; onBack: () => void; onOpen: (pack: string, what: string) => void }) {
-  const [d, setD] = useState<Awaited<ReturnType<typeof loadPhonics>> | null>(null);
+  const [ds, setDs] = useState<Record<string, Awaited<ReturnType<typeof loadPhonics>>>>({});
   const [done, setDone] = useState<Record<string, number>>({});
+  const [passed, setPassed] = useState(0);
   useEffect(() => {
-    loadPhonics('ph-1').then(async (x) => {
-      setD(x);
+    (async () => {
       const o: Record<string, number> = {};
-      for (const id of [...x.lesson.letters.map((l) => `ph-1-${l.l}`), 'ph-1-blend', 'ph-1-check']) o[id] = (await getProgress(props.child.id, id))?.stars ?? 0;
-      setDone(o);
-    }, () => {});
+      const m: Record<string, Awaited<ReturnType<typeof loadPhonics>>> = {};
+      for (const s of STAGES) {
+        if (!s.pack) continue;
+        const x = await loadPhonics(s.pack).catch(() => null);
+        if (!x) continue;
+        m[s.pack] = x;
+        for (const id of [...x.lesson.letters.map((l) => `${s.pack}-${l.l}`), `${s.pack}-blend`, `${s.pack}-check`]) o[id] = (await getProgress(props.child.id, id))?.stars ?? 0;
+      }
+      setDs(m); setDone(o);
+      setPassed((await getPhState(props.child.id)).passed);
+    })();
   }, []);
   return (
     <div class="ph">
       <div class="play-top"><button class="xbtn" aria-label="Về bản đồ" onClick={props.onBack}>←</button><h2>🔤 Letters & Sounds</h2></div>
       {STAGES.map((s) => {
-        const open = !!s.pack && d;
+        const d = s.pack ? ds[s.pack] : undefined;
+        const open = !!d && s.n <= passed + 1; // chặng sau chỉ mở khi qua kiểm tra cuối chặng trước
         return (
           <div class={'stage glass' + (open ? '' : ' lock')} key={s.n}>
-            <div><b>{s.vi}</b> {!s.pack && <small>🔒 sắp có</small>}</div>
+            <div><b>{s.vi}</b> {!s.pack ? <small>🔒 sắp có</small> : !open && <small>🔒 làm xong kiểm tra chặng trước</small>}</div>
             <div class="sounds">{s.sounds}</div>
             {open && (
               <>
                 <div class="letters">
                   {d!.lesson.letters.map((l) => (
-                    <button class="lt" key={l.l} onClick={() => props.onOpen('ph-1', l.l)}>{l.l}{done[`ph-1-${l.l}`] ? <small>{'⭐'.repeat(done[`ph-1-${l.l}`])}</small> : null}</button>
+                    <button class="lt" key={l.l} onClick={() => props.onOpen(s.pack!, l.l)}>{l.l}{done[`${s.pack}-${l.l}`] ? <small>{'⭐'.repeat(done[`${s.pack}-${l.l}`])}</small> : null}</button>
                   ))}
                 </div>
-                <button class="btn lime wide" onClick={() => props.onOpen('ph-1', 'blend')}>🧩 Blend sounds {done['ph-1-blend'] ? '⭐'.repeat(done['ph-1-blend']) : ''}</button>
-                <button class="btn pink wide" onClick={() => props.onOpen('ph-1', 'check')}>🎯 Read new words {done['ph-1-check'] ? '⭐'.repeat(done['ph-1-check']) : ''}</button>
+                <button class="btn lime wide" onClick={() => props.onOpen(s.pack!, 'blend')}>🧩 Blend sounds {done[`${s.pack}-blend`] ? '⭐'.repeat(done[`${s.pack}-blend`]) : ''}</button>
+                <button class="btn pink wide" onClick={() => props.onOpen(s.pack!, 'check')}>🎯 Read new words {done[`${s.pack}-check`] ? '⭐'.repeat(done[`${s.pack}-check`]) : ''}</button>
               </>
             )}
           </div>
@@ -63,7 +73,7 @@ export function PhonicsCorner(props: { child: Child; onBack: () => void; onOpen:
 export function LetterLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics>>; letter: PLetter; onExit: () => void; onFinished?: () => void }) {
   const { lesson, resolve } = p.d;
   const L = p.letter;
-  const lid = `ph-1-${L.l}`;
+  const lid = `${lesson.id}-${L.l}`;
   const [step, setStep] = useState(0);
   const t0 = useRef(Date.now());
   useEffect(() => { if (step === 0) play(resolve, `s-${L.l}`); if (step === 1) play(resolve, 'cue-trace'); }, [step]);
@@ -146,8 +156,8 @@ export function BlendLesson(p: { child: Child; d: Awaited<ReturnType<typeof load
   return (
     <Runner activities={acts} level={levelFor(p.child)} showText resolve={resolve} guide="sam" onExit={p.onExit}
       onFinish={async (r) => {
-        await saveStep(p.child.id, 'ph-1-blend', 'B', 'blend', r.score);
-        await finishLesson({ childId: p.child.id, lessonId: 'ph-1-blend', strand: 'B', stars: r.stars, score: r.score, results: r.results, minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
+        await saveStep(p.child.id, `${lesson.id}-blend`, 'B', 'blend', r.score);
+        await finishLesson({ childId: p.child.id, lessonId: `${lesson.id}-blend`, strand: 'B', stars: r.stars, score: r.score, results: r.results, minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
         p.onFinished?.();
         p.onExit();
       }} />
@@ -184,8 +194,8 @@ export function CheckLesson(p: { child: Child; d: Awaited<ReturnType<typeof load
     if (i + 1 < qs.length) return setI(i + 1);
     const sc = results.current.reduce((a, r) => a + (r.firstTry ? 1 : r.tries <= 2 ? 0.6 : 0.3), 0) / results.current.length;
     const stars = (sc >= 0.9 ? 3 : sc >= 0.6 ? 2 : 1) as 1 | 2 | 3;
-    await saveStep(p.child.id, 'ph-1-check', 'B', 'check', sc);
-    await finishLesson({ childId: p.child.id, lessonId: 'ph-1-check', strand: 'B', stars, score: sc, results: results.current, minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
+    await saveStep(p.child.id, `${lesson.id}-check`, 'B', 'check', sc);
+    await finishLesson({ childId: p.child.id, lessonId: `${lesson.id}-check`, strand: 'B', stars, score: sc, results: results.current, minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
     setEnd({ score: sc, stars });
   };
   return (
