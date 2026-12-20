@@ -198,7 +198,7 @@ SRC = {
     'b': ('bag', 0.215, 0.287, 'vstop', 0, 0),          # /b/ đầu "bag": ngân giọng khi đóng + tiếng bật
     'e': ('bed', 0.300, 0.395, 'tempo', 0.40, 0.28),    # /ɛ/ đầu "egg": nguyên âm không trước âm mũi
     'u': ('cup', 0.305, 0.402, 'tempo', 0.40, 0.28),    # /ʌ/ trong "cup"
-    'r': ('run', 0.196, 0.312, 'tempo', 0.40, 0.26),    # /r/ đầu "run"
+    'r': ('run', 0.196, 0.250, 'tempo', 0.40, 0.26),    # /r/ đầu "run"
     'l': ('leg', 0.200, 0.282, 'tempo', 0.40, 0.26),    # /l/ đầu "leg"
 }
 STAGE_LETTERS = {1: 'satpin', 2: 'mdgock', 3: 'ebfhlru'}
