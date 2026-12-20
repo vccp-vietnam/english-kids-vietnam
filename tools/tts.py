@@ -165,6 +165,8 @@ def trim_onset(results):
 def fingerprint(t):
     v, sp = VOICES[t['voice']]
     key = [normalize(t['text']), v, t.get('speed', sp)] + ([t['pause']] if t.get('pause') else [])
+    if t.get('trim'):
+        key.append('cut1')
     if is_short(t):
         key.append('trim2' if voiceless_start(t) else 'trim1')
     elif t.get('level') in LEVEL_SPEED and not t.get('pause'):
@@ -202,6 +204,15 @@ def main(root='content'):
             for line in [normalize(x) for x in t['text'].split('\n') if x.strip()]:
                 parts += [np.asarray(a, dtype=np.float32) for _, _, a in pipe(line, voice=voice, speed=t.get('speed', sp))] + [gap]
             chunks = parts[:-1]
+        elif t.get('trim'):
+            # Lời chào/khen nối nhau: đọc một mạch (không tách câu, không hạ tốc theo cấp), cắt lặng đầu/đuôi còn ~60 ms để các mảnh nối liền.
+            audio = np.concatenate([np.asarray(r.audio, dtype=np.float32) for r in pipe(normalize(t['text']), voice=voice, speed=t.get('speed', sp))])
+            loud = np.where(np.abs(audio) > 0.02 * (float(np.abs(audio).max()) or 1.0))[0]
+            if len(loud):
+                keep = int(SR * 0.06)
+                audio = audio[max(0, loud[0] - keep):loud[-1] + keep]
+            pad = np.zeros(0, dtype=np.float32)
+            chunks = [audio]
         else:
             if is_short(t):
                 chunks = [trim_onset(list(pipe(normalize(t['text']), voice=voice, speed=t.get('speed', sp))))]
