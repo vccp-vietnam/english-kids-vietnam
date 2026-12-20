@@ -10,10 +10,13 @@ const PRAISE = [['excellent', 'Excellent!'], ['goodjob', 'Good job!'], ['super',
 PRAISE.forEach(([k, x], i) => add(`p-${k}`, x, i % 2 ? 'sam' : 'pu'));
 add('p-star', "You're a star!", 'pu'); add('p-try', 'Try again!', 'sam', 0.85);
 add('g-morning', 'Good morning!', 'sam'); add('g-afternoon', 'Good afternoon!', 'sam'); add('g-evening', 'Good evening!', 'sam');
-add('g-todayis', 'Today is', 'pu'); add('g-learning', 'Today we are learning', 'pu'); add('g-welcome', 'Welcome back! I missed you!', 'sam');
-add('g-letsgo', "Let's go!", 'pu'); add('g-big', 'Hooray! You did it!', 'sam');
-['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].forEach((d) => add(`d-${d.toLowerCase()}`, d, 'pu'));
-for (const [g, us] of Object.entries(data)) for (const u of us) add(`u-${g}-${u.n}`, `Unit ${u.n}. ${u.title}.`, 'sam', 0.85);
+add('g-todayis', 'Today is', 'sam'); add('g-learning', 'Today we are learning', 'sam'); add('g-welcome', 'Welcome back! I missed you!', 'sam');
+add('g-letsgo', "Let's go!", 'sam'); add('g-big', 'Hooray! You did it!', 'sam');
+['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].forEach((d) => add(`d-${d.toLowerCase()}`, d, 'sam'));
+for (const [g, us] of Object.entries(data)) for (const u of us) add(`u-${g}-${u.n}`, `Unit ${u.n}, ${u.title}`, 'sam', 0.85);
+const tk = readFileSync('app/modules/m09-kinder/topics.gen.ts', 'utf8');
+const topics = JSON.parse(tk.slice(tk.indexOf('= [') + 2, tk.lastIndexOf('];') + 1));
+for (const t of topics) add(`u-k-${t.id}`, t.en, 'sam', 0.85);
 writeFileSync('content/ui/praise/pack.json', JSON.stringify({ id: 'ui-praise', strand: 'A', level: 'k', title: 'Greetings and praise', titleVi: 'Lời chào và lời khen', version: '0.1.0',
   sources: ['vk-self-001', 'kokoro-82m'], note: 'Giọng chào, khen, tên Unit cho màn chào đầu buổi và khen khi đúng (bước 2). Sinh bằng tools/gen/ui_praise.mjs.', tts: L }, null, 1) + '\n');
 console.log(L.length, 'câu');

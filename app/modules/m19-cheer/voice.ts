@@ -33,11 +33,15 @@ export function machineSay(text: string, rate = 0.85): Promise<void> {
 }
 
 /** Nói một câu mẫu: key là tên file trong gói (không có .mp3), text là câu dự phòng. */
-export async function say(key: string, text: string): Promise<void> {
+export async function say(key: string, text: string, cancelled: () => boolean = () => false): Promise<void> {
   if (!sfxEnabled()) return;
   const url = contentUrl(`${PACK}/audio/${key}.mp3`);
-  if (await hasClip(url)) return playClip(url);
-  return machineSay(text);
+  const ok = await hasClip(url);
+  if (cancelled()) return; // đã bấm Later / Let's go trong lúc chờ kiểm file: không đọc chen vào màn hình khác
+  return ok ? playClip(url) : machineSay(text);
 }
 
-export function stopVoice() { try { speechSynthesis?.cancel(); } catch { /* không có giọng máy */ } }
+/** Dừng hẳn mọi lời đang đọc và hủy các câu đang chờ phát. */
+export function stopVoice() {
+  try { speechSynthesis?.cancel(); } catch { /* không có giọng máy */ }
+}
