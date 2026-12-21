@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 15577 file, 450 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 15575 file, 445 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -23,7 +23,6 @@
 | 0.21 | content/english/g1-u15-football-match/audio/d4.mp3 | put on shoes and socks | hooray |
 | 0.22 | content/english/g2-u7-kitchen/audio/ps-juice.mp3 | juice | juh juh juhus |
 | 0.22 | content/english/g5-u1-all-about-me/audio/w-hobby.mp3 | hobby | a fabi |
-| 0.22 | content/english/g5-u11-family-time/audio/d6.mp3 | we visited my grandparents on sunday | we clean the house together |
 | 0.22 | content/library/h-wait-turn/audio/w-fair.mp3 | fair | there |
 | 0.22 | content/library/pp-gandhi/audio/w-fair.mp3 | fair | there |
 | 0.22 | content/library/so-rules/audio/w-fair.mp3 | fair | there |
@@ -39,14 +38,12 @@
 | 0.24 | content/english/g5-u11-family-time/audio/d2.mp3 | we went to a wedding on saturday | we visited my grandparents |
 | 0.25 | content/english/g5-u15-our-health/audio/d4.mp3 | no but i have a cold and a runny nose | and you shouldn't eat sweets |
 | 0.25 | content/english/g4-u6-school-facilities/audio/s4.mp3 | look at our new building | my school is in the town |
-| 0.25 | content/english/g5-u15-our-health/audio/s4.mp3 | thanks i'll rest in bed today | you should see a doctor |
 | 0.25 | content/library/pl-amazon/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/s-plants-need/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/s-wind/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/vn-weigh-elephant/audio/w-weigh.mp3 | weigh | way |
 | 0.25 | content/library/wh-stars/audio/w-air.mp3 | air | there |
 | 0.25 | content/math/m-g2-kg-litres/audio/w-weigh.mp3 | weigh | way |
-| 0.26 | content/english/g5-u11-family-time/audio/d4.mp3 | my cousins and i danced together | i cooked with my grandma |
 | 0.27 | content/english/g1-u15-football-match/audio/s2.mp3 | i have a hat | a point to your face |
 | 0.27 | content/english/g1-u12-lake/audio/s2.mp3 | put on your hat | a lemon |
 | 0.28 | content/english/g5-u11-family-time/audio/s3.mp3 | we went to a concert last night | i cooked with my mom |
@@ -110,7 +107,6 @@
 | 0.40 | content/english/g2-u6-farm/audio/ps-six.mp3 | six | x x s x |
 | 0.40 | content/english/g3-u2-our-names/audio/w-mai.mp3 | mai | my |
 | 0.40 | content/english/g3-u3-our-friends/audio/w-who.mp3 | who | ew |
-| 0.40 | content/english/g5-u14-staying-healthy/audio/s2.mp3 | i eat it three times a week | i eat healthy food |
 | 0.40 | content/library/aladdin/audio/w-genie.mp3 | genie | jenny |
 | 0.40 | content/library/r-count/audio/w-two.mp3 | two | do |
 | 0.40 | content/library/s-tides/audio/w-bulge.mp3 | bulge | balls |
@@ -285,7 +281,6 @@
 | 0.63 | content/library/vn-weigh-elephant/audio/title.mp3 | weighs an elephant | luang tae ving wei is an elephant |
 | 0.63 | content/english/g4-u6-school-facilities/audio/d2.mp3 | it's in the village this is our classroom | it's in the village |
 | 0.63 | content/english/g5-u15-our-health/audio/s3.mp3 | you should gargle with salt water | you should drink warm water |
-| 0.64 | content/english/g5-u11-family-time/audio/d5.mp3 | what did your family do lucky | and your family |
 | 0.64 | content/english/g3-u17-our-toys/audio/d1.mp3 | wow look at your big toy box | look at my toys poo |
 | 0.64 | content/english/g1-u3-street-market/audio/d11.mp3 | fish and meat | fashion meet |
 | 0.64 | content/english/g4-u9-sports-day/audio/d2.mp3 | it's in november our team is ready | it's in november |
