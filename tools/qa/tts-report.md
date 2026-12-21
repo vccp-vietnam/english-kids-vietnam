@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 12088 file, 277 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 12297 file, 280 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -155,9 +155,11 @@
 | 0.67 | content/english/g1-u13-canteen/audio/p-nut.mp3 | nut | not |
 | 0.67 | content/english/g1-u13-canteen/audio/w-nut.mp3 | nut | not |
 | 0.67 | content/english/g1-u14-toy-shop/audio/ps-turtle.mp3 | turtle | t t a turtle |
+| 0.67 | content/english/g1-u2-dining-room/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/english/g1-u3-street-market/audio/p-bed.mp3 | bed | bad |
 | 0.67 | content/english/g1-u3-street-market/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/english/g1-u4-bedroom/audio/p-bed.mp3 | bed | bad |
+| 0.67 | content/english/g1-u4-bedroom/audio/w-bed.mp3 | bed | bad |
 | 0.67 | content/english/g1-u8-park/audio/d2.mp3 | ok | okay |
 | 0.67 | content/english/g1-u8-park/audio/p-nut.mp3 | nut | not |
 | 0.67 | content/english/g2-u10-zoo/audio/p-sea.mp3 | sea | see |
@@ -249,6 +251,7 @@
 | 0.71 | content/math/m-g2-metres-money/audio/q-fi-1.mp3 | one m | one meter |
 | 0.71 | content/math/m-g5-cubes-cuboids/audio/d3.mp3 | and a cuboid | and a cube by it |
 | 0.72 | content/library/vn-trang-quynh/audio/q2.mp3 | what did cook | what did chongqing cook |
+| 0.73 | content/english/g1-u6-classroom/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/english/g2-u9-grocery-store/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/english/g3-u9-colours/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/english/g5-u12-tet-holiday/audio/p-yellow.mp3 | yellow | hello |
