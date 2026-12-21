@@ -30,7 +30,10 @@ export interface NumberIn extends Base { type: 'number'; answer: number }
 /** Điền từ vào chỗ trống: "I have a ___." */
 export interface Fill extends Base { type: 'fill'; sentence: string; choices: string[]; answer: number }
 
-export type Activity = Flashcard | Choice | Listen | Match | Order | Sort | Speak | Count | NumberIn | Fill;
+/** Trò đi chợ: nghe đơn hàng, chạm đúng hàng trên quầy bỏ vào giỏ. */
+export interface Shop extends Base { type: 'shop'; stall: { word: string; img: Media; audio?: Media }[]; orders: { say: string; audio?: Media; want: string[] }[] }
+
+export type Activity = Flashcard | Choice | Listen | Match | Order | Sort | Speak | Count | NumberIn | Fill | Shop;
 export type ActivityType = Activity['type'];
 
 /** Mức: kinder = Mầm non (không chấm sai, chỉ khen); easy = lớp 1–2; normal = lớp 3–5. */
@@ -79,6 +82,11 @@ export function validateActivity(a: Activity): string[] {
     case 'count': need(a.n >= 1 && a.n <= 20, 'đếm từ 1 đến 20'); if (a.choices) need(a.choices.includes(a.n), 'lựa chọn phải có số đúng'); break;
     case 'speak': need(!!a.say, 'thiếu câu nói'); break;
     case 'flashcard': need(!!a.word, 'thiếu từ'); break;
+    case 'shop': {
+      const ws = new Set((a.stall ?? []).map((s) => s.word));
+      need(ws.size >= 4, 'quầy cần ít nhất 4 hàng khác nhau'); need(a.orders?.length >= 1, 'cần ít nhất 1 đơn hàng');
+      need((a.orders ?? []).every((o) => o.want.length >= 1 && o.want.every((w) => ws.has(w))), 'đơn hàng có món không có trên quầy'); break;
+    }
   }
   return e;
 }

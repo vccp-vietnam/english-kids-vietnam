@@ -69,12 +69,12 @@ def parse(path):
             continue
         if line.startswith('## '):
             n, title, vi, emoji, sl = [x.strip() for x in line[3:].split('|')]
-            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': [], 'L': [], 'Q': []}
+            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': [], 'L': [], 'Q': [], 'M': []}
             units.append(cur)
             continue
         k, _, v = line.partition(':')
         k, v = k.strip(), v.strip()
-        if k in ('D', 'F', 'S', 'G', 'L', 'Q'):
+        if k in ('D', 'F', 'S', 'G', 'L', 'Q', 'M'):
             cur[k].append(v)
         else:
             cur[k] = v
@@ -201,11 +201,20 @@ def build(g, u):
         speak.append({'id': f'sp-{i + 1}', 'type': 'speak', 'img': img, 'audio': say(en, voice='narrator', name=f's{i + 1}'), 'say': en, 'promptVi': vi})
 
     game = []
-    for i, q in enumerate(u['Q'] if u.get('T') else []):  # Q: lời đề | ngăn 1 / ngăn 2 | hình:ngăn, ... (phân loại)
+    for i, m in enumerate(u['M']):  # M: hàng trên quầy, cách nhau dấu phẩy | câu đơn = món+món ; câu đơn = món (trò đi chợ)
+        stall_s, _, orders_s = m.partition('|')
+        stall = [x.strip() for x in stall_s.split(',') if x.strip()]
+        orders = []
+        for j, od in enumerate(orders_s.split(';')):
+            sent, _, want = od.partition('=')
+            orders.append({'say': sent.strip(), 'audio': say(sent.strip(), voice='pu' if (i + j) % 2 == 0 else 'sam', name=f'm{i + 1}o{j + 1}'), 'want': [x.strip() for x in want.split('+')]})
+        game.append({'id': f'sh-{i + 1}', 'type': 'shop', 'prompt': "Let's go shopping!", 'promptVi': 'Nghe đơn hàng, chạm đúng hàng bỏ vào giỏ.',
+                     'stall': [{'word': w, 'img': E[w], 'audio': A[w]} for w in stall], 'orders': orders})
+    for i, q in enumerate(u['Q'] if (u.get('T') and not u['M']) else []):  # Q: lời đề | ngăn 1 / ngăn 2 | hình:ngăn, ... (phân loại)
         qq, bins, its = [x.strip() for x in q.split('|')]
         game.append({'id': f'so-{i + 1}', 'type': 'sort', 'prompt': qq, 'promptVi': 'Chạm hình rồi chạm đúng ngăn.', 'audio': say(qq, voice='pu' if i % 2 == 0 else 'sam', name=f'q{i + 1}'),
                      'bins': [b.strip() for b in bins.split('/')], 'items': [{'img': x.split(':')[0].strip(), 'bin': int(x.split(':')[1])} for x in its.split(',')]})
-    for i, q in enumerate(u['G']):
+    for i, q in enumerate([] if u['M'] else u['G']):
         if u.get('T'):  # bài dày: câu hỏi trò chơi là nghe câu rồi chọn hình
             qq, img, ch, ans = [x.strip() for x in q.split('|')]
             opts = [c.strip() for c in ch.split('/')]

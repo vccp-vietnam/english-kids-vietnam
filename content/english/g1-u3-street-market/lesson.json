@@ -892,154 +892,164 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "so-1",
-     "type": "sort",
-     "prompt": "Fruit or vegetable?",
-     "promptVi": "Chạm hình rồi chạm đúng ngăn.",
-     "audio": "audio/q1.mp3",
-     "bins": [
-      "🍎 Fruit",
-      "🥕 Vegetable"
-     ],
-     "items": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Let's go shopping!",
+     "promptVi": "Nghe đơn hàng, chạm đúng hàng bỏ vào giỏ.",
+     "stall": [
       {
+       "word": "apple",
        "img": "🍎",
-       "bin": 0
+       "audio": "audio/w-apple.mp3"
       },
       {
+       "word": "banana",
        "img": "🍌",
-       "bin": 0
+       "audio": "audio/w-banana.mp3"
       },
       {
-       "img": "🍇",
-       "bin": 0
-      },
-      {
-       "img": "🥕",
-       "bin": 1
-      },
-      {
-       "img": "🥔",
-       "bin": 1
-      },
-      {
-       "img": "🌽",
-       "bin": 1
-      }
-     ]
-    },
-    {
-     "id": "so-2",
-     "type": "sort",
-     "prompt": "Food or things?",
-     "promptVi": "Chạm hình rồi chạm đúng ngăn.",
-     "audio": "audio/q2.mp3",
-     "bins": [
-      "🍚 Food and drink",
-      "🛒 Things"
-     ],
-     "items": [
-      {
-       "img": "🍞",
-       "bin": 0
-      },
-      {
-       "img": "🥛",
-       "bin": 0
-      },
-      {
-       "img": "🐟",
-       "bin": 0
-      },
-      {
-       "img": "👜",
-       "bin": 1
-      },
-      {
-       "img": "🧺",
-       "bin": 1
-      },
-      {
-       "img": "🥫",
-       "bin": 1
-      }
-     ]
-    },
-    {
-     "id": "so-3",
-     "type": "sort",
-     "prompt": "Big shopping!",
-     "promptVi": "Chạm hình rồi chạm đúng ngăn.",
-     "audio": "audio/q3.mp3",
-     "bins": [
-      "🍎 Fruit",
-      "🥕 Vegetable",
-      "🍚 Food and drink"
-     ],
-     "items": [
-      {
-       "img": "🍉",
-       "bin": 0
-      },
-      {
+       "word": "mango",
        "img": "🥭",
-       "bin": 0
+       "audio": "audio/w-mango.mp3"
       },
       {
+       "word": "carrot",
+       "img": "🥕",
+       "audio": "audio/w-carrot.mp3"
+      },
+      {
+       "word": "potato",
+       "img": "🥔",
+       "audio": "audio/w-potato.mp3"
+      },
+      {
+       "word": "onion",
        "img": "🧅",
-       "bin": 1
+       "audio": "audio/w-onion.mp3"
       },
       {
-       "img": "🥒",
-       "bin": 1
+       "word": "milk",
+       "img": "🥛",
+       "audio": "audio/w-milk.mp3"
       },
       {
-       "img": "🥩",
-       "bin": 2
+       "word": "bread",
+       "img": "🍞",
+       "audio": "audio/w-bread.mp3"
       },
       {
-       "img": "💧",
-       "bin": 2
+       "word": "egg",
+       "img": "🥚",
+       "audio": "audio/w-egg.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "Apples and bananas, please!",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "apple",
+        "banana"
+       ]
+      },
+      {
+       "say": "Carrots and milk, please!",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "carrot",
+        "milk"
+       ]
+      },
+      {
+       "say": "Bread, eggs and potatoes, please!",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "bread",
+        "egg",
+        "potato"
+       ]
       }
      ]
     },
     {
-     "id": "ga-1",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe câu rồi chọn hình đúng.",
-     "audio": "audio/g1.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Let's go shopping!",
+     "promptVi": "Nghe đơn hàng, chạm đúng hàng bỏ vào giỏ.",
+     "stall": [
       {
-       "img": "🍉"
+       "word": "grapes",
+       "img": "🍇",
+       "audio": "audio/w-grapes.mp3"
       },
       {
-       "img": "🍇"
+       "word": "watermelon",
+       "img": "🍉",
+       "audio": "audio/w-watermelon.mp3"
       },
       {
-       "img": "🍊"
+       "word": "tomato",
+       "img": "🍅",
+       "audio": "audio/w-tomato.mp3"
+      },
+      {
+       "word": "cucumber",
+       "img": "🥒",
+       "audio": "audio/w-cucumber.mp3"
+      },
+      {
+       "word": "fish",
+       "img": "🐟",
+       "audio": "audio/w-fish.mp3"
+      },
+      {
+       "word": "meat",
+       "img": "🥩",
+       "audio": "audio/w-meat.mp3"
+      },
+      {
+       "word": "rice",
+       "img": "🍚",
+       "audio": "audio/w-rice.mp3"
+      },
+      {
+       "word": "water",
+       "img": "💧",
+       "audio": "audio/w-water.mp3"
+      },
+      {
+       "word": "juice",
+       "img": "🧃",
+       "audio": "audio/w-juice.mp3"
       }
      ],
-     "answer": 1
-    },
-    {
-     "id": "ga-2",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe câu rồi chọn hình đúng.",
-     "audio": "audio/g2.mp3",
-     "choices": [
+     "orders": [
       {
-       "img": "🧃"
+       "say": "Grapes and watermelon, please!",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "grapes",
+        "watermelon"
+       ]
       },
       {
-       "img": "🥛"
+       "say": "Fish and rice, please!",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "fish",
+        "rice"
+       ]
       },
       {
-       "img": "💧"
+       "say": "Cucumbers, meat and juice, please!",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "cucumber",
+        "meat",
+        "juice"
+       ]
       }
-     ],
-     "answer": 2
+     ]
     }
    ]
   }

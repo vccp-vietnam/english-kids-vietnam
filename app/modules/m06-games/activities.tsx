@@ -185,6 +185,57 @@ function OrderV({ a, ctx }: { a: Extract<Activity, { type: 'order' }>; ctx: Ctx 
   );
 }
 
+/** Đi chợ: nghe đơn hàng, chạm đúng hàng trên quầy bỏ vào giỏ. Xong đơn thì người bán đưa hàng; hết đơn thì nhận tiền thưởng. */
+function ShopV({ a, ctx }: { a: Extract<Activity, { type: 'shop' }>; ctx: Ctx }) {
+  const [oi, setOi] = useState(0);
+  const [got, setGot] = useState<string[]>([]);
+  const [wrongs, setWrongs] = useState(0);
+  const [oWrong, setOWrong] = useState(0);
+  const [bad, setBad] = useState('');
+  const [sold, setSold] = useState(false);
+  const stall = useMemo(() => shuffle(a.stall), [a.id]);
+  const o = a.orders[oi];
+  const hear = () => { if (o.audio) say(ctx, o.audio); };
+  useEffect(() => { setGot([]); setOWrong(0); setSold(false); const id = setTimeout(hear, 350); return () => clearTimeout(id); }, [oi]);
+  const left = (list: string[]) => { const r = [...o.want]; for (const w of list) { const i = r.indexOf(w); if (i >= 0) r.splice(i, 1); } return r; };
+  const tap = (it: { word: string; audio?: Media }) => {
+    if (sold) return;
+    if (left(got).includes(it.word)) {
+      const g = [...got, it.word]; setGot(g); sfx('cham'); say(ctx, it.audio);
+      if (!left(g).length) {
+        setSold(true); setTimeout(() => sfx('dung'), 500);
+        setTimeout(() => { if (oi + 1 < a.orders.length) setOi(oi + 1); else ctx.done(wrongs === 0, wrongs + 1); }, 1700);
+      }
+    } else {
+      setBad(it.word); setTimeout(() => setBad(''), 450); setWrongs((n) => n + 1); setOWrong((n) => n + 1);
+      void cheerWrong().then(hear);
+    }
+  };
+  const need = left(got);
+  return (
+    <>
+      <div class="shop-order glass">
+        <span class="seller">🧑‍🌾</span>
+        <div class="slots">
+          <small>{oi + 1}/{a.orders.length}</small>
+          <div>{o.want.map((w, i) => { const filled = i < got.length; const it = a.stall.find((s) => s.word === (filled ? got[i] : w)); return <i class={filled ? 'on' : ''}>{filled && it ? <Pic m={it.img} ctx={ctx} size={36} /> : '?'}</i>; })}</div>
+          {ctx.showText && <b class="sentence" style={{ fontSize: '16px' }}>{o.say}</b>}
+        </div>
+        <button class="btn spk" aria-label="Nghe lại đơn hàng" onClick={hear}>🔊</button>
+      </div>
+      {sold && <div class="shop-sold">Here you are! 🤲 {oi + 1 === a.orders.length ? '💵💵💵' : '💵'}</div>}
+      <div class="stall">
+        {stall.map((it) => (
+          <button class={`opt${bad === it.word ? ' bad' : ''}${oWrong >= 2 && need.includes(it.word) ? ' hint' : ''}`} onClick={() => tap(it)}>
+            <Pic m={it.img} ctx={ctx} size={44} /><span style={{ fontSize: '14px' }}>{it.word}</span>
+          </button>
+        ))}
+      </div>
+      <div class="basket">🧺 {got.map((w) => { const it = a.stall.find((s) => s.word === w); return it ? <Pic m={it.img} ctx={ctx} size={30} /> : null; })}</div>
+    </>
+  );
+}
+
 function SortV({ a, ctx }: { a: Extract<Activity, { type: 'sort' }>; ctx: Ctx }) {
   const t = useTries(ctx);
   const items = useMemo(() => shuffle(a.items.map((_, i) => i)), [a.id]);
@@ -361,5 +412,6 @@ export function ActivityView({ a, ctx }: { a: Activity; ctx: Ctx }) {
     case 'count': return <CountV key={a.id} a={a} ctx={ctx} />;
     case 'number': return <NumberV key={a.id} a={a} ctx={ctx} />;
     case 'fill': return <FillV key={a.id} a={a} ctx={ctx} />;
+    case 'shop': return <ShopV key={a.id} a={a} ctx={ctx} />;
   }
 }
