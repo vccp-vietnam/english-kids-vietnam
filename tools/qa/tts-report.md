@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 12065 file, 277 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 12085 file, 277 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -146,6 +146,7 @@
 | 0.61 | content/math/m-g1-pictograms/audio/w-fewest.mp3 | fewest | viewist |
 | 0.62 | content/library/vn-weigh-elephant/audio/q2.mp3 | what did mark | what did lu and tei ving mark |
 | 0.63 | content/library/vn-weigh-elephant/audio/title.mp3 | weighs an elephant | luang tae ving wei is an elephant |
+| 0.64 | content/english/g1-u3-street-market/audio/d11.mp3 | fish and meat | fashion meet |
 | 0.64 | content/library/pl-son-doong/audio/q1.mp3 | where is | where is sun dong |
 | 0.64 | content/library/pl-uluru/audio/q1.mp3 | where is | where is ulereshu |
 | 0.65 | content/library/vn-quoc-toan/audio/title.mp3 | and the orange | john kwok twan and the orange |
@@ -155,7 +156,6 @@
 | 0.67 | content/english/g1-u13-canteen/audio/w-nut.mp3 | nut | not |
 | 0.67 | content/english/g1-u14-toy-shop/audio/ps-turtle.mp3 | turtle | t t a turtle |
 | 0.67 | content/english/g1-u3-street-market/audio/p-bed.mp3 | bed | bad |
-| 0.67 | content/english/g1-u3-street-market/audio/p-egg.mp3 | egg | zeg |
 | 0.67 | content/english/g1-u3-street-market/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/english/g1-u4-bedroom/audio/p-bed.mp3 | bed | bad |
 | 0.67 | content/english/g1-u8-park/audio/d2.mp3 | ok | okay |
