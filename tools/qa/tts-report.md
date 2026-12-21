@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 12043 file, 276 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 12069 file, 277 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -156,6 +156,7 @@
 | 0.67 | content/english/g1-u14-toy-shop/audio/ps-turtle.mp3 | turtle | t t a turtle |
 | 0.67 | content/english/g1-u3-street-market/audio/p-bed.mp3 | bed | bad |
 | 0.67 | content/english/g1-u3-street-market/audio/p-egg.mp3 | egg | zeg |
+| 0.67 | content/english/g1-u3-street-market/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/english/g1-u4-bedroom/audio/p-bed.mp3 | bed | bad |
 | 0.67 | content/english/g1-u8-park/audio/d2.mp3 | ok | okay |
 | 0.67 | content/english/g1-u8-park/audio/p-nut.mp3 | nut | not |
