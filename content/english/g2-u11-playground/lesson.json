@@ -10,44 +10,237 @@
   {
    "word": "slide",
    "vi": "cầu trượt",
-   "img": "🛝",
+   "img": "🎢",
    "audio": "audio/w-slide.mp3",
-   "tags": []
+   "tags": [
+    "place"
+   ]
   },
   {
    "word": "swing",
    "vi": "xích đu",
    "img": "🎠",
    "audio": "audio/w-swing.mp3",
-   "tags": []
+   "tags": [
+    "place"
+   ]
   },
   {
-   "word": "ride",
-   "vi": "đạp, cưỡi",
-   "img": "🚲",
-   "audio": "audio/w-ride.mp3",
-   "tags": []
+   "word": "ferris wheel",
+   "vi": "vòng đu quay",
+   "img": "🎡",
+   "audio": "audio/w-ferris-wheel.mp3",
+   "tags": [
+    "place"
+   ]
   },
   {
-   "word": "drive",
-   "vi": "lái",
-   "img": "🚗",
-   "audio": "audio/w-drive.mp3",
-   "tags": []
+   "word": "fountain",
+   "vi": "đài phun nước",
+   "img": "⛲",
+   "audio": "audio/w-fountain.mp3",
+   "tags": [
+    "place"
+   ]
+  },
+  {
+   "word": "park",
+   "vi": "công viên",
+   "img": "🏞️",
+   "audio": "audio/w-park.mp3",
+   "tags": [
+    "place"
+   ]
   },
   {
    "word": "kite",
    "vi": "con diều",
    "img": "🪁",
    "audio": "audio/w-kite.mp3",
-   "tags": []
+   "tags": [
+    "toy"
+   ]
+  },
+  {
+   "word": "frisbee",
+   "vi": "đĩa ném",
+   "img": "🥏",
+   "audio": "audio/w-frisbee.mp3",
+   "tags": [
+    "toy"
+   ]
+  },
+  {
+   "word": "boomerang",
+   "vi": "cái boomerang",
+   "img": "🪃",
+   "audio": "audio/w-boomerang.mp3",
+   "tags": [
+    "toy"
+   ]
+  },
+  {
+   "word": "tennis ball",
+   "vi": "quả bóng tennis",
+   "img": "🎾",
+   "audio": "audio/w-tennis-ball.mp3",
+   "tags": [
+    "toy"
+   ]
+  },
+  {
+   "word": "baseball",
+   "vi": "quả bóng chày",
+   "img": "⚾",
+   "audio": "audio/w-baseball.mp3",
+   "tags": [
+    "toy"
+   ]
+  },
+  {
+   "word": "rugby ball",
+   "vi": "quả bóng bầu dục",
+   "img": "🏈",
+   "audio": "audio/w-rugby-ball.mp3",
+   "tags": [
+    "toy"
+   ]
+  },
+  {
+   "word": "bicycle",
+   "vi": "xe đạp",
+   "img": "🚲",
+   "audio": "audio/w-bicycle.mp3",
+   "tags": [
+    "wheels"
+   ]
+  },
+  {
+   "word": "roller skates",
+   "vi": "giày trượt patin",
+   "img": "🛼",
+   "audio": "audio/w-roller-skates.mp3",
+   "tags": [
+    "wheels"
+   ]
+  },
+  {
+   "word": "racing car",
+   "vi": "xe đua",
+   "img": "🏎️",
+   "audio": "audio/w-racing-car.mp3",
+   "tags": [
+    "wheels"
+   ]
+  },
+  {
+   "word": "helicopter",
+   "vi": "máy bay trực thăng",
+   "img": "🚁",
+   "audio": "audio/w-helicopter.mp3",
+   "tags": [
+    "wheels"
+   ]
+  },
+  {
+   "word": "rocket",
+   "vi": "tên lửa",
+   "img": "🚀",
+   "audio": "audio/w-rocket.mp3",
+   "tags": [
+    "wheels"
+   ]
+  },
+  {
+   "word": "ride",
+   "vi": "đạp, cưỡi",
+   "img": "🚴",
+   "audio": "audio/w-ride.mp3",
+   "tags": [
+    "move"
+   ]
+  },
+  {
+   "word": "drive",
+   "vi": "lái",
+   "img": "🚗",
+   "audio": "audio/w-drive.mp3",
+   "tags": [
+    "move"
+   ]
+  },
+  {
+   "word": "run",
+   "vi": "chạy",
+   "img": "🏃",
+   "audio": "audio/w-run.mp3",
+   "tags": [
+    "move"
+   ]
+  },
+  {
+   "word": "climb",
+   "vi": "leo trèo",
+   "img": "🧗",
+   "audio": "audio/w-climb.mp3",
+   "tags": [
+    "move"
+   ]
+  },
+  {
+   "word": "dance",
+   "vi": "nhảy múa",
+   "img": "💃",
+   "audio": "audio/w-dance.mp3",
+   "tags": [
+    "move"
+   ]
+  },
+  {
+   "word": "skate",
+   "vi": "trượt băng",
+   "img": "⛸️",
+   "audio": "audio/w-skate.mp3",
+   "tags": [
+    "move"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "place",
+   "name": "Playground",
+   "vi": "Sân chơi",
+   "img": "🛣️",
+   "audio": "audio/k-playground.mp3"
+  },
+  {
+   "id": "toy",
+   "name": "Balls and toys",
+   "vi": "Bóng và đồ chơi",
+   "img": "🎯",
+   "audio": "audio/k-balls-and-toys.mp3"
+  },
+  {
+   "id": "wheels",
+   "name": "Wheels",
+   "vi": "Phương tiện",
+   "img": "🏁",
+   "audio": "audio/k-wheels.mp3"
+  },
+  {
+   "id": "move",
+   "name": "Moves",
+   "vi": "Hoạt động",
+   "img": "🤸",
+   "audio": "audio/k-moves.mp3"
   }
  ],
  "patterns": [
   "I'm ___ing.",
   "Let's play on the ___."
  ],
- "review": "Ra sân chơi, hỏi con \"What are you doing?\" để con nói \"I'm sliding!\".",
+ "review": "Ra sân chơi, hỏi con \"What are you doing?\" để con đáp \"I'm sliding!\" hay \"I'm riding my bike!\". Rủ con \"Let's play on the swing!\" rồi chỉ từng trò, từng quả bóng và gọi tên bằng tiếng Anh.",
  "steps": [
   {
    "kind": "warmup",
@@ -61,6 +254,12 @@
      "Swing, swing, high and wide!",
      "Ride my bike, drive my car!",
      "Fly my kite, high and far!"
+    ],
+    "imgs": [
+     "🎢",
+     "🎠",
+     "🚲",
+     "🪁"
     ]
    }
   },
@@ -71,54 +270,14 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-slide",
-     "type": "flashcard",
-     "word": "slide",
-     "vi": "cầu trượt",
-     "img": "🛝",
-     "audio": "audio/w-slide.mp3"
-    },
-    {
-     "id": "fc-swing",
-     "type": "flashcard",
-     "word": "swing",
-     "vi": "xích đu",
-     "img": "🎠",
-     "audio": "audio/w-swing.mp3"
-    },
-    {
-     "id": "fc-ride",
-     "type": "flashcard",
-     "word": "ride",
-     "vi": "đạp, cưỡi",
-     "img": "🚲",
-     "audio": "audio/w-ride.mp3"
-    },
-    {
-     "id": "fc-drive",
-     "type": "flashcard",
-     "word": "drive",
-     "vi": "lái",
-     "img": "🚗",
-     "audio": "audio/w-drive.mp3"
-    },
-    {
-     "id": "fc-kite",
-     "type": "flashcard",
-     "word": "kite",
-     "vi": "con diều",
-     "img": "🪁",
-     "audio": "audio/w-kite.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-place",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
      "pairs": [
       {
        "left": {
-        "img": "🛝"
+        "img": "🎢"
        },
        "right": "slide",
        "audio": "audio/w-slide.mp3"
@@ -132,7 +291,101 @@
       },
       {
        "left": {
+        "img": "🎡"
+       },
+       "right": "ferris wheel",
+       "audio": "audio/w-ferris-wheel.mp3"
+      },
+      {
+       "left": {
+        "img": "⛲"
+       },
+       "right": "fountain",
+       "audio": "audio/w-fountain.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-toy",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🪁"
+       },
+       "right": "kite",
+       "audio": "audio/w-kite.mp3"
+      },
+      {
+       "left": {
+        "img": "🥏"
+       },
+       "right": "frisbee",
+       "audio": "audio/w-frisbee.mp3"
+      },
+      {
+       "left": {
+        "img": "🪃"
+       },
+       "right": "boomerang",
+       "audio": "audio/w-boomerang.mp3"
+      },
+      {
+       "left": {
+        "img": "🎾"
+       },
+       "right": "tennis ball",
+       "audio": "audio/w-tennis-ball.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-wheels",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
         "img": "🚲"
+       },
+       "right": "bicycle",
+       "audio": "audio/w-bicycle.mp3"
+      },
+      {
+       "left": {
+        "img": "🛼"
+       },
+       "right": "roller skates",
+       "audio": "audio/w-roller-skates.mp3"
+      },
+      {
+       "left": {
+        "img": "🏎️"
+       },
+       "right": "racing car",
+       "audio": "audio/w-racing-car.mp3"
+      },
+      {
+       "left": {
+        "img": "🚁"
+       },
+       "right": "helicopter",
+       "audio": "audio/w-helicopter.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-move",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚴"
        },
        "right": "ride",
        "audio": "audio/w-ride.mp3"
@@ -143,46 +396,98 @@
        },
        "right": "drive",
        "audio": "audio/w-drive.mp3"
+      },
+      {
+       "left": {
+        "img": "🏃"
+       },
+       "right": "run",
+       "audio": "audio/w-run.mp3"
+      },
+      {
+       "left": {
+        "img": "🧗"
+       },
+       "right": "climb",
+       "audio": "audio/w-climb.mp3"
       }
      ]
     },
     {
-     "id": "li-1",
+     "id": "li-place",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-kite.mp3",
+     "audio": "audio/w-park.mp3",
      "choices": [
       {
-       "img": "🛝"
+       "img": "🪃"
       },
       {
-       "img": "🎠"
+       "img": "🚲"
       },
       {
-       "img": "🪁"
+       "img": "🏞️"
       }
      ],
      "answer": 2
     },
     {
-     "id": "li-2",
+     "id": "li-toy",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-slide.mp3",
+     "audio": "audio/w-baseball.mp3",
      "choices": [
       {
-       "img": "🎠"
+       "img": "🏈"
       },
       {
-       "img": "🚗"
+       "img": "🏞️"
       },
       {
-       "img": "🛝"
+       "img": "⚾"
       }
      ],
      "answer": 2
+    },
+    {
+     "id": "li-wheels",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-rocket.mp3",
+     "choices": [
+      {
+       "img": "🚀"
+      },
+      {
+       "img": "🥏"
+      },
+      {
+       "img": "⛸️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-move",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-skate.mp3",
+     "choices": [
+      {
+       "img": "🪁"
+      },
+      {
+       "img": "⛸️"
+      },
+      {
+       "img": "🪃"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -191,30 +496,103 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky are in the playground.",
+    "vi": "Pu và Lucky đang ở sân chơi.",
+    "img": "🏞️",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
+    {
+     "who": "sam",
+     "text": "Wow! What a big park!",
+     "vi": "Ôi! Công viên to quá!",
+     "img": "🏞️",
+     "audio": "audio/d1.mp3"
+    },
     {
      "who": "pu",
      "text": "Let's play on the slide!",
      "vi": "Cùng chơi cầu trượt nào!",
-     "audio": "audio/d1.mp3"
-    },
-    {
-     "who": "sam",
-     "text": "OK! Wheee! I'm sliding!",
-     "vi": "Được! Uiii! Mình đang trượt!",
+     "img": "🎢",
      "audio": "audio/d2.mp3"
     },
     {
-     "who": "pu",
-     "text": "I'm riding my bike.",
-     "vi": "Mình đang đạp xe.",
+     "who": "sam",
+     "text": "Wheee! I'm sliding!",
+     "vi": "Uiii! Mình đang trượt!",
+     "img": "🎢",
      "audio": "audio/d3.mp3"
     },
     {
-     "who": "sam",
-     "text": "Look! I'm on the swing!",
-     "vi": "Nhìn này! Mình đang đu xích đu!",
+     "who": "pu",
+     "text": "Let's play on the swing!",
+     "vi": "Cùng chơi xích đu nào!",
+     "img": "🎠",
      "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'm swinging high!",
+     "vi": "Mình đang đu thật cao!",
+     "img": "🎠",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Let's ride the ferris wheel!",
+     "vi": "Cùng đi vòng đu quay nào!",
+     "img": "🎡",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Look at the fountain!",
+     "vi": "Nhìn đài phun nước kìa!",
+     "img": "⛲",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I'm riding my bicycle.",
+     "vi": "Mình đang đạp xe đạp.",
+     "img": "🚲",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'm driving a racing car!",
+     "vi": "Mình đang lái xe đua!",
+     "img": "🏎️",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look at my kite!",
+     "vi": "Nhìn con diều của mình này!",
+     "img": "🪁",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'm running with my frisbee.",
+     "vi": "Mình đang chạy với cái đĩa ném.",
+     "img": "🥏",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I'm skating on my roller skates!",
+     "vi": "Mình đang trượt bằng giày patin!",
+     "img": "🛼",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'm dancing in the park!",
+     "vi": "Mình đang nhảy múa trong công viên!",
+     "img": "💃",
+     "audio": "audio/d13.mp3"
     }
    ],
    "activities": [
@@ -226,16 +604,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🚲"
+       "img": "🪃"
       },
       {
-       "img": "🎠"
+       "img": "🥏"
       },
       {
-       "img": "🛝"
+       "img": "🪁"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -245,16 +623,73 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🚗"
+       "img": "⚾"
       },
       {
-       "img": "🚲"
+       "img": "🎾"
       },
       {
-       "img": "🛝"
+       "img": "🏈"
       }
      ],
-     "answer": 1
+     "answer": 2
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🚀"
+      },
+      {
+       "img": "🏎️"
+      },
+      {
+       "img": "🚁"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🧗"
+      },
+      {
+       "img": "🏃"
+      },
+      {
+       "img": "💃"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🚀"
+      },
+      {
+       "img": "🪁"
+      },
+      {
+       "img": "🚁"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -273,15 +708,15 @@
      "audio": "audio/p-slide.mp3",
      "choices": [
       {
-       "img": "🎠",
-       "text": "swing"
-      },
-      {
        "img": "🛝",
        "text": "slide"
+      },
+      {
+       "img": "🎠",
+       "text": "swing"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -306,29 +741,11 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-swing.mp3",
-     "choices": [
-      {
-       "img": "🎠",
-       "text": "swing"
-      },
-      {
-       "img": "🛝",
-       "text": "slide"
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ph-4",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn từ đúng.",
      "audio": "audio/p-fish.mp3",
      "choices": [
       {
-       "img": "🚲",
-       "text": "ride"
+       "img": "🛝",
+       "text": "slide"
       },
       {
        "img": "🐟",
@@ -336,6 +753,24 @@
       }
      ],
      "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-six.mp3",
+     "choices": [
+      {
+       "img": "6️⃣",
+       "text": "six"
+      },
+      {
+       "img": "🚲",
+       "text": "ride"
+      }
+     ],
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -366,26 +801,42 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "🛝",
+     "img": "🏃",
      "audio": "audio/s1.mp3",
-     "say": "A slide.",
-     "promptVi": "Nói: Cầu trượt"
+     "say": "I can run and climb!",
+     "promptVi": "Nói: Mình chạy và leo trèo được!"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "🚲",
+     "img": "🚀",
      "audio": "audio/s2.mp3",
-     "say": "I'm riding.",
-     "promptVi": "Nói: Mình đang đạp xe"
+     "say": "I can drive a rocket!",
+     "promptVi": "Nói: Mình lái được tên lửa!"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🎠",
+     "img": "🚲",
      "audio": "audio/s3.mp3",
-     "say": "Let's play on the swing.",
-     "promptVi": "Rủ: Chơi xích đu nào"
+     "say": "Let's ride a bicycle!",
+     "promptVi": "Rủ: Cùng đạp xe đạp nào!"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "⛸️",
+     "audio": "audio/s4.mp3",
+     "say": "I can skate and dance!",
+     "promptVi": "Nói: Mình trượt băng và nhảy múa được!"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🎾",
+     "audio": "audio/s5.mp3",
+     "say": "I have a tennis ball.",
+     "promptVi": "Nói: Mình có quả bóng tennis"
     }
    ]
   },
@@ -396,98 +847,168 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "Where's the slide?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Playtime!",
+     "promptVi": "Nghe bạn nói chơi gì rồi chạm đúng hình nào!",
+     "seller": "🧒",
+     "basket": "🎪",
+     "stall": [
       {
-       "text": "🛝"
-      },
-      {
-       "text": "🎠"
-      },
-      {
-       "text": "🚲"
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "What is he driving?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "👦",
-     "choices": [
-      {
-       "text": "🚗"
-      },
-      {
-       "text": "🪁"
-      },
-      {
-       "text": "🛝"
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "🪁"
-       },
-       "right": "kite",
-       "audio": "audio/w-kite.mp3"
-      },
-      {
-       "left": {
-        "img": "🛝"
-       },
-       "right": "slide",
+       "word": "slide",
+       "img": "🎢",
        "audio": "audio/w-slide.mp3"
       },
       {
-       "left": {
-        "img": "🎠"
-       },
-       "right": "swing",
+       "word": "swing",
+       "img": "🎠",
        "audio": "audio/w-swing.mp3"
       },
       {
-       "left": {
-        "img": "🚲"
-       },
-       "right": "ride",
-       "audio": "audio/w-ride.mp3"
+       "word": "ferris wheel",
+       "img": "🎡",
+       "audio": "audio/w-ferris-wheel.mp3"
+      },
+      {
+       "word": "fountain",
+       "img": "⛲",
+       "audio": "audio/w-fountain.mp3"
+      },
+      {
+       "word": "park",
+       "img": "🏞️",
+       "audio": "audio/w-park.mp3"
+      },
+      {
+       "word": "bicycle",
+       "img": "🚲",
+       "audio": "audio/w-bicycle.mp3"
+      },
+      {
+       "word": "roller skates",
+       "img": "🛼",
+       "audio": "audio/w-roller-skates.mp3"
+      },
+      {
+       "word": "racing car",
+       "img": "🏎️",
+       "audio": "audio/w-racing-car.mp3"
+      },
+      {
+       "word": "helicopter",
+       "img": "🚁",
+       "audio": "audio/w-helicopter.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "Let's play on the slide and the swing!",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "slide",
+        "swing"
+       ]
+      },
+      {
+       "say": "Let's ride the ferris wheel in the park!",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "ferris wheel",
+        "park"
+       ]
+      },
+      {
+       "say": "Look! A bicycle, a racing car and a helicopter!",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "bicycle",
+        "racing car",
+        "helicopter"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-kite.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Playtime!",
+     "promptVi": "Nghe bạn nói chơi gì rồi chạm đúng hình nào!",
+     "seller": "🧒",
+     "basket": "🎪",
+     "stall": [
       {
-       "img": "🛝"
+       "word": "kite",
+       "img": "🪁",
+       "audio": "audio/w-kite.mp3"
       },
       {
-       "img": "🚲"
+       "word": "frisbee",
+       "img": "🥏",
+       "audio": "audio/w-frisbee.mp3"
       },
       {
-       "img": "🪁"
+       "word": "boomerang",
+       "img": "🪃",
+       "audio": "audio/w-boomerang.mp3"
+      },
+      {
+       "word": "tennis ball",
+       "img": "🎾",
+       "audio": "audio/w-tennis-ball.mp3"
+      },
+      {
+       "word": "baseball",
+       "img": "⚾",
+       "audio": "audio/w-baseball.mp3"
+      },
+      {
+       "word": "rugby ball",
+       "img": "🏈",
+       "audio": "audio/w-rugby-ball.mp3"
+      },
+      {
+       "word": "run",
+       "img": "🏃",
+       "audio": "audio/w-run.mp3"
+      },
+      {
+       "word": "climb",
+       "img": "🧗",
+       "audio": "audio/w-climb.mp3"
+      },
+      {
+       "word": "dance",
+       "img": "💃",
+       "audio": "audio/w-dance.mp3"
       }
      ],
-     "answer": 2
+     "orders": [
+      {
+       "say": "Let's play with a kite and a frisbee!",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "kite",
+        "frisbee"
+       ]
+      },
+      {
+       "say": "I'm throwing a boomerang and a baseball!",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "boomerang",
+        "baseball"
+       ]
+      },
+      {
+       "say": "I'm running, climbing and dancing!",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "run",
+        "climb",
+        "dance"
+       ]
+      }
+     ]
     }
    ]
   }
