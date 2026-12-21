@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 12723 file, 324 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 12723 file, 321 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -9,7 +9,6 @@
 | 0.00 | content/math/m-g3-roman/audio/w-i.mp3 | i | bye |
 | 0.07 | content/english/g2-u2-backyard/audio/ps-key.mp3 | key | kuh kuh kuh kuh kuh kuh kuh |
 | 0.10 | content/english/g1-u14-toy-shop/audio/d4.mp3 | a rabbit and an elephant | i like the tiger |
-| 0.17 | content/english/g1-u15-football-match/audio/d3.mp3 | mother has a camera | goal |
 | 0.19 | content/english/g1-u2-dining-room/audio/ps-cup.mp3 | cup | kah kah and carpet |
 | 0.19 | content/english/g1-u15-football-match/audio/l2.mp3 | i like apples | point to your face |
 | 0.21 | content/english/g1-u15-football-match/audio/d4.mp3 | put on shoes and socks | hooray |
@@ -285,8 +284,6 @@
 | 0.69 | content/english/g1-u11-bus-stop/audio/m1o1.mp3 | a boy and a girl please | a boy and eight girls a blaze |
 | 0.70 | content/library/vn-ly-ong-trong/audio/q1.mp3 | what could do | what could leongchong do |
 | 0.70 | content/library/jungle-book/audio/q1.mp3 | who saved baby from | who saved baby mowgli from sharecon |
-| 0.71 | content/english/g1-u10-zoo/audio/w-mother.mp3 | mother | your mother |
-| 0.71 | content/english/g1-u15-football-match/audio/w-mother.mp3 | mother | your mother |
 | 0.71 | content/english/g3-u11-my-family/audio/w-mother.mp3 | mother | your mother |
 | 0.71 | content/library/k-bubbles/audio/l05.mp3 | the dog jumps pop pop pop | the dog jumps and pop and pop and pop |
 | 0.71 | content/library/vn-tich-chu/audio/title.mp3 | and grandma | tic choo and grandma |
