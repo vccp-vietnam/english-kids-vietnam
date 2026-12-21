@@ -139,7 +139,7 @@ function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Me
   const acts = [...extra, ...(s.activities ?? [])];
   const finish = (r: ActivityResult[], score: number) => p.onFinish(r, score);
   if (stage === 'intro') {
-    if (s.chant) return <ChantView chant={s.chant} words={p.lesson.words} resolve={p.resolve} onExit={p.onExit} onDone={() => { const sa = sayAlong(s.chant!.lines, 'c', 4, chantImages(s.chant!, p.lesson.words)); if (!acts.length && sa.length) setExtra(sa); acts.length || sa.length ? setStage('acts') : finish([], 1); }} />;
+    if (s.chant) return <ChantView chant={s.chant} words={p.lesson.words} resolve={p.resolve} onExit={p.onExit} onDone={() => { const sa = sayAlong(s.chant!.lines, 'c', 3, chantImages(s.chant!, p.lesson.words)); if (!acts.length && sa.length) setExtra(sa); acts.length || sa.length ? setStage('acts') : finish([], 1); }} />;
     if (s.dialogue) return <DialogueView lines={s.dialogue} scene={s.scene} resolve={p.resolve} onExit={p.onExit} onRole={(r) => { setExtra(rolePlay(s.dialogue!, r)); setStage('acts'); }} />;
     if (isMind && !s.chant && !s.dialogue && !s.story) return <MindMapView lesson={p.lesson} resolve={p.resolve} onExit={p.onExit} onDone={() => setStage('acts')} />;
     if (s.story) return <StoryView story={s.story} resolve={p.resolve} onExit={p.onExit} onDone={() => setStage('acts')} />;

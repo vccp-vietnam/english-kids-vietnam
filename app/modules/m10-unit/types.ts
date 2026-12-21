@@ -30,6 +30,8 @@ export interface Lesson7 {
   titleVi: string;
   emoji: string;
   words?: Word[];
+  /** Nhóm từ theo chủ đề nhỏ (sơ đồ tư duy hiện từng nhóm); từ thuộc nhóm qua tags[0] */
+  groups?: { id: string; name: string; vi?: string; img?: Media; audio?: Media }[];
   patterns?: string[];
   /** Gợi ý ôn ở nhà cho bố mẹ (tiếng Việt). */
   review?: string;

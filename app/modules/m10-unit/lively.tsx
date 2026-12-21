@@ -52,31 +52,45 @@ function place(layout: Layout, n: number): { x: number; y: number }[] {
 
 /** Sơ đồ tư duy: giọng đọc đến từ nào thì nhánh đó sáng, phóng to; các nhánh khác mờ. Xong thì bé chạm từng nhánh để nghe. */
 export function MindMapView(p: { lesson: Lesson7; resolve: (m: Media) => string; onDone: () => void; onExit: () => void }) {
-  const words = (p.lesson.words ?? []).slice(0, 12);
+  const all = p.lesson.words ?? [];
+  const groups = p.lesson.groups ?? [];
+  const pages = groups.length > 1
+    ? groups.map((g) => ({ title: g.name, emoji: g.img, audio: g.audio, words: all.filter((w) => w.tags?.includes(g.id)).slice(0, 8) })).filter((g) => g.words.length)
+    : [{ title: p.lesson.title, emoji: p.lesson.emoji, audio: undefined as Media | undefined, words: all.slice(0, 12) }];
+  const [pg, setPg] = useState(0);
+  const cur = pages[pg];
+  return <MindPage key={pg} {...cur} note={pages.length > 1 ? `${pg + 1}/${pages.length}` : ''} layoutKey={(p.lesson.unit ?? 0) + pg} resolve={p.resolve} onExit={p.onExit}
+    onNext={() => (pg + 1 < pages.length ? setPg(pg + 1) : p.onDone())} />;
+}
+
+function MindPage(p: { title: string; emoji?: Media; audio?: Media; words: Word[]; note: string; layoutKey: number; resolve: (m: Media) => string; onNext: () => void; onExit: () => void }) {
+  const words = p.words;
   const dense = words.length > 8;
-  const layout = dense ? 'tree' : layoutOf(p.lesson);
+  const layout = dense ? 'tree' : LAYOUTS[p.layoutKey % 3];
   const pos = place(layout, words.length);
   const cx = layout === 'tree' ? 16 : 50;
   const [now, setNow] = useState(-1);
   const [auto, setAuto] = useState(true);
   const alive = useRef(true);
   const run = useRef(0);
-  const hear = (i: number) => Promise.all([words[i]?.audio ? Audio.playClip(p.resolve(words[i].audio!)).catch(() => {}) : Promise.resolve(), new Promise((r) => setTimeout(r, 900))]).then(() => {});
+  const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+  const hear = (i: number) => Promise.all([words[i]?.audio ? Audio.playClip(p.resolve(words[i].audio!)).catch(() => {}) : Promise.resolve(), wait(900)]).then(() => {});
   const tour = async () => {
-    const id = ++run.current; setAuto(true); 
-    for (let i = 0; i < words.length && alive.current && run.current === id; i++) {  setNow(i); await hear(i); await new Promise((r) => setTimeout(r, 250)); }
-     if (alive.current && run.current === id) { setNow(-1); setAuto(false); }
+    const id = ++run.current; setAuto(true);
+    if (p.audio) { await Promise.all([Audio.playClip(p.resolve(p.audio)).catch(() => {}), wait(900)]); }
+    for (let i = 0; i < words.length && alive.current && run.current === id; i++) { setNow(i); await hear(i); await wait(250); }
+    if (alive.current && run.current === id) { setNow(-1); setAuto(false); }
   };
   useEffect(() => { alive.current = true; tour(); return () => { alive.current = false; run.current++; Audio.stopClip(); }; }, []);
   const tap = (i: number) => { const id = ++run.current; setAuto(false); setNow(i); hear(i).then(() => alive.current && run.current === id && setNow(-1)); };
   return (
     <div class="play">
-      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">{auto ? 'Từ nào sáng, nghe từ đó nhé!' : 'Chạm vào từng hình để nghe lại'}</span></div>
+      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">{auto ? 'Từ nào sáng, nghe từ đó nhé!' : 'Chạm vào từng hình để nghe lại'}{p.note && ` · ${p.note}`}</span></div>
       <div class={`mm mm-${layout}${dense ? ' dense' : ''}${now >= 0 ? ' focus' : ''}`}>
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
           {pos.map((q, i) => <line x1={cx} y1={50} x2={q.x} y2={q.y} class={i === now ? 'on' : ''} />)}
         </svg>
-        <div class="mm-c" style={{ left: `${cx}%`, top: '50%' }}><span>{p.lesson.emoji}</span><b>{p.lesson.title}</b></div>
+        <div class="mm-c" style={{ left: `${cx}%`, top: '50%' }}><span>{p.emoji && <Img m={p.emoji} resolve={p.resolve} />}</span><b>{p.title}</b></div>
         {words.map((w, i) => (
           <button class={`mm-n${i === now ? ' now' : ''}`} style={{ left: `${pos[i].x}%`, top: `${pos[i].y}%` }} onClick={() => tap(i)}>
             <span class="mm-i">{w.img ? <Img m={w.img} resolve={p.resolve} /> : '⭐'}</span>
@@ -86,7 +100,7 @@ export function MindMapView(p: { lesson: Lesson7; resolve: (m: Media) => string;
       </div>
       <div class="row" style={{ justifyContent: 'center' }}>
         <button class="btn" onClick={tour}>🔁 Again</button>
-        <button class="btn lime" onClick={() => { Audio.sfx('sao'); p.onDone(); }}>Next ➜</button>
+        <button class="btn lime" onClick={() => { Audio.sfx('sao'); p.onNext(); }}>Next ➜</button>
       </div>
     </div>
   );
