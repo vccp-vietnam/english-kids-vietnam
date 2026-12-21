@@ -44,4 +44,4 @@ else:
         done.append(n)
     open(SPEC, 'w', encoding='utf8').write('\n'.join(lines))
     print('đã gắn tranh cho Unit', done)
-    subprocess.run([sys.executable, os.path.join(ROOT, 'tools/gen/english.py')], check=True, stdout=subprocess.DEVNULL)
+    subprocess.run([sys.executable, '-P', os.path.join(ROOT, 'tools/gen/english.py')], check=True, stdout=subprocess.DEVNULL)
