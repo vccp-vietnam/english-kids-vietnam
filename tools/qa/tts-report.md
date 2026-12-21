@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 12727 file, 336 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 12723 file, 324 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -8,8 +8,6 @@
 | 0.00 | content/english/g5-u19-places-of-interest/audio/w-hue.mp3 | hue | way |
 | 0.00 | content/math/m-g3-roman/audio/w-i.mp3 | i | bye |
 | 0.07 | content/english/g2-u2-backyard/audio/ps-key.mp3 | key | kuh kuh kuh kuh kuh kuh kuh |
-| 0.08 | content/english/g1-u16-home/audio/s2.mp3 | four spoons please | a window |
-| 0.09 | content/english/g1-u16-home/audio/l2.mp3 | look at the clock | seven |
 | 0.10 | content/english/g1-u14-toy-shop/audio/d4.mp3 | a rabbit and an elephant | i like the tiger |
 | 0.17 | content/english/g1-u15-football-match/audio/d3.mp3 | mother has a camera | goal |
 | 0.19 | content/english/g1-u2-dining-room/audio/ps-cup.mp3 | cup | kah kah and carpet |
@@ -22,7 +20,6 @@
 | 0.23 | content/english/g1-u14-toy-shop/audio/d2.mp3 | i see a teddy bear | it's on the shelf |
 | 0.23 | content/english/g1-u13-canteen/audio/d1.mp3 | lunch time lucky | i have noodles today |
 | 0.24 | content/english/g1-u13-canteen/audio/s1.mp3 | five apples please | noodles |
-| 0.24 | content/english/g1-u16-home/audio/d3.mp3 | here is the water | how many windows |
 | 0.25 | content/library/pl-amazon/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/s-plants-need/audio/w-air.mp3 | air | there |
 | 0.25 | content/library/s-wind/audio/w-air.mp3 | air | there |
@@ -36,15 +33,12 @@
 | 0.28 | content/english/g1-u13-canteen/audio/l1.mp3 | look at the plate | i like noodles |
 | 0.29 | content/english/g1-u13-canteen/audio/s2.mp3 | soup please | lovey nana |
 | 0.29 | content/english/g1-u15-football-match/audio/d2.mp3 | father has the tickets | kick the bulb |
-| 0.29 | content/english/g1-u16-home/audio/d4.mp3 | a cup a plate and a bowl | six windows |
 | 0.29 | content/library/son-tinh/audio/l18.mp3 | won | sunting one |
-| 0.29 | content/english/g1-u16-home/audio/l1.mp3 | i see seven windows | wash your hands |
 | 0.31 | content/english/g1-u15-football-match/audio/d1.mp3 | let's go to the match | look father is playing football |
 | 0.31 | content/english/g1-u13-canteen/audio/l2.mp3 | i have two cookies | i like bananas |
 | 0.31 | content/english/g1-u15-football-match/audio/l1.mp3 | my face is hot | point to your foot |
 | 0.32 | content/english/g1-u12-lake/audio/s1.mp3 | kick the ball | a leaf |
 | 0.32 | content/english/g1-u14-toy-shop/audio/s2.mp3 | a box please | a tiger |
-| 0.32 | content/english/g1-u16-home/audio/d2.mp3 | wash your hands first | okay water please |
 | 0.33 | content/english/g1-u12-lake/audio/d2.mp3 | a boat and a bridge | look a leaf |
 | 0.33 | content/english/g1-u13-canteen/audio/s3.mp3 | a fork please | i like nuts |
 | 0.33 | content/english/g1-u14-toy-shop/audio/s1.mp3 | spin the top | a teddy bear |
@@ -62,7 +56,6 @@
 | 0.35 | content/english/g1-u16-home/audio/ps-wash.mp3 | wash | where where we wash |
 | 0.36 | content/english/g1-u1-school-playground/audio/ps-book.mp3 | book | abaya abaya a book |
 | 0.36 | content/math/m-g2-kg-litres/audio/w-litre.mp3 | litre | leader |
-| 0.37 | content/english/g1-u16-home/audio/s1.mp3 | a pan please | wash your hands |
 | 0.38 | content/english/g1-u14-toy-shop/audio/s3.mp3 | two robots please | i like the turtle |
 | 0.38 | content/english/g1-u3-street-market/audio/ps-ant.mp3 | ant | ha ha and ant |
 | 0.39 | content/english/g1-u15-football-match/audio/s3.mp3 | beat the drum | kick the ball |
@@ -97,7 +90,6 @@
 | 0.44 | content/math/m-g2-time/audio/w-hour.mp3 | hour | tower |
 | 0.44 | content/math/m-g3-minutes-months/audio/w-hour.mp3 | hour | tower |
 | 0.44 | content/math/m-g5-speed/audio/w-hour.mp3 | hour | tower |
-| 0.45 | content/english/g1-u16-home/audio/d1.mp3 | let's tidy up lucky | wash your hands lucky |
 | 0.46 | content/english/g1-u10-zoo/audio/ps-mouse.mp3 | mouse | emma emma a mouse |
 | 0.46 | content/english/g1-u10-zoo/audio/p-nose.mp3 | nose | who knows |
 | 0.46 | content/library/thanh-giong/audio/w-iron.mp3 | iron | s i e r n |
@@ -133,8 +125,6 @@
 | 0.56 | content/english/g5-u3-foreign-friends/audio/p-malaysian.mp3 | malaysian | emolation |
 | 0.56 | content/library/vn-ly-ong-trong/audio/title.mp3 | the giant | li aung chang the giant |
 | 0.57 | content/english/g1-u14-toy-shop/audio/w-doll.mp3 | doll | dal |
-| 0.57 | content/english/g1-u16-home/audio/w-key.mp3 | key | okay |
-| 0.57 | content/english/g1-u16-home/audio/w-six.mp3 | six | sexa |
 | 0.57 | content/english/g1-u6-classroom/audio/p-six.mp3 | six | sexa |
 | 0.57 | content/english/g1-u9-shop/audio/p-cup.mp3 | cup | copy |
 | 0.57 | content/english/g1-u9-shop/audio/w-key.mp3 | key | okay |
@@ -168,7 +158,6 @@
 | 0.59 | content/english/g1-u13-canteen/audio/d3.mp3 | i like rice and eggs | i like bananas |
 | 0.60 | content/english/g1-u12-lake/audio/p-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g1-u12-lake/audio/w-leaf.mp3 | leaf | belief |
-| 0.60 | content/english/g1-u16-home/audio/w-sponge.mp3 | sponge | spun |
 | 0.60 | content/english/g1-u7-garden/audio/w-bee.mp3 | bee | bye bye |
 | 0.60 | content/english/g1-u7-garden/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g1-u8-park/audio/w-mouth.mp3 | mouth | mouse |
@@ -206,7 +195,6 @@
 | 0.67 | content/english/g1-u13-canteen/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/english/g1-u13-canteen/audio/w-nut.mp3 | nut | not |
 | 0.67 | content/english/g1-u14-toy-shop/audio/ps-turtle.mp3 | turtle | t t a turtle |
-| 0.67 | content/english/g1-u16-home/audio/w-bin.mp3 | bin | ben |
 | 0.67 | content/english/g1-u2-dining-room/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/english/g1-u3-street-market/audio/p-bed.mp3 | bed | bad |
 | 0.67 | content/english/g1-u3-street-market/audio/w-egg.mp3 | egg | leg |
