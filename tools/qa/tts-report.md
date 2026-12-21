@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 12926 file, 323 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 13129 file, 324 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -211,6 +211,7 @@
 | 0.67 | content/english/g2-u3-seaside/audio/w-sun.mp3 | sun | son |
 | 0.67 | content/english/g2-u4-countryside/audio/ps-rabbit.mp3 | rabbit | r r a rabbit |
 | 0.67 | content/english/g2-u6-farm/audio/p-sea.mp3 | sea | see |
+| 0.67 | content/english/g2-u7-kitchen/audio/w-cup.mp3 | cup | cop |
 | 0.67 | content/english/g2-u9-grocery-store/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/english/g3-u1-hello/audio/p-hi.mp3 | hi | thai |
 | 0.67 | content/english/g3-u14-my-bedroom/audio/w-bed.mp3 | bed | bad |
