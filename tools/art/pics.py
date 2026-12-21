@@ -10,11 +10,11 @@ TOKEN = (os.environ.get('CLOUDFLARE_API_TOKEN') or sys.exit('Chưa có CLOUDFLAR
 ACCOUNT = (os.environ.get('CLOUDFLARE_ACCOUNT_ID') or sys.exit('Chưa có CLOUDFLARE_ACCOUNT_ID trong GitHub Secrets')).strip()
 BASE = f'https://api.cloudflare.com/client/v4/accounts/{ACCOUNT}/ai/run/'
 H = {'Authorization': 'Bearer ' + TOKEN, 'Content-Type': 'application/json'}
-MODELS = ['@cf/black-forest-labs/flux-1-schnell', '@cf/stabilityai/stable-diffusion-xl-base-1.0']
+MODELS = ['@cf/black-forest-labs/flux-1-schnell']
 dead = set()
 
 def call(model, prompt, seed):
-    body = {'prompt': prompt[:2000], 'seed': seed, **({'steps': 6} if 'flux' in model else {'width': 1024, 'height': 768})}
+    body = {'prompt': prompt[:2000], 'steps': 6}
     resp = urllib.request.urlopen(urllib.request.Request(BASE + model, json.dumps(body).encode(), H), timeout=180).read()
     if resp[:1] == b'{':
         return base64.b64decode(json.loads(resp)['result']['image'])
@@ -34,7 +34,7 @@ def fetch(prompt, seed):
             except Exception as e:
                 last = f'{model}: {e} ' + (e.read().decode()[:250].replace("\n", " ") if hasattr(e, 'read') else '')
                 print('  lỗi', last, flush=True)
-                if getattr(e, 'code', 0) in (400, 401, 403, 404):
+                if getattr(e, 'code', 0) in (401, 403, 404, 410):
                     dead.add(model)
                     break
                 time.sleep(10)
