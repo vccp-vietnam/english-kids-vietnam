@@ -4,7 +4,7 @@ name: Vẽ tranh
 on:
   push:
     branches: ['claude/project-thread-wpee9d']
-    paths: ['tools/art/pics.json', 'tools/art/pics.py', '.github/workflows/pics.yml']
+    paths: ['tools/art/pics.json', 'tools/art/mascots.json', 'tools/art/pics.py', '.github/workflows/pics.yml']
 
 permissions:
   contents: write
@@ -28,7 +28,9 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || secrets.CLOUDFLARE_TOKEN_ID }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         continue-on-error: true
-        run: python tools/art/pics.py
+        run: |
+          python tools/art/pics.py tools/art/pics.json
+          python tools/art/pics.py tools/art/mascots.json
       - name: Lưu tranh
         run: |
           git config user.name "VietKids English Art"

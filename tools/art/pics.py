@@ -57,7 +57,7 @@ for n, p in enumerate(cfg['pics']):
     print('Vẽ', p['file'], flush=True)
     try:
         img = Image.open(io.BytesIO(fetch(cfg['style'] + ' ' + p['prompt'], seed))).convert('RGB')
-        to_43(img).save(path, 'WEBP', quality=82)
+        (to_43(img) if cfg.get('crop43', True) else img).save(path, 'WEBP', quality=82)
     except Exception as e:
         fail += 1
         print('KHÔNG VẼ ĐƯỢC', p['file'], e)
