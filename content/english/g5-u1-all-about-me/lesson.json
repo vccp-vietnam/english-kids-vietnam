@@ -9,52 +9,215 @@
  "words": [
   {
    "word": "class",
-   "vi": "lớp học",
+   "vi": "lớp",
    "img": "🏫",
    "audio": "audio/w-class.mp3",
-   "tags": []
+   "tags": [
+    "cls"
+   ]
   },
   {
    "word": "grade",
    "vi": "khối lớp",
    "img": "5️⃣",
    "audio": "audio/w-grade.mp3",
-   "tags": []
+   "tags": [
+    "cls"
+   ]
+  },
+  {
+   "word": "monitor",
+   "vi": "lớp trưởng",
+   "img": "🎖️",
+   "audio": "audio/w-monitor.mp3",
+   "tags": [
+    "cls"
+   ]
+  },
+  {
+   "word": "name tag",
+   "vi": "thẻ tên",
+   "img": "🏷️",
+   "audio": "audio/w-name-tag.mp3",
+   "tags": [
+    "cls"
+   ]
+  },
+  {
+   "word": "deskmate",
+   "vi": "bạn cùng bàn",
+   "img": "🪑",
+   "audio": "audio/w-deskmate.mp3",
+   "tags": [
+    "cls"
+   ]
+  },
+  {
+   "word": "report card",
+   "vi": "phiếu điểm",
+   "img": "📋",
+   "audio": "audio/w-report-card.mp3",
+   "tags": [
+    "cls"
+   ]
   },
   {
    "word": "friendly",
    "vi": "thân thiện",
    "img": "🤗",
    "audio": "audio/w-friendly.mp3",
-   "tags": []
+   "tags": [
+    "me"
+   ]
   },
   {
    "word": "kind",
    "vi": "tốt bụng",
    "img": "💖",
    "audio": "audio/w-kind.mp3",
-   "tags": []
+   "tags": [
+    "me"
+   ]
   },
   {
    "word": "clever",
    "vi": "thông minh",
    "img": "🧠",
    "audio": "audio/w-clever.mp3",
-   "tags": []
+   "tags": [
+    "me"
+   ]
   },
   {
    "word": "active",
    "vi": "năng động",
    "img": "🏃",
    "audio": "audio/w-active.mp3",
-   "tags": []
+   "tags": [
+    "me"
+   ]
   },
   {
    "word": "helpful",
    "vi": "hay giúp đỡ",
    "img": "🤝",
    "audio": "audio/w-helpful.mp3",
-   "tags": []
+   "tags": [
+    "me"
+   ]
+  },
+  {
+   "word": "polite",
+   "vi": "lịch sự",
+   "img": "🎩",
+   "audio": "audio/w-polite.mp3",
+   "tags": [
+    "me"
+   ]
+  },
+  {
+   "word": "shy",
+   "vi": "nhút nhát",
+   "img": "🙈",
+   "audio": "audio/w-shy.mp3",
+   "tags": [
+    "me"
+   ]
+  },
+  {
+   "word": "funny",
+   "vi": "hài hước",
+   "img": "😂",
+   "audio": "audio/w-funny.mp3",
+   "tags": [
+    "me"
+   ]
+  },
+  {
+   "word": "creative",
+   "vi": "sáng tạo",
+   "img": "🎨",
+   "audio": "audio/w-creative.mp3",
+   "tags": [
+    "me"
+   ]
+  },
+  {
+   "word": "favorite",
+   "vi": "yêu thích",
+   "img": "❤️",
+   "audio": "audio/w-favorite.mp3",
+   "tags": [
+    "fav"
+   ]
+  },
+  {
+   "word": "color",
+   "vi": "màu sắc",
+   "img": "🌈",
+   "audio": "audio/w-color.mp3",
+   "tags": [
+    "fav"
+   ]
+  },
+  {
+   "word": "subject",
+   "vi": "môn học",
+   "img": "📚",
+   "audio": "audio/w-subject.mp3",
+   "tags": [
+    "fav"
+   ]
+  },
+  {
+   "word": "sport",
+   "vi": "môn thể thao",
+   "img": "🏅",
+   "audio": "audio/w-sport.mp3",
+   "tags": [
+    "fav"
+   ]
+  },
+  {
+   "word": "hobby",
+   "vi": "sở thích",
+   "img": "🎯",
+   "audio": "audio/w-hobby.mp3",
+   "tags": [
+    "fav"
+   ]
+  },
+  {
+   "word": "pet",
+   "vi": "thú cưng",
+   "img": "🐾",
+   "audio": "audio/w-pet.mp3",
+   "tags": [
+    "fav"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "cls",
+   "name": "My class",
+   "vi": "Lớp của em",
+   "img": "🏫",
+   "audio": "audio/k-my-class.mp3"
+  },
+  {
+   "id": "me",
+   "name": "What I'm like",
+   "vi": "Tính cách",
+   "img": "🪞",
+   "audio": "audio/k-what-i-m-like.mp3"
+  },
+  {
+   "id": "fav",
+   "name": "My favorites",
+   "vi": "Em yêu thích",
+   "img": "❤️",
+   "audio": "audio/k-my-favorites.mp3"
   }
  ],
  "patterns": [
@@ -75,6 +238,12 @@
      "I'm Mai, I'm in Class 5A, it's true!",
      "What are you like? What are you like?",
      "I'm friendly and active, I love my bike!"
+    ],
+    "imgs": [
+     "🙋",
+     "🏫",
+     "🪞",
+     "🚲"
     ]
    }
   },
@@ -85,63 +254,7 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-class",
-     "type": "flashcard",
-     "word": "class",
-     "vi": "lớp học",
-     "img": "🏫",
-     "audio": "audio/w-class.mp3"
-    },
-    {
-     "id": "fc-grade",
-     "type": "flashcard",
-     "word": "grade",
-     "vi": "khối lớp",
-     "img": "5️⃣",
-     "audio": "audio/w-grade.mp3"
-    },
-    {
-     "id": "fc-friendly",
-     "type": "flashcard",
-     "word": "friendly",
-     "vi": "thân thiện",
-     "img": "🤗",
-     "audio": "audio/w-friendly.mp3"
-    },
-    {
-     "id": "fc-kind",
-     "type": "flashcard",
-     "word": "kind",
-     "vi": "tốt bụng",
-     "img": "💖",
-     "audio": "audio/w-kind.mp3"
-    },
-    {
-     "id": "fc-clever",
-     "type": "flashcard",
-     "word": "clever",
-     "vi": "thông minh",
-     "img": "🧠",
-     "audio": "audio/w-clever.mp3"
-    },
-    {
-     "id": "fc-active",
-     "type": "flashcard",
-     "word": "active",
-     "vi": "năng động",
-     "img": "🏃",
-     "audio": "audio/w-active.mp3"
-    },
-    {
-     "id": "fc-helpful",
-     "type": "flashcard",
-     "word": "helpful",
-     "vi": "hay giúp đỡ",
-     "img": "🤝",
-     "audio": "audio/w-helpful.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-cls",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -162,6 +275,28 @@
       },
       {
        "left": {
+        "img": "🎖️"
+       },
+       "right": "monitor",
+       "audio": "audio/w-monitor.mp3"
+      },
+      {
+       "left": {
+        "img": "🏷️"
+       },
+       "right": "name tag",
+       "audio": "audio/w-name-tag.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-me",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
         "img": "🤗"
        },
        "right": "friendly",
@@ -173,43 +308,112 @@
        },
        "right": "kind",
        "audio": "audio/w-kind.mp3"
+      },
+      {
+       "left": {
+        "img": "🧠"
+       },
+       "right": "clever",
+       "audio": "audio/w-clever.mp3"
+      },
+      {
+       "left": {
+        "img": "🏃"
+       },
+       "right": "active",
+       "audio": "audio/w-active.mp3"
       }
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-fav",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "❤️"
+       },
+       "right": "favorite",
+       "audio": "audio/w-favorite.mp3"
+      },
+      {
+       "left": {
+        "img": "🌈"
+       },
+       "right": "color",
+       "audio": "audio/w-color.mp3"
+      },
+      {
+       "left": {
+        "img": "📚"
+       },
+       "right": "subject",
+       "audio": "audio/w-subject.mp3"
+      },
+      {
+       "left": {
+        "img": "🏅"
+       },
+       "right": "sport",
+       "audio": "audio/w-sport.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-cls",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-clever.mp3",
+     "audio": "audio/w-deskmate.mp3",
      "choices": [
       {
-       "img": "🤗"
+       "img": "5️⃣"
       },
       {
-       "img": "🧠"
+       "img": "🐾"
+      },
+      {
+       "img": "🪑"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-me",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-helpful.mp3",
+     "choices": [
+      {
+       "img": "🤝"
       },
       {
        "img": "💖"
+      },
+      {
+       "img": "🏷️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
-     "id": "li-2",
+     "id": "li-fav",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-active.mp3",
+     "audio": "audio/w-pet.mp3",
      "choices": [
       {
-       "img": "🧠"
+       "img": "🏅"
       },
       {
-       "img": "🤗"
+       "img": "🪑"
       },
       {
-       "img": "🏃"
+       "img": "🐾"
       }
      ],
      "answer": 2
@@ -221,55 +425,218 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky make a profile page for the class book.",
+    "vi": "Pu và Lucky làm trang giới thiệu cho cuốn sách của lớp.",
+    "img": "📒✏️",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "pu",
      "text": "Hi, Lucky! Can you tell me about yourself?",
      "vi": "Chào Lucky! Bạn kể về bản thân được không?",
+     "img": "📒",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "sam",
-     "text": "Sure. I'm Lucky. I'm in Class 5B.",
-     "vi": "Được chứ. Mình là Lucky. Mình học lớp 5B.",
+     "text": "Sure. I'm in class 5B, grade 5.",
+     "vi": "Được chứ. Mình học lớp 5B, khối 5.",
+     "img": "🏫5️⃣",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "pu",
-     "text": "What are you like?",
-     "vi": "Bạn là người thế nào?",
+     "text": "What are you like, Lucky?",
+     "vi": "Bạn là người thế nào, Lucky?",
+     "img": "🪞",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "sam",
      "text": "I'm friendly and helpful.",
      "vi": "Mình thân thiện và hay giúp đỡ.",
+     "img": "🤗🤝",
      "audio": "audio/d4.mp3"
     },
     {
-     "who": "sam",
-     "text": "What about you, Pu?",
-     "vi": "Còn Pu thì sao?",
+     "who": "pu",
+     "text": "Our monitor is kind and clever.",
+     "vi": "Lớp trưởng của chúng mình tốt bụng và thông minh.",
+     "img": "🎖️💖🧠",
      "audio": "audio/d5.mp3"
     },
     {
-     "who": "pu",
-     "text": "I'm active. I love sports!",
-     "vi": "Mình năng động. Mình mê thể thao!",
+     "who": "sam",
+     "text": "Is your deskmate active too?",
+     "vi": "Bạn cùng bàn của bạn cũng năng động à?",
+     "img": "🪑🏃",
      "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes, but she's a little shy.",
+     "vi": "Ừ, nhưng bạn ấy hơi nhút nhát.",
+     "img": "🙈",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "My deskmate is polite and funny.",
+     "vi": "Bạn cùng bàn của mình lịch sự và hài hước.",
+     "img": "🎩😂",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look at my name tag!",
+     "vi": "Nhìn thẻ tên của mình này!",
+     "img": "🏷️",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Wow! Where's your report card?",
+     "vi": "Ồ! Phiếu điểm của bạn đâu?",
+     "img": "📋",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's in my bag. My mom signed it.",
+     "vi": "Nó ở trong cặp. Mẹ mình đã ký rồi.",
+     "img": "📋🎒👩",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What's your favorite subject, Pu?",
+     "vi": "Môn học yêu thích của Pu là gì?",
+     "img": "📚",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Math! My favorite color is blue.",
+     "vi": "Toán! Màu yêu thích của mình là màu xanh dương.",
+     "img": "🔢🔵",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I love painting. I'm creative!",
+     "vi": "Mình mê vẽ tranh. Mình sáng tạo!",
+     "img": "🎨🖌️",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "📋"
+      },
+      {
+       "img": "🏷️"
+      },
+      {
+       "img": "🏅"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🙈"
+      },
+      {
+       "img": "😂"
+      },
+      {
+       "img": "🎩"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🎨"
+      },
+      {
+       "img": "🤝"
+      },
+      {
+       "img": "🏅"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "⚽"
+      },
+      {
+       "img": "🎹"
+      },
+      {
+       "img": "📚"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🐹"
+      },
+      {
+       "img": "🧢"
+      },
+      {
+       "img": "🪁"
+      }
+     ],
+     "answer": 0
+    },
     {
      "id": "or-1",
      "type": "order",
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "I'm",
-      "in",
-      "Class",
-      "5A."
+      "What's",
+      "your",
+      "favorite",
+      "color?"
      ]
     },
     {
@@ -278,9 +645,24 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
+      "I'm",
+      "in",
+      "class",
+      "5A,",
+      "grade",
+      "5."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
       "What",
-      "are",
-      "you",
+      "is",
+      "your",
+      "deskmate",
       "like?"
      ]
     },
@@ -289,10 +671,10 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🤗",
-     "sentence": "She's very ___.",
+     "img": "🎖️",
+     "sentence": "The class ___ helps the teacher.",
      "choices": [
-      "friendly",
+      "monitor",
       "grade"
      ],
      "answer": 0
@@ -302,11 +684,24 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🏫",
-     "sentence": "I'm ___ Class 5C.",
+     "img": "🎨",
+     "sentence": "Linh paints every day. She's ___.",
      "choices": [
-      "in",
-      "on"
+      "creative",
+      "polite"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🏅",
+     "sentence": "My favorite ___ is swimming.",
+     "choices": [
+      "sport",
+      "color"
      ],
      "answer": 0
     }
@@ -327,15 +722,15 @@
      "audio": "audio/p-friendly.mp3",
      "choices": [
       {
-       "img": "🤗",
-       "text": "friendly"
-      },
-      {
        "img": "🔤",
        "text": "about"
+      },
+      {
+       "img": "🤗",
+       "text": "friendly"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -360,36 +755,36 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-about.mp3",
+     "audio": "audio/p-hello.mp3",
      "choices": [
-      {
-       "img": "🔤",
-       "text": "about"
-      },
       {
        "img": "🤗",
        "text": "friendly"
+      },
+      {
+       "img": "👋",
+       "text": "hello"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-hello.mp3",
+     "audio": "audio/p-today.mp3",
      "choices": [
-      {
-       "img": "👋",
-       "text": "hello"
-      },
       {
        "img": "🏃",
        "text": "active"
+      },
+      {
+       "img": "📅",
+       "text": "today"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -420,34 +815,50 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "🙋",
+     "img": "📒",
      "audio": "audio/s1.mp3",
-     "say": "Can you tell me about yourself?",
-     "promptVi": "Hỏi: Kể về bản thân bạn nhé?"
+     "say": "Tell me about yourself, please.",
+     "promptVi": "Hỏi: Bạn kể về mình nhé?"
     },
     {
      "id": "sp-2",
      "type": "speak",
      "img": "🏫",
      "audio": "audio/s2.mp3",
-     "say": "I'm in Class 5A.",
-     "promptVi": "Nói: Mình học lớp 5A"
+     "say": "I'm Mai. I'm in class 5C.",
+     "promptVi": "Trả lời: Mình là Mai, học lớp 5C"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "❓",
+     "img": "🙈",
      "audio": "audio/s3.mp3",
-     "say": "What are you like?",
-     "promptVi": "Hỏi: Bạn là người thế nào?"
+     "say": "Are you shy?",
+     "promptVi": "Hỏi: Bạn có nhút nhát không?"
     },
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "💖",
+     "img": "🏃😂",
      "audio": "audio/s4.mp3",
-     "say": "I'm kind and clever.",
-     "promptVi": "Trả lời: Mình tốt bụng và thông minh"
+     "say": "No, I'm active and funny.",
+     "promptVi": "Trả lời: Không, mình năng động và hài hước"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🎯",
+     "audio": "audio/s5.mp3",
+     "say": "What's your hobby?",
+     "promptVi": "Hỏi: Sở thích của bạn là gì?"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🎨🏊",
+     "audio": "audio/s6.mp3",
+     "say": "I love painting and swimming.",
+     "promptVi": "Nói: Mình mê vẽ và bơi"
     }
    ]
   },
@@ -458,93 +869,169 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "Nam always helps his friends. What is he like?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "🤝",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Profile page! Stick the cards in the book.",
+     "promptVi": "Làm trang giới thiệu bản thân! Dán thẻ vào cuốn sách nào.",
+     "seller": "🧑‍🏫",
+     "basket": "📒",
+     "stall": [
       {
-       "text": "He's helpful."
-      },
-      {
-       "text": "He's tall."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "Mai runs and plays sports every day. What is she like?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "🏃‍♀️",
-     "choices": [
-      {
-       "text": "She's active."
-      },
-      {
-       "text": "She's quiet."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "🧠"
-       },
-       "right": "clever",
-       "audio": "audio/w-clever.mp3"
-      },
-      {
-       "left": {
-        "img": "🏃"
-       },
-       "right": "active",
-       "audio": "audio/w-active.mp3"
-      },
-      {
-       "left": {
-        "img": "🤝"
-       },
-       "right": "helpful",
-       "audio": "audio/w-helpful.mp3"
-      },
-      {
-       "left": {
-        "img": "🏫"
-       },
-       "right": "class",
+       "word": "class",
+       "img": "🏫",
        "audio": "audio/w-class.mp3"
+      },
+      {
+       "word": "grade",
+       "img": "5️⃣",
+       "audio": "audio/w-grade.mp3"
+      },
+      {
+       "word": "monitor",
+       "img": "🎖️",
+       "audio": "audio/w-monitor.mp3"
+      },
+      {
+       "word": "name tag",
+       "img": "🏷️",
+       "audio": "audio/w-name-tag.mp3"
+      },
+      {
+       "word": "deskmate",
+       "img": "🪑",
+       "audio": "audio/w-deskmate.mp3"
+      },
+      {
+       "word": "report card",
+       "img": "📋",
+       "audio": "audio/w-report-card.mp3"
+      },
+      {
+       "word": "friendly",
+       "img": "🤗",
+       "audio": "audio/w-friendly.mp3"
+      },
+      {
+       "word": "kind",
+       "img": "💖",
+       "audio": "audio/w-kind.mp3"
+      },
+      {
+       "word": "clever",
+       "img": "🧠",
+       "audio": "audio/w-clever.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "She's in class 5A, grade 5.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "class",
+        "grade"
+       ]
+      },
+      {
+       "say": "The monitor is kind and clever.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "monitor",
+        "kind",
+        "clever"
+       ]
+      },
+      {
+       "say": "My friendly deskmate shows a name tag.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "friendly",
+        "deskmate",
+        "name tag"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-clever.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Profile page! Stick the cards in the book.",
+     "promptVi": "Làm trang giới thiệu bản thân! Dán thẻ vào cuốn sách nào.",
+     "seller": "🧑‍🏫",
+     "basket": "📒",
+     "stall": [
       {
-       "img": "5️⃣"
+       "word": "active",
+       "img": "🏃",
+       "audio": "audio/w-active.mp3"
       },
       {
-       "img": "🧠"
+       "word": "helpful",
+       "img": "🤝",
+       "audio": "audio/w-helpful.mp3"
       },
       {
-       "img": "🤝"
+       "word": "polite",
+       "img": "🎩",
+       "audio": "audio/w-polite.mp3"
+      },
+      {
+       "word": "shy",
+       "img": "🙈",
+       "audio": "audio/w-shy.mp3"
+      },
+      {
+       "word": "funny",
+       "img": "😂",
+       "audio": "audio/w-funny.mp3"
+      },
+      {
+       "word": "creative",
+       "img": "🎨",
+       "audio": "audio/w-creative.mp3"
+      },
+      {
+       "word": "favorite",
+       "img": "❤️",
+       "audio": "audio/w-favorite.mp3"
+      },
+      {
+       "word": "color",
+       "img": "🌈",
+       "audio": "audio/w-color.mp3"
+      },
+      {
+       "word": "hobby",
+       "img": "🎯",
+       "audio": "audio/w-hobby.mp3"
       }
      ],
-     "answer": 1
+     "orders": [
+      {
+       "say": "Linh is active and helpful.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "active",
+        "helpful"
+       ]
+      },
+      {
+       "say": "Tom is polite, shy and a bit funny.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "polite",
+        "shy",
+        "funny"
+       ]
+      },
+      {
+       "say": "My favorite color is pink.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "favorite",
+        "color"
+       ]
+      }
+     ]
     }
    ]
   }

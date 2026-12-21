@@ -8,53 +8,198 @@
  "emoji": "🌍",
  "words": [
   {
-   "word": "Australian",
-   "vi": "người Úc",
-   "img": "🇦🇺",
-   "audio": "audio/w-australian.mp3",
-   "tags": []
-  },
-  {
-   "word": "American",
-   "vi": "người Mỹ",
-   "img": "🇺🇸",
-   "audio": "audio/w-american.mp3",
-   "tags": []
-  },
-  {
    "word": "Japanese",
    "vi": "người Nhật",
    "img": "🇯🇵",
    "audio": "audio/w-japanese.mp3",
-   "tags": []
+   "tags": [
+    "asia"
+   ]
   },
   {
-   "word": "Malaysian",
-   "vi": "người Ma-lai-xi-a",
-   "img": "🇲🇾",
-   "audio": "audio/w-malaysian.mp3",
-   "tags": []
+   "word": "Chinese",
+   "vi": "người Trung Quốc",
+   "img": "🇨🇳",
+   "audio": "audio/w-chinese.mp3",
+   "tags": [
+    "asia"
+   ]
+  },
+  {
+   "word": "Korean",
+   "vi": "người Hàn Quốc",
+   "img": "🇰🇷",
+   "audio": "audio/w-korean.mp3",
+   "tags": [
+    "asia"
+   ]
   },
   {
    "word": "Thai",
    "vi": "người Thái",
    "img": "🇹🇭",
    "audio": "audio/w-thai.mp3",
-   "tags": []
+   "tags": [
+    "asia"
+   ]
   },
   {
-   "word": "British",
-   "vi": "người Anh",
-   "img": "🇬🇧",
-   "audio": "audio/w-british.mp3",
-   "tags": []
+   "word": "Malaysian",
+   "vi": "người Ma-lai-xi-a",
+   "img": "🇲🇾",
+   "audio": "audio/w-malaysian.mp3",
+   "tags": [
+    "asia"
+   ]
   },
   {
    "word": "Vietnamese",
    "vi": "người Việt Nam",
    "img": "🇻🇳",
    "audio": "audio/w-vietnamese.mp3",
-   "tags": []
+   "tags": [
+    "asia"
+   ]
+  },
+  {
+   "word": "American",
+   "vi": "người Mỹ",
+   "img": "🇺🇸",
+   "audio": "audio/w-american.mp3",
+   "tags": [
+    "world"
+   ]
+  },
+  {
+   "word": "Australian",
+   "vi": "người Úc",
+   "img": "🇦🇺",
+   "audio": "audio/w-australian.mp3",
+   "tags": [
+    "world"
+   ]
+  },
+  {
+   "word": "British",
+   "vi": "người Anh",
+   "img": "🇬🇧",
+   "audio": "audio/w-british.mp3",
+   "tags": [
+    "world"
+   ]
+  },
+  {
+   "word": "Canadian",
+   "vi": "người Ca-na-đa",
+   "img": "🇨🇦",
+   "audio": "audio/w-canadian.mp3",
+   "tags": [
+    "world"
+   ]
+  },
+  {
+   "word": "French",
+   "vi": "người Pháp",
+   "img": "🇫🇷",
+   "audio": "audio/w-french.mp3",
+   "tags": [
+    "world"
+   ]
+  },
+  {
+   "word": "Italian",
+   "vi": "người Ý",
+   "img": "🇮🇹",
+   "audio": "audio/w-italian.mp3",
+   "tags": [
+    "world"
+   ]
+  },
+  {
+   "word": "pen pal",
+   "vi": "bạn qua thư",
+   "img": "✉️",
+   "audio": "audio/w-pen-pal.mp3",
+   "tags": [
+    "friends"
+   ]
+  },
+  {
+   "word": "email",
+   "vi": "thư điện tử",
+   "img": "📧",
+   "audio": "audio/w-email.mp3",
+   "tags": [
+    "friends"
+   ]
+  },
+  {
+   "word": "video call",
+   "vi": "cuộc gọi video",
+   "img": "📹",
+   "audio": "audio/w-video-call.mp3",
+   "tags": [
+    "friends"
+   ]
+  },
+  {
+   "word": "postcard",
+   "vi": "bưu thiếp",
+   "img": "💌",
+   "audio": "audio/w-postcard.mp3",
+   "tags": [
+    "friends"
+   ]
+  },
+  {
+   "word": "souvenir",
+   "vi": "quà lưu niệm",
+   "img": "🎁",
+   "audio": "audio/w-souvenir.mp3",
+   "tags": [
+    "friends"
+   ]
+  },
+  {
+   "word": "language",
+   "vi": "ngôn ngữ",
+   "img": "🗣️",
+   "audio": "audio/w-language.mp3",
+   "tags": [
+    "friends"
+   ]
+  },
+  {
+   "word": "nationality",
+   "vi": "quốc tịch",
+   "img": "🛂",
+   "audio": "audio/w-nationality.mp3",
+   "tags": [
+    "friends"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "asia",
+   "name": "Asia",
+   "vi": "Châu Á",
+   "img": "🌏",
+   "audio": "audio/k-asia.mp3"
+  },
+  {
+   "id": "world",
+   "name": "Other places",
+   "vi": "Nơi khác",
+   "img": "🌍",
+   "audio": "audio/k-other-places.mp3"
+  },
+  {
+   "id": "friends",
+   "name": "Making friends",
+   "vi": "Kết bạn",
+   "img": "✉️",
+   "audio": "audio/k-making-friends.mp3"
   }
  ],
  "patterns": [
@@ -75,6 +220,12 @@
      "She's Japanese, she's Japanese!",
      "What's he like? He's friendly and kind!",
      "Friends from far, friends of mine!"
+    ],
+    "imgs": [
+     "🌍",
+     "🇯🇵",
+     "🤗",
+     "📹"
     ]
    }
   },
@@ -85,81 +236,11 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-australian",
-     "type": "flashcard",
-     "word": "Australian",
-     "vi": "người Úc",
-     "img": "🇦🇺",
-     "audio": "audio/w-australian.mp3"
-    },
-    {
-     "id": "fc-american",
-     "type": "flashcard",
-     "word": "American",
-     "vi": "người Mỹ",
-     "img": "🇺🇸",
-     "audio": "audio/w-american.mp3"
-    },
-    {
-     "id": "fc-japanese",
-     "type": "flashcard",
-     "word": "Japanese",
-     "vi": "người Nhật",
-     "img": "🇯🇵",
-     "audio": "audio/w-japanese.mp3"
-    },
-    {
-     "id": "fc-malaysian",
-     "type": "flashcard",
-     "word": "Malaysian",
-     "vi": "người Ma-lai-xi-a",
-     "img": "🇲🇾",
-     "audio": "audio/w-malaysian.mp3"
-    },
-    {
-     "id": "fc-thai",
-     "type": "flashcard",
-     "word": "Thai",
-     "vi": "người Thái",
-     "img": "🇹🇭",
-     "audio": "audio/w-thai.mp3"
-    },
-    {
-     "id": "fc-british",
-     "type": "flashcard",
-     "word": "British",
-     "vi": "người Anh",
-     "img": "🇬🇧",
-     "audio": "audio/w-british.mp3"
-    },
-    {
-     "id": "fc-vietnamese",
-     "type": "flashcard",
-     "word": "Vietnamese",
-     "vi": "người Việt Nam",
-     "img": "🇻🇳",
-     "audio": "audio/w-vietnamese.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-asia",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
      "pairs": [
-      {
-       "left": {
-        "img": "🇦🇺"
-       },
-       "right": "Australian",
-       "audio": "audio/w-australian.mp3"
-      },
-      {
-       "left": {
-        "img": "🇺🇸"
-       },
-       "right": "American",
-       "audio": "audio/w-american.mp3"
-      },
       {
        "left": {
         "img": "🇯🇵"
@@ -169,47 +250,152 @@
       },
       {
        "left": {
-        "img": "🇲🇾"
+        "img": "🇨🇳"
        },
-       "right": "Malaysian",
-       "audio": "audio/w-malaysian.mp3"
+       "right": "Chinese",
+       "audio": "audio/w-chinese.mp3"
+      },
+      {
+       "left": {
+        "img": "🇰🇷"
+       },
+       "right": "Korean",
+       "audio": "audio/w-korean.mp3"
+      },
+      {
+       "left": {
+        "img": "🇹🇭"
+       },
+       "right": "Thai",
+       "audio": "audio/w-thai.mp3"
       }
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-world",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🇺🇸"
+       },
+       "right": "American",
+       "audio": "audio/w-american.mp3"
+      },
+      {
+       "left": {
+        "img": "🇦🇺"
+       },
+       "right": "Australian",
+       "audio": "audio/w-australian.mp3"
+      },
+      {
+       "left": {
+        "img": "🇬🇧"
+       },
+       "right": "British",
+       "audio": "audio/w-british.mp3"
+      },
+      {
+       "left": {
+        "img": "🇨🇦"
+       },
+       "right": "Canadian",
+       "audio": "audio/w-canadian.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-friends",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "✉️"
+       },
+       "right": "pen pal",
+       "audio": "audio/w-pen-pal.mp3"
+      },
+      {
+       "left": {
+        "img": "📧"
+       },
+       "right": "email",
+       "audio": "audio/w-email.mp3"
+      },
+      {
+       "left": {
+        "img": "📹"
+       },
+       "right": "video call",
+       "audio": "audio/w-video-call.mp3"
+      },
+      {
+       "left": {
+        "img": "💌"
+       },
+       "right": "postcard",
+       "audio": "audio/w-postcard.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-asia",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-thai.mp3",
+     "audio": "audio/w-vietnamese.mp3",
      "choices": [
       {
-       "img": "🇻🇳"
-      },
-      {
-       "img": "🇺🇸"
-      },
-      {
        "img": "🇹🇭"
+      },
+      {
+       "img": "🇦🇺"
+      },
+      {
+       "img": "🇻🇳"
       }
      ],
      "answer": 2
     },
     {
-     "id": "li-2",
+     "id": "li-world",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-british.mp3",
+     "audio": "audio/w-italian.mp3",
      "choices": [
       {
-       "img": "🇺🇸"
-      },
-      {
-       "img": "🇹🇭"
+       "img": "🇮🇹"
       },
       {
        "img": "🇬🇧"
+      },
+      {
+       "img": "🇹🇭"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-friends",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-nationality.mp3",
+     "choices": [
+      {
+       "img": "📹"
+      },
+      {
+       "img": "🇮🇹"
+      },
+      {
+       "img": "🛂"
       }
      ],
      "answer": 2
@@ -221,45 +407,208 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky have a video call with their pen pals.",
+    "vi": "Pu và Lucky gọi video với các bạn qua thư.",
+    "img": "📹✉️",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "pu",
-     "text": "Who's your new friend, Lucky?",
-     "vi": "Bạn mới của Lucky là ai thế?",
+     "text": "Lucky, we have a video call today!",
+     "vi": "Lucky ơi, hôm nay mình có cuộc gọi video!",
+     "img": "📹",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "sam",
-     "text": "Her name is Lucy.",
-     "vi": "Bạn ấy tên là Lucy.",
+     "text": "Who's the girl on the screen?",
+     "vi": "Bạn gái trên màn hình là ai thế?",
+     "img": "🖥️👧",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "pu",
-     "text": "What nationality is she?",
-     "vi": "Bạn ấy là người nước nào?",
+     "text": "She's Kate, my pen pal.",
+     "vi": "Bạn ấy là Kate, bạn qua thư của mình.",
+     "img": "✉️",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "sam",
-     "text": "She's Australian.",
-     "vi": "Bạn ấy là người Úc.",
+     "text": "What nationality is she?",
+     "vi": "Bạn ấy là người nước nào?",
+     "img": "🛂",
      "audio": "audio/d4.mp3"
     },
     {
      "who": "pu",
-     "text": "What's she like?",
-     "vi": "Bạn ấy là người thế nào?",
+     "text": "She's Australian. She's friendly.",
+     "vi": "Bạn ấy là người Úc. Bạn ấy thân thiện.",
+     "img": "🇦🇺🤗",
      "audio": "audio/d5.mp3"
     },
     {
      "who": "sam",
-     "text": "She's friendly and clever.",
-     "vi": "Bạn ấy thân thiện và thông minh.",
+     "text": "And the boy next to her?",
+     "vi": "Còn bạn trai bên cạnh bạn ấy?",
+     "img": "👦",
      "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "He's Tom. He's British.",
+     "vi": "Bạn ấy là Tom. Bạn ấy là người Anh.",
+     "img": "🇬🇧",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What's he like?",
+     "vi": "Bạn ấy là người thế nào?",
+     "img": "💬",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "He's funny and kind.",
+     "vi": "Bạn ấy hài hước và tốt bụng.",
+     "img": "😂💖",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "My pen pal Ken is Japanese.",
+     "vi": "Bạn qua thư Ken của mình là người Nhật.",
+     "img": "🇯🇵✉️",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Does he send you emails?",
+     "vi": "Bạn ấy có gửi thư điện tử cho bạn không?",
+     "img": "📧",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes. I'm Vietnamese, so I send a postcard.",
+     "vi": "Có. Mình là người Việt nên gửi bưu thiếp.",
+     "img": "🇻🇳💌",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Let's send a souvenir to Marie. She's French.",
+     "vi": "Mình gửi quà lưu niệm cho Marie nhé. Bạn ấy là người Pháp.",
+     "img": "🎁🇫🇷",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Great! I learn her language, too.",
+     "vi": "Tuyệt! Mình cũng học ngôn ngữ của bạn ấy.",
+     "img": "🗣️📖",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🇮🇹"
+      },
+      {
+       "img": "🇨🇦"
+      },
+      {
+       "img": "🇫🇷"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "💌"
+      },
+      {
+       "img": "🎁"
+      },
+      {
+       "img": "📧"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🇨🇳"
+      },
+      {
+       "img": "🇨🇦"
+      },
+      {
+       "img": "🇺🇸"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🎁"
+      },
+      {
+       "img": "✉️"
+      },
+      {
+       "img": "📹"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🇬🇧"
+      },
+      {
+       "img": "🇮🇹"
+      },
+      {
+       "img": "🇲🇾"
+      }
+     ],
+     "answer": 2
+    },
     {
      "id": "or-1",
      "type": "order",
@@ -267,9 +616,11 @@
      "promptVi": "Xếp từ thành câu.",
      "words": [
       "What",
-      "nationality",
       "is",
-      "he?"
+      "your",
+      "pen",
+      "pal",
+      "like?"
      ]
     },
     {
@@ -278,8 +629,26 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "She's",
-      "British."
+      "He",
+      "sends",
+      "me",
+      "an",
+      "email",
+      "every",
+      "week."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "My",
+      "cousin",
+      "is",
+      "Canadian",
+      "too."
      ]
     },
     {
@@ -287,10 +656,10 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🇯🇵",
-     "sentence": "Akio is ___.",
+     "img": "🇰🇷",
+     "sentence": "Jin is ___.",
      "choices": [
-      "Japanese",
+      "Korean",
       "Thai"
      ],
      "answer": 0
@@ -300,11 +669,24 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🇻🇳",
-     "sentence": "I'm ___.",
+     "img": "📧",
+     "sentence": "I write an ___ to my pen pal.",
      "choices": [
-      "Vietnamese",
-      "Viet Nam"
+      "email",
+      "postcard"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🇺🇸",
+     "sentence": "Sam is from the USA. He's ___.",
+     "choices": [
+      "American",
+      "British"
      ],
      "answer": 0
     }
@@ -325,15 +707,15 @@
      "audio": "audio/p-japanese.mp3",
      "choices": [
       {
-       "img": "🇺🇸",
-       "text": "American"
-      },
-      {
        "img": "🇯🇵",
        "text": "Japanese"
+      },
+      {
+       "img": "🇺🇸",
+       "text": "American"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -343,36 +725,18 @@
      "audio": "audio/p-vietnamese.mp3",
      "choices": [
       {
-       "img": "🇦🇺",
-       "text": "Australian"
-      },
-      {
        "img": "🇻🇳",
        "text": "Vietnamese"
+      },
+      {
+       "img": "🇦🇺",
+       "text": "Australian"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-american.mp3",
-     "choices": [
-      {
-       "img": "🇯🇵",
-       "text": "Japanese"
-      },
-      {
-       "img": "🇺🇸",
-       "text": "American"
-      }
-     ],
-     "answer": 1
-    },
-    {
-     "id": "ph-4",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
@@ -381,6 +745,24 @@
       {
        "img": "🇦🇺",
        "text": "Australian"
+      },
+      {
+       "img": "🇯🇵",
+       "text": "Japanese"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-malaysian.mp3",
+     "choices": [
+      {
+       "img": "🇲🇾",
+       "text": "Malaysian"
       },
       {
        "img": "🇻🇳",
@@ -418,34 +800,50 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "🌍",
+     "img": "🛂",
      "audio": "audio/s1.mp3",
-     "say": "What nationality is she?",
-     "promptVi": "Hỏi: Cô ấy người nước nào?"
+     "say": "What nationality is he?",
+     "promptVi": "Hỏi: Bạn ấy là người nước nào?"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "🇺🇸",
+     "img": "🇹🇭",
      "audio": "audio/s2.mp3",
-     "say": "She's American.",
-     "promptVi": "Trả lời: Cô ấy là người Mỹ"
+     "say": "He's Thai.",
+     "promptVi": "Trả lời: Bạn ấy là người Thái"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "❓",
+     "img": "💬",
      "audio": "audio/s3.mp3",
-     "say": "What's he like?",
+     "say": "What's she like?",
      "promptVi": "Hỏi: Bạn ấy là người thế nào?"
     },
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "🤗",
+     "img": "🤗😂",
      "audio": "audio/s4.mp3",
-     "say": "He's friendly.",
-     "promptVi": "Trả lời: Bạn ấy thân thiện"
+     "say": "She's friendly and funny.",
+     "promptVi": "Trả lời: Bạn ấy thân thiện và hài hước"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🗣️",
+     "audio": "audio/s5.mp3",
+     "say": "I learn a new language.",
+     "promptVi": "Nói: Mình học một ngôn ngữ mới"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "📧",
+     "audio": "audio/s6.mp3",
+     "say": "I send an email every week.",
+     "promptVi": "Nói: Mình gửi thư điện tử mỗi tuần"
     }
    ]
   },
@@ -456,93 +854,168 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "Tom is from Britain. What nationality is he?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "🇬🇧",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Pen pal scrapbook! Stick the cards in.",
+     "promptVi": "Làm cuốn sổ lưu niệm bạn qua thư! Dán thẻ vào nào.",
+     "seller": "🧑‍🎨",
+     "basket": "📔",
+     "stall": [
       {
-       "text": "He's British."
+       "word": "Japanese",
+       "img": "🇯🇵",
+       "audio": "audio/w-japanese.mp3"
       },
       {
-       "text": "He's Thai."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "Mai is from Viet Nam. What nationality is she?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "🇻🇳",
-     "choices": [
-      {
-       "text": "She's Vietnamese."
+       "word": "Chinese",
+       "img": "🇨🇳",
+       "audio": "audio/w-chinese.mp3"
       },
       {
-       "text": "She's Japanese."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
+       "word": "Korean",
+       "img": "🇰🇷",
+       "audio": "audio/w-korean.mp3"
+      },
       {
-       "left": {
-        "img": "🇹🇭"
-       },
-       "right": "Thai",
+       "word": "Thai",
+       "img": "🇹🇭",
        "audio": "audio/w-thai.mp3"
       },
       {
-       "left": {
-        "img": "🇬🇧"
-       },
-       "right": "British",
-       "audio": "audio/w-british.mp3"
+       "word": "Malaysian",
+       "img": "🇲🇾",
+       "audio": "audio/w-malaysian.mp3"
       },
       {
-       "left": {
-        "img": "🇻🇳"
-       },
-       "right": "Vietnamese",
+       "word": "Vietnamese",
+       "img": "🇻🇳",
        "audio": "audio/w-vietnamese.mp3"
       },
       {
-       "left": {
-        "img": "🇦🇺"
-       },
-       "right": "Australian",
+       "word": "American",
+       "img": "🇺🇸",
+       "audio": "audio/w-american.mp3"
+      },
+      {
+       "word": "Australian",
+       "img": "🇦🇺",
        "audio": "audio/w-australian.mp3"
+      },
+      {
+       "word": "British",
+       "img": "🇬🇧",
+       "audio": "audio/w-british.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "Ken is Japanese and Lin is Chinese.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "Japanese",
+        "Chinese"
+       ]
+      },
+      {
+       "say": "My friends are Thai, Malaysian and Korean.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "Thai",
+        "Malaysian",
+        "Korean"
+       ]
+      },
+      {
+       "say": "Her dad is American, her mom is Vietnamese.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "American",
+        "Vietnamese"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-malaysian.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Pen pal scrapbook! Stick the cards in.",
+     "promptVi": "Làm cuốn sổ lưu niệm bạn qua thư! Dán thẻ vào nào.",
+     "seller": "🧑‍🎨",
+     "basket": "📔",
+     "stall": [
       {
-       "img": "🇹🇭"
+       "word": "Canadian",
+       "img": "🇨🇦",
+       "audio": "audio/w-canadian.mp3"
       },
       {
-       "img": "🇺🇸"
+       "word": "French",
+       "img": "🇫🇷",
+       "audio": "audio/w-french.mp3"
       },
       {
-       "img": "🇲🇾"
+       "word": "Italian",
+       "img": "🇮🇹",
+       "audio": "audio/w-italian.mp3"
+      },
+      {
+       "word": "pen pal",
+       "img": "✉️",
+       "audio": "audio/w-pen-pal.mp3"
+      },
+      {
+       "word": "email",
+       "img": "📧",
+       "audio": "audio/w-email.mp3"
+      },
+      {
+       "word": "video call",
+       "img": "📹",
+       "audio": "audio/w-video-call.mp3"
+      },
+      {
+       "word": "postcard",
+       "img": "💌",
+       "audio": "audio/w-postcard.mp3"
+      },
+      {
+       "word": "souvenir",
+       "img": "🎁",
+       "audio": "audio/w-souvenir.mp3"
+      },
+      {
+       "word": "language",
+       "img": "🗣️",
+       "audio": "audio/w-language.mp3"
       }
      ],
-     "answer": 2
+     "orders": [
+      {
+       "say": "Marie is French and Marco is Italian.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "French",
+        "Italian"
+       ]
+      },
+      {
+       "say": "Our Canadian pen pal sends a postcard.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "Canadian",
+        "pen pal",
+        "postcard"
+       ]
+      },
+      {
+       "say": "Send an email, then start a video call.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "email",
+        "video call"
+       ]
+      }
+     ]
     }
    ]
   }
