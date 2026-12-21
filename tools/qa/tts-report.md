@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 13372 file, 329 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 13572 file, 330 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -62,7 +62,8 @@
 | 0.40 | content/english/g1-u13-canteen/audio/ps-nine.mp3 | nine | n uh n uh n nine |
 | 0.40 | content/english/g1-u14-toy-shop/audio/l2.mp3 | push the cart | i see a turtle |
 | 0.40 | content/english/g2-u6-farm/audio/ps-six.mp3 | six | x x s x |
-| 0.40 | content/english/g3-u2-our-names/audio/p-mai.mp3 | mai | my |
+| 0.40 | content/english/g3-u2-our-names/audio/w-mai.mp3 | mai | my |
+| 0.40 | content/english/g3-u3-our-friends/audio/w-who.mp3 | who | ew |
 | 0.40 | content/library/aladdin/audio/w-genie.mp3 | genie | jenny |
 | 0.40 | content/library/r-count/audio/w-two.mp3 | two | do |
 | 0.40 | content/library/s-tides/audio/w-bulge.mp3 | bulge | balls |
@@ -137,6 +138,7 @@
 | 0.57 | content/english/g2-u6-farm/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/english/g2-u6-farm/audio/w-six.mp3 | six | sexa |
 | 0.57 | content/english/g3-u19-outdoor/audio/p-key.mp3 | key | okay |
+| 0.57 | content/english/g3-u2-our-names/audio/w-six.mp3 | six | sexa |
 | 0.57 | content/english/g4-u2-time-routines/audio/p-six.mp3 | six | sexa |
 | 0.57 | content/english/g4-u4-birthday-party/audio/p-six.mp3 | six | sexa |
 | 0.57 | content/english/g5-u3-foreign-friends/audio/w-thai.mp3 | thai | tie |
@@ -219,11 +221,10 @@
 | 0.67 | content/english/g2-u7-kitchen/audio/w-cup.mp3 | cup | cop |
 | 0.67 | content/english/g2-u9-grocery-store/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/english/g3-u1-hello/audio/p-hi.mp3 | hi | thai |
+| 0.67 | content/english/g3-u1-hello/audio/w-ok.mp3 | ok | okay |
 | 0.67 | content/english/g3-u14-my-bedroom/audio/w-bed.mp3 | bed | bad |
 | 0.67 | content/english/g3-u15-dining-table/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/english/g3-u2-our-names/audio/p-mum.mp3 | mum | mom |
-| 0.67 | content/english/g3-u4-our-bodies/audio/d6.mp3 | ok | okay |
-| 0.67 | content/english/g3-u4-our-bodies/audio/p-ears.mp3 | ears | beers |
 | 0.67 | content/english/g3-u4-our-bodies/audio/p-eye.mp3 | eye | bye |
 | 0.67 | content/english/g3-u4-our-bodies/audio/w-eye.mp3 | eye | nye |
 | 0.67 | content/english/g3-u7-classroom-instructions/audio/d2.mp3 | ok | okay |
