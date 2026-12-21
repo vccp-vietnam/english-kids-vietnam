@@ -191,9 +191,9 @@
 .mm-n.now { transform: translate(-50%, -50%) scale(1.25); z-index: 3; border-color: var(--star, #FFD66B); background: color-mix(in srgb, var(--star, #FFD66B) 25%, transparent); box-shadow: 0 0 22px rgba(255,214,107,.8); }
 /* Hội thoại có hình + tình huống (bước 4) */
 .scene { display: flex; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 20px; background: rgba(255,214,107,.14); border: 2px solid rgba(255,214,107,.45); cursor: pointer; }
-.scene-i { font-size: 44px; line-height: 1; } .scene-i img { width: 48px; height: 48px; object-fit: contain; }
+.scene-i { font-size: 44px; line-height: 1; } .scene-i img { width: 84px; height: 63px; object-fit: cover; border-radius: 12px; }
 .scene b { display: block; font: 800 16px var(--font-title); } .scene small { display: block; color: var(--muted); font-size: 13px; }
-.bub-i { display: block; font-size: 46px; line-height: 1.15; animation: pop2 .35s; } .bub-i img { width: 52px; height: 52px; object-fit: contain; }
+.bub-i { display: block; font-size: 46px; line-height: 1.15; animation: pop2 .35s; } .bub-i img { width: min(100%, 260px); height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; }
 .mm.dense { min-height: 400px; } .mm.dense .mm-n { padding: 3px 6px; border-radius: 16px; } .mm.dense .mm-i { font-size: 24px; } .mm.dense .mm-i img { width: 30px; height: 30px; } .mm.dense .mm-n b { font-size: 12px; } .mm.dense .mm-n.now { transform: translate(-50%, -50%) scale(1.2); }
 .scene ~ .chat { max-height: 42dvh; }
 /* Trò Đi chợ */
