@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 14422 file, 405 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 14811 file, 411 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -224,6 +224,8 @@
 | 0.60 | content/english/g3-u4-our-bodies/audio/w-mouth.mp3 | mouth | mouse |
 | 0.60 | content/english/g3-u7-classroom-instructions/audio/w-write.mp3 | write | right |
 | 0.60 | content/english/g3-u9-colours/audio/w-leaf.mp3 | leaf | belief |
+| 0.60 | content/english/g4-u13-appearance/audio/w-mouth.mp3 | mouth | mouse |
+| 0.60 | content/english/g4-u14-daily-activities/audio/w-sponge.mp3 | sponge | spun |
 | 0.60 | content/english/g4-u15-family-weekend/audio/s2.mp3 | no we go boating | we go swimming |
 | 0.60 | content/english/g5-u20-summer-holiday/audio/p-we-ll.mp3 | we'll | wheel |
 | 0.60 | content/library/g1-garden/audio/w-bee.mp3 | bee | bye bye |
@@ -293,7 +295,10 @@
 | 0.67 | content/english/g3-u4-our-bodies/audio/p-eye.mp3 | eye | bye |
 | 0.67 | content/english/g3-u4-our-bodies/audio/w-eye.mp3 | eye | nye |
 | 0.67 | content/english/g3-u9-colours/audio/w-sun.mp3 | sun | son |
+| 0.67 | content/english/g4-u13-appearance/audio/w-ears.mp3 | ears | beers |
 | 0.67 | content/english/g4-u17-in-the-city/audio/p-sea.mp3 | sea | see |
+| 0.67 | content/english/g4-u18-shopping-centre/audio/w-size.mp3 | size | snies |
+| 0.67 | content/english/g4-u20-summer-camp/audio/w-canoe.mp3 | canoe | can you |
 | 0.67 | content/english/g4-u3-my-week/audio/w-p-e.mp3 | p e | p a |
 | 0.67 | content/english/g4-u7-timetables/audio/w-p-e.mp3 | p e | p a |
 | 0.67 | content/english/g5-u15-our-health/audio/p-bed.mp3 | bed | bad |
@@ -405,6 +410,7 @@
 | 0.73 | content/math/m-g2-regrouping/audio/w-carry.mp3 | carry | carrie |
 | 0.73 | content/math/m-g5-ratio/audio/w-ratio.mp3 | ratio | eratia |
 | 0.73 | content/preschool/k-colours/audio/w-yellow.mp3 | yellow | hello |
+| 0.74 | content/english/g4-u20-summer-camp/audio/w-counselor.mp3 | counselor | councillor |
 | 0.74 | content/library/red-hen/audio/l15.mp3 | me me me | mi mei meis |
 | 0.74 | content/library/don-quixote/audio/title.mp3 | and the windmills | don quixote and the windmills |
 | 0.74 | content/library/vn-tet-pole/audio/title.mp3 | the tet pole | with a tat pole |
