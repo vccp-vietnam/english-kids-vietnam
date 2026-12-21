@@ -195,3 +195,4 @@
 .scene b { display: block; font: 800 16px var(--font-title); } .scene small { display: block; color: var(--muted); font-size: 13px; }
 .bub-i { display: block; font-size: 46px; line-height: 1.15; animation: pop2 .35s; } .bub-i img { width: 52px; height: 52px; object-fit: contain; }
 .mm.dense { min-height: 400px; } .mm.dense .mm-n { padding: 3px 6px; border-radius: 16px; } .mm.dense .mm-i { font-size: 24px; } .mm.dense .mm-i img { width: 30px; height: 30px; } .mm.dense .mm-n b { font-size: 12px; } .mm.dense .mm-n.now { transform: translate(-50%, -50%) scale(1.3); }
+.scene ~ .chat { max-height: 42dvh; }
