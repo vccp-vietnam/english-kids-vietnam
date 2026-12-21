@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "VietKids English Art"
           git config user.email "actions@users.noreply.github.com"
-          git add content
+          git add content design/mascot-draft
           if git diff --cached --quiet; then echo "Không có tranh mới"; exit 0; fi
           git commit -m "Tranh vẽ tự động (Cloudflare)"
           for i in 1 2 3 4 5; do

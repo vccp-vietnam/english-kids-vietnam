@@ -56,7 +56,7 @@ for n, p in enumerate(cfg['pics']):
     seed = p.get('seed', 1000 + n * 7) + (int(time.time()) % 1000 if p['file'] in force else 0)
     print('Vẽ', p['file'], flush=True)
     try:
-        img = Image.open(io.BytesIO(fetch(cfg['style'] + ' ' + p['prompt'], seed))).convert('RGB')
+        img = Image.open(io.BytesIO(fetch(p.get('style', cfg['style']) + ' ' + p['prompt'], seed))).convert('RGB')
         (to_43(img) if cfg.get('crop43', True) else img).save(path, 'WEBP', quality=82)
     except Exception as e:
         fail += 1
