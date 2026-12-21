@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 13129 file, 324 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 13368 file, 328 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -95,6 +95,7 @@
 | 0.47 | content/english/g2-u16-campsite/audio/ps-food.mp3 | food | ew ew ew food |
 | 0.48 | content/english/g2-u9-grocery-store/audio/ps-yellow.mp3 | yellow | yeah yeah hello |
 | 0.50 | content/english/g1-u9-shop/audio/ps-pot.mp3 | pot | apart |
+| 0.50 | content/english/g2-u15-clothes-shop/audio/w-coat.mp3 | coat | code |
 | 0.50 | content/english/g2-u3-seaside/audio/ps-sun.mp3 | sun | s s a sun |
 | 0.50 | content/english/g4-u5-things-we-can-do/audio/w-cook.mp3 | cook | okay |
 | 0.50 | content/english/g5-u19-places-of-interest/audio/w-hoi-an.mp3 | hoi an | toy on |
@@ -115,7 +116,6 @@
 | 0.53 | content/english/g1-u7-garden/audio/ps-gate.mp3 | gate | ga ga agate |
 | 0.53 | content/english/g5-u8-in-our-classroom/audio/w-cupboard.mp3 | cupboard | covered |
 | 0.54 | content/english/g2-u1-birthday-party/audio/ps-popcorn.mp3 | popcorn | buy a buy a popcorn |
-| 0.55 | content/english/g2-u15-clothes-shop/audio/p-socks.mp3 | socks | snarks |
 | 0.55 | content/english/g2-u15-clothes-shop/audio/ps-shorts.mp3 | shorts | aj aj and shorts |
 | 0.55 | content/library/red-hen/audio/w-seeds.mp3 | seeds | see ya |
 | 0.55 | content/library/vn-betel/audio/w-areca.mp3 | areca | eureka |
@@ -161,6 +161,7 @@
 | 0.60 | content/english/g1-u7-garden/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g1-u8-park/audio/w-mouth.mp3 | mouth | mouse |
 | 0.60 | content/english/g1-u9-shop/audio/w-sponge.mp3 | sponge | spun |
+| 0.60 | content/english/g2-u16-campsite/audio/w-kebab.mp3 | kebab | kabob |
 | 0.60 | content/english/g2-u2-backyard/audio/w-bee.mp3 | bee | bye bye |
 | 0.60 | content/english/g2-u2-backyard/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g2-u4-countryside/audio/p-leaf.mp3 | leaf | belief |
@@ -182,6 +183,7 @@
 | 0.60 | content/library/vn-plough/audio/w-plough.mp3 | plough | plow |
 | 0.60 | content/library/wh-leaves/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/preschool/k-body/audio/w-mouth.mp3 | mouth | mouse |
+| 0.61 | content/english/g2-u12-cafe/audio/w-menu.mp3 | menu | amend you |
 | 0.61 | content/math/m-g1-pictograms/audio/w-fewest.mp3 | fewest | viewist |
 | 0.62 | content/library/vn-weigh-elephant/audio/q2.mp3 | what did mark | what did lu and tei ving mark |
 | 0.63 | content/library/vn-weigh-elephant/audio/title.mp3 | weighs an elephant | luang tae ving wei is an elephant |
@@ -206,6 +208,8 @@
 | 0.67 | content/english/g1-u8-park/audio/w-eye.mp3 | eye | bye |
 | 0.67 | content/english/g1-u9-shop/audio/w-bin.mp3 | bin | ben |
 | 0.67 | content/english/g2-u10-zoo/audio/p-sea.mp3 | sea | see |
+| 0.67 | content/english/g2-u15-clothes-shop/audio/w-size.mp3 | size | snies |
+| 0.67 | content/english/g2-u16-campsite/audio/w-toast.mp3 | toast | host |
 | 0.67 | content/english/g2-u3-seaside/audio/p-sea.mp3 | sea | see |
 | 0.67 | content/english/g2-u3-seaside/audio/w-sea.mp3 | sea | see |
 | 0.67 | content/english/g2-u3-seaside/audio/w-sun.mp3 | sun | son |
