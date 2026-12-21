@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 13572 file, 330 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 13757 file, 332 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -168,6 +168,8 @@
 | 0.60 | content/english/g2-u2-backyard/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g2-u4-countryside/audio/p-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g3-u4-our-bodies/audio/w-mouth.mp3 | mouth | mouse |
+| 0.60 | content/english/g3-u7-classroom-instructions/audio/w-write.mp3 | write | right |
+| 0.60 | content/english/g3-u9-colours/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g5-u20-summer-holiday/audio/p-we-ll.mp3 | we'll | wheel |
 | 0.60 | content/library/g1-garden/audio/w-bee.mp3 | bee | bye bye |
 | 0.60 | content/library/n-caterpillar/audio/w-leaf.mp3 | leaf | belief |
@@ -227,7 +229,7 @@
 | 0.67 | content/english/g3-u2-our-names/audio/p-mum.mp3 | mum | mom |
 | 0.67 | content/english/g3-u4-our-bodies/audio/p-eye.mp3 | eye | bye |
 | 0.67 | content/english/g3-u4-our-bodies/audio/w-eye.mp3 | eye | nye |
-| 0.67 | content/english/g3-u7-classroom-instructions/audio/d2.mp3 | ok | okay |
+| 0.67 | content/english/g3-u9-colours/audio/w-sun.mp3 | sun | son |
 | 0.67 | content/english/g4-u17-in-the-city/audio/p-sea.mp3 | sea | see |
 | 0.67 | content/english/g5-u15-our-health/audio/p-bed.mp3 | bed | bad |
 | 0.67 | content/english/g5-u8-in-our-classroom/audio/p-tin.mp3 | tin | ten |
