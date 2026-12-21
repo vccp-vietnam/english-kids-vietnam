@@ -210,3 +210,6 @@
 .stall .opt.bad { animation: shake .4s; border-color: var(--pink); }
 .stall .opt.hint { animation: hintglow 1s infinite; }
 .basket { min-height: 44px; display: flex; gap: 4px; align-items: center; flex-wrap: wrap; padding: 6px 12px; border-radius: 18px; background: rgba(255,255,255,.06); font-size: 28px; }
+.emo-many { display: inline-block; max-width: 100%; overflow-wrap: anywhere; line-height: 1.2; letter-spacing: 1px; }
+.bub > div { min-width: 0; }
+.basket { margin-right: 64px; }

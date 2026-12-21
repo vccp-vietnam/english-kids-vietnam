@@ -8,19 +8,37 @@
  "emoji": "🏘️",
  "words": [
   {
-   "word": "vegetables",
-   "vi": "rau củ",
-   "img": "🥕",
-   "audio": "audio/w-vegetables.mp3",
+   "word": "cucumber",
+   "vi": "quả dưa leo",
+   "img": "🥒",
+   "audio": "audio/w-cucumber.mp3",
    "tags": [
     "veg"
    ]
   },
   {
-   "word": "cucumber",
-   "vi": "quả dưa leo",
-   "img": "🥒",
-   "audio": "audio/w-cucumber.mp3",
+   "word": "carrot",
+   "vi": "củ cà rốt",
+   "img": "🥕",
+   "audio": "audio/w-carrot.mp3",
+   "tags": [
+    "veg"
+   ]
+  },
+  {
+   "word": "tomato",
+   "vi": "quả cà chua",
+   "img": "🍅",
+   "audio": "audio/w-tomato.mp3",
+   "tags": [
+    "veg"
+   ]
+  },
+  {
+   "word": "corn",
+   "vi": "bắp ngô",
+   "img": "🌽",
+   "audio": "audio/w-corn.mp3",
    "tags": [
     "veg"
    ]
@@ -218,10 +236,10 @@
  "groups": [
   {
    "id": "veg",
-   "name": "Vegetables",
+   "name": "Veggies",
    "vi": "Rau củ",
    "img": "🥕",
-   "audio": "audio/k-vegetables.mp3"
+   "audio": "audio/k-veggies.mp3"
   },
   {
    "id": "games",
@@ -286,13 +304,6 @@
      "pairs": [
       {
        "left": {
-        "img": "🥕"
-       },
-       "right": "vegetables",
-       "audio": "audio/w-vegetables.mp3"
-      },
-      {
-       "left": {
         "img": "🥒"
        },
        "right": "cucumber",
@@ -300,17 +311,24 @@
       },
       {
        "left": {
-        "img": "🧅"
+        "img": "🥕"
        },
-       "right": "onion",
-       "audio": "audio/w-onion.mp3"
+       "right": "carrot",
+       "audio": "audio/w-carrot.mp3"
       },
       {
        "left": {
-        "img": "🥦"
+        "img": "🍅"
        },
-       "right": "broccoli",
-       "audio": "audio/w-broccoli.mp3"
+       "right": "tomato",
+       "audio": "audio/w-tomato.mp3"
+      },
+      {
+       "left": {
+        "img": "🌽"
+       },
+       "right": "corn",
+       "audio": "audio/w-corn.mp3"
       }
      ]
     },
@@ -427,16 +445,16 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-eggplant.mp3",
+     "audio": "audio/w-broccoli.mp3",
      "choices": [
       {
-       "img": "🏪"
+       "img": "🏺"
       },
       {
-       "img": "🍆"
+       "img": "🥦"
       },
       {
-       "img": "🚐"
+       "img": "🚚"
       }
      ],
      "answer": 1
@@ -452,10 +470,10 @@
        "img": "♟️"
       },
       {
-       "img": "🏺"
+       "img": "🌽"
       },
       {
-       "img": "🥕"
+       "img": "🥒"
       }
      ],
      "answer": 0
@@ -468,16 +486,16 @@
      "audio": "audio/w-ambulance.mp3",
      "choices": [
       {
-       "img": "🏘️"
-      },
-      {
        "img": "🚑"
       },
       {
-       "img": "🏥"
+       "img": "🌉"
+      },
+      {
+       "img": "🍆"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-place",
@@ -487,13 +505,13 @@
      "audio": "audio/w-post-office.mp3",
      "choices": [
       {
-       "img": "🏍️"
+       "img": "🚚"
       },
       {
        "img": "🏤"
       },
       {
-       "img": "🚚"
+       "img": "🍅"
       }
      ],
      "answer": 1
@@ -535,9 +553,9 @@
     },
     {
      "who": "sam",
-     "text": "It has vegetables.",
-     "vi": "Nó chở rau củ.",
-     "img": "🥕",
+     "text": "It has carrots and corn.",
+     "vi": "Nó chở cà rốt và bắp ngô.",
+     "img": "🥕🌽",
      "audio": "audio/d4.mp3"
     },
     {
@@ -577,9 +595,9 @@
     },
     {
      "who": "sam",
-     "text": "I see a hospital.",
-     "vi": "Mình thấy bệnh viện.",
-     "img": "🏥",
+     "text": "The ambulance is at the hospital.",
+     "vi": "Xe cứu thương ở bệnh viện.",
+     "img": "🚑🏥",
      "audio": "audio/d10.mp3"
     },
     {
@@ -866,15 +884,10 @@
      "id": "sh-1",
      "type": "shop",
      "prompt": "Village day!",
-     "promptVi": "Nghe rồi giúp dân làng nào!",
+     "promptVi": "Nghe rồi chạm đúng thứ bạn thấy ở làng nào!",
      "seller": "🧑‍🌾",
      "basket": "🚐",
      "stall": [
-      {
-       "word": "vegetables",
-       "img": "🥕",
-       "audio": "audio/w-vegetables.mp3"
-      },
       {
        "word": "cucumber",
        "img": "🥒",
@@ -901,45 +914,50 @@
        "audio": "audio/w-garlic.mp3"
       },
       {
+       "word": "carrot",
+       "img": "🥕",
+       "audio": "audio/w-carrot.mp3"
+      },
+      {
+       "word": "tomato",
+       "img": "🍅",
+       "audio": "audio/w-tomato.mp3"
+      },
+      {
+       "word": "corn",
+       "img": "🌽",
+       "audio": "audio/w-corn.mp3"
+      },
+      {
        "word": "vase",
        "img": "🏺",
        "audio": "audio/w-vase.mp3"
-      },
-      {
-       "word": "volleyball",
-       "img": "🏐",
-       "audio": "audio/w-volleyball.mp3"
-      },
-      {
-       "word": "badminton",
-       "img": "🏸",
-       "audio": "audio/w-badminton.mp3"
       }
      ],
      "orders": [
       {
-       "say": "I see vegetables and a vase.",
+       "say": "I see broccoli and garlic.",
        "audio": "audio/m1o1.mp3",
        "want": [
-        "vegetables",
-        "vase"
+        "broccoli",
+        "garlic"
        ]
       },
       {
-       "say": "They're playing volleyball and badminton.",
+       "say": "I see a carrot and some corn.",
        "audio": "audio/m1o2.mp3",
        "want": [
-        "volleyball",
-        "badminton"
+        "carrot",
+        "corn"
        ]
       },
       {
-       "say": "I see broccoli, an eggplant and garlic.",
+       "say": "I see a tomato, an eggplant and a vase.",
        "audio": "audio/m1o3.mp3",
        "want": [
-        "broccoli",
+        "tomato",
         "eggplant",
-        "garlic"
+        "vase"
        ]
       }
      ]
@@ -948,7 +966,7 @@
      "id": "sh-2",
      "type": "shop",
      "prompt": "Village day!",
-     "promptVi": "Nghe rồi giúp dân làng nào!",
+     "promptVi": "Nghe rồi chạm đúng thứ bạn thấy ở làng nào!",
      "seller": "🧑‍🌾",
      "basket": "🚐",
      "stall": [
@@ -993,9 +1011,9 @@
        "audio": "audio/w-market.mp3"
       },
       {
-       "word": "village",
-       "img": "🏘️",
-       "audio": "audio/w-village.mp3"
+       "word": "hospital",
+       "img": "🏥",
+       "audio": "audio/w-hospital.mp3"
       }
      ],
      "orders": [

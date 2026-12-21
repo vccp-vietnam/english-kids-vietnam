@@ -18,7 +18,7 @@
   },
   {
    "word": "kitchen",
-   "vi": "nhà bếp",
+   "vi": "phòng bếp",
    "img": "🍳",
    "audio": "audio/w-kitchen.mp3",
    "tags": [
@@ -54,7 +54,7 @@
   },
   {
    "word": "toilet",
-   "vi": "bồn cầu",
+   "vi": "nhà vệ sinh",
    "img": "🚽",
    "audio": "audio/w-toilet.mp3",
    "tags": [
@@ -116,15 +116,6 @@
    ]
   },
   {
-   "word": "sink",
-   "vi": "bồn rửa",
-   "img": "🚰",
-   "audio": "audio/w-sink.mp3",
-   "tags": [
-    "chore"
-   ]
-  },
-  {
    "word": "knife",
    "vi": "con dao",
    "img": "🔪",
@@ -170,10 +161,19 @@
    ]
   },
   {
-   "word": "shower",
-   "vi": "vòi hoa sen",
-   "img": "🚿",
-   "audio": "audio/w-shower.mp3",
+   "word": "soap",
+   "vi": "xà phòng",
+   "img": "🧼",
+   "audio": "audio/w-soap.mp3",
+   "tags": [
+    "chore"
+   ]
+  },
+  {
+   "word": "toothbrush",
+   "vi": "bàn chải đánh răng",
+   "img": "🪥",
+   "audio": "audio/w-toothbrush.mp3",
    "tags": [
     "bath"
    ]
@@ -227,31 +227,31 @@
  "groups": [
   {
    "id": "rooms",
-   "name": "Rooms and spaces",
-   "vi": "Các phòng và chỗ trong nhà",
+   "name": "Rooms",
+   "vi": "Các phòng trong nhà",
    "img": "🏡",
-   "audio": "audio/k-rooms-and-spaces.mp3"
+   "audio": "audio/k-rooms.mp3"
   },
   {
    "id": "living",
-   "name": "In the living room",
-   "vi": "Trong phòng khách",
+   "name": "Living room",
+   "vi": "Đồ trong phòng khách",
    "img": "🪟",
-   "audio": "audio/k-in-the-living-room.mp3"
+   "audio": "audio/k-living-room.mp3"
   },
   {
    "id": "chore",
-   "name": "Kitchen and cleaning",
-   "vi": "Bếp và dọn dẹp",
+   "name": "Chores",
+   "vi": "Việc nhà",
    "img": "🧽",
-   "audio": "audio/k-kitchen-and-cleaning.mp3"
+   "audio": "audio/k-chores.mp3"
   },
   {
    "id": "bath",
-   "name": "Bathroom, bedroom and door",
-   "vi": "Phòng tắm, phòng ngủ và cửa",
+   "name": "Bath and door",
+   "vi": "Đồ phòng tắm, cửa",
    "img": "🚪",
-   "audio": "audio/k-bathroom-bedroom-and-door.mp3"
+   "audio": "audio/k-bath-and-door.mp3"
   }
  ],
  "patterns": [
@@ -367,13 +367,6 @@
      "pairs": [
       {
        "left": {
-        "img": "🚰"
-       },
-       "right": "sink",
-       "audio": "audio/w-sink.mp3"
-      },
-      {
-       "left": {
         "img": "🔪"
        },
        "right": "knife",
@@ -392,6 +385,13 @@
        },
        "right": "wastebasket",
        "audio": "audio/w-wastebasket.mp3"
+      },
+      {
+       "left": {
+        "img": "🧹"
+       },
+       "right": "broom",
+       "audio": "audio/w-broom.mp3"
       }
      ]
     },
@@ -403,10 +403,10 @@
      "pairs": [
       {
        "left": {
-        "img": "🚿"
+        "img": "🪥"
        },
-       "right": "shower",
-       "audio": "audio/w-shower.mp3"
+       "right": "toothbrush",
+       "audio": "audio/w-toothbrush.mp3"
       },
       {
        "left": {
@@ -442,7 +442,7 @@
        "img": "📚"
       },
       {
-       "img": "🧹"
+       "img": "🧺"
       },
       {
        "img": "🚽"
@@ -474,13 +474,13 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-broom.mp3",
+     "audio": "audio/w-laundry.mp3",
      "choices": [
       {
        "img": "📚"
       },
       {
-       "img": "🧹"
+       "img": "🧺"
       },
       {
        "img": "🧴"
@@ -499,7 +499,7 @@
        "img": "🛁"
       },
       {
-       "img": "🗑️"
+       "img": "🧹"
       },
       {
        "img": "🔔"
@@ -593,9 +593,9 @@
     },
     {
      "who": "pu",
-     "text": "This is my bedroom.",
-     "vi": "Đây là phòng ngủ của mình.",
-     "img": "🛏️",
+     "text": "The alarm clock is in my bedroom.",
+     "vi": "Cái đồng hồ báo thức ở trong phòng ngủ của mình.",
+     "img": "⏰🛏️",
      "audio": "audio/d11.mp3"
     },
     {
@@ -842,10 +842,10 @@
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🚰",
+     "img": "🔪",
      "audio": "audio/s3.mp3",
-     "say": "The dishes are in the sink.",
-     "promptVi": "Nói: Bát đĩa ở trong bồn rửa"
+     "say": "Be careful with the knife.",
+     "promptVi": "Nói: Cẩn thận với con dao nhé"
     },
     {
      "id": "sp-4",
@@ -874,10 +874,10 @@
     {
      "id": "sh-1",
      "type": "shop",
-     "prompt": "Help at home!",
-     "promptVi": "Giúp mẹ làm việc nhà nào!",
+     "prompt": "Tidy up!",
+     "promptVi": "Mẹ nhờ dọn nhà: nghe rồi chạm đúng đồ nào!",
      "seller": "👩",
-     "basket": "📦",
+     "basket": "🏠",
      "stall": [
       {
        "word": "sofa",
@@ -910,11 +910,6 @@
        "audio": "audio/w-toy.mp3"
       },
       {
-       "word": "sink",
-       "img": "🚰",
-       "audio": "audio/w-sink.mp3"
-      },
-      {
        "word": "broom",
        "img": "🧹",
        "audio": "audio/w-broom.mp3"
@@ -923,32 +918,37 @@
        "word": "laundry",
        "img": "🧺",
        "audio": "audio/w-laundry.mp3"
+      },
+      {
+       "word": "wastebasket",
+       "img": "🗑️",
+       "audio": "audio/w-wastebasket.mp3"
       }
      ],
      "orders": [
       {
-       "say": "This is my toy and my plant.",
+       "say": "Please put the sofa and the plant in the living room.",
        "audio": "audio/m1o1.mp3",
        "want": [
-        "toy",
+        "sofa",
         "plant"
        ]
       },
       {
-       "say": "Mom, bring the broom and the laundry.",
+       "say": "Please put the toy and the picture in the bedroom.",
        "audio": "audio/m1o2.mp3",
        "want": [
-        "broom",
-        "laundry"
+        "toy",
+        "picture"
        ]
       },
       {
-       "say": "Look! A sofa, a light and a bookshelf.",
+       "say": "Please put the broom, the laundry and the wastebasket away.",
        "audio": "audio/m1o3.mp3",
        "want": [
-        "sofa",
-        "light",
-        "bookshelf"
+        "broom",
+        "laundry",
+        "wastebasket"
        ]
       }
      ]
@@ -956,10 +956,10 @@
     {
      "id": "sh-2",
      "type": "shop",
-     "prompt": "Help at home!",
-     "promptVi": "Giúp mẹ làm việc nhà nào!",
+     "prompt": "Tidy up!",
+     "promptVi": "Mẹ nhờ dọn nhà: nghe rồi chạm đúng đồ nào!",
      "seller": "👩",
-     "basket": "📦",
+     "basket": "🏠",
      "stall": [
       {
        "word": "dishes",
@@ -972,19 +972,19 @@
        "audio": "audio/w-knife.mp3"
       },
       {
-       "word": "wastebasket",
-       "img": "🗑️",
-       "audio": "audio/w-wastebasket.mp3"
-      },
-      {
-       "word": "shower",
-       "img": "🚿",
-       "audio": "audio/w-shower.mp3"
+       "word": "soap",
+       "img": "🧼",
+       "audio": "audio/w-soap.mp3"
       },
       {
        "word": "lotion",
        "img": "🧴",
        "audio": "audio/w-lotion.mp3"
+      },
+      {
+       "word": "toothbrush",
+       "img": "🪥",
+       "audio": "audio/w-toothbrush.mp3"
       },
       {
        "word": "toilet paper",
@@ -1009,28 +1009,28 @@
      ],
      "orders": [
       {
-       "say": "Mom, I need the dishes and the wastebasket.",
+       "say": "Please put the dishes and the knife in the kitchen.",
        "audio": "audio/m2o1.mp3",
        "want": [
         "dishes",
-        "wastebasket"
+        "knife"
        ]
       },
       {
-       "say": "Ding dong! The doorbell and the mailbox.",
+       "say": "Please put the soap and the toothbrush in the bathroom.",
        "audio": "audio/m2o2.mp3",
        "want": [
-        "doorbell",
-        "mailbox"
+        "soap",
+        "toothbrush"
        ]
       },
       {
-       "say": "In the bathroom: a shower, lotion and toilet paper.",
+       "say": "Please put the lotion, the toilet paper and the alarm clock away.",
        "audio": "audio/m2o3.mp3",
        "want": [
-        "shower",
         "lotion",
-        "toilet paper"
+        "toilet paper",
+        "alarm clock"
        ]
       }
      ]

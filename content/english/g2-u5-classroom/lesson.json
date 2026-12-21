@@ -108,7 +108,7 @@
   },
   {
    "word": "calendar",
-   "vi": "quyển lịch",
+   "vi": "tờ lịch",
    "img": "📅",
    "audio": "audio/w-calendar.mp3",
    "tags": [
@@ -524,37 +524,37 @@
    "title": "Talk",
    "vi": "Mẫu câu",
    "scene": {
-    "text": "Pu and Lucky are in the classroom with the teacher.",
-    "vi": "Pu và Lucky ở trong lớp cùng cô giáo.",
+    "text": "Pu and Lucky play school. Lucky is the teacher.",
+    "vi": "Pu và Lucky chơi trò lớp học. Lucky làm cô giáo.",
     "img": "🏫",
     "audio": "audio/scene.mp3"
    },
    "dialogue": [
     {
      "who": "sam",
-     "text": "Be quiet, please.",
-     "vi": "Giữ trật tự nào.",
-     "img": "🤫",
+     "text": "Good morning, class! Be quiet, please.",
+     "vi": "Chào cả lớp! Giữ trật tự nào.",
+     "img": "🧑‍🏫🤫",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "pu",
      "text": "Teacher, I have a question.",
      "vi": "Thưa cô, em có câu hỏi.",
-     "img": "🧑‍🏫",
+     "img": "❓",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "sam",
      "text": "Yes, Pu? What's your question?",
      "vi": "Em hỏi đi Pu? Câu hỏi là gì?",
-     "img": "❓",
+     "img": "🧑‍🏫",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "pu",
      "text": "What's the answer?",
-     "vi": "Câu trả lời là gì?",
+     "vi": "Câu trả lời là gì ạ?",
      "img": "💬",
      "audio": "audio/d4.mp3"
     },
@@ -567,59 +567,52 @@
     },
     {
      "who": "pu",
-     "text": "I have a pencil and a pen.",
-     "vi": "Mình có bút chì và bút mực.",
+     "text": "Thank you, Teacher! I have a pencil and a pen.",
+     "vi": "Em cảm ơn cô! Em có bút chì và bút mực.",
      "img": "✏️🖊️",
      "audio": "audio/d6.mp3"
     },
     {
      "who": "sam",
-     "text": "I have a ruler and scissors.",
-     "vi": "Mình có thước và kéo.",
+     "text": "Take your ruler and scissors, please.",
+     "vi": "Các em lấy thước và kéo ra nhé.",
      "img": "📏✂️",
      "audio": "audio/d7.mp3"
     },
     {
      "who": "pu",
-     "text": "Open your notebook, please.",
-     "vi": "Mở vở của bạn ra nhé.",
+     "text": "Here is my notebook.",
+     "vi": "Vở của em đây ạ.",
      "img": "📓",
      "audio": "audio/d8.mp3"
     },
     {
      "who": "sam",
-     "text": "Look at the map!",
-     "vi": "Nhìn bản đồ kìa!",
-     "img": "🗺️",
+     "text": "Look at the map and the calendar!",
+     "vi": "Nhìn bản đồ và tờ lịch kìa!",
+     "img": "🗺️📅",
      "audio": "audio/d9.mp3"
     },
     {
      "who": "pu",
-     "text": "Draw a circle with a crayon.",
-     "vi": "Vẽ hình tròn bằng bút sáp màu.",
+     "text": "I draw a circle with a crayon.",
+     "vi": "Em vẽ hình tròn bằng bút sáp màu.",
      "img": "🔴🖍️",
      "audio": "audio/d10.mp3"
     },
     {
      "who": "sam",
-     "text": "Paint with a paintbrush!",
-     "vi": "Vẽ màu bằng cọ vẽ nào!",
+     "text": "Now paint with a paintbrush!",
+     "vi": "Giờ các em vẽ màu bằng cọ vẽ nào!",
      "img": "🖌️",
      "audio": "audio/d11.mp3"
     },
     {
      "who": "pu",
-     "text": "Look! A queen!",
-     "vi": "Nhìn kìa! Một nữ hoàng!",
-     "img": "👸",
-     "audio": "audio/d12.mp3"
-    },
-    {
-     "who": "sam",
-     "text": "The students are quiet.",
-     "vi": "Các học sinh đang yên lặng.",
+     "text": "The students are quiet. Well done!",
+     "vi": "Cả lớp đang yên lặng. Giỏi lắm!",
      "img": "🧑‍🎓🤫",
-     "audio": "audio/d13.mp3"
+     "audio": "audio/d12.mp3"
     }
    ],
    "activities": [
@@ -860,10 +853,10 @@
     {
      "id": "sp-5",
      "type": "speak",
-     "img": "📁",
+     "img": "📎",
      "audio": "audio/s5.mp3",
-     "say": "I have a folder.",
-     "promptVi": "Nói: Mình có bìa hồ sơ"
+     "say": "A paper clip, please!",
+     "promptVi": "Nói: Cho mình cái kẹp giấy!"
     }
    ]
   },
@@ -876,8 +869,8 @@
     {
      "id": "sh-1",
      "type": "shop",
-     "prompt": "Open your box!",
-     "promptVi": "Mở hộp đồ dùng nào!",
+     "prompt": "Art class!",
+     "promptVi": "Giờ mỹ thuật: nghe cô nói rồi lấy đúng đồ nhé!",
      "seller": "🧑‍🏫",
      "basket": "🧰",
      "stall": [
@@ -958,8 +951,8 @@
     {
      "id": "sh-2",
      "type": "shop",
-     "prompt": "Open your box!",
-     "promptVi": "Mở hộp đồ dùng nào!",
+     "prompt": "Art class!",
+     "promptVi": "Giờ mỹ thuật: nghe cô nói rồi lấy đúng đồ nhé!",
      "seller": "🧑‍🏫",
      "basket": "🧰",
      "stall": [
@@ -1027,11 +1020,11 @@
        ]
       },
       {
-       "say": "I need a heart, a book and an envelope, please!",
+       "say": "I need a heart, some paper and an envelope, please!",
        "audio": "audio/m2o3.mp3",
        "want": [
         "heart",
-        "book",
+        "paper",
         "envelope"
        ]
       }

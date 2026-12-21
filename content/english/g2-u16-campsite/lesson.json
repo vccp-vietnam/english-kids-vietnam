@@ -17,10 +17,10 @@
    ]
   },
   {
-   "word": "torch",
+   "word": "flashlight",
    "vi": "đèn pin",
    "img": "🔦",
-   "audio": "audio/w-torch.mp3",
+   "audio": "audio/w-flashlight.mp3",
    "tags": [
     "gear"
    ]
@@ -216,10 +216,10 @@
   },
   {
    "id": "sky",
-   "name": "In the night sky",
+   "name": "Night sky",
    "vi": "Trên bầu trời đêm",
    "img": "🌃",
-   "audio": "audio/k-in-the-night-sky.mp3"
+   "audio": "audio/k-night-sky.mp3"
   },
   {
    "id": "animal",
@@ -240,7 +240,7 @@
   "Look at the ___!",
   "It's in the tent."
  ],
- "review": "Buổi tối cùng con ngắm trời, nói \"Look at the moon / stars!\". Giả vờ đi cắm trại trong nhà: dựng lều bằng chăn, hỏi \"Where's the torch?\" để con đáp \"It's in the tent.\"",
+ "review": "Buổi tối cùng con ngắm trời, nói \"Look at the moon / stars!\". Giả vờ đi cắm trại trong nhà: dựng lều bằng chăn, hỏi \"Where's the flashlight?\" để con đáp \"It's in the tent.\"",
  "steps": [
   {
    "kind": "warmup",
@@ -251,7 +251,7 @@
     "audio": "audio/chant.mp3",
     "lines": [
      "Put up the tent, it's night!",
-     "Turn on the torch, so bright!",
+     "Turn on the flashlight, so bright!",
      "Stars and moon up in the sky!",
      "Campfire, campfire, way up high!"
     ],
@@ -286,8 +286,8 @@
        "left": {
         "img": "🔦"
        },
-       "right": "torch",
-       "audio": "audio/w-torch.mp3"
+       "right": "flashlight",
+       "audio": "audio/w-flashlight.mp3"
       },
       {
        "left": {
@@ -512,7 +512,7 @@
     },
     {
      "who": "sam",
-     "text": "It's dark. Where's the torch?",
+     "text": "It's dark. Where's the flashlight?",
      "vi": "Trời tối rồi. Đèn pin đâu?",
      "img": "🔦",
      "audio": "audio/d2.mp3"
@@ -535,7 +535,7 @@
      "who": "pu",
      "text": "Look at the moon and the stars!",
      "vi": "Nhìn mặt trăng và những ngôi sao kìa!",
-     "img": "🌙",
+     "img": "🌙⭐",
      "audio": "audio/d5.mp3"
     },
     {
@@ -715,8 +715,8 @@
      "audio": "audio/p-moon.mp3",
      "choices": [
       {
-       "img": "🔦",
-       "text": "torch"
+       "img": "🍲",
+       "text": "pot"
       },
       {
        "img": "🌙",
@@ -824,18 +824,18 @@
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🔦",
+     "img": "🦔",
      "audio": "audio/s3.mp3",
-     "say": "The torch is in the tent.",
-     "promptVi": "Nói: Đèn pin ở trong lều"
+     "say": "I see a hedgehog.",
+     "promptVi": "Nói: Mình thấy một con nhím"
     },
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "⭐",
+     "img": "🪐",
      "audio": "audio/s4.mp3",
-     "say": "I see a star.",
-     "promptVi": "Nói: Mình thấy một ngôi sao"
+     "say": "I see a planet.",
+     "promptVi": "Nói: Mình thấy một hành tinh"
     },
     {
      "id": "sp-5",
@@ -949,9 +949,9 @@
        "audio": "audio/w-tent.mp3"
       },
       {
-       "word": "torch",
+       "word": "flashlight",
        "img": "🔦",
-       "audio": "audio/w-torch.mp3"
+       "audio": "audio/w-flashlight.mp3"
       },
       {
        "word": "campfire",

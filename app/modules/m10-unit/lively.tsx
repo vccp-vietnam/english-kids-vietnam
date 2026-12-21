@@ -20,7 +20,10 @@ export function chantImages(chant: NonNullable<Step['chant']>, words: Word[] = [
 }
 
 export function Img(p: { m: Media; resolve: (m: Media) => string }) {
-  return isEmo(p.m) ? <span>{p.m}</span> : <img src={p.resolve(p.m)} alt="" />;
+  if (!isEmo(p.m)) return <img src={p.resolve(p.m)} alt="" />;
+  // Nhiều emoji trong một ô (vd 12 ngôi sao): thu nhỏ và cho xuống dòng, không tràn ngang
+  const n = [...p.m].filter((c) => c.trim() && !/[\u200d\ufe0f]/.test(c)).length;
+  return n > 4 ? <span class="emo-many" style={{ fontSize: `${n > 10 ? 20 : 26}px` }}>{p.m}</span> : <span>{p.m}</span>;
 }
 
 /** Chant: đọc đến dòng nào, ảnh dòng đó hiện to và nảy lên; ảnh các dòng trước xếp hàng nhỏ phía dưới. */
@@ -55,7 +58,7 @@ export function MindMapView(p: { lesson: Lesson7; resolve: (m: Media) => string;
   const all = p.lesson.words ?? [];
   const groups = p.lesson.groups ?? [];
   const pages = groups.length > 1
-    ? groups.map((g) => ({ title: g.name, emoji: g.img, audio: g.audio, words: all.filter((w) => w.tags?.includes(g.id)).slice(0, 8) })).filter((g) => g.words.length)
+    ? groups.map((g) => ({ title: g.name, emoji: g.img, audio: g.audio, words: all.filter((w) => w.tags?.includes(g.id)).slice(0, 12) })).filter((g) => g.words.length)
     : [{ title: p.lesson.title, emoji: p.lesson.emoji, audio: undefined as Media | undefined, words: all.slice(0, 12) }];
   const [pg, setPg] = useState(0);
   const cur = pages[pg];

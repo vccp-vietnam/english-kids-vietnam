@@ -170,6 +170,15 @@
    ]
   },
   {
+   "word": "ball",
+   "vi": "quả bóng",
+   "img": "⚽",
+   "audio": "audio/w-ball.mp3",
+   "tags": [
+    "toys"
+   ]
+  },
+  {
    "word": "cart",
    "vi": "xe đẩy",
    "img": "🛒",
@@ -430,10 +439,10 @@
      "audio": "audio/w-dumpling.mp3",
      "choices": [
       {
-       "img": "🪀"
+       "img": "👜"
       },
       {
-       "img": "👜"
+       "img": "⚖️"
       },
       {
        "img": "🥟"
@@ -449,13 +458,13 @@
      "audio": "audio/w-black.mp3",
      "choices": [
       {
-       "img": "💜"
+       "img": "🪀"
       },
       {
        "img": "🖤"
       },
       {
-       "img": "💛"
+       "img": "💵"
       }
      ],
      "answer": 1
@@ -468,16 +477,16 @@
      "audio": "audio/w-dice.mp3",
      "choices": [
       {
-       "img": "🧾"
+       "img": "⚖️"
+      },
+      {
+       "img": "🤖"
       },
       {
        "img": "🎲"
-      },
-      {
-       "img": "⚖️"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-shop",
@@ -490,7 +499,7 @@
        "img": "👜"
       },
       {
-       "img": "🧩"
+       "img": "💛"
       },
       {
        "img": "🥣"
@@ -506,37 +515,37 @@
    "title": "Talk",
    "vi": "Mẫu câu",
    "scene": {
-    "text": "Pu and Lucky go to the grocery store.",
-    "vi": "Pu và Lucky đến cửa hàng tạp hóa.",
+    "text": "Pu and Lucky play grocery store. Pu is the shopkeeper.",
+    "vi": "Pu và Lucky chơi cửa hàng tạp hóa. Pu làm người bán.",
     "img": "🛒",
     "audio": "audio/scene.mp3"
    },
    "dialogue": [
     {
      "who": "pu",
-     "text": "Let's get a cart!",
-     "vi": "Cùng lấy xe đẩy nào!",
+     "text": "Welcome! Take a cart.",
+     "vi": "Chào mừng bạn! Bạn lấy xe đẩy nhé.",
      "img": "🛒",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "sam",
      "text": "Can I have some yogurt, please?",
-     "vi": "Cho cháu ít sữa chua ạ?",
+     "vi": "Cho mình ít sữa chua nhé?",
      "img": "🥣",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "pu",
      "text": "Yes, here you are.",
-     "vi": "Được, của cháu đây.",
+     "vi": "Được, của bạn đây.",
      "img": "🤲",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "sam",
      "text": "Can I have some yams too?",
-     "vi": "Cho cháu ít khoai lang nữa ạ?",
+     "vi": "Cho mình thêm ít khoai lang nhé?",
      "img": "🍠",
      "audio": "audio/d4.mp3"
     },
@@ -550,7 +559,7 @@
     {
      "who": "sam",
      "text": "Can I have some peanuts?",
-     "vi": "Cho cháu ít hạt đậu phộng ạ?",
+     "vi": "Cho mình ít hạt đậu phộng nhé?",
      "img": "🥜",
      "audio": "audio/d6.mp3"
     },
@@ -564,7 +573,7 @@
     {
      "who": "sam",
      "text": "Can I have some dumplings?",
-     "vi": "Cho cháu ít há cảo ạ?",
+     "vi": "Cho mình ít há cảo nhé?",
      "img": "🥟",
      "audio": "audio/d8.mp3"
     },
@@ -584,30 +593,30 @@
     },
     {
      "who": "pu",
-     "text": "Here is the money.",
-     "vi": "Tiền đây ạ.",
-     "img": "💵",
+     "text": "Don't forget the salt!",
+     "vi": "Đừng quên muối nhé!",
+     "img": "🧂",
      "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Here is the money.",
+     "vi": "Tiền đây.",
+     "img": "💵",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Here is your receipt.",
+     "vi": "Hóa đơn của bạn đây.",
+     "img": "🧾",
+     "audio": "audio/d13.mp3"
     },
     {
      "who": "sam",
      "text": "Thank you!",
      "vi": "Cảm ơn bạn!",
      "img": "🙏",
-     "audio": "audio/d12.mp3"
-    },
-    {
-     "who": "pu",
-     "text": "Don't forget the salt!",
-     "vi": "Đừng quên muối nhé!",
-     "img": "🧂",
-     "audio": "audio/d13.mp3"
-    },
-    {
-     "who": "sam",
-     "text": "Here is your receipt.",
-     "vi": "Hóa đơn của cháu đây.",
-     "img": "🧾",
      "audio": "audio/d14.mp3"
     }
    ],
@@ -820,23 +829,23 @@
      "img": "🥣",
      "audio": "audio/s1.mp3",
      "say": "Yogurt, please!",
-     "promptVi": "Nói: Cho cháu sữa chua!"
+     "promptVi": "Nói: Cho mình sữa chua!"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "❤️",
+     "img": "💜🖤",
      "audio": "audio/s2.mp3",
-     "say": "I like red.",
-     "promptVi": "Nói: Mình thích màu đỏ"
+     "say": "I like purple and black.",
+     "promptVi": "Nói: Mình thích màu tím và màu đen"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🌭",
+     "img": "🧸",
      "audio": "audio/s3.mp3",
-     "say": "Can I have a sausage?",
-     "promptVi": "Nói: Cho cháu một cái xúc xích?"
+     "say": "I want a teddy bear, please.",
+     "promptVi": "Nói: Mình muốn một con gấu bông"
     },
     {
      "id": "sp-4",
@@ -849,10 +858,10 @@
     {
      "id": "sp-5",
      "type": "speak",
-     "img": "🥚",
+     "img": "⚖️",
      "audio": "audio/s5.mp3",
-     "say": "Can I have an egg?",
-     "promptVi": "Nói: Cho cháu một quả trứng?"
+     "say": "Put it on the scale, please.",
+     "promptVi": "Nói: Đặt lên cái cân nhé"
     }
    ]
   },
@@ -978,48 +987,48 @@
        "audio": "audio/w-dice.mp3"
       },
       {
-       "word": "yellow",
-       "img": "💛",
-       "audio": "audio/w-yellow.mp3"
+       "word": "ball",
+       "img": "⚽",
+       "audio": "audio/w-ball.mp3"
       },
       {
-       "word": "blue",
-       "img": "💙",
-       "audio": "audio/w-blue.mp3"
+       "word": "cart",
+       "img": "🛒",
+       "audio": "audio/w-cart.mp3"
       },
       {
-       "word": "green",
-       "img": "💚",
-       "audio": "audio/w-green.mp3"
+       "word": "money",
+       "img": "💵",
+       "audio": "audio/w-money.mp3"
       },
       {
-       "word": "red",
-       "img": "❤️",
-       "audio": "audio/w-red.mp3"
+       "word": "scale",
+       "img": "⚖️",
+       "audio": "audio/w-scale.mp3"
       }
      ],
      "orders": [
       {
-       "say": "Can I have a yellow yo-yo?",
+       "say": "Can I have a yo-yo and a ball, please?",
        "audio": "audio/m2o1.mp3",
        "want": [
-        "yellow",
-        "yo-yo"
+        "yo-yo",
+        "ball"
        ]
       },
       {
-       "say": "I want a blue robot, please.",
+       "say": "I want a robot and a teddy bear, please.",
        "audio": "audio/m2o2.mp3",
        "want": [
-        "blue",
-        "robot"
+        "robot",
+        "teddy bear"
        ]
       },
       {
-       "say": "Can I have a green puzzle and some dice?",
+       "say": "Here is the money for the puzzle and the dice.",
        "audio": "audio/m2o3.mp3",
        "want": [
-        "green",
+        "money",
         "puzzle",
         "dice"
        ]

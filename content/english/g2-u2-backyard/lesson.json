@@ -153,7 +153,7 @@
   },
   {
    "word": "scooter",
-   "vi": "xe trượt scooter",
+   "vi": "xe scooter",
    "img": "🛴",
    "audio": "audio/w-scooter.mp3",
    "tags": [
@@ -172,7 +172,7 @@
   {
    "word": "kick",
    "vi": "đá",
-   "img": "🦵",
+   "img": "🦵⚽",
    "audio": "audio/w-kick.mp3",
    "tags": [
     "play"
@@ -464,7 +464,7 @@
        "img": "🐝"
       },
       {
-       "img": "🦵"
+       "img": "🦵⚽"
       }
      ],
      "answer": 1
@@ -830,7 +830,7 @@
      "img": "🪁",
      "audio": "audio/s2.mp3",
      "say": "I'm flying my kite!",
-     "promptVi": "Nói: Mình đang thả diều của mình!"
+     "promptVi": "Nói: Mình đang thả diều!"
     },
     {
      "id": "sp-3",
@@ -843,18 +843,18 @@
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "🏠",
+     "img": "🧢",
      "audio": "audio/s4.mp3",
-     "say": "Look at the house!",
-     "promptVi": "Nói: Nhìn ngôi nhà kìa!"
+     "say": "I put on my cap.",
+     "promptVi": "Nói: Mình đội mũ lưỡi trai"
     },
     {
      "id": "sp-5",
      "type": "speak",
-     "img": "🛴",
+     "img": "☂️",
      "audio": "audio/s5.mp3",
-     "say": "I'm riding my scooter.",
-     "promptVi": "Nói: Mình đang đi xe scooter"
+     "say": "I have an umbrella.",
+     "promptVi": "Nói: Mình có cái ô"
     }
    ]
   },
@@ -867,10 +867,10 @@
     {
      "id": "sh-1",
      "type": "shop",
-     "prompt": "Photo, please!",
-     "promptVi": "Nhờ chú chụp ảnh giúp nào!",
-     "seller": "📸",
-     "basket": "🖼️",
+     "prompt": "Backyard day!",
+     "promptVi": "Bạn nhỏ muốn gì cho sân sau? Nghe rồi chạm đúng nhé!",
+     "seller": "🧒",
+     "basket": "🏡",
      "stall": [
       {
        "word": "kitten",
@@ -920,7 +920,7 @@
      ],
      "orders": [
       {
-       "say": "Look at the kitten and the puppy!",
+       "say": "I want the kitten and the puppy, please!",
        "audio": "audio/m1o1.mp3",
        "want": [
         "kitten",
@@ -928,7 +928,7 @@
        ]
       },
       {
-       "say": "Look at the frog and the snail!",
+       "say": "I want the frog and the snail, please!",
        "audio": "audio/m1o2.mp3",
        "want": [
         "frog",
@@ -936,7 +936,7 @@
        ]
       },
       {
-       "say": "Look at the bee, the tree and the flower!",
+       "say": "I want the bee, the tree and the flower, please!",
        "audio": "audio/m1o3.mp3",
        "want": [
         "bee",
@@ -949,10 +949,10 @@
     {
      "id": "sh-2",
      "type": "shop",
-     "prompt": "Photo, please!",
-     "promptVi": "Nhờ chú chụp ảnh giúp nào!",
-     "seller": "📸",
-     "basket": "🖼️",
+     "prompt": "Backyard day!",
+     "promptVi": "Bạn nhỏ muốn gì cho sân sau? Nghe rồi chạm đúng nhé!",
+     "seller": "🧒",
+     "basket": "🏡",
      "stall": [
       {
        "word": "kite",
@@ -1002,7 +1002,7 @@
      ],
      "orders": [
       {
-       "say": "Look at the kite and the ball!",
+       "say": "I want the kite and the ball, please!",
        "audio": "audio/m2o1.mp3",
        "want": [
         "kite",
@@ -1010,7 +1010,7 @@
        ]
       },
       {
-       "say": "I like the bike and the skateboard!",
+       "say": "I want the bike and the skateboard, please!",
        "audio": "audio/m2o2.mp3",
        "want": [
         "bike",
@@ -1018,7 +1018,7 @@
        ]
       },
       {
-       "say": "Look at the bench, the key and the bucket!",
+       "say": "I want the bench, the key and the bucket, please!",
        "audio": "audio/m2o3.mp3",
        "want": [
         "bench",
