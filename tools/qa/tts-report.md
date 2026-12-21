@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 12497 file, 329 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 12727 file, 336 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -132,6 +132,8 @@
 | 0.56 | content/english/g1-u14-toy-shop/audio/d1.mp3 | look a big toy shop | look a teddy bear |
 | 0.56 | content/english/g5-u3-foreign-friends/audio/p-malaysian.mp3 | malaysian | emolation |
 | 0.56 | content/library/vn-ly-ong-trong/audio/title.mp3 | the giant | li aung chang the giant |
+| 0.57 | content/english/g1-u14-toy-shop/audio/w-doll.mp3 | doll | dal |
+| 0.57 | content/english/g1-u16-home/audio/w-key.mp3 | key | okay |
 | 0.57 | content/english/g1-u16-home/audio/w-six.mp3 | six | sexa |
 | 0.57 | content/english/g1-u6-classroom/audio/p-six.mp3 | six | sexa |
 | 0.57 | content/english/g1-u9-shop/audio/p-cup.mp3 | cup | copy |
@@ -166,6 +168,7 @@
 | 0.59 | content/english/g1-u13-canteen/audio/d3.mp3 | i like rice and eggs | i like bananas |
 | 0.60 | content/english/g1-u12-lake/audio/p-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g1-u12-lake/audio/w-leaf.mp3 | leaf | belief |
+| 0.60 | content/english/g1-u16-home/audio/w-sponge.mp3 | sponge | spun |
 | 0.60 | content/english/g1-u7-garden/audio/w-bee.mp3 | bee | bye bye |
 | 0.60 | content/english/g1-u7-garden/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g1-u8-park/audio/w-mouth.mp3 | mouth | mouse |
@@ -198,9 +201,12 @@
 | 0.65 | content/english/g1-u13-canteen/audio/d2.mp3 | i have noodles today | i like noodles |
 | 0.65 | content/library/vn-quoc-toan/audio/title.mp3 | and the orange | john kwok twan and the orange |
 | 0.67 | content/english/g1-u11-bus-stop/audio/w-sun.mp3 | sun | son |
+| 0.67 | content/english/g1-u12-lake/audio/w-swan.mp3 | swan | swine |
 | 0.67 | content/english/g1-u13-canteen/audio/p-nut.mp3 | nut | not |
+| 0.67 | content/english/g1-u13-canteen/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/english/g1-u13-canteen/audio/w-nut.mp3 | nut | not |
 | 0.67 | content/english/g1-u14-toy-shop/audio/ps-turtle.mp3 | turtle | t t a turtle |
+| 0.67 | content/english/g1-u16-home/audio/w-bin.mp3 | bin | ben |
 | 0.67 | content/english/g1-u2-dining-room/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/english/g1-u3-street-market/audio/p-bed.mp3 | bed | bad |
 | 0.67 | content/english/g1-u3-street-market/audio/w-egg.mp3 | egg | leg |
@@ -292,6 +298,7 @@
 | 0.70 | content/library/vn-ly-ong-trong/audio/q1.mp3 | what could do | what could leongchong do |
 | 0.70 | content/library/jungle-book/audio/q1.mp3 | who saved baby from | who saved baby mowgli from sharecon |
 | 0.71 | content/english/g1-u10-zoo/audio/w-mother.mp3 | mother | your mother |
+| 0.71 | content/english/g1-u15-football-match/audio/w-mother.mp3 | mother | your mother |
 | 0.71 | content/english/g3-u11-my-family/audio/w-mother.mp3 | mother | your mother |
 | 0.71 | content/library/k-bubbles/audio/l05.mp3 | the dog jumps pop pop pop | the dog jumps and pop and pop and pop |
 | 0.71 | content/library/vn-tich-chu/audio/title.mp3 | and grandma | tic choo and grandma |
