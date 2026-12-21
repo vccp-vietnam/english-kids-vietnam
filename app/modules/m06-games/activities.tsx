@@ -194,6 +194,10 @@ function ShopV({ a, ctx }: { a: Extract<Activity, { type: 'shop' }>; ctx: Ctx })
   const [bad, setBad] = useState('');
   const [sold, setSold] = useState(false);
   const stall = useMemo(() => shuffle(a.stall), [a.id]);
+  const nagging = useRef(false);
+  const timers = useRef<any[]>([]);
+  const later = (fn: () => void, ms: number) => { timers.current.push(setTimeout(fn, ms)); };
+  useEffect(() => () => timers.current.forEach(clearTimeout), []);
   const o = a.orders[oi];
   const hear = () => { if (o.audio) say(ctx, o.audio); };
   useEffect(() => { setGot([]); setOWrong(0); setSold(false); const id = setTimeout(hear, 350); return () => clearTimeout(id); }, [oi]);
@@ -203,12 +207,12 @@ function ShopV({ a, ctx }: { a: Extract<Activity, { type: 'shop' }>; ctx: Ctx })
     if (left(got).includes(it.word)) {
       const g = [...got, it.word]; setGot(g); sfx('cham'); say(ctx, it.audio);
       if (!left(g).length) {
-        setSold(true); setTimeout(() => sfx('dung'), 500);
-        setTimeout(() => { if (oi + 1 < a.orders.length) setOi(oi + 1); else ctx.done(wrongs === 0, wrongs + 1); }, 1700);
+        setSold(true); later(() => sfx('dung'), 500);
+        later(() => { if (oi + 1 < a.orders.length) setOi(oi + 1); else ctx.done(wrongs === 0, wrongs + 1); }, 1700);
       }
     } else {
-      setBad(it.word); setTimeout(() => setBad(''), 450); setWrongs((n) => n + 1); setOWrong((n) => n + 1);
-      void cheerWrong().then(hear);
+      setBad(it.word); later(() => setBad(''), 450); setWrongs((n) => n + 1); setOWrong((n) => n + 1);
+      if (!nagging.current) { nagging.current = true; void cheerWrong().then(hear).finally(() => { nagging.current = false; }); }
     }
   };
   const need = left(got);
