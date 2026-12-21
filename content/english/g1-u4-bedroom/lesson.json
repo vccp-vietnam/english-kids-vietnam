@@ -8,39 +8,249 @@
  "emoji": "🛏️",
  "words": [
   {
+   "word": "bed",
+   "vi": "cái giường",
+   "img": "🛏️",
+   "audio": "audio/w-bed.mp3",
+   "tags": [
+    "room"
+   ]
+  },
+  {
    "word": "desk",
    "vi": "bàn học",
    "img": "🗄️",
    "audio": "audio/w-desk.mp3",
-   "tags": []
-  },
-  {
-   "word": "dog",
-   "vi": "con chó",
-   "img": "🐶",
-   "audio": "audio/w-dog.mp3",
-   "tags": []
+   "tags": [
+    "room"
+   ]
   },
   {
    "word": "door",
    "vi": "cửa ra vào",
    "img": "🚪",
    "audio": "audio/w-door.mp3",
-   "tags": []
+   "tags": [
+    "room"
+   ]
+  },
+  {
+   "word": "window",
+   "vi": "cửa sổ",
+   "img": "🪟",
+   "audio": "audio/w-window.mp3",
+   "tags": [
+    "room"
+   ]
+  },
+  {
+   "word": "chair",
+   "vi": "cái ghế",
+   "img": "🪑",
+   "audio": "audio/w-chair.mp3",
+   "tags": [
+    "room"
+   ]
+  },
+  {
+   "word": "shirt",
+   "vi": "cái áo sơ mi",
+   "img": "👕",
+   "audio": "audio/w-shirt.mp3",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "word": "pants",
+   "vi": "cái quần",
+   "img": "👖",
+   "audio": "audio/w-pants.mp3",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "word": "dress",
+   "vi": "cái váy",
+   "img": "👗",
+   "audio": "audio/w-dress.mp3",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "word": "socks",
+   "vi": "đôi tất",
+   "img": "🧦",
+   "audio": "audio/w-socks.mp3",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "word": "shoes",
+   "vi": "đôi giày",
+   "img": "👟",
+   "audio": "audio/w-shoes.mp3",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "word": "hat",
+   "vi": "cái mũ",
+   "img": "👒",
+   "audio": "audio/w-hat.mp3",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "word": "teddy bear",
+   "vi": "gấu bông",
+   "img": "🧸",
+   "audio": "audio/w-teddy-bear.mp3",
+   "tags": [
+    "toys"
+   ]
+  },
+  {
+   "word": "doll",
+   "vi": "búp bê",
+   "img": "🪆",
+   "audio": "audio/w-doll.mp3",
+   "tags": [
+    "toys"
+   ]
+  },
+  {
+   "word": "robot",
+   "vi": "rô-bốt",
+   "img": "🤖",
+   "audio": "audio/w-robot.mp3",
+   "tags": [
+    "toys"
+   ]
+  },
+  {
+   "word": "car",
+   "vi": "ô tô đồ chơi",
+   "img": "🚗",
+   "audio": "audio/w-car.mp3",
+   "tags": [
+    "toys"
+   ]
+  },
+  {
+   "word": "ball",
+   "vi": "quả bóng",
+   "img": "⚽",
+   "audio": "audio/w-ball.mp3",
+   "tags": [
+    "toys"
+   ]
+  },
+  {
+   "word": "dog",
+   "vi": "con chó",
+   "img": "🐶",
+   "audio": "audio/w-dog.mp3",
+   "tags": [
+    "toys"
+   ]
   },
   {
    "word": "duck",
    "vi": "con vịt",
    "img": "🦆",
    "audio": "audio/w-duck.mp3",
-   "tags": []
+   "tags": [
+    "toys"
+   ]
+  },
+  {
+   "word": "book",
+   "vi": "quyển sách",
+   "img": "📖",
+   "audio": "audio/w-book.mp3",
+   "tags": [
+    "night"
+   ]
+  },
+  {
+   "word": "toothbrush",
+   "vi": "bàn chải đánh răng",
+   "img": "🪥",
+   "audio": "audio/w-toothbrush.mp3",
+   "tags": [
+    "night"
+   ]
+  },
+  {
+   "word": "soap",
+   "vi": "xà phòng",
+   "img": "🧼",
+   "audio": "audio/w-soap.mp3",
+   "tags": [
+    "night"
+   ]
+  },
+  {
+   "word": "slippers",
+   "vi": "đôi dép đi trong nhà",
+   "img": "🩴",
+   "audio": "audio/w-slippers.mp3",
+   "tags": [
+    "night"
+   ]
+  },
+  {
+   "word": "bag",
+   "vi": "cái cặp",
+   "img": "🎒",
+   "audio": "audio/w-bag.mp3",
+   "tags": [
+    "night"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "room",
+   "name": "Room",
+   "vi": "Trong phòng",
+   "img": "🏠",
+   "audio": "audio/k-room.mp3"
+  },
+  {
+   "id": "clothes",
+   "name": "Clothes",
+   "vi": "Quần áo",
+   "img": "👕",
+   "audio": "audio/k-clothes.mp3"
+  },
+  {
+   "id": "toys",
+   "name": "Toys and pets",
+   "vi": "Đồ chơi, thú cưng",
+   "img": "🎁",
+   "audio": "audio/k-toys-and-pets.mp3"
+  },
+  {
+   "id": "night",
+   "name": "Bedtime",
+   "vi": "Giờ đi ngủ",
+   "img": "🌙",
+   "audio": "audio/k-bedtime.mp3"
   }
  ],
  "patterns": [
   "I see a ___.",
-  "The ___ is near the ___."
+  "The ___ is near the ___.",
+  "Put the ___ in the basket."
  ],
- "review": "Chơi \"I see a …\" trong phòng ngủ: con tìm và chỉ đồ vật.",
+ "review": "Cùng con dọn phòng ngủ: chỉ đồ vật và nói \"Put the ball in the basket\"; chơi \"I see a …\" để con tìm và gọi tên đồ trong phòng.",
  "steps": [
   {
    "kind": "warmup",
@@ -54,6 +264,12 @@
      "D, d, duck, boom, boom, boom!",
      "D, d, door, open the door!",
      "D, d, desk, books on the floor!"
+    ],
+    "imgs": [
+     "🐶",
+     "🦆",
+     "🚪",
+     "🗄️"
     ]
    }
   },
@@ -64,56 +280,24 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-desk",
-     "type": "flashcard",
-     "word": "desk",
-     "vi": "bàn học",
-     "img": "🗄️",
-     "audio": "audio/w-desk.mp3"
-    },
-    {
-     "id": "fc-dog",
-     "type": "flashcard",
-     "word": "dog",
-     "vi": "con chó",
-     "img": "🐶",
-     "audio": "audio/w-dog.mp3"
-    },
-    {
-     "id": "fc-door",
-     "type": "flashcard",
-     "word": "door",
-     "vi": "cửa ra vào",
-     "img": "🚪",
-     "audio": "audio/w-door.mp3"
-    },
-    {
-     "id": "fc-duck",
-     "type": "flashcard",
-     "word": "duck",
-     "vi": "con vịt",
-     "img": "🦆",
-     "audio": "audio/w-duck.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-room",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
      "pairs": [
       {
        "left": {
+        "img": "🛏️"
+       },
+       "right": "bed",
+       "audio": "audio/w-bed.mp3"
+      },
+      {
+       "left": {
         "img": "🗄️"
        },
        "right": "desk",
        "audio": "audio/w-desk.mp3"
-      },
-      {
-       "left": {
-        "img": "🐶"
-       },
-       "right": "dog",
-       "audio": "audio/w-dog.mp3"
       },
       {
        "left": {
@@ -124,50 +308,196 @@
       },
       {
        "left": {
-        "img": "🦆"
+        "img": "🪟"
        },
-       "right": "duck",
-       "audio": "audio/w-duck.mp3"
+       "right": "window",
+       "audio": "audio/w-window.mp3"
       }
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-clothes",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👕"
+       },
+       "right": "shirt",
+       "audio": "audio/w-shirt.mp3"
+      },
+      {
+       "left": {
+        "img": "👖"
+       },
+       "right": "pants",
+       "audio": "audio/w-pants.mp3"
+      },
+      {
+       "left": {
+        "img": "👗"
+       },
+       "right": "dress",
+       "audio": "audio/w-dress.mp3"
+      },
+      {
+       "left": {
+        "img": "🧦"
+       },
+       "right": "socks",
+       "audio": "audio/w-socks.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-toys",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧸"
+       },
+       "right": "teddy bear",
+       "audio": "audio/w-teddy-bear.mp3"
+      },
+      {
+       "left": {
+        "img": "🪆"
+       },
+       "right": "doll",
+       "audio": "audio/w-doll.mp3"
+      },
+      {
+       "left": {
+        "img": "🤖"
+       },
+       "right": "robot",
+       "audio": "audio/w-robot.mp3"
+      },
+      {
+       "left": {
+        "img": "🚗"
+       },
+       "right": "car",
+       "audio": "audio/w-car.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-night",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "📖"
+       },
+       "right": "book",
+       "audio": "audio/w-book.mp3"
+      },
+      {
+       "left": {
+        "img": "🪥"
+       },
+       "right": "toothbrush",
+       "audio": "audio/w-toothbrush.mp3"
+      },
+      {
+       "left": {
+        "img": "🧼"
+       },
+       "right": "soap",
+       "audio": "audio/w-soap.mp3"
+      },
+      {
+       "left": {
+        "img": "🩴"
+       },
+       "right": "slippers",
+       "audio": "audio/w-slippers.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-room",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-desk.mp3",
+     "audio": "audio/w-chair.mp3",
      "choices": [
       {
-       "img": "🗄️"
+       "img": "🪟"
       },
       {
-       "img": "🦆"
+       "img": "🪑"
       },
       {
-       "img": "🚪"
+       "img": "👖"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-clothes",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-hat.mp3",
+     "choices": [
+      {
+       "img": "👒"
+      },
+      {
+       "img": "📖"
+      },
+      {
+       "img": "🪥"
       }
      ],
      "answer": 0
     },
     {
-     "id": "li-2",
+     "id": "li-toys",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-dog.mp3",
+     "audio": "audio/w-ball.mp3",
      "choices": [
       {
-       "img": "🐶"
+       "img": "🪥"
+      },
+      {
+       "img": "⚽"
+      },
+      {
+       "img": "📖"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-night",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-bag.mp3",
+     "choices": [
+      {
+       "img": "🪥"
+      },
+      {
+       "img": "🎒"
       },
       {
        "img": "🚪"
-      },
-      {
-       "img": "🦆"
       }
      ],
-     "answer": 0
+     "answer": 1
     }
    ]
   },
@@ -176,30 +506,110 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky tidy up the bedroom.",
+    "vi": "Pu và Lucky dọn phòng ngủ.",
+    "img": "🛏️",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
-     "who": "sam",
-     "text": "I see a dog.",
-     "vi": "Mình thấy một con chó.",
+     "who": "pu",
+     "text": "Look at my bedroom!",
+     "vi": "Nhìn phòng ngủ của mình nè!",
+     "img": "🛏️",
      "audio": "audio/d1.mp3"
     },
     {
-     "who": "pu",
-     "text": "Where?",
-     "vi": "Ở đâu?",
+     "who": "sam",
+     "text": "I see a desk and a chair.",
+     "vi": "Mình thấy bàn học và cái ghế.",
+     "img": "🗄️🪑",
      "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "The bed is near the window.",
+     "vi": "Cái giường gần cửa sổ.",
+     "img": "🛏️🪟",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A dog near the door!",
+     "vi": "Con chó ở gần cửa!",
+     "img": "🐶🚪",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "A duck on the bed!",
+     "vi": "Con vịt trên giường!",
+     "img": "🦆",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Let's tidy up!",
+     "vi": "Dọn dẹp thôi!",
+     "img": "🧺",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "A teddy bear and a doll.",
+     "vi": "Gấu bông và búp bê.",
+     "img": "🧸🪆",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A robot and a car.",
+     "vi": "Rô-bốt và ô tô.",
+     "img": "🤖🚗",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Put the ball in the basket.",
+     "vi": "Bỏ quả bóng vào giỏ.",
+     "img": "⚽🧺",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A shirt, pants and socks.",
+     "vi": "Áo, quần và tất.",
+     "img": "👕👖🧦",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Where are my shoes?",
+     "vi": "Giày của mình đâu?",
+     "img": "👟",
+     "audio": "audio/d11.mp3"
     },
     {
      "who": "sam",
      "text": "Near the door!",
-     "vi": "Gần cái cửa!",
-     "audio": "audio/d3.mp3"
+     "vi": "Gần cửa kìa!",
+     "img": "👟🚪",
+     "audio": "audio/d12.mp3"
     },
     {
      "who": "pu",
-     "text": "And a duck near the desk!",
-     "vi": "Và một con vịt gần bàn học!",
-     "audio": "audio/d4.mp3"
+     "text": "I have a dress and a hat.",
+     "vi": "Mình có váy và mũ.",
+     "img": "👗👒",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Turn off the light!",
+     "vi": "Tắt đèn đi!",
+     "img": "💡",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
@@ -211,13 +621,13 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🚪"
+       "img": "🩴"
       },
       {
-       "img": "🦆"
+       "img": "🧼"
       },
       {
-       "img": "🐶"
+       "img": "🪥"
       }
      ],
      "answer": 2
@@ -230,16 +640,73 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🗄️"
+       "img": "🎒"
       },
       {
-       "img": "🐶"
+       "img": "🪥"
       },
       {
-       "img": "🦆"
+       "img": "📖"
       }
      ],
      "answer": 2
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🧼"
+      },
+      {
+       "img": "🪥"
+      },
+      {
+       "img": "🩴"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🩴"
+      },
+      {
+       "img": "👟"
+      },
+      {
+       "img": "🧦"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🧸"
+      },
+      {
+       "img": "🎒"
+      },
+      {
+       "img": "📖"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -258,15 +725,15 @@
      "audio": "audio/p-dog.mp3",
      "choices": [
       {
-       "img": "🐶",
-       "text": "dog"
-      },
-      {
        "img": "⚽",
        "text": "ball"
+      },
+      {
+       "img": "🐶",
+       "text": "dog"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -276,26 +743,26 @@
      "audio": "audio/p-duck.mp3",
      "choices": [
       {
-       "img": "🎒",
-       "text": "bag"
-      },
-      {
        "img": "🦆",
        "text": "duck"
+      },
+      {
+       "img": "🎒",
+       "text": "bag"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-ball.mp3",
+     "audio": "audio/p-bag.mp3",
      "choices": [
       {
-       "img": "⚽",
-       "text": "ball"
+       "img": "🎒",
+       "text": "bag"
       },
       {
        "img": "🐶",
@@ -309,18 +776,18 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-bag.mp3",
+     "audio": "audio/p-bed.mp3",
      "choices": [
-      {
-       "img": "🎒",
-       "text": "bag"
-      },
       {
        "img": "🦆",
        "text": "duck"
+      },
+      {
+       "img": "🛏️",
+       "text": "bed"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -351,26 +818,42 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "🐶",
+     "img": "🧸",
      "audio": "audio/s1.mp3",
-     "say": "A dog.",
-     "promptVi": "Nói: Con chó"
+     "say": "I like my teddy bear.",
+     "promptVi": "Nói: Mình thích gấu bông của mình"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "🦆",
+     "img": "🛏️",
      "audio": "audio/s2.mp3",
-     "say": "A duck.",
-     "promptVi": "Nói: Con vịt"
+     "say": "Time for bed!",
+     "promptVi": "Nói: Đến giờ đi ngủ!"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🚪",
+     "img": "🪥",
      "audio": "audio/s3.mp3",
-     "say": "I see a door.",
-     "promptVi": "Nói: Mình thấy cái cửa"
+     "say": "Brush your teeth.",
+     "promptVi": "Nói: Đánh răng đi"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🦆🐶",
+     "audio": "audio/s4.mp3",
+     "say": "I see a duck and a dog.",
+     "promptVi": "Nói: Mình thấy con vịt và con chó"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🚪",
+     "audio": "audio/s5.mp3",
+     "say": "Open the door!",
+     "promptVi": "Nói: Mở cửa ra!"
     }
    ]
   },
@@ -381,97 +864,168 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "Where's the duck?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Tidy up!",
+     "promptVi": "Dọn phòng nào!",
+     "seller": "🧸",
+     "basket": "🧺",
+     "stall": [
       {
-       "text": "🦆"
+       "word": "teddy bear",
+       "img": "🧸",
+       "audio": "audio/w-teddy-bear.mp3"
       },
       {
-       "text": "🐶"
+       "word": "doll",
+       "img": "🪆",
+       "audio": "audio/w-doll.mp3"
       },
       {
-       "text": "🚪"
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "Where's the desk?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "choices": [
-      {
-       "text": "🚪"
+       "word": "robot",
+       "img": "🤖",
+       "audio": "audio/w-robot.mp3"
       },
       {
-       "text": "🐶"
+       "word": "car",
+       "img": "🚗",
+       "audio": "audio/w-car.mp3"
       },
       {
-       "text": "🗄️"
-      }
-     ],
-     "answer": 2
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "🗄️"
-       },
-       "right": "desk",
-       "audio": "audio/w-desk.mp3"
+       "word": "ball",
+       "img": "⚽",
+       "audio": "audio/w-ball.mp3"
       },
       {
-       "left": {
-        "img": "🐶"
-       },
-       "right": "dog",
+       "word": "dog",
+       "img": "🐶",
        "audio": "audio/w-dog.mp3"
       },
       {
-       "left": {
-        "img": "🚪"
-       },
-       "right": "door",
-       "audio": "audio/w-door.mp3"
+       "word": "duck",
+       "img": "🦆",
+       "audio": "audio/w-duck.mp3"
       },
       {
-       "left": {
-        "img": "🦆"
-       },
-       "right": "duck",
-       "audio": "audio/w-duck.mp3"
+       "word": "book",
+       "img": "📖",
+       "audio": "audio/w-book.mp3"
+      },
+      {
+       "word": "bag",
+       "img": "🎒",
+       "audio": "audio/w-bag.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "A teddy bear and a doll, please!",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "teddy bear",
+        "doll"
+       ]
+      },
+      {
+       "say": "A ball and a car, please!",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "ball",
+        "car"
+       ]
+      },
+      {
+       "say": "A robot, a dog, a duck, please!",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "robot",
+        "dog",
+        "duck"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-door.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Tidy up!",
+     "promptVi": "Dọn phòng nào!",
+     "seller": "🧸",
+     "basket": "🧺",
+     "stall": [
       {
-       "img": "🗄️"
+       "word": "shirt",
+       "img": "👕",
+       "audio": "audio/w-shirt.mp3"
       },
       {
-       "img": "🦆"
+       "word": "pants",
+       "img": "👖",
+       "audio": "audio/w-pants.mp3"
       },
       {
-       "img": "🚪"
+       "word": "dress",
+       "img": "👗",
+       "audio": "audio/w-dress.mp3"
+      },
+      {
+       "word": "socks",
+       "img": "🧦",
+       "audio": "audio/w-socks.mp3"
+      },
+      {
+       "word": "shoes",
+       "img": "👟",
+       "audio": "audio/w-shoes.mp3"
+      },
+      {
+       "word": "hat",
+       "img": "👒",
+       "audio": "audio/w-hat.mp3"
+      },
+      {
+       "word": "toothbrush",
+       "img": "🪥",
+       "audio": "audio/w-toothbrush.mp3"
+      },
+      {
+       "word": "soap",
+       "img": "🧼",
+       "audio": "audio/w-soap.mp3"
+      },
+      {
+       "word": "slippers",
+       "img": "🩴",
+       "audio": "audio/w-slippers.mp3"
       }
      ],
-     "answer": 2
+     "orders": [
+      {
+       "say": "A shirt and pants, please!",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "shirt",
+        "pants"
+       ]
+      },
+      {
+       "say": "Socks and shoes, please!",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "socks",
+        "shoes"
+       ]
+      },
+      {
+       "say": "A hat, a dress and slippers!",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "hat",
+        "dress",
+        "slippers"
+       ]
+      }
+     ]
     }
    ]
   }
