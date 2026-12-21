@@ -22,6 +22,11 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -q pillow
+      - name: Kiểm tên secret (không in giá trị)
+        env:
+          ALL_SECRETS: ${{ toJSON(secrets) }}
+        run: |
+          echo "$ALL_SECRETS" | python3 -c "import json,sys; d=json.load(sys.stdin); print({k.replace('_','·'): len(v) for k,v in d.items()})"
       - name: Vẽ
         id: draw
         env:
