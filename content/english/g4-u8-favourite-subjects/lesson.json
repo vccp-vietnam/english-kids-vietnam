@@ -12,56 +12,210 @@
    "vi": "yêu thích nhất",
    "img": "⭐",
    "audio": "audio/w-favourite.mp3",
-   "tags": []
-  },
-  {
-   "word": "Maths",
-   "vi": "môn Toán",
-   "img": "➗",
-   "audio": "audio/w-maths.mp3",
-   "tags": []
-  },
-  {
-   "word": "English",
-   "vi": "môn Tiếng Anh",
-   "img": "🔤",
-   "audio": "audio/w-english.mp3",
-   "tags": []
-  },
-  {
-   "word": "Science",
-   "vi": "môn Khoa học",
-   "img": "🔬",
-   "audio": "audio/w-science.mp3",
-   "tags": []
-  },
-  {
-   "word": "Art",
-   "vi": "môn Mĩ thuật",
-   "img": "🎨",
-   "audio": "audio/w-art.mp3",
-   "tags": []
-  },
-  {
-   "word": "Music",
-   "vi": "môn Âm nhạc",
-   "img": "🎵",
-   "audio": "audio/w-music.mp3",
-   "tags": []
+   "tags": [
+    "subjects"
+   ]
   },
   {
    "word": "because",
    "vi": "bởi vì",
    "img": "💡",
    "audio": "audio/w-because.mp3",
-   "tags": []
+   "tags": [
+    "subjects"
+   ]
+  },
+  {
+   "word": "Math",
+   "vi": "môn Toán",
+   "img": "➗",
+   "audio": "audio/w-math.mp3",
+   "tags": [
+    "subjects"
+   ]
+  },
+  {
+   "word": "English",
+   "vi": "môn Tiếng Anh",
+   "img": "🔤",
+   "audio": "audio/w-english.mp3",
+   "tags": [
+    "subjects"
+   ]
+  },
+  {
+   "word": "Science",
+   "vi": "môn Khoa học",
+   "img": "🔬",
+   "audio": "audio/w-science.mp3",
+   "tags": [
+    "subjects"
+   ]
+  },
+  {
+   "word": "Art",
+   "vi": "môn Mỹ thuật",
+   "img": "🎨",
+   "audio": "audio/w-art.mp3",
+   "tags": [
+    "subjects"
+   ]
+  },
+  {
+   "word": "Music",
+   "vi": "môn Âm nhạc",
+   "img": "🎵",
+   "audio": "audio/w-music.mp3",
+   "tags": [
+    "subjects"
+   ]
+  },
+  {
+   "word": "scientist",
+   "vi": "nhà khoa học",
+   "img": "🧑‍🔬",
+   "audio": "audio/w-scientist.mp3",
+   "tags": [
+    "jobs"
+   ]
+  },
+  {
+   "word": "singer",
+   "vi": "ca sĩ",
+   "img": "🎤",
+   "audio": "audio/w-singer.mp3",
+   "tags": [
+    "jobs"
+   ]
+  },
+  {
+   "word": "painter",
+   "vi": "họa sĩ",
+   "img": "🧑‍🎨",
+   "audio": "audio/w-painter.mp3",
+   "tags": [
+    "jobs"
+   ]
+  },
+  {
+   "word": "doctor",
+   "vi": "bác sĩ",
+   "img": "🧑‍⚕️",
+   "audio": "audio/w-doctor.mp3",
+   "tags": [
+    "jobs"
+   ]
+  },
+  {
+   "word": "engineer",
+   "vi": "kỹ sư",
+   "img": "👷",
+   "audio": "audio/w-engineer.mp3",
+   "tags": [
+    "jobs"
+   ]
+  },
+  {
+   "word": "writer",
+   "vi": "nhà văn",
+   "img": "✍️",
+   "audio": "audio/w-writer.mp3",
+   "tags": [
+    "jobs"
+   ]
+  },
+  {
+   "word": "astronaut",
+   "vi": "phi hành gia",
+   "img": "🧑‍🚀",
+   "audio": "audio/w-astronaut.mp3",
+   "tags": [
+    "jobs"
+   ]
+  },
+  {
+   "word": "calculator",
+   "vi": "máy tính bỏ túi",
+   "img": "🧮",
+   "audio": "audio/w-calculator.mp3",
+   "tags": [
+    "tools"
+   ]
+  },
+  {
+   "word": "telescope",
+   "vi": "kính thiên văn",
+   "img": "🔭",
+   "audio": "audio/w-telescope.mp3",
+   "tags": [
+    "tools"
+   ]
+  },
+  {
+   "word": "guitar",
+   "vi": "đàn ghi-ta",
+   "img": "🎸",
+   "audio": "audio/w-guitar.mp3",
+   "tags": [
+    "tools"
+   ]
+  },
+  {
+   "word": "storybook",
+   "vi": "sách truyện",
+   "img": "📖",
+   "audio": "audio/w-storybook.mp3",
+   "tags": [
+    "tools"
+   ]
+  },
+  {
+   "word": "easel",
+   "vi": "giá vẽ",
+   "img": "🖼️",
+   "audio": "audio/w-easel.mp3",
+   "tags": [
+    "tools"
+   ]
+  },
+  {
+   "word": "test tube",
+   "vi": "ống nghiệm",
+   "img": "🧪",
+   "audio": "audio/w-test-tube.mp3",
+   "tags": [
+    "tools"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "subjects",
+   "name": "Subjects",
+   "vi": "Môn học",
+   "img": "📚",
+   "audio": "audio/k-subjects.mp3"
+  },
+  {
+   "id": "jobs",
+   "name": "Dream jobs",
+   "vi": "Nghề mơ ước",
+   "img": "🌈",
+   "audio": "audio/k-dream-jobs.mp3"
+  },
+  {
+   "id": "tools",
+   "name": "Tools",
+   "vi": "Dụng cụ",
+   "img": "🧰",
+   "audio": "audio/k-tools.mp3"
   }
  ],
  "patterns": [
   "What's your favourite subject? – It's ___.",
   "Why do you like ___? – Because I want to be a ___."
  ],
- "review": "Hỏi con \"What's your favourite subject? Why?\" và kể môn bố mẹ thích ngày xưa.",
+ "review": "Hỏi con \"What's your favourite subject? Why?\" và \"What do you want to be?\"; kể nghề bố mẹ từng mơ ước khi bằng tuổi con.",
  "steps": [
   {
    "kind": "warmup",
@@ -75,6 +229,12 @@
      "It's Art, it's Art, I can paint the sky!",
      "What's your favourite subject? Tell me true!",
      "It's English, it's English, I love it, do you?"
+    ],
+    "imgs": [
+     "⭐",
+     "🎨",
+     "📚",
+     "🔤"
     ]
    }
   },
@@ -85,63 +245,7 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-favourite",
-     "type": "flashcard",
-     "word": "favourite",
-     "vi": "yêu thích nhất",
-     "img": "⭐",
-     "audio": "audio/w-favourite.mp3"
-    },
-    {
-     "id": "fc-maths",
-     "type": "flashcard",
-     "word": "Maths",
-     "vi": "môn Toán",
-     "img": "➗",
-     "audio": "audio/w-maths.mp3"
-    },
-    {
-     "id": "fc-english",
-     "type": "flashcard",
-     "word": "English",
-     "vi": "môn Tiếng Anh",
-     "img": "🔤",
-     "audio": "audio/w-english.mp3"
-    },
-    {
-     "id": "fc-science",
-     "type": "flashcard",
-     "word": "Science",
-     "vi": "môn Khoa học",
-     "img": "🔬",
-     "audio": "audio/w-science.mp3"
-    },
-    {
-     "id": "fc-art",
-     "type": "flashcard",
-     "word": "Art",
-     "vi": "môn Mĩ thuật",
-     "img": "🎨",
-     "audio": "audio/w-art.mp3"
-    },
-    {
-     "id": "fc-music",
-     "type": "flashcard",
-     "word": "Music",
-     "vi": "môn Âm nhạc",
-     "img": "🎵",
-     "audio": "audio/w-music.mp3"
-    },
-    {
-     "id": "fc-because",
-     "type": "flashcard",
-     "word": "because",
-     "vi": "bởi vì",
-     "img": "💡",
-     "audio": "audio/w-because.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-subjects",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -155,10 +259,17 @@
       },
       {
        "left": {
+        "img": "💡"
+       },
+       "right": "because",
+       "audio": "audio/w-because.mp3"
+      },
+      {
+       "left": {
         "img": "➗"
        },
-       "right": "Maths",
-       "audio": "audio/w-maths.mp3"
+       "right": "Math",
+       "audio": "audio/w-math.mp3"
       },
       {
        "left": {
@@ -166,50 +277,134 @@
        },
        "right": "English",
        "audio": "audio/w-english.mp3"
-      },
-      {
-       "left": {
-        "img": "🔬"
-       },
-       "right": "Science",
-       "audio": "audio/w-science.mp3"
       }
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-jobs",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧑‍🔬"
+       },
+       "right": "scientist",
+       "audio": "audio/w-scientist.mp3"
+      },
+      {
+       "left": {
+        "img": "🎤"
+       },
+       "right": "singer",
+       "audio": "audio/w-singer.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🎨"
+       },
+       "right": "painter",
+       "audio": "audio/w-painter.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍⚕️"
+       },
+       "right": "doctor",
+       "audio": "audio/w-doctor.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-tools",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧮"
+       },
+       "right": "calculator",
+       "audio": "audio/w-calculator.mp3"
+      },
+      {
+       "left": {
+        "img": "🔭"
+       },
+       "right": "telescope",
+       "audio": "audio/w-telescope.mp3"
+      },
+      {
+       "left": {
+        "img": "🎸"
+       },
+       "right": "guitar",
+       "audio": "audio/w-guitar.mp3"
+      },
+      {
+       "left": {
+        "img": "📖"
+       },
+       "right": "storybook",
+       "audio": "audio/w-storybook.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-subjects",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
      "audio": "audio/w-art.mp3",
      "choices": [
       {
-       "img": "⭐"
-      },
-      {
-       "img": "🎵"
+       "img": "🧪"
       },
       {
        "img": "🎨"
+      },
+      {
+       "img": "🎸"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-jobs",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-writer.mp3",
+     "choices": [
+      {
+       "img": "👷"
+      },
+      {
+       "img": "🖼️"
+      },
+      {
+       "img": "✍️"
       }
      ],
      "answer": 2
     },
     {
-     "id": "li-2",
+     "id": "li-tools",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-music.mp3",
+     "audio": "audio/w-test-tube.mp3",
      "choices": [
       {
-       "img": "🎵"
+       "img": "🧪"
       },
       {
-       "img": "🔬"
+       "img": "🔤"
       },
       {
-       "img": "⭐"
+       "img": "🎤"
       }
      ],
      "answer": 0
@@ -221,55 +416,219 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky share their dream jobs at the school club.",
+    "vi": "Pu và Lucky kể về nghề mơ ước ở câu lạc bộ của trường.",
+    "img": "🏫🌈",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "sam",
      "text": "What's your favourite subject, Pu?",
      "vi": "Môn học yêu thích của Pu là gì?",
+     "img": "📚",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "pu",
      "text": "It's Science.",
      "vi": "Là Khoa học.",
+     "img": "🔬",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "sam",
      "text": "Why do you like Science?",
      "vi": "Sao bạn thích Khoa học?",
+     "img": "🧪",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "pu",
      "text": "Because I want to be a scientist.",
      "vi": "Vì mình muốn trở thành nhà khoa học.",
+     "img": "🧑‍🔬",
      "audio": "audio/d4.mp3"
     },
     {
      "who": "pu",
-     "text": "What about you?",
-     "vi": "Còn bạn thì sao?",
+     "text": "I use a test tube in the lab.",
+     "vi": "Mình dùng ống nghiệm trong phòng thí nghiệm.",
+     "img": "🧪🔬",
      "audio": "audio/d5.mp3"
     },
     {
      "who": "sam",
      "text": "My favourite subject is Music. I want to be a singer.",
      "vi": "Môn yêu thích của mình là Âm nhạc. Mình muốn làm ca sĩ.",
+     "img": "🎵🎤",
      "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I play the guitar every day.",
+     "vi": "Ngày nào mình cũng chơi đàn ghi-ta.",
+     "img": "🎸",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Cool! My sister loves Art. She wants to be a painter.",
+     "vi": "Hay quá! Chị mình thích Mỹ thuật. Chị muốn làm họa sĩ.",
+     "img": "🎨🧑‍🎨",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Does she have an easel?",
+     "vi": "Chị ấy có giá vẽ không?",
+     "img": "🖼️",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes. My brother loves Math. He wants to be an engineer.",
+     "vi": "Có. Anh mình thích Toán. Anh muốn làm kỹ sư.",
+     "img": "➗👷",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Does he use a calculator?",
+     "vi": "Anh ấy có dùng máy tính bỏ túi không?",
+     "img": "🧮",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes, every day!",
+     "vi": "Có, ngày nào cũng dùng!",
+     "img": "🧮➗",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "My cousin loves English. She wants to be a writer.",
+     "vi": "Chị họ mình thích Tiếng Anh. Chị muốn làm nhà văn.",
+     "img": "🔤✍️",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I want to be an astronaut. I love my telescope!",
+     "vi": "Mình muốn làm phi hành gia. Mình mê kính thiên văn của mình!",
+     "img": "🧑‍🚀🔭",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🏫"
+      },
+      {
+       "img": "🧑‍⚕️"
+      },
+      {
+       "img": "🧑‍🔬"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🔭"
+      },
+      {
+       "img": "🎥"
+      },
+      {
+       "img": "🔬"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "📖"
+      },
+      {
+       "img": "📓"
+      },
+      {
+       "img": "📚"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🎸"
+      },
+      {
+       "img": "🎹"
+      },
+      {
+       "img": "🎻"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🎨"
+      },
+      {
+       "img": "🖼️"
+      },
+      {
+       "img": "📷"
+      }
+     ],
+     "answer": 1
+    },
     {
      "id": "or-1",
      "type": "order",
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "What's",
-      "your",
-      "favourite",
-      "subject?"
+      "Why",
+      "do",
+      "you",
+      "like",
+      "Art?"
      ]
     },
     {
@@ -278,12 +637,26 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
+      "Because",
       "I",
       "want",
       "to",
       "be",
       "a",
-      "teacher."
+      "painter."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "My",
+      "favourite",
+      "subject",
+      "is",
+      "English."
      ]
     },
     {
@@ -291,24 +664,37 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🎨",
+     "img": "🔬",
      "sentence": "My favourite subject is ___.",
      "choices": [
       "Art",
-      "Maths"
+      "Science"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "fi-2",
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "💡",
-     "sentence": "I like Maths ___ I want to be a teacher.",
+     "img": "✍️",
+     "sentence": "I want to be a ___.",
+     "choices": [
+      "writer",
+      "doctor"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🎵",
+     "sentence": "I like Music ___ I want to be a singer.",
      "choices": [
       "because",
-      "and"
+      "but"
      ],
      "answer": 0
     }
@@ -319,7 +705,7 @@
    "icon": "🔤",
    "title": "Sounds",
    "vi": "Âm /eɪ/ và /æ/",
-   "note": "favourite /eɪ/ khác maths /æ/.",
+   "note": "favourite /eɪ/ khác math /æ/.",
    "activities": [
     {
      "id": "ph-1",
@@ -329,15 +715,15 @@
      "audio": "audio/p-favourite.mp3",
      "choices": [
       {
-       "img": "⭐",
-       "text": "favourite"
+       "img": "➗",
+       "text": "math"
       },
       {
-       "img": "➗",
-       "text": "maths"
+       "img": "⭐",
+       "text": "favourite"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -347,30 +733,30 @@
      "audio": "audio/p-play.mp3",
      "choices": [
       {
-       "img": "🍎",
-       "text": "apple"
-      },
-      {
        "img": "🎮",
        "text": "play"
+      },
+      {
+       "img": "🍎",
+       "text": "apple"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-maths.mp3",
+     "audio": "audio/p-apple.mp3",
      "choices": [
       {
        "img": "⭐",
        "text": "favourite"
       },
       {
-       "img": "➗",
-       "text": "maths"
+       "img": "🍎",
+       "text": "apple"
       }
      ],
      "answer": 1
@@ -380,18 +766,18 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-apple.mp3",
+     "audio": "audio/p-cat.mp3",
      "choices": [
+      {
+       "img": "🐱",
+       "text": "cat"
+      },
       {
        "img": "🎮",
        "text": "play"
-      },
-      {
-       "img": "🍎",
-       "text": "apple"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -430,26 +816,42 @@
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "🔤",
+     "img": "➗",
      "audio": "audio/s2.mp3",
-     "say": "It's English.",
-     "promptVi": "Trả lời: Là Tiếng Anh"
+     "say": "It's Math.",
+     "promptVi": "Trả lời: Là Toán"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "💡",
+     "img": "🧮",
      "audio": "audio/s3.mp3",
-     "say": "Why do you like it?",
-     "promptVi": "Hỏi: Sao bạn thích nó?"
+     "say": "Why do you like Math?",
+     "promptVi": "Hỏi: Sao bạn thích Toán?"
     },
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "🧑‍🏫",
+     "img": "🧑‍⚕️",
      "audio": "audio/s4.mp3",
-     "say": "Because I want to be a teacher.",
-     "promptVi": "Trả lời: Vì mình muốn làm giáo viên"
+     "say": "Because I want to be a doctor.",
+     "promptVi": "Trả lời: Vì mình muốn làm bác sĩ"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🧑‍🎨",
+     "audio": "audio/s5.mp3",
+     "say": "I want to be a painter too.",
+     "promptVi": "Nói: Mình cũng muốn làm họa sĩ"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🖼️",
+     "audio": "audio/s6.mp3",
+     "say": "Let's paint on the easel together.",
+     "promptVi": "Nói: Mình cùng vẽ lên giá vẽ nhé"
     }
    ]
   },
@@ -460,93 +862,168 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "She wants to be a singer. What's her favourite subject?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "🎤",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Time capsule! Put the dream cards in the box.",
+     "promptVi": "Hộp thời gian! Bỏ các thẻ ước mơ vào hộp.",
+     "seller": "🧑‍🏫",
+     "basket": "📦",
+     "stall": [
       {
-       "text": "Music."
+       "word": "Math",
+       "img": "➗",
+       "audio": "audio/w-math.mp3"
       },
       {
-       "text": "Maths."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "He wants to be a painter. What's his favourite subject?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "🖌️",
-     "choices": [
-      {
-       "text": "Art."
+       "word": "English",
+       "img": "🔤",
+       "audio": "audio/w-english.mp3"
       },
       {
-       "text": "Science."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
+       "word": "Science",
+       "img": "🔬",
+       "audio": "audio/w-science.mp3"
+      },
       {
-       "left": {
-        "img": "🎨"
-       },
-       "right": "Art",
+       "word": "Art",
+       "img": "🎨",
        "audio": "audio/w-art.mp3"
       },
       {
-       "left": {
-        "img": "🎵"
-       },
-       "right": "Music",
+       "word": "Music",
+       "img": "🎵",
        "audio": "audio/w-music.mp3"
       },
       {
-       "left": {
-        "img": "💡"
-       },
-       "right": "because",
-       "audio": "audio/w-because.mp3"
+       "word": "scientist",
+       "img": "🧑‍🔬",
+       "audio": "audio/w-scientist.mp3"
       },
       {
-       "left": {
-        "img": "⭐"
-       },
-       "right": "favourite",
-       "audio": "audio/w-favourite.mp3"
+       "word": "singer",
+       "img": "🎤",
+       "audio": "audio/w-singer.mp3"
+      },
+      {
+       "word": "painter",
+       "img": "🧑‍🎨",
+       "audio": "audio/w-painter.mp3"
+      },
+      {
+       "word": "doctor",
+       "img": "🧑‍⚕️",
+       "audio": "audio/w-doctor.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "I like Science because I want to be a scientist.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "Science",
+        "scientist"
+       ]
+      },
+      {
+       "say": "I love Music because I want to be a singer.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "Music",
+        "singer"
+       ]
+      },
+      {
+       "say": "I like Art and English. I want to be a painter.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "Art",
+        "English",
+        "painter"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-english.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Time capsule! Put the dream cards in the box.",
+     "promptVi": "Hộp thời gian! Bỏ các thẻ ước mơ vào hộp.",
+     "seller": "🧑‍🏫",
+     "basket": "📦",
+     "stall": [
       {
-       "img": "🔤"
+       "word": "engineer",
+       "img": "👷",
+       "audio": "audio/w-engineer.mp3"
       },
       {
-       "img": "➗"
+       "word": "writer",
+       "img": "✍️",
+       "audio": "audio/w-writer.mp3"
       },
       {
-       "img": "🔬"
+       "word": "astronaut",
+       "img": "🧑‍🚀",
+       "audio": "audio/w-astronaut.mp3"
+      },
+      {
+       "word": "calculator",
+       "img": "🧮",
+       "audio": "audio/w-calculator.mp3"
+      },
+      {
+       "word": "telescope",
+       "img": "🔭",
+       "audio": "audio/w-telescope.mp3"
+      },
+      {
+       "word": "guitar",
+       "img": "🎸",
+       "audio": "audio/w-guitar.mp3"
+      },
+      {
+       "word": "storybook",
+       "img": "📖",
+       "audio": "audio/w-storybook.mp3"
+      },
+      {
+       "word": "easel",
+       "img": "🖼️",
+       "audio": "audio/w-easel.mp3"
+      },
+      {
+       "word": "test tube",
+       "img": "🧪",
+       "audio": "audio/w-test-tube.mp3"
       }
      ],
-     "answer": 0
+     "orders": [
+      {
+       "say": "An astronaut looks through a telescope.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "astronaut",
+        "telescope"
+       ]
+      },
+      {
+       "say": "An engineer uses a calculator.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "engineer",
+        "calculator"
+       ]
+      },
+      {
+       "say": "I want to be a writer. I love my storybook and guitar.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "writer",
+        "storybook",
+        "guitar"
+       ]
+      }
+     ]
     }
    ]
   }
