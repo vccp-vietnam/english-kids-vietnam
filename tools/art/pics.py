@@ -7,7 +7,7 @@ cfg = json.load(open(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].starts
 force = set(sys.argv[sys.argv.index('--force') + 1].split(',')) if '--force' in sys.argv else set()
 os.makedirs(cfg['dir'], exist_ok=True)
 MODEL = os.environ.get('GEMINI_IMAGE_MODEL', 'gemini-2.5-flash-image')
-KEY = os.environ.get('GEMINI_API_KEY') or sys.exit('Chưa có khóa GEMINI_API_KEY trong GitHub Secrets')
+KEY = (os.environ.get('GEMINI_API_KEY') or sys.exit('Chưa có khóa GEMINI_API_KEY trong GitHub Secrets')).strip().strip('"\'')
 
 def fetch(prompt, seed):
     url = f'https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent'
@@ -28,6 +28,8 @@ def fetch(prompt, seed):
         except Exception as e:
             last = str(e) + (' ' + e.read().decode()[:300] if hasattr(e, 'read') else '')
         print('  lỗi', last, flush=True)
+        if 'API_KEY_INVALID' in last:
+            sys.exit('Khóa GEMINI_API_KEY sai, dừng (độ dài khóa: %d)' % len(KEY))
         time.sleep(15 * (i + 1))
     raise RuntimeError(last)
 
