@@ -627,109 +627,217 @@ M: go boating, cook, bake cookies, play board games, watch a movie, visit Grandm
 R: Chiều Chủ nhật hỏi con "What does our family do at the weekend?".
 
 ## 16 | Weather | Thời tiết | 🌦️ | weather
-W: sunny=nắng=☀️; rainy=mưa=🌧️; cloudy=nhiều mây=☁️; windy=có gió=🌬️; stormy=có bão=⛈️; hot=nóng=🥵; cold=lạnh=🥶; warm=ấm áp=🌤️
+K: sky=Weather=Thời tiết=🌦️; more=Sky and snow=Trời và tuyết=🌈; feel=How it feels=Cảm giác=🌡️; gear=Weather gear=Đồ theo thời tiết=☂️
+W: sunny=nắng=☀️=sky; rainy=mưa=🌧️=sky; cloudy=nhiều mây=☁️=sky; windy=có gió=🌬️=sky; stormy=có bão=⛈️=sky; snowy=có tuyết=🌨️=sky; rainbow=cầu vồng=🌈=more; lightning=tia chớp=⚡=more; fog=sương mù=🌫️=more; snowman=người tuyết=⛄=more; snowflake=bông tuyết=❄️=more; hot=nóng=🥵=feel; cold=lạnh=🥶=feel; warm=ấm áp=🌤️=feel; cool=mát mẻ=🍃=feel; thermometer=nhiệt kế=🌡️=feel; umbrella=cái ô=☂️=gear; raincoat=áo mưa=🧥=gear; boots=ủng=👢=gear; scarf=khăn quàng=🧣=gear; gloves=găng tay=🧤=gear
 P: What's the weather like today? – It's ___. | What's the weather like in ___? – It's ___ and ___.
 C: What's the weather like? What's the weather like? / It's sunny, it's sunny, let's ride a bike! / What's the weather like? Look at the sky! / It's rainy, it's rainy, stay home and dry!
-D: sam: What's the weather like today, Pu? = Hôm nay thời tiết thế nào Pu?
-D: pu: It's sunny and hot. = Trời nắng và nóng.
-D: sam: Let's go swimming! = Đi bơi thôi!
-D: pu: Wait! Look, it's cloudy now. = Đợi đã! Nhìn kìa, giờ trời nhiều mây.
-D: sam: Oh no! It's rainy! = Ôi không! Trời mưa rồi!
-O: What's the weather like today? | It's cold and windy.
-F: 🌧️ | It's ___ today. | rainy / sunny | 0
-F: 🥶 | It's ___ in winter. | cold / hot | 0
+CI: 🌦️ / ☀️🚲 / 👀🌈 / 🌧️🏠
+T: Pu and Lucky look outside before their class trip. = Pu và Lucky nhìn ra ngoài trước chuyến đi chơi của lớp. = 🚌🌦️
+D: sam: What's the weather like today, Pu? = Hôm nay thời tiết thế nào, Pu? = 🌦️
+D: pu: It's sunny and warm. = Trời nắng và ấm áp. = ☀️🌤️
+D: sam: What's the weather like in Hanoi? = Ở Hà Nội thời tiết thế nào? = 🗺️🌦️
+D: pu: It's cloudy and windy. Take your scarf. = Trời nhiều mây và có gió. Mang khăn quàng nhé. = ☁️🌬️🧣
+D: sam: Look! A rainbow in the sky! = Nhìn kìa! Cầu vồng trên trời! = 🌈
+D: pu: Now it's rainy. I have my umbrella. = Giờ trời mưa. Mình có cái ô. = 🌧️☂️
+D: sam: Take your raincoat and boots too. = Mang cả áo mưa và ủng nữa. = 🧥👢
+D: pu: It's stormy! I see lightning! = Trời có bão! Mình thấy tia chớp! = ⛈️⚡
+D: sam: Check the thermometer. It's cool today. = Xem nhiệt kế đi. Hôm nay trời mát. = 🌡️🍃
+D: pu: In summer it's hot. In winter it's cold. = Mùa hè trời nóng. Mùa đông trời lạnh. = 🥵🥶
+D: sam: It's snowy! Let's make a snowman. = Trời có tuyết! Làm người tuyết đi. = 🌨️⛄
+D: pu: Wear your gloves. Look at the snowflake! = Đeo găng tay vào. Nhìn bông tuyết kìa! = 🧤❄️
+D: sam: There's fog on the road. = Có sương mù trên đường. = 🌫️🛣️
+D: pu: Thank you for the weather report! = Cảm ơn bản tin thời tiết nhé! = 🙏
+L: It's snowy today. | 🌨️ | 🌧️ / ☁️
+L: Take your umbrella. | ☂️ | 🧥 / 🧣
+L: I need my gloves. | 🧤 | 🧣 / 🧦
+L: Look at the rainbow! | 🌈 | 🌤️ / ⚡
+L: It's very cold. | 🥶 | 🥵 / 🌤️
+O: What's the weather like in Sapa? | It's cold and foggy there. | Wear boots in the storm.
+F: ⛄ | We make a ___ in the snow. | snowman / rainbow | 0
+F: ☁️ | There are big gray clouds. It's ___. | cloudy / sunny | 0
+F: 🥵 | I drink water. It's very ___ today. | hot / cold | 0
 H: Đuôi "-y" /i/ | sunny, rainy, cloudy, windy: đuôi -y đọc /i/ rõ. | y:sunny:☀️, y:rainy:🌧️, y:windy:🌬️, n:sun:🌞, n:rain:☔, n:wind:💨
-S: pu: What's the weather like today? = Hỏi: Hôm nay thời tiết thế nào? = 🌦️
-S: sam: It's windy. = Trả lời: Trời có gió = 🌬️
-S: pu: It's hot and sunny. = Nói: Trời nóng và nắng = ☀️
-S: sam: It's cold today. = Nói: Hôm nay trời lạnh = 🥶
-G: What's the weather like? | ⛈️ | It's stormy. / It's sunny. | 0
-G: What's the weather like? | ☁️ | It's cloudy. / It's hot. | 0
+S: pu: What's the weather like in Da Nang? = Hỏi: Ở Đà Nẵng thời tiết thế nào? = 🏖️🌦️
+S: sam: It's hot and sunny. = Trả lời: Trời nóng và nắng = ☀️🥵
+S: pu: Is it stormy outside? = Hỏi: Bên ngoài có bão không? = ⛈️
+S: sam: No, it's windy and cloudy. = Trả lời: Không, trời có gió và nhiều mây = 🌬️☁️
+S: pu: I wear boots when it's rainy. = Nói: Mình đi ủng khi trời mưa = 👢🌧️
+S: sam: My Mom has a big umbrella. = Nói: Mẹ mình có một cái ô to = 👩☂️
+MP: Weather report! Put the cards on the TV screen. | Bản tin thời tiết! Đặt các thẻ lên màn hình TV nào. | 🧑‍💼 | 📺
+M: sunny, rainy, cloudy, windy, stormy, snowy, rainbow, lightning, fog | It's sunny and windy, so fly a kite. = sunny+windy; Look at the lightning in the stormy sky! = lightning+stormy; It's rainy, then sunny, and we see a rainbow. = rainy+sunny+rainbow
+M: hot, cold, warm, cool, thermometer, umbrella, raincoat, boots, scarf | Take an umbrella and a raincoat. = umbrella+raincoat; The thermometer says it's warm today. = thermometer+warm; Wear boots and a scarf when it's cold. = boots+scarf+cold
 R: Mỗi sáng nhìn trời hỏi con "What's the weather like today?".
 
+
 ## 17 | In the city | Trong thành phố | 🏙️ | in-the-city
-W: cinema=rạp chiếu phim=🎬; bakery=tiệm bánh=🥐; supermarket=siêu thị=🛒; museum=bảo tàng=🏛️; hospital=bệnh viện=🏥; bus stop=bến xe buýt=🚏; park=công viên=🌳
+K: shops=Shops=Cửa hàng=🏪; places=Places=Địa điểm=🏙️; street=On the street=Trên phố=🚦; getting=Getting around=Đi lại=🧭
+W: bakery=tiệm bánh=🥐=shops; supermarket=siêu thị=🛒=shops; bookstore=hiệu sách=📖=shops; pharmacy=hiệu thuốc=💊=shops; toy store=cửa hàng đồ chơi=🧸=shops; flower shop=tiệm hoa=💐=shops; cinema=rạp chiếu phim=🎬=places; museum=bảo tàng=🏛️=places; park=công viên=🌳=places; hospital=bệnh viện=🏥=places; bank=ngân hàng=🏦=places; post office=bưu điện=📮=places; bus stop=bến xe buýt=🚏=street; traffic light=đèn giao thông=🚦=street; crosswalk=vạch qua đường=🚸=street; bridge=cây cầu=🌉=street; fountain=đài phun nước=⛲=street; go straight=đi thẳng=⬆️=getting; turn left=rẽ trái=⬅️=getting; turn right=rẽ phải=➡️=getting; tourist=khách du lịch=🧳=getting; taxi=xe taxi=🚕=getting
 P: Where's the ___? – It's next to / opposite / between ___. | How can I get to ___? – Go straight. Turn left / right.
 C: Where's the cinema? Where's the park? / Go straight, turn left, before it's dark! / Next to the bakery, opposite the zoo! / In the city, there's so much to do!
-D: pu: Excuse me. Where's the museum? = Xin lỗi. Bảo tàng ở đâu ạ?
-D: sam: It's next to the park. = Ở cạnh công viên.
-D: pu: How can I get there? = Làm sao để đến đó?
-D: sam: Go straight and turn left. = Đi thẳng rồi rẽ trái.
-D: pu: Thank you! = Cảm ơn bạn!
-O: Where's the bakery? | Go straight and turn right.
-F: 🥐 | The ___ is next to the bank. | bakery / bus stop | 0
-F: ⬅️ | Go straight and turn ___. | left / right | 0
+CI: 🎬🌳 / ⬆️⬅️🌙 / 🥐🦁 / 🏙️
+T: Pu and Lucky visit a big city with a map. = Pu và Lucky tham quan một thành phố lớn với tấm bản đồ. = 🗺️🏙️
+D: sam: Excuse me. Where's the bakery? = Xin lỗi. Tiệm bánh ở đâu ạ? = 🥐
+D: pu: It's next to the bookstore. = Ở cạnh hiệu sách. = 🥐📖
+D: sam: Where's the toy store? = Cửa hàng đồ chơi ở đâu? = 🧸
+D: pu: It's opposite the flower shop. = Ở đối diện tiệm hoa. = 🧸💐
+D: sam: How can I get to the museum? = Làm sao để đến bảo tàng? = 🏛️
+D: pu: Go straight. Turn left at the traffic light. = Đi thẳng. Rẽ trái ở chỗ đèn giao thông. = ⬆️⬅️🚦
+D: sam: Is the bank near the bus stop? = Ngân hàng gần bến xe buýt phải không? = 🏦🚏
+D: pu: Yes. The post office is next to it. = Đúng. Bưu điện ở cạnh đó. = 📮🏦
+D: sam: I need the pharmacy. Where is it? = Mình cần hiệu thuốc. Nó ở đâu? = 💊
+D: pu: Turn right at the crosswalk. = Rẽ phải ở vạch qua đường. = ➡️🚸
+D: sam: The hospital is between the bridge and the park. = Bệnh viện ở giữa cây cầu và công viên. = 🏥🌉🌳
+D: pu: Tourists take photos at the fountain. = Du khách chụp ảnh ở đài phun nước. = 🧳⛲
+D: sam: Let's take a taxi to the supermarket. = Đi taxi đến siêu thị đi. = 🚕🛒
+D: pu: Then we go to the cinema. Thank you! = Rồi mình đi rạp chiếu phim. Cảm ơn bạn! = 🎬🙏
+L: Turn right here. | ➡️ | ⬅️ / ⬆️
+L: Look at the fountain! | ⛲ | 🌉 / 🌳
+L: I take a taxi. | 🚕 | 🚌 / 🚓
+L: Wait at the crosswalk. | 🚸 | 🚦 / 🚏
+L: Buy a toy there. | 🧸 | 💐 / 🥐
+O: Where's the flower shop? | It's opposite the supermarket. | Turn left at the bridge.
+F: 🥐 | I buy bread at the ___. | bakery / bookstore | 0
+F: 🚦 | Stop at the traffic ___. | light / stop | 0
+F: ⬅️ | Go straight and turn ___ at the bank. | left / right | 0
 H: Âm /ɪ/ và /i/ | city, cinema /ɪ/ ngắn; street, feet /i/ dài. | i:city:🏙️, i:cinema:🎬, i:hospital:🏥, ee:street:🛣️, ee:sweet:🍬, ee:sea:🌊
-S: pu: Where's the hospital? = Hỏi: Bệnh viện ở đâu? = 🏥
-S: sam: It's opposite the park. = Trả lời: Ở đối diện công viên = 🌳
-S: pu: How can I get to the cinema? = Hỏi: Đến rạp phim bằng cách nào? = 🎬
-S: sam: Go straight and turn left. = Chỉ đường: Đi thẳng rồi rẽ trái = ⬅️
-G: Where can you buy bread? | 🍞 | At the bakery. / At the museum. | 0
-G: Where can you watch a film? | 🍿 | At the cinema. / At the bus stop. | 0
+S: pu: Where's the pharmacy? = Hỏi: Hiệu thuốc ở đâu? = 💊
+S: sam: It's next to the bank. = Trả lời: Ở cạnh ngân hàng = 🏦💊
+S: pu: How can I get to the park? = Hỏi: Đến công viên bằng cách nào? = 🌳
+S: sam: Go straight. Turn right. = Chỉ đường: Đi thẳng. Rẽ phải. = ⬆️➡️
+S: pu: The tourists are at the fountain. = Nói: Các du khách ở đài phun nước = 🧳⛲
+S: sam: The bus stop is opposite the museum. = Nói: Bến xe buýt ở đối diện bảo tàng = 🚏🏛️
+MP: City guidebook! Add the cards to the book. | Quyển sách hướng dẫn thành phố! Thêm các thẻ vào sách nào. | 💁 | 📘
+M: bakery, supermarket, bookstore, pharmacy, toy store, flower shop, cinema, museum, park | Buy bread at the bakery and a book at the bookstore. = bakery+bookstore; The toy store is by the flower shop. = toy store+flower shop; Visit the museum, then the park and the cinema. = museum+park+cinema
+M: hospital, bank, post office, bus stop, traffic light, crosswalk, bridge, fountain, taxi | The bank is near the bridge. = bank+bridge; Wait at the traffic light and the crosswalk. = traffic light+crosswalk; The post office is by the fountain, near the bus stop. = post office+fountain+bus stop
 R: Khi đi đường, nhờ con chỉ "Turn left! Turn right! Go straight!".
 
+
 ## 18 | At the shopping centre | Ở trung tâm mua sắm | 🛍️ | shopping-centre
-W: T-shirt=áo phông=👕; jacket=áo khoác=🧥; jeans=quần bò=👖; skirt=chân váy=👗; shoes=giày=👟; socks=tất=🧦; hat=mũ=🧢
+K: clothes=Clothes=Quần áo=👕; wear=Wear and carry=Mang theo=👜; counter=At the counter=Ở quầy=💵
+W: T-shirt=áo phông=👕=clothes; shirt=áo sơ mi=👔=clothes; jacket=áo khoác=🧥=clothes; jeans=quần bò=👖=clothes; shorts=quần short=🩳=clothes; skirt=chân váy=👗=clothes; shoes=giày=👟=wear; socks=tất=🧦=wear; sandals=dép quai hậu=🩴=wear; hat=mũ=🧢=wear; bag=cái túi=👜=wear; ring=nhẫn=💍=wear; purse=cái ví=👛=wear; price tag=nhãn giá=🏷️=counter; money=tiền=💵=counter; receipt=hóa đơn=🧾=counter; cashier=thu ngân=🧑‍💼=counter; size=cỡ=📏=counter; sale=giảm giá=💲=counter
 P: How much is the ___? – It's ___ dong. | How much are the ___? – They're ___ dong.
 C: How much is the T-shirt? Fifty thousand dong! / How much are the shoes? Let's sing a song! / A jacket, a skirt, a hat for me! / Shopping, shopping, one, two, three!
-D: sam: Can I help you? = Mình giúp gì được bạn?
-D: pu: Yes. How much is this T-shirt? = Vâng. Cái áo phông này bao nhiêu tiền?
-D: sam: It's ninety thousand dong. = Chín mươi nghìn đồng.
-D: pu: And how much are these shoes? = Còn đôi giày này bao nhiêu?
-D: sam: They're two hundred thousand dong. = Hai trăm nghìn đồng.
-D: pu: OK. I'll take the T-shirt. = Được. Mình lấy áo phông.
-O: How much is the jacket? | They're fifty thousand dong.
+CI: 👕💵 / 👟🎶 / 🧥👗🧢 / 🛍️
+T: Pu and Lucky go shopping at the mall. = Pu và Lucky đi mua sắm ở trung tâm thương mại. = 🏬🛍️
+D: sam: Hello! Can I help you? = Xin chào! Tôi giúp gì được bạn? = 🛍️
+D: pu: Yes. I need a T-shirt and shorts. = Vâng. Mình cần một áo phông và quần short. = 👕🩳
+D: sam: What size are you? = Bạn mặc cỡ nào? = 📏
+D: pu: Medium. How much is this shirt? = Cỡ vừa. Cái áo sơ mi này bao nhiêu? = 👔
+D: sam: It's sixty thousand dong. = Sáu mươi nghìn đồng. = 💵
+D: pu: And how much are the jeans? = Còn quần bò bao nhiêu? = 👖
+D: sam: They're on sale. Look at the price tag. = Đang giảm giá. Xem nhãn giá nhé. = 💲🏷️
+D: pu: How much are these sandals? = Đôi dép này bao nhiêu? = 🩴
+D: sam: They're ninety thousand dong. = Chín mươi nghìn đồng. = 🩴💵
+D: pu: I'll take the skirt and the jacket. = Mình lấy chân váy và áo khoác. = 👗🧥
+D: sam: Do you need shoes, socks or a hat? = Bạn cần giày, tất hay mũ không? = 👟🧦🧢
+D: pu: Yes, a hat and a bag, please. = Vâng, cho mình mũ và túi. = 🧢👜
+D: pu: Here's my money. Where's the cashier? = Tiền của mình đây. Thu ngân ở đâu? = 💵🧑‍💼
+D: sam: I'm the cashier. Here's your receipt. = Mình là thu ngân. Hóa đơn của bạn đây. = 🧾
+L: I want the jeans. | 👖 | 🩳 / 👗
+L: Put on your sandals. | 🩴 | 👟 / 🧦
+L: Here's the receipt. | 🧾 | 🏷️ / 💵
+L: Look at the ring! | 💍 | 👛 / 💵
+L: I need a hat. | 🧢 | 👜 / 👓
+O: How much is the purse? | It's eighty thousand dong. | The shoes are on sale.
+F: 👕 | How ___ is the T-shirt? | much / many | 0
 F: 👟 | How much ___ the shoes? | are / is | 0
-F: 🧥 | How much is the ___? | jacket / jeans | 0
+F: 🏷️ | Look at the ___. It says forty thousand. | price tag / ring | 0
 H: Âm /dʒ/ và /ʃ/ | jacket, jeans /dʒ/ rung; shoes, shirt /ʃ/ không rung. | j:jacket:🧥, j:jeans:👖, j:juice:🧃, sh:shoes:👟, sh:shirt:👔, sh:shop:🏪
-S: pu: How much is the hat? = Hỏi: Cái mũ bao nhiêu tiền? = 🧢
-S: sam: It's thirty thousand dong. = Trả lời: Ba mươi nghìn đồng = 💵
-S: pu: How much are the socks? = Hỏi: Đôi tất bao nhiêu? = 🧦
-S: sam: Can I help you? = Hỏi khách: Tôi giúp gì được? = 🙋
-G: How much is the skirt? | 👗 50.000đ | It's fifty thousand dong. / It's fifteen thousand dong. | 0
-G: What does she want to buy? | 👧👖 | Jeans. / A jacket. | 0
+S: pu: Can I help you? = Hỏi khách: Tôi giúp gì được ạ? = 🛍️
+S: sam: I need a skirt. = Nói: Mình cần một chiếc chân váy = 👗
+S: pu: What size? Medium? = Hỏi: Cỡ nào? Cỡ vừa? = 📏
+S: sam: How much are the socks? = Hỏi: Đôi tất bao nhiêu? = 🧦
+S: pu: They're twenty thousand dong. = Trả lời: Hai mươi nghìn đồng = 🧦💵
+S: sam: I like this purse. = Nói: Mình thích cái ví này = 👛
+MP: Window display! Put the cards in the shop. | Trưng bày cửa kính! Đặt các thẻ vào cửa hàng nào. | 🧑‍🎨 | 🏬
+M: T-shirt, shirt, jacket, jeans, shorts, skirt, shoes, socks, sandals | I need a T-shirt and shorts for camp. = T-shirt+shorts; She wears a shirt and jeans. = shirt+jeans; Wear shoes and socks, not sandals. = shoes+socks+sandals
+M: hat, bag, ring, purse, price tag, money, receipt, size, sale | The hat has a price tag. = hat+price tag; The ring is in the purse. = ring+purse; The bag is on sale, but check the size. = bag+sale+size
 R: Chơi bán hàng: con làm người bán hỏi "Can I help you?", bố mẹ hỏi "How much is …?".
 
+
 ## 19 | The animal world | Thế giới động vật | 🦘 | animal-world
-W: crocodile=cá sấu=🐊; giraffe=hươu cao cổ=🦒; hippo=hà mã=🦛; kangaroo=chuột túi=🦘; lion=sư tử=🦁; zebra=ngựa vằn=🦓; elephant=con voi=🐘
+K: savanna=Savanna=Thảo nguyên=🌅; jungle=Jungle=Rừng rậm=🌴; water=Water animals=Dưới nước=🌊; more=More animals=Con vật khác=🐾
+W: lion=sư tử=🦁=savanna; zebra=ngựa vằn=🦓=savanna; giraffe=hươu cao cổ=🦒=savanna; elephant=con voi=🐘=savanna; rhino=tê giác=🦏=savanna; hippo=hà mã=🦛=savanna; monkey=con khỉ=🐒=jungle; tiger=con hổ=🐅=jungle; parrot=con vẹt=🦜=jungle; snake=con rắn=🐍=jungle; gorilla=khỉ đột=🦍=jungle; crocodile=cá sấu=🐊=water; dolphin=cá heo=🐬=water; shark=cá mập=🦈=water; whale=cá voi=🐳=water; turtle=con rùa=🐢=water; penguin=chim cánh cụt=🐧=water; kangaroo=chuột túi=🦘=more; koala=gấu túi=🐨=more; panda=gấu trúc=🐼=more; camel=lạc đà=🐪=more; bear=con gấu=🐻=more
 P: What animal do you like? – I like ___s. | Why do you like them? – Because they can ___.
 C: What animal do you like? I like kangaroos! / They can jump, they can jump, look at their shoes! / What animal do you like? I like crocodiles! / They can swim, they can swim, for miles and miles!
-D: pu: What animal do you like, Lucky? = Lucky thích con vật nào?
-D: sam: I like kangaroos. = Mình thích chuột túi.
-D: pu: Why do you like them? = Sao bạn thích chúng?
-D: sam: Because they can jump very high. = Vì chúng nhảy rất cao.
-D: sam: What about you? = Còn bạn?
-D: pu: I like elephants. They're big and friendly. = Mình thích voi. Chúng to và thân thiện.
-O: What animal do you like? | They can run fast.
-F: 🦘 | Kangaroos can ___. | jump / fly | 0
-F: 🐊 | I like ___. | crocodiles / zebras | 0
+CI: 🦘 / 🦘👟 / 🐊 / 🐊🏊
+T: Pu and Lucky visit the zoo on a school trip. = Pu và Lucky đi sở thú trong chuyến đi chơi của lớp. = 🦁🚌
+D: sam: What animal do you like, Pu? = Pu thích con vật nào? = 🐾
+D: pu: I like monkeys. They can climb trees. = Mình thích khỉ. Chúng biết leo cây. = 🐒🌳
+D: sam: Why do you like them? = Sao bạn thích chúng? = 🐒
+D: pu: Because they can swing and jump. = Vì chúng biết đu và nhảy. = 🐒
+D: sam: I like kangaroos. They can jump high. = Mình thích chuột túi. Chúng nhảy cao. = 🦘
+D: pu: Look at the giraffe! It's very tall. = Nhìn hươu cao cổ kìa! Nó rất cao. = 🦒
+D: sam: Zebras can run fast. = Ngựa vằn chạy nhanh. = 🦓
+D: pu: Penguins can't fly, but they can swim. = Chim cánh cụt không bay được nhưng biết bơi. = 🐧🏊
+D: sam: Dolphins and whales can swim too. = Cá heo và cá voi cũng biết bơi. = 🐬🐳
+D: pu: A crocodile and a hippo are in the river. = Cá sấu và hà mã ở dưới sông. = 🐊🦛
+D: sam: Pandas eat bamboo. Koalas sleep a lot. = Gấu trúc ăn tre. Gấu túi ngủ nhiều. = 🐼🐨
+D: pu: Look! A snake near the parrot. = Nhìn kìa! Một con rắn gần con vẹt. = 🐍🦜
+D: sam: Tigers and bears are strong. = Hổ và gấu rất khỏe. = 🐅🐻
+D: pu: Camels, turtles and gorillas are here too. = Lạc đà, rùa và khỉ đột cũng ở đây. = 🐪🐢🦍
+L: Look at the elephant! | 🐘 | 🦛 / 🦏
+L: I like sharks. | 🦈 | 🐬 / 🐳
+L: A lion can run fast. | 🦁 | 🐅 / 🐆
+L: Rhinos have a big horn. | 🦏 | 🐘 / 🦛
+L: The turtle is slow. | 🐢 | 🐊 / 🐍
+O: Why do you like dolphins? | Because they can swim fast. | They are very smart.
+F: 🐊 | Crocodiles can ___. | swim / fly | 0
+F: 🦘 | I like ___ because they can jump. | kangaroos / sharks | 0
+F: 🐘 | The ___ has a long trunk. | elephant / giraffe | 0
 H: Số nhiều /z/ | lions, zebras, kangaroos đọc /z/ ở cuối. | one:lion:🦁, one:zebra:🦓, one:hippo:🦛, many:lions:🦁🦁, many:zebras:🦓🦓, many:hippos:🦛🦛
-S: pu: What animal do you like? = Hỏi: Bạn thích con vật nào? = ❓
-S: sam: I like giraffes. = Trả lời: Mình thích hươu cao cổ = 🦒
-S: pu: Why do you like them? = Hỏi: Sao bạn thích chúng? = 💭
-S: sam: Because they can swim. = Trả lời: Vì chúng biết bơi = 🏊
-G: What can a crocodile do? | 🐊 | It can swim. / It can fly. | 0
-G: Which animal is very tall? | 🦒 | The giraffe. / The hippo. | 0
+S: pu: What animal do you like? = Hỏi: Bạn thích con vật nào? = 🐾
+S: sam: I like koalas. = Trả lời: Mình thích gấu túi = 🐨
+S: pu: Why do you like koalas? = Hỏi: Sao bạn thích gấu túi? = 🐨❓
+S: sam: Because they can climb trees. = Trả lời: Vì chúng biết leo cây = 🌳🐨
+S: pu: Sharks can swim very fast. = Nói: Cá mập bơi rất nhanh = 🦈🏊
+S: sam: Rhinos are big and strong. = Nói: Tê giác to và khỏe = 🦏
+MP: Animal stickers! Stick them in the zoo book. | Hình dán con vật! Dán vào quyển sổ sở thú nào. | 👧 | 📒
+M: lion, zebra, giraffe, elephant, rhino, hippo, monkey, tiger, parrot | Lions and tigers are big cats. = lion+tiger; The zebra and the giraffe walk with an elephant. = zebra+giraffe+elephant; A rhino and a hippo are in the mud. = rhino+hippo
+M: crocodile, dolphin, shark, whale, turtle, penguin, kangaroo, koala, panda | A crocodile and a turtle are in the river. = crocodile+turtle; The dolphin, the shark and the whale swim in the sea. = dolphin+shark+whale; The penguin and the kangaroo are at the zoo. = penguin+kangaroo
 R: Xem phim tài liệu về động vật, hỏi "What animal do you like? Why?".
 
+
 ## 20 | At summer camp | Ở trại hè | ⛺ | summer-camp
-W: summer camp=trại hè=⛺; campfire=lửa trại=🔥; tent=lều=🏕️; sing songs=hát=🎤; tell stories=kể chuyện=📖; dance=nhảy múa=💃; play games=chơi trò chơi=🎲
+K: camp=Camp stuff=Đồ ở trại=⛺; fun=Camp fun=Hoạt động=🎤; nature=Nature=Thiên nhiên=🌲; food=Camp food=Đồ ăn=🌭
+W: summer camp=trại hè=⛺=camp; campfire=lửa trại=🔥=camp; tent=lều=🏕️=camp; flashlight=đèn pin=🔦=camp; compass=la bàn=🧭=camp; counselor=người hướng dẫn trại=🧑‍🏫=camp; sing songs=hát=🎤=fun; tell stories=kể chuyện=📖=fun; dance=nhảy múa=💃=fun; play games=chơi trò chơi=🎲=fun; make crafts=làm đồ thủ công=✂️=fun; ride a horse=cưỡi ngựa=🏇=fun; forest=khu rừng=🌲=nature; stars=những ngôi sao=🌟=nature; moon=mặt trăng=🌙=nature; butterfly=con bướm=🦋=nature; canoe=xuồng=🛶=nature; hot dog=xúc xích kẹp bánh=🌭=food; sandwich=bánh sandwich=🥪=food; corn=bắp ngô=🌽=food; apple=quả táo=🍎=food; pancake=bánh kếp=🥞=food
 P: What are you doing? – We're ___ing. | What are they doing? – They're ___ing.
 C: At summer camp, what are we doing? / We're singing songs, we're dancing, we're moving! / Around the campfire, telling stories at night! / Summer camp, summer camp, what a delight!
-D: pu: Hello, Lucky! Where are you? = Chào Lucky! Bạn đang ở đâu?
-D: sam: I'm at summer camp. = Mình đang ở trại hè.
-D: pu: What are you doing? = Bạn đang làm gì?
-D: sam: We're dancing around the campfire. = Bọn mình đang nhảy quanh lửa trại.
-D: pu: What are your friends doing? = Các bạn của bạn đang làm gì?
-D: sam: They're telling stories. = Họ đang kể chuyện.
-O: What are you doing? | They're singing songs.
-F: 🏕️ | We're putting up a ___. | tent / campfire | 0
-F: 💃 | They're ___. | dancing / dance | 0
+CI: ⛺🎤 / 🎤💃 / 🔥📖 / ⛺🌟
+T: Pu calls Lucky on the first night of camp. = Pu gọi điện cho Lucky vào đêm đầu tiên của trại. = 📱⛺
+D: pu: Hi, Lucky! Are you at summer camp? = Chào Lucky! Bạn đang ở trại hè à? = ⛺
+D: sam: Yes! We're putting up our tent. = Ừ! Bọn mình đang dựng lều. = 🏕️
+D: pu: What are you doing now? = Giờ bạn đang làm gì? = 🏕️
+D: sam: I'm checking my flashlight and compass. = Mình đang kiểm tra đèn pin và la bàn. = 🔦🧭
+D: pu: What are the others doing? = Các bạn khác đang làm gì? = 👫
+D: sam: They're singing songs around the campfire. = Họ đang hát quanh lửa trại. = 🎤🔥
+D: pu: Is the counselor telling stories? = Người hướng dẫn đang kể chuyện à? = 🧑‍🏫📖
+D: sam: Yes, and some kids are dancing. = Ừ, và vài bạn đang nhảy múa. = 💃
+D: pu: Are they playing games? = Họ đang chơi trò chơi à? = 🎲
+D: sam: No, they're making crafts. = Không, họ đang làm đồ thủ công. = ✂️
+D: pu: Is anyone riding a horse? = Có ai đang cưỡi ngựa không? = 🏇
+D: sam: Yes! And we're eating hot dogs and corn. = Có! Và bọn mình đang ăn xúc xích và bắp. = 🌭🌽
+D: pu: Look at the butterfly in the forest! = Nhìn con bướm trong rừng kìa! = 🦋🌲
+D: sam: Tonight we watch the stars and moon. = Tối nay bọn mình ngắm sao và trăng. = 🌟🌙
+L: Put up the tent. | 🏕️ | 🌲 / 🔥
+L: We're riding a horse. | 🏇 | 🚴 / 🛶
+L: I'm eating a pancake. | 🥞 | 🍞 / 🥪
+L: Look at the butterfly! | 🦋 | 🐝 / 🐛
+L: They're paddling the canoe. | 🛶 | 🚣 / ⛵
+O: What's the counselor doing? | She's making pancakes. | We're eating apples and sandwiches.
+F: 🧭 | We find the way with a ___. | compass / pancake | 0
+F: 🌽 | I'm eating ___ at lunch. | corn / canoe | 0
+F: 🎲 | They're ___ games. | playing / play | 0
 H: Âm /æ/ và /ɛ/ | camp, dance /æ/ mở miệng rộng; tent, tell /ɛ/. | ae:camp:⛺, ae:dance:💃, ae:hat:👒, e:tent:🏕️, e:tell:📖, e:red:🔴
 S: pu: What are you doing? = Hỏi: Các bạn đang làm gì? = ❓
-S: sam: We're singing songs. = Trả lời: Bọn mình đang hát = 🎤
+S: sam: We're making crafts. = Trả lời: Bọn mình đang làm đồ thủ công = ✂️
 S: pu: What are they doing? = Hỏi: Họ đang làm gì? = 👫
-S: sam: They're playing games. = Trả lời: Họ đang chơi trò chơi = 🎲
-G: What are they doing? | 🔥💃 | They're dancing around the campfire. / They're swimming. | 0
-G: What are they doing? | 📖 | They're telling stories. / They're singing. | 0
+S: sam: They're riding a horse. = Trả lời: Họ đang cưỡi ngựa = 🏇
+S: pu: I'm using my flashlight. = Nói: Mình đang dùng đèn pin = 🔦
+S: sam: Look at the moon and the stars! = Nói: Nhìn mặt trăng và các ngôi sao kìa! = 🌙🌟
+MP: Camp T-shirt! Put the pictures on the shirt. | Thiết kế áo trại hè! Đặt các hình lên chiếc áo nào. | 👩‍🎨 | 👕
+M: summer camp, campfire, tent, flashlight, compass, counselor, sing songs, tell stories, dance | We sing songs around the campfire. = sing songs+campfire; The counselor tells stories in the tent. = counselor+tell stories+tent; Dance and tell stories at camp. = dance+tell stories
+M: play games, make crafts, ride a horse, forest, canoe, hot dog, sandwich, corn, pancake | We play games and make crafts. = play games+make crafts; Ride a horse to the forest. = ride a horse+forest; Have a hot dog, a sandwich and corn. = hot dog+sandwich+corn
 R: Hỏi con "What are you doing?" khi con đang chơi cùng bạn; kể về trại hè của bố mẹ.
+
+
