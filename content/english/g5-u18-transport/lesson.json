@@ -12,56 +12,235 @@
    "vi": "xe buýt",
    "img": "🚌",
    "audio": "audio/w-bus.mp3",
-   "tags": []
-  },
-  {
-   "word": "train",
-   "vi": "tàu hỏa",
-   "img": "🚆",
-   "audio": "audio/w-train.mp3",
-   "tags": []
-  },
-  {
-   "word": "plane",
-   "vi": "máy bay",
-   "img": "✈️",
-   "audio": "audio/w-plane.mp3",
-   "tags": []
-  },
-  {
-   "word": "boat",
-   "vi": "thuyền",
-   "img": "⛵",
-   "audio": "audio/w-boat.mp3",
-   "tags": []
+   "tags": [
+    "road"
+   ]
   },
   {
    "word": "taxi",
    "vi": "xe taxi",
    "img": "🚕",
    "audio": "audio/w-taxi.mp3",
-   "tags": []
+   "tags": [
+    "road"
+   ]
   },
   {
    "word": "motorbike",
    "vi": "xe máy",
    "img": "🏍️",
    "audio": "audio/w-motorbike.mp3",
-   "tags": []
+   "tags": [
+    "road"
+   ]
+  },
+  {
+   "word": "cyclo",
+   "vi": "xe xích lô",
+   "img": "🛺",
+   "audio": "audio/w-cyclo.mp3",
+   "tags": [
+    "road"
+   ]
+  },
+  {
+   "word": "electric bike",
+   "vi": "xe đạp điện",
+   "img": "🚲",
+   "audio": "audio/w-electric-bike.mp3",
+   "tags": [
+    "road"
+   ]
+  },
+  {
+   "word": "train",
+   "vi": "tàu hỏa",
+   "img": "🚆",
+   "audio": "audio/w-train.mp3",
+   "tags": [
+    "rail"
+   ]
+  },
+  {
+   "word": "subway",
+   "vi": "tàu điện ngầm",
+   "img": "🚇",
+   "audio": "audio/w-subway.mp3",
+   "tags": [
+    "rail"
+   ]
+  },
+  {
+   "word": "tram",
+   "vi": "tàu điện",
+   "img": "🚋",
+   "audio": "audio/w-tram.mp3",
+   "tags": [
+    "rail"
+   ]
+  },
+  {
+   "word": "plane",
+   "vi": "máy bay",
+   "img": "✈️",
+   "audio": "audio/w-plane.mp3",
+   "tags": [
+    "rail"
+   ]
+  },
+  {
+   "word": "boat",
+   "vi": "chiếc thuyền",
+   "img": "⛵",
+   "audio": "audio/w-boat.mp3",
+   "tags": [
+    "rail"
+   ]
+  },
+  {
+   "word": "ferry",
+   "vi": "phà",
+   "img": "⛴️",
+   "audio": "audio/w-ferry.mp3",
+   "tags": [
+    "rail"
+   ]
+  },
+  {
+   "word": "cable car",
+   "vi": "cáp treo",
+   "img": "🚠",
+   "audio": "audio/w-cable-car.mp3",
+   "tags": [
+    "rail"
+   ]
+  },
+  {
+   "word": "station",
+   "vi": "nhà ga",
+   "img": "🚉",
+   "audio": "audio/w-station.mp3",
+   "tags": [
+    "trip"
+   ]
+  },
+  {
+   "word": "helmet",
+   "vi": "mũ bảo hiểm",
+   "img": "⛑️",
+   "audio": "audio/w-helmet.mp3",
+   "tags": [
+    "trip"
+   ]
+  },
+  {
+   "word": "crosswalk",
+   "vi": "vạch qua đường",
+   "img": "🚸",
+   "audio": "audio/w-crosswalk.mp3",
+   "tags": [
+    "trip"
+   ]
+  },
+  {
+   "word": "journey",
+   "vi": "chuyến đi",
+   "img": "🧳",
+   "audio": "audio/w-journey.mp3",
+   "tags": [
+    "trip"
+   ]
+  },
+  {
+   "word": "traffic jam",
+   "vi": "tắc đường",
+   "img": "🚗",
+   "audio": "audio/w-traffic-jam.mp3",
+   "tags": [
+    "trip"
+   ]
   },
   {
    "word": "on foot",
    "vi": "đi bộ",
    "img": "🚶",
    "audio": "audio/w-on-foot.mp3",
-   "tags": []
+   "tags": [
+    "how"
+   ]
+  },
+  {
+   "word": "fast",
+   "vi": "nhanh",
+   "img": "💨",
+   "audio": "audio/w-fast.mp3",
+   "tags": [
+    "how"
+   ]
+  },
+  {
+   "word": "slow",
+   "vi": "chậm",
+   "img": "🐌",
+   "audio": "audio/w-slow.mp3",
+   "tags": [
+    "how"
+   ]
+  },
+  {
+   "word": "safe",
+   "vi": "an toàn",
+   "img": "🛡️",
+   "audio": "audio/w-safe.mp3",
+   "tags": [
+    "how"
+   ]
+  },
+  {
+   "word": "dangerous",
+   "vi": "nguy hiểm",
+   "img": "⚠️",
+   "audio": "audio/w-dangerous.mp3",
+   "tags": [
+    "how"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "road",
+   "name": "On the road",
+   "vi": "Trên đường bộ",
+   "img": "🚦",
+   "audio": "audio/k-on-the-road.mp3"
+  },
+  {
+   "id": "rail",
+   "name": "Rail, air, water",
+   "vi": "Ray, trời, nước",
+   "img": "✈️",
+   "audio": "audio/k-rail-air-water.mp3"
+  },
+  {
+   "id": "trip",
+   "name": "On the trip",
+   "vi": "Trên chuyến đi",
+   "img": "🧳",
+   "audio": "audio/k-on-the-trip.mp3"
+  },
+  {
+   "id": "how",
+   "name": "How we go",
+   "vi": "Cách đi",
+   "img": "🚶",
+   "audio": "audio/k-how-we-go.mp3"
   }
  ],
  "patterns": [
   "How do you get to ___? – By ___. / On foot.",
   "How did you go to ___? – I went by ___."
  ],
- "review": "Mỗi lần đi đâu, hỏi con \"How do we get there?\" để con nói \"By car / By motorbike\".",
+ "review": "Mỗi lần đi đâu, hỏi con \"How do we get there?\" để con nói \"By bus / By taxi / On foot\".",
  "steps": [
   {
    "kind": "warmup",
@@ -75,6 +254,12 @@
      "How do you get to Ha Noi? By train, no fuss!",
      "By plane, by boat, by taxi too!",
      "On foot, on foot, how about you?"
+    ],
+    "imgs": [
+     "🚌",
+     "🚆",
+     "✈️⛵🚕",
+     "🚶"
     ]
    }
   },
@@ -85,63 +270,7 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-bus",
-     "type": "flashcard",
-     "word": "bus",
-     "vi": "xe buýt",
-     "img": "🚌",
-     "audio": "audio/w-bus.mp3"
-    },
-    {
-     "id": "fc-train",
-     "type": "flashcard",
-     "word": "train",
-     "vi": "tàu hỏa",
-     "img": "🚆",
-     "audio": "audio/w-train.mp3"
-    },
-    {
-     "id": "fc-plane",
-     "type": "flashcard",
-     "word": "plane",
-     "vi": "máy bay",
-     "img": "✈️",
-     "audio": "audio/w-plane.mp3"
-    },
-    {
-     "id": "fc-boat",
-     "type": "flashcard",
-     "word": "boat",
-     "vi": "thuyền",
-     "img": "⛵",
-     "audio": "audio/w-boat.mp3"
-    },
-    {
-     "id": "fc-taxi",
-     "type": "flashcard",
-     "word": "taxi",
-     "vi": "xe taxi",
-     "img": "🚕",
-     "audio": "audio/w-taxi.mp3"
-    },
-    {
-     "id": "fc-motorbike",
-     "type": "flashcard",
-     "word": "motorbike",
-     "vi": "xe máy",
-     "img": "🏍️",
-     "audio": "audio/w-motorbike.mp3"
-    },
-    {
-     "id": "fc-on-foot",
-     "type": "flashcard",
-     "word": "on foot",
-     "vi": "đi bộ",
-     "img": "🚶",
-     "audio": "audio/w-on-foot.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-road",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -155,6 +284,35 @@
       },
       {
        "left": {
+        "img": "🚕"
+       },
+       "right": "taxi",
+       "audio": "audio/w-taxi.mp3"
+      },
+      {
+       "left": {
+        "img": "🏍️"
+       },
+       "right": "motorbike",
+       "audio": "audio/w-motorbike.mp3"
+      },
+      {
+       "left": {
+        "img": "🛺"
+       },
+       "right": "cyclo",
+       "audio": "audio/w-cyclo.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-rail",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
         "img": "🚆"
        },
        "right": "train",
@@ -162,57 +320,174 @@
       },
       {
        "left": {
+        "img": "🚇"
+       },
+       "right": "subway",
+       "audio": "audio/w-subway.mp3"
+      },
+      {
+       "left": {
+        "img": "🚋"
+       },
+       "right": "tram",
+       "audio": "audio/w-tram.mp3"
+      },
+      {
+       "left": {
         "img": "✈️"
        },
        "right": "plane",
        "audio": "audio/w-plane.mp3"
-      },
-      {
-       "left": {
-        "img": "⛵"
-       },
-       "right": "boat",
-       "audio": "audio/w-boat.mp3"
       }
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-trip",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚉"
+       },
+       "right": "station",
+       "audio": "audio/w-station.mp3"
+      },
+      {
+       "left": {
+        "img": "⛑️"
+       },
+       "right": "helmet",
+       "audio": "audio/w-helmet.mp3"
+      },
+      {
+       "left": {
+        "img": "🚸"
+       },
+       "right": "crosswalk",
+       "audio": "audio/w-crosswalk.mp3"
+      },
+      {
+       "left": {
+        "img": "🧳"
+       },
+       "right": "journey",
+       "audio": "audio/w-journey.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-how",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚶"
+       },
+       "right": "on foot",
+       "audio": "audio/w-on-foot.mp3"
+      },
+      {
+       "left": {
+        "img": "💨"
+       },
+       "right": "fast",
+       "audio": "audio/w-fast.mp3"
+      },
+      {
+       "left": {
+        "img": "🐌"
+       },
+       "right": "slow",
+       "audio": "audio/w-slow.mp3"
+      },
+      {
+       "left": {
+        "img": "🛡️"
+       },
+       "right": "safe",
+       "audio": "audio/w-safe.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-road",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-taxi.mp3",
+     "audio": "audio/w-electric-bike.mp3",
      "choices": [
       {
+       "img": "🚆"
+      },
+      {
+       "img": "🚸"
+      },
+      {
+       "img": "🚲"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-rail",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-ferry.mp3",
+     "choices": [
+      {
+       "img": "🛺"
+      },
+      {
+       "img": "⛴️"
+      },
+      {
        "img": "🚕"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-trip",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-traffic-jam.mp3",
+     "choices": [
+      {
+       "img": "🚗"
       },
       {
-       "img": "⛵"
+       "img": "💨"
       },
       {
-       "img": "✈️"
+       "img": "⚠️"
       }
      ],
      "answer": 0
     },
     {
-     "id": "li-2",
+     "id": "li-how",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-motorbike.mp3",
+     "audio": "audio/w-dangerous.mp3",
      "choices": [
       {
-       "img": "🚶"
+       "img": "⚠️"
       },
       {
-       "img": "🏍️"
+       "img": "🛡️"
       },
       {
-       "img": "🚌"
+       "img": "⛑️"
       }
      ],
-     "answer": 1
+     "answer": 0
     }
    ]
   },
@@ -221,45 +496,208 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky wait at the station before their trip.",
+    "vi": "Pu và Lucky chờ ở nhà ga trước chuyến đi.",
+    "img": "🚉🧳",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "sam",
      "text": "How do you get to school, Pu?",
      "vi": "Pu đến trường bằng gì?",
+     "img": "🏫",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "pu",
-     "text": "I go on foot. My school is near.",
-     "vi": "Mình đi bộ. Trường mình gần.",
+     "text": "I go on foot. The crosswalk is near.",
+     "vi": "Mình đi bộ. Vạch qua đường ở gần nhà.",
+     "img": "🚶🚸",
      "audio": "audio/d2.mp3"
     },
     {
-     "who": "pu",
-     "text": "And you?",
-     "vi": "Còn bạn?",
+     "who": "sam",
+     "text": "I go by electric bike. I wear a helmet.",
+     "vi": "Mình đi xe đạp điện. Mình đội mũ bảo hiểm.",
+     "img": "🚲⛑️",
      "audio": "audio/d3.mp3"
     },
     {
-     "who": "sam",
-     "text": "By bus.",
-     "vi": "Bằng xe buýt.",
+     "who": "pu",
+     "text": "That's safe! My cousin goes by motorbike.",
+     "vi": "Thế là an toàn! Anh họ mình đi xe máy.",
+     "img": "🛡️🏍️",
      "audio": "audio/d4.mp3"
     },
     {
-     "who": "pu",
-     "text": "How did you go to Da Nang last summer?",
-     "vi": "Hè năm ngoái bạn đến Đà Nẵng bằng gì?",
+     "who": "sam",
+     "text": "How does your uncle get to work?",
+     "vi": "Chú của bạn đến chỗ làm bằng gì?",
+     "img": "🏢",
      "audio": "audio/d5.mp3"
     },
     {
-     "who": "sam",
-     "text": "I went by plane.",
-     "vi": "Mình đi máy bay.",
+     "who": "pu",
+     "text": "By bus. Sometimes he takes a taxi.",
+     "vi": "Bằng xe buýt. Thỉnh thoảng chú đi taxi.",
+     "img": "🚌🚕",
      "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Look! A cyclo is in the traffic jam.",
+     "vi": "Nhìn kìa! Một chiếc xích lô trong đám tắc đường.",
+     "img": "🛺🚗",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Cars are fast, but a cyclo is slow.",
+     "vi": "Ô tô thì nhanh, nhưng xích lô thì chậm.",
+     "img": "💨🐌",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "How did you go to Da Nang last summer?",
+     "vi": "Hè năm ngoái bạn đến Đà Nẵng bằng gì?",
+     "img": "🗺️",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I went by plane. It was fast!",
+     "vi": "Mình đi máy bay. Nhanh lắm!",
+     "img": "✈️💨",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "We went by train and then by tram.",
+     "vi": "Nhà mình đi tàu hỏa rồi đi tàu điện.",
+     "img": "🚆🚋",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Did you take the subway?",
+     "vi": "Bạn có đi tàu điện ngầm không?",
+     "img": "🚇",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "No. We took a ferry and a cable car.",
+     "vi": "Không. Bọn mình đi phà và cáp treo.",
+     "img": "⛴️🚠",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Don't run at the station! It's dangerous.",
+     "vi": "Đừng chạy ở nhà ga! Nguy hiểm đấy.",
+     "img": "🚉⚠️",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🚆"
+      },
+      {
+       "img": "🚇"
+      },
+      {
+       "img": "🚋"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "⛴️"
+      },
+      {
+       "img": "⛵"
+      },
+      {
+       "img": "🚤"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🚂"
+      },
+      {
+       "img": "🚁"
+      },
+      {
+       "img": "🚠"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "⛑️"
+      },
+      {
+       "img": "🧢"
+      },
+      {
+       "img": "👒"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🚧"
+      },
+      {
+       "img": "🚸"
+      },
+      {
+       "img": "🚦"
+      }
+     ],
+     "answer": 1
+    },
     {
      "id": "or-1",
      "type": "order",
@@ -267,11 +705,12 @@
      "promptVi": "Xếp từ thành câu.",
      "words": [
       "How",
-      "do",
+      "did",
       "you",
       "get",
       "to",
-      "school?"
+      "the",
+      "island?"
      ]
     },
     {
@@ -280,10 +719,24 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "I",
-      "went",
-      "by",
-      "train."
+      "We",
+      "took",
+      "a",
+      "boat",
+      "there."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "It",
+      "was",
+      "a",
+      "long",
+      "journey."
      ]
     },
     {
@@ -291,11 +744,11 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🚌",
-     "sentence": "I go to school by ___.",
+     "img": "🛺",
+     "sentence": "A cyclo is slow, but a plane is ___.",
      "choices": [
-      "bus",
-      "foot"
+      "fast",
+      "slow"
      ],
      "answer": 0
     },
@@ -305,10 +758,23 @@
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
      "img": "🚶",
-     "sentence": "I go to school ___ foot.",
+     "sentence": "My school is near, so I go ___ foot.",
      "choices": [
       "on",
       "by"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "⚠️",
+     "sentence": "Wear a helmet! A motorbike can be ___.",
+     "choices": [
+      "dangerous",
+      "slow"
      ],
      "answer": 0
     }
@@ -362,29 +828,29 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-bus.mp3",
+     "audio": "audio/p-sun.mp3",
      "choices": [
+      {
+       "img": "☀️",
+       "text": "sun"
+      },
       {
        "img": "⛵",
        "text": "boat"
-      },
-      {
-       "img": "🚌",
-       "text": "bus"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-sun.mp3",
+     "audio": "audio/p-bus-stop.mp3",
      "choices": [
       {
-       "img": "☀️",
-       "text": "sun"
+       "img": "🚏",
+       "text": "bus stop"
       },
       {
        "img": "🚶",
@@ -422,34 +888,50 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "🏫",
+     "img": "🦁",
      "audio": "audio/s1.mp3",
-     "say": "How do you get to school?",
-     "promptVi": "Hỏi: Bạn đến trường bằng gì?"
+     "say": "How do you get to the zoo?",
+     "promptVi": "Hỏi: Bạn đến vườn thú bằng gì?"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "🏍️",
+     "img": "🚕",
      "audio": "audio/s2.mp3",
-     "say": "By motorbike.",
-     "promptVi": "Trả lời: Bằng xe máy"
+     "say": "By taxi. It's not far.",
+     "promptVi": "Trả lời: Bằng taxi. Không xa đâu"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🗺️",
+     "img": "🏝️",
      "audio": "audio/s3.mp3",
-     "say": "How did you go to Hue?",
-     "promptVi": "Hỏi: Bạn đến Huế bằng gì?"
+     "say": "How did you go to Phu Quoc?",
+     "promptVi": "Hỏi: Bạn đến Phú Quốc bằng gì?"
     },
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "🚆",
+     "img": "⛵",
      "audio": "audio/s4.mp3",
-     "say": "I went by train.",
-     "promptVi": "Trả lời: Mình đi tàu hỏa"
+     "say": "We went by boat.",
+     "promptVi": "Trả lời: Bọn mình đi bằng thuyền"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🧳",
+     "audio": "audio/s5.mp3",
+     "say": "How was the journey?",
+     "promptVi": "Hỏi: Chuyến đi thế nào?"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "😄",
+     "audio": "audio/s6.mp3",
+     "say": "It was long, but it was fun!",
+     "promptVi": "Trả lời: Dài nhưng vui!"
     }
    ]
   },
@@ -460,93 +942,168 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "How do people cross the river?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "🌊",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Route map! Stick the sign cards along the route.",
+     "promptVi": "Bản đồ lộ trình! Dán các thẻ biển báo dọc theo lộ trình nào.",
+     "seller": "🧑‍✈️",
+     "basket": "🛤️",
+     "stall": [
       {
-       "text": "By boat."
+       "word": "bus",
+       "img": "🚌",
+       "audio": "audio/w-bus.mp3"
       },
       {
-       "text": "By plane."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "How does she go to work?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "👩🚕",
-     "choices": [
-      {
-       "text": "By taxi."
-      },
-      {
-       "text": "On foot."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "🚕"
-       },
-       "right": "taxi",
+       "word": "taxi",
+       "img": "🚕",
        "audio": "audio/w-taxi.mp3"
       },
       {
-       "left": {
-        "img": "🏍️"
-       },
-       "right": "motorbike",
+       "word": "motorbike",
+       "img": "🏍️",
        "audio": "audio/w-motorbike.mp3"
       },
       {
-       "left": {
-        "img": "🚶"
-       },
-       "right": "on foot",
-       "audio": "audio/w-on-foot.mp3"
+       "word": "cyclo",
+       "img": "🛺",
+       "audio": "audio/w-cyclo.mp3"
       },
       {
-       "left": {
-        "img": "🚌"
-       },
-       "right": "bus",
-       "audio": "audio/w-bus.mp3"
+       "word": "electric bike",
+       "img": "🚲",
+       "audio": "audio/w-electric-bike.mp3"
+      },
+      {
+       "word": "train",
+       "img": "🚆",
+       "audio": "audio/w-train.mp3"
+      },
+      {
+       "word": "subway",
+       "img": "🚇",
+       "audio": "audio/w-subway.mp3"
+      },
+      {
+       "word": "tram",
+       "img": "🚋",
+       "audio": "audio/w-tram.mp3"
+      },
+      {
+       "word": "plane",
+       "img": "✈️",
+       "audio": "audio/w-plane.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "We take a bus and a taxi.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "bus",
+        "taxi"
+       ]
+      },
+      {
+       "say": "My dad rides a motorbike and an electric bike.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "motorbike",
+        "electric bike"
+       ]
+      },
+      {
+       "say": "The train, tram, and subway are fast.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "train",
+        "tram",
+        "subway"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-plane.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Route map! Stick the sign cards along the route.",
+     "promptVi": "Bản đồ lộ trình! Dán các thẻ biển báo dọc theo lộ trình nào.",
+     "seller": "🧑‍✈️",
+     "basket": "🛤️",
+     "stall": [
       {
-       "img": "🚶"
+       "word": "boat",
+       "img": "⛵",
+       "audio": "audio/w-boat.mp3"
       },
       {
-       "img": "🚕"
+       "word": "ferry",
+       "img": "⛴️",
+       "audio": "audio/w-ferry.mp3"
       },
       {
-       "img": "✈️"
+       "word": "cable car",
+       "img": "🚠",
+       "audio": "audio/w-cable-car.mp3"
+      },
+      {
+       "word": "station",
+       "img": "🚉",
+       "audio": "audio/w-station.mp3"
+      },
+      {
+       "word": "helmet",
+       "img": "⛑️",
+       "audio": "audio/w-helmet.mp3"
+      },
+      {
+       "word": "crosswalk",
+       "img": "🚸",
+       "audio": "audio/w-crosswalk.mp3"
+      },
+      {
+       "word": "traffic jam",
+       "img": "🚗",
+       "audio": "audio/w-traffic-jam.mp3"
+      },
+      {
+       "word": "on foot",
+       "img": "🚶",
+       "audio": "audio/w-on-foot.mp3"
+      },
+      {
+       "word": "journey",
+       "img": "🧳",
+       "audio": "audio/w-journey.mp3"
       }
      ],
-     "answer": 2
+     "orders": [
+      {
+       "say": "I like the cable car, ferry, and boat.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "cable car",
+        "ferry",
+        "boat"
+       ]
+      },
+      {
+       "say": "I wear a helmet at the crosswalk.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "helmet",
+        "crosswalk"
+       ]
+      },
+      {
+       "say": "We go on foot to the station.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "on foot",
+        "station"
+       ]
+      }
+     ]
     }
    ]
   }
