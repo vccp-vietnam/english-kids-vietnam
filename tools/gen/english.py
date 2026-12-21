@@ -218,8 +218,9 @@ def build(g, u):
         game.append({'id': f'so-{i + 1}', 'type': 'sort', 'prompt': qq, 'promptVi': 'Chạm hình rồi chạm đúng ngăn.', 'audio': say(qq, voice='pu' if i % 2 == 0 else 'sam', name=f'q{i + 1}'),
                      'bins': [b.strip() for b in bins.split('/')], 'items': [{'img': x.split(':')[0].strip(), 'bin': int(x.split(':')[1])} for x in its.split(',')]})
     for i, q in enumerate([] if u['M'] else u['G']):
-        if u.get('T'):  # bài dày: câu hỏi trò chơi là nghe câu rồi chọn hình
-            qq, img, ch, ans = [x.strip() for x in q.split('|')]
+        qq0, img0, ch0, ans0 = [x.strip() for x in q.split('|')]
+        if u.get('T') and not any(re.search(r'[A-Za-z]', c) for c in ch0.split('/')):  # bài dày: lựa chọn toàn hình → nghe câu rồi chọn hình
+            qq, img, ch, ans = qq0, img0, ch0, ans0
             opts = [c.strip() for c in ch.split('/')]
             game.append({'id': f'ga-{i + 1}', 'type': 'listen', 'prompt': 'Listen and choose.', 'promptVi': 'Nghe câu rồi chọn hình đúng.',
                          'audio': say(qq, voice='pu' if i % 2 == 0 else 'sam', name=f'g{i + 1}'), 'choices': [{'img': o} for o in opts], 'answer': int(ans)})
