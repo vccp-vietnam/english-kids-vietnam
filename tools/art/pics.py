@@ -10,7 +10,7 @@ KEY = (os.environ.get('GEMINI_API_KEY') or sys.exit('Chưa có khóa GEMINI_API_
 BASE = 'https://generativelanguage.googleapis.com/v1beta/'
 H = {'Content-Type': 'application/json', 'x-goog-api-key': KEY}
 # Thử lần lượt các mô hình vẽ; mô hình nào hết hạn mức miễn phí (429) hoặc không có (404) thì bỏ qua, nhớ để khỏi thử lại.
-MODELS = [m for m in os.environ.get('GEMINI_IMAGE_MODEL', 'gemini-2.5-flash-image,gemini-2.0-flash-preview-image-generation,gemini-2.0-flash-exp-image-generation,imagen-4.0-fast-generate-001,imagen-4.0-generate-001').split(',') if m]
+MODELS = [m for m in os.environ.get('GEMINI_IMAGE_MODEL', 'gemini-3.1-flash-lite-image,gemini-3.1-flash-image,gemini-3.1-flash-image-preview,gemini-2.5-flash-image,gemini-3-pro-image').split(',') if m]
 dead = set()
 
 def call(model, prompt, seed):
