@@ -12,63 +12,226 @@
    "vi": "cơm",
    "img": "🍚",
    "audio": "audio/w-rice.mp3",
-   "tags": []
-  },
-  {
-   "word": "bread",
-   "vi": "bánh mì",
-   "img": "🍞",
-   "audio": "audio/w-bread.mp3",
-   "tags": []
+   "tags": [
+    "food"
+   ]
   },
   {
    "word": "fish",
    "vi": "cá",
    "img": "🐟",
    "audio": "audio/w-fish.mp3",
-   "tags": []
+   "tags": [
+    "food"
+   ]
   },
   {
    "word": "egg",
    "vi": "trứng",
    "img": "🥚",
    "audio": "audio/w-egg.mp3",
-   "tags": []
+   "tags": [
+    "food"
+   ]
   },
   {
    "word": "chicken",
    "vi": "thịt gà",
    "img": "🍗",
    "audio": "audio/w-chicken.mp3",
-   "tags": []
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "noodles",
+   "vi": "mì, bún",
+   "img": "🍜",
+   "audio": "audio/w-noodles.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "soup",
+   "vi": "canh, súp",
+   "img": "🍲",
+   "audio": "audio/w-soup.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "bread",
+   "vi": "bánh mì",
+   "img": "🍞",
+   "audio": "audio/w-bread.mp3",
+   "tags": [
+    "side"
+   ]
+  },
+  {
+   "word": "cheese",
+   "vi": "phô mai",
+   "img": "🧀",
+   "audio": "audio/w-cheese.mp3",
+   "tags": [
+    "side"
+   ]
+  },
+  {
+   "word": "tomato",
+   "vi": "cà chua",
+   "img": "🍅",
+   "audio": "audio/w-tomato.mp3",
+   "tags": [
+    "side"
+   ]
+  },
+  {
+   "word": "potato",
+   "vi": "khoai tây",
+   "img": "🥔",
+   "audio": "audio/w-potato.mp3",
+   "tags": [
+    "side"
+   ]
+  },
+  {
+   "word": "cucumber",
+   "vi": "dưa chuột",
+   "img": "🥒",
+   "audio": "audio/w-cucumber.mp3",
+   "tags": [
+    "side"
+   ]
   },
   {
    "word": "milk",
    "vi": "sữa",
    "img": "🥛",
    "audio": "audio/w-milk.mp3",
-   "tags": []
+   "tags": [
+    "drink"
+   ]
   },
   {
    "word": "juice",
    "vi": "nước hoa quả",
    "img": "🧃",
    "audio": "audio/w-juice.mp3",
-   "tags": []
+   "tags": [
+    "drink"
+   ]
   },
   {
    "word": "water",
    "vi": "nước",
    "img": "💧",
    "audio": "audio/w-water.mp3",
-   "tags": []
+   "tags": [
+    "drink"
+   ]
+  },
+  {
+   "word": "tea",
+   "vi": "trà",
+   "img": "🍵",
+   "audio": "audio/w-tea.mp3",
+   "tags": [
+    "drink"
+   ]
+  },
+  {
+   "word": "coconut water",
+   "vi": "nước dừa",
+   "img": "🥥",
+   "audio": "audio/w-coconut-water.mp3",
+   "tags": [
+    "drink"
+   ]
+  },
+  {
+   "word": "bowl",
+   "vi": "cái bát",
+   "img": "🥣",
+   "audio": "audio/w-bowl.mp3",
+   "tags": [
+    "table"
+   ]
+  },
+  {
+   "word": "plate",
+   "vi": "cái đĩa",
+   "img": "🍽️",
+   "audio": "audio/w-plate.mp3",
+   "tags": [
+    "table"
+   ]
+  },
+  {
+   "word": "fork",
+   "vi": "cái nĩa",
+   "img": "🍴",
+   "audio": "audio/w-fork.mp3",
+   "tags": [
+    "table"
+   ]
+  },
+  {
+   "word": "chopsticks",
+   "vi": "đôi đũa",
+   "img": "🥢",
+   "audio": "audio/w-chopsticks.mp3",
+   "tags": [
+    "table"
+   ]
+  },
+  {
+   "word": "spoon",
+   "vi": "cái thìa",
+   "img": "🥄",
+   "audio": "audio/w-spoon.mp3",
+   "tags": [
+    "table"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "food",
+   "name": "Main food",
+   "vi": "Món chính",
+   "img": "🍚",
+   "audio": "audio/k-main-food.mp3"
+  },
+  {
+   "id": "side",
+   "name": "Veggie sides",
+   "vi": "Rau và món phụ",
+   "img": "🍅",
+   "audio": "audio/k-veggie-sides.mp3"
+  },
+  {
+   "id": "drink",
+   "name": "Drinks",
+   "vi": "Đồ uống",
+   "img": "🥤",
+   "audio": "audio/k-drinks.mp3"
+  },
+  {
+   "id": "table",
+   "name": "Tableware",
+   "vi": "Bát đĩa",
+   "img": "🍽️",
+   "audio": "audio/k-tableware.mp3"
   }
  ],
  "patterns": [
   "Would you like some ___? – Yes, please. / No, thank you.",
   "What would you like to eat / drink?"
  ],
- "review": "Trong bữa ăn, mời con \"Would you like some fish?\" để con đáp \"Yes, please / No, thank you\".",
+ "review": "Trong bữa ăn, mời con \"Would you like some fish?\" để con đáp \"Yes, please / No, thank you\". Cùng gọi tên bát, đĩa, đũa, thìa trên bàn.",
  "steps": [
   {
    "kind": "warmup",
@@ -82,6 +245,12 @@
      "Would you like some? Yes, please!",
      "Milk and juice, milk and juice!",
      "No, thank you, I'd like cheese!"
+    ],
+    "imgs": [
+     "🍚🐟",
+     "🍚🤲",
+     "🥛🧃",
+     "🧀🙅"
     ]
    }
   },
@@ -92,71 +261,7 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-rice",
-     "type": "flashcard",
-     "word": "rice",
-     "vi": "cơm",
-     "img": "🍚",
-     "audio": "audio/w-rice.mp3"
-    },
-    {
-     "id": "fc-bread",
-     "type": "flashcard",
-     "word": "bread",
-     "vi": "bánh mì",
-     "img": "🍞",
-     "audio": "audio/w-bread.mp3"
-    },
-    {
-     "id": "fc-fish",
-     "type": "flashcard",
-     "word": "fish",
-     "vi": "cá",
-     "img": "🐟",
-     "audio": "audio/w-fish.mp3"
-    },
-    {
-     "id": "fc-egg",
-     "type": "flashcard",
-     "word": "egg",
-     "vi": "trứng",
-     "img": "🥚",
-     "audio": "audio/w-egg.mp3"
-    },
-    {
-     "id": "fc-chicken",
-     "type": "flashcard",
-     "word": "chicken",
-     "vi": "thịt gà",
-     "img": "🍗",
-     "audio": "audio/w-chicken.mp3"
-    },
-    {
-     "id": "fc-milk",
-     "type": "flashcard",
-     "word": "milk",
-     "vi": "sữa",
-     "img": "🥛",
-     "audio": "audio/w-milk.mp3"
-    },
-    {
-     "id": "fc-juice",
-     "type": "flashcard",
-     "word": "juice",
-     "vi": "nước hoa quả",
-     "img": "🧃",
-     "audio": "audio/w-juice.mp3"
-    },
-    {
-     "id": "fc-water",
-     "type": "flashcard",
-     "word": "water",
-     "vi": "nước",
-     "img": "💧",
-     "audio": "audio/w-water.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-food",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -167,13 +272,6 @@
        },
        "right": "rice",
        "audio": "audio/w-rice.mp3"
-      },
-      {
-       "left": {
-        "img": "🍞"
-       },
-       "right": "bread",
-       "audio": "audio/w-bread.mp3"
       },
       {
        "left": {
@@ -188,46 +286,199 @@
        },
        "right": "egg",
        "audio": "audio/w-egg.mp3"
+      },
+      {
+       "left": {
+        "img": "🍗"
+       },
+       "right": "chicken",
+       "audio": "audio/w-chicken.mp3"
       }
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-side",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍞"
+       },
+       "right": "bread",
+       "audio": "audio/w-bread.mp3"
+      },
+      {
+       "left": {
+        "img": "🧀"
+       },
+       "right": "cheese",
+       "audio": "audio/w-cheese.mp3"
+      },
+      {
+       "left": {
+        "img": "🍅"
+       },
+       "right": "tomato",
+       "audio": "audio/w-tomato.mp3"
+      },
+      {
+       "left": {
+        "img": "🥔"
+       },
+       "right": "potato",
+       "audio": "audio/w-potato.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-drink",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🥛"
+       },
+       "right": "milk",
+       "audio": "audio/w-milk.mp3"
+      },
+      {
+       "left": {
+        "img": "🧃"
+       },
+       "right": "juice",
+       "audio": "audio/w-juice.mp3"
+      },
+      {
+       "left": {
+        "img": "💧"
+       },
+       "right": "water",
+       "audio": "audio/w-water.mp3"
+      },
+      {
+       "left": {
+        "img": "🍵"
+       },
+       "right": "tea",
+       "audio": "audio/w-tea.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-table",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🥣"
+       },
+       "right": "bowl",
+       "audio": "audio/w-bowl.mp3"
+      },
+      {
+       "left": {
+        "img": "🍽️"
+       },
+       "right": "plate",
+       "audio": "audio/w-plate.mp3"
+      },
+      {
+       "left": {
+        "img": "🍴"
+       },
+       "right": "fork",
+       "audio": "audio/w-fork.mp3"
+      },
+      {
+       "left": {
+        "img": "🥢"
+       },
+       "right": "chopsticks",
+       "audio": "audio/w-chopsticks.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-food",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-chicken.mp3",
+     "audio": "audio/w-noodles.mp3",
+     "choices": [
+      {
+       "img": "🍜"
+      },
+      {
+       "img": "🍽️"
+      },
+      {
+       "img": "🧃"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-side",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cucumber.mp3",
+     "choices": [
+      {
+       "img": "🥔"
+      },
+      {
+       "img": "🥒"
+      },
+      {
+       "img": "💧"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-drink",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-coconut-water.mp3",
      "choices": [
       {
        "img": "🥚"
       },
       {
-       "img": "🧃"
+       "img": "🥒"
       },
       {
-       "img": "🍗"
+       "img": "🥥"
       }
      ],
      "answer": 2
     },
     {
-     "id": "li-2",
+     "id": "li-table",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-milk.mp3",
+     "audio": "audio/w-spoon.mp3",
      "choices": [
       {
-       "img": "🥛"
+       "img": "🧀"
       },
       {
-       "img": "🍞"
+       "img": "🍲"
       },
       {
-       "img": "🐟"
+       "img": "🥄"
       }
      ],
-     "answer": 0
+     "answer": 2
     }
    ]
   },
@@ -236,39 +487,201 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky have lunch at Pu's home.",
+    "vi": "Pu và Lucky ăn trưa ở nhà Pu.",
+    "img": "🍽️🏠",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "pu",
      "text": "What would you like to eat, Lucky?",
      "vi": "Lucky muốn ăn gì?",
+     "img": "🍚🐟🍗",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "sam",
      "text": "I'd like some rice and fish.",
      "vi": "Mình muốn ăn cơm và cá.",
+     "img": "🍚🐟",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "pu",
-     "text": "Would you like some milk?",
-     "vi": "Bạn có muốn uống sữa không?",
+     "text": "Would you like some soup?",
+     "vi": "Bạn có muốn ăn canh không?",
+     "img": "🍲",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "sam",
-     "text": "No, thank you. I'd like some juice.",
-     "vi": "Không, cảm ơn. Mình muốn uống nước hoa quả.",
+     "text": "Yes, please. A bowl, please!",
+     "vi": "Có, cảm ơn. Cho mình cái bát!",
+     "img": "🥣",
      "audio": "audio/d4.mp3"
     },
     {
      "who": "pu",
-     "text": "Here you are!",
-     "vi": "Của bạn đây!",
+     "text": "Here you are. Take a spoon.",
+     "vi": "Của bạn đây. Lấy cái thìa nhé.",
+     "img": "🥄",
      "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Thank you! Is that chicken?",
+     "vi": "Cảm ơn! Đó là thịt gà à?",
+     "img": "🙏🍗",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes. Would you like some, too?",
+     "vi": "Đúng. Bạn có muốn một ít không?",
+     "img": "🍗",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "No, thank you. I'd like an egg.",
+     "vi": "Không, cảm ơn. Mình muốn một quả trứng.",
+     "img": "🥚",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What would you like to drink?",
+     "vi": "Bạn muốn uống gì?",
+     "img": "🥛🧃💧",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'd like some juice, please.",
+     "vi": "Cho mình nước hoa quả nhé.",
+     "img": "🧃",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Would you like some milk or tea?",
+     "vi": "Bạn muốn sữa hay trà không?",
+     "img": "🥛🍵",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Some water, please.",
+     "vi": "Cho mình nước lọc nhé.",
+     "img": "💧",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Try the bread, cheese and tomato.",
+     "vi": "Thử bánh mì, phô mai và cà chua đi.",
+     "img": "🍞🧀🍅",
+     "audio": "audio/d13.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🍲"
+      },
+      {
+       "img": "🍜"
+      },
+      {
+       "img": "🍚"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🍴"
+      },
+      {
+       "img": "🥢"
+      },
+      {
+       "img": "🥄"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🥔"
+      },
+      {
+       "img": "🍅"
+      },
+      {
+       "img": "🥒"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🥥"
+      },
+      {
+       "img": "💧"
+      },
+      {
+       "img": "🥛"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🥣"
+      },
+      {
+       "img": "🍽️"
+      },
+      {
+       "img": "🍴"
+      }
+     ],
+     "answer": 1
+    },
     {
      "id": "or-1",
      "type": "order",
@@ -279,7 +692,7 @@
       "you",
       "like",
       "some",
-      "bread?"
+      "cucumber?"
      ]
     },
     {
@@ -288,8 +701,24 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "Yes,",
-      "please."
+      "I'd",
+      "like",
+      "a",
+      "bowl",
+      "of",
+      "noodles."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Here",
+      "you",
+      "are,",
+      "Mom."
      ]
     },
     {
@@ -297,11 +726,11 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🧃",
-     "sentence": "I'd like some ___.",
+     "img": "🍴",
+     "sentence": "I eat the egg with a ___.",
      "choices": [
-      "juice",
-      "rice"
+      "fork",
+      "bowl"
      ],
      "answer": 0
     },
@@ -310,11 +739,24 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🙅",
-     "sentence": "Would you like some milk? No, ___ you.",
+     "img": "🥔",
+     "sentence": "Would you like some ___?",
      "choices": [
-      "thank",
-      "please"
+      "potato",
+      "spoon"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🥥",
+     "sentence": "I'd like some coconut ___.",
+     "choices": [
+      "water",
+      "milk"
      ],
      "answer": 0
     }
@@ -368,29 +810,29 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-juice.mp3",
+     "audio": "audio/p-jam.mp3",
      "choices": [
+      {
+       "img": "🍯",
+       "text": "jam"
+      },
       {
        "img": "🍗",
        "text": "chicken"
-      },
-      {
-       "img": "🧃",
-       "text": "juice"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-jam.mp3",
+     "audio": "audio/p-jelly.mp3",
      "choices": [
       {
-       "img": "🍯",
-       "text": "jam"
+       "img": "🍮",
+       "text": "jelly"
       },
       {
        "img": "🧀",
@@ -436,18 +878,18 @@
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "👍",
+     "img": "🍚👍",
      "audio": "audio/s2.mp3",
-     "say": "Yes, please.",
-     "promptVi": "Đáp: Vâng, cho mình"
+     "say": "Yes, I'd like some.",
+     "promptVi": "Đáp: Vâng, cho mình một ít"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🥤",
+     "img": "🍵",
      "audio": "audio/s3.mp3",
-     "say": "What would you like to drink?",
-     "promptVi": "Hỏi: Bạn muốn uống gì?"
+     "say": "Would you like some tea?",
+     "promptVi": "Mời: Bạn uống trà nhé?"
     },
     {
      "id": "sp-4",
@@ -456,6 +898,22 @@
      "audio": "audio/s4.mp3",
      "say": "I'd like some water.",
      "promptVi": "Đáp: Mình muốn uống nước"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🍜🥢",
+     "audio": "audio/s5.mp3",
+     "say": "I eat noodles with chopsticks.",
+     "promptVi": "Nói: Mình ăn mì bằng đũa"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🥒",
+     "audio": "audio/s6.mp3",
+     "say": "Some cucumber, please.",
+     "promptVi": "Nói: Cho mình ít dưa chuột nhé"
     }
    ]
   },
@@ -466,93 +924,168 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "What would you like to drink?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "🥛",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Lunch tray!",
+     "promptVi": "Nghe bạn nhỏ gọi món rồi chạm đúng thẻ để xếp lên khay cơm!",
+     "seller": "🧒",
+     "basket": "🍱",
+     "stall": [
       {
-       "text": "I'd like some milk."
+       "word": "rice",
+       "img": "🍚",
+       "audio": "audio/w-rice.mp3"
       },
       {
-       "text": "I'd like some egg."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "Would you like some chicken?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "🙅",
-     "choices": [
-      {
-       "text": "No, thank you."
+       "word": "fish",
+       "img": "🐟",
+       "audio": "audio/w-fish.mp3"
       },
       {
-       "text": "Yes, I do."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
+       "word": "egg",
+       "img": "🥚",
+       "audio": "audio/w-egg.mp3"
+      },
       {
-       "left": {
-        "img": "🍗"
-       },
-       "right": "chicken",
+       "word": "chicken",
+       "img": "🍗",
        "audio": "audio/w-chicken.mp3"
       },
       {
-       "left": {
-        "img": "🥛"
-       },
-       "right": "milk",
-       "audio": "audio/w-milk.mp3"
+       "word": "noodles",
+       "img": "🍜",
+       "audio": "audio/w-noodles.mp3"
       },
       {
-       "left": {
-        "img": "🧃"
-       },
-       "right": "juice",
-       "audio": "audio/w-juice.mp3"
+       "word": "soup",
+       "img": "🍲",
+       "audio": "audio/w-soup.mp3"
       },
       {
-       "left": {
-        "img": "💧"
-       },
-       "right": "water",
-       "audio": "audio/w-water.mp3"
+       "word": "bread",
+       "img": "🍞",
+       "audio": "audio/w-bread.mp3"
+      },
+      {
+       "word": "cheese",
+       "img": "🧀",
+       "audio": "audio/w-cheese.mp3"
+      },
+      {
+       "word": "tomato",
+       "img": "🍅",
+       "audio": "audio/w-tomato.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "Rice and fish, please.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "rice",
+        "fish"
+       ]
+      },
+      {
+       "say": "Can I have some chicken and an egg?",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "chicken",
+        "egg"
+       ]
+      },
+      {
+       "say": "Noodles, soup and cheese, please.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "noodles",
+        "soup",
+        "cheese"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-juice.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Lunch tray!",
+     "promptVi": "Nghe bạn nhỏ gọi món rồi chạm đúng thẻ để xếp lên khay cơm!",
+     "seller": "🧒",
+     "basket": "🍱",
+     "stall": [
       {
-       "img": "🥛"
+       "word": "milk",
+       "img": "🥛",
+       "audio": "audio/w-milk.mp3"
       },
       {
-       "img": "🧃"
+       "word": "juice",
+       "img": "🧃",
+       "audio": "audio/w-juice.mp3"
       },
       {
-       "img": "🐟"
+       "word": "water",
+       "img": "💧",
+       "audio": "audio/w-water.mp3"
+      },
+      {
+       "word": "tea",
+       "img": "🍵",
+       "audio": "audio/w-tea.mp3"
+      },
+      {
+       "word": "coconut water",
+       "img": "🥥",
+       "audio": "audio/w-coconut-water.mp3"
+      },
+      {
+       "word": "bowl",
+       "img": "🥣",
+       "audio": "audio/w-bowl.mp3"
+      },
+      {
+       "word": "plate",
+       "img": "🍽️",
+       "audio": "audio/w-plate.mp3"
+      },
+      {
+       "word": "fork",
+       "img": "🍴",
+       "audio": "audio/w-fork.mp3"
+      },
+      {
+       "word": "chopsticks",
+       "img": "🥢",
+       "audio": "audio/w-chopsticks.mp3"
       }
      ],
-     "answer": 1
+     "orders": [
+      {
+       "say": "Milk and juice, please.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "milk",
+        "juice"
+       ]
+      },
+      {
+       "say": "I'd like some tea and coconut water.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "tea",
+        "coconut water"
+       ]
+      },
+      {
+       "say": "A bowl, a fork and chopsticks, please.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "bowl",
+        "fork",
+        "chopsticks"
+       ]
+      }
+     ]
     }
    ]
   }

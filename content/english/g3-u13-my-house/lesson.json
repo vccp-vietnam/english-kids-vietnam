@@ -12,49 +12,192 @@
    "vi": "ngôi nhà",
    "img": "🏠",
    "audio": "audio/w-house.mp3",
-   "tags": []
+   "tags": [
+    "rooms"
+   ]
   },
   {
    "word": "living room",
    "vi": "phòng khách",
    "img": "🛋️",
    "audio": "audio/w-living-room.mp3",
-   "tags": []
+   "tags": [
+    "rooms"
+   ]
   },
   {
    "word": "kitchen",
    "vi": "nhà bếp",
    "img": "🍳",
    "audio": "audio/w-kitchen.mp3",
-   "tags": []
+   "tags": [
+    "rooms"
+   ]
   },
   {
    "word": "bedroom",
    "vi": "phòng ngủ",
    "img": "🛏️",
    "audio": "audio/w-bedroom.mp3",
-   "tags": []
+   "tags": [
+    "rooms"
+   ]
   },
   {
    "word": "bathroom",
    "vi": "phòng tắm",
    "img": "🛁",
    "audio": "audio/w-bathroom.mp3",
-   "tags": []
+   "tags": [
+    "rooms"
+   ]
   },
   {
    "word": "garden",
    "vi": "khu vườn",
-   "img": "🌳",
+   "img": "🌻",
    "audio": "audio/w-garden.mp3",
-   "tags": []
+   "tags": [
+    "rooms"
+   ]
+  },
+  {
+   "word": "garage",
+   "vi": "nhà để xe",
+   "img": "🚗",
+   "audio": "audio/w-garage.mp3",
+   "tags": [
+    "rooms"
+   ]
+  },
+  {
+   "word": "tree",
+   "vi": "cái cây",
+   "img": "🌳",
+   "audio": "audio/w-tree.mp3",
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "word": "grass",
+   "vi": "cỏ",
+   "img": "🌱",
+   "audio": "audio/w-grass.mp3",
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "word": "butterfly",
+   "vi": "con bướm",
+   "img": "🦋",
+   "audio": "audio/w-butterfly.mp3",
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "word": "bird",
+   "vi": "con chim",
+   "img": "🐦",
+   "audio": "audio/w-bird.mp3",
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "word": "bee",
+   "vi": "con ong",
+   "img": "🐝",
+   "audio": "audio/w-bee.mp3",
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "word": "ladybug",
+   "vi": "bọ rùa",
+   "img": "🐞",
+   "audio": "audio/w-ladybug.mp3",
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "word": "telephone",
+   "vi": "điện thoại bàn",
+   "img": "☎️",
+   "audio": "audio/w-telephone.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "mailbox",
+   "vi": "hộp thư",
+   "img": "📫",
+   "audio": "audio/w-mailbox.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "toilet",
+   "vi": "bồn cầu",
+   "img": "🚽",
+   "audio": "audio/w-toilet.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "key",
+   "vi": "chìa khóa",
+   "img": "🔑",
+   "audio": "audio/w-key.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "doorbell",
+   "vi": "chuông cửa",
+   "img": "🔔",
+   "audio": "audio/w-doorbell.mp3",
+   "tags": [
+    "things"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "rooms",
+   "name": "Rooms",
+   "vi": "Các phòng",
+   "img": "🏠",
+   "audio": "audio/k-rooms.mp3"
+  },
+  {
+   "id": "garden",
+   "name": "Garden life",
+   "vi": "Trong vườn",
+   "img": "🌳",
+   "audio": "audio/k-garden-life.mp3"
+  },
+  {
+   "id": "things",
+   "name": "Around the house",
+   "vi": "Quanh nhà",
+   "img": "🔑",
+   "audio": "audio/k-around-the-house.mp3"
   }
  ],
  "patterns": [
   "This is my ___.",
   "Where's the ___? – It's here / there."
  ],
- "review": "Dẫn con đi một vòng nhà, hỏi \"Where's the kitchen?\" để con chỉ và nói \"It's here/there\".",
+ "review": "Dẫn con đi một vòng nhà, hỏi \"Where's the kitchen?\" để con chỉ và nói \"It's here/there\". Ra vườn tìm bee, bird, butterfly.",
  "steps": [
   {
    "kind": "warmup",
@@ -68,6 +211,12 @@
      "Here's the kitchen, cook with me!",
      "There's the bedroom, there's the bath!",
      "My house, my house, hear me laugh!"
+    ],
+    "imgs": [
+     "🏠👀",
+     "🍳",
+     "🛏️🛁",
+     "🏠😄"
     ]
    }
   },
@@ -78,55 +227,7 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-house",
-     "type": "flashcard",
-     "word": "house",
-     "vi": "ngôi nhà",
-     "img": "🏠",
-     "audio": "audio/w-house.mp3"
-    },
-    {
-     "id": "fc-living-room",
-     "type": "flashcard",
-     "word": "living room",
-     "vi": "phòng khách",
-     "img": "🛋️",
-     "audio": "audio/w-living-room.mp3"
-    },
-    {
-     "id": "fc-kitchen",
-     "type": "flashcard",
-     "word": "kitchen",
-     "vi": "nhà bếp",
-     "img": "🍳",
-     "audio": "audio/w-kitchen.mp3"
-    },
-    {
-     "id": "fc-bedroom",
-     "type": "flashcard",
-     "word": "bedroom",
-     "vi": "phòng ngủ",
-     "img": "🛏️",
-     "audio": "audio/w-bedroom.mp3"
-    },
-    {
-     "id": "fc-bathroom",
-     "type": "flashcard",
-     "word": "bathroom",
-     "vi": "phòng tắm",
-     "img": "🛁",
-     "audio": "audio/w-bathroom.mp3"
-    },
-    {
-     "id": "fc-garden",
-     "type": "flashcard",
-     "word": "garden",
-     "vi": "khu vườn",
-     "img": "🌳",
-     "audio": "audio/w-garden.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-rooms",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -162,42 +263,133 @@
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-garden",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌳"
+       },
+       "right": "tree",
+       "audio": "audio/w-tree.mp3"
+      },
+      {
+       "left": {
+        "img": "🌱"
+       },
+       "right": "grass",
+       "audio": "audio/w-grass.mp3"
+      },
+      {
+       "left": {
+        "img": "🦋"
+       },
+       "right": "butterfly",
+       "audio": "audio/w-butterfly.mp3"
+      },
+      {
+       "left": {
+        "img": "🐦"
+       },
+       "right": "bird",
+       "audio": "audio/w-bird.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-things",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "☎️"
+       },
+       "right": "telephone",
+       "audio": "audio/w-telephone.mp3"
+      },
+      {
+       "left": {
+        "img": "📫"
+       },
+       "right": "mailbox",
+       "audio": "audio/w-mailbox.mp3"
+      },
+      {
+       "left": {
+        "img": "🚽"
+       },
+       "right": "toilet",
+       "audio": "audio/w-toilet.mp3"
+      },
+      {
+       "left": {
+        "img": "🔑"
+       },
+       "right": "key",
+       "audio": "audio/w-key.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-rooms",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-bathroom.mp3",
+     "audio": "audio/w-garage.mp3",
      "choices": [
       {
-       "img": "🌳"
+       "img": "🚗"
+      },
+      {
+       "img": "🍳"
       },
       {
        "img": "🛁"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-garden",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-ladybug.mp3",
+     "choices": [
+      {
+       "img": "🔔"
       },
       {
-       "img": "🏠"
+       "img": "🐞"
+      },
+      {
+       "img": "🌱"
       }
      ],
      "answer": 1
     },
     {
-     "id": "li-2",
+     "id": "li-things",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-garden.mp3",
+     "audio": "audio/w-doorbell.mp3",
      "choices": [
       {
-       "img": "🌳"
+       "img": "🐞"
       },
       {
-       "img": "🛏️"
+       "img": "🚗"
       },
       {
-       "img": "🍳"
+       "img": "🔔"
       }
      ],
-     "answer": 0
+     "answer": 2
     }
    ]
   },
@@ -206,39 +398,208 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu shows Lucky around the new house.",
+    "vi": "Pu dẫn Lucky đi xem ngôi nhà mới.",
+    "img": "🏠🔑",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "pu",
      "text": "Welcome to my house, Lucky!",
      "vi": "Chào mừng Lucky đến nhà mình!",
+     "img": "🏠",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "sam",
      "text": "Wow! Where's the living room?",
      "vi": "Ồ! Phòng khách ở đâu?",
+     "img": "🛋️",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "pu",
-     "text": "It's here.",
-     "vi": "Ở đây này.",
+     "text": "It's here. This is my living room.",
+     "vi": "Ở đây. Đây là phòng khách của mình.",
+     "img": "🛋️👇",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "sam",
-     "text": "Where's the garden?",
-     "vi": "Khu vườn ở đâu?",
+     "text": "Where's the kitchen?",
+     "vi": "Nhà bếp ở đâu?",
+     "img": "🍳",
      "audio": "audio/d4.mp3"
     },
     {
      "who": "pu",
-     "text": "It's there. Let's go!",
-     "vi": "Ở đằng kia. Đi thôi!",
+     "text": "It's there. Dad is cooking.",
+     "vi": "Ở đằng kia. Bố đang nấu ăn.",
+     "img": "🍳🧑‍🍳",
      "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "This is a nice bedroom!",
+     "vi": "Đây là phòng ngủ đẹp quá!",
+     "img": "🛏️",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And there's the bathroom.",
+     "vi": "Và kia là phòng tắm.",
+     "img": "🛁🚽",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Is that a telephone?",
+     "vi": "Kia là cái điện thoại à?",
+     "img": "☎️",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes. Let's go to the garden!",
+     "vi": "Đúng. Cùng ra khu vườn nào!",
+     "img": "🌻",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I see a tree and a bird!",
+     "vi": "Mình thấy cái cây và con chim!",
+     "img": "🌳🐦",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And a bee, a butterfly, a ladybug!",
+     "vi": "Và con ong, con bướm, con bọ rùa!",
+     "img": "🐝🦋🐞",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Where's the garage?",
+     "vi": "Nhà để xe ở đâu?",
+     "img": "🚗",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's there. My dad has a car.",
+     "vi": "Ở đằng kia. Bố mình có một chiếc ô tô.",
+     "img": "🚗🏠",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What a lovely house!",
+     "vi": "Ngôi nhà đáng yêu quá!",
+     "img": "🏠",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "📫"
+      },
+      {
+       "img": "🔔"
+      },
+      {
+       "img": "☎️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "📫"
+      },
+      {
+       "img": "☎️"
+      },
+      {
+       "img": "🔔"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🛁"
+      },
+      {
+       "img": "🚽"
+      },
+      {
+       "img": "🚿"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🌻"
+      },
+      {
+       "img": "🌳"
+      },
+      {
+       "img": "🌱"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "📫"
+      },
+      {
+       "img": "🔑"
+      },
+      {
+       "img": "📦"
+      }
+     ],
+     "answer": 0
+    },
     {
      "id": "or-1",
      "type": "order",
@@ -246,8 +607,8 @@
      "promptVi": "Xếp từ thành câu.",
      "words": [
       "Where's",
-      "the",
-      "kitchen?"
+      "my",
+      "key?"
      ]
     },
     {
@@ -256,8 +617,21 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "It's",
-      "there."
+      "Look,",
+      "it's",
+      "there!"
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "This",
+      "is",
+      "my",
+      "bedroom."
      ]
     },
     {
@@ -265,11 +639,11 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🛁",
-     "sentence": "This is the ___.",
+     "img": "🔑",
+     "sentence": "Here's the ___ to my house.",
      "choices": [
-      "bathroom",
-      "bedroom"
+      "key",
+      "bee"
      ],
      "answer": 0
     },
@@ -278,11 +652,24 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "👇",
-     "sentence": "Where's the garden? It's ___.",
+     "img": "🦋",
+     "sentence": "I see a ___ in the garden.",
      "choices": [
-      "here",
-      "house"
+      "butterfly",
+      "telephone"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🛁",
+     "sentence": "This is my ___.",
+     "choices": [
+      "bathroom",
+      "kitchen"
      ],
      "answer": 0
     }
@@ -303,15 +690,15 @@
      "audio": "audio/p-here.mp3",
      "choices": [
       {
-       "img": "👉",
-       "text": "there"
-      },
-      {
        "img": "👇",
        "text": "here"
+      },
+      {
+       "img": "👉",
+       "text": "there"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -336,15 +723,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-there.mp3",
+     "audio": "audio/p-the.mp3",
      "choices": [
       {
        "img": "👇",
        "text": "here"
       },
       {
-       "img": "👉",
-       "text": "there"
+       "img": "🔤",
+       "text": "the"
       }
      ],
      "answer": 1
@@ -354,18 +741,18 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-the.mp3",
+     "audio": "audio/p-this.mp3",
      "choices": [
-      {
-       "img": "🔤",
-       "text": "the"
-      },
       {
        "img": "🏠",
        "text": "house"
+      },
+      {
+       "img": "☝️",
+       "text": "this"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -396,23 +783,23 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "🏠",
+     "img": "🍳",
      "audio": "audio/s1.mp3",
-     "say": "This is my house.",
-     "promptVi": "Giới thiệu: Đây là nhà mình"
+     "say": "This is my kitchen.",
+     "promptVi": "Giới thiệu: Đây là nhà bếp của mình"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "🍳",
+     "img": "🛁",
      "audio": "audio/s2.mp3",
-     "say": "Where's the kitchen?",
-     "promptVi": "Hỏi: Nhà bếp ở đâu?"
+     "say": "Where's the bathroom?",
+     "promptVi": "Hỏi: Phòng tắm ở đâu?"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "👇",
+     "img": "🛁👇",
      "audio": "audio/s3.mp3",
      "say": "It's here.",
      "promptVi": "Trả lời: Ở đây"
@@ -420,10 +807,26 @@
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "👉",
+     "img": "🏠👉",
      "audio": "audio/s4.mp3",
      "say": "It's there.",
      "promptVi": "Trả lời: Ở đằng kia"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🐝",
+     "audio": "audio/s5.mp3",
+     "say": "I see a bee.",
+     "promptVi": "Nói: Mình thấy một con ong"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🏠❤️",
+     "audio": "audio/s6.mp3",
+     "say": "I like my house!",
+     "promptVi": "Nói: Mình thích nhà của mình!"
     }
    ]
   },
@@ -434,93 +837,168 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "Where do you sleep?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "😴",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Build a house!",
+     "promptVi": "Nghe kiến trúc sư nhí tả rồi chạm đúng mảnh ghép để lắp ngôi nhà mô hình!",
+     "seller": "👷",
+     "basket": "🏗️",
+     "stall": [
       {
-       "text": "In the bedroom."
-      },
-      {
-       "text": "In the kitchen."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "Where do you cook?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "🍳",
-     "choices": [
-      {
-       "text": "In the kitchen."
-      },
-      {
-       "text": "In the garden."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "🛁"
-       },
-       "right": "bathroom",
-       "audio": "audio/w-bathroom.mp3"
-      },
-      {
-       "left": {
-        "img": "🌳"
-       },
-       "right": "garden",
-       "audio": "audio/w-garden.mp3"
-      },
-      {
-       "left": {
-        "img": "🏠"
-       },
-       "right": "house",
+       "word": "house",
+       "img": "🏠",
        "audio": "audio/w-house.mp3"
       },
       {
-       "left": {
-        "img": "🛋️"
-       },
-       "right": "living room",
+       "word": "living room",
+       "img": "🛋️",
        "audio": "audio/w-living-room.mp3"
+      },
+      {
+       "word": "kitchen",
+       "img": "🍳",
+       "audio": "audio/w-kitchen.mp3"
+      },
+      {
+       "word": "bedroom",
+       "img": "🛏️",
+       "audio": "audio/w-bedroom.mp3"
+      },
+      {
+       "word": "bathroom",
+       "img": "🛁",
+       "audio": "audio/w-bathroom.mp3"
+      },
+      {
+       "word": "garage",
+       "img": "🚗",
+       "audio": "audio/w-garage.mp3"
+      },
+      {
+       "word": "telephone",
+       "img": "☎️",
+       "audio": "audio/w-telephone.mp3"
+      },
+      {
+       "word": "mailbox",
+       "img": "📫",
+       "audio": "audio/w-mailbox.mp3"
+      },
+      {
+       "word": "toilet",
+       "img": "🚽",
+       "audio": "audio/w-toilet.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "I need a kitchen and a bathroom.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "kitchen",
+        "bathroom"
+       ]
+      },
+      {
+       "say": "Please add a living room and a bedroom.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "living room",
+        "bedroom"
+       ]
+      },
+      {
+       "say": "Add a garage, a mailbox and a telephone.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "garage",
+        "mailbox",
+        "telephone"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-bathroom.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Build a house!",
+     "promptVi": "Nghe kiến trúc sư nhí tả rồi chạm đúng mảnh ghép để lắp ngôi nhà mô hình!",
+     "seller": "👷",
+     "basket": "🏗️",
+     "stall": [
       {
-       "img": "🏠"
+       "word": "garden",
+       "img": "🌻",
+       "audio": "audio/w-garden.mp3"
       },
       {
-       "img": "🌳"
+       "word": "tree",
+       "img": "🌳",
+       "audio": "audio/w-tree.mp3"
       },
       {
-       "img": "🛁"
+       "word": "grass",
+       "img": "🌱",
+       "audio": "audio/w-grass.mp3"
+      },
+      {
+       "word": "butterfly",
+       "img": "🦋",
+       "audio": "audio/w-butterfly.mp3"
+      },
+      {
+       "word": "bird",
+       "img": "🐦",
+       "audio": "audio/w-bird.mp3"
+      },
+      {
+       "word": "bee",
+       "img": "🐝",
+       "audio": "audio/w-bee.mp3"
+      },
+      {
+       "word": "ladybug",
+       "img": "🐞",
+       "audio": "audio/w-ladybug.mp3"
+      },
+      {
+       "word": "key",
+       "img": "🔑",
+       "audio": "audio/w-key.mp3"
+      },
+      {
+       "word": "doorbell",
+       "img": "🔔",
+       "audio": "audio/w-doorbell.mp3"
       }
      ],
-     "answer": 2
+     "orders": [
+      {
+       "say": "The tree has grass under it.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "tree",
+        "grass"
+       ]
+      },
+      {
+       "say": "I see a butterfly and a ladybug.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "butterfly",
+        "ladybug"
+       ]
+      },
+      {
+       "say": "Ring the doorbell, then use the key in the garden.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "doorbell",
+        "key",
+        "garden"
+       ]
+      }
+     ]
     }
    ]
   }

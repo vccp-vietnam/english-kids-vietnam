@@ -12,49 +12,192 @@
    "vi": "bố",
    "img": "👨",
    "audio": "audio/w-father.mp3",
-   "tags": []
+   "tags": [
+    "close"
+   ]
   },
   {
    "word": "mother",
    "vi": "mẹ",
    "img": "👩",
    "audio": "audio/w-mother.mp3",
-   "tags": []
+   "tags": [
+    "close"
+   ]
   },
   {
    "word": "brother",
    "vi": "anh/em trai",
    "img": "👦",
    "audio": "audio/w-brother.mp3",
-   "tags": []
+   "tags": [
+    "close"
+   ]
   },
   {
    "word": "sister",
    "vi": "chị/em gái",
    "img": "👧",
    "audio": "audio/w-sister.mp3",
-   "tags": []
+   "tags": [
+    "close"
+   ]
+  },
+  {
+   "word": "baby",
+   "vi": "em bé",
+   "img": "👶",
+   "audio": "audio/w-baby.mp3",
+   "tags": [
+    "close"
+   ]
   },
   {
    "word": "grandfather",
    "vi": "ông",
    "img": "👴",
    "audio": "audio/w-grandfather.mp3",
-   "tags": []
+   "tags": [
+    "relatives"
+   ]
   },
   {
    "word": "grandmother",
    "vi": "bà",
    "img": "👵",
    "audio": "audio/w-grandmother.mp3",
-   "tags": []
+   "tags": [
+    "relatives"
+   ]
+  },
+  {
+   "word": "uncle",
+   "vi": "chú, bác trai",
+   "img": "👨‍🦱",
+   "audio": "audio/w-uncle.mp3",
+   "tags": [
+    "relatives"
+   ]
+  },
+  {
+   "word": "aunt",
+   "vi": "cô, dì",
+   "img": "👩‍🦰",
+   "audio": "audio/w-aunt.mp3",
+   "tags": [
+    "relatives"
+   ]
+  },
+  {
+   "word": "cousin",
+   "vi": "anh chị em họ",
+   "img": "🧒",
+   "audio": "audio/w-cousin.mp3",
+   "tags": [
+    "relatives"
+   ]
+  },
+  {
+   "word": "photo",
+   "vi": "bức ảnh",
+   "img": "🖼️",
+   "audio": "audio/w-photo.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "picnic",
+   "vi": "buổi dã ngoại",
+   "img": "🧺",
+   "audio": "audio/w-picnic.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "cake",
+   "vi": "bánh ngọt",
+   "img": "🎂",
+   "audio": "audio/w-cake.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "present",
+   "vi": "món quà",
+   "img": "🎁",
+   "audio": "audio/w-present.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "movie",
+   "vi": "bộ phim",
+   "img": "🎬",
+   "audio": "audio/w-movie.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "park",
+   "vi": "công viên",
+   "img": "🏞️",
+   "audio": "audio/w-park.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "beach",
+   "vi": "bãi biển",
+   "img": "🏖️",
+   "audio": "audio/w-beach.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "balloon",
+   "vi": "quả bóng bay",
+   "img": "🎈",
+   "audio": "audio/w-balloon.mp3",
+   "tags": [
+    "fun"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "close",
+   "name": "Close family",
+   "vi": "Gia đình gần",
+   "img": "👨‍👩‍👧",
+   "audio": "audio/k-close-family.mp3"
+  },
+  {
+   "id": "relatives",
+   "name": "Relatives",
+   "vi": "Họ hàng",
+   "img": "👴",
+   "audio": "audio/k-relatives.mp3"
+  },
+  {
+   "id": "fun",
+   "name": "Family fun",
+   "vi": "Vui cùng nhà",
+   "img": "🎉",
+   "audio": "audio/k-family-fun.mp3"
   }
  ],
  "patterns": [
   "Who's this? – It's my ___.",
   "How old is he / she? – He's / She's ___."
  ],
- "review": "Mở album ảnh gia đình, hỏi con \"Who's this?\" và \"How old is he/she?\".",
+ "review": "Mở album ảnh gia đình, hỏi con \"Who's this?\" và \"How old is he/she?\". Cùng con kể về buổi dã ngoại, sinh nhật bằng các từ picnic, cake, present.",
  "steps": [
   {
    "kind": "warmup",
@@ -68,6 +211,12 @@
      "Father, mother, sister and me!",
      "Grandfather, grandmother, brother too!",
      "I love my family, yes I do!"
+    ],
+    "imgs": [
+     "👨‍👩‍👧‍👦",
+     "👨👩👧",
+     "👴👵👦",
+     "❤️👨‍👩‍👧"
     ]
    }
   },
@@ -78,55 +227,7 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-father",
-     "type": "flashcard",
-     "word": "father",
-     "vi": "bố",
-     "img": "👨",
-     "audio": "audio/w-father.mp3"
-    },
-    {
-     "id": "fc-mother",
-     "type": "flashcard",
-     "word": "mother",
-     "vi": "mẹ",
-     "img": "👩",
-     "audio": "audio/w-mother.mp3"
-    },
-    {
-     "id": "fc-brother",
-     "type": "flashcard",
-     "word": "brother",
-     "vi": "anh/em trai",
-     "img": "👦",
-     "audio": "audio/w-brother.mp3"
-    },
-    {
-     "id": "fc-sister",
-     "type": "flashcard",
-     "word": "sister",
-     "vi": "chị/em gái",
-     "img": "👧",
-     "audio": "audio/w-sister.mp3"
-    },
-    {
-     "id": "fc-grandfather",
-     "type": "flashcard",
-     "word": "grandfather",
-     "vi": "ông",
-     "img": "👴",
-     "audio": "audio/w-grandfather.mp3"
-    },
-    {
-     "id": "fc-grandmother",
-     "type": "flashcard",
-     "word": "grandmother",
-     "vi": "bà",
-     "img": "👵",
-     "audio": "audio/w-grandmother.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-close",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -162,42 +263,133 @@
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-relatives",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👴"
+       },
+       "right": "grandfather",
+       "audio": "audio/w-grandfather.mp3"
+      },
+      {
+       "left": {
+        "img": "👵"
+       },
+       "right": "grandmother",
+       "audio": "audio/w-grandmother.mp3"
+      },
+      {
+       "left": {
+        "img": "👨‍🦱"
+       },
+       "right": "uncle",
+       "audio": "audio/w-uncle.mp3"
+      },
+      {
+       "left": {
+        "img": "👩‍🦰"
+       },
+       "right": "aunt",
+       "audio": "audio/w-aunt.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-fun",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🖼️"
+       },
+       "right": "photo",
+       "audio": "audio/w-photo.mp3"
+      },
+      {
+       "left": {
+        "img": "🧺"
+       },
+       "right": "picnic",
+       "audio": "audio/w-picnic.mp3"
+      },
+      {
+       "left": {
+        "img": "🎂"
+       },
+       "right": "cake",
+       "audio": "audio/w-cake.mp3"
+      },
+      {
+       "left": {
+        "img": "🎁"
+       },
+       "right": "present",
+       "audio": "audio/w-present.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-close",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-grandfather.mp3",
+     "audio": "audio/w-baby.mp3",
      "choices": [
       {
-       "img": "👦"
+       "img": "🎂"
       },
       {
-       "img": "👵"
+       "img": "🏞️"
       },
       {
-       "img": "👴"
+       "img": "👶"
       }
      ],
      "answer": 2
     },
     {
-     "id": "li-2",
+     "id": "li-relatives",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-grandmother.mp3",
+     "audio": "audio/w-cousin.mp3",
      "choices": [
       {
-       "img": "👵"
+       "img": "👴"
       },
       {
-       "img": "👩"
+       "img": "🧒"
       },
       {
-       "img": "👧"
+       "img": "👨"
       }
      ],
-     "answer": 0
+     "answer": 1
+    },
+    {
+     "id": "li-fun",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-movie.mp3",
+     "choices": [
+      {
+       "img": "🖼️"
+      },
+      {
+       "img": "👶"
+      },
+      {
+       "img": "🎬"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -206,53 +398,219 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu shows Lucky the family album at home.",
+    "vi": "Pu cho Lucky xem album gia đình ở nhà.",
+    "img": "📔🏠",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "sam",
      "text": "Who's this, Pu?",
-     "vi": "Đây là ai vậy Pu?",
+     "vi": "Đây là ai vậy, Pu?",
+     "img": "🖼️📔",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "pu",
-     "text": "It's my mother.",
-     "vi": "Đó là mẹ mình.",
+     "text": "It's my grandfather.",
+     "vi": "Đó là ông của mình.",
+     "img": "👴",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "sam",
      "text": "And who's that?",
      "vi": "Còn kia là ai?",
+     "img": "👵",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "pu",
-     "text": "It's my brother.",
-     "vi": "Đó là anh trai mình.",
+     "text": "It's my grandmother. She cooks.",
+     "vi": "Đó là bà mình. Bà nấu ăn.",
+     "img": "👵🍳",
      "audio": "audio/d4.mp3"
     },
     {
      "who": "sam",
-     "text": "How old is he?",
-     "vi": "Anh ấy bao nhiêu tuổi?",
+     "text": "Is this your father?",
+     "vi": "Đây là bố của bạn à?",
+     "img": "👨",
      "audio": "audio/d5.mp3"
     },
     {
      "who": "pu",
-     "text": "He's ten.",
-     "vi": "Anh ấy mười tuổi.",
+     "text": "Yes! He's with my mother.",
+     "vi": "Đúng! Bố đứng cạnh mẹ mình.",
+     "img": "👨👩",
      "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "How old is your sister?",
+     "vi": "Chị của bạn bao nhiêu tuổi?",
+     "img": "👧",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "She's six. My brother's ten.",
+     "vi": "Em ấy sáu tuổi. Anh mình mười tuổi.",
+     "img": "👧👦",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Who's the baby?",
+     "vi": "Em bé này là ai?",
+     "img": "👶",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's my cousin. He's one.",
+     "vi": "Đó là em họ mình. Em ấy một tuổi.",
+     "img": "👶🍼",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Is this your uncle?",
+     "vi": "Đây là chú của bạn à?",
+     "img": "👨‍🦱",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes, and that's my aunt.",
+     "vi": "Đúng, và kia là cô của mình.",
+     "img": "👩‍🦰",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Look! A picnic at the park!",
+     "vi": "Nhìn kìa! Đi dã ngoại ở công viên!",
+     "img": "🧺🏞️",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "We have cake and presents there.",
+     "vi": "Ở đó nhà mình có bánh và quà.",
+     "img": "🎂🎁",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "👩"
+      },
+      {
+       "img": "👩‍🦰"
+      },
+      {
+       "img": "👵"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🖼️"
+      },
+      {
+       "img": "🎬"
+      },
+      {
+       "img": "📷"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🏞️"
+      },
+      {
+       "img": "🧺"
+      },
+      {
+       "img": "🏖️"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🖼️"
+      },
+      {
+       "img": "📷"
+      },
+      {
+       "img": "📔"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🎁"
+      },
+      {
+       "img": "🎈"
+      },
+      {
+       "img": "🎂"
+      }
+     ],
+     "answer": 1
+    },
     {
      "id": "or-1",
      "type": "order",
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "Who's",
-      "this?"
+      "How",
+      "old",
+      "is",
+      "your",
+      "brother?"
      ]
     },
     {
@@ -261,9 +619,23 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "She's",
-      "my",
-      "sister."
+      "My",
+      "mother",
+      "has",
+      "a",
+      "present."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Is",
+      "that",
+      "your",
+      "grandmother?"
      ]
     },
     {
@@ -271,11 +643,11 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "👴",
-     "sentence": "It's my ___.",
+     "img": "🎂",
+     "sentence": "We eat ___ at the party.",
      "choices": [
-      "grandfather",
-      "grandmother"
+      "cake",
+      "cousin"
      ],
      "answer": 0
     },
@@ -284,11 +656,24 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "👧",
-     "sentence": "How old is ___? She's six.",
+     "img": "👩‍🦰",
+     "sentence": "My mother's sister is my ___.",
      "choices": [
-      "she",
-      "he"
+      "aunt",
+      "uncle"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🎁",
+     "sentence": "This ___ is for my grandmother.",
+     "choices": [
+      "present",
+      "photo"
      ],
      "answer": 0
     }
@@ -309,15 +694,15 @@
      "audio": "audio/p-mother.mp3",
      "choices": [
       {
-       "img": "👨‍🍼",
-       "text": "daddy"
-      },
-      {
        "img": "👩",
        "text": "mother"
+      },
+      {
+       "img": "👨‍🍼",
+       "text": "daddy"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -342,15 +727,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-daddy.mp3",
+     "audio": "audio/p-doll.mp3",
      "choices": [
       {
        "img": "👩",
        "text": "mother"
       },
       {
-       "img": "👨‍🍼",
-       "text": "daddy"
+       "img": "🪆",
+       "text": "doll"
       }
      ],
      "answer": 1
@@ -360,15 +745,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-doll.mp3",
+     "audio": "audio/p-door.mp3",
      "choices": [
       {
        "img": "👨",
        "text": "father"
       },
       {
-       "img": "🪆",
-       "text": "doll"
+       "img": "🚪",
+       "text": "door"
       }
      ],
      "answer": 1
@@ -402,7 +787,7 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "👨‍👩‍👧",
+     "img": "👨‍👩‍👧‍👦",
      "audio": "audio/s1.mp3",
      "say": "This is my family.",
      "promptVi": "Giới thiệu: Đây là gia đình mình"
@@ -410,26 +795,42 @@
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "❓",
+     "img": "👨",
      "audio": "audio/s2.mp3",
-     "say": "Who's this?",
-     "promptVi": "Hỏi: Đây là ai?"
+     "say": "Who's that man?",
+     "promptVi": "Hỏi: Người đàn ông kia là ai?"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "👵",
+     "img": "👨‍🦱",
      "audio": "audio/s3.mp3",
-     "say": "It's my grandmother.",
-     "promptVi": "Trả lời: Đó là bà mình"
+     "say": "He's my uncle.",
+     "promptVi": "Trả lời: Đó là chú của mình"
     },
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "👴",
+     "img": "👨‍🦱",
      "audio": "audio/s4.mp3",
      "say": "How old is he?",
-     "promptVi": "Hỏi: Ông ấy bao nhiêu tuổi?"
+     "promptVi": "Hỏi: Chú ấy bao nhiêu tuổi?"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "👦🔟",
+     "audio": "audio/s5.mp3",
+     "say": "He's ten.",
+     "promptVi": "Nói: Em ấy mười tuổi"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "❤️👨‍👩‍👧",
+     "audio": "audio/s6.mp3",
+     "say": "I love my family!",
+     "promptVi": "Nói: Mình yêu gia đình mình!"
     }
    ]
   },
@@ -440,93 +841,168 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "Who's this?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "👨",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Family album!",
+     "promptVi": "Nghe bà kể về gia đình rồi chạm đúng thẻ ảnh để dán vào album!",
+     "seller": "👵",
+     "basket": "📔",
+     "stall": [
       {
-       "text": "It's my father."
-      },
-      {
-       "text": "It's my sister."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "How old is your brother?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "👦",
-     "choices": [
-      {
-       "text": "He's eleven."
-      },
-      {
-       "text": "She's eleven."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "👴"
-       },
-       "right": "grandfather",
-       "audio": "audio/w-grandfather.mp3"
-      },
-      {
-       "left": {
-        "img": "👵"
-       },
-       "right": "grandmother",
-       "audio": "audio/w-grandmother.mp3"
-      },
-      {
-       "left": {
-        "img": "👨"
-       },
-       "right": "father",
+       "word": "father",
+       "img": "👨",
        "audio": "audio/w-father.mp3"
       },
       {
-       "left": {
-        "img": "👩"
-       },
-       "right": "mother",
+       "word": "mother",
+       "img": "👩",
        "audio": "audio/w-mother.mp3"
+      },
+      {
+       "word": "brother",
+       "img": "👦",
+       "audio": "audio/w-brother.mp3"
+      },
+      {
+       "word": "sister",
+       "img": "👧",
+       "audio": "audio/w-sister.mp3"
+      },
+      {
+       "word": "baby",
+       "img": "👶",
+       "audio": "audio/w-baby.mp3"
+      },
+      {
+       "word": "grandfather",
+       "img": "👴",
+       "audio": "audio/w-grandfather.mp3"
+      },
+      {
+       "word": "grandmother",
+       "img": "👵",
+       "audio": "audio/w-grandmother.mp3"
+      },
+      {
+       "word": "uncle",
+       "img": "👨‍🦱",
+       "audio": "audio/w-uncle.mp3"
+      },
+      {
+       "word": "aunt",
+       "img": "👩‍🦰",
+       "audio": "audio/w-aunt.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "This is my father and my mother.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "father",
+        "mother"
+       ]
+      },
+      {
+       "say": "Here are my brother and my sister.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "brother",
+        "sister"
+       ]
+      },
+      {
+       "say": "I have a grandfather, a grandmother and an uncle.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "grandfather",
+        "grandmother",
+        "uncle"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-grandmother.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Family album!",
+     "promptVi": "Nghe bà kể về gia đình rồi chạm đúng thẻ ảnh để dán vào album!",
+     "seller": "👵",
+     "basket": "📔",
+     "stall": [
       {
-       "img": "👦"
+       "word": "cousin",
+       "img": "🧒",
+       "audio": "audio/w-cousin.mp3"
       },
       {
-       "img": "👩"
+       "word": "photo",
+       "img": "🖼️",
+       "audio": "audio/w-photo.mp3"
       },
       {
-       "img": "👵"
+       "word": "picnic",
+       "img": "🧺",
+       "audio": "audio/w-picnic.mp3"
+      },
+      {
+       "word": "cake",
+       "img": "🎂",
+       "audio": "audio/w-cake.mp3"
+      },
+      {
+       "word": "present",
+       "img": "🎁",
+       "audio": "audio/w-present.mp3"
+      },
+      {
+       "word": "movie",
+       "img": "🎬",
+       "audio": "audio/w-movie.mp3"
+      },
+      {
+       "word": "park",
+       "img": "🏞️",
+       "audio": "audio/w-park.mp3"
+      },
+      {
+       "word": "beach",
+       "img": "🏖️",
+       "audio": "audio/w-beach.mp3"
+      },
+      {
+       "word": "balloon",
+       "img": "🎈",
+       "audio": "audio/w-balloon.mp3"
       }
      ],
-     "answer": 2
+     "orders": [
+      {
+       "say": "Let's have a picnic and a cake.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "picnic",
+        "cake"
+       ]
+      },
+      {
+       "say": "I like the park and the beach.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "park",
+        "beach"
+       ]
+      },
+      {
+       "say": "My cousin has a present and a balloon.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "cousin",
+        "present",
+        "balloon"
+       ]
+      }
+     ]
     }
    ]
   }
