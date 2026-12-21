@@ -13,6 +13,9 @@ H = {'Authorization': 'Bearer ' + TOKEN, 'Content-Type': 'application/json'}
 MODELS = ['@cf/black-forest-labs/flux-1-schnell']
 dead = set()
 
+class QuotaOut(Exception):
+    pass
+
 def call(model, prompt, seed):
     body = {'prompt': prompt[:2000], 'steps': 6}
     resp = urllib.request.urlopen(urllib.request.Request(BASE + model, json.dumps(body).encode(), H), timeout=180).read()
@@ -34,6 +37,8 @@ def fetch(prompt, seed):
             except Exception as e:
                 last = f'{model}: {e} ' + (e.read().decode()[:250].replace("\n", " ") if hasattr(e, 'read') else '')
                 print('  lỗi', last, flush=True)
+                if getattr(e, 'code', 0) == 429 or 'neurons' in last.lower() or '4006' in last:
+                    raise QuotaOut(last)
                 if getattr(e, 'code', 0) in (401, 403, 404, 410):
                     dead.add(model)
                     break
@@ -49,15 +54,25 @@ def to_43(img):
     return img.resize((1024, 768))
 
 fail = 0
+made = 0
+LIMIT = int(os.environ.get('PICS_MAX', '100000'))
 for n, p in enumerate(cfg['pics']):
-    path = os.path.join(cfg['dir'], p['file'])
+    path = os.path.join(p.get('dir', cfg['dir']), p['file'])
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     if os.path.exists(path) and p['file'] not in force:
         continue
     seed = p.get('seed', 1000 + n * 7) + (int(time.time()) % 1000 if p['file'] in force else 0)
+    if made >= LIMIT:
+        print('Đủ số tranh cho một lượt, dừng')
+        break
     print('Vẽ', p['file'], flush=True)
     try:
         img = Image.open(io.BytesIO(fetch(p.get('style', cfg['style']) + ' ' + p['prompt'], seed))).convert('RGB')
         (to_43(img) if cfg.get('crop43', True) else img).save(path, 'WEBP', quality=82)
+        made += 1
+    except QuotaOut as e:
+        print('HẾT HẠN MỨC MIỄN PHÍ HÔM NAY, dừng, mai vẽ tiếp:', e)
+        break
     except Exception as e:
         fail += 1
         print('KHÔNG VẼ ĐƯỢC', p['file'], e)
