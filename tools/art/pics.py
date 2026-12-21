@@ -43,7 +43,7 @@ def fetch(prompt, seed):
                     dead.add(model)
                     break
                 time.sleep(10)
-    sys.exit('Không mô hình nào vẽ được: ' + str(last))
+    raise RuntimeError('Không mô hình nào vẽ được: ' + str(last))
 
 def to_43(img):
     w, h = img.size
@@ -75,6 +75,6 @@ for n, p in enumerate(cfg['pics']):
         break
     except Exception as e:
         fail += 1
-        print('KHÔNG VẼ ĐƯỢC', p['file'], e)
+        print('KHÔNG VẼ ĐƯỢC', path, '|', p['prompt'], '|', str(e)[:200])
     time.sleep(3)
 sys.exit(1 if fail else 0)
