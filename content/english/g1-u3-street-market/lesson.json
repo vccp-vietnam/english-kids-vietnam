@@ -34,13 +34,70 @@
    "img": "🥫",
    "audio": "audio/w-can.mp3",
    "tags": []
+  },
+  {
+   "word": "banana",
+   "vi": "quả chuối",
+   "img": "🍌",
+   "audio": "audio/w-banana.mp3",
+   "tags": []
+  },
+  {
+   "word": "orange",
+   "vi": "quả cam",
+   "img": "🍊",
+   "audio": "audio/w-orange.mp3",
+   "tags": []
+  },
+  {
+   "word": "egg",
+   "vi": "quả trứng",
+   "img": "🥚",
+   "audio": "audio/w-egg.mp3",
+   "tags": []
+  },
+  {
+   "word": "bread",
+   "vi": "bánh mì",
+   "img": "🍞",
+   "audio": "audio/w-bread.mp3",
+   "tags": []
+  },
+  {
+   "word": "milk",
+   "vi": "sữa",
+   "img": "🥛",
+   "audio": "audio/w-milk.mp3",
+   "tags": []
+  },
+  {
+   "word": "fish",
+   "vi": "con cá",
+   "img": "🐟",
+   "audio": "audio/w-fish.mp3",
+   "tags": []
+  },
+  {
+   "word": "cap",
+   "vi": "mũ lưỡi trai",
+   "img": "🧢",
+   "audio": "audio/w-cap.mp3",
+   "tags": []
+  },
+  {
+   "word": "ant",
+   "vi": "con kiến",
+   "img": "🐜",
+   "audio": "audio/w-ant.mp3",
+   "tags": []
   }
  ],
  "patterns": [
   "Look! An apple.",
-  "I have a ___."
+  "I have a ___.",
+  "I like ___."
  ],
- "review": "Đi chợ cùng con, chỉ \"Look! An apple!\" và để con nói theo.",
+ "review": "Đi chợ cùng con, chỉ \"Look! An apple!\" và để con nói theo. Hỏi \"Bread, please?\" khi mua bánh, con đáp \"Here you are\".",
  "steps": [
   {
    "kind": "warmup",
@@ -96,6 +153,70 @@
      "audio": "audio/w-can.mp3"
     },
     {
+     "id": "fc-banana",
+     "type": "flashcard",
+     "word": "banana",
+     "vi": "quả chuối",
+     "img": "🍌",
+     "audio": "audio/w-banana.mp3"
+    },
+    {
+     "id": "fc-orange",
+     "type": "flashcard",
+     "word": "orange",
+     "vi": "quả cam",
+     "img": "🍊",
+     "audio": "audio/w-orange.mp3"
+    },
+    {
+     "id": "fc-egg",
+     "type": "flashcard",
+     "word": "egg",
+     "vi": "quả trứng",
+     "img": "🥚",
+     "audio": "audio/w-egg.mp3"
+    },
+    {
+     "id": "fc-bread",
+     "type": "flashcard",
+     "word": "bread",
+     "vi": "bánh mì",
+     "img": "🍞",
+     "audio": "audio/w-bread.mp3"
+    },
+    {
+     "id": "fc-milk",
+     "type": "flashcard",
+     "word": "milk",
+     "vi": "sữa",
+     "img": "🥛",
+     "audio": "audio/w-milk.mp3"
+    },
+    {
+     "id": "fc-fish",
+     "type": "flashcard",
+     "word": "fish",
+     "vi": "con cá",
+     "img": "🐟",
+     "audio": "audio/w-fish.mp3"
+    },
+    {
+     "id": "fc-cap",
+     "type": "flashcard",
+     "word": "cap",
+     "vi": "mũ lưỡi trai",
+     "img": "🧢",
+     "audio": "audio/w-cap.mp3"
+    },
+    {
+     "id": "fc-ant",
+     "type": "flashcard",
+     "word": "ant",
+     "vi": "con kiến",
+     "img": "🐜",
+     "audio": "audio/w-ant.mp3"
+    },
+    {
      "id": "ma-1",
      "type": "match",
      "prompt": "Match.",
@@ -132,42 +253,116 @@
      ]
     },
     {
+     "id": "ma-1b",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍌"
+       },
+       "right": "banana",
+       "audio": "audio/w-banana.mp3"
+      },
+      {
+       "left": {
+        "img": "🍊"
+       },
+       "right": "orange",
+       "audio": "audio/w-orange.mp3"
+      },
+      {
+       "left": {
+        "img": "🥚"
+       },
+       "right": "egg",
+       "audio": "audio/w-egg.mp3"
+      },
+      {
+       "left": {
+        "img": "🍞"
+       },
+       "right": "bread",
+       "audio": "audio/w-bread.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-1",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-apple.mp3",
+     "audio": "audio/w-banana.mp3",
      "choices": [
-      {
-       "img": "🍎"
-      },
       {
        "img": "👜"
       },
       {
-       "img": "👒"
+       "img": "🍌"
+      },
+      {
+       "img": "🧢"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-2",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-bag.mp3",
+     "audio": "audio/w-orange.mp3",
      "choices": [
       {
-       "img": "🥫"
+       "img": "🐜"
       },
       {
-       "img": "👜"
+       "img": "👒"
       },
       {
-       "img": "🍎"
+       "img": "🍊"
       }
      ],
-     "answer": 1
+     "answer": 2
+    },
+    {
+     "id": "li-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-milk.mp3",
+     "choices": [
+      {
+       "img": "🥛"
+      },
+      {
+       "img": "🍌"
+      },
+      {
+       "img": "🥚"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-ant.mp3",
+     "choices": [
+      {
+       "img": "🥚"
+      },
+      {
+       "img": "🍌"
+      },
+      {
+       "img": "🐜"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -176,30 +371,96 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky go to the street market with a bag.",
+    "vi": "Pu và Lucky đi chợ với một cái túi.",
+    "img": "🛒",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "pu",
-     "text": "Look, Lucky! An apple!",
-     "vi": "Nhìn kìa Lucky! Một quả táo!",
+     "text": "Look, Lucky! The market!",
+     "vi": "Nhìn kìa Lucky! Cái chợ!",
+     "img": "🏪",
      "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I have a bag.",
+     "vi": "Mình có một cái túi.",
+     "img": "👜",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look! An apple!",
+     "vi": "Nhìn kìa! Một quả táo!",
+     "img": "🍎",
+     "audio": "audio/d3.mp3"
     },
     {
      "who": "sam",
      "text": "I like apples.",
      "vi": "Mình thích táo.",
-     "audio": "audio/d2.mp3"
+     "img": "😋",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "A banana, too!",
+     "vi": "Có cả chuối nữa!",
+     "img": "🍌",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "An orange!",
+     "vi": "Một quả cam!",
+     "img": "🍊",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look! Eggs and milk.",
+     "vi": "Nhìn kìa! Trứng và sữa.",
+     "img": "🥚",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Bread, please!",
+     "vi": "Cho mình bánh mì!",
+     "img": "🍞",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Here you are.",
+     "vi": "Của bạn đây.",
+     "img": "🤲",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Thank you!",
+     "vi": "Cảm ơn bạn!",
+     "img": "🙏",
+     "audio": "audio/d10.mp3"
     },
     {
      "who": "pu",
      "text": "Look! A hat!",
      "vi": "Nhìn kìa! Một cái mũ!",
-     "audio": "audio/d3.mp3"
+     "img": "👒",
+     "audio": "audio/d11.mp3"
     },
     {
      "who": "sam",
-     "text": "Wow!",
-     "vi": "Ồ!",
-     "audio": "audio/d4.mp3"
+     "text": "Wow! I like it.",
+     "vi": "Ồ! Mình thích nó.",
+     "img": "🤩",
+     "audio": "audio/d12.mp3"
     }
    ],
    "activities": [
@@ -211,10 +472,10 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "👒"
+       "img": "👜"
       },
       {
-       "img": "👜"
+       "img": "👒"
       },
       {
        "img": "🍎"
@@ -230,16 +491,73 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "🥫"
+      },
+      {
        "img": "👒"
       },
       {
        "img": "🍎"
-      },
-      {
-       "img": "🥫"
       }
      ],
-     "answer": 0
+     "answer": 1
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🍞"
+      },
+      {
+       "img": "🍌"
+      },
+      {
+       "img": "🥚"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🥛"
+      },
+      {
+       "img": "🍊"
+      },
+      {
+       "img": "🍞"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🧢"
+      },
+      {
+       "img": "🐟"
+      },
+      {
+       "img": "🐜"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -258,15 +576,15 @@
      "audio": "audio/p-apple.mp3",
      "choices": [
       {
-       "img": "🍎",
-       "text": "apple"
-      },
-      {
        "img": "🥚",
        "text": "egg"
+      },
+      {
+       "img": "🍎",
+       "text": "apple"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -371,6 +689,38 @@
      "audio": "audio/s3.mp3",
      "say": "Look!",
      "promptVi": "Nói: Nhìn kìa!"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🍌",
+     "audio": "audio/s4.mp3",
+     "say": "A banana.",
+     "promptVi": "Nói: Quả chuối"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🍞",
+     "audio": "audio/s5.mp3",
+     "say": "Bread, please!",
+     "promptVi": "Nói: Cho mình bánh mì!"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🤲",
+     "audio": "audio/s6.mp3",
+     "say": "Here you are.",
+     "promptVi": "Nói: Của bạn đây"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🙏",
+     "audio": "audio/s7.mp3",
+     "say": "Thank you!",
+     "promptVi": "Nói: Cảm ơn bạn!"
     }
    ]
   },
@@ -419,6 +769,44 @@
      "answer": 0
     },
     {
+     "id": "ga-3",
+     "type": "choice",
+     "prompt": "Where's the milk?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g3.mp3",
+     "choices": [
+      {
+       "text": "🥚"
+      },
+      {
+       "text": "🥛"
+      },
+      {
+       "text": "🍞"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ga-4",
+     "type": "choice",
+     "prompt": "Where's the fish?",
+     "promptVi": "Nghe, nhìn hình rồi chọn.",
+     "audio": "audio/g4.mp3",
+     "choices": [
+      {
+       "text": "🐟"
+      },
+      {
+       "text": "🍌"
+      },
+      {
+       "text": "🧢"
+      }
+     ],
+     "answer": 0
+    },
+    {
      "id": "ma-2",
      "type": "match",
      "prompt": "Match.",
@@ -426,31 +814,31 @@
      "pairs": [
       {
        "left": {
-        "img": "🍎"
+        "img": "🥛"
        },
-       "right": "apple",
-       "audio": "audio/w-apple.mp3"
+       "right": "milk",
+       "audio": "audio/w-milk.mp3"
       },
       {
        "left": {
-        "img": "👜"
+        "img": "🐟"
        },
-       "right": "bag",
-       "audio": "audio/w-bag.mp3"
+       "right": "fish",
+       "audio": "audio/w-fish.mp3"
       },
       {
        "left": {
-        "img": "👒"
+        "img": "🧢"
        },
-       "right": "hat",
-       "audio": "audio/w-hat.mp3"
+       "right": "cap",
+       "audio": "audio/w-cap.mp3"
       },
       {
        "left": {
-        "img": "🥫"
+        "img": "🐜"
        },
-       "right": "can",
-       "audio": "audio/w-can.mp3"
+       "right": "ant",
+       "audio": "audio/w-ant.mp3"
       }
      ]
     },
@@ -459,19 +847,19 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-apple.mp3",
+     "audio": "audio/w-ant.mp3",
      "choices": [
       {
-       "img": "🍎"
+       "img": "👜"
       },
       {
-       "img": "🥫"
+       "img": "🐜"
       },
       {
-       "img": "👒"
+       "img": "🍊"
       }
      ],
-     "answer": 0
+     "answer": 1
     }
    ]
   }

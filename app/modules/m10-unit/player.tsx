@@ -4,7 +4,7 @@ import { currentChildId } from '../m07-profiles';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import * as Audio from '../m02-audio';
 import { chantLineAt } from './player-util';
-import { ChantPics, MindMapView, chantImages, sayAlong } from './lively';
+import { ChantPics, MindMapView, Img, chantImages, sayAlong } from './lively';
 import { PhonicsStep } from '../m19-phonics';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
 import { Runner, finishLesson, saveStep, getProgress, summarize, type ActivityResult, type Media } from '../m06-games';
@@ -57,19 +57,25 @@ function ChantView(p: { chant: NonNullable<Step['chant']>; words?: Lesson7['word
   );
 }
 
-function DialogueView(p: { lines: Line[]; resolve: (m: Media) => string; onRole: (r: 'pu' | 'sam') => void; onExit: () => void }) {
+function DialogueView(p: { lines: Line[]; scene?: Step['scene']; resolve: (m: Media) => string; onRole: (r: 'pu' | 'sam') => void; onExit: () => void }) {
   const [n, setN] = useState(1);
   const box = useRef<HTMLDivElement>(null);
   const hear = (l: Line) => l.audio && Audio.playClip(p.resolve(l.audio)).catch(() => {});
-  useEffect(() => { hear(p.lines[n - 1]); box.current?.lastElementChild?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, [n]);
+  useEffect(() => { if (p.scene?.audio && n === 1) Audio.playClip(p.resolve(p.scene.audio)).then(() => { hear(p.lines[0]); }).catch(() => { hear(p.lines[0]); }); else hear(p.lines[n - 1]); box.current?.lastElementChild?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, [n]);
   return (
     <div class="play">
       <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">Chạm câu để nghe lại · nghĩa tiếng Việt ở dưới</span></div>
+      {p.scene && (
+        <div class="scene" onClick={() => p.scene!.audio && Audio.playClip(p.resolve(p.scene!.audio)).catch(() => {})}>
+          {p.scene.img && <span class="scene-i"><Img m={p.scene.img} resolve={p.resolve} /></span>}
+          <div><b>{p.scene.text}</b>{p.scene.vi && <small>{p.scene.vi}</small>}</div>
+        </div>
+      )}
       <div class="chat" ref={box}>
         {p.lines.slice(0, n).map((l) => (
           <div class={`bub ${l.who}`} onClick={() => hear(l)}>
             <img src={`${base}img/${l.who}.svg`} alt={l.who === 'pu' ? 'Pu' : 'Lucky'} />
-            <div><b>{l.text}</b>{l.vi && <small>{l.vi}</small>}</div>
+            <div>{l.img && <span class="bub-i"><Img m={l.img} resolve={p.resolve} /></span>}<b>{l.text}</b>{l.vi && <small>{l.vi}</small>}</div>
           </div>
         ))}
       </div>
@@ -135,7 +141,7 @@ function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Me
   const finish = (r: ActivityResult[], score: number) => p.onFinish(r, score);
   if (stage === 'intro') {
     if (s.chant) return <ChantView chant={s.chant} words={p.lesson.words} resolve={p.resolve} onExit={p.onExit} onDone={() => { const sa = sayAlong(s.chant!.lines, 'c'); if (!acts.length && sa.length) setExtra(sa); acts.length || sa.length ? setStage('acts') : finish([], 1); }} />;
-    if (s.dialogue) return <DialogueView lines={s.dialogue} resolve={p.resolve} onExit={p.onExit} onRole={(r) => { setExtra(rolePlay(s.dialogue!, r)); setStage('acts'); }} />;
+    if (s.dialogue) return <DialogueView lines={s.dialogue} scene={s.scene} resolve={p.resolve} onExit={p.onExit} onRole={(r) => { setExtra(rolePlay(s.dialogue!, r)); setStage('acts'); }} />;
     if (isMind && !s.chant && !s.dialogue && !s.story) return <MindMapView lesson={p.lesson} resolve={p.resolve} onExit={p.onExit} onDone={() => setStage('acts')} />;
     if (s.story) return <StoryView story={s.story} resolve={p.resolve} onExit={p.onExit} onDone={() => setStage('acts')} />;
   }

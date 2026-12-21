@@ -8,7 +8,8 @@ Lời, hội thoại, chant, bài tập đều tự soạn (không chép sách);
   W: word=nghĩa=emoji; ...          từ vựng (6–8 từ)
   P: mẫu câu 1 | mẫu câu 2
   C: dòng chant / dòng chant / ...
-  D: pu|sam: câu = nghĩa            hội thoại (nhiều dòng D)
+  D: pu|sam: câu = nghĩa [= hình]    hội thoại (nhiều dòng D, hình minh họa tùy chọn)
+  T: câu dẫn tình huống = nghĩa = hình   (tùy chọn) mở đầu hội thoại
   O: câu xếp 1 | câu xếp 2          (tùy chọn; lớp 1–2 nên dùng L thay vì O/F vì trẻ chưa đọc)
   L: câu nghe | hình đúng | hình sai / hình sai                   (nghe câu chọn hình, nhiều dòng L)
   F: hình | câu có ___ | lựa chọn / lựa chọn | số thứ tự đáp án   (nhiều dòng F)
@@ -111,15 +112,25 @@ def build(g, u):
     vocab = [{'id': 'fc-' + slug(w['word']), 'type': 'flashcard', 'word': w['word'], 'vi': w['vi'], 'img': w['img'], 'audio': w['audio']} for w in W]
     vocab.append({'id': 'ma-1', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
                   'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in names[:4]]})
+    if len(names) > 8:  # nhiều từ: thêm một bài nối và hai bài nghe
+        vocab.append({'id': 'ma-1b', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
+                      'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in names[4:8]]})
     vocab += [listen(1, names[4 % len(names)], names), listen(2, names[5 % len(names)], names)]
+    if len(names) > 8:
+        vocab += [listen(4, names[8], names), listen(5, names[len(names) - 1], names)]
 
     chant = [x.strip() for x in u['C'].split('/')]
     dialog = []
     for i, d in enumerate(u['D']):
         who, _, rest = d.partition(':')
         en, _, vi = rest.partition('=')
+        vi, _, img = vi.partition('=')  # tùy chọn: = hình minh họa câu thoại
         who, en = who.strip(), en.strip()
-        dialog.append({'who': who, 'text': en, 'vi': vi.strip(), 'audio': say(en, voice=who, name=f'd{i + 1}')})
+        dialog.append({'who': who, 'text': en, 'vi': vi.strip(), **({'img': img.strip()} if img.strip() else {}), 'audio': say(en, voice=who, name=f'd{i + 1}')})
+    scene = None
+    if u.get('T'):  # T: câu dẫn tình huống = nghĩa = hình
+        t_en, t_vi, t_img = [x.strip() for x in u['T'].split('=')]
+        scene = {'text': t_en, 'vi': t_vi, 'img': t_img, 'audio': say(t_en, voice='narrator', speed=0.8, name='scene')}
     talk = []
     for i, l in enumerate(u['L']):
         sent, right, wrong = [x.strip() for x in l.split('|')]
@@ -176,7 +187,7 @@ def build(g, u):
         if not img:
             del a['img']
         game.append(a)
-    rest = names[4:] + names[:max(0, 4 - len(names[4:]))]
+    rest = names[8:] + names[:max(0, 4 - len(names[8:]))] if len(names) > 8 else names[4:] + names[:max(0, 4 - len(names[4:]))]
     game.append({'id': 'ma-2', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.', 'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in rest[:4]]})
     game.append(listen(3, names[rnd.randrange(len(names))], names))
 
@@ -184,7 +195,7 @@ def build(g, u):
         {'kind': 'warmup', 'icon': '🎵', 'title': 'Chant', 'vi': 'Khởi động: hát nói',
          'chant': {'audio': say('\n'.join(sound_line(x, snd) for x in chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g]), 'lines': chant}},
         {'kind': 'vocab', 'icon': '🃏', 'title': 'Words', 'vi': 'Từ vựng', 'activities': vocab},
-        {'kind': 'patterns', 'icon': '💬', 'title': 'Talk', 'vi': 'Mẫu câu', 'dialogue': dialog, 'activities': talk},
+        {'kind': 'patterns', 'icon': '💬', 'title': 'Talk', 'vi': 'Mẫu câu', **({'scene': scene} if scene else {}), 'dialogue': dialog, 'activities': talk},
         {'kind': 'phonics', 'icon': '🔤', 'title': 'Sounds', 'vi': ptitle, 'note': pnote, 'activities': phon},
         {'kind': 'speak', 'icon': '🎤', 'title': 'Speak', 'vi': 'Thử thách nói', 'activities': speak},
         {'kind': 'game', 'icon': '🎲', 'title': 'Game', 'vi': 'Trò chơi ôn tập', 'activities': game},

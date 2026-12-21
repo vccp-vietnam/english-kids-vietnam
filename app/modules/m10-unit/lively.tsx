@@ -19,7 +19,7 @@ export function chantImages(chant: NonNullable<Step['chant']>, words: Word[] = [
   });
 }
 
-function Img(p: { m: Media; resolve: (m: Media) => string }) {
+export function Img(p: { m: Media; resolve: (m: Media) => string }) {
   return isEmo(p.m) ? <span>{p.m}</span> : <img src={p.resolve(p.m)} alt="" />;
 }
 
@@ -52,8 +52,9 @@ function place(layout: Layout, n: number): { x: number; y: number }[] {
 
 /** Sơ đồ tư duy: giọng đọc đến từ nào thì nhánh đó sáng, phóng to; các nhánh khác mờ. Xong thì bé chạm từng nhánh để nghe. */
 export function MindMapView(p: { lesson: Lesson7; resolve: (m: Media) => string; onDone: () => void; onExit: () => void }) {
-  const words = (p.lesson.words ?? []).slice(0, 8);
-  const layout = layoutOf(p.lesson);
+  const words = (p.lesson.words ?? []).slice(0, 12);
+  const dense = words.length > 8;
+  const layout = dense ? 'tree' : layoutOf(p.lesson);
   const pos = place(layout, words.length);
   const cx = layout === 'tree' ? 16 : 50;
   const [now, setNow] = useState(-1);
@@ -71,7 +72,7 @@ export function MindMapView(p: { lesson: Lesson7; resolve: (m: Media) => string;
   return (
     <div class="play">
       <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">{auto ? 'Từ nào sáng, nghe từ đó nhé!' : 'Chạm vào từng hình để nghe lại'}</span></div>
-      <div class={`mm mm-${layout}${now >= 0 ? ' focus' : ''}`}>
+      <div class={`mm mm-${layout}${dense ? ' dense' : ''}${now >= 0 ? ' focus' : ''}`}>
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
           {pos.map((q, i) => <line x1={cx} y1={50} x2={q.x} y2={q.y} class={i === now ? 'on' : ''} />)}
         </svg>

@@ -2,7 +2,9 @@
 import type { Activity, Media } from '../m06-games';
 import type { Grade } from '../m07-profiles';
 
-export interface Line { who: 'pu' | 'sam'; text: string; vi?: string; audio?: Media }
+export interface Line { who: 'pu' | 'sam'; text: string; vi?: string; audio?: Media; /** Hình minh họa câu thoại (emoji hoặc file) */ img?: Media }
+/** Tình huống mở đầu hội thoại: câu dẫn + hình */
+export interface Scene { text: string; vi?: string; img?: Media; audio?: Media }
 export interface Step {
   /** Mảng B: warmup, vocab, patterns, phonics, speak, game. Mảng C: warmup, terms, patterns, practice, problem, speak. */
   kind: string;
@@ -13,6 +15,7 @@ export interface Step {
   note?: string;
   chant?: { audio: Media; lines: string[] };
   dialogue?: Line[];
+  scene?: Scene;
   /** Bài toán có lời văn: một đoạn ngắn có hình + audio, đọc trước khi làm. */
   story?: { text: string; vi?: string; img?: Media; audio?: Media };
   activities?: Activity[];
@@ -52,7 +55,7 @@ export function weakSteps(scores: Record<string, number>, steps: Step[]): Step[]
 
 /** Biến lời thoại của vai con chọn thành hoạt động nói theo (nhập vai). */
 export function rolePlay(lines: Line[], role: 'pu' | 'sam'): Activity[] {
-  return lines.filter((l) => l.who === role).map((l, i) => ({ id: `role-${role}-${i}`, type: 'speak' as const, say: l.text, promptVi: l.vi, audio: l.audio, img: role === 'pu' ? '🐶' : '🐦' }));
+  return lines.filter((l) => l.who === role).map((l, i) => ({ id: `role-${role}-${i}`, type: 'speak' as const, say: l.text, promptVi: l.vi, audio: l.audio, img: l.img ?? (role === 'pu' ? '🐶' : '🐦') }));
 }
 
 export function validateLesson(L: Lesson7): string[] {
