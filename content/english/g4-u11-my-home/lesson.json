@@ -12,49 +12,219 @@
    "vi": "con phố",
    "img": "🛣️",
    "audio": "audio/w-street.mp3",
-   "tags": []
+   "tags": [
+    "places"
+   ]
   },
   {
    "word": "road",
    "vi": "con đường",
-   "img": "🛤️",
+   "img": "🚦",
    "audio": "audio/w-road.mp3",
-   "tags": []
+   "tags": [
+    "places"
+   ]
   },
   {
    "word": "flat",
    "vi": "căn hộ",
    "img": "🏬",
    "audio": "audio/w-flat.mp3",
-   "tags": []
+   "tags": [
+    "places"
+   ]
   },
   {
    "word": "tower",
    "vi": "tòa nhà cao tầng",
    "img": "🏙️",
    "audio": "audio/w-tower.mp3",
-   "tags": []
+   "tags": [
+    "places"
+   ]
   },
   {
    "word": "village",
    "vi": "ngôi làng",
    "img": "🏘️",
    "audio": "audio/w-village.mp3",
-   "tags": []
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "house",
+   "vi": "ngôi nhà",
+   "img": "🏠",
+   "audio": "audio/w-house.mp3",
+   "tags": [
+    "places"
+   ]
   },
   {
    "word": "quiet",
    "vi": "yên tĩnh",
    "img": "🤫",
    "audio": "audio/w-quiet.mp3",
-   "tags": []
+   "tags": [
+    "like"
+   ]
   },
   {
    "word": "busy",
    "vi": "đông đúc, nhộn nhịp",
    "img": "🚗",
    "audio": "audio/w-busy.mp3",
-   "tags": []
+   "tags": [
+    "like"
+   ]
+  },
+  {
+   "word": "beautiful",
+   "vi": "đẹp",
+   "img": "🌸",
+   "audio": "audio/w-beautiful.mp3",
+   "tags": [
+    "like"
+   ]
+  },
+  {
+   "word": "noisy",
+   "vi": "ồn ào",
+   "img": "📢",
+   "audio": "audio/w-noisy.mp3",
+   "tags": [
+    "like"
+   ]
+  },
+  {
+   "word": "clean",
+   "vi": "sạch sẽ",
+   "img": "🧼",
+   "audio": "audio/w-clean.mp3",
+   "tags": [
+    "like"
+   ]
+  },
+  {
+   "word": "living room",
+   "vi": "phòng khách",
+   "img": "🛋️",
+   "audio": "audio/w-living-room.mp3",
+   "tags": [
+    "rooms"
+   ]
+  },
+  {
+   "word": "bedroom",
+   "vi": "phòng ngủ",
+   "img": "🛏️",
+   "audio": "audio/w-bedroom.mp3",
+   "tags": [
+    "rooms"
+   ]
+  },
+  {
+   "word": "kitchen",
+   "vi": "nhà bếp",
+   "img": "🍳",
+   "audio": "audio/w-kitchen.mp3",
+   "tags": [
+    "rooms"
+   ]
+  },
+  {
+   "word": "bathroom",
+   "vi": "phòng tắm",
+   "img": "🛁",
+   "audio": "audio/w-bathroom.mp3",
+   "tags": [
+    "rooms"
+   ]
+  },
+  {
+   "word": "dining room",
+   "vi": "phòng ăn",
+   "img": "🍽️",
+   "audio": "audio/w-dining-room.mp3",
+   "tags": [
+    "rooms"
+   ]
+  },
+  {
+   "word": "lamp",
+   "vi": "cái đèn",
+   "img": "💡",
+   "audio": "audio/w-lamp.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "door",
+   "vi": "cái cửa",
+   "img": "🚪",
+   "audio": "audio/w-door.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "chair",
+   "vi": "cái ghế",
+   "img": "🪑",
+   "audio": "audio/w-chair.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "TV",
+   "vi": "ti vi",
+   "img": "📺",
+   "audio": "audio/w-tv.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "bookcase",
+   "vi": "tủ sách",
+   "img": "📚",
+   "audio": "audio/w-bookcase.mp3",
+   "tags": [
+    "things"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "places",
+   "name": "Where we live",
+   "vi": "Nơi ở",
+   "img": "🏘️",
+   "audio": "audio/k-where-we-live.mp3"
+  },
+  {
+   "id": "like",
+   "name": "What it's like",
+   "vi": "Nơi đó thế nào",
+   "img": "✨",
+   "audio": "audio/k-what-it-s-like.mp3"
+  },
+  {
+   "id": "rooms",
+   "name": "Rooms",
+   "vi": "Các phòng",
+   "img": "🚪",
+   "audio": "audio/k-rooms.mp3"
+  },
+  {
+   "id": "things",
+   "name": "In the rooms",
+   "vi": "Đồ trong phòng",
+   "img": "🛋️",
+   "audio": "audio/k-in-the-rooms.mp3"
   }
  ],
  "patterns": [
@@ -75,6 +245,12 @@
      "I live in a flat in a tall tower!",
      "What's it like? What's it like?",
      "It's busy, it's busy, every hour!"
+    ],
+    "imgs": [
+     "🏡❓",
+     "🏬🏙️",
+     "🏘️❓",
+     "🚗🏙️"
     ]
    }
   },
@@ -85,63 +261,7 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-street",
-     "type": "flashcard",
-     "word": "street",
-     "vi": "con phố",
-     "img": "🛣️",
-     "audio": "audio/w-street.mp3"
-    },
-    {
-     "id": "fc-road",
-     "type": "flashcard",
-     "word": "road",
-     "vi": "con đường",
-     "img": "🛤️",
-     "audio": "audio/w-road.mp3"
-    },
-    {
-     "id": "fc-flat",
-     "type": "flashcard",
-     "word": "flat",
-     "vi": "căn hộ",
-     "img": "🏬",
-     "audio": "audio/w-flat.mp3"
-    },
-    {
-     "id": "fc-tower",
-     "type": "flashcard",
-     "word": "tower",
-     "vi": "tòa nhà cao tầng",
-     "img": "🏙️",
-     "audio": "audio/w-tower.mp3"
-    },
-    {
-     "id": "fc-village",
-     "type": "flashcard",
-     "word": "village",
-     "vi": "ngôi làng",
-     "img": "🏘️",
-     "audio": "audio/w-village.mp3"
-    },
-    {
-     "id": "fc-quiet",
-     "type": "flashcard",
-     "word": "quiet",
-     "vi": "yên tĩnh",
-     "img": "🤫",
-     "audio": "audio/w-quiet.mp3"
-    },
-    {
-     "id": "fc-busy",
-     "type": "flashcard",
-     "word": "busy",
-     "vi": "đông đúc, nhộn nhịp",
-     "img": "🚗",
-     "audio": "audio/w-busy.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-places",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -155,7 +275,7 @@
       },
       {
        "left": {
-        "img": "🛤️"
+        "img": "🚦"
        },
        "right": "road",
        "audio": "audio/w-road.mp3"
@@ -177,39 +297,185 @@
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-like",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🤫"
+       },
+       "right": "quiet",
+       "audio": "audio/w-quiet.mp3"
+      },
+      {
+       "left": {
+        "img": "🚗"
+       },
+       "right": "busy",
+       "audio": "audio/w-busy.mp3"
+      },
+      {
+       "left": {
+        "img": "🌸"
+       },
+       "right": "beautiful",
+       "audio": "audio/w-beautiful.mp3"
+      },
+      {
+       "left": {
+        "img": "📢"
+       },
+       "right": "noisy",
+       "audio": "audio/w-noisy.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-rooms",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🛋️"
+       },
+       "right": "living room",
+       "audio": "audio/w-living-room.mp3"
+      },
+      {
+       "left": {
+        "img": "🛏️"
+       },
+       "right": "bedroom",
+       "audio": "audio/w-bedroom.mp3"
+      },
+      {
+       "left": {
+        "img": "🍳"
+       },
+       "right": "kitchen",
+       "audio": "audio/w-kitchen.mp3"
+      },
+      {
+       "left": {
+        "img": "🛁"
+       },
+       "right": "bathroom",
+       "audio": "audio/w-bathroom.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-things",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "💡"
+       },
+       "right": "lamp",
+       "audio": "audio/w-lamp.mp3"
+      },
+      {
+       "left": {
+        "img": "🚪"
+       },
+       "right": "door",
+       "audio": "audio/w-door.mp3"
+      },
+      {
+       "left": {
+        "img": "🪑"
+       },
+       "right": "chair",
+       "audio": "audio/w-chair.mp3"
+      },
+      {
+       "left": {
+        "img": "📺"
+       },
+       "right": "TV",
+       "audio": "audio/w-tv.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-places",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
      "audio": "audio/w-village.mp3",
      "choices": [
       {
-       "img": "🏙️"
+       "img": "🚦"
       },
       {
        "img": "🏘️"
       },
       {
-       "img": "🤫"
+       "img": "🍳"
       }
      ],
      "answer": 1
     },
     {
-     "id": "li-2",
+     "id": "li-like",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-quiet.mp3",
+     "audio": "audio/w-clean.mp3",
      "choices": [
       {
-       "img": "🏙️"
-      },
-      {
-       "img": "🛤️"
-      },
-      {
        "img": "🤫"
+      },
+      {
+       "img": "🏬"
+      },
+      {
+       "img": "🧼"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-rooms",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-dining-room.mp3",
+     "choices": [
+      {
+       "img": "🍽️"
+      },
+      {
+       "img": "🍳"
+      },
+      {
+       "img": "🧼"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-things",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-bookcase.mp3",
+     "choices": [
+      {
+       "img": "🏠"
+      },
+      {
+       "img": "💡"
+      },
+      {
+       "img": "📚"
       }
      ],
      "answer": 2
@@ -221,45 +487,208 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu invites Lucky to see a new house in the village.",
+    "vi": "Pu mời Lucky đến xem ngôi nhà mới ở làng.",
+    "img": "🏘️🏠",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "sam",
      "text": "Where do you live, Pu?",
      "vi": "Pu sống ở đâu?",
+     "img": "🏡",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "pu",
      "text": "I live in a house in a village.",
      "vi": "Mình sống trong một ngôi nhà ở làng.",
+     "img": "🏠🏘️",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "sam",
      "text": "What's it like?",
      "vi": "Ở đó thế nào?",
+     "img": "🏘️",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "pu",
      "text": "It's quiet and beautiful.",
-     "vi": "Yên tĩnh và đẹp.",
+     "vi": "Ở đó yên tĩnh và đẹp.",
+     "img": "🤫🌸",
      "audio": "audio/d4.mp3"
     },
     {
      "who": "pu",
-     "text": "And you?",
-     "vi": "Còn bạn?",
+     "text": "My house has a kitchen and a bathroom.",
+     "vi": "Nhà mình có nhà bếp và phòng tắm.",
+     "img": "🍳🛁",
      "audio": "audio/d5.mp3"
     },
     {
      "who": "sam",
-     "text": "I live in a flat on Tran Phu Street. It's busy.",
-     "vi": "Mình sống ở căn hộ phố Trần Phú. Ở đó nhộn nhịp.",
+     "text": "I live in a flat on Tran Phu Street.",
+     "vi": "Mình sống ở căn hộ trên phố Trần Phú.",
+     "img": "🏬🛣️",
      "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "My street is busy and noisy.",
+     "vi": "Phố nhà mình đông đúc và ồn ào.",
+     "img": "🚗📢",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Is your flat in a tower?",
+     "vi": "Căn hộ của bạn ở trong tòa nhà cao tầng à?",
+     "img": "🏙️",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes, it's near the road.",
+     "vi": "Ừ, nó gần con đường lớn.",
+     "img": "🚦",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "My bedroom has a lamp and a chair.",
+     "vi": "Phòng ngủ của mình có một cái đèn và một cái ghế.",
+     "img": "🛏️💡🪑",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Our living room has a TV and a bookcase.",
+     "vi": "Phòng khách nhà mình có ti vi và tủ sách.",
+     "img": "🛋️📺📚",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "We eat in the dining room.",
+     "vi": "Nhà mình ăn cơm ở phòng ăn.",
+     "img": "🍽️",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Your house is so clean!",
+     "vi": "Nhà bạn sạch sẽ quá!",
+     "img": "🧼🏠",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Thank you! Please come through the door.",
+     "vi": "Cảm ơn bạn! Mời bạn vào qua cửa nhé.",
+     "img": "🙏🚪",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🏙️"
+      },
+      {
+       "img": "🏘️"
+      },
+      {
+       "img": "🏠"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "📺"
+      },
+      {
+       "img": "🔦"
+      },
+      {
+       "img": "💡"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🛁"
+      },
+      {
+       "img": "🍳"
+      },
+      {
+       "img": "🛏️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🏙️"
+      },
+      {
+       "img": "🏬"
+      },
+      {
+       "img": "🏠"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🚪"
+      },
+      {
+       "img": "🛋️"
+      },
+      {
+       "img": "🪑"
+      }
+     ],
+     "answer": 2
+    },
     {
      "id": "or-1",
      "type": "order",
@@ -267,8 +696,9 @@
      "promptVi": "Xếp từ thành câu.",
      "words": [
       "Where",
-      "do",
-      "you",
+      "does",
+      "your",
+      "friend",
       "live?"
      ]
     },
@@ -278,12 +708,24 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "I",
+      "We",
       "live",
       "in",
       "a",
-      "big",
-      "tower."
+      "flat."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "street",
+      "is",
+      "very",
+      "quiet."
      ]
     },
     {
@@ -291,11 +733,11 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🏘️",
-     "sentence": "I live in a ___.",
+     "img": "🚗🚗🚗",
+     "sentence": "The street is ___.",
      "choices": [
-      "village",
-      "tower"
+      "busy",
+      "quiet"
      ],
      "answer": 0
     },
@@ -304,11 +746,24 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🤫",
-     "sentence": "My village is ___.",
+     "img": "🛁",
+     "sentence": "I take a bath in the ___.",
      "choices": [
-      "quiet",
-      "busy"
+      "bathroom",
+      "kitchen"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "📚",
+     "sentence": "The books are in the ___.",
+     "choices": [
+      "bookcase",
+      "lamp"
      ],
      "answer": 0
     }
@@ -347,26 +802,26 @@
      "audio": "audio/p-tree.mp3",
      "choices": [
       {
-       "img": "🏘️",
-       "text": "village"
-      },
-      {
        "img": "🌳",
        "text": "tree"
+      },
+      {
+       "img": "🏘️",
+       "text": "village"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-live.mp3",
+     "audio": "audio/p-village.mp3",
      "choices": [
       {
-       "img": "🏠",
-       "text": "live"
+       "img": "🏘️",
+       "text": "village"
       },
       {
        "img": "🛣️",
@@ -380,11 +835,11 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-village.mp3",
+     "audio": "audio/p-city.mp3",
      "choices": [
       {
-       "img": "🏘️",
-       "text": "village"
+       "img": "🏙️",
+       "text": "city"
       },
       {
        "img": "🌳",
@@ -422,34 +877,50 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "🏡",
+     "img": "🛣️",
      "audio": "audio/s1.mp3",
-     "say": "Where do you live?",
-     "promptVi": "Hỏi: Bạn sống ở đâu?"
+     "say": "What's your street like?",
+     "promptVi": "Hỏi: Phố nhà bạn thế nào?"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "🏬",
+     "img": "🤫🧼",
      "audio": "audio/s2.mp3",
-     "say": "I live in a flat.",
-     "promptVi": "Trả lời: Mình sống ở căn hộ"
+     "say": "It's quiet and clean.",
+     "promptVi": "Trả lời: Yên tĩnh và sạch sẽ"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "❓",
+     "img": "🏬",
      "audio": "audio/s3.mp3",
-     "say": "What's it like?",
-     "promptVi": "Hỏi: Ở đó thế nào?"
+     "say": "I live in a big flat.",
+     "promptVi": "Nói: Mình sống ở một căn hộ lớn"
     },
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "🤫",
+     "img": "🛏️🌸",
      "audio": "audio/s4.mp3",
-     "say": "It's quiet.",
-     "promptVi": "Trả lời: Yên tĩnh"
+     "say": "My bedroom is beautiful.",
+     "promptVi": "Nói: Phòng ngủ của mình rất đẹp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🍳📢",
+     "audio": "audio/s5.mp3",
+     "say": "Is your kitchen noisy?",
+     "promptVi": "Hỏi: Nhà bếp của bạn có ồn không?"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "📺",
+     "audio": "audio/s6.mp3",
+     "say": "Please turn off the TV.",
+     "promptVi": "Nói: Làm ơn tắt ti vi đi"
     }
    ]
   },
@@ -460,93 +931,169 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "What's the city like?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "🚗🚗🚕",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Home brochure! Pick the cards.",
+     "promptVi": "Làm tờ giới thiệu nhà! Chọn thẻ nào.",
+     "seller": "🧑‍💼",
+     "basket": "📄",
+     "stall": [
       {
-       "text": "It's busy."
+       "word": "street",
+       "img": "🛣️",
+       "audio": "audio/w-street.mp3"
       },
       {
-       "text": "It's quiet."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "Where does Nam live?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "🏘️",
-     "choices": [
-      {
-       "text": "He lives in a village."
+       "word": "road",
+       "img": "🚦",
+       "audio": "audio/w-road.mp3"
       },
       {
-       "text": "He lives in a tower."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
+       "word": "flat",
+       "img": "🏬",
+       "audio": "audio/w-flat.mp3"
+      },
       {
-       "left": {
-        "img": "🏘️"
-       },
-       "right": "village",
+       "word": "tower",
+       "img": "🏙️",
+       "audio": "audio/w-tower.mp3"
+      },
+      {
+       "word": "village",
+       "img": "🏘️",
        "audio": "audio/w-village.mp3"
       },
       {
-       "left": {
-        "img": "🤫"
-       },
-       "right": "quiet",
+       "word": "house",
+       "img": "🏠",
+       "audio": "audio/w-house.mp3"
+      },
+      {
+       "word": "quiet",
+       "img": "🤫",
        "audio": "audio/w-quiet.mp3"
       },
       {
-       "left": {
-        "img": "🚗"
-       },
-       "right": "busy",
+       "word": "busy",
+       "img": "🚗",
        "audio": "audio/w-busy.mp3"
       },
       {
-       "left": {
-        "img": "🛣️"
-       },
-       "right": "street",
-       "audio": "audio/w-street.mp3"
+       "word": "noisy",
+       "img": "📢",
+       "audio": "audio/w-noisy.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "We live in a flat in a tower.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "flat",
+        "tower"
+       ]
+      },
+      {
+       "say": "The road is busy and noisy.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "road",
+        "busy",
+        "noisy"
+       ]
+      },
+      {
+       "say": "A quiet street is in our village.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "quiet",
+        "street",
+        "village"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-village.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Home brochure! Pick the cards.",
+     "promptVi": "Làm tờ giới thiệu nhà! Chọn thẻ nào.",
+     "seller": "🧑‍💼",
+     "basket": "📄",
+     "stall": [
       {
-       "img": "🏬"
+       "word": "living room",
+       "img": "🛋️",
+       "audio": "audio/w-living-room.mp3"
       },
       {
-       "img": "🏘️"
+       "word": "bedroom",
+       "img": "🛏️",
+       "audio": "audio/w-bedroom.mp3"
       },
       {
-       "img": "🛤️"
+       "word": "kitchen",
+       "img": "🍳",
+       "audio": "audio/w-kitchen.mp3"
+      },
+      {
+       "word": "bathroom",
+       "img": "🛁",
+       "audio": "audio/w-bathroom.mp3"
+      },
+      {
+       "word": "dining room",
+       "img": "🍽️",
+       "audio": "audio/w-dining-room.mp3"
+      },
+      {
+       "word": "lamp",
+       "img": "💡",
+       "audio": "audio/w-lamp.mp3"
+      },
+      {
+       "word": "chair",
+       "img": "🪑",
+       "audio": "audio/w-chair.mp3"
+      },
+      {
+       "word": "TV",
+       "img": "📺",
+       "audio": "audio/w-tv.mp3"
+      },
+      {
+       "word": "bookcase",
+       "img": "📚",
+       "audio": "audio/w-bookcase.mp3"
       }
      ],
-     "answer": 1
+     "orders": [
+      {
+       "say": "We watch TV in the living room.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "TV",
+        "living room"
+       ]
+      },
+      {
+       "say": "A chair is by the bookcase in my bedroom.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "chair",
+        "bookcase",
+        "bedroom"
+       ]
+      },
+      {
+       "say": "Mom cooks in the kitchen and we eat in the dining room.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "kitchen",
+        "dining room"
+       ]
+      }
+     ]
     }
    ]
   }

@@ -418,111 +418,212 @@ M: visited, ate seafood, built a sandcastle, took photos, sunglasses, sunscreen,
 R: Xem ảnh kỳ nghỉ cũ, hỏi "Where were you? What did you do there?" và để con kể bằng thì quá khứ.
 
 ## 11 | My home | Nhà của em | 🏡 | my-home
-W: street=con phố=🛣️; road=con đường=🛤️; flat=căn hộ=🏬; tower=tòa nhà cao tầng=🏙️; village=ngôi làng=🏘️; quiet=yên tĩnh=🤫; busy=đông đúc, nhộn nhịp=🚗
+K: places=Where we live=Nơi ở=🏘️; like=What it's like=Nơi đó thế nào=✨; rooms=Rooms=Các phòng=🚪; things=In the rooms=Đồ trong phòng=🛋️
+W: street=con phố=🛣️=places; road=con đường=🚦=places; flat=căn hộ=🏬=places; tower=tòa nhà cao tầng=🏙️=places; village=ngôi làng=🏘️=places; house=ngôi nhà=🏠=places; quiet=yên tĩnh=🤫=like; busy=đông đúc, nhộn nhịp=🚗=like; beautiful=đẹp=🌸=like; noisy=ồn ào=📢=like; clean=sạch sẽ=🧼=like; living room=phòng khách=🛋️=rooms; bedroom=phòng ngủ=🛏️=rooms; kitchen=nhà bếp=🍳=rooms; bathroom=phòng tắm=🛁=rooms; dining room=phòng ăn=🍽️=rooms; lamp=cái đèn=💡=things; door=cái cửa=🚪=things; chair=cái ghế=🪑=things; TV=ti vi=📺=things; bookcase=tủ sách=📚=things
 P: Where do you live? – I live in / at ___. | What's it like? – It's ___.
 C: Where do you live? Where do you live? / I live in a flat in a tall tower! / What's it like? What's it like? / It's busy, it's busy, every hour!
-D: sam: Where do you live, Pu? = Pu sống ở đâu?
-D: pu: I live in a house in a village. = Mình sống trong một ngôi nhà ở làng.
-D: sam: What's it like? = Ở đó thế nào?
-D: pu: It's quiet and beautiful. = Yên tĩnh và đẹp.
-D: pu: And you? = Còn bạn?
-D: sam: I live in a flat on Tran Phu Street. It's busy. = Mình sống ở căn hộ phố Trần Phú. Ở đó nhộn nhịp.
-O: Where do you live? | I live in a big tower.
-F: 🏘️ | I live in a ___. | village / tower | 0
-F: 🤫 | My village is ___. | quiet / busy | 0
+CI: 🏡❓ / 🏬🏙️ / 🏘️❓ / 🚗🏙️
+T: Pu invites Lucky to see a new house in the village. = Pu mời Lucky đến xem ngôi nhà mới ở làng. = 🏘️🏠
+D: sam: Where do you live, Pu? = Pu sống ở đâu? = 🏡
+D: pu: I live in a house in a village. = Mình sống trong một ngôi nhà ở làng. = 🏠🏘️
+D: sam: What's it like? = Ở đó thế nào? = 🏘️
+D: pu: It's quiet and beautiful. = Ở đó yên tĩnh và đẹp. = 🤫🌸
+D: pu: My house has a kitchen and a bathroom. = Nhà mình có nhà bếp và phòng tắm. = 🍳🛁
+D: sam: I live in a flat on Tran Phu Street. = Mình sống ở căn hộ trên phố Trần Phú. = 🏬🛣️
+D: sam: My street is busy and noisy. = Phố nhà mình đông đúc và ồn ào. = 🚗📢
+D: pu: Is your flat in a tower? = Căn hộ của bạn ở trong tòa nhà cao tầng à? = 🏙️
+D: sam: Yes, it's near the road. = Ừ, nó gần con đường lớn. = 🚦
+D: sam: My bedroom has a lamp and a chair. = Phòng ngủ của mình có một cái đèn và một cái ghế. = 🛏️💡🪑
+D: pu: Our living room has a TV and a bookcase. = Phòng khách nhà mình có ti vi và tủ sách. = 🛋️📺📚
+D: pu: We eat in the dining room. = Nhà mình ăn cơm ở phòng ăn. = 🍽️
+D: sam: Your house is so clean! = Nhà bạn sạch sẽ quá! = 🧼🏠
+D: pu: Thank you! Please come through the door. = Cảm ơn bạn! Mời bạn vào qua cửa nhé. = 🙏🚪
+L: I live in a village. | 🏘️ | 🏙️ / 🏠
+L: Turn on the lamp, please. | 💡 | 🔦 / 📺
+L: He's in the bathroom. | 🛁 | 🛏️ / 🍳
+L: Look at the tall tower! | 🏙️ | 🏬 / 🏠
+L: Sit on the chair. | 🪑 | 🛋️ / 🚪
+O: Where does your friend live? | We live in a flat. | The street is very quiet.
+F: 🚗🚗🚗 | The street is ___. | busy / quiet | 0
+F: 🛁 | I take a bath in the ___. | bathroom / kitchen | 0
+F: 📚 | The books are in the ___. | bookcase / lamp | 0
 H: Âm /i/ và /ɪ/ | street /i/ dài khác live /ɪ/ ngắn. | ee:street:🛣️, ee:tree:🌳, ee:green:🟢, i:live:🏠, i:village:🏘️, i:city:🏙️
-S: pu: Where do you live? = Hỏi: Bạn sống ở đâu? = 🏡
-S: sam: I live in a flat. = Trả lời: Mình sống ở căn hộ = 🏬
-S: pu: What's it like? = Hỏi: Ở đó thế nào? = ❓
-S: sam: It's quiet. = Trả lời: Yên tĩnh = 🤫
-G: What's the city like? | 🚗🚗🚕 | It's busy. / It's quiet. | 0
-G: Where does Nam live? | 🏘️ | He lives in a village. / He lives in a tower. | 0
+S: pu: What's your street like? = Hỏi: Phố nhà bạn thế nào? = 🛣️
+S: sam: It's quiet and clean. = Trả lời: Yên tĩnh và sạch sẽ = 🤫🧼
+S: pu: I live in a big flat. = Nói: Mình sống ở một căn hộ lớn = 🏬
+S: sam: My bedroom is beautiful. = Nói: Phòng ngủ của mình rất đẹp = 🛏️🌸
+S: pu: Is your kitchen noisy? = Hỏi: Nhà bếp của bạn có ồn không? = 🍳📢
+S: sam: Please turn off the TV. = Nói: Làm ơn tắt ti vi đi = 📺
+MP: Home brochure! Pick the cards. | Làm tờ giới thiệu nhà! Chọn thẻ nào. | 🧑‍💼 | 📄
+M: street, road, flat, tower, village, house, quiet, busy, noisy | We live in a flat in a tower. = flat+tower; The road is busy and noisy. = road+busy+noisy; A quiet street is in our village. = quiet+street+village
+M: living room, bedroom, kitchen, bathroom, dining room, lamp, chair, TV, bookcase | We watch TV in the living room. = TV+living room; A chair is by the bookcase in my bedroom. = chair+bookcase+bedroom; Mom cooks in the kitchen and we eat in the dining room. = kitchen+dining room
 R: Dạy con nói địa chỉ nhà bằng tiếng Anh: "I live at … Street".
 
 ## 12 | Jobs | Nghề nghiệp | 👷 | jobs
-W: actor=diễn viên=🎭; farmer=nông dân=🧑‍🌾; nurse=y tá=👩‍⚕️; office worker=nhân viên văn phòng=🧑‍💼; police officer=cảnh sát=👮; firefighter=lính cứu hỏa=🧑‍🚒; pilot=phi công=🧑‍✈️
+K: helpers=Helpers=Giúp mọi người=🚑; make=Make and fix=Làm và sửa=🛠️; other=More jobs=Nghề khác=💼; places=Workplaces=Nơi làm việc=🏢
+W: nurse=y tá=👩‍⚕️=helpers; police officer=cảnh sát=👮=helpers; firefighter=lính cứu hỏa=🧑‍🚒=helpers; dentist=nha sĩ=🦷=helpers; vet=bác sĩ thú y=🐶=helpers; farmer=nông dân=🧑‍🌾=make; chef=đầu bếp=🧑‍🍳=make; baker=thợ làm bánh mì=🍞=make; mechanic=thợ máy=🧑‍🔧=make; builder=thợ xây=👷=make; actor=diễn viên=🎭=other; office worker=nhân viên văn phòng=🧑‍💼=other; pilot=phi công=🧑‍✈️=other; bus driver=tài xế xe buýt=🚌=other; photographer=thợ chụp ảnh=📷=other; hospital=bệnh viện=🏥=places; farm=trang trại=🌾=places; office=văn phòng=🏢=places; restaurant=nhà hàng=🍽️=places; airport=sân bay=🛫=places
 P: What does your father / mother do? – He's / She's a ___. | Where does he / she work? – He / She works in / at ___.
 C: What does he do? What does he do? / He's a pilot, flying high! / What does she do? What does she do? / She's a nurse, so kind, oh my!
-D: pu: What does your mother do, Lucky? = Mẹ Lucky làm nghề gì?
-D: sam: She's a nurse. = Mẹ mình là y tá.
-D: pu: Where does she work? = Mẹ bạn làm việc ở đâu?
-D: sam: She works at a hospital. = Mẹ mình làm ở bệnh viện.
-D: sam: What does your father do? = Bố bạn làm nghề gì?
-D: pu: He's a farmer. He works on a farm. = Bố mình là nông dân. Bố làm ở trang trại.
-O: What does your father do? | She works in an office.
-F: 🧑‍🚒 | He's a ___. | firefighter / farmer | 0
-F: 🏥 | She works ___ a hospital. | at / on | 0
+CI: 🧑‍✈️ / 🛫 / 👩‍⚕️ / 🏥
+T: Pu and Lucky meet visitors on Career Day at school. = Pu và Lucky gặp các khách mời trong Ngày hội nghề nghiệp ở trường. = 🏫👷
+D: pu: Look! A firefighter and a police officer! = Nhìn kìa! Một lính cứu hỏa và một cảnh sát! = 🧑‍🚒👮
+D: sam: Wow! They visit our school today. = Ồ! Hôm nay các chú đến thăm trường mình. = 🏫
+D: pu: What does your mother do, Lucky? = Mẹ Lucky làm nghề gì? = 👩
+D: sam: She's a nurse. She works at a hospital. = Mẹ mình là y tá. Mẹ làm ở bệnh viện. = 👩‍⚕️🏥
+D: sam: What does your father do? = Bố bạn làm nghề gì? = 👨
+D: pu: He's a farmer. He works on a farm. = Bố mình là nông dân. Bố làm ở trang trại. = 🧑‍🌾🌾
+D: pu: My uncle is a chef in a restaurant. = Chú mình là đầu bếp ở một nhà hàng. = 🧑‍🍳🍽️
+D: sam: My aunt is a pilot at the airport. = Dì mình là phi công ở sân bay. = 🧑‍✈️🛫
+D: pu: Is your brother an actor? = Anh bạn là diễn viên à? = 🎭
+D: sam: No, he's an office worker. He works in an office. = Không, anh mình là nhân viên văn phòng. Anh làm ở văn phòng. = 🧑‍💼🏢
+D: pu: Our dentist is very kind. = Nha sĩ của nhà mình rất tốt bụng. = 🦷
+D: sam: Our vet helps sick dogs. = Bác sĩ thú y giúp những chú chó bị ốm. = 🐶
+D: pu: The bus driver and the baker live on my street. = Bác tài xế xe buýt và bác thợ bánh mì sống ở phố mình. = 🚌🍞
+D: sam: My cousin is a builder. = Anh họ mình là thợ xây. = 👷
+L: My uncle is a chef. | 🧑‍🍳 | 🧑‍🌾 / 🧑‍🔧
+L: She works at the airport. | 🛫 | 🏥 / 🏢
+L: The mechanic is here. | 🧑‍🔧 | 👷 / 🧑‍🌾
+L: He's a bus driver. | 🚌 | 🚑 / 🚒
+L: The baker makes bread. | 🍞 | 🥕 / 🍕
+O: What does your neighbor do? | He works in a restaurant. | My aunt is a photographer.
+F: 🧑‍🚒 | A ___ puts out fires. | firefighter / pilot | 0
+F: 🏥 | The nurse works at the ___. | hospital / farm | 0
+F: 📷 | My uncle is a ___. | photographer / builder | 0
 H: Âm /s/ cuối động từ | works /s/, does /z/: nhớ bật âm cuối khi nói về he/she. | s:works:💼, s:helps:🤝, s:cooks:🍳, z:does:❓, z:plays:⚽, z:lives:🏠
-S: pu: What does your father do? = Hỏi: Bố bạn làm nghề gì? = 👨
-S: sam: He's a police officer. = Trả lời: Bố mình là cảnh sát = 👮
-S: pu: Where does she work? = Hỏi: Cô ấy làm ở đâu? = 🏢
-S: sam: She works in an office. = Trả lời: Cô ấy làm ở văn phòng = 🧑‍💼
-G: Where does a farmer work? | 🧑‍🌾 | On a farm. / In a hospital. | 0
-G: What does she do? | 👩‍✈️ | She's a pilot. / She's an actor. | 0
+S: pu: What does your uncle do? = Hỏi: Chú của bạn làm nghề gì? = 👨
+S: sam: He's a mechanic. = Trả lời: Chú ấy là thợ máy = 🧑‍🔧
+S: pu: Where does a nurse work? = Hỏi: Y tá làm việc ở đâu? = 👩‍⚕️
+S: sam: She works at the hospital near my house. = Trả lời: Cô ấy làm ở bệnh viện gần nhà mình = 🏥
+S: pu: My Dad is a police officer. = Nói: Bố mình là cảnh sát = 👮
+S: sam: I want to be a vet. = Nói: Mình muốn trở thành bác sĩ thú y = 🐶
+MP: Career fair! Put the cards at the booths. | Hội chợ nghề nghiệp! Đặt thẻ vào các gian hàng nào. | 🧑‍🏫 | 🎪
+M: nurse, police officer, firefighter, dentist, vet, farmer, chef, baker, mechanic | A firefighter and a police officer keep us safe. = firefighter+police officer; The mechanic fixes the farmer's truck. = mechanic+farmer; A nurse, a vet and a dentist help people and pets. = nurse+vet+dentist
+M: builder, actor, office worker, pilot, bus driver, photographer, hospital, restaurant, airport | The pilot works at the airport. = pilot+airport; The photographer takes pictures of the actor. = photographer+actor; The bus driver takes the office worker to the hospital. = bus driver+office worker+hospital
 R: Hỏi con "What does your father/mother do? Where does he/she work?".
 
 ## 13 | Appearance | Ngoại hình | 🧍 | appearance
-W: tall=cao=🦒; short=thấp=🐿️; big=to, mập=🐘; slim=mảnh khảnh=🧍; young=trẻ=👶; old=già=👴; long hair=tóc dài=👩‍🦰
+K: size=Size and age=Dáng và tuổi=📏; hair=Hair=Tóc=💇; face=Face=Khuôn mặt=🙂; family=Family=Gia đình=👨‍👩‍👧
+W: tall=cao=🦒=size; short=thấp=🐿️=size; big=to, mập=🐘=size; slim=mảnh khảnh=🧍=size; young=trẻ=👶=size; old=già=👴=size; long hair=tóc dài=👩=hair; short hair=tóc ngắn=💇‍♂️=hair; curly hair=tóc xoăn=🧑‍🦱=hair; blond hair=tóc vàng=👱=hair; gray hair=tóc bạc=👩‍🦳=hair; eyes=đôi mắt=👀=face; nose=cái mũi=👃=face; ears=đôi tai=👂=face; mouth=cái miệng=👄=face; glasses=cặp kính=👓=face; beard=bộ râu=🧔=face; sister=chị, em gái=👧=family; brother=anh, em trai=👦=family; Grandpa=ông=🧓=family; Grandma=bà=👵=family; Dad=bố=👨=family
 P: What does he / she look like? – He's / She's ___. | He / She has ___ hair.
 C: What does she look like? Tell me, tell me! / She's tall and slim, can't you see? / What does he look like? Tell me too! / He's short and young, just like you!
-D: pu: Who's that girl? = Bạn gái kia là ai?
-D: sam: That's my sister, Lan. = Đó là chị Lan của mình.
-D: pu: What does she look like? = Chị ấy trông thế nào?
-D: sam: She's tall and slim. She has long hair. = Chị ấy cao và mảnh khảnh. Chị ấy có tóc dài.
-D: pu: She's beautiful! = Chị ấy xinh quá!
-O: What does he look like? | She has long hair.
-F: 🦒 | My father is ___. | tall / short | 0
-F: 👶 | My brother is ___. | young / old | 0
+CI: 👧 / 🦒🧍 / 👦 / 🐿️👶
+T: Pu and Lucky look at a family photo. = Pu và Lucky xem ảnh gia đình. = 📸👨‍👩‍👧
+D: pu: Who's that girl in the photo? = Bạn gái trong ảnh là ai? = 👧
+D: sam: That's my sister, Lan. = Đó là chị Lan của mình. = 👧📸
+D: pu: What does she look like? = Chị ấy trông thế nào? = 🧍‍♀️
+D: sam: She's tall and slim. She has long hair. = Chị ấy cao và mảnh khảnh. Chị có tóc dài. = 🦒🧍👩
+D: pu: And who's that boy? = Còn cậu bé kia là ai? = 👦
+D: sam: He's my brother. He's short with curly hair. = Đó là em trai mình. Em thấp và có tóc xoăn. = 🐿️🧑‍🦱
+D: pu: Is the old man your Grandpa? = Ông cụ kia là ông của bạn à? = 🧓
+D: sam: Yes! He has gray hair and a beard. = Đúng! Ông có tóc bạc và râu. = 👩‍🦳🧔
+D: pu: Does he wear glasses? = Ông có đeo kính không? = 👓
+D: sam: Yes, he does. And Grandma has big eyes. = Có. Còn bà có đôi mắt to. = 👵👀
+D: pu: My Dad has blond hair and a big nose. = Bố mình có tóc vàng và mũi to. = 👨👱👃
+D: sam: Your Mom has small ears. = Mẹ bạn có đôi tai nhỏ. = 👩👂
+D: pu: My baby brother is young. He has a small mouth. = Em bé nhà mình còn nhỏ. Em có cái miệng xinh. = 👶👄
+L: He has curly hair. | 🧑‍🦱 | 👱 / 💇‍♂️
+L: My Grandpa has a beard. | 🧔 | 👨 / 👓
+L: She has big eyes. | 👀 | 👃 / 👂
+L: My sister is tall. | 🦒 | 🐿️ / 🐘
+L: Grandma has gray hair. | 👩‍🦳 | 👱 / 👩
+O: What does your brother look like? | He is short and slim. | I have short black hair.
+F: 👓 | My Dad wears ___. | glasses / ears | 0
+F: 🐘 | An elephant is very ___. | big / slim | 0
+F: 👶 | The baby is ___. | young / old | 0
 H: Âm /ɔ/ và /ɑ/ | tall, short, small /ɔ/ tròn môi; hot, clock /ɑ/ mở miệng rộng. | or:tall:🦒, or:short:🐿️, or:small:🐜, o:top:🔝, o:hot:🔥, o:clock:⏰
-S: pu: What does she look like? = Hỏi: Cô ấy trông thế nào? = ❓
-S: sam: She's tall and slim. = Trả lời: Cô ấy cao và mảnh khảnh = 🧍‍♀️
-S: pu: He's short and big. = Nói: Ông ấy thấp và to = 🧔
-S: sam: She has long hair. = Nói: Cô ấy có tóc dài = 👩‍🦰
-G: What does Grandpa look like? | 👴 | He's old. / He's young. | 0
-G: What does the giraffe look like? | 🦒 | It's tall. / It's short. | 0
+S: pu: What does your sister look like? = Hỏi: Chị bạn trông thế nào? = 👧
+S: sam: She's slim and has curly hair. = Trả lời: Chị ấy mảnh khảnh và có tóc xoăn = 🧍🧑‍🦱
+S: pu: My Mom has long hair. = Nói: Mẹ mình có tóc dài = 👩
+S: sam: My Dad is tall and has short hair. = Nói: Bố mình cao và có tóc ngắn = 🦒💇‍♂️
+S: pu: Does he have a beard? = Hỏi: Ông ấy có râu không? = 🧔
+S: sam: No, but he wears glasses. = Trả lời: Không, nhưng ông ấy đeo kính = 👓
+MP: Guess who! Put the clues in the puzzle. | Đoán xem ai nào! Đặt các gợi ý vào bức ghép hình. | 🕵️ | 🧩
+M: tall, short, big, slim, young, old, long hair, short hair, curly hair | My sister is tall and slim. = tall+slim; My Grandpa is old and short. = old+short; A big, young boy has short hair. = big+young+short hair
+M: blond hair, gray hair, glasses, beard, eyes, nose, ears, mouth, Grandma | Grandpa has gray hair and a beard. = gray hair+beard; The glasses sit on his nose and ears. = glasses+nose+ears; The baby has blond hair, big eyes and a small mouth. = blond hair+eyes+mouth
 R: Chơi đoán người: bố mẹ tả "He's tall. He has short hair." để con đoán là ai trong nhà.
 
 ## 14 | Daily activities | Hoạt động hằng ngày | 🧹 | daily-activities
-W: wash the clothes=giặt quần áo=👕; cook dinner=nấu bữa tối=🍲; wash the dishes=rửa bát=🍽️; clean the floor=lau nhà=🧹; water the flowers=tưới hoa=🌷; make the bed=dọn giường=🛏️
+K: chores=Home chores=Việc nhà=🧹; more=More chores=Việc khác=🐕; times=Time of day=Thời gian=🕒; tools=Cleaning tools=Đồ dọn dẹp=🧼
+W: wash the clothes=giặt quần áo=👕=chores; cook dinner=nấu bữa tối=🍲=chores; wash the dishes=rửa bát=🍽️=chores; clean the floor=lau nhà=🧹=chores; water the flowers=tưới hoa=🌷=chores; make the bed=dọn giường=🛏️=chores; take out the trash=đổ rác=🚮=more; feed the cat=cho mèo ăn=🐱=more; walk the dog=dắt chó đi dạo=🐕=more; set the table=dọn bàn ăn=🍴=more; fold the clothes=gấp quần áo=🧥=more; morning=buổi sáng=🌅=times; afternoon=buổi chiều=🌇=times; evening=buổi tối=🌆=times; night=ban đêm=🌙=times; every day=mỗi ngày=📆=times; after school=sau giờ học=🏫=times; sponge=miếng bọt biển=🧽=tools; soap=xà phòng=🧼=tools; trash can=thùng rác=🗑️=tools; laundry basket=giỏ đồ giặt=🧺=tools; pot=cái nồi=🥘=tools
 P: What do you do in the morning / evening? – I ___. | What does he / she do? – He / She ___.
 C: In the morning, I make my bed! / In the evening, I cook dinner instead! / Wash the dishes, clean the floor! / Water the flowers, help some more!
-D: sam: What do you do in the morning, Pu? = Buổi sáng Pu làm gì?
-D: pu: I make the bed and water the flowers. = Mình dọn giường và tưới hoa.
-D: pu: What does your mother do in the evening? = Buổi tối mẹ bạn làm gì?
-D: sam: She cooks dinner. = Mẹ nấu bữa tối.
-D: sam: And I wash the dishes! = Còn mình rửa bát!
-O: What do you do in the evening? | I wash the dishes.
-F: 🌷 | I ___ the flowers. | water / wash | 0
-F: 🍲 | She ___ dinner. | cooks / cook | 0
+CI: 🛏️ / 🍲 / 🍽️🧹 / 🌷
+T: Pu and Lucky help at home on Saturday. = Pu và Lucky giúp việc nhà vào ngày thứ Bảy. = 🏡🧹
+D: sam: What do you do in the morning, Pu? = Buổi sáng Pu làm gì? = 🌅
+D: pu: I make the bed and water the flowers. = Mình dọn giường và tưới hoa. = 🛏️🌷
+D: sam: What does your Mom do in the evening? = Buổi tối mẹ bạn làm gì? = 🌆
+D: pu: She cooks dinner. I wash the dishes. = Mẹ nấu bữa tối. Mình rửa bát. = 🍲🍽️
+D: pu: I use soap and a sponge. = Mình dùng xà phòng và miếng bọt biển. = 🧼🧽
+D: sam: My Dad washes the clothes. = Bố mình giặt quần áo. = 👕🧺
+D: sam: I fold the clothes after school. = Mình gấp quần áo sau giờ học. = 🧥🏫
+D: pu: Does he clean the floor? = Bố bạn có lau nhà không? = 🧹
+D: sam: Yes, every day! = Có, mỗi ngày! = 📆
+D: pu: I take out the trash at night. = Mình đổ rác vào buổi tối muộn. = 🚮🌙
+D: sam: I feed the cat and walk the dog. = Mình cho mèo ăn và dắt chó đi dạo. = 🐱🐕
+D: pu: I set the table. Mom puts the pot on it. = Mình dọn bàn ăn. Mẹ đặt cái nồi lên bàn. = 🍴🥘
+D: sam: Please empty the trash can. = Nhờ bạn đổ cái thùng rác nhé. = 🗑️
+D: pu: Sure! We help in the afternoon too. = Được chứ! Buổi chiều tụi mình cũng giúp. = 🌇
+L: I wash the clothes. | 👕 | 🧦 / 👗
+L: Mom is cooking dinner. | 🍲 | 🍳 / 🍽️
+L: I feed the cat. | 🐱 | 🐕 / 🐰
+L: Use the sponge. | 🧽 | 🧼 / 🧹
+L: I fold my clothes. | 🧥 | 🧺 / 👕
+O: What do you do after school? | I clean the floor every day. | She walks the dog at night.
+F: 🗑️ | I take out the ___. | trash / soap | 0
+F: 🧺 | Put the clothes in the laundry ___. | basket / pot | 0
+F: 🛏️ | He ___ the bed every morning. | makes / make | 0
 H: Âm /ʃ/ và /s/ | wash, dishes /ʃ/ chu môi; clean, cook không có /ʃ/. | sh:wash:🫧, sh:dishes:🍽️, sh:shoes:👟, s:sock:🧦, s:sun:☀️, s:soap:🧼
-S: pu: What do you do in the morning? = Hỏi: Buổi sáng bạn làm gì? = 🌅
-S: sam: I make the bed. = Trả lời: Mình dọn giường = 🛏️
-S: pu: What does he do? = Hỏi: Anh ấy làm gì? = ❓
-S: sam: He cleans the floor. = Trả lời: Anh ấy lau nhà = 🧹
-G: What is she doing? | 👧🍽️ | She's washing the dishes. / She's cooking dinner. | 0
-G: What does he do in the morning? | 🛏️ | He makes the bed. / He washes the clothes. | 0
+S: pu: What do you do in the afternoon? = Hỏi: Buổi chiều bạn làm gì? = 🌇
+S: sam: I walk the dog. = Trả lời: Mình dắt chó đi dạo = 🐕
+S: pu: What does your sister do? = Hỏi: Chị bạn làm gì? = 👧
+S: sam: She sets the table. = Trả lời: Chị ấy dọn bàn ăn = 🍴
+S: pu: I feed the cat every day. = Nói: Mình cho mèo ăn mỗi ngày = 🐱📆
+S: sam: Please wash the pot with soap. = Nói: Làm ơn rửa cái nồi bằng xà phòng = 🥘🧼
+MP: Chore list on the fridge! Stick the cards on. | Danh sách việc nhà trên tủ lạnh! Dán thẻ lên nào. | 👩 | 🗒️
+M: wash the clothes, cook dinner, wash the dishes, clean the floor, water the flowers, make the bed, take out the trash, feed the cat, walk the dog | Dad washes the clothes and cleans the floor. = wash the clothes+clean the floor; First make the bed, then water the flowers. = make the bed+water the flowers; Please feed the cat, walk the dog and take out the trash. = feed the cat+walk the dog+take out the trash
+M: set the table, fold the clothes, morning, evening, after school, sponge, soap, trash can, laundry basket | Set the table in the evening. = set the table+evening; Fold the clothes and put them in the laundry basket. = fold the clothes+laundry basket; In the morning, use soap and a sponge. = morning+soap+sponge
 R: Giao con một việc nhà nhỏ, hỏi "What do you do?" để con nói "I water the flowers".
 
 ## 15 | My family's weekend | Cuối tuần của gia đình em | 🎣 | family-weekend
-W: weekend=cuối tuần=🗓️; go shopping=đi mua sắm=🛍️; go swimming=đi bơi=🏊; go fishing=đi câu cá=🎣; go camping=đi cắm trại=⛺; go to the cinema=đi xem phim=🎬; cook=nấu ăn=🍳
+K: trips=Go out=Đi chơi=🚗; outdoor=Outdoor fun=Ngoài trời=⛺; family=Family time=Cùng gia đình=👨‍👩‍👧; bring=What we bring=Mang theo gì=🎒
+W: go shopping=đi mua sắm=🛍️=trips; go swimming=đi bơi=🏊=trips; go to the cinema=đi xem phim=🎬=trips; go to the zoo=đi sở thú=🦁=trips; go to the park=đi công viên=🌳=trips; go fishing=đi câu cá=🎣=outdoor; go camping=đi cắm trại=⛺=outdoor; go hiking=đi bộ đường dài=🥾=outdoor; have a picnic=đi dã ngoại=🧺=outdoor; go boating=đi chèo thuyền=🚣=outdoor; weekend=cuối tuần=🗓️=family; cook=nấu ăn=🍳=family; bake cookies=nướng bánh quy=🍪=family; play board games=chơi cờ bàn=🎲=family; watch a movie=xem phim=📽️=family; visit Grandma=thăm bà=👵=family; tent=cái lều=🏕️=bring; popcorn=bắp rang bơ=🍿=bring; ticket=cái vé=🎟️=bring; backpack=ba lô=🎒=bring; camera=máy ảnh=📷=bring
 P: What does your family do at the weekend? – We ___. | What does your father do on Sundays? – He ___.
 C: At the weekend, what do we do? / We go fishing, we go camping too! / Go to the cinema, go shopping, hooray! / Weekend, weekend, family day!
-D: pu: What does your family do at the weekend? = Cuối tuần gia đình bạn làm gì?
-D: sam: We go to the cinema. = Nhà mình đi xem phim.
-D: pu: What does your father do on Sundays? = Chủ nhật bố bạn làm gì?
-D: sam: He goes fishing. = Bố đi câu cá.
-D: sam: What about your family? = Còn gia đình bạn?
-D: pu: We go camping! = Nhà mình đi cắm trại!
-O: What does your family do at the weekend? | We go shopping.
-F: 🎣 | My father goes ___. | fishing / shopping | 0
-F: ⛺ | We go ___ at the weekend. | camping / cinema | 0
+CI: 🗓️ / 🎣⛺ / 🎬🛍️ / 👨‍👩‍👧
+T: Pu and Lucky plan the weekend after school. = Pu và Lucky bàn kế hoạch cuối tuần sau giờ học. = 🏫🗓️
+D: pu: What does your family do at the weekend? = Cuối tuần gia đình bạn làm gì? = 🗓️
+D: sam: We go to the park and have a picnic. = Nhà mình đi công viên và dã ngoại. = 🌳🧺
+D: pu: We go camping. We sleep in a tent. = Nhà mình đi cắm trại. Bọn mình ngủ trong lều. = ⛺🏕️
+D: sam: What does your father do on Sundays? = Chủ nhật bố bạn làm gì? = 👨
+D: pu: He goes fishing or goes boating. = Bố đi câu cá hoặc đi chèo thuyền. = 🎣🚣
+D: pu: My Mom goes shopping on Saturdays. = Thứ Bảy mẹ mình đi mua sắm. = 🛍️
+D: sam: Does she cook and bake cookies? = Mẹ bạn có nấu ăn và nướng bánh quy không? = 🍳🍪
+D: pu: Yes! Then we go swimming. = Có! Rồi cả nhà đi bơi. = 🏊
+D: sam: We go to the cinema and eat popcorn. = Nhà mình đi xem phim và ăn bắp rang bơ. = 🎬🍿
+D: sam: Dad buys the tickets. = Bố mua vé. = 🎟️
+D: pu: Next weekend we go hiking with backpacks. = Cuối tuần sau nhà mình đi bộ đường dài với ba lô. = 🥾🎒
+D: sam: Take a camera. We go to the zoo too! = Mang máy ảnh nhé. Nhà mình cũng đi sở thú! = 📷🦁
+D: pu: At home we play board games. = Ở nhà bọn mình chơi cờ bàn. = 🎲🏠
+D: sam: And we visit Grandma and watch a movie. = Và bọn mình thăm bà và xem một bộ phim. = 👵📽️
+L: We go to the zoo. | 🦁 | 🌳 / 🎬
+L: I want some popcorn. | 🍿 | 🍟 / 🌽
+L: Pack the backpack. | 🎒 | 👜 / 🧳
+L: We go hiking. | 🥾 | 👟 / 🚲
+L: I love board games. | 🎲 | 🎮 / ♟️
+O: Where does your family go on Sundays? | We go boating at the lake. | My Dad cooks dinner at home.
+F: 🧺 | We have a ___ in the park. | picnic / ticket | 0
+F: 🎟️ | I need a ___ for the cinema. | ticket / tent | 0
+F: 🍪 | Grandma and I ___ cookies. | bake / go | 0
 H: Âm /ŋ/ "-ing" | fishing, camping, shopping: đuôi /ɪŋ/, không đọc thành "inh". | ing:fishing:🎣, ing:camping:⛺, ing:shopping:🛍️, in:in:📥, in:pin:📌, in:win:🏆
-S: pu: What does your family do at the weekend? = Hỏi: Cuối tuần nhà bạn làm gì? = 🗓️
-S: sam: We go swimming. = Trả lời: Nhà mình đi bơi = 🏊
-S: pu: My mother goes shopping. = Nói: Mẹ mình đi mua sắm = 🛍️
-S: sam: We go to the cinema. = Nói: Nhà mình đi xem phim = 🎬
-G: What does Nam's family do at the weekend? | 🎬 | They go to the cinema. / They go fishing. | 0
-G: What does Grandpa do on Sundays? | 👴🎣 | He goes fishing. / He goes shopping. | 0
+S: pu: Do you go hiking at the weekend? = Hỏi: Cuối tuần bạn có đi bộ đường dài không? = 🥾
+S: sam: No, we go boating. = Trả lời: Không, nhà mình đi chèo thuyền = 🚣
+S: pu: What do you do on Saturdays? = Hỏi: Thứ Bảy bạn làm gì? = 🗓️
+S: sam: We bake cookies at home. = Trả lời: Nhà mình nướng bánh quy ở nhà = 🍪
+S: pu: I play board games with Grandma. = Nói: Mình chơi cờ bàn với bà = 🎲👵
+S: sam: My camera is in my backpack. = Nói: Máy ảnh nằm trong ba lô của mình = 📷🎒
+MP: Family vote! Drop your cards in the box. | Cả nhà bỏ phiếu! Bỏ thẻ vào hòm phiếu nào. | 👨 | 🗳️
+M: go shopping, go swimming, go to the cinema, go to the zoo, go to the park, go fishing, go camping, go hiking, have a picnic | On Saturday we go shopping and go swimming. = go shopping+go swimming; We go to the zoo and have a picnic in the park. = go to the zoo+have a picnic+go to the park; Dad likes to go fishing and go camping. = go fishing+go camping
+M: go boating, cook, bake cookies, play board games, watch a movie, visit Grandma, tent, popcorn, camera | Mom and I cook and bake cookies. = cook+bake cookies; Take a tent and a camera to the lake. = tent+camera; Visit Grandma, then watch a movie with popcorn. = visit Grandma+watch a movie+popcorn
 R: Chiều Chủ nhật hỏi con "What does our family do at the weekend?".
 
 ## 16 | Weather | Thời tiết | 🌦️ | weather
