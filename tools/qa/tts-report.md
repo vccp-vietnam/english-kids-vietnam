@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 14810 file, 406 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 14990 file, 407 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -17,6 +17,7 @@
 | 0.20 | content/english/g4-u15-family-weekend/audio/s3.mp3 | what do you do on saturdays | my mother goes shopping |
 | 0.21 | content/english/g1-u15-football-match/audio/d4.mp3 | put on shoes and socks | hooray |
 | 0.22 | content/english/g2-u7-kitchen/audio/ps-juice.mp3 | juice | juh juh juhus |
+| 0.22 | content/english/g5-u1-all-about-me/audio/w-hobby.mp3 | hobby | a fabi |
 | 0.22 | content/library/h-wait-turn/audio/w-fair.mp3 | fair | there |
 | 0.22 | content/library/pp-gandhi/audio/w-fair.mp3 | fair | there |
 | 0.22 | content/library/so-rules/audio/w-fair.mp3 | fair | there |
