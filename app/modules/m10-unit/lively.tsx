@@ -48,8 +48,8 @@ function place(layout: Layout, n: number): { x: number; y: number }[] {
   return Array.from({ length: n }, (_, i) => {
     if (layout === 'tree') { const two = n > 4, col = two ? i % 2 : 0, rows = two ? Math.ceil(n / 2) : n, r = two ? Math.floor(i / 2) : i; return { x: two ? 58 + col * 28 : 76, y: rows === 1 ? 50 : 12 + (76 * r) / (rows - 1) }; }
     const a = -Math.PI / 2 + (2 * Math.PI * i) / n;
-    const r = layout === 'sun' ? 1 : i % 2 ? 0.7 : 1;
-    return { x: 50 + 38 * r * Math.cos(a), y: 50 + 36 * r * Math.sin(a) };
+    const r = layout === 'sun' ? 1 : i % 2 ? 0.78 : 1;
+    return { x: 50 + 34 * r * Math.cos(a), y: 50 + 37 * r * Math.sin(a) };
   });
 }
 
