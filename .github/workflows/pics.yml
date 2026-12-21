@@ -1,4 +1,4 @@
-# Vẽ tranh minh họa bằng Pollinations (miễn phí) rồi lưu vào nhánh đang chạy. Chạy khi sửa tools/art/pics.json.
+# Vẽ tranh minh họa bằng Gemini (lượt miễn phí) rồi lưu vào nhánh đang chạy. Chạy khi sửa tools/art/pics.json.
 name: Vẽ tranh
 
 on:
@@ -24,6 +24,8 @@ jobs:
       - run: pip install -q pillow
       - name: Vẽ
         id: draw
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         continue-on-error: true
         run: python tools/art/pics.py
       - name: Lưu tranh
@@ -32,7 +34,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add content
           if git diff --cached --quiet; then echo "Không có tranh mới"; exit 0; fi
-          git commit -m "Tranh vẽ tự động (Pollinations)"
+          git commit -m "Tranh vẽ tự động (Gemini)"
           for i in 1 2 3 4 5; do
             git fetch --depth=50 origin "$GITHUB_REF_NAME" && git rebase FETCH_HEAD && git push origin HEAD:"$GITHUB_REF_NAME" && break
             sleep $((i * 5))

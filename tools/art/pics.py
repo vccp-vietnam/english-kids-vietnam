@@ -1,28 +1,34 @@
-"""Vẽ tranh minh họa bằng Pollinations (miễn phí, không cần khóa). Chạy trên GitHub Actions vì máy Claude bị chặn mạng.
+"""Vẽ tranh minh họa bằng Gemini (lượt miễn phí, cần GEMINI_API_KEY). Chạy trên GitHub Actions vì máy Claude bị chặn mạng.
 Dùng: python tools/art/pics.py [tools/art/pics.json] [--force p03.webp,p05.webp]  (bỏ qua tranh đã có)."""
-import io, json, os, sys, time, urllib.parse, urllib.request
+import base64, io, json, os, sys, time, urllib.request
 from PIL import Image
 
 cfg = json.load(open(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else 'tools/art/pics.json'))
 force = set(sys.argv[sys.argv.index('--force') + 1].split(',')) if '--force' in sys.argv else set()
 os.makedirs(cfg['dir'], exist_ok=True)
-HOSTS = ['https://image.pollinations.ai/prompt/', 'https://gen.pollinations.ai/image/']
+MODEL = os.environ.get('GEMINI_IMAGE_MODEL', 'gemini-2.5-flash-image')
+KEY = os.environ.get('GEMINI_API_KEY') or sys.exit('Chưa có khóa GEMINI_API_KEY trong GitHub Secrets')
 
 def fetch(prompt, seed):
-    q = urllib.parse.quote(prompt)
+    url = f'https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent'
+    body = json.dumps({'contents': [{'parts': [{'text': 'Draw a picture. ' + prompt}]}],
+                       'generationConfig': {'responseModalities': ['IMAGE'], 'seed': seed}}).encode()
     last = None
-    for host in HOSTS:
-        url = f'{host}{q}?width=1024&height=768&model=flux&nologo=true&seed={seed}'
-        for i in range(3):
-            try:
-                req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-                data = urllib.request.urlopen(req, timeout=120).read()
-                Image.open(io.BytesIO(data)).verify()
-                return data
-            except Exception as e:
-                last = f'{host}: {e}'
-                print('  lỗi', last, flush=True)
-                time.sleep(8 * (i + 1))
+    for i in range(4):
+        try:
+            req = urllib.request.Request(url, body, {'Content-Type': 'application/json', 'x-goog-api-key': KEY})
+            r = json.load(urllib.request.urlopen(req, timeout=120))
+            for part in r['candidates'][0]['content']['parts']:
+                d = part.get('inlineData') or part.get('inline_data')
+                if d:
+                    data = base64.b64decode(d['data'])
+                    Image.open(io.BytesIO(data)).verify()
+                    return data
+            last = 'không có ảnh trong kết quả: ' + json.dumps(r)[:300]
+        except Exception as e:
+            last = str(e) + (' ' + e.read().decode()[:300] if hasattr(e, 'read') else '')
+        print('  lỗi', last, flush=True)
+        time.sleep(15 * (i + 1))
     raise RuntimeError(last)
 
 fail = 0
