@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 12723 file, 321 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 12926 file, 323 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -161,6 +161,8 @@
 | 0.60 | content/english/g1-u7-garden/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g1-u8-park/audio/w-mouth.mp3 | mouth | mouse |
 | 0.60 | content/english/g1-u9-shop/audio/w-sponge.mp3 | sponge | spun |
+| 0.60 | content/english/g2-u2-backyard/audio/w-bee.mp3 | bee | bye bye |
+| 0.60 | content/english/g2-u2-backyard/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g2-u4-countryside/audio/p-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g3-u4-our-bodies/audio/w-mouth.mp3 | mouth | mouse |
 | 0.60 | content/english/g5-u20-summer-holiday/audio/p-we-ll.mp3 | we'll | wheel |
