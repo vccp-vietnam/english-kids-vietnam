@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 12085 file, 277 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 12087 file, 277 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -19,7 +19,6 @@
 | 0.25 | content/library/wh-stars/audio/w-air.mp3 | air | there |
 | 0.25 | content/math/m-g2-kg-litres/audio/w-weigh.mp3 | weigh | way |
 | 0.29 | content/library/son-tinh/audio/l18.mp3 | won | sunting one |
-| 0.33 | content/english/g1-u3-street-market/audio/ps-bag.mp3 | bag | huh huh the bag |
 | 0.33 | content/english/g3-u6-our-school/audio/w-gym.mp3 | gym | jim |
 | 0.33 | content/english/g4-u15-family-weekend/audio/p-in.mp3 | in | then |
 | 0.33 | content/english/g4-u6-school-facilities/audio/w-gym.mp3 | gym | jim |
@@ -33,6 +32,7 @@
 | 0.35 | content/english/g1-u16-home/audio/ps-wash.mp3 | wash | where where we wash |
 | 0.36 | content/english/g1-u1-school-playground/audio/ps-book.mp3 | book | abaya abaya a book |
 | 0.36 | content/math/m-g2-kg-litres/audio/w-litre.mp3 | litre | leader |
+| 0.38 | content/english/g1-u3-street-market/audio/ps-ant.mp3 | ant | ha ha and ant |
 | 0.40 | content/english/g1-u12-lake/audio/ps-lemon.mp3 | lemon | ella ella it's lemon |
 | 0.40 | content/english/g1-u13-canteen/audio/ps-nine.mp3 | nine | n uh n uh n nine |
 | 0.40 | content/english/g2-u6-farm/audio/ps-six.mp3 | six | x x s x |
