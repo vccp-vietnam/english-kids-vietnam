@@ -12,49 +12,235 @@
    "vi": "xin chào",
    "img": "👋",
    "audio": "audio/w-hello.mp3",
-   "tags": []
+   "tags": [
+    "greet"
+   ]
   },
   {
    "word": "hi",
    "vi": "chào (thân mật)",
    "img": "🙋",
    "audio": "audio/w-hi.mp3",
-   "tags": []
+   "tags": [
+    "greet"
+   ]
+  },
+  {
+   "word": "good morning",
+   "vi": "chào buổi sáng",
+   "img": "🌅",
+   "audio": "audio/w-good-morning.mp3",
+   "tags": [
+    "greet"
+   ]
+  },
+  {
+   "word": "good night",
+   "vi": "chúc ngủ ngon",
+   "img": "🌙",
+   "audio": "audio/w-good-night.mp3",
+   "tags": [
+    "greet"
+   ]
   },
   {
    "word": "goodbye",
    "vi": "tạm biệt",
-   "img": "🫡",
+   "img": "🌇",
    "audio": "audio/w-goodbye.mp3",
-   "tags": []
+   "tags": [
+    "greet"
+   ]
   },
   {
    "word": "bye",
    "vi": "chào tạm biệt",
    "img": "🤚",
    "audio": "audio/w-bye.mp3",
-   "tags": []
+   "tags": [
+    "greet"
+   ]
+  },
+  {
+   "word": "mom",
+   "vi": "mẹ",
+   "img": "👩",
+   "audio": "audio/w-mom.mp3",
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "word": "dad",
+   "vi": "bố",
+   "img": "👨",
+   "audio": "audio/w-dad.mp3",
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "word": "grandma",
+   "vi": "bà",
+   "img": "👵",
+   "audio": "audio/w-grandma.mp3",
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "word": "grandpa",
+   "vi": "ông",
+   "img": "👴",
+   "audio": "audio/w-grandpa.mp3",
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "word": "baby",
+   "vi": "em bé",
+   "img": "👶",
+   "audio": "audio/w-baby.mp3",
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "word": "teacher",
+   "vi": "cô giáo",
+   "img": "🧑‍🏫",
+   "audio": "audio/w-teacher.mp3",
+   "tags": [
+    "people"
+   ]
   },
   {
    "word": "fine",
    "vi": "khỏe",
    "img": "😊",
    "audio": "audio/w-fine.mp3",
-   "tags": []
+   "tags": [
+    "feel"
+   ]
+  },
+  {
+   "word": "happy",
+   "vi": "vui",
+   "img": "😄",
+   "audio": "audio/w-happy.mp3",
+   "tags": [
+    "feel"
+   ]
+  },
+  {
+   "word": "sad",
+   "vi": "buồn",
+   "img": "😢",
+   "audio": "audio/w-sad.mp3",
+   "tags": [
+    "feel"
+   ]
+  },
+  {
+   "word": "tired",
+   "vi": "mệt",
+   "img": "😴",
+   "audio": "audio/w-tired.mp3",
+   "tags": [
+    "feel"
+   ]
+  },
+  {
+   "word": "sick",
+   "vi": "ốm",
+   "img": "🤒",
+   "audio": "audio/w-sick.mp3",
+   "tags": [
+    "feel"
+   ]
   },
   {
    "word": "thank you",
    "vi": "cảm ơn",
    "img": "🙏",
    "audio": "audio/w-thank-you.mp3",
-   "tags": []
+   "tags": [
+    "polite"
+   ]
+  },
+  {
+   "word": "please",
+   "vi": "làm ơn",
+   "img": "🤲",
+   "audio": "audio/w-please.mp3",
+   "tags": [
+    "polite"
+   ]
+  },
+  {
+   "word": "sorry",
+   "vi": "xin lỗi",
+   "img": "🙇",
+   "audio": "audio/w-sorry.mp3",
+   "tags": [
+    "polite"
+   ]
+  },
+  {
+   "word": "welcome",
+   "vi": "chào mừng",
+   "img": "🤗",
+   "audio": "audio/w-welcome.mp3",
+   "tags": [
+    "polite"
+   ]
+  },
+  {
+   "word": "OK",
+   "vi": "được rồi",
+   "img": "👌",
+   "audio": "audio/w-ok.mp3",
+   "tags": [
+    "polite"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "greet",
+   "name": "Greetings",
+   "vi": "Chào hỏi",
+   "img": "👋",
+   "audio": "audio/k-greetings.mp3"
+  },
+  {
+   "id": "people",
+   "name": "People",
+   "vi": "Người thân, thầy cô",
+   "img": "👪",
+   "audio": "audio/k-people.mp3"
+  },
+  {
+   "id": "feel",
+   "name": "Feelings",
+   "vi": "Cảm xúc",
+   "img": "🙂",
+   "audio": "audio/k-feelings.mp3"
+  },
+  {
+   "id": "polite",
+   "name": "Polite words",
+   "vi": "Lời lịch sự",
+   "img": "🙏",
+   "audio": "audio/k-polite-words.mp3"
   }
  ],
  "patterns": [
   "Hello. I'm ___.",
   "How are you? – Fine, thank you."
  ],
- "review": "Mỗi sáng bố mẹ chào con \"Hello! How are you?\", con đáp \"Fine, thank you!\". Lúc đi học nói \"Goodbye!\".",
+ "review": "Mỗi sáng bố mẹ chào con \"Hello! How are you?\", con đáp \"Fine, thank you!\". Lúc đi học nói \"Goodbye!\", tối nói \"Good night!\". Cho con chỉ từng người thân và chào bằng tiếng Anh.",
  "steps": [
   {
    "kind": "warmup",
@@ -68,6 +254,12 @@
      "I'm fine, I'm fine, and thank you too!",
      "Goodbye, goodbye, see you soon!",
      "Bye-bye, bye-bye, under the moon!"
+    ],
+    "imgs": [
+     "👋",
+     "😊",
+     "🌇",
+     "🌙"
     ]
    }
   },
@@ -78,55 +270,7 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-hello",
-     "type": "flashcard",
-     "word": "hello",
-     "vi": "xin chào",
-     "img": "👋",
-     "audio": "audio/w-hello.mp3"
-    },
-    {
-     "id": "fc-hi",
-     "type": "flashcard",
-     "word": "hi",
-     "vi": "chào (thân mật)",
-     "img": "🙋",
-     "audio": "audio/w-hi.mp3"
-    },
-    {
-     "id": "fc-goodbye",
-     "type": "flashcard",
-     "word": "goodbye",
-     "vi": "tạm biệt",
-     "img": "🫡",
-     "audio": "audio/w-goodbye.mp3"
-    },
-    {
-     "id": "fc-bye",
-     "type": "flashcard",
-     "word": "bye",
-     "vi": "chào tạm biệt",
-     "img": "🤚",
-     "audio": "audio/w-bye.mp3"
-    },
-    {
-     "id": "fc-fine",
-     "type": "flashcard",
-     "word": "fine",
-     "vi": "khỏe",
-     "img": "😊",
-     "audio": "audio/w-fine.mp3"
-    },
-    {
-     "id": "fc-thank-you",
-     "type": "flashcard",
-     "word": "thank you",
-     "vi": "cảm ơn",
-     "img": "🙏",
-     "audio": "audio/w-thank-you.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-greet",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -147,57 +291,203 @@
       },
       {
        "left": {
-        "img": "🫡"
+        "img": "🌅"
        },
-       "right": "goodbye",
-       "audio": "audio/w-goodbye.mp3"
+       "right": "good morning",
+       "audio": "audio/w-good-morning.mp3"
       },
       {
        "left": {
-        "img": "🤚"
+        "img": "🌙"
        },
-       "right": "bye",
-       "audio": "audio/w-bye.mp3"
+       "right": "good night",
+       "audio": "audio/w-good-night.mp3"
       }
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-people",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👩"
+       },
+       "right": "mom",
+       "audio": "audio/w-mom.mp3"
+      },
+      {
+       "left": {
+        "img": "👨"
+       },
+       "right": "dad",
+       "audio": "audio/w-dad.mp3"
+      },
+      {
+       "left": {
+        "img": "👵"
+       },
+       "right": "grandma",
+       "audio": "audio/w-grandma.mp3"
+      },
+      {
+       "left": {
+        "img": "👴"
+       },
+       "right": "grandpa",
+       "audio": "audio/w-grandpa.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-feel",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "😊"
+       },
+       "right": "fine",
+       "audio": "audio/w-fine.mp3"
+      },
+      {
+       "left": {
+        "img": "😄"
+       },
+       "right": "happy",
+       "audio": "audio/w-happy.mp3"
+      },
+      {
+       "left": {
+        "img": "😢"
+       },
+       "right": "sad",
+       "audio": "audio/w-sad.mp3"
+      },
+      {
+       "left": {
+        "img": "😴"
+       },
+       "right": "tired",
+       "audio": "audio/w-tired.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-polite",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🙏"
+       },
+       "right": "thank you",
+       "audio": "audio/w-thank-you.mp3"
+      },
+      {
+       "left": {
+        "img": "🤲"
+       },
+       "right": "please",
+       "audio": "audio/w-please.mp3"
+      },
+      {
+       "left": {
+        "img": "🙇"
+       },
+       "right": "sorry",
+       "audio": "audio/w-sorry.mp3"
+      },
+      {
+       "left": {
+        "img": "🤗"
+       },
+       "right": "welcome",
+       "audio": "audio/w-welcome.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-greet",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-fine.mp3",
+     "audio": "audio/w-goodbye.mp3",
      "choices": [
       {
-       "img": "😊"
+       "img": "🌇"
       },
       {
-       "img": "🫡"
+       "img": "🤚"
       },
       {
-       "img": "👋"
+       "img": "🙇"
       }
      ],
      "answer": 0
     },
     {
-     "id": "li-2",
+     "id": "li-people",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-thank-you.mp3",
+     "audio": "audio/w-teacher.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🏫"
+      },
+      {
+       "img": "👋"
+      },
+      {
+       "img": "🌙"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-feel",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-sick.mp3",
+     "choices": [
+      {
+       "img": "🤒"
+      },
+      {
+       "img": "👌"
+      },
+      {
+       "img": "👩"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-polite",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-ok.mp3",
      "choices": [
       {
        "img": "🙋"
       },
       {
-       "img": "🙏"
+       "img": "🌅"
       },
       {
-       "img": "😊"
+       "img": "👌"
       }
      ],
-     "answer": 1
+     "answer": 2
     }
    ]
   },
@@ -206,45 +496,201 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky meet their families and teacher at school in the morning.",
+    "vi": "Pu và Lucky gặp gia đình và cô giáo ở trường vào buổi sáng.",
+    "img": "🏫🌅",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "pu",
      "text": "Hello! I'm Pu.",
      "vi": "Xin chào! Mình là Pu.",
+     "img": "👋",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "sam",
      "text": "Hi, Pu! I'm Lucky.",
      "vi": "Chào Pu! Mình là Lucky.",
+     "img": "🙋",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "pu",
-     "text": "How are you, Lucky?",
-     "vi": "Bạn khỏe không, Lucky?",
+     "text": "Good morning, Lucky! How are you?",
+     "vi": "Chào buổi sáng, Lucky! Bạn khỏe không?",
+     "img": "🌅",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "sam",
      "text": "Fine, thank you. And you?",
      "vi": "Mình khỏe, cảm ơn. Còn bạn?",
+     "img": "😊🙏",
      "audio": "audio/d4.mp3"
     },
     {
      "who": "pu",
-     "text": "I'm fine, thanks.",
-     "vi": "Mình khỏe, cảm ơn.",
+     "text": "I'm happy! Look, my mom and dad!",
+     "vi": "Mình vui! Nhìn kìa, bố mẹ mình!",
+     "img": "😄👩👨",
      "audio": "audio/d5.mp3"
     },
     {
      "who": "sam",
-     "text": "Goodbye, Pu!",
-     "vi": "Tạm biệt Pu!",
+     "text": "Hello, Mom and Dad! Good morning!",
+     "vi": "Chào bố mẹ ạ! Chào buổi sáng!",
+     "img": "🌅👩👨",
      "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Grandpa is sick. I'm sad.",
+     "vi": "Ông bị ốm. Mình buồn.",
+     "img": "👴🤒😢",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Sorry, Pu. Is Grandma fine?",
+     "vi": "Mình xin lỗi, Pu. Bà có khỏe không?",
+     "img": "🙇👵",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Grandma is fine. The baby is tired.",
+     "vi": "Bà khỏe. Em bé thì mệt.",
+     "img": "👵😊👶😴",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Good night, baby!",
+     "vi": "Chúc em bé ngủ ngon!",
+     "img": "🌙👶",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Hello, teacher! Please come in.",
+     "vi": "Chào cô ạ! Mời cô vào.",
+     "img": "🧑‍🏫🤲",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Welcome, teacher! Thank you!",
+     "vi": "Chào mừng cô ạ! Cảm ơn cô!",
+     "img": "🤗🧑‍🏫🙏",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Bye, Mom! Goodbye, Dad!",
+     "vi": "Chào Mẹ! Tạm biệt Bố!",
+     "img": "🤚👩🌇👨",
+     "audio": "audio/d13.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🌙👴"
+      },
+      {
+       "img": "🌅👴"
+      },
+      {
+       "img": "🌇👴"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "😴"
+      },
+      {
+       "img": "😢"
+      },
+      {
+       "img": "😄"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🙏"
+      },
+      {
+       "img": "👌"
+      },
+      {
+       "img": "🙇"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "👶🤒"
+      },
+      {
+       "img": "👶😄"
+      },
+      {
+       "img": "👶😴"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "👌👩"
+      },
+      {
+       "img": "🙏👩"
+      },
+      {
+       "img": "👋👩"
+      }
+     ],
+     "answer": 0
+    },
     {
      "id": "or-1",
      "type": "order",
@@ -252,8 +698,10 @@
      "promptVi": "Xếp từ thành câu.",
      "words": [
       "Hello,",
-      "I'm",
-      "Mai."
+      "Grandma!",
+      "How",
+      "are",
+      "you?"
      ]
     },
     {
@@ -262,9 +710,23 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "How",
-      "are",
-      "you?"
+      "I'm",
+      "fine,",
+      "thank",
+      "you,",
+      "Mom."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Goodbye,",
+      "teacher!",
+      "Bye,",
+      "Dad!"
      ]
     },
     {
@@ -272,11 +734,11 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "😊",
-     "sentence": "I'm ___, thank you.",
+     "img": "😴",
+     "sentence": "I'm ___. Good night!",
      "choices": [
-      "fine",
-      "five"
+      "tired",
+      "happy"
      ],
      "answer": 0
     },
@@ -285,13 +747,26 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🤚",
-     "sentence": "___, Nam! See you.",
+     "img": "🙏",
+     "sentence": "___ you, Mom!",
      "choices": [
-      "Hello",
-      "Goodbye"
+      "Thank",
+      "Sorry"
      ],
-     "answer": 1
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "👶😄",
+     "sentence": "The baby is ___.",
+     "choices": [
+      "happy",
+      "sick"
+     ],
+     "answer": 0
     }
    ]
   },
@@ -310,15 +785,15 @@
      "audio": "audio/p-bye.mp3",
      "choices": [
       {
-       "img": "👋",
-       "text": "hello"
-      },
-      {
        "img": "🤚",
        "text": "bye"
+      },
+      {
+       "img": "👋",
+       "text": "hello"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -328,36 +803,18 @@
      "audio": "audio/p-ball.mp3",
      "choices": [
       {
-       "img": "🙋",
-       "text": "hi"
-      },
-      {
        "img": "⚽",
        "text": "ball"
+      },
+      {
+       "img": "🙋",
+       "text": "hi"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-hello.mp3",
-     "choices": [
-      {
-       "img": "🤚",
-       "text": "bye"
-      },
-      {
-       "img": "👋",
-       "text": "hello"
-      }
-     ],
-     "answer": 1
-    },
-    {
-     "id": "ph-4",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
@@ -366,6 +823,24 @@
       {
        "img": "🙋",
        "text": "hi"
+      },
+      {
+       "img": "🤚",
+       "text": "bye"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-hat.mp3",
+     "choices": [
+      {
+       "img": "👒",
+       "text": "hat"
       },
       {
        "img": "⚽",
@@ -403,34 +878,50 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "👋",
+     "img": "👋😊",
      "audio": "audio/s1.mp3",
-     "say": "Hello. I'm Pu.",
-     "promptVi": "Chào và giới thiệu tên"
+     "say": "Hello! How are you?",
+     "promptVi": "Chào và hỏi: Bạn khỏe không?"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "❓",
+     "img": "👵🙏",
      "audio": "audio/s2.mp3",
-     "say": "How are you?",
-     "promptVi": "Hỏi: Bạn khỏe không?"
+     "say": "Fine, thank you, Grandma.",
+     "promptVi": "Nói: Mình khỏe, cảm ơn bà"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "😊",
+     "img": "😴🌙",
      "audio": "audio/s3.mp3",
-     "say": "Fine, thank you.",
-     "promptVi": "Trả lời: Mình khỏe, cảm ơn."
+     "say": "I'm tired. Good night!",
+     "promptVi": "Nói: Mình mệt. Chúc ngủ ngon!"
     },
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "🤚",
+     "img": "🙇🧑‍🏫",
      "audio": "audio/s4.mp3",
-     "say": "Goodbye.",
-     "promptVi": "Nói: Tạm biệt."
+     "say": "Sorry, teacher!",
+     "promptVi": "Nói: Xin lỗi cô ạ!"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🙋👴😄",
+     "audio": "audio/s5.mp3",
+     "say": "Hi, Grandpa! I'm happy.",
+     "promptVi": "Nói: Chào ông! Mình vui."
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🌇👩👨",
+     "audio": "audio/s6.mp3",
+     "say": "Goodbye, Mom and Dad!",
+     "promptVi": "Nói: Tạm biệt bố mẹ!"
     }
    ]
   },
@@ -441,93 +932,168 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "How are you?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "😊",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Greeting stickers!",
+     "promptVi": "Nghe lời chào rồi chạm đúng hình dán!",
+     "seller": "🧒",
+     "basket": "📒",
+     "stall": [
       {
-       "text": "Fine, thank you."
-      },
-      {
-       "text": "Goodbye."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "Your friend is going home. What do you say?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "🏠",
-     "choices": [
-      {
-       "text": "Hello!"
-      },
-      {
-       "text": "Goodbye!"
-      }
-     ],
-     "answer": 1
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "😊"
-       },
-       "right": "fine",
-       "audio": "audio/w-fine.mp3"
-      },
-      {
-       "left": {
-        "img": "🙏"
-       },
-       "right": "thank you",
-       "audio": "audio/w-thank-you.mp3"
-      },
-      {
-       "left": {
-        "img": "👋"
-       },
-       "right": "hello",
+       "word": "hello",
+       "img": "👋",
        "audio": "audio/w-hello.mp3"
       },
       {
-       "left": {
-        "img": "🙋"
-       },
-       "right": "hi",
+       "word": "hi",
+       "img": "🙋",
        "audio": "audio/w-hi.mp3"
+      },
+      {
+       "word": "good morning",
+       "img": "🌅",
+       "audio": "audio/w-good-morning.mp3"
+      },
+      {
+       "word": "good night",
+       "img": "🌙",
+       "audio": "audio/w-good-night.mp3"
+      },
+      {
+       "word": "goodbye",
+       "img": "🌇",
+       "audio": "audio/w-goodbye.mp3"
+      },
+      {
+       "word": "mom",
+       "img": "👩",
+       "audio": "audio/w-mom.mp3"
+      },
+      {
+       "word": "dad",
+       "img": "👨",
+       "audio": "audio/w-dad.mp3"
+      },
+      {
+       "word": "grandma",
+       "img": "👵",
+       "audio": "audio/w-grandma.mp3"
+      },
+      {
+       "word": "grandpa",
+       "img": "👴",
+       "audio": "audio/w-grandpa.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "Good night, Mom!",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "good night",
+        "mom"
+       ]
+      },
+      {
+       "say": "Goodbye, Dad!",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "goodbye",
+        "dad"
+       ]
+      },
+      {
+       "say": "Hi, Grandma and Grandpa!",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "hi",
+        "grandma",
+        "grandpa"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-thank-you.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Greeting stickers!",
+     "promptVi": "Nghe lời chào rồi chạm đúng hình dán!",
+     "seller": "🧒",
+     "basket": "📒",
+     "stall": [
       {
-       "img": "🙋"
+       "word": "bye",
+       "img": "🤚",
+       "audio": "audio/w-bye.mp3"
       },
       {
-       "img": "🙏"
+       "word": "baby",
+       "img": "👶",
+       "audio": "audio/w-baby.mp3"
       },
       {
-       "img": "👋"
+       "word": "teacher",
+       "img": "🧑‍🏫",
+       "audio": "audio/w-teacher.mp3"
+      },
+      {
+       "word": "fine",
+       "img": "😊",
+       "audio": "audio/w-fine.mp3"
+      },
+      {
+       "word": "happy",
+       "img": "😄",
+       "audio": "audio/w-happy.mp3"
+      },
+      {
+       "word": "sad",
+       "img": "😢",
+       "audio": "audio/w-sad.mp3"
+      },
+      {
+       "word": "tired",
+       "img": "😴",
+       "audio": "audio/w-tired.mp3"
+      },
+      {
+       "word": "sick",
+       "img": "🤒",
+       "audio": "audio/w-sick.mp3"
+      },
+      {
+       "word": "thank you",
+       "img": "🙏",
+       "audio": "audio/w-thank-you.mp3"
       }
      ],
-     "answer": 1
+     "orders": [
+      {
+       "say": "The baby is sad.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "baby",
+        "sad"
+       ]
+      },
+      {
+       "say": "Bye, teacher!",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "bye",
+        "teacher"
+       ]
+      },
+      {
+       "say": "Thank you, I'm fine and happy.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "thank you",
+        "fine",
+        "happy"
+       ]
+      }
+     ]
     }
    ]
   }
