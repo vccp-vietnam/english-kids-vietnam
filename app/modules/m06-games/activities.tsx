@@ -197,7 +197,8 @@ function ShopV({ a, ctx }: { a: Extract<Activity, { type: 'shop' }>; ctx: Ctx })
   const nagging = useRef(false);
   const timers = useRef<any[]>([]);
   const later = (fn: () => void, ms: number) => { timers.current.push(setTimeout(fn, ms)); };
-  useEffect(() => () => timers.current.forEach(clearTimeout), []);
+  // Nút nổi 'Ask' che ô cuối của quầy: ẩn trong lúc chơi trò đi chợ
+  useEffect(() => { document.body.classList.add('in-shop'); return () => { document.body.classList.remove('in-shop'); timers.current.forEach(clearTimeout); }; }, []);
   const o = a.orders[oi];
   const hear = () => { if (o.audio) say(ctx, o.audio); };
   useEffect(() => { setGot([]); setOWrong(0); setSold(false); const id = setTimeout(hear, 350); return () => clearTimeout(id); }, [oi]);

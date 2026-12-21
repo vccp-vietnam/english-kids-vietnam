@@ -99,7 +99,7 @@
   },
   {
    "word": "glasses",
-   "vi": "cái kính",
+   "vi": "kính mắt",
    "img": "👓",
    "audio": "audio/w-glasses.mp3",
    "tags": [
@@ -144,7 +144,7 @@
   },
   {
    "word": "scarf",
-   "vi": "khăn quàng",
+   "vi": "cái khăn",
    "img": "🧣",
    "audio": "audio/w-scarf.mp3",
    "tags": [
@@ -172,7 +172,7 @@
   {
    "word": "doll",
    "vi": "búp bê",
-   "img": "🪆",
+   "img": "🎎",
    "audio": "audio/w-doll.mp3",
    "tags": [
     "play"
@@ -212,6 +212,33 @@
    "audio": "audio/w-teddy-bear.mp3",
    "tags": [
     "play"
+   ]
+  },
+  {
+   "word": "pants",
+   "vi": "quần dài",
+   "img": "👖",
+   "audio": "audio/w-pants.mp3",
+   "tags": [
+    "wear"
+   ]
+  },
+  {
+   "word": "gloves",
+   "vi": "găng tay",
+   "img": "🧤",
+   "audio": "audio/w-gloves.mp3",
+   "tags": [
+    "wear"
+   ]
+  },
+  {
+   "word": "watch",
+   "vi": "đồng hồ đeo tay",
+   "img": "⌚",
+   "audio": "audio/w-watch.mp3",
+   "tags": [
+    "wear"
    ]
   }
  ],
@@ -408,7 +435,7 @@
       },
       {
        "left": {
-        "img": "🪆"
+        "img": "🎎"
        },
        "right": "doll",
        "audio": "audio/w-doll.mp3"
@@ -433,10 +460,10 @@
        "img": "🙅"
       },
       {
-       "img": "🧣"
+       "img": "👧"
       },
       {
-       "img": "🧩"
+       "img": "👓"
       }
      ],
      "answer": 0
@@ -449,13 +476,13 @@
      "audio": "audio/w-classmate.mp3",
      "choices": [
       {
-       "img": "🚲"
+       "img": "🙅"
       },
       {
        "img": "🧑‍🎓"
       },
       {
-       "img": "🙅"
+       "img": "🪁"
       }
      ],
      "answer": 1
@@ -465,16 +492,16 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-scarf.mp3",
+     "audio": "audio/w-gloves.mp3",
      "choices": [
       {
+       "img": "👧"
+      },
+      {
+       "img": "🧤"
+      },
+      {
        "img": "👓"
-      },
-      {
-       "img": "🧣"
-      },
-      {
-       "img": "❓"
       }
      ],
      "answer": 1
@@ -484,19 +511,19 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-bike.mp3",
+     "audio": "audio/w-teddy-bear.mp3",
      "choices": [
       {
-       "img": "🧩"
+       "img": "🧸"
       },
       {
-       "img": "🚲"
+       "img": "🪁"
       },
       {
-       "img": "❓"
+       "img": "👫"
       }
      ],
-     "answer": 1
+     "answer": 0
     }
    ]
   },
@@ -593,14 +620,14 @@
      "who": "pu",
      "text": "Who's this with the doll?",
      "vi": "Đây là ai đang cầm búp bê?",
-     "img": "🪆👧",
+     "img": "🎎👧",
      "audio": "audio/d12.mp3"
     },
     {
      "who": "sam",
      "text": "It's Linda. She has a robot, too.",
      "vi": "Là Linda. Bạn ấy cũng có rô-bốt.",
-     "img": "🤖🪆",
+     "img": "🤖🎎",
      "audio": "audio/d13.mp3"
     },
     {
@@ -620,16 +647,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🪆"
-      },
-      {
        "img": "🤖"
       },
       {
        "img": "🧩"
+      },
+      {
+       "img": "🎎"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -658,16 +685,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "🧸"
+      },
+      {
        "img": "⚽"
       },
       {
        "img": "🪁"
-      },
-      {
-       "img": "🧸"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -677,16 +704,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "👕"
+       "img": "🧥"
       },
       {
-       "img": "🧥"
+       "img": "👕"
       },
       {
        "img": "👗"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -696,16 +723,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "🧑‍🏫"
+      },
+      {
        "img": "🧑‍🎓"
       },
       {
        "img": "👦"
-      },
-      {
-       "img": "🧑‍🏫"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -726,12 +753,11 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "No,",
-      "it",
-      "isn't.",
-      "It's",
+      "She",
+      "has",
       "a",
-      "robot."
+      "red",
+      "scarf."
      ]
     },
     {
@@ -858,15 +884,15 @@
      "audio": "audio/p-doll.mp3",
      "choices": [
       {
-       "img": "👉",
-       "text": "that"
+       "img": "🎎",
+       "text": "doll"
       },
       {
-       "img": "🪆",
-       "text": "doll"
+       "img": "👉",
+       "text": "that"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -882,7 +908,7 @@
      "type": "speak",
      "prompt": "Listen and say.",
      "promptVi": "Nghe rồi nói theo.",
-     "img": "🪆",
+     "img": "🎎",
      "audio": "audio/p-doll.mp3",
      "say": "doll"
     }
@@ -929,15 +955,15 @@
     {
      "id": "sp-5",
      "type": "speak",
-     "img": "👒🧣",
+     "img": "👦👒🧣",
      "audio": "audio/s5.mp3",
-     "say": "He has a hat and a scarf.",
-     "promptVi": "Tả: Bạn ấy có mũ và khăn"
+     "say": "The boy has a hat and a scarf.",
+     "promptVi": "Tả: Bạn trai có mũ và khăn"
     },
     {
      "id": "sp-6",
      "type": "speak",
-     "img": "🪆",
+     "img": "🎎",
      "audio": "audio/s6.mp3",
      "say": "Is this your doll?",
      "promptVi": "Hỏi: Đây là búp bê của bạn à?"
@@ -953,10 +979,10 @@
     {
      "id": "sh-1",
      "type": "shop",
-     "prompt": "Dress up your friend!",
-     "promptVi": "Nghe tả bạn rồi chạm đồ để mặc, để chơi cùng bạn!",
-     "seller": "💁",
-     "basket": "🧳",
+     "prompt": "Playdate box!",
+     "promptVi": "Nghe bạn nhỏ nói cần gì rồi chạm đúng đồ để cho vào hộp mang đi chơi!",
+     "seller": "👧",
+     "basket": "📦",
      "stall": [
       {
        "word": "glasses",
@@ -989,45 +1015,46 @@
        "audio": "audio/w-scarf.mp3"
       },
       {
-       "word": "boy",
-       "img": "👦",
-       "audio": "audio/w-boy.mp3"
+       "word": "pants",
+       "img": "👖",
+       "audio": "audio/w-pants.mp3"
       },
       {
-       "word": "girl",
-       "img": "👧",
-       "audio": "audio/w-girl.mp3"
+       "word": "gloves",
+       "img": "🧤",
+       "audio": "audio/w-gloves.mp3"
       },
       {
-       "word": "teacher",
-       "img": "🧑‍🏫",
-       "audio": "audio/w-teacher.mp3"
+       "word": "watch",
+       "img": "⌚",
+       "audio": "audio/w-watch.mp3"
       }
      ],
      "orders": [
       {
-       "say": "The boy has a shirt.",
+       "say": "I need a hat and glasses.",
        "audio": "audio/m1o1.mp3",
        "want": [
-        "boy",
-        "shirt"
+        "hat",
+        "glasses"
        ]
       },
       {
-       "say": "The teacher has a jacket.",
+       "say": "I need a shirt, pants and a watch.",
        "audio": "audio/m1o2.mp3",
        "want": [
-        "teacher",
-        "jacket"
+        "shirt",
+        "pants",
+        "watch"
        ]
       },
       {
-       "say": "The girl has a dress and a scarf.",
+       "say": "I need a dress, a jacket and gloves.",
        "audio": "audio/m1o3.mp3",
        "want": [
-        "girl",
         "dress",
-        "scarf"
+        "jacket",
+        "gloves"
        ]
       }
      ]
@@ -1035,10 +1062,10 @@
     {
      "id": "sh-2",
      "type": "shop",
-     "prompt": "Dress up your friend!",
-     "promptVi": "Nghe tả bạn rồi chạm đồ để mặc, để chơi cùng bạn!",
-     "seller": "💁",
-     "basket": "🧳",
+     "prompt": "Playdate box!",
+     "promptVi": "Nghe bạn nhỏ nói cần gì rồi chạm đúng đồ để cho vào hộp mang đi chơi!",
+     "seller": "👧",
+     "basket": "📦",
      "stall": [
       {
        "word": "ball",
@@ -1052,7 +1079,7 @@
       },
       {
        "word": "doll",
-       "img": "🪆",
+       "img": "🎎",
        "audio": "audio/w-doll.mp3"
       },
       {
@@ -1074,42 +1101,32 @@
        "word": "teddy bear",
        "img": "🧸",
        "audio": "audio/w-teddy-bear.mp3"
-      },
-      {
-       "word": "friend",
-       "img": "👫",
-       "audio": "audio/w-friend.mp3"
-      },
-      {
-       "word": "classmate",
-       "img": "🧑‍🎓",
-       "audio": "audio/w-classmate.mp3"
       }
      ],
      "orders": [
       {
-       "say": "My friend has a kite.",
+       "say": "I need a kite and a ball.",
        "audio": "audio/m2o1.mp3",
        "want": [
-        "friend",
-        "kite"
+        "kite",
+        "ball"
        ]
       },
       {
-       "say": "My classmate has a robot.",
+       "say": "I need a doll and a robot.",
        "audio": "audio/m2o2.mp3",
        "want": [
-        "classmate",
+        "doll",
         "robot"
        ]
       },
       {
-       "say": "A doll, a puzzle and a bike, please.",
+       "say": "I need a puzzle, a bike and a teddy bear.",
        "audio": "audio/m2o3.mp3",
        "want": [
-        "doll",
         "puzzle",
-        "bike"
+        "bike",
+        "teddy bear"
        ]
       }
      ]

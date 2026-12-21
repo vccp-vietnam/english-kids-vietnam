@@ -18,7 +18,7 @@
   },
   {
    "word": "fish",
-   "vi": "cá",
+   "vi": "con cá",
    "img": "🐟",
    "audio": "audio/w-fish.mp3",
    "tags": [
@@ -27,7 +27,7 @@
   },
   {
    "word": "egg",
-   "vi": "trứng",
+   "vi": "quả trứng",
    "img": "🥚",
    "audio": "audio/w-egg.mp3",
    "tags": [
@@ -45,7 +45,7 @@
   },
   {
    "word": "noodles",
-   "vi": "mì, bún",
+   "vi": "mì sợi",
    "img": "🍜",
    "audio": "audio/w-noodles.mp3",
    "tags": [
@@ -54,7 +54,7 @@
   },
   {
    "word": "soup",
-   "vi": "canh, súp",
+   "vi": "súp",
    "img": "🍲",
    "audio": "audio/w-soup.mp3",
    "tags": [
@@ -81,7 +81,7 @@
   },
   {
    "word": "tomato",
-   "vi": "cà chua",
+   "vi": "quả cà chua",
    "img": "🍅",
    "audio": "audio/w-tomato.mp3",
    "tags": [
@@ -90,7 +90,7 @@
   },
   {
    "word": "potato",
-   "vi": "khoai tây",
+   "vi": "củ khoai tây",
    "img": "🥔",
    "audio": "audio/w-potato.mp3",
    "tags": [
@@ -99,7 +99,7 @@
   },
   {
    "word": "cucumber",
-   "vi": "dưa chuột",
+   "vi": "quả dưa leo",
    "img": "🥒",
    "audio": "audio/w-cucumber.mp3",
    "tags": [
@@ -117,7 +117,7 @@
   },
   {
    "word": "juice",
-   "vi": "nước hoa quả",
+   "vi": "nước ép",
    "img": "🧃",
    "audio": "audio/w-juice.mp3",
    "tags": [
@@ -511,7 +511,7 @@
     {
      "who": "pu",
      "text": "Would you like some soup?",
-     "vi": "Bạn có muốn ăn canh không?",
+     "vi": "Bạn có muốn ăn súp không?",
      "img": "🍲",
      "audio": "audio/d3.mp3"
     },
@@ -560,15 +560,15 @@
     {
      "who": "sam",
      "text": "I'd like some juice, please.",
-     "vi": "Cho mình nước hoa quả nhé.",
+     "vi": "Cho mình nước ép nhé.",
      "img": "🧃",
      "audio": "audio/d10.mp3"
     },
     {
      "who": "pu",
-     "text": "Would you like some milk or tea?",
-     "vi": "Bạn muốn sữa hay trà không?",
-     "img": "🥛🍵",
+     "text": "Sorry, no juice. Milk, tea or water?",
+     "vi": "Xin lỗi, hết nước ép rồi. Sữa, trà hay nước lọc?",
+     "img": "🥛🍵💧",
      "audio": "audio/d11.mp3"
     },
     {
@@ -913,7 +913,7 @@
      "img": "🥒",
      "audio": "audio/s6.mp3",
      "say": "Some cucumber, please.",
-     "promptVi": "Nói: Cho mình ít dưa chuột nhé"
+     "promptVi": "Nói: Cho mình ít dưa leo nhé"
     }
    ]
   },
@@ -928,7 +928,7 @@
      "type": "shop",
      "prompt": "Lunch tray!",
      "promptVi": "Nghe bạn nhỏ gọi món rồi chạm đúng thẻ để xếp lên khay cơm!",
-     "seller": "🧒",
+     "seller": "👦",
      "basket": "🍱",
      "stall": [
       {
@@ -1010,7 +1010,7 @@
      "type": "shop",
      "prompt": "Lunch tray!",
      "promptVi": "Nghe bạn nhỏ gọi món rồi chạm đúng thẻ để xếp lên khay cơm!",
-     "seller": "🧒",
+     "seller": "👦",
      "basket": "🍱",
      "stall": [
       {
@@ -1022,11 +1022,6 @@
        "word": "juice",
        "img": "🧃",
        "audio": "audio/w-juice.mp3"
-      },
-      {
-       "word": "water",
-       "img": "💧",
-       "audio": "audio/w-water.mp3"
       },
       {
        "word": "tea",
@@ -1057,6 +1052,11 @@
        "word": "chopsticks",
        "img": "🥢",
        "audio": "audio/w-chopsticks.mp3"
+      },
+      {
+       "word": "spoon",
+       "img": "🥄",
+       "audio": "audio/w-spoon.mp3"
       }
      ],
      "orders": [

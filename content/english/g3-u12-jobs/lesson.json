@@ -9,7 +9,7 @@
  "words": [
   {
    "word": "teacher",
-   "vi": "giáo viên",
+   "vi": "cô giáo",
    "img": "🧑‍🏫",
    "audio": "audio/w-teacher.mp3",
    "tags": [
@@ -27,7 +27,7 @@
   },
   {
    "word": "nurse",
-   "vi": "y tá",
+   "vi": "cô y tá",
    "img": "👩‍⚕️",
    "audio": "audio/w-nurse.mp3",
    "tags": [
@@ -36,7 +36,7 @@
   },
   {
    "word": "farmer",
-   "vi": "nông dân",
+   "vi": "bác nông dân",
    "img": "🧑‍🌾",
    "audio": "audio/w-farmer.mp3",
    "tags": [
@@ -46,7 +46,7 @@
   {
    "word": "driver",
    "vi": "tài xế",
-   "img": "🚕",
+   "img": "🚗",
    "audio": "audio/w-driver.mp3",
    "tags": [
     "job"
@@ -181,7 +181,7 @@
   {
    "word": "book",
    "vi": "quyển sách",
-   "img": "📚",
+   "img": "📘",
    "audio": "audio/w-book.mp3",
    "tags": [
     "other"
@@ -198,7 +198,7 @@
   },
   {
    "word": "microphone",
-   "vi": "micro",
+   "vi": "cái micro",
    "img": "🎤",
    "audio": "audio/w-microphone.mp3",
    "tags": [
@@ -412,7 +412,7 @@
      "pairs": [
       {
        "left": {
-        "img": "📚"
+        "img": "📘"
        },
        "right": "book",
        "audio": "audio/w-book.mp3"
@@ -454,7 +454,7 @@
        "img": "🚑"
       },
       {
-       "img": "🚕"
+       "img": "🚗"
       }
      ],
      "answer": 2
@@ -547,7 +547,7 @@
     {
      "who": "sam",
      "text": "And the nurse has a thermometer.",
-     "vi": "Còn y tá có nhiệt kế.",
+     "vi": "Còn cô y tá có nhiệt kế.",
      "img": "👩‍⚕️🌡️",
      "audio": "audio/d3.mp3"
     },
@@ -595,16 +595,16 @@
     },
     {
      "who": "pu",
-     "text": "Is he a teacher?",
-     "vi": "Chú ấy là giáo viên à?",
-     "img": "🧑‍🏫📚",
+     "text": "Is she a teacher?",
+     "vi": "Cô ấy là cô giáo à?",
+     "img": "🧑‍🏫📘",
      "audio": "audio/d10.mp3"
     },
     {
      "who": "sam",
-     "text": "No, he isn't. He's a driver.",
-     "vi": "Không phải. Chú ấy là tài xế.",
-     "img": "🚕🚌",
+     "text": "No, she isn't. She's a driver.",
+     "vi": "Không phải. Cô ấy là tài xế.",
+     "img": "🚗🚌",
      "audio": "audio/d11.mp3"
     },
     {
@@ -742,10 +742,10 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "Is",
-      "she",
-      "a",
-      "teacher?"
+      "The",
+      "doctor",
+      "has",
+      "medicine."
      ]
     },
     {
@@ -927,10 +927,10 @@
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🧑‍🏫📚",
+     "img": "🧑‍🏫📘",
      "audio": "audio/s3.mp3",
      "say": "She's a teacher.",
-     "promptVi": "Nói: Cô ấy là giáo viên"
+     "promptVi": "Nói: Cô ấy là cô giáo"
     },
     {
      "id": "sp-4",
@@ -967,10 +967,10 @@
     {
      "id": "sh-1",
      "type": "shop",
-     "prompt": "Job kit!",
-     "promptVi": "Nghe bạn nhỏ nói về nghề rồi chạm đúng thẻ đồ nghề để bỏ vào hộp đồ nghề!",
-     "seller": "🧒",
-     "basket": "🧰",
+     "prompt": "Job day cards!",
+     "promptVi": "Nghe bạn nhỏ nói về nghề rồi chạm đúng thẻ đồ nghề!",
+     "seller": "🧑‍🏫",
+     "basket": "🗂️",
      "stall": [
       {
        "word": "stethoscope",
@@ -1020,7 +1020,7 @@
      ],
      "orders": [
       {
-       "say": "A doctor needs a stethoscope and a thermometer.",
+       "say": "The doctor has a stethoscope and a thermometer.",
        "audio": "audio/m1o1.mp3",
        "want": [
         "stethoscope",
@@ -1028,7 +1028,7 @@
        ]
       },
       {
-       "say": "A nurse needs a mask, medicine and a bandage.",
+       "say": "The nurse has a mask, medicine and a bandage.",
        "audio": "audio/m1o2.mp3",
        "want": [
         "mask",
@@ -1037,7 +1037,7 @@
        ]
       },
       {
-       "say": "A farmer needs a tractor and a straw hat.",
+       "say": "The farmer has a tractor and a straw hat.",
        "audio": "audio/m1o3.mp3",
        "want": [
         "tractor",
@@ -1049,10 +1049,10 @@
     {
      "id": "sh-2",
      "type": "shop",
-     "prompt": "Job kit!",
-     "promptVi": "Nghe bạn nhỏ nói về nghề rồi chạm đúng thẻ đồ nghề để bỏ vào hộp đồ nghề!",
-     "seller": "🧒",
-     "basket": "🧰",
+     "prompt": "Job day cards!",
+     "promptVi": "Nghe bạn nhỏ nói về nghề rồi chạm đúng thẻ đồ nghề!",
+     "seller": "🧑‍🏫",
+     "basket": "🗂️",
      "stall": [
       {
        "word": "basket",
@@ -1071,7 +1071,7 @@
       },
       {
        "word": "book",
-       "img": "📚",
+       "img": "📘",
        "audio": "audio/w-book.mp3"
       },
       {
@@ -1102,7 +1102,7 @@
      ],
      "orders": [
       {
-       "say": "A teacher needs a book and a globe.",
+       "say": "The teacher has a book and a globe.",
        "audio": "audio/m2o1.mp3",
        "want": [
         "book",
@@ -1110,7 +1110,7 @@
        ]
       },
       {
-       "say": "A driver needs a bus and a truck.",
+       "say": "The driver drives a bus and a truck.",
        "audio": "audio/m2o2.mp3",
        "want": [
         "bus",
@@ -1118,7 +1118,7 @@
        ]
       },
       {
-       "say": "A farmer carries corn and rice plants in a basket.",
+       "say": "The farmer carries corn and rice plants in a basket.",
        "audio": "audio/m2o3.mp3",
        "want": [
         "corn",
