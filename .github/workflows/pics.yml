@@ -1,0 +1,42 @@
+# Vẽ tranh minh họa bằng Pollinations (miễn phí) rồi lưu vào nhánh đang chạy. Chạy khi sửa tools/art/pics.json.
+name: Vẽ tranh
+
+on:
+  push:
+    branches: ['claude/project-thread-wpee9d']
+    paths: ['tools/art/pics.json', 'tools/art/pics.py', '.github/workflows/pics.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pics
+  cancel-in-progress: false
+
+jobs:
+  pics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q pillow
+      - name: Vẽ
+        id: draw
+        continue-on-error: true
+        run: python tools/art/pics.py
+      - name: Lưu tranh
+        run: |
+          git config user.name "VietKids English Art"
+          git config user.email "actions@users.noreply.github.com"
+          git add content
+          if git diff --cached --quiet; then echo "Không có tranh mới"; exit 0; fi
+          git commit -m "Tranh vẽ tự động (Pollinations)"
+          for i in 1 2 3 4 5; do
+            git fetch --depth=50 origin "$GITHUB_REF_NAME" && git rebase FETCH_HEAD && git push origin HEAD:"$GITHUB_REF_NAME" && break
+            sleep $((i * 5))
+          done
+      - name: Báo lỗi nếu có tranh chưa vẽ được
+        if: steps.draw.outcome == 'failure'
+        run: exit 1
