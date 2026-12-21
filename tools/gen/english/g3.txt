@@ -629,86 +629,169 @@ R: Trong bữa ăn, mời con "Would you like some fish?" để con đáp "Yes, 
 ## 16 | My pets | Thú cưng của em | 🐾 | keep:g3-u16-pets
 
 ## 17 | Our toys | Đồ chơi của chúng mình | 🧸 | our-toys
-W: doll=búp bê=🪆; car=ô tô=🚗; ball=quả bóng=⚽; kite=con diều=🪁; robot=người máy=🤖; teddy bear=gấu bông=🧸; ship=con tàu=🚢; plane=máy bay=✈️
+K: dolls=Dolls and pals=Búp bê và bạn=🧸; ride=Toy vehicles=Xe đồ chơi=🚗; play=Games and fun=Trò chơi=🎲
+W: doll=búp bê=🪆=dolls; teddy bear=gấu bông=🧸=dolls; robot=rô-bốt=🤖=dolls; dinosaur=khủng long=🦖=dolls; unicorn=ngựa một sừng=🦄=dolls; clown=chú hề=🤡=dolls; car=ô tô=🚗=ride; fire truck=xe cứu hỏa=🚒=ride; train=tàu hỏa=🚆=ride; plane=máy bay=✈️=ride; helicopter=trực thăng=🚁=ride; ship=con tàu=🚢=ride; rocket=tên lửa=🚀=ride; scooter=xe trượt scooter=🛴=ride; ball=quả bóng=⚽=play; kite=con diều=🪁=play; dice=con xúc xắc=🎲=play; blocks=khối xếp hình=🧱=play; rubber duck=vịt cao su=🦆=play; skateboard=ván trượt=🛹=play; trumpet=kèn trumpet=🎺=play
 P: Does he / she have a ___? – Yes, he / she does. | I have ___ ___s.
 C: Toys, toys, I love my toys! / A doll, a car, for girls and boys! / Does she have a kite? Yes, she does! / Does he have a robot? Yes, he does!
-D: sam: Look at my toys, Pu! = Nhìn đồ chơi của mình này Pu!
-D: pu: Wow! You have three dolls. = Ồ! Bạn có ba con búp bê.
-D: sam: Does your brother have a robot? = Anh trai bạn có người máy không?
-D: pu: Yes, he does. He has two robots. = Có. Anh ấy có hai người máy.
-D: sam: Cool! = Tuyệt quá!
-O: Does she have a kite? | I have two cars.
-F: 🚗🚗🚗 | I have three ___. | cars / car | 0
-F: 👧🪁 | Does she have a kite? Yes, she ___. | does / is | 0
+CI: 🧸🪆🚗 / 🪆🚗 / 👧🪁 / 👦🤖
+T: Pu and Lucky open a big toy box. = Pu và Lucky mở một hộp đồ chơi thật to. = 🧸📦
+D: sam: Wow! Look at your big toy box! = Ồ! Nhìn hộp đồ chơi to của bạn kìa! = 📦🧸
+D: pu: I have two dolls and a robot. = Mình có hai búp bê và một rô-bốt. = 🪆🪆🤖
+D: sam: Does your sister have a unicorn? = Em gái bạn có ngựa một sừng không? = 👧🦄
+D: pu: Yes, she does. And a teddy bear! = Có. Và cả một gấu bông nữa! = 🦄🧸
+D: sam: Does your brother have a train? = Anh trai bạn có tàu hỏa không? = 👦🚆
+D: pu: Yes, he does. He has three cars. = Có. Anh ấy có ba ô tô. = 🚗🚗🚗
+D: sam: Cool! I have a fire truck and a ship. = Tuyệt! Mình có xe cứu hỏa và con tàu. = 🚒🚢
+D: pu: Look! Is that a helicopter? = Nhìn kìa! Đó là trực thăng à? = 🚁
+D: sam: No, it's a plane. Here's a rocket. = Không, là máy bay. Đây là tên lửa. = ✈️🚀
+D: pu: Can I try your scooter, Lucky? = Mình thử xe trượt của bạn được không, Lucky? = 🛴
+D: sam: Sure! I also have a skateboard. = Được! Mình còn có ván trượt nữa. = 🛹
+D: pu: Roar! Look at my big dinosaur! = Gào! Nhìn khủng long to của mình! = 🦖
+D: sam: Ha ha! The clown has a trumpet. = Ha ha! Chú hề có một kèn trumpet. = 🤡🎺
+D: pu: Let's roll the dice, then fly a kite! = Cùng gieo xúc xắc, rồi thả diều nào! = 🎲🪁
+L: Kick the ball! | ⚽ | 🏀 / 🎲
+L: She has a rubber duck. | 🦆 | 🐥 / 🧸
+L: He builds with blocks. | 🧱 | 🎲 / 🧩
+L: I hear a trumpet! | 🎺 | 🎸 / 🥁
+L: The fire truck is fast. | 🚒 | 🚑 / 🚌
+O: Does he have a rocket? | Yes, he does. | I have two ships.
+F: 🚆🚆 | I have two ___. | trains / train | 0
+F: 👦🛴 | Does he have a scooter? Yes, he ___. | does / has | 0
+F: 🦆 | I have a rubber ___. | car / duck | 1
 H: Âm /aɪ/ và /eɪ/ | kite /aɪ/ khác plane /eɪ/; kéo dài nguyên âm đôi. | ai:kite:🪁, ai:bike:🚲, ai:five:5️⃣, ei:plane:✈️, ei:train:🚆, ei:cake:🎂
-S: pu: I have a teddy bear. = Nói: Mình có gấu bông = 🧸
-S: sam: Does he have a ball? = Hỏi: Bạn ấy có bóng không? = ⚽
-S: pu: Yes, he does. = Trả lời: Có = 👍
-S: sam: I have two planes. = Nói: Mình có hai máy bay = ✈️✈️
-G: Does she have a doll? | 👧🪆 | Yes, she does. / No, she doesn't. | 0
-G: How many ships do you have? | 🚢🚢 | I have two ships. / I have a ship. | 0
-R: Cùng con xếp đồ chơi, đếm và nói "I have three cars".
+S: pu: I have a rocket. = Nói: Mình có một tên lửa = 🚀
+S: sam: Does she have a ship? = Hỏi: Bạn ấy có con tàu không? = 👧🚢
+S: pu: Yes, she does. = Trả lời: Có = 👍
+S: sam: I have two skateboards. = Nói: Mình có hai ván trượt = 🛹🛹
+S: pu: Does he have a ball? = Hỏi: Bạn ấy có quả bóng không? = 👦⚽
+S: sam: No, he doesn't. He has blocks. = Trả lời: Không. Bạn ấy có khối xếp hình = 🧱
+MP: Wrap the present! | Nghe bạn nhỏ chọn đồ chơi rồi chạm đúng món để gói vào hộp quà! | 👧 | 🎁
+M: doll, teddy bear, robot, dinosaur, unicorn, clown, car, fire truck, train | I want a doll and a robot. = doll+robot; Wrap a teddy bear and a unicorn, please. = teddy bear+unicorn; A fire truck, a train and a car, please. = fire truck+train+car
+M: plane, helicopter, ship, rocket, scooter, ball, kite, dice, trumpet | Can I have a plane and a ship? = plane+ship; A ball and a kite, please. = ball+kite; I want a scooter, a trumpet and some dice. = scooter+trumpet+dice
+R: Cùng con xếp đồ chơi, đếm và nói "I have three cars". Hỏi "Does he have a robot?" khi xem tranh đồ chơi.
 
 ## 18 | Playing and doing | Đang chơi, đang làm | 🎧 | playing-doing
-W: listening to music=nghe nhạc=🎧; reading=đọc sách=📖; drawing=vẽ=✏️; singing=hát=🎤; cooking=nấu ăn=🍳; watching TV=xem ti vi=📺
+K: fun=Fun at home=Vui ở nhà=🏠; help=Helping at home=Giúp việc nhà=🧹; play=Play time=Giờ chơi=🎈
+W: listening to music=nghe nhạc=🧒🎧=fun; reading=đọc sách=👧📖=fun; drawing=vẽ=👦✏️=fun; singing=hát=👧🎤=fun; watching TV=xem ti vi=👦📺=fun; playing video games=chơi điện tử=🧒🎮=fun; playing the piano=chơi đàn piano=👧🎹=fun; cooking=nấu ăn=👩‍🍳🍳=help; doing homework=làm bài tập=🧒📝=help; washing the dishes=rửa bát=👦🍽️🧼=help; sweeping the floor=quét nhà=👧🧹=help; making the bed=dọn giường=👧🛏️=help; feeding the cat=cho mèo ăn=👦🐈🐟=help; taking a shower=tắm vòi sen=🧒🚿=help; dancing=nhảy múa=💃=play; playing the guitar=chơi đàn ghi-ta=🧒🎸=play; playing with a ball=chơi với quả bóng=👦⚽=play; talking on the phone=nói chuyện điện thoại=👧📱=play; writing a letter=viết thư=👧✉️=play; taking photos=chụp ảnh=🧒📷=play; playing with a puppy=chơi với cún con=👧🐶=play
 P: What are you doing? – I'm ___. | Are you ___? – Yes, I am. / No, I'm not.
-C: What are you doing? Come and look! / I'm reading, reading a book! / What are you doing in the kitchen, Mum? / I'm cooking, cooking, yum, yum, yum!
-D: pu: Hi, Lucky! What are you doing? = Chào Lucky! Bạn đang làm gì thế?
-D: sam: I'm listening to music. = Mình đang nghe nhạc.
-D: sam: Are you reading? = Bạn đang đọc sách à?
-D: pu: No, I'm not. I'm drawing. = Không phải. Mình đang vẽ.
-D: sam: Nice picture! = Bức tranh đẹp quá!
-O: What are you doing? | I'm watching TV.
-F: 🍳 | I'm ___. | cooking / reading | 0
-F: 🙅 | Are you singing? No, I'm ___. | not / am | 0
+C: What are you doing? Come and look! / I'm reading, reading a book! / What are you doing in the kitchen, Mom? / I'm cooking, cooking, yum, yum, yum!
+CI: 🧒👀 / 👧📖 / 🍳🏠 / 👩‍🍳🍳
+T: Pu calls Lucky on a video call. = Pu gọi video cho Lucky. = 📱🧒
+D: pu: Hi, Lucky! What are you doing? = Chào Lucky! Bạn đang làm gì thế? = 📱
+D: sam: I'm listening to music. = Mình đang nghe nhạc. = 🎧
+D: pu: Are you reading a book? = Bạn đang đọc sách à? = 📖
+D: sam: No, I'm not. I'm watching TV. = Không phải. Mình đang xem ti vi. = 📺
+D: pu: I'm singing a new song! = Mình đang hát một bài mới! = 🎤
+D: sam: Are you playing the piano? = Bạn đang chơi đàn piano à? = 🎹
+D: pu: No, I'm not. I'm drawing now. = Không phải. Giờ mình đang vẽ. = ✏️
+D: sam: Now I'm doing my homework. = Giờ mình đang làm bài tập. = 📝
+D: pu: Mom's cooking. Dad's washing the dishes. = Mẹ đang nấu ăn. Bố đang rửa bát. = 🍳🍽️
+D: sam: Are you making the bed? = Bạn đang dọn giường à? = 🛏️
+D: pu: Yes, I am. Then I'm feeding the cat. = Ừ. Rồi mình sẽ cho mèo ăn. = 🐈
+D: sam: Done! Now I'm playing the guitar! = Xong rồi! Giờ mình đang chơi đàn ghi-ta! = 🎸
+D: pu: Say cheese! I'm taking photos. = Cười lên nào! Mình đang chụp ảnh. = 📷
+D: sam: Bye, Pu! I'm taking a shower. = Tạm biệt Pu! Mình đang đi tắm. = 🚿
+L: She's sweeping the floor. | 👧🧹 | 👧🛏️ / 👦🍽️
+L: She's writing a letter. | 👧✉️ | 👧📱 / 🧒📷
+L: He's playing video games. | 🧒🎮 | 🧒🎧 / 👦📺
+L: I'm playing with a puppy. | 👧🐶 | 👦🐈 / 👦⚽
+L: She's talking on the phone. | 👧📱 | 👧✉️ / 👦📺
+O: What are you doing, Pu? | I'm dancing in my room. | Are you writing a letter?
+F: 👦⚽ | I'm playing with a ___. | ball / puppy | 0
+F: 👦📺 | Are you reading? No, I'm ___. | am / not | 1
+F: 👧📱 | I'm ___ on the phone. | writing / talking | 1
 H: Âm /ʊ/ và /u/ | book, cook /ʊ/ ngắn; music, school /u/ dài. | u:book:📖, u:cook:🍳, u:look:👀, uu:music:🎵, uu:school:🏫, uu:moon:🌙
-S: pu: What are you doing? = Hỏi: Bạn đang làm gì? = ❓
-S: sam: I'm reading. = Trả lời: Mình đang đọc sách = 📖
-S: pu: Are you cooking? = Hỏi: Bạn đang nấu ăn à? = 🍳
-S: sam: No, I'm not. = Trả lời: Không phải = 🙅
-G: What is she doing? | 👧📺 | She's watching TV. / She's cooking. | 0
-G: Are you singing? | 🎤 | Yes, I am. / No, I'm not. | 0
-R: Lúc con đang chơi, hỏi "What are you doing?" để con trả lời "I'm …ing".
+S: pu: What are you doing now? = Hỏi: Bây giờ bạn đang làm gì? = 🧒📱
+S: sam: I'm writing a letter. = Trả lời: Mình đang viết thư = 👧✉️
+S: pu: Are you dancing? = Hỏi: Bạn đang nhảy múa à? = 💃
+S: sam: Yes, I am! = Trả lời: Đúng rồi = 👍
+S: pu: Are you playing video games? = Hỏi: Bạn đang chơi điện tử à? = 🧒🎮
+S: sam: No, I'm not. I'm sweeping the floor. = Trả lời: Không. Mình đang quét nhà = 👧🧹
+MP: Video call! | Nghe bạn qua video call kể đang làm gì rồi chạm đúng thẻ hoạt động! | 🧒 | 📱
+M: listening to music, reading, drawing, singing, watching TV, playing video games, playing the piano, cooking, doing homework | I'm listening to music and singing. = listening to music+singing; I'm reading and playing the piano. = reading+playing the piano; Mom's cooking, Dad's watching TV, I'm doing homework. = cooking+watching TV+doing homework
+M: washing the dishes, sweeping the floor, making the bed, feeding the cat, dancing, playing the guitar, taking photos, writing a letter, talking on the phone | I'm washing the dishes and sweeping the floor. = washing the dishes+sweeping the floor; I'm dancing and playing the guitar. = dancing+playing the guitar; I'm making the bed, then feeding the cat and taking photos. = making the bed+feeding the cat+taking photos
+R: Lúc con đang chơi, hỏi "What are you doing?" để con trả lời "I'm …ing". Gọi video cho ông bà và cùng nói con đang làm gì.
 
 ## 19 | Outdoor activities | Hoạt động ngoài trời | 🚴 | outdoor
-W: cycling=đạp xe=🚴; skating=trượt pa-tanh=⛸️; flying a kite=thả diều=🪁; playing badminton=chơi cầu lông=🏸; walking=đi bộ=🚶; running=chạy=🏃
+K: park=In the park=Ở công viên=🏞️; water=By the water=Bên mặt nước=🌊; camp=Camp and trails=Cắm trại, dã ngoại=⛺
+W: cycling=đạp xe=🚴=park; skating=trượt pa-tanh=⛸️=park; flying a kite=thả diều=🪁=park; playing badminton=chơi cầu lông=🏸=park; walking=đi bộ=🚶=park; running=chạy=🏃=park; walking the dog=dắt chó đi dạo=🐕=park; swimming=bơi=🏊=water; fishing=câu cá=🎣=water; rowing a boat=chèo thuyền=🚣=water; surfing=lướt sóng=🏄=water; sailing=đi thuyền buồm=⛵=water; diving=lặn=🤿=water; building a sandcastle=xây lâu đài cát=🏖️=water; camping=cắm trại=⛺=camp; hiking=đi bộ đường dài=🥾=camp; having a picnic=đi dã ngoại=🧺=camp; picking flowers=hái hoa=🌸=camp; playing frisbee=chơi ném đĩa=🥏=camp; riding a horse=cưỡi ngựa=🏇=camp; watching birds=ngắm chim=🐦=camp
 P: What's he / she doing? – He's / She's ___. | Is he / she ___? – Yes, he / she is.
 C: In the park, what do you see? / He's cycling, one, two, three! / She's flying a kite up in the sky! / We're running, running, waving hi!
-D: pu: Look at the park, Lucky! = Nhìn công viên kìa Lucky!
-D: sam: What's that boy doing? = Bạn trai kia đang làm gì?
-D: pu: He's cycling. = Bạn ấy đang đạp xe.
-D: sam: Is that girl skating? = Bạn gái kia đang trượt pa-tanh à?
-D: pu: No, she isn't. She's flying a kite. = Không phải. Bạn ấy đang thả diều.
-O: What's she doing? | He's playing badminton.
-F: 🚴 | She's ___. | cycling / skating | 0
-F: 👦🏸 | ___ playing badminton. | He's / She's | 0
+CI: 🏞️👀 / 🚴 / 🪁 / 🏃👋
+T: Pu and Lucky go to the park on Sunday. = Pu và Lucky đi công viên vào Chủ nhật. = 🏞️☀️
+D: pu: Look at the park, Lucky! = Nhìn công viên kìa Lucky! = 🏞️
+D: sam: What's that boy doing? = Bạn trai kia đang làm gì? = 👦
+D: pu: He's cycling. = Bạn ấy đang đạp xe. = 🚴
+D: sam: Is that girl skating? = Bạn gái kia đang trượt pa-tanh à? = ⛸️
+D: pu: No, she isn't. She's flying a kite. = Không phải. Bạn ấy đang thả diều. = 🪁
+D: sam: Is her brother playing badminton? = Anh trai bạn ấy đang chơi cầu lông à? = 🏸
+D: pu: Yes, he is. His mom's walking. = Đúng. Mẹ cậu ấy đang đi bộ. = 🚶
+D: sam: And that man is running. = Còn chú kia đang chạy. = 🏃
+D: pu: Look at the lake! He's fishing. = Nhìn cái hồ kìa! Bạn ấy đang câu cá. = 🎣
+D: sam: She's rowing a boat. He's swimming! = Bạn ấy đang chèo thuyền. Bạn kia đang bơi! = 🚣🏊
+D: pu: Is that girl sailing? = Bạn gái kia đang đi thuyền buồm à? = ⛵
+D: sam: No, she isn't. She's diving! = Không phải. Bạn ấy đang lặn! = 🤿
+D: pu: Let's go camping! I like hiking. = Cùng đi cắm trại nào! Mình thích đi bộ đường dài. = ⛺🥾
+D: sam: Great! Tomorrow we're having a picnic! = Tuyệt! Mai chúng ta đi dã ngoại! = 🧺
+L: The man is walking the dog. | 🐕 | 🚶 / 🏃
+L: The girl is surfing. | 🏄 | 🏊 / 🚣
+L: My brother is riding a horse. | 🏇 | 🚴 / 🐕
+L: They're playing frisbee. | 🥏 | 🏸 / 🪁
+L: She's picking flowers. | 🌸 | 🧺 / 🐦
+O: What's she doing? | He's building a sandcastle. | Is he watching birds?
+F: 👧🏖️ | She's building a ___. | sandcastle / picnic | 0
+F: 🥾 | Is he hiking? Yes, he ___. | does / is | 1
+F: 🐦 | They're ___ birds. | watching / picking | 0
 H: Âm /sk/ và /k/ | skating đọc liền /sk/, không chèn "xơ". | sk:skating:⛸️, sk:sky:🌌, sk:skip:🪢, k:kite:🪁, k:kick:🦵, k:key:🔑
-S: pu: What's he doing? = Hỏi: Bạn ấy đang làm gì? = ❓
-S: sam: He's cycling. = Trả lời: Bạn ấy đang đạp xe = 🚴
-S: pu: She's flying a kite. = Nói: Bạn ấy đang thả diều = 🪁
-S: sam: Is she skating? = Hỏi: Bạn ấy đang trượt pa-tanh à? = ⛸️
-G: What's she doing? | 👧🏸 | She's playing badminton. / She's cycling. | 0
-G: Is he running? | 🚶 | Yes, he is. / No, he isn't. | 1
-R: Ra công viên, chỉ người đang chơi và hỏi "What's he/she doing?".
+S: pu: What's he doing? = Hỏi: Bạn ấy đang làm gì? = 🏇
+S: sam: He's riding a horse. = Trả lời: Bạn ấy đang cưỡi ngựa = 🏇
+S: pu: Is she picking flowers? = Hỏi: Bạn ấy đang hái hoa à? = 🌸
+S: sam: Yes, she is. = Trả lời: Đúng rồi = 👍
+S: pu: She's playing frisbee. = Nói: Bạn ấy đang chơi ném đĩa = 🥏
+S: sam: He's walking the dog. = Nói: Bạn ấy đang dắt chó đi dạo = 🐕
+MP: Postcard to Grandma! | Nghe bạn nhỏ kể chuyện ngoài trời rồi chạm đúng thẻ hình để dán lên bưu thiếp gửi bà! | 👧 | ✉️
+M: cycling, skating, flying a kite, playing badminton, walking, running, walking the dog, swimming, fishing | Look! He's cycling and she's skating. = cycling+skating; Dad's flying a kite and I'm playing badminton. = flying a kite+playing badminton; We're swimming, fishing and walking the dog. = swimming+fishing+walking the dog
+M: rowing a boat, surfing, sailing, diving, camping, hiking, having a picnic, picking flowers, riding a horse | She's surfing and he's sailing. = surfing+sailing; We're camping and hiking. = camping+hiking; Today I'm riding a horse, rowing a boat and diving. = riding a horse+rowing a boat+diving
+R: Ra công viên, chỉ người đang chơi và hỏi "What's he/she doing?". Cùng con vẽ một bưu thiếp và kể "He's cycling. She's flying a kite."
 
 ## 20 | At the zoo | Ở vườn thú | 🦒 | at-the-zoo
-W: monkey=con khỉ=🐒; elephant=con voi=🐘; tiger=con hổ=🐯; giraffe=con hươu cao cổ=🦒; peacock=con công=🦚; lion=con sư tử=🦁; bear=con gấu=🐻
+K: big=Big animals=Thú lớn=🐘; wild=Wild animals=Thú hoang dã=🦁; birds=Birds and more=Chim và bò sát=🦜
+W: elephant=con voi=🐘=big; giraffe=con hươu cao cổ=🦒=big; hippo=con hà mã=🦛=big; rhino=con tê giác=🦏=big; camel=con lạc đà=🐫=big; zebra=con ngựa vằn=🦓=big; bear=con gấu=🐻=big; tiger=con hổ=🐯=wild; lion=con sư tử=🦁=wild; wolf=con sói=🐺=wild; gorilla=con khỉ đột=🦍=wild; monkey=con khỉ=🐒=wild; kangaroo=con chuột túi=🦘=wild; panda=con gấu trúc=🐼=wild; peacock=con công=🦚=birds; parrot=con vẹt=🦜=birds; penguin=chim cánh cụt=🐧=birds; flamingo=chim hồng hạc=🦩=birds; crocodile=con cá sấu=🐊=birds; snake=con rắn=🐍=birds; turtle=con rùa=🐢=birds
 P: What's that? – It's a ___. | What's the ___ doing? – It's ___.
 C: At the zoo, at the zoo, what can you see? / A monkey climbing up a tree! / An elephant, a tiger, a giraffe so tall! / I love the zoo, I love them all!
-D: sam: What's that, Pu? = Kia là con gì vậy Pu?
-D: pu: It's a monkey. = Đó là con khỉ.
-D: sam: What's the monkey doing? = Con khỉ đang làm gì?
-D: pu: It's climbing. = Nó đang leo trèo.
-D: sam: And what's the peacock doing? = Còn con công đang làm gì?
-D: pu: It's dancing! = Nó đang múa!
-O: What's that? | The elephant is walking.
-F: 🐘 | It's ___ elephant. | an / a | 0
-F: 🐒🌳 | The monkey is ___. | climbing / swimming | 0
+CI: 🦁🐒 / 🐒🌳 / 🐘🐯🦒 / ❤️🦁
+T: Pu and Lucky visit the zoo on a sunny day. = Pu và Lucky đi thăm vườn thú vào một ngày nắng. = 🦁☀️
+D: sam: What's that, Pu? = Kia là con gì vậy Pu? = 🐘
+D: pu: It's an elephant. It's walking. = Đó là con voi. Nó đang đi. = 🐘
+D: sam: What's the giraffe doing? = Con hươu cao cổ đang làm gì? = 🦒
+D: pu: It's eating leaves. = Nó đang ăn lá. = 🦒🌿
+D: sam: What's that? It's black and white! = Kia là gì? Nó đen và trắng! = 🦓
+D: pu: It's a zebra. It's running! = Là ngựa vằn. Nó đang chạy! = 🦓
+D: sam: Look at the monkey! It's climbing. = Nhìn con khỉ kìa! Nó đang leo. = 🐒🌳
+D: pu: And the peacock is dancing! = Còn con công đang múa! = 🦚
+D: sam: Is the tiger sleeping? = Con hổ đang ngủ à? = 🐯
+D: pu: No, it isn't. It's drinking. = Không phải. Nó đang uống nước. = 🐯💧
+D: sam: Is that a hippo or a rhino? = Đó là hà mã hay tê giác? = 🦛🦏
+D: pu: It's a hippo. It's in the water! = Là hà mã. Nó ở dưới nước! = 🦛
+D: sam: Look, a penguin! It's swimming. = Nhìn kìa, chim cánh cụt! Nó đang bơi. = 🐧
+D: pu: I love the zoo! Let's see the lion. = Mình yêu vườn thú! Đi xem sư tử nào. = 🦁
+L: The panda is eating. | 🐼 | 🐻 / 🦍
+L: Look at the kangaroo! | 🦘 | 🐇 / 🦌
+L: The parrot is talking. | 🦜 | 🦚 / 🐦
+L: A crocodile is in the river. | 🐊 | 🐍 / 🐢
+L: The flamingo is standing. | 🦩 | 🦢 / 🦚
+O: Is that a gorilla? | No, it's a camel. | The wolf is running.
+F: 🦘 | A kangaroo is ___. | jumping / swimming | 0
+F: 🐊 | It's ___ crocodile. | an / a | 1
+F: 🐢 | The turtle is ___. | flying / swimming | 1
 H: Âm /ʌ/ và /æ/ | monkey /ʌ/ (gần "ă"), elephant /ɛ/, tiger /aɪ/. | uh:monkey:🐒, uh:duck:🦆, uh:sun:☀️, ae:cat:🐱, ae:hat:👒, ae:bat:🦇
-S: pu: What's that? = Hỏi: Kia là con gì? = ❓
-S: sam: It's a giraffe. = Trả lời: Đó là hươu cao cổ = 🦒
-S: pu: What's the tiger doing? = Hỏi: Con hổ đang làm gì? = 🐯
-S: sam: It's running. = Trả lời: Nó đang chạy = 🏃
-G: What's that? | 🦁 | It's a lion. / It's a bear. | 0
-G: What's the peacock doing? | 🦚 | It's dancing. / It's swimming. | 0
-R: Xem tranh hoặc video con vật, hỏi "What's that? What's it doing?".
+S: pu: What's that? = Hỏi: Kia là con gì? = 🦍
+S: sam: It's a gorilla. = Trả lời: Đó là khỉ đột = 🦍
+S: pu: What's the panda doing? = Hỏi: Con gấu trúc đang làm gì? = 🐼
+S: sam: It's eating. = Trả lời: Nó đang ăn = 🐼🌿
+S: pu: The camel is walking. = Nói: Con lạc đà đang đi = 🐫
+S: sam: I like the wolf and the bear. = Nói: Mình thích con sói và con gấu = 🐺🐻
+MP: Zoo map stickers! | Nghe bạn nhỏ hướng dẫn rồi chạm đúng thẻ con vật để dán lên bản đồ vườn thú! | 🧒 | 🗺️
+M: elephant, giraffe, hippo, rhino, camel, zebra, bear, tiger, lion | Put an elephant and a giraffe here. = elephant+giraffe; Stick on a tiger and a lion. = tiger+lion; Add a zebra, a camel and a bear. = zebra+camel+bear
+M: monkey, kangaroo, panda, peacock, parrot, penguin, flamingo, snake, turtle | Put a kangaroo and a monkey here. = kangaroo+monkey; Stick on a parrot and a penguin. = parrot+penguin; Add a flamingo, a snake and a turtle. = flamingo+snake+turtle
+R: Xem tranh hoặc video con vật, hỏi "What's that? What's it doing?". Cùng con vẽ bản đồ vườn thú nhỏ và dán hình con vật.
