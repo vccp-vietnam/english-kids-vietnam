@@ -50,7 +50,8 @@ describe('M19 Phonics ' + pid, () => {
       else expect(existsSync(join(dir, `audio/w-${n.w}.mp3`))).toBe(true);
     }
   });
-  it('từ và câu nhắc không có lặng thừa đầu/cuối (>0,1 s làm bé chờ)', () => {
+  const np = spawnSync('python3', ['-I', '-c', 'import numpy']);
+  (spawnSync('ffmpeg', ['-version']).status === 0 && np.status === 0 ? it : it.skip)('từ và câu nhắc không có lặng thừa đầu/cuối (>0,1 s làm bé chờ)', () => {
     const r = spawnSync('python3', ['-I', '-c', `
 import subprocess,sys,numpy as np,os
 d=sys.argv[1];bad=[]
@@ -64,7 +65,7 @@ print('BAD',bad)`, join(dir, 'audio')], { encoding: 'utf8' });
   });
   it('có 5 chặng, chặng 1–2 có gói', () => { expect(STAGES.length).toBe(5); expect(STAGES[0].pack).toBe('ph-1'); expect(STAGES[1].pack).toBe('ph-2'); });
   const ff = spawnSync('ffmpeg', ['-version']);
-  (ff.status === 0 ? it : it.skip)('đo âm đơn: phụ âm không dính nguyên âm, nguyên âm không trượt, không lặng thừa', () => {
+  (ff.status === 0 && np.status === 0 ? it : it.skip)('đo âm đơn: phụ âm không dính nguyên âm, nguyên âm không trượt, không lặng thừa', () => {
     const r = spawnSync('python3', ['-I', join(process.cwd(), 'tools/qa/phonics_sounds.py'), join(dir, 'audio'), order.replace('ck', '')], { encoding: 'utf8' });
     expect(r.stdout).toContain('Đạt');
     expect(r.status).toBe(0);
