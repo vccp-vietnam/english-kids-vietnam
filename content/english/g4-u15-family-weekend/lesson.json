@@ -36,7 +36,7 @@
   },
   {
    "word": "go to the zoo",
-   "vi": "đi sở thú",
+   "vi": "đi vườn thú",
    "img": "🦁",
    "audio": "audio/w-go-to-the-zoo.mp3",
    "tags": [
@@ -64,7 +64,7 @@
   {
    "word": "go camping",
    "vi": "đi cắm trại",
-   "img": "⛺",
+   "img": "🏕️",
    "audio": "audio/w-go-camping.mp3",
    "tags": [
     "outdoor"
@@ -107,10 +107,10 @@
    ]
   },
   {
-   "word": "cook",
-   "vi": "nấu ăn",
-   "img": "🍳",
-   "audio": "audio/w-cook.mp3",
+   "word": "have a barbecue",
+   "vi": "nướng đồ ăn ngoài trời",
+   "img": "🍖",
+   "audio": "audio/w-have-a-barbecue.mp3",
    "tags": [
     "family"
    ]
@@ -154,7 +154,7 @@
   {
    "word": "tent",
    "vi": "cái lều",
-   "img": "🏕️",
+   "img": "⛺",
    "audio": "audio/w-tent.mp3",
    "tags": [
     "bring"
@@ -162,7 +162,7 @@
   },
   {
    "word": "popcorn",
-   "vi": "bắp rang bơ",
+   "vi": "bắp rang",
    "img": "🍿",
    "audio": "audio/w-popcorn.mp3",
    "tags": [
@@ -180,7 +180,7 @@
   },
   {
    "word": "backpack",
-   "vi": "ba lô",
+   "vi": "cái ba lô",
    "img": "🎒",
    "audio": "audio/w-backpack.mp3",
    "tags": [
@@ -248,7 +248,7 @@
     ],
     "imgs": [
      "🗓️",
-     "🎣⛺",
+     "🎣🏕️",
      "🎬🛍️",
      "👨‍👩‍👧"
     ]
@@ -311,7 +311,7 @@
       },
       {
        "left": {
-        "img": "⛺"
+        "img": "🏕️"
        },
        "right": "go camping",
        "audio": "audio/w-go-camping.mp3"
@@ -347,10 +347,10 @@
       },
       {
        "left": {
-        "img": "🍳"
+        "img": "🍖"
        },
-       "right": "cook",
-       "audio": "audio/w-cook.mp3"
+       "right": "have a barbecue",
+       "audio": "audio/w-have-a-barbecue.mp3"
       },
       {
        "left": {
@@ -376,7 +376,7 @@
      "pairs": [
       {
        "left": {
-        "img": "🏕️"
+        "img": "⛺"
        },
        "right": "tent",
        "audio": "audio/w-tent.mp3"
@@ -434,7 +434,7 @@
        "img": "🛍️"
       },
       {
-       "img": "⛺"
+       "img": "🏕️"
       },
       {
        "img": "🚣"
@@ -512,7 +512,7 @@
      "who": "pu",
      "text": "We go camping. We sleep in a tent.",
      "vi": "Nhà mình đi cắm trại. Bọn mình ngủ trong lều.",
-     "img": "⛺🏕️",
+     "img": "🏕️⛺",
      "audio": "audio/d3.mp3"
     },
     {
@@ -538,22 +538,22 @@
     },
     {
      "who": "sam",
-     "text": "Does she cook and bake cookies?",
-     "vi": "Mẹ bạn có nấu ăn và nướng bánh quy không?",
-     "img": "🍳🍪",
+     "text": "Does she bake cookies or have a barbecue?",
+     "vi": "Mẹ bạn nướng bánh quy hay nướng đồ ăn ngoài trời?",
+     "img": "🍪🍖",
      "audio": "audio/d7.mp3"
     },
     {
      "who": "pu",
-     "text": "Yes! Then we go swimming.",
-     "vi": "Có! Rồi cả nhà đi bơi.",
+     "text": "Both! Then we go swimming.",
+     "vi": "Cả hai! Rồi cả nhà đi bơi.",
      "img": "🏊",
      "audio": "audio/d8.mp3"
     },
     {
      "who": "sam",
      "text": "We go to the cinema and eat popcorn.",
-     "vi": "Nhà mình đi xem phim và ăn bắp rang bơ.",
+     "vi": "Nhà mình đi xem phim và ăn bắp rang.",
      "img": "🎬🍿",
      "audio": "audio/d9.mp3"
     },
@@ -574,7 +574,7 @@
     {
      "who": "sam",
      "text": "Take a camera. We go to the zoo too!",
-     "vi": "Mang máy ảnh nhé. Nhà mình cũng đi sở thú!",
+     "vi": "Mang máy ảnh nhé. Nhà mình cũng đi vườn thú!",
      "img": "📷🦁",
      "audio": "audio/d12.mp3"
     },
@@ -678,13 +678,13 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🎮"
+       "img": "🎣"
       },
       {
        "img": "🎲"
       },
       {
-       "img": "♟️"
+       "img": "🍿"
       }
      ],
      "answer": 1
@@ -726,8 +726,9 @@
      "words": [
       "My",
       "Dad",
-      "cooks",
-      "dinner",
+      "has",
+      "a",
+      "barbecue",
       "at",
       "home."
      ]
@@ -974,7 +975,7 @@
       },
       {
        "word": "go camping",
-       "img": "⛺",
+       "img": "🏕️",
        "audio": "audio/w-go-camping.mp3"
       },
       {
@@ -998,12 +999,11 @@
        ]
       },
       {
-       "say": "We go to the zoo and have a picnic in the park.",
+       "say": "We go to the park for a picnic.",
        "audio": "audio/m1o2.mp3",
        "want": [
-        "go to the zoo",
-        "have a picnic",
-        "go to the park"
+        "go to the park",
+        "have a picnic"
        ]
       },
       {
@@ -1030,9 +1030,9 @@
        "audio": "audio/w-go-boating.mp3"
       },
       {
-       "word": "cook",
-       "img": "🍳",
-       "audio": "audio/w-cook.mp3"
+       "word": "have a barbecue",
+       "img": "🍖",
+       "audio": "audio/w-have-a-barbecue.mp3"
       },
       {
        "word": "bake cookies",
@@ -1056,7 +1056,7 @@
       },
       {
        "word": "tent",
-       "img": "🏕️",
+       "img": "⛺",
        "audio": "audio/w-tent.mp3"
       },
       {
@@ -1072,11 +1072,11 @@
      ],
      "orders": [
       {
-       "say": "Mom and I cook and bake cookies.",
+       "say": "We bake cookies and have a barbecue.",
        "audio": "audio/m2o1.mp3",
        "want": [
-        "cook",
-        "bake cookies"
+        "bake cookies",
+        "have a barbecue"
        ]
       },
       {

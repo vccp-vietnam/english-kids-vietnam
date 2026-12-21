@@ -126,7 +126,7 @@
   },
   {
    "word": "trophy",
-   "vi": "cúp",
+   "vi": "cái cúp",
    "img": "🏆",
    "audio": "audio/w-trophy.mp3",
    "tags": [
@@ -408,14 +408,14 @@
     {
      "who": "sam",
      "text": "When's your sports day, Pu?",
-     "vi": "Ngày hội thể thao của Pu vào khi nào?",
+     "vi": "Pu ơi, ngày hội thể thao của bạn vào khi nào?",
      "img": "🏅",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "pu",
      "text": "It's in November. Our team is ready!",
-     "vi": "Vào tháng Mười một. Đội mình sẵn sàng rồi!",
+     "vi": "Vào tháng Mười Một. Đội mình sẵn sàng rồi!",
      "img": "🍂👥",
      "audio": "audio/d2.mp3"
     },
@@ -457,7 +457,7 @@
     {
      "who": "pu",
      "text": "Are you in the swimming race, Lucky?",
-     "vi": "Lucky có thi bơi không?",
+     "vi": "Lucky ơi, bạn có thi bơi không?",
      "img": "🏊",
      "audio": "audio/d8.mp3"
     },
@@ -551,10 +551,10 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🏆"
+       "img": "🎈"
       },
       {
-       "img": "🏅"
+       "img": "👟"
       },
       {
        "img": "🥇"
@@ -698,8 +698,8 @@
        "text": "sports"
       },
       {
-       "img": "🏐",
-       "text": "volleyball"
+       "img": "🔥",
+       "text": "hot"
       }
      ],
      "answer": 0
@@ -716,8 +716,8 @@
        "text": "ball"
       },
       {
-       "img": "🔥",
-       "text": "hot"
+       "img": "🔝",
+       "text": "top"
       }
      ],
      "answer": 0
@@ -727,15 +727,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-hot.mp3",
+     "audio": "audio/p-top.mp3",
      "choices": [
       {
        "img": "🏅",
        "text": "sports"
       },
       {
-       "img": "🔥",
-       "text": "hot"
+       "img": "🔝",
+       "text": "top"
       }
      ],
      "answer": 1
@@ -745,15 +745,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-top.mp3",
+     "audio": "audio/p-box.mp3",
      "choices": [
       {
        "img": "⚽",
        "text": "ball"
       },
       {
-       "img": "🔝",
-       "text": "top"
+       "img": "📦",
+       "text": "box"
       }
      ],
      "answer": 1
@@ -772,9 +772,9 @@
      "type": "speak",
      "prompt": "Listen and say.",
      "promptVi": "Nghe rồi nói theo.",
-     "img": "🔝",
-     "audio": "audio/p-top.mp3",
-     "say": "top"
+     "img": "📦",
+     "audio": "audio/p-box.mp3",
+     "say": "box"
     }
    ]
   },
@@ -874,11 +874,6 @@
        "audio": "audio/w-badminton.mp3"
       },
       {
-       "word": "tennis",
-       "img": "🎾",
-       "audio": "audio/w-tennis.mp3"
-      },
-      {
        "word": "baseball",
        "img": "⚾",
        "audio": "audio/w-baseball.mp3"
@@ -892,6 +887,11 @@
        "word": "medal",
        "img": "🥇",
        "audio": "audio/w-medal.mp3"
+      },
+      {
+       "word": "team",
+       "img": "👥",
+       "audio": "audio/w-team.mp3"
       }
      ],
      "orders": [
@@ -904,15 +904,16 @@
        ]
       },
       {
-       "say": "We're going to play football. The winner gets a trophy.",
+       "say": "Our team plays football and wins a trophy.",
        "audio": "audio/m1o2.mp3",
        "want": [
+        "team",
         "football",
         "trophy"
        ]
       },
       {
-       "say": "The winner of the volleyball and basketball games gets a medal.",
+       "say": "Volleyball and basketball winners get a medal.",
        "audio": "audio/m1o3.mp3",
        "want": [
         "volleyball",
@@ -961,9 +962,9 @@
        "audio": "audio/w-sports-day.mp3"
       },
       {
-       "word": "team",
-       "img": "👥",
-       "audio": "audio/w-team.mp3"
+       "word": "tennis",
+       "img": "🎾",
+       "audio": "audio/w-tennis.mp3"
       },
       {
        "word": "coach",
@@ -995,12 +996,12 @@
        ]
       },
       {
-       "say": "Our team does gymnastics and karate.",
+       "say": "Try gymnastics, karate and tennis.",
        "audio": "audio/m2o3.mp3",
        "want": [
-        "team",
         "gymnastics",
-        "karate"
+        "karate",
+        "tennis"
        ]
       }
      ]

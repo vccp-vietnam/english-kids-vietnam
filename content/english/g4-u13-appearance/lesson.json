@@ -100,7 +100,7 @@
   {
    "word": "gray hair",
    "vi": "tóc bạc",
-   "img": "👩‍🦳",
+   "img": "🧓",
    "audio": "audio/w-gray-hair.mp3",
    "tags": [
     "hair"
@@ -144,7 +144,7 @@
   },
   {
    "word": "glasses",
-   "vi": "cặp kính",
+   "vi": "kính mắt",
    "img": "👓",
    "audio": "audio/w-glasses.mp3",
    "tags": [
@@ -181,7 +181,7 @@
   {
    "word": "Grandpa",
    "vi": "ông",
-   "img": "🧓",
+   "img": "👨‍🦳",
    "audio": "audio/w-grandpa.mp3",
    "tags": [
     "family"
@@ -399,7 +399,7 @@
       },
       {
        "left": {
-        "img": "🧓"
+        "img": "👨‍🦳"
        },
        "right": "Grandpa",
        "audio": "audio/w-grandpa.mp3"
@@ -443,7 +443,7 @@
        "img": "👓"
       },
       {
-       "img": "👩‍🦳"
+       "img": "🧓"
       },
       {
        "img": "🧑‍🦱"
@@ -549,14 +549,14 @@
      "who": "pu",
      "text": "Is the old man your Grandpa?",
      "vi": "Ông cụ kia là ông của bạn à?",
-     "img": "🧓",
+     "img": "👨‍🦳",
      "audio": "audio/d7.mp3"
     },
     {
      "who": "sam",
      "text": "Yes! He has gray hair and a beard.",
      "vi": "Đúng! Ông có tóc bạc và râu.",
-     "img": "👩‍🦳🧔",
+     "img": "🧓🧔",
      "audio": "audio/d8.mp3"
     },
     {
@@ -590,7 +590,7 @@
     {
      "who": "pu",
      "text": "My baby brother is young. He has a small mouth.",
-     "vi": "Em bé nhà mình còn nhỏ. Em có cái miệng xinh.",
+     "vi": "Em bé nhà mình còn nhỏ. Em có cái miệng nhỏ.",
      "img": "👶👄",
      "audio": "audio/d13.mp3"
     }
@@ -680,13 +680,13 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "👩‍🦳"
+       "img": "🧓"
       },
       {
        "img": "👱"
       },
       {
-       "img": "👩"
+       "img": "🧒"
       }
      ],
      "answer": 0
@@ -776,23 +776,23 @@
    "kind": "phonics",
    "icon": "🔤",
    "title": "Sounds",
-   "vi": "Âm /ɔ/ và /ɑ/",
-   "note": "tall, short, small /ɔ/ tròn môi; hot, clock /ɑ/ mở miệng rộng.",
+   "vi": "Âm /ɝ/ và /ɑr/",
+   "note": "curly, girl, bird /ɝ/ cuốn lưỡi; dark, arm, car /ɑr/ mở miệng rộng rồi cuốn lưỡi.",
    "activities": [
     {
      "id": "ph-1",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-tall.mp3",
+     "audio": "audio/p-curly.mp3",
      "choices": [
       {
-       "img": "🦒",
-       "text": "tall"
+       "img": "🧑‍🦱",
+       "text": "curly"
       },
       {
-       "img": "🔝",
-       "text": "top"
+       "img": "🌑",
+       "text": "dark"
       }
      ],
      "answer": 0
@@ -802,15 +802,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-short.mp3",
+     "audio": "audio/p-girl.mp3",
      "choices": [
       {
-       "img": "🐿️",
-       "text": "short"
+       "img": "👧",
+       "text": "girl"
       },
       {
-       "img": "🔥",
-       "text": "hot"
+       "img": "💪",
+       "text": "arm"
       }
      ],
      "answer": 0
@@ -820,15 +820,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-hot.mp3",
+     "audio": "audio/p-arm.mp3",
      "choices": [
       {
-       "img": "🔥",
-       "text": "hot"
+       "img": "💪",
+       "text": "arm"
       },
       {
-       "img": "🦒",
-       "text": "tall"
+       "img": "🧑‍🦱",
+       "text": "curly"
       }
      ],
      "answer": 0
@@ -838,15 +838,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-clock.mp3",
+     "audio": "audio/p-car.mp3",
      "choices": [
       {
-       "img": "🐿️",
-       "text": "short"
+       "img": "👧",
+       "text": "girl"
       },
       {
-       "img": "⏰",
-       "text": "clock"
+       "img": "🚗",
+       "text": "car"
       }
      ],
      "answer": 1
@@ -856,18 +856,18 @@
      "type": "speak",
      "prompt": "Listen and say.",
      "promptVi": "Nghe rồi nói theo.",
-     "img": "🐜",
-     "audio": "audio/p-small.mp3",
-     "say": "small"
+     "img": "🐦",
+     "audio": "audio/p-bird.mp3",
+     "say": "bird"
     },
     {
      "id": "ph-6",
      "type": "speak",
      "prompt": "Listen and say.",
      "promptVi": "Nghe rồi nói theo.",
-     "img": "⏰",
-     "audio": "audio/p-clock.mp3",
-     "say": "clock"
+     "img": "🚗",
+     "audio": "audio/p-car.mp3",
+     "say": "car"
     }
    ]
   },
@@ -947,9 +947,9 @@
        "audio": "audio/w-tall.mp3"
       },
       {
-       "word": "short",
-       "img": "🐿️",
-       "audio": "audio/w-short.mp3"
+       "word": "Grandma",
+       "img": "👵",
+       "audio": "audio/w-grandma.mp3"
       },
       {
        "word": "big",
@@ -997,11 +997,12 @@
        ]
       },
       {
-       "say": "My Grandpa is old and short.",
+       "say": "My Grandma is old and slim.",
        "audio": "audio/m1o2.mp3",
        "want": [
         "old",
-        "short"
+        "slim",
+        "Grandma"
        ]
       },
       {
@@ -1030,7 +1031,7 @@
       },
       {
        "word": "gray hair",
-       "img": "👩‍🦳",
+       "img": "🧓",
        "audio": "audio/w-gray-hair.mp3"
       },
       {
@@ -1064,9 +1065,9 @@
        "audio": "audio/w-mouth.mp3"
       },
       {
-       "word": "Grandma",
-       "img": "👵",
-       "audio": "audio/w-grandma.mp3"
+       "word": "short",
+       "img": "🐿️",
+       "audio": "audio/w-short.mp3"
       }
      ],
      "orders": [
@@ -1088,7 +1089,7 @@
        ]
       },
       {
-       "say": "The baby has blond hair, big eyes and a small mouth.",
+       "say": "Baby has blond hair, big eyes, small mouth.",
        "audio": "audio/m2o3.mp3",
        "want": [
         "blond hair",

@@ -37,7 +37,7 @@
   {
    "word": "campsite",
    "vi": "khu cắm trại",
-   "img": "⛺",
+   "img": "🏕️",
    "audio": "audio/w-campsite.mp3",
    "tags": [
     "places"
@@ -171,7 +171,7 @@
   },
   {
    "word": "watermelon",
-   "vi": "dưa hấu",
+   "vi": "quả dưa hấu",
    "img": "🍉",
    "audio": "audio/w-watermelon.mp3",
    "tags": [
@@ -264,7 +264,7 @@
       },
       {
        "left": {
-        "img": "⛺"
+        "img": "🏕️"
        },
        "right": "campsite",
        "audio": "audio/w-campsite.mp3"
@@ -417,7 +417,7 @@
     {
      "who": "pu",
      "text": "Where were you last summer, Lucky?",
-     "vi": "Hè năm ngoái Lucky ở đâu?",
+     "vi": "Lucky ơi, hè năm ngoái bạn ở đâu?",
      "img": "☀️",
      "audio": "audio/d1.mp3"
     },
@@ -443,73 +443,73 @@
      "audio": "audio/d4.mp3"
     },
     {
-     "who": "sam",
-     "text": "I ate seafood and ice cream too.",
-     "vi": "Mình còn ăn hải sản và kem nữa.",
-     "img": "🦐🍦",
+     "who": "pu",
+     "text": "Cool! Did you eat anything good?",
+     "vi": "Hay quá! Bạn có ăn gì ngon không?",
+     "img": "🍽️",
      "audio": "audio/d5.mp3"
     },
     {
-     "who": "pu",
-     "text": "Cool! I was in the countryside.",
-     "vi": "Hay quá! Mình ở quê.",
-     "img": "🌾",
+     "who": "sam",
+     "text": "Yes, I ate seafood and ice cream.",
+     "vi": "Có, mình đã ăn hải sản và kem.",
+     "img": "🦐🍦",
      "audio": "audio/d6.mp3"
     },
     {
      "who": "pu",
-     "text": "I visited my grandparents.",
-     "vi": "Mình đã thăm ông bà.",
-     "img": "👵",
+     "text": "I was in the countryside. I visited my grandparents.",
+     "vi": "Mình ở quê. Mình đã thăm ông bà.",
+     "img": "🌾👵",
      "audio": "audio/d7.mp3"
     },
     {
-     "who": "pu",
-     "text": "We went fishing at the lake.",
-     "vi": "Bọn mình đã đi câu cá ở hồ.",
-     "img": "🎣🏞️",
+     "who": "sam",
+     "text": "Did you go fishing?",
+     "vi": "Bạn có đi câu cá không?",
+     "img": "🎣",
      "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes! We went fishing at the lake.",
+     "vi": "Có! Bọn mình đã đi câu cá ở hồ.",
+     "img": "🎣🏞️",
+     "audio": "audio/d9.mp3"
     },
     {
      "who": "sam",
      "text": "Did you take photos?",
      "vi": "Bạn có chụp ảnh không?",
      "img": "📷",
-     "audio": "audio/d9.mp3"
+     "audio": "audio/d10.mp3"
     },
     {
      "who": "pu",
      "text": "Yes, I took photos of the mountain.",
      "vi": "Có, mình đã chụp ảnh ngọn núi.",
      "img": "📷⛰️",
-     "audio": "audio/d10.mp3"
+     "audio": "audio/d11.mp3"
     },
     {
      "who": "sam",
      "text": "My cousin was at a campsite.",
      "vi": "Anh họ mình ở khu cắm trại.",
-     "img": "⛺",
-     "audio": "audio/d11.mp3"
-    },
-    {
-     "who": "pu",
-     "text": "And my aunt was in the city.",
-     "vi": "Còn dì mình ở thành phố.",
-     "img": "🏙️",
+     "img": "🏕️",
      "audio": "audio/d12.mp3"
     },
     {
-     "who": "sam",
+     "who": "pu",
      "text": "I wore a swimsuit and sunglasses.",
-     "vi": "Mình mặc đồ bơi và đeo kính râm.",
+     "vi": "Mình đã mặc đồ bơi và đeo kính râm.",
      "img": "🩱🕶️",
      "audio": "audio/d13.mp3"
     },
     {
-     "who": "pu",
-     "text": "Me too! I used sunscreen and ate watermelon.",
-     "vi": "Mình cũng vậy! Mình bôi kem chống nắng và ăn dưa hấu.",
-     "img": "🧴🍉",
+     "who": "sam",
+     "text": "Did you use sunscreen?",
+     "vi": "Bạn có bôi kem chống nắng không?",
+     "img": "🧴",
      "audio": "audio/d14.mp3"
     }
    ],
@@ -522,13 +522,13 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "⛺"
-      },
-      {
-       "img": "🏖️"
-      },
-      {
        "img": "🏕️"
+      },
+      {
+       "img": "🏝️"
+      },
+      {
+       "img": "🏙️"
       }
      ],
      "answer": 0
@@ -669,7 +669,7 @@
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
      "img": "🏊",
-     "sentence": "I ___ in the sea.",
+     "sentence": "Last summer, I ___ in the sea.",
      "choices": [
       "swam",
       "swim"
@@ -682,7 +682,7 @@
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
      "img": "📷",
-     "sentence": "We ___ photos on the island.",
+     "sentence": "Last summer, we ___ photos on the island.",
      "choices": [
       "took",
       "take"
@@ -695,8 +695,8 @@
    "kind": "phonics",
    "icon": "🔤",
    "title": "Sounds",
-   "vi": "Đuôi \"-ed\" /d/ và /t/",
-   "note": "visited đọc /ɪd/, played /d/, watched /t/.",
+   "vi": "Đuôi \"-ed\" /ɪd/ và /d/",
+   "note": "visited, painted, wanted đọc /ɪd/; played, stayed, cleaned đọc /d/.",
    "activities": [
     {
      "id": "ph-1",
@@ -877,7 +877,7 @@
       },
       {
        "word": "campsite",
-       "img": "⛺",
+       "img": "🏕️",
        "audio": "audio/w-campsite.mp3"
       },
       {
@@ -916,7 +916,7 @@
        ]
       },
       {
-       "say": "We went fishing at the lake.",
+       "say": "Dad went fishing at the lake.",
        "audio": "audio/m1o2.mp3",
        "want": [
         "went fishing",
@@ -924,7 +924,7 @@
        ]
       },
       {
-       "say": "We saw the island and the mountain from the campsite.",
+       "say": "We saw an island, a mountain and a campsite.",
        "audio": "audio/m1o3.mp3",
        "want": [
         "island",
@@ -990,19 +990,20 @@
      ],
      "orders": [
       {
-       "say": "I built a sandcastle and ate ice cream.",
+       "say": "I built a sandcastle and ate watermelon.",
        "audio": "audio/m2o1.mp3",
        "want": [
         "built a sandcastle",
-        "ice cream"
+        "watermelon"
        ]
       },
       {
-       "say": "I wore sunglasses and a swimsuit.",
+       "say": "I wore sunglasses, a swimsuit and sunscreen.",
        "audio": "audio/m2o2.mp3",
        "want": [
         "sunglasses",
-        "swimsuit"
+        "swimsuit",
+        "sunscreen"
        ]
       },
       {

@@ -9,7 +9,7 @@
  "words": [
   {
    "word": "T-shirt",
-   "vi": "áo phông",
+   "vi": "cái áo phông",
    "img": "👕",
    "audio": "audio/w-t-shirt.mp3",
    "tags": [
@@ -17,17 +17,17 @@
    ]
   },
   {
-   "word": "shirt",
-   "vi": "áo sơ mi",
+   "word": "tie",
+   "vi": "cái cà vạt",
    "img": "👔",
-   "audio": "audio/w-shirt.mp3",
+   "audio": "audio/w-tie.mp3",
    "tags": [
     "clothes"
    ]
   },
   {
    "word": "jacket",
-   "vi": "áo khoác",
+   "vi": "cái áo khoác",
    "img": "🧥",
    "audio": "audio/w-jacket.mp3",
    "tags": [
@@ -36,7 +36,7 @@
   },
   {
    "word": "jeans",
-   "vi": "quần bò",
+   "vi": "cái quần bò",
    "img": "👖",
    "audio": "audio/w-jeans.mp3",
    "tags": [
@@ -45,7 +45,7 @@
   },
   {
    "word": "shorts",
-   "vi": "quần short",
+   "vi": "cái quần soóc",
    "img": "🩳",
    "audio": "audio/w-shorts.mp3",
    "tags": [
@@ -54,7 +54,7 @@
   },
   {
    "word": "skirt",
-   "vi": "chân váy",
+   "vi": "cái chân váy",
    "img": "👗",
    "audio": "audio/w-skirt.mp3",
    "tags": [
@@ -63,7 +63,7 @@
   },
   {
    "word": "shoes",
-   "vi": "giày",
+   "vi": "đôi giày",
    "img": "👟",
    "audio": "audio/w-shoes.mp3",
    "tags": [
@@ -72,7 +72,7 @@
   },
   {
    "word": "socks",
-   "vi": "tất",
+   "vi": "đôi tất",
    "img": "🧦",
    "audio": "audio/w-socks.mp3",
    "tags": [
@@ -81,7 +81,7 @@
   },
   {
    "word": "sandals",
-   "vi": "dép quai hậu",
+   "vi": "đôi dép quai hậu",
    "img": "🩴",
    "audio": "audio/w-sandals.mp3",
    "tags": [
@@ -90,7 +90,7 @@
   },
   {
    "word": "hat",
-   "vi": "mũ",
+   "vi": "cái mũ",
    "img": "🧢",
    "audio": "audio/w-hat.mp3",
    "tags": [
@@ -108,7 +108,7 @@
   },
   {
    "word": "ring",
-   "vi": "nhẫn",
+   "vi": "cái nhẫn",
    "img": "💍",
    "audio": "audio/w-ring.mp3",
    "tags": [
@@ -252,8 +252,8 @@
        "left": {
         "img": "👔"
        },
-       "right": "shirt",
-       "audio": "audio/w-shirt.mp3"
+       "right": "tie",
+       "audio": "audio/w-tie.mp3"
       },
       {
        "left": {
@@ -424,7 +424,7 @@
     {
      "who": "pu",
      "text": "Yes. I need a T-shirt and shorts.",
-     "vi": "Vâng. Mình cần một áo phông và quần short.",
+     "vi": "Vâng. Mình cần một cái áo phông và quần soóc.",
      "img": "👕🩳",
      "audio": "audio/d2.mp3"
     },
@@ -437,8 +437,8 @@
     },
     {
      "who": "pu",
-     "text": "Medium. How much is this shirt?",
-     "vi": "Cỡ vừa. Cái áo sơ mi này bao nhiêu?",
+     "text": "Medium. How much is this tie?",
+     "vi": "Cỡ vừa. Cái cà vạt này bao nhiêu?",
      "img": "👔",
      "audio": "audio/d4.mp3"
     },
@@ -693,7 +693,7 @@
    "icon": "🔤",
    "title": "Sounds",
    "vi": "Âm /dʒ/ và /ʃ/",
-   "note": "jacket, jeans /dʒ/ rung; shoes, shirt /ʃ/ không rung.",
+   "note": "jacket, jeans /dʒ/ rung; shoes, sheep /ʃ/ không rung.",
    "activities": [
     {
      "id": "ph-1",
@@ -721,8 +721,8 @@
      "audio": "audio/p-jeans.mp3",
      "choices": [
       {
-       "img": "👔",
-       "text": "shirt"
+       "img": "🐑",
+       "text": "sheep"
       },
       {
        "img": "👖",
@@ -736,15 +736,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-shirt.mp3",
+     "audio": "audio/p-sheep.mp3",
      "choices": [
       {
        "img": "🧥",
        "text": "jacket"
       },
       {
-       "img": "👔",
-       "text": "shirt"
+       "img": "🐑",
+       "text": "sheep"
       }
      ],
      "answer": 1
@@ -863,9 +863,9 @@
        "audio": "audio/w-t-shirt.mp3"
       },
       {
-       "word": "shirt",
+       "word": "tie",
        "img": "👔",
-       "audio": "audio/w-shirt.mp3"
+       "audio": "audio/w-tie.mp3"
       },
       {
        "word": "jacket",
@@ -913,10 +913,10 @@
        ]
       },
       {
-       "say": "She wears a shirt and jeans.",
+       "say": "He wears a tie and jeans.",
        "audio": "audio/m1o2.mp3",
        "want": [
-        "shirt",
+        "tie",
         "jeans"
        ]
       },

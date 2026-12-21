@@ -89,10 +89,10 @@
    ]
   },
   {
-   "word": "hospital",
-   "vi": "bệnh viện",
-   "img": "🏥",
-   "audio": "audio/w-hospital.mp3",
+   "word": "zoo",
+   "vi": "vườn thú",
+   "img": "🦁",
+   "audio": "audio/w-zoo.mp3",
    "tags": [
     "places"
    ]
@@ -334,10 +334,10 @@
       },
       {
        "left": {
-        "img": "🏥"
+        "img": "🦁"
        },
-       "right": "hospital",
-       "audio": "audio/w-hospital.mp3"
+       "right": "zoo",
+       "audio": "audio/w-zoo.mp3"
       }
      ]
     },
@@ -575,9 +575,9 @@
     },
     {
      "who": "sam",
-     "text": "The hospital is between the bridge and the park.",
-     "vi": "Bệnh viện ở giữa cây cầu và công viên.",
-     "img": "🏥🌉🌳",
+     "text": "The zoo is between the bridge and the park.",
+     "vi": "Vườn thú ở giữa cây cầu và công viên.",
+     "img": "🦁🌉🌳",
      "audio": "audio/d11.mp3"
     },
     {
@@ -860,9 +860,9 @@
      "type": "speak",
      "prompt": "Listen and say.",
      "promptVi": "Nghe rồi nói theo.",
-     "img": "🏥",
-     "audio": "audio/p-hospital.mp3",
-     "say": "hospital"
+     "img": "🐷",
+     "audio": "audio/p-pig.mp3",
+     "say": "pig"
     },
     {
      "id": "ph-6",
@@ -993,7 +993,7 @@
      ],
      "orders": [
       {
-       "say": "Buy bread at the bakery and a book at the bookstore.",
+       "say": "Bakery for bread, bookstore for books.",
        "audio": "audio/m1o1.mp3",
        "want": [
         "bakery",
@@ -1028,9 +1028,9 @@
      "basket": "📘",
      "stall": [
       {
-       "word": "hospital",
-       "img": "🏥",
-       "audio": "audio/w-hospital.mp3"
+       "word": "zoo",
+       "img": "🦁",
+       "audio": "audio/w-zoo.mp3"
       },
       {
        "word": "bank",
@@ -1075,28 +1075,29 @@
      ],
      "orders": [
       {
-       "say": "The bank is near the bridge.",
+       "say": "The post office is near the bus stop.",
        "audio": "audio/m2o1.mp3",
        "want": [
-        "bank",
-        "bridge"
+        "post office",
+        "bus stop"
        ]
       },
       {
-       "say": "Wait at the traffic light and the crosswalk.",
+       "say": "Taxis stop at the crosswalk and traffic light.",
        "audio": "audio/m2o2.mp3",
        "want": [
-        "traffic light",
-        "crosswalk"
+        "taxi",
+        "crosswalk",
+        "traffic light"
        ]
       },
       {
-       "say": "The post office is by the fountain, near the bus stop.",
+       "say": "The zoo is by the fountain, near the bridge.",
        "audio": "audio/m2o3.mp3",
        "want": [
-        "post office",
+        "zoo",
         "fountain",
-        "bus stop"
+        "bridge"
        ]
       }
      ]
