@@ -22,15 +22,10 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -q pillow
-      - name: Kiểm tên secret (không in giá trị)
-        env:
-          ALL_SECRETS: ${{ toJSON(secrets) }}
-        run: |
-          echo "$ALL_SECRETS" | python3 -c "import json,sys; d=json.load(sys.stdin); print({k.replace('_','·'): len(v) for k,v in d.items()})"
       - name: Vẽ
         id: draw
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || secrets.CLOUDFLARE_TOKEN_ID }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         continue-on-error: true
         run: python tools/art/pics.py
