@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 14811 file, 411 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 14810 file, 406 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -25,7 +25,6 @@
 | 0.23 | content/english/g1-u14-toy-shop/audio/d2.mp3 | i see a teddy bear | it's on the shelf |
 | 0.23 | content/english/g1-u13-canteen/audio/d1.mp3 | lunch time lucky | i have noodles today |
 | 0.23 | content/english/g3-u18-playing-doing/audio/d5.mp3 | i'm singing a new song | nice picture |
-| 0.24 | content/english/g4-u8-favourite-subjects/audio/d5.mp3 | i use a test tube in the lab | what about you |
 | 0.24 | content/english/g1-u13-canteen/audio/s1.mp3 | five apples please | noodles |
 | 0.25 | content/english/g4-u6-school-facilities/audio/s4.mp3 | look at our new building | my school is in the town |
 | 0.25 | content/library/pl-amazon/audio/w-air.mp3 | air | there |
@@ -35,7 +34,6 @@
 | 0.25 | content/library/wh-stars/audio/w-air.mp3 | air | there |
 | 0.25 | content/math/m-g2-kg-litres/audio/w-weigh.mp3 | weigh | way |
 | 0.27 | content/english/g1-u15-football-match/audio/s2.mp3 | i have a hat | a point to your face |
-| 0.27 | content/english/g4-u10-summer-holiday/audio/d5.mp3 | i ate seafood and ice cream too | where were you |
 | 0.27 | content/english/g1-u12-lake/audio/s2.mp3 | put on your hat | a lemon |
 | 0.28 | content/english/g1-u12-lake/audio/d4.mp3 | a frog on a leaf | into the lake |
 | 0.28 | content/english/g1-u12-lake/audio/l2.mp3 | i see a swan | look at the lemon |
@@ -54,6 +52,7 @@
 | 0.32 | content/english/g1-u12-lake/audio/s1.mp3 | kick the ball | a leaf |
 | 0.32 | content/english/g1-u14-toy-shop/audio/s2.mp3 | a box please | a tiger |
 | 0.32 | content/english/g4-u13-appearance/audio/s3.mp3 | my mom has long hair | he's short and big |
+| 0.32 | content/english/g4-u19-animal-world/audio/w-mosquito.mp3 | mosquito | i'm a skier |
 | 0.32 | content/english/g4-u12-jobs/audio/d2.mp3 | wow they visit our school today | she's a nurse |
 | 0.32 | content/english/g4-u12-jobs/audio/d1.mp3 | look a firefighter and a police officer | what does your mother do lucky |
 | 0.33 | content/english/g4-u7-timetables/audio/d3.mp3 | i have math english and art | when do you have music |
@@ -75,7 +74,6 @@
 | 0.35 | content/english/g4-u15-family-weekend/audio/d6.mp3 | my mom goes shopping on saturdays | we go camping |
 | 0.36 | content/english/g4-u15-family-weekend/audio/d4.mp3 | what does your father do on sundays | he goes fishing |
 | 0.36 | content/english/g1-u1-school-playground/audio/ps-book.mp3 | book | abaya abaya a book |
-| 0.36 | content/english/g4-u14-daily-activities/audio/d5.mp3 | i use soap and a sponge | and i wash the dishes |
 | 0.36 | content/english/g4-u6-school-facilities/audio/s3.mp3 | yes there is i play the piano there | there's a music room |
 | 0.36 | content/math/m-g2-kg-litres/audio/w-litre.mp3 | litre | leader |
 | 0.38 | content/english/g1-u14-toy-shop/audio/s3.mp3 | two robots please | i like the turtle |
@@ -162,6 +160,7 @@
 | 0.54 | content/english/g2-u1-birthday-party/audio/ps-popcorn.mp3 | popcorn | buy a buy a popcorn |
 | 0.54 | content/english/g3-u20-at-the-zoo/audio/d6.mp3 | it's a zebra it's running | it's dancing |
 | 0.55 | content/english/g2-u15-clothes-shop/audio/ps-shorts.mp3 | shorts | aj aj and shorts |
+| 0.55 | content/english/g4-u19-animal-world/audio/w-otter.mp3 | otter | nauter |
 | 0.55 | content/library/red-hen/audio/w-seeds.mp3 | seeds | see ya |
 | 0.55 | content/library/vn-betel/audio/w-areca.mp3 | areca | eureka |
 | 0.55 | content/preschool/k-festivals/audio/w-moon.mp3 | moon | come on |
@@ -187,7 +186,6 @@
 | 0.57 | content/english/g3-u19-outdoor/audio/p-key.mp3 | key | okay |
 | 0.57 | content/english/g3-u2-our-names/audio/w-six.mp3 | six | sexa |
 | 0.57 | content/english/g4-u4-birthday-party/audio/p-six.mp3 | six | sexa |
-| 0.57 | content/english/g4-u8-favourite-subjects/audio/s2.mp3 | it's math | it's english |
 | 0.57 | content/english/g5-u3-foreign-friends/audio/w-thai.mp3 | thai | tie |
 | 0.57 | content/library/an-little-chick/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/library/henny-penny/audio/w-hen.mp3 | hen | hand |
@@ -244,7 +242,6 @@
 | 0.60 | content/library/vn-plough/audio/w-plough.mp3 | plough | plow |
 | 0.60 | content/library/wh-leaves/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/preschool/k-body/audio/w-mouth.mp3 | mouth | mouse |
-| 0.61 | content/english/g4-u10-summer-holiday/audio/d6.mp3 | cool i was in the countryside | i was in the countryside i visited my grandparents |
 | 0.61 | content/english/g2-u12-cafe/audio/w-menu.mp3 | menu | amend you |
 | 0.61 | content/english/g2-u13-maths-class/audio/k-numbers-16-20.mp3 | numbers sixteen twenty | numbers one thousand six hundred and twenty |
 | 0.61 | content/english/g3-u17-our-toys/audio/s4.mp3 | i have two skateboards | i have two planes |
@@ -255,7 +252,6 @@
 | 0.63 | content/english/g4-u6-school-facilities/audio/d2.mp3 | it's in the village this is our classroom | it's in the village |
 | 0.64 | content/english/g3-u17-our-toys/audio/d1.mp3 | wow look at your big toy box | look at my toys poo |
 | 0.64 | content/english/g1-u3-street-market/audio/d11.mp3 | fish and meat | fashion meet |
-| 0.64 | content/english/g4-u14-daily-activities/audio/d4.mp3 | she cooks dinner i wash the dishes | she cooks dinner |
 | 0.64 | content/english/g4-u9-sports-day/audio/d2.mp3 | it's in november our team is ready | it's in november |
 | 0.64 | content/library/pl-son-doong/audio/q1.mp3 | where is | where is sun dong |
 | 0.64 | content/library/pl-uluru/audio/q1.mp3 | where is | where is ulereshu |
@@ -382,7 +378,6 @@
 | 0.73 | content/english/g1-u6-classroom/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/english/g2-u9-grocery-store/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/english/g3-u9-colours/audio/w-yellow.mp3 | yellow | hello |
-| 0.73 | content/english/g4-u8-favourite-subjects/audio/w-easel.mp3 | easel | diesel |
 | 0.73 | content/english/g4-u9-sports-day/audio/d4.mp3 | i'm going to play volleyball | i'm going to play badminton |
 | 0.73 | content/english/g5-u12-tet-holiday/audio/p-yellow.mp3 | yellow | hello |
 | 0.73 | content/english/g5-u15-our-health/audio/w-earache.mp3 | earache | you're ache |
