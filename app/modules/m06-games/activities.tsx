@@ -219,7 +219,7 @@ function ShopV({ a, ctx }: { a: Extract<Activity, { type: 'shop' }>; ctx: Ctx })
   return (
     <>
       <div class="shop-order glass">
-        <span class="seller">🧑‍🌾</span>
+        <span class="seller">{a.seller ?? '🧑‍🌾'}</span>
         <div class="slots">
           <small>{oi + 1}/{a.orders.length}</small>
           <div>{o.want.map((w, i) => { const filled = i < got.length; const it = a.stall.find((s) => s.word === (filled ? got[i] : w)); return <i class={filled ? 'on' : ''}>{filled && it ? <Pic m={it.img} ctx={ctx} size={36} /> : '?'}</i>; })}</div>
@@ -235,7 +235,7 @@ function ShopV({ a, ctx }: { a: Extract<Activity, { type: 'shop' }>; ctx: Ctx })
           </button>
         ))}
       </div>
-      <div class="basket">🧺 {got.map((w) => { const it = a.stall.find((s) => s.word === w); return it ? <Pic m={it.img} ctx={ctx} size={30} /> : null; })}</div>
+      <div class="basket">{a.basket ?? '🧺'} {got.map((w) => { const it = a.stall.find((s) => s.word === w); return it ? <Pic m={it.img} ctx={ctx} size={30} /> : null; })}</div>
     </>
   );
 }

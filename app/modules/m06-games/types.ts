@@ -31,7 +31,7 @@ export interface NumberIn extends Base { type: 'number'; answer: number }
 export interface Fill extends Base { type: 'fill'; sentence: string; choices: string[]; answer: number }
 
 /** Trò đi chợ: nghe đơn hàng, chạm đúng hàng trên quầy bỏ vào giỏ. */
-export interface Shop extends Base { type: 'shop'; stall: { word: string; img: Media; audio?: Media }[]; orders: { say: string; audio?: Media; want: string[] }[] }
+export interface Shop extends Base { type: 'shop'; seller?: string; basket?: string; stall: { word: string; img: Media; audio?: Media }[]; orders: { say: string; audio?: Media; want: string[] }[] }
 
 export type Activity = Flashcard | Choice | Listen | Match | Order | Sort | Speak | Count | NumberIn | Fill | Shop;
 export type ActivityType = Activity['type'];

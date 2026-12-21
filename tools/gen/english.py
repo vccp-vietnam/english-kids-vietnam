@@ -12,6 +12,8 @@ Lời, hội thoại, chant, bài tập đều tự soạn (không chép sách);
   T: câu dẫn tình huống = nghĩa = hình   (tùy chọn) mở đầu hội thoại
   K: id=Name=Tên Việt=emoji; ...         (tùy chọn) nhóm từ; W có trường thứ 4 = id nhóm → sơ đồ tư duy theo nhóm
   CI: hình dòng 1 / hình dòng 2 / ...    (tùy chọn) hình cho từng dòng chant
+  MP: lời đề | nghĩa | emoji người nói | emoji giỏ   (tùy chọn) khung cảnh trò Đi chợ, vd "Pack your bag! | Soạn cặp nào! | 👩‍🏫 | 🎒"
+  M: hàng trên quầy (phẩy) | câu đơn = món+món ; câu đơn = món   (nhiều dòng M = nhiều quầy; mỗi món phải là một từ trong W)
   Q: lời đề | ngăn 1 / ngăn 2 | hình:ngăn, ...   (chỉ bài có T) trò chơi phân loại
   O: câu xếp 1 | câu xếp 2          (tùy chọn; lớp 1–2 nên dùng L thay vì O/F vì trẻ chưa đọc)
   L: câu nghe | hình đúng | hình sai / hình sai                   (nghe câu chọn hình, nhiều dòng L)
@@ -208,7 +210,8 @@ def build(g, u):
         for j, od in enumerate(orders_s.split(';')):
             sent, _, want = od.partition('=')
             orders.append({'say': sent.strip(), 'audio': say(sent.strip(), voice='pu' if (i + j) % 2 == 0 else 'sam', name=f'm{i + 1}o{j + 1}'), 'want': [x.strip() for x in want.split('+')]})
-        game.append({'id': f'sh-{i + 1}', 'type': 'shop', 'prompt': "Let's go shopping!", 'promptVi': 'Nghe đơn hàng, chạm đúng hàng bỏ vào giỏ.',
+        mp = [x.strip() for x in u.get('MP', "Let's go shopping! | Nghe đơn hàng, chạm đúng hàng bỏ vào giỏ. | 🧑‍🌾 | 🧺").split('|')]
+        game.append({'id': f'sh-{i + 1}', 'type': 'shop', 'prompt': mp[0], 'promptVi': mp[1], 'seller': mp[2], 'basket': mp[3],
                      'stall': [{'word': w, 'img': E[w], 'audio': A[w]} for w in stall], 'orders': orders})
     for i, q in enumerate(u['Q'] if (u.get('T') and not u['M']) else []):  # Q: lời đề | ngăn 1 / ngăn 2 | hình:ngăn, ... (phân loại)
         qq, bins, its = [x.strip() for x in q.split('|')]
