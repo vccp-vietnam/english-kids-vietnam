@@ -115,9 +115,10 @@ def build(g, u):
     if len(names) > 8:  # nhiều từ: thêm một bài nối và hai bài nghe
         vocab.append({'id': 'ma-1b', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
                       'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in names[4:8]]})
-    vocab += [listen(1, names[4 % len(names)], names), listen(2, names[5 % len(names)], names)]
     if len(names) > 8:
-        vocab += [listen(4, names[8], names), listen(5, names[len(names) - 1], names)]
+        vocab += [listen(1, names[8], names), listen(2, names[len(names) - 1], names)]
+    else:
+        vocab += [listen(1, names[4 % len(names)], names), listen(2, names[5 % len(names)], names)]
 
     chant = [x.strip() for x in u['C'].split('/')]
     dialog = []
@@ -188,8 +189,9 @@ def build(g, u):
             del a['img']
         game.append(a)
     rest = names[8:] + names[:max(0, 4 - len(names[8:]))] if len(names) > 8 else names[4:] + names[:max(0, 4 - len(names[4:]))]
-    game.append({'id': 'ma-2', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.', 'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in rest[:4]]})
-    game.append(listen(3, names[rnd.randrange(len(names))], names))
+    if not u.get('T'):  # bài dày (có tình huống) bỏ nối + nghe lặp lại ở cuối, trò chơi chỉ dùng câu hỏi mới
+      game.append({'id': 'ma-2', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.', 'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in rest[:4]]})
+      game.append(listen(3, names[rnd.randrange(len(names))], names))
 
     steps = [
         {'kind': 'warmup', 'icon': '🎵', 'title': 'Chant', 'vi': 'Khởi động: hát nói',

@@ -93,5 +93,5 @@ export function MindMapView(p: { lesson: Lesson7; resolve: (m: Media) => string;
 }
 
 /** Lượt bé nói thêm (mục 14): đọc theo từng dòng chant / từng từ. */
-export const sayAlong = (lines: string[], tag: string, max = 4) =>
-  lines.slice(0, max).map((l, i) => ({ id: `say-${tag}-${i}`, type: 'speak' as const, say: l.replace(/[!?.,]+$/g, '').trim() }));
+export const sayAlong = (lines: string[], tag: string, max = 4, imgs: Media[] = []) =>
+  lines.slice(0, max).map((l, i) => ({ id: `say-${tag}-${i}`, type: 'speak' as const, say: l.replace(/[!?.,]+$/g, '').trim(), ...(imgs[i] ? { img: imgs[i] } : {}) }));

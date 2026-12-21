@@ -293,13 +293,13 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-banana.mp3",
+     "audio": "audio/w-milk.mp3",
      "choices": [
       {
        "img": "👜"
       },
       {
-       "img": "🍌"
+       "img": "🥛"
       },
       {
        "img": "🧢"
@@ -312,51 +312,13 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-orange.mp3",
-     "choices": [
-      {
-       "img": "🐜"
-      },
-      {
-       "img": "👒"
-      },
-      {
-       "img": "🍊"
-      }
-     ],
-     "answer": 2
-    },
-    {
-     "id": "li-4",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-milk.mp3",
-     "choices": [
-      {
-       "img": "🥛"
-      },
-      {
-       "img": "🍌"
-      },
-      {
-       "img": "🥚"
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "li-5",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
      "audio": "audio/w-ant.mp3",
      "choices": [
       {
-       "img": "🥚"
+       "img": "🧢"
       },
       {
-       "img": "🍌"
+       "img": "👒"
       },
       {
        "img": "🐜"
@@ -472,16 +434,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "👜"
-      },
-      {
        "img": "👒"
       },
       {
        "img": "🍎"
+      },
+      {
+       "img": "👜"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -494,13 +456,13 @@
        "img": "🥫"
       },
       {
-       "img": "👒"
+       "img": "🍎"
       },
       {
-       "img": "🍎"
+       "img": "👒"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -510,51 +472,13 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🍞"
-      },
-      {
-       "img": "🍌"
-      },
-      {
-       "img": "🥚"
-      }
-     ],
-     "answer": 1
-    },
-    {
-     "id": "ls-4",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe câu rồi chọn hình đúng.",
-     "audio": "audio/l4.mp3",
-     "choices": [
-      {
        "img": "🥛"
       },
       {
-       "img": "🍊"
-      },
-      {
        "img": "🍞"
-      }
-     ],
-     "answer": 2
-    },
-    {
-     "id": "ls-5",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe câu rồi chọn hình đúng.",
-     "audio": "audio/l5.mp3",
-     "choices": [
-      {
-       "img": "🧢"
       },
       {
-       "img": "🐟"
-      },
-      {
-       "img": "🐜"
+       "img": "🍊"
       }
      ],
      "answer": 1
@@ -594,15 +518,15 @@
      "audio": "audio/p-hat.mp3",
      "choices": [
       {
-       "img": "🖊️",
-       "text": "pen"
-      },
-      {
        "img": "👒",
        "text": "hat"
+      },
+      {
+       "img": "🖊️",
+       "text": "pen"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -630,15 +554,15 @@
      "audio": "audio/p-pen.mp3",
      "choices": [
       {
-       "img": "👒",
-       "text": "hat"
-      },
-      {
        "img": "🖊️",
        "text": "pen"
+      },
+      {
+       "img": "👒",
+       "text": "hat"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -671,56 +595,40 @@
      "type": "speak",
      "img": "🍎",
      "audio": "audio/s1.mp3",
-     "say": "An apple.",
-     "promptVi": "Nói: Quả táo"
+     "say": "Look! An apple!",
+     "promptVi": "Nói: Nhìn kìa! Một quả táo!"
     },
     {
      "id": "sp-2",
      "type": "speak",
      "img": "👒",
      "audio": "audio/s2.mp3",
-     "say": "A hat.",
-     "promptVi": "Nói: Cái mũ"
+     "say": "I have a hat.",
+     "promptVi": "Nói: Mình có một cái mũ"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "👀",
+     "img": "🍌",
      "audio": "audio/s3.mp3",
-     "say": "Look!",
-     "promptVi": "Nói: Nhìn kìa!"
+     "say": "I like bananas.",
+     "promptVi": "Nói: Mình thích chuối"
     },
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "🍌",
+     "img": "🍊🥚",
      "audio": "audio/s4.mp3",
-     "say": "A banana.",
-     "promptVi": "Nói: Quả chuối"
+     "say": "An orange and an egg.",
+     "promptVi": "Nói: Một quả cam và một quả trứng"
     },
     {
      "id": "sp-5",
      "type": "speak",
-     "img": "🍞",
+     "img": "🍞🥛",
      "audio": "audio/s5.mp3",
-     "say": "Bread, please!",
-     "promptVi": "Nói: Cho mình bánh mì!"
-    },
-    {
-     "id": "sp-6",
-     "type": "speak",
-     "img": "🤲",
-     "audio": "audio/s6.mp3",
-     "say": "Here you are.",
-     "promptVi": "Nói: Của bạn đây"
-    },
-    {
-     "id": "sp-7",
-     "type": "speak",
-     "img": "🙏",
-     "audio": "audio/s7.mp3",
-     "say": "Thank you!",
-     "promptVi": "Nói: Cảm ơn bạn!"
+     "say": "Bread and milk, please!",
+     "promptVi": "Nói: Cho mình bánh mì và sữa!"
     }
    ]
   },
@@ -805,61 +713,6 @@
       }
      ],
      "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "🥛"
-       },
-       "right": "milk",
-       "audio": "audio/w-milk.mp3"
-      },
-      {
-       "left": {
-        "img": "🐟"
-       },
-       "right": "fish",
-       "audio": "audio/w-fish.mp3"
-      },
-      {
-       "left": {
-        "img": "🧢"
-       },
-       "right": "cap",
-       "audio": "audio/w-cap.mp3"
-      },
-      {
-       "left": {
-        "img": "🐜"
-       },
-       "right": "ant",
-       "audio": "audio/w-ant.mp3"
-      }
-     ]
-    },
-    {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-ant.mp3",
-     "choices": [
-      {
-       "img": "👜"
-      },
-      {
-       "img": "🐜"
-      },
-      {
-       "img": "🍊"
-      }
-     ],
-     "answer": 1
     }
    ]
   }
