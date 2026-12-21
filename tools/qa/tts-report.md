@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 15176 file, 448 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 15383 file, 450 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -255,6 +255,7 @@
 | 0.60 | content/english/g4-u13-appearance/audio/w-mouth.mp3 | mouth | mouse |
 | 0.60 | content/english/g4-u14-daily-activities/audio/w-sponge.mp3 | sponge | spun |
 | 0.60 | content/english/g4-u15-family-weekend/audio/s2.mp3 | no we go boating | we go swimming |
+| 0.60 | content/english/g5-u15-our-health/audio/k-aches.mp3 | aches | makes |
 | 0.60 | content/english/g5-u20-summer-holiday/audio/p-we-ll.mp3 | we'll | wheel |
 | 0.60 | content/library/g1-garden/audio/w-bee.mp3 | bee | bye bye |
 | 0.60 | content/library/n-caterpillar/audio/w-leaf.mp3 | leaf | belief |
@@ -406,6 +407,7 @@
 | 0.71 | content/english/g3-u11-my-family/audio/w-uncle.mp3 | uncle | his uncle |
 | 0.71 | content/english/g3-u20-at-the-zoo/audio/s2.mp3 | it's a gorilla | it's a giraffe |
 | 0.71 | content/english/g4-u14-daily-activities/audio/s2.mp3 | i walk the dog | i make the bed |
+| 0.71 | content/english/g5-u15-our-health/audio/w-a-cold.mp3 | a cold | get cold |
 | 0.71 | content/english/g5-u18-transport/audio/d4.mp3 | by bus | bye boss |
 | 0.71 | content/library/so-vietnam/audio/title.mp3 | my country | my country vietnam |
 | 0.71 | content/math/m-g2-metres-money/audio/q-fi-1.mp3 | one m | one meter |
