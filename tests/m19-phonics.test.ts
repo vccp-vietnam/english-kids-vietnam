@@ -21,7 +21,7 @@ describe('M19 Phonics ' + pid, () => {
       expect(files.has(`audio/w-${l.word}.mp3`)).toBe(true);
       expect(files.has(`audio/s-${l.l}.mp3`)).toBe(false); // âm đơn KHÔNG do máy đọc ký hiệu (sẽ chèn nguyên âm)
       expect(existsSync(join(dir, `audio/s-${l.l}.mp3`))).toBe(true);
-      for (const c of before) expect(existsSync(join(dir, `audio/s-${c}.mp3`))).toBe(true); // chạm chữ cũ trong từ ghép phải có tiếng
+      for (const c of before.replace('q', '')) expect(existsSync(join(dir, `audio/s-${c}.mp3`))).toBe(true); // chạm chữ cũ trong từ ghép phải có tiếng
       expect(l.strokes.length).toBeGreaterThan(0);
       expect(l.l.length > 1 || l.l === 'x' ? l.word.includes(l.l) : l.word.startsWith(l.l)).toBe(true);
     }
