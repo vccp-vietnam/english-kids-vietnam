@@ -9,7 +9,7 @@ Cần: M1, M5, M6, M7, M8, M12. Trang thử: `/beta/lab/m13/` (PIN thử 1234) �
 | `startLog()` | Gọi một lần khi mở app. Nghe `study:done` (phút + bài theo mảng) và `listen:minutes` → kho `dailyLog` |
 | `logDay(childId, fn, ngày)` | Ghi lần lượt, không đè nhau |
 | `weekReport(childId, ngàyCuối)` → `{days[7], total, study, listen, lessons, activeDays, avgScore}` | |
-| `skills(progress[])` → Nghe / Nói / Đọc–nhận biết / Toán (0..1) | Gom điểm từng bước bài (`SKILL_STEPS`) |
+| `skills(progress[])` → Nghe / Nói / Đọc–nhận biết / Viết / Toán (0..1) | Gom điểm từng bước bài (`SKILL_STEPS`) |
 | `weakLessons(progress[])`, `tips(tuần, kỹNăng, sốTừĐếnHạn)`, `lessonName(id)` | |
 | `makeBackup()`, `downloadBackup()`, `restoreFromText(text)`, `daysSince(iso)` | File `vietkids-sao-luu-YYYYMMDD.json`; trên điện thoại mở bảng Chia sẻ (Zalo, Drive…) |
 | `WHATS_NEW`, `hasNews(seen)` | Chấm cam ở tab "Có gì mới" đến khi bố mẹ mở xem |

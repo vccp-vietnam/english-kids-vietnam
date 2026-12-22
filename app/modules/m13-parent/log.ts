@@ -66,25 +66,26 @@ export async function weekReport(childId: string, end = ymd()): Promise<Week> {
   };
 }
 
-/** Kỹ năng: gom điểm các bước bài học theo Nghe / Nói / Đọc–Viết / Toán (0..1, null nếu chưa có). */
-export const SKILL_STEPS: Record<'listen' | 'speak' | 'read', string[]> = {
+/** Kỹ năng: gom điểm các bước bài học theo Nghe / Nói / Đọc / Viết / Toán (0..1, null nếu chưa có). */
+export const SKILL_STEPS: Record<'listen' | 'speak' | 'read' | 'write', string[]> = {
   listen: ['listen', 'vocab', 'warmup'],
   speak: ['repeat', 'speak', 'patterns'],
   read: ['reading', 'phonics', 'game', 'play', 'move'],
+  write: ['writing'],
 };
-export type Skills = { listen: number | null; speak: number | null; read: number | null; math: number | null };
+export type Skills = { listen: number | null; speak: number | null; read: number | null; write: number | null; math: number | null };
 export function skills(list: Progress[]): Skills {
-  const acc = { listen: [] as number[], speak: [] as number[], read: [] as number[], math: [] as number[] };
+  const acc = { listen: [] as number[], speak: [] as number[], read: [] as number[], write: [] as number[], math: [] as number[] };
   for (const p of list) {
     for (const [k, v] of Object.entries(p.steps ?? {})) {
       if (p.strand === 'C') { if (k !== 'warmup') acc.math.push(v); continue; }
-      for (const s of ['listen', 'speak', 'read'] as const) if (SKILL_STEPS[s].includes(k)) acc[s].push(v);
+      for (const s of ['listen', 'speak', 'read', 'write'] as const) if (SKILL_STEPS[s].includes(k)) acc[s].push(v);
     }
   }
   const avg = (a: number[]) => (a.length ? a.reduce((x, y) => x + y, 0) / a.length : null);
-  return { listen: avg(acc.listen), speak: avg(acc.speak), read: avg(acc.read), math: avg(acc.math) };
+  return { listen: avg(acc.listen), speak: avg(acc.speak), read: avg(acc.read), write: avg(acc.write), math: avg(acc.math) };
 }
-export const SKILL_VI = { listen: '👂 Nghe', speak: '🗣️ Nói', read: '📖 Đọc – nhận biết', math: '🔢 Toán' } as const;
+export const SKILL_VI = { listen: '👂 Nghe', speak: '🗣️ Nói', read: '📖 Đọc – nhận biết', write: '✏️ Viết', math: '🔢 Toán' } as const;
 
 /** Bài còn yếu: điểm tốt nhất dưới 0.6 hoặc có bước dưới 0.6. */
 export function weakLessons(list: Progress[]): Progress[] {
@@ -100,6 +101,7 @@ export function tips(w: Week, sk: Skills, due: number): string[] {
   if (w.activeDays > 0 && w.stories === 0) t.push('Tuần này con chưa đọc truyện. Mở Cây truyện (Story Tree) trên bản đồ, cùng con đọc "Truyện hôm nay" trước giờ ngủ.');
   if (w.listen < 30) t.push('Bật bài nghe khi con chơi hoặc trên xe (tắt màn hình vẫn phát) để con quen tai, mục tiêu 15 phút/ngày.');
   if (sk.speak != null && sk.speak < 0.6) t.push('Phần Nói còn yếu: cùng con nhập vai hội thoại trong bài, bố mẹ hỏi, con trả lời.');
+  if (sk.write != null && sk.write < 0.6) t.push('Phần Viết còn yếu: cho con chép mỗi ngày 3 từ đã học ra giấy, đọc to từng từ khi viết.');
   if (sk.math != null && sk.math < 0.6) t.push('Toán tiếng Anh còn yếu: đếm và cộng đồ vật trong nhà bằng tiếng Anh.');
   if (due > 0) t.push(`Có ${due} từ đến hạn ôn trong Sổ từ vựng, nhắc con ôn 3 phút.`);
   return t;
