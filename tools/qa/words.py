@@ -21,6 +21,15 @@ SAME = [set(x.split()) for x in ('i iː ɪ|ɔː ɑː ɔ ɑ ɔːɹ ɑːɹ|ə ʌ �
 SPLIT = {'ɪɹ': ['iː', 'ɹ'], 'ɛɹ': ['ɛ', 'ɹ'], 'ʊɹ': ['ʊ', 'ɹ'], 'ɔːɹ': ['ɔː', 'ɹ'], 'oːɹ': ['oʊ', 'ɹ'], 'ɑːɹ': ['ɑː', 'ɹ'], 'aɪɚ': ['aɪ', 'ɚ'],
          'aɪə': ['aɪ', 'ə'], 'iə': ['iː', 'ə'], 'əl': ['ə', 'l'], 'n̩': ['ə', 'n']}
 MISAKI = {'A': 'eɪ', 'I': 'aɪ', 'O': 'oʊ', 'W': 'aʊ', 'Y': 'ɔɪ', 'ʤ': 'dʒ', 'ʧ': 'tʃ', 'T': 'ɾ', 'i': 'iː', 'u': 'uː', 'ɔ': 'ɔː', 'ɑ': 'ɑː', 'ɜɹ': 'ɜː', 'æː': 'æ', 'ɪː': 'ɪ'}
+VARIANTS = {  # cách đọc Mỹ khác cũng đúng (từ điển), espeak chỉ cho một cách
+    'envelope': 'ɛ n v ə l oʊ p', 'february': 'f ɛ b j uː ɛ ɹ i|f ɛ b j uː w ɛ ɹ i', 'zero': 'z iː ɹ oʊ', 'pancake': 'p æ n k eɪ k', 'areca': 'ə ɹ iː k ə',
+    'monorail': 'm ɑː n ə ɹ eɪ l|m ɑː n ɚ ɹ eɪ l', 'beautiful': 'b j uː ɾ ə f əl|b j uː ɾ ɪ f əl', 'pagoda': 'p ə ɡ oʊ ɾ ə', 'canyon': 'k æ n j ə n',
+    'kimono': 'k ə m oʊ n oʊ', 'eggplant': 'ɛ ɡ p l æ n t', 'lollipop': 'l ɑː l i p ɑː p', 'abacus': 'æ b ə k ə s', 'betel': 'b iː ɾ əl', 'croissant': 'k ɹ ə s ɑː n t|k w ɑː s ɑː n t',
+    'fungi': 'f ʌ ŋ ɡ aɪ|f ʌ n dʒ aɪ', 'iguana': 'ɪ ɡ w ɑː n ə', 'jellyfish': 'dʒ ɛ l i f ɪ ʃ', 'kangaroo': 'k æ ŋ ɡ ə ɹ uː|k æ ŋ ɡ ɚ ɹ uː', 'millilitre': 'm ɪ l ə l iː ɾ ɚ',
+    'mosquito': 'm ə s k iː ɾ oʊ', 'raincoat': 'ɹ eɪ n k oʊ t', 'regroup': 'ɹ iː ɡ ɹ uː p', 'yo-yo': 'j oʊ j oʊ', 'zebu': 'z iː b uː', 'homeland': 'h oʊ m l æ n d',
+    'snowman': 's n oʊ m æ n', 'trousers': 't ɹ aʊ z ɚ z', 'million': 'm ɪ l j ə n', 'billion': 'b ɪ l j ə n', 'onion': 'ʌ n j ə n', 'italian': 'ɪ t æ l j ə n', 'volleyball': 'v ɑː l i b ɔː l',
+    'reuse': 'ɹ iː j uː s|ɹ iː j uː z', 'hundredths': 'h ʌ n d ɹ ə d θ s|h ʌ n d ɹ ə θ s', 'p.e': 'p iː iː', 'ms': 'm ɪ z',
+}
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'words.json')
 REVIEWED = OUT.replace('words.json', 'words-reviewed.json')
 
@@ -56,6 +65,7 @@ class Ear:
         forced = re.fullmatch(r'\[[^\]]+\]\(/([^)]+)/\)[.!?]?', normalize(text, voice))
         if forced:
             out = [self.misaki(forced.group(1))]
+        out += [v.split() for v in VARIANTS.get(word.lower(), '').split('|') if v]
         out += [[q for p in w for q in SPLIT.get(p, [p])] for w in out]
         return [list(w) for w in dict.fromkeys(map(tuple, out)) if w and all(p in self.v for p in w)]
 
@@ -154,6 +164,8 @@ def judge(ear, wh, path, t):
     good, got = wh.ok(path, word, wants)
     edge = re.match(r'chen (\S+)@(\d+)', err)
     extra = edge and m < 0 and int(edge.group(2)) in (0, *[len(w) for w in wants])   # tiếng thừa đầu/cuối từ: không bao giờ cho qua
+    first = re.match(r'thay (\S+)→\S+@0', err)
+    extra = extra or (first and m < -1 and first.group(1)[0] not in 'iɪɛæɑɔʌəɐʊuɚɜeaoᵻ')   # sai phụ âm đầu cũng vậy
     ok = m >= 0 or (good and not extra and m >= -5)      # lệch nguyên âm nhẹ mà Whisper vẫn nghe đúng từ → đạt
     return ['ok' if ok and good or m >= 1.5 else 'doubt', word, m, '' if m >= 0 else err, ear.free(lp), got]
 
@@ -207,7 +219,7 @@ def fix(part='0/1'):
                 voice, sp = VOICES[t['voice']]
                 sp = t.get('speed', sp)
                 tmp, keep = f'/tmp/word-{i}.mp3', None
-                for speed, lead in [(sp, x) for x in LEAD_INS] + [(sp + 0.08, x) for x in LEAD_INS[:2]]:
+                for speed, lead in [(sp, x) for x in LEAD_INS] + [(min(1.05, sp + d), x) for d in (0.08, 0.16, 0.25) for x in LEAD_INS[:3]]:
                     x = read_word(pipe, normalize(t['text'], t['voice']), voice, speed, lead)
                     if x is None or len(x) < 0.25 * SR:
                         continue

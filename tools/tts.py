@@ -202,6 +202,7 @@ def fingerprint(t):
     if t.get('trim'):
         key.append('cut1')
     if is_short(t):
+        # (từ đơn đổi sang đọc sau câu dẫn 22/12 nhưng cố ý giữ dấu cũ: bản đã soát trong tools/qa/words.json không bị đọc đè)
         key.append('trim2' if voiceless_start(t) else 'trim1')
     elif t.get('level') in LEVEL_SPEED and not t.get('pause'):
         sp2, parts, gap = plan(t)
