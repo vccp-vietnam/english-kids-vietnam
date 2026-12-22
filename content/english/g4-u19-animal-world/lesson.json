@@ -921,6 +921,190 @@
      "audio": "audio/s6.mp3",
      "say": "Look at the lobster in the sea!",
      "promptVi": "Nói: Nhìn con tôm hùm dưới biển kìa"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What animal do you like?",
+     "promptVi": "Bạn thích con vật nào?",
+     "say": "I like cheetahs.",
+     "accept": [
+      "I like koalas.",
+      "I like hamsters.",
+      "I like otters.",
+      "I like foxes.",
+      "I like eagles."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "cheetahs",
+      "koalas",
+      "hamsters",
+      "otters",
+      "foxes",
+      "eagles"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Why do you like your favourite animal?",
+     "promptVi": "Vì sao bạn thích con vật yêu thích?",
+     "say": "Because it can run.",
+     "accept": [
+      "Because it can swim.",
+      "Because it can fly.",
+      "Because it can climb.",
+      "Because it can jump."
+     ],
+     "frame": "Because it can ___.",
+     "bank": [
+      "run",
+      "swim",
+      "fly",
+      "climb",
+      "jump"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Vinh and Alice",
+     "img": "🦘",
+     "sentences": [
+      {
+       "text": "Vinh, what animal do you like?",
+       "vi": "Vinh ơi, bạn thích con vật nào?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I like otters, Alice.",
+       "vi": "Mình thích rái cá, Alice ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Why do you like them?",
+       "vi": "Vì sao bạn thích chúng?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Because they can swim. What about you, Alice?",
+       "vi": "Vì chúng biết bơi. Còn bạn, Alice?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I like eagles.",
+       "vi": "Mình thích đại bàng.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Why do you like eagles?",
+       "vi": "Vì sao bạn thích đại bàng?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Because they can fly, Vinh.",
+       "vi": "Vì chúng biết bay, Vinh ạ.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What animal does Vinh like?",
+     "promptVi": "Vinh thích con vật nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Eagles."
+      },
+      {
+       "text": "Foxes."
+      },
+      {
+       "text": "Otters."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Why does Vinh like them?",
+     "promptVi": "Vì sao Vinh thích chúng?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "They can swim."
+      },
+      {
+       "text": "They can fly."
+      },
+      {
+       "text": "They can run."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What animal does Alice like?",
+     "promptVi": "Alice thích con vật nào?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Koalas."
+      },
+      {
+       "text": "Eagles."
+      },
+      {
+       "text": "Otters."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1190,6 +1374,58 @@
      "frame": "A ___ is very slow. It sleeps in the tree.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "foxes",
+     "vi": "Mình thích ...",
+     "frame": "I like ___.",
+     "accept": [
+      "foxes",
+      "koalas",
+      "hamsters",
+      "otters",
+      "eagles",
+      "llamas"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "spiders",
+     "vi": "Mình không thích ...",
+     "frame": "I don't like ___.",
+     "accept": [
+      "spiders",
+      "scorpions",
+      "mosquitoes",
+      "lizards",
+      "caterpillars"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "cheetah",
+     "vi": "Mình muốn xem một con ... ở sở thú.",
+     "frame": "I want to see a ___ at the zoo.",
+     "accept": [
+      "cheetah",
+      "llama",
+      "koala",
+      "sloth",
+      "fox"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

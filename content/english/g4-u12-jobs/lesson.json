@@ -912,6 +912,190 @@
      "audio": "audio/s6.mp3",
      "say": "I want to be a vet.",
      "promptVi": "Nói: Mình muốn trở thành bác sĩ thú y"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What does your father do?",
+     "promptVi": "Bố bạn làm nghề gì?",
+     "say": "He's a farmer.",
+     "accept": [
+      "He's a mechanic.",
+      "He's a builder.",
+      "He's a bus driver.",
+      "He's a police officer.",
+      "He's a chef."
+     ],
+     "frame": "He's a ___.",
+     "bank": [
+      "farmer",
+      "mechanic",
+      "builder",
+      "bus driver",
+      "police officer",
+      "chef"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Where does your mother work?",
+     "promptVi": "Mẹ bạn làm việc ở đâu?",
+     "say": "She works in a hospital.",
+     "accept": [
+      "She works on a farm.",
+      "She works in an office.",
+      "She works in a restaurant.",
+      "She works at home."
+     ],
+     "frame": "She works ___.",
+     "bank": [
+      "in a hospital",
+      "on a farm",
+      "in an office",
+      "in a restaurant",
+      "at home"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "An and Kate",
+     "img": "👷",
+     "sentences": [
+      {
+       "text": "An, what does your mother do?",
+       "vi": "An ơi, mẹ bạn làm nghề gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "She's a nurse, Kate.",
+       "vi": "Mẹ mình là y tá, Kate ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Where does she work?",
+       "vi": "Mẹ làm việc ở đâu?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "She works in a hospital. What does your father do, Kate?",
+       "vi": "Mẹ làm ở bệnh viện. Bố Kate làm nghề gì?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "He's a farmer.",
+       "vi": "Bố mình là nông dân.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Does he work on a farm?",
+       "vi": "Bố làm ở trang trại à?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Yes, he does. I like his farm, An.",
+       "vi": "Đúng vậy. Mình thích trang trại của bố, An ạ.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What does An's mother do?",
+     "promptVi": "Mẹ của An làm nghề gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "She's a dentist."
+      },
+      {
+       "text": "She's a nurse."
+      },
+      {
+       "text": "She's a chef."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Where does An's mother work?",
+     "promptVi": "Mẹ của An làm ở đâu?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "In a hospital."
+      },
+      {
+       "text": "On a farm."
+      },
+      {
+       "text": "In a restaurant."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What does Kate's father do?",
+     "promptVi": "Bố của Kate làm nghề gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "He's a pilot."
+      },
+      {
+       "text": "He's a builder."
+      },
+      {
+       "text": "He's a farmer."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1181,6 +1365,58 @@
      "frame": "My aunt works in an ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "nurse",
+     "vi": "Mẹ mình là ...",
+     "frame": "My mother is a ___.",
+     "accept": [
+      "nurse",
+      "dentist",
+      "farmer",
+      "chef",
+      "baker",
+      "teacher"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "in a hospital",
+     "vi": "Bố mình làm việc ...",
+     "frame": "My father works ___.",
+     "accept": [
+      "in a hospital",
+      "on a farm",
+      "in an office",
+      "in a restaurant",
+      "at an airport"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "firefighter",
+     "vi": "Mình muốn làm ...",
+     "frame": "I want to be a ___.",
+     "accept": [
+      "firefighter",
+      "police officer",
+      "vet",
+      "pilot",
+      "photographer"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

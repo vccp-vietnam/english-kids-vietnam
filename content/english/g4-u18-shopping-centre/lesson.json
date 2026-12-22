@@ -840,6 +840,186 @@
      "audio": "audio/s6.mp3",
      "say": "I like this purse.",
      "promptVi": "Nói: Mình thích cái ví này"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What do you like at the shopping centre?",
+     "promptVi": "Bạn thích gì ở trung tâm mua sắm?",
+     "say": "I like the T-shirts.",
+     "accept": [
+      "I like the jackets.",
+      "I like the shoes.",
+      "I like the hats.",
+      "I like the bags."
+     ],
+     "frame": "I like the ___.",
+     "bank": [
+      "T-shirts",
+      "jackets",
+      "shoes",
+      "hats",
+      "bags"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "How much is your bag?",
+     "promptVi": "Cặp của bạn giá bao nhiêu?",
+     "say": "It's fifty thousand dong.",
+     "accept": [
+      "It's eighty thousand dong.",
+      "It's one hundred thousand dong.",
+      "It's two hundred thousand dong."
+     ],
+     "frame": "It's ___ dong.",
+     "bank": [
+      "fifty thousand",
+      "eighty thousand",
+      "one hundred thousand",
+      "two hundred thousand"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Tu and Sophie",
+     "img": "🛍️",
+     "sentences": [
+      {
+       "text": "Look, Tu! I like this hat.",
+       "vi": "Nhìn này Tú! Mình thích cái mũ này.",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "How much is the hat, Sophie?",
+       "vi": "Cái mũ giá bao nhiêu, Sophie?",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "It's thirty thousand dong.",
+       "vi": "Ba mươi nghìn đồng.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "I like these socks.",
+       "vi": "Mình thích đôi tất này.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "How much are the socks, Tu?",
+       "vi": "Đôi tất giá bao nhiêu, Tú?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "They're twenty thousand dong.",
+       "vi": "Hai mươi nghìn đồng.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Let's go to the cashier, Tu.",
+       "vi": "Mình ra quầy thu ngân đi, Tú.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What does Sophie like?",
+     "promptVi": "Sophie thích gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The socks."
+      },
+      {
+       "text": "The hat."
+      },
+      {
+       "text": "The bag."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "How much is the hat?",
+     "promptVi": "Cái mũ giá bao nhiêu?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Thirty thousand dong."
+      },
+      {
+       "text": "Twenty thousand dong."
+      },
+      {
+       "text": "Fifty thousand dong."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "How much are the socks?",
+     "promptVi": "Đôi tất giá bao nhiêu?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Thirty thousand dong."
+      },
+      {
+       "text": "Ten thousand dong."
+      },
+      {
+       "text": "Twenty thousand dong."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1109,6 +1289,58 @@
      "frame": "The ___ takes my money.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "T-shirt",
+     "vi": "Mình muốn mua một ...",
+     "frame": "I want to buy a ___.",
+     "accept": [
+      "T-shirt",
+      "tie",
+      "jacket",
+      "skirt",
+      "hat",
+      "bag"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "jeans",
+     "vi": "Mình muốn mua ... mới.",
+     "frame": "I want to buy new ___.",
+     "accept": [
+      "jeans",
+      "shorts",
+      "shoes",
+      "socks",
+      "sandals"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "a T-shirt",
+     "vi": "Trong phòng mình có ...",
+     "frame": "In my room, I have ___.",
+     "accept": [
+      "a T-shirt",
+      "a jacket",
+      "jeans",
+      "shorts",
+      "a skirt"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

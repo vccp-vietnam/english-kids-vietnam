@@ -831,6 +831,188 @@
      "audio": "audio/s6.mp3",
      "say": "Our coach is very nice.",
      "promptVi": "Nói: Huấn luyện viên của tụi mình rất tốt"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "When's your sports day?",
+     "promptVi": "Ngày hội thể thao của bạn khi nào?",
+     "say": "It's in September.",
+     "accept": [
+      "It's in October.",
+      "It's in November.",
+      "It's in March.",
+      "It's in April."
+     ],
+     "frame": "It's in ___.",
+     "bank": [
+      "September",
+      "October",
+      "November",
+      "March",
+      "April"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What are you going to do on sports day?",
+     "promptVi": "Ngày hội thể thao bạn định làm gì?",
+     "say": "I'm going to play football.",
+     "accept": [
+      "I'm going to play basketball.",
+      "I'm going to play volleyball.",
+      "I'm going to play badminton.",
+      "I'm going to play tennis."
+     ],
+     "frame": "I'm going to play ___.",
+     "bank": [
+      "football",
+      "basketball",
+      "volleyball",
+      "badminton",
+      "tennis"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Duc and Anna",
+     "img": "🏅",
+     "sentences": [
+      {
+       "text": "Duc, when's your sports day?",
+       "vi": "Đức ơi, ngày hội thể thao của bạn khi nào?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's in November, Anna.",
+       "vi": "Vào tháng Mười Một, Anna ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What are you going to do?",
+       "vi": "Bạn định làm gì?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "I'm going to play football.",
+       "vi": "Mình định đá bóng.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I'm going to play badminton.",
+       "vi": "Mình định chơi cầu lông.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Are you going to play volleyball, Anna?",
+       "vi": "Anna có định chơi bóng chuyền không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "No, I'm not. But my team is going to win!",
+       "vi": "Không. Nhưng đội mình sẽ thắng!",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "When is Duc's sports day?",
+     "promptVi": "Ngày hội thể thao của Đức khi nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "In November."
+      },
+      {
+       "text": "In September."
+      },
+      {
+       "text": "In May."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What is Duc going to do?",
+     "promptVi": "Đức định làm gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Play volleyball."
+      },
+      {
+       "text": "Play badminton."
+      },
+      {
+       "text": "Play football."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is Anna going to play?",
+     "promptVi": "Anna định chơi môn gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Volleyball."
+      },
+      {
+       "text": "Badminton."
+      },
+      {
+       "text": "Football."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1100,6 +1282,56 @@
      "frame": "I'm going to do ___ on sports day.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "football",
+     "vi": "Ngày hội thể thao, mình sẽ chơi ...",
+     "frame": "On sports day, I'm going to play ___.",
+     "accept": [
+      "football",
+      "basketball",
+      "volleyball",
+      "badminton",
+      "table tennis"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "running",
+     "vi": "Mình thích ...",
+     "frame": "I like ___.",
+     "accept": [
+      "running",
+      "swimming",
+      "cycling",
+      "gymnastics",
+      "karate"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "trophy",
+     "vi": "Đội mình muốn có một ...",
+     "frame": "My team wants a ___.",
+     "accept": [
+      "trophy",
+      "medal",
+      "stopwatch",
+      "coach"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

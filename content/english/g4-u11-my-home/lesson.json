@@ -921,6 +921,186 @@
      "audio": "audio/s6.mp3",
      "say": "Please turn off the TV.",
      "promptVi": "Nói: Làm ơn tắt ti vi đi"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Where do you live?",
+     "promptVi": "Bạn sống ở đâu?",
+     "say": "I live in a house.",
+     "accept": [
+      "I live in a flat.",
+      "I live in a village.",
+      "I live in the city."
+     ],
+     "frame": "I live in ___.",
+     "bank": [
+      "a house",
+      "a flat",
+      "a village",
+      "the city"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What's your home like?",
+     "promptVi": "Nhà bạn thế nào?",
+     "say": "It's quiet.",
+     "accept": [
+      "It's noisy.",
+      "It's clean.",
+      "It's beautiful.",
+      "It's busy."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "quiet",
+      "noisy",
+      "clean",
+      "beautiful",
+      "busy"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Hung and Emma",
+     "img": "🏡",
+     "sentences": [
+      {
+       "text": "Hung, where do you live?",
+       "vi": "Hùng ơi, bạn sống ở đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I live in a flat in the city, Emma.",
+       "vi": "Mình sống trong một căn hộ ở thành phố.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What's it like?",
+       "vi": "Nó thế nào?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "It's clean, but the street is noisy.",
+       "vi": "Nó sạch sẽ, nhưng đường phố ồn ào.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I live in a village, Hung.",
+       "vi": "Mình sống ở một ngôi làng, Hùng ạ.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "What's your village like, Emma?",
+       "vi": "Làng bạn thế nào, Emma?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "It's quiet and beautiful.",
+       "vi": "Nó yên tĩnh và đẹp.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where does Hung live?",
+     "promptVi": "Hùng sống ở đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "In a village."
+      },
+      {
+       "text": "In a house."
+      },
+      {
+       "text": "In a flat."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What is Hung's street like?",
+     "promptVi": "Đường phố chỗ Hùng thế nào?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Noisy."
+      },
+      {
+       "text": "Quiet."
+      },
+      {
+       "text": "Beautiful."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is Emma's village like?",
+     "promptVi": "Làng của Emma thế nào?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Busy and noisy."
+      },
+      {
+       "text": "Quiet and beautiful."
+      },
+      {
+       "text": "Clean and busy."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1190,6 +1370,56 @@
      "frame": "I wash my hands in the ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "house",
+     "vi": "Mình sống trong một ...",
+     "frame": "I live in a ___.",
+     "accept": [
+      "house",
+      "flat",
+      "village",
+      "tower",
+      "small house"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "quiet",
+     "vi": "Nhà mình ...",
+     "frame": "My home is ___.",
+     "accept": [
+      "quiet",
+      "beautiful",
+      "noisy",
+      "clean"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "lamp",
+     "vi": "Trong phòng ngủ của mình có một ...",
+     "frame": "In my bedroom, there is a ___.",
+     "accept": [
+      "lamp",
+      "door",
+      "chair",
+      "TV",
+      "bookcase"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

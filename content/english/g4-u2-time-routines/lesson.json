@@ -916,6 +916,186 @@
      "audio": "audio/s6.mp3",
      "say": "Our clock is on the wall.",
      "promptVi": "Nói: Đồng hồ của chúng mình treo trên tường"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What time do you go to bed?",
+     "promptVi": "Bạn đi ngủ lúc mấy giờ?",
+     "say": "At eight o'clock.",
+     "accept": [
+      "At half past eight.",
+      "At nine o'clock.",
+      "At half past nine.",
+      "At ten o'clock."
+     ],
+     "frame": "At ___.",
+     "bank": [
+      "eight o'clock",
+      "half past eight",
+      "nine o'clock",
+      "half past nine",
+      "ten o'clock"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What time do you have dinner?",
+     "promptVi": "Bạn ăn tối lúc mấy giờ?",
+     "say": "I have dinner at six o'clock.",
+     "accept": [
+      "I have dinner at half past six.",
+      "I have dinner at seven o'clock.",
+      "I have dinner at half past seven."
+     ],
+     "frame": "I have dinner at ___.",
+     "bank": [
+      "six o'clock",
+      "half past six",
+      "seven o'clock",
+      "half past seven"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Minh and Chi",
+     "img": "⏰",
+     "sentences": [
+      {
+       "text": "Good morning, Minh! What time do you get up?",
+       "vi": "Chào Minh! Bạn thức dậy lúc mấy giờ?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Good morning, Chi! I get up at six o'clock.",
+       "vi": "Chào Chi! Mình thức dậy lúc sáu giờ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What time do you go to school?",
+       "vi": "Bạn đi học lúc mấy giờ?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "At half past six. What about you, Chi?",
+       "vi": "Lúc sáu giờ rưỡi. Còn bạn, Chi?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I go to school at seven o'clock.",
+       "vi": "Mình đi học lúc bảy giờ.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "What time do you go to bed?",
+       "vi": "Bạn đi ngủ lúc mấy giờ?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "I go to bed at half past nine.",
+       "vi": "Mình đi ngủ lúc chín giờ rưỡi.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What time does Minh get up?",
+     "promptVi": "Minh thức dậy lúc mấy giờ?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "At seven o'clock."
+      },
+      {
+       "text": "At six o'clock."
+      },
+      {
+       "text": "At half past nine."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What time does Chi go to school?",
+     "promptVi": "Chi đi học lúc mấy giờ?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "At seven o'clock."
+      },
+      {
+       "text": "At six o'clock."
+      },
+      {
+       "text": "At half past six."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What time does Chi go to bed?",
+     "promptVi": "Chi đi ngủ lúc mấy giờ?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "At nine o'clock."
+      },
+      {
+       "text": "At half past six."
+      },
+      {
+       "text": "At half past nine."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1108,6 +1288,57 @@
      "audio": "audio/w-watch.mp3",
      "prompt": "Spell the word.",
      "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "five o'clock",
+     "vi": "Mình thức dậy lúc ...",
+     "frame": "I get up at ___.",
+     "accept": [
+      "five o'clock",
+      "half past five",
+      "six o'clock",
+      "half past six",
+      "seven o'clock"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "watch TV",
+     "vi": "Buổi tối, mình ...",
+     "frame": "In the evening, I ___.",
+     "accept": [
+      "watch TV",
+      "take a bath",
+      "listen to music",
+      "read a book",
+      "do homework"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "get up",
+     "vi": "Buổi sáng mình ...",
+     "frame": "I ___ in the morning.",
+     "accept": [
+      "get up",
+      "brush my teeth",
+      "get dressed",
+      "have breakfast",
+      "go to school"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

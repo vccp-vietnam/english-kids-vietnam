@@ -824,6 +824,186 @@
      "audio": "audio/s6.mp3",
      "say": "Yes, I do. I have Math homework.",
      "promptVi": "Trả lời: Có. Mình có bài tập Toán"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What subjects do you have today?",
+     "promptVi": "Hôm nay bạn học môn gì?",
+     "say": "I have Math and English.",
+     "accept": [
+      "I have Science and Art.",
+      "I have Music and P.E..",
+      "I have Vietnamese and History."
+     ],
+     "frame": "I have ___.",
+     "bank": [
+      "Math and English",
+      "Science and Art",
+      "Music and P.E.",
+      "Vietnamese and History"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "When do you have Music?",
+     "promptVi": "Khi nào bạn học Âm nhạc?",
+     "say": "I have it on Mondays.",
+     "accept": [
+      "I have it on Tuesdays.",
+      "I have it on Wednesdays.",
+      "I have it on Thursdays.",
+      "I have it on Fridays."
+     ],
+     "frame": "I have it on ___.",
+     "bank": [
+      "Mondays",
+      "Tuesdays",
+      "Wednesdays",
+      "Thursdays",
+      "Fridays"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Quan and Lily",
+     "img": "🗓️",
+     "sentences": [
+      {
+       "text": "Quan, what subjects do you have today?",
+       "vi": "Quân ơi, hôm nay bạn học môn gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I have Math and History, Lily.",
+       "vi": "Mình học Toán và Lịch sử, Lily ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "When do you have Science?",
+       "vi": "Khi nào bạn học Khoa học?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "I have it on Wednesdays. What about you, Lily?",
+       "vi": "Vào thứ Tư. Còn bạn, Lily?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I have Science on Fridays.",
+       "vi": "Mình học Khoa học vào thứ Sáu.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Do you have IT today?",
+       "vi": "Hôm nay bạn có Tin học không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "No, I don't. I have Art and Music.",
+       "vi": "Không. Mình học Mỹ thuật và Âm nhạc.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What subjects does Quan have today?",
+     "promptVi": "Hôm nay Quân học môn gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Art and Music."
+      },
+      {
+       "text": "Math and History."
+      },
+      {
+       "text": "IT and Science."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "When does Quan have Science?",
+     "promptVi": "Khi nào Quân học Khoa học?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "On Wednesdays."
+      },
+      {
+       "text": "On Fridays."
+      },
+      {
+       "text": "On Mondays."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What subjects does Lily have today?",
+     "promptVi": "Hôm nay Lily học môn gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Math and History."
+      },
+      {
+       "text": "Science and IT."
+      },
+      {
+       "text": "Art and Music."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1093,6 +1273,58 @@
      "frame": "We cut paper with ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "Math",
+     "vi": "Hôm nay mình học ...",
+     "frame": "Today I have ___.",
+     "accept": [
+      "Math",
+      "English",
+      "Vietnamese",
+      "Science",
+      "History",
+      "Art"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "Mondays",
+     "vi": "Mình học Tiếng Anh vào ...",
+     "frame": "I have English on ___.",
+     "accept": [
+      "Mondays",
+      "Tuesdays",
+      "Wednesdays",
+      "Thursdays",
+      "Fridays"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "notebook",
+     "vi": "Trong cặp mình có một ...",
+     "frame": "In my school bag, I have a ___.",
+     "accept": [
+      "notebook",
+      "textbook",
+      "pencil case",
+      "ruler",
+      "lunch box"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

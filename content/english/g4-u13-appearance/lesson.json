@@ -924,6 +924,188 @@
      "audio": "audio/s6.mp3",
      "say": "No, but he wears glasses.",
      "promptVi": "Trả lời: Không, nhưng ông ấy đeo kính"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What does your father look like?",
+     "promptVi": "Bố bạn trông thế nào?",
+     "say": "He's tall.",
+     "accept": [
+      "He's short.",
+      "He's big.",
+      "He's slim.",
+      "He's young."
+     ],
+     "frame": "He's ___.",
+     "bank": [
+      "tall",
+      "short",
+      "big",
+      "slim",
+      "young"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What does your mother look like?",
+     "promptVi": "Mẹ bạn trông thế nào?",
+     "say": "She has long hair.",
+     "accept": [
+      "She has short hair.",
+      "She has curly hair.",
+      "She has big eyes.",
+      "She has a small nose."
+     ],
+     "frame": "She has ___.",
+     "bank": [
+      "long hair",
+      "short hair",
+      "curly hair",
+      "big eyes",
+      "a small nose"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Ngoc and David",
+     "img": "🧍",
+     "sentences": [
+      {
+       "text": "David, is this your brother?",
+       "vi": "David ơi, đây là anh bạn à?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Yes, it is, Ngoc. He's tall and slim.",
+       "vi": "Đúng vậy, Ngọc. Anh ấy cao và mảnh khảnh.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Who's that girl, David?",
+       "vi": "Bạn gái kia là ai, David?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "That's my sister. She has long hair.",
+       "vi": "Đó là chị mình. Chị ấy có tóc dài.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "What does your grandpa look like?",
+       "vi": "Ông bạn trông thế nào?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "He's old. He has gray hair and glasses.",
+       "vi": "Ông già rồi. Ông có tóc bạc và đeo kính.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "My grandma has short curly hair.",
+       "vi": "Bà mình có tóc xoăn ngắn.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What does David's brother look like?",
+     "promptVi": "Anh của David trông thế nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Short and big."
+      },
+      {
+       "text": "Old and short."
+      },
+      {
+       "text": "Tall and slim."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Who has long hair?",
+     "promptVi": "Ai có tóc dài?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "David's sister."
+      },
+      {
+       "text": "David's grandpa."
+      },
+      {
+       "text": "Ngoc's grandma."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What hair does Ngoc's grandma have?",
+     "promptVi": "Bà của Ngọc có tóc thế nào?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Long gray hair."
+      },
+      {
+       "text": "Short curly hair."
+      },
+      {
+       "text": "Long blond hair."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1193,6 +1375,56 @@
      "frame": "She's thin. She's ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "tall",
+     "vi": "Mình ...",
+     "frame": "I am ___.",
+     "accept": [
+      "tall",
+      "short",
+      "big",
+      "slim",
+      "young"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "long",
+     "vi": "Mình có tóc ...",
+     "frame": "I have ___ hair.",
+     "accept": [
+      "long",
+      "short",
+      "curly",
+      "black"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "long hair",
+     "vi": "Mẹ mình có ...",
+     "frame": "My mother has ___.",
+     "accept": [
+      "long hair",
+      "short hair",
+      "curly hair",
+      "big eyes",
+      "glasses"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

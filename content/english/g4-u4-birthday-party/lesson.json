@@ -860,6 +860,190 @@
      "audio": "audio/s6.mp3",
      "say": "I like January and April.",
      "promptVi": "Nói: Mình thích tháng Một và tháng Tư"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "When's your birthday?",
+     "promptVi": "Sinh nhật bạn khi nào?",
+     "say": "It's in January.",
+     "accept": [
+      "It's in February.",
+      "It's in April.",
+      "It's in June.",
+      "It's in August.",
+      "It's in October.",
+      "It's in December."
+     ],
+     "frame": "It's in ___.",
+     "bank": [
+      "January",
+      "February",
+      "April",
+      "June",
+      "August",
+      "October",
+      "December"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What would you like to drink?",
+     "promptVi": "Bạn muốn uống gì?",
+     "say": "I'd like some juice.",
+     "accept": [
+      "I'd like some lemonade.",
+      "I'd like some milk.",
+      "I'd like some water."
+     ],
+     "frame": "I'd like some ___.",
+     "bank": [
+      "juice",
+      "lemonade",
+      "milk",
+      "water"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Ha and Bill",
+     "img": "🎂",
+     "sentences": [
+      {
+       "text": "Hi, Bill! When's your birthday?",
+       "vi": "Chào Bill! Sinh nhật bạn khi nào?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Hi, Ha! It's in May.",
+       "vi": "Chào Hà! Vào tháng Năm.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "My birthday is in August.",
+       "vi": "Sinh nhật mình vào tháng Tám.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "What would you like to eat at my party?",
+       "vi": "Ở tiệc của mình bạn muốn ăn gì?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I'd like some cake, please.",
+       "vi": "Mình muốn ăn bánh ngọt.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "What would you like to drink, Ha?",
+       "vi": "Bạn muốn uống gì, Hà?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "I'd like some lemonade. Here's your present, Bill!",
+       "vi": "Mình muốn nước chanh. Quà của bạn đây, Bill!",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "When is Bill's birthday?",
+     "promptVi": "Sinh nhật Bill khi nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "In May."
+      },
+      {
+       "text": "In August."
+      },
+      {
+       "text": "In March."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What would Ha like to eat?",
+     "promptVi": "Hà muốn ăn gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Some pizza."
+      },
+      {
+       "text": "Some chips."
+      },
+      {
+       "text": "Some cake."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What would Ha like to drink?",
+     "promptVi": "Hà muốn uống gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Some juice."
+      },
+      {
+       "text": "Some lemonade."
+      },
+      {
+       "text": "Some milk."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1129,6 +1313,57 @@
      "frame": "I'd like some ___, please.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "January",
+     "vi": "Sinh nhật mình vào ...",
+     "frame": "My birthday is in ___.",
+     "accept": [
+      "January",
+      "March",
+      "May",
+      "July",
+      "September",
+      "November"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "chips",
+     "vi": "Mình muốn ít ...",
+     "frame": "I'd like some ___.",
+     "accept": [
+      "chips",
+      "cake",
+      "pizza",
+      "juice",
+      "lemonade"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "cake",
+     "vi": "Ở tiệc của mình, mình có một ...",
+     "frame": "At my party, I have a ___.",
+     "accept": [
+      "cake",
+      "balloon",
+      "present",
+      "candle"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

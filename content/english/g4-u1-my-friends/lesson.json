@@ -928,6 +928,188 @@
      "audio": "audio/s6.mp3",
      "say": "I like my globe.",
      "promptVi": "Nói: Mình thích quả địa cầu của mình"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Where are you from?",
+     "promptVi": "Bạn đến từ đâu?",
+     "say": "I'm from Viet Nam.",
+     "accept": [
+      "I'm from Japan.",
+      "I'm from Korea.",
+      "I'm from America.",
+      "I'm from Britain."
+     ],
+     "frame": "I'm from ___.",
+     "bank": [
+      "Viet Nam",
+      "Japan",
+      "Korea",
+      "America",
+      "Britain"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Where's your teacher from?",
+     "promptVi": "Cô giáo của bạn đến từ đâu?",
+     "say": "My teacher is from Viet Nam.",
+     "accept": [
+      "My teacher is from America.",
+      "My teacher is from Britain.",
+      "My teacher is from Australia.",
+      "My teacher is from Canada."
+     ],
+     "frame": "My teacher is from ___.",
+     "bank": [
+      "Viet Nam",
+      "America",
+      "Britain",
+      "Australia",
+      "Canada"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Mai and Ken",
+     "img": "🌏",
+     "sentences": [
+      {
+       "text": "Hi, Ken! Where are you from?",
+       "vi": "Chào Ken! Bạn đến từ đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Hi, Mai! I'm from Japan.",
+       "vi": "Chào Mai! Mình đến từ Nhật Bản.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "I'm from Viet Nam. Look at this map.",
+       "vi": "Mình đến từ Việt Nam. Nhìn bản đồ này nhé.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Who's that girl? Where's she from?",
+       "vi": "Bạn gái kia là ai? Bạn ấy đến từ đâu?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "That's Lisa. She's from Australia.",
+       "vi": "Đó là Lisa. Bạn ấy đến từ nước Úc.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "And that boy? Is he from America?",
+       "vi": "Còn bạn trai kia? Bạn ấy đến từ Mỹ à?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "No, he's from Britain. He's my classmate.",
+       "vi": "Không, bạn ấy đến từ Anh. Bạn ấy cùng lớp mình.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where is Ken from?",
+     "promptVi": "Ken đến từ đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Japan"
+      },
+      {
+       "text": "Viet Nam"
+      },
+      {
+       "text": "Britain"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Where is Lisa from?",
+     "promptVi": "Lisa đến từ đâu?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "America"
+      },
+      {
+       "text": "Britain"
+      },
+      {
+       "text": "Australia"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Who is the boy from Britain?",
+     "promptVi": "Bạn trai đến từ Anh là ai?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Ken's friend."
+      },
+      {
+       "text": "Mai's classmate."
+      },
+      {
+       "text": "Lisa's teacher."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1197,6 +1379,56 @@
      "frame": "Miss Hoa is our ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "Viet Nam",
+     "vi": "Mình đến từ ...",
+     "frame": "I'm from ___.",
+     "accept": [
+      "Viet Nam",
+      "Japan",
+      "Korea",
+      "America",
+      "Australia"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "Viet Nam",
+     "vi": "Bạn của mình đến từ ...",
+     "frame": "My friend is from ___.",
+     "accept": [
+      "Viet Nam",
+      "Japan",
+      "Thailand",
+      "China",
+      "Korea"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "map",
+     "vi": "Mình có một ...",
+     "frame": "I have a ___.",
+     "accept": [
+      "map",
+      "globe",
+      "flag",
+      "passport"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

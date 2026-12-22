@@ -929,6 +929,198 @@
      "audio": "audio/s6.mp3",
      "say": "I can fly a kite and take photos.",
      "promptVi": "Nói: Mình thả diều và chụp ảnh được"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What can you do?",
+     "promptVi": "Bạn làm được gì?",
+     "say": "I can swim.",
+     "accept": [
+      "I can skate.",
+      "I can sing.",
+      "I can paint.",
+      "I can ride a bike.",
+      "I can fly a kite."
+     ],
+     "frame": "I can ___.",
+     "bank": [
+      "swim",
+      "skate",
+      "sing",
+      "paint",
+      "ride a bike",
+      "fly a kite"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What can you do at home?",
+     "promptVi": "Ở nhà bạn làm được gì?",
+     "say": "I can cook.",
+     "accept": [
+      "I can wash the dishes.",
+      "I can sweep the floor.",
+      "I can water the plants.",
+      "I can make the bed."
+     ],
+     "frame": "I can ___.",
+     "bank": [
+      "cook",
+      "wash the dishes",
+      "sweep the floor",
+      "water the plants",
+      "make the bed"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Nhi and Sam",
+     "img": "🚲",
+     "sentences": [
+      {
+       "text": "Sam, can you swim?",
+       "vi": "Sam ơi, bạn biết bơi không?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Yes, I can. Can you swim, Nhi?",
+       "vi": "Mình biết. Nhi biết bơi không?",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "No, I can't. But I can ride a bike.",
+       "vi": "Không. Nhưng mình biết đi xe đạp.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "What can you do at home?",
+       "vi": "Ở nhà bạn làm được gì?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I can sweep the floor and water the plants.",
+       "vi": "Mình biết quét nhà và tưới cây.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "I can wash the dishes.",
+       "vi": "Mình biết rửa bát.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Can you play chess, Sam?",
+       "vi": "Sam biết chơi cờ vua không?",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Yes, I can. Let's play, Nhi!",
+       "vi": "Mình biết. Mình chơi đi, Nhi!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What can't Nhi do?",
+     "promptVi": "Nhi không làm được gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Ride a bike."
+      },
+      {
+       "text": "Swim."
+      },
+      {
+       "text": "Sweep the floor."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What can Sam do at home?",
+     "promptVi": "Ở nhà Sam làm được gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Water the plants."
+      },
+      {
+       "text": "Sweep the floor."
+      },
+      {
+       "text": "Wash the dishes."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What game can Sam play?",
+     "promptVi": "Sam biết chơi trò gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Chess."
+      },
+      {
+       "text": "Table tennis."
+      },
+      {
+       "text": "Basketball."
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -1198,6 +1390,57 @@
      "frame": "I can ___ very fast on my two legs.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "swim",
+     "vi": "Mình biết ...",
+     "frame": "I can ___.",
+     "accept": [
+      "swim",
+      "sing",
+      "dance",
+      "draw",
+      "ride a bike",
+      "cook"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "wash the dishes",
+     "vi": "Ở nhà, mình biết ...",
+     "frame": "At home, I can ___.",
+     "accept": [
+      "wash the dishes",
+      "sweep the floor",
+      "water the plants",
+      "make the bed"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "chess",
+     "vi": "Mình biết chơi ...",
+     "frame": "I can play ___.",
+     "accept": [
+      "chess",
+      "basketball",
+      "table tennis",
+      "the piano",
+      "the guitar"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
