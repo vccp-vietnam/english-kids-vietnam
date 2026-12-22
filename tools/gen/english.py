@@ -65,6 +65,9 @@ def sound_line(line, snd):
     return re.sub(r'\b(%s)\b(?=[,!.])' % alt, lambda m: f'[{m.group(1)}](/{ph}/)', line, flags=re.I)
 
 
+# Hai từ có hình cùng hợp với tiếng vừa nghe: không để chung một câu nghe chọn hình
+CLASH = [{'goodbye', 'bye'}, {'driver', 'ambulance'}, {'gray hair', 'Grandpa'}, {'confetti', 'party'}, {'relaxing', 'easy'}, {'humid', 'puddle'}]
+
 NOTE = ('Bám tên Unit và từ vựng cơ bản của Tiếng Anh {g} Global Success; lời, hội thoại, chant, bài tập tự soạn '
         '(không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.')
 
@@ -273,6 +276,7 @@ def build(g, u):
     def listen(i, w, pool):
         others = [x for x in pool if x != w]
         rnd.shuffle(others)
+        others = [x for x in others if {x, w} not in CLASH]
         opts = others[:2] + [w]
         rnd.shuffle(opts)
         return {'id': f'li-{i}', 'type': 'listen', 'prompt': 'Listen and choose.', 'promptVi': 'Nghe và chọn hình đúng.',
