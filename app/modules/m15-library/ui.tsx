@@ -8,6 +8,7 @@ import type { Child, Grade } from '../m07-profiles';
 import { addWords } from '../m12-vocab';
 import { STORIES } from './stories.gen';
 import { SceneView } from './scene';
+import { ReadAloud } from './readaloud';
 import { compactForLevel, isLong, flatten, wordAt, storyOfDay, LEVEL_EN, SERIES, SERIES_VI, type Series, type Story, type StoryMeta, type Item } from './types';
 import '../../ui/kit.css';
 import '../../ui/play.css';
@@ -16,6 +17,9 @@ import './library.css';
 const base = import.meta.env.BASE_URL;
 const LEVELS: Grade[] = ['k', 'g1', 'g2', 'g3', 'g4', 'g5'];
 const levelOf = (g: Grade) => (g === 'k' ? 'kinder' : g === 'g1' || g === 'g2' ? 'easy' : 'normal') as 'kinder' | 'easy' | 'normal';
+
+/** Truyện mẫu có nút bé đọc lại (mục 16); duyệt xong thì mở cho mọi truyện. */
+const READ_ALOUD = ['lion-mouse'];
 
 /** Nạp một truyện từ gói. */
 export async function loadStory(id: string): Promise<{ pack: PackInfo; story: Story }> {
@@ -117,6 +121,7 @@ export function StoryReader(props: { child: Child; storyId: string; onExit: () =
   const [mode, setMode] = useState<'read' | 'quiz' | 'done'>('read');
   const [result, setResult] = useState<{ stars: number; added: number } | null>(null);
   const [pos, setPos] = useState({ t: 0, d: 0 });
+  const [reading, setReading] = useState(-2);
   const follow = useRef(true);
   const t0 = useRef(Date.now());
 
@@ -164,16 +169,19 @@ export function StoryReader(props: { child: Child; storyId: string; onExit: () =
     else Audio.setQueue(tracks, i);
     Audio.setRate(slow ? 0.85 : 1);
   };
+  // Đang ở lượt bé đọc: nghe mẫu chỉ phát đúng một câu rồi thôi.
+  const hearLine = (li: number) => { const it = items.find((x) => x.page === page && x.line === li); if (it) { Audio.pause(); void Audio.playClip(fileUrl(d.pack, it.audio)).catch(() => {}); } };
   const firstOf = (pg: number) => items.findIndex((it) => it.page === pg);
   const turn = (pg: number) => {
     Audio.sfx('cham');
     const np = Math.max(-1, Math.min(st.pages.length, pg));
-    setPage(np);
+    setPage(np); setReading(-2);
     // Đang đọc thì đọc tiếp từ trang mới; đang dừng thì chỉ lật trang.
     if (mine && s.playing) playFrom(firstOf(np));
     else follow.current = false;
   };
   const toggle = () => {
+    setReading(-2);
     if (mine && cur) { if (!s.playing) follow.current = true; Audio.toggle(); }
     else playFrom(Math.max(0, firstOf(page)));
   };
@@ -237,14 +245,17 @@ export function StoryReader(props: { child: Child; storyId: string; onExit: () =
       {pg && (
         <div class="pg glass">
           <div class="pic"><SceneView scene={pg.scene} art={pg.art} active={playing} /></div>
-          <div class={`lines ${text ? '' : 'hide'}`}>
+          <div class={`lines ${text && reading !== page ? '' : 'hide'}`}>
             {pg.lines.map((l, li) => {
               const idx = items.findIndex((it) => it.page === page && it.line === li);
               const active = !!cur && cur.page === page && cur.line === li;
               return <Line text={l.en} vi={l.vi} who={l.who} active={active} showVi={vi} word={active ? curWord : -1} onTap={() => playFrom(idx)} />;
             })}
           </div>
-          {!text && <p class="muted listen-hint">👂 Listen and look!</p>}
+          {READ_ALOUD.includes(st.id) && (reading === page
+            ? <ReadAloud key={page} lines={pg.lines.map((l) => l.en)} level={levelOf(st.level)} hear={hearLine} onClose={() => { Audio.stopClip(); turn(page + 1); }} />
+            : <button class="btn pink ra-go" onClick={() => { Audio.pause(); Audio.sfx('cham'); follow.current = false; setReading(page); }}>🎤 My turn to read</button>)}
+          {!text && reading !== page && <p class="muted listen-hint">👂 Listen and look!</p>}
         </div>
       )}
 

@@ -239,3 +239,13 @@ body.in-shop .ask-mia { display: none; }
 body.in-write .ask-mia { display: none; }
 .bank { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 8px 0 0; }
 .bank span { padding: 4px 10px; border-radius: 99px; background: rgba(255,214,107,.18); font-weight: 800; font-size: 15px; }
+
+/* Trò Tìm hình */
+.find-scene { width: 100%; max-height: 62vh; border-radius: 22px; display: block; touch-action: manipulation; }
+.find-it { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.find-it.bad { animation: shake .4s; }
+.find-word { font: 800 24px var(--font-body); fill: #062033; stroke: #fff; stroke-width: 5px; paint-order: stroke; pointer-events: none; }
+.find-hint { animation: find-pulse 1s ease-in-out infinite; }
+@keyframes find-pulse { 50% { opacity: .25; } }
+.find-stars { text-align: center; font-size: 26px; }
+.find-stars .off { opacity: .25; filter: grayscale(1); }
