@@ -7,15 +7,14 @@ import { contentUrl, download, listPacks, status } from '../../m04-packs';
 import { currentChildId, getChild } from '../../m07-profiles';
 import { makeBrain, type Brain } from './brain';
 import { Talk, newMem, type Mem, type Mode, type Say, type Turn } from './talk';
-import type { TutorData } from './types';
+import { UnitTalk } from './unit-talk';
+import type { TutorData, UnitData } from './types';
 import './talk.css';
 
-/** Unit đã soạn cho Thầy Mía 2.0: gói bài học → thư mục trong content/tutor/. */
-export const LOCAL_UNITS: Record<string, string> = { 'g5-u4-free-time': 'g5-u4' };
 const base = import.meta.env.BASE_URL;
 
 /** Tải trước (một lần, khoảng 2,8 MB) để lần sau không cần mạng; không lưu được thì vẫn dùng khi có mạng. */
-async function load(unit: string): Promise<{ data: TutorData; brain: Brain }> {
+async function load(unit: string): Promise<{ data: TutorData | UnitData; brain: Brain }> {
   const packs = (await listPacks()).filter((p) => p.id === 'tutor-brain' || p.id === `tutor-${unit}`);
   await Promise.all(packs.map(async (p) => { if ((await status(p)) !== 'ready') await download(p); })).catch(() => {});
   const file = async (f: string) => { const r = await fetch(contentUrl(`tutor/${f}`)); if (!r.ok) throw new Error(`${f} (${r.status})`); return r; };
@@ -80,7 +79,7 @@ export function LocalMia(p: { unit: string; onClose: () => void }) {
   const [typing, setTyping] = useState(false);
   const [text, setText] = useState('');
   const talk = useRef<Talk | null>(null);
-  const ctx = useRef<{ childId: string; name: string; data: TutorData; brain: Brain; mem: Mem } | null>(null);
+  const ctx = useRef<{ childId: string; name: string; data: TutorData | UnitData; brain: Brain; mem: Mem } | null>(null);
   const count = useRef(0);
   const box = useRef<HTMLDivElement>(null);
   const mic = Speech.canUse();
@@ -102,7 +101,7 @@ export function LocalMia(p: { unit: string; onClose: () => void }) {
   };
   const begin = (m: Mode) => {
     const c = ctx.current!;
-    talk.current = new Talk(c.data, c.brain, c.name, c.mem);
+    talk.current = 'beats' in c.data ? new UnitTalk(c.data, c.brain, c.name, c.mem) : new Talk(c.data, c.brain, c.name, c.mem);
     setLog([]); setVi(new Set());
     void show(talk.current.start(m));
   };

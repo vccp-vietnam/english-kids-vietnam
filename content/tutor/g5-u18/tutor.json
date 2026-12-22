@@ -1,0 +1,1755 @@
+{
+ "id": "g5-u18",
+ "lesson": "g5-u18-transport",
+ "title": "Means of transport",
+ "titleVi": "Phương tiện đi lại",
+ "topic": "transport",
+ "topicVi": "phương tiện đi lại",
+ "unitActs": [
+  "bus",
+  "taxi",
+  "motorbike",
+  "cyclo",
+  "bicycle",
+  "electricbike",
+  "train",
+  "subway",
+  "tram",
+  "plane",
+  "boat",
+  "ferry",
+  "cablecar",
+  "station",
+  "helmet",
+  "crosswalk",
+  "journey",
+  "jam",
+  "onfoot",
+  "fast",
+  "slow",
+  "safe",
+  "dangerous",
+  "dragonbridge",
+  "operahouse",
+  "hcmmuseum",
+  "ngomon"
+ ],
+ "acts": [
+  {
+   "id": "bus",
+   "say": "a bus",
+   "vi": "xe buýt",
+   "emoji": "🚌",
+   "cat": "veh",
+   "kw": [
+    "bus",
+    "buses"
+   ],
+   "c": "A bus carries many people together.",
+   "cVi": "Xe buýt chở được nhiều người cùng lúc.",
+   "q": "Do you give your seat to old people?",
+   "qVi": "Em có nhường ghế cho người già không?",
+   "yes": "So kind! They will smile at you.",
+   "yesVi": "Tốt bụng quá! Họ sẽ cười với em.",
+   "no": "Try it next time. It feels nice.",
+   "noVi": "Lần sau em thử nhé. Vui lắm.",
+   "what": "a long car for many people",
+   "whatVi": "xe dài chở nhiều người"
+  },
+  {
+   "id": "taxi",
+   "say": "a taxi",
+   "vi": "xe taxi",
+   "emoji": "🚕",
+   "cat": "veh",
+   "kw": [
+    "taxi",
+    "taxis"
+   ],
+   "c": "A taxi takes you right to the door.",
+   "cVi": "Taxi đưa bạn đến tận cửa.",
+   "what": "a car with a driver that you pay",
+   "whatVi": "xe có tài xế, đi thì trả tiền"
+  },
+  {
+   "id": "motorbike",
+   "say": "a motorbike",
+   "vi": "xe máy",
+   "emoji": "🏍️",
+   "cat": "veh",
+   "kw": [
+    "motorbike*",
+    "motor bike"
+   ],
+   "c": "On a motorbike, always wear a helmet.",
+   "cVi": "Đi xe máy luôn nhớ đội mũ bảo hiểm.",
+   "q": "Do you sit still on a motorbike?",
+   "qVi": "Ngồi xe máy em có ngồi yên không?",
+   "yes": "Very good! That keeps you safe.",
+   "yesVi": "Giỏi lắm! Thế mới an toàn.",
+   "no": "Sit still and hold on next time.",
+   "noVi": "Lần sau ngồi yên và bám chắc nhé.",
+   "what": "a bike with a motor; adults drive it",
+   "whatVi": "xe hai bánh có máy, người lớn lái"
+  },
+  {
+   "id": "cyclo",
+   "say": "a cyclo",
+   "vi": "xe xích lô",
+   "emoji": "🛺",
+   "cat": "veh",
+   "kw": [
+    "cyclo",
+    "cyclos",
+    "xich lo"
+   ],
+   "c": "A cyclo goes slowly, so you can look around.",
+   "cVi": "Xích lô đi chậm nên ta ngắm cảnh được.",
+   "what": "a three-wheel bike that carries people",
+   "whatVi": "xe ba bánh đạp chở người"
+  },
+  {
+   "id": "bicycle",
+   "say": "a bicycle",
+   "vi": "xe đạp",
+   "emoji": "🚲",
+   "cat": "veh",
+   "kw": [
+    "bicycle*",
+    "bike",
+    "bikes"
+   ],
+   "c": "Riding a bicycle is good exercise.",
+   "cVi": "Đạp xe là vận động rất tốt.",
+   "q": "Can you ride a bicycle?",
+   "qVi": "Em có biết đi xe đạp không?",
+   "yes": "Great! Wear a helmet and ride carefully.",
+   "yesVi": "Tuyệt! Đội mũ và đi cẩn thận nhé.",
+   "no": "You can learn with an adult.",
+   "noVi": "Em có thể tập cùng người lớn.",
+   "what": "a bike with two wheels that you pedal",
+   "whatVi": "xe hai bánh đạp bằng chân"
+  },
+  {
+   "id": "electricbike",
+   "say": "an e-bike",
+   "vi": "xe đạp điện",
+   "emoji": "🔋",
+   "cat": "veh",
+   "kw": [
+    "e bike",
+    "ebike",
+    "e bikes"
+   ],
+   "c": "An e-bike is very quiet. Look out!",
+   "cVi": "Xe đạp điện rất êm. Chú ý nhé!",
+   "what": "a bike with a battery",
+   "whatVi": "xe đạp chạy bằng pin"
+  },
+  {
+   "id": "train",
+   "say": "a train",
+   "vi": "tàu hỏa",
+   "emoji": "🚆",
+   "cat": "veh",
+   "kw": [
+    "train",
+    "trains"
+   ],
+   "c": "A train runs on two long rails.",
+   "cVi": "Tàu hỏa chạy trên hai đường ray dài.",
+   "q": "Have you ever seen a train?",
+   "qVi": "Em đã thấy tàu hỏa bao giờ chưa?",
+   "yes": "Great! Choo, choo!",
+   "yesVi": "Hay quá! Xình xịch, tu tu!",
+   "no": "You can see one in a picture.",
+   "noVi": "Em có thể xem tàu trong tranh.",
+   "what": "many cars that run on rails",
+   "whatVi": "nhiều toa chạy trên đường ray"
+  },
+  {
+   "id": "subway",
+   "say": "a subway",
+   "vi": "tàu điện ngầm",
+   "emoji": "🚇",
+   "cat": "veh",
+   "kw": [
+    "subway*",
+    "metro"
+   ],
+   "c": "A subway train often runs under the ground.",
+   "cVi": "Tàu điện ngầm thường chạy dưới đất.",
+   "what": "a train under a city",
+   "whatVi": "tàu chạy dưới lòng thành phố"
+  },
+  {
+   "id": "tram",
+   "say": "a tram",
+   "vi": "tàu điện",
+   "emoji": "🚋",
+   "cat": "veh",
+   "kw": [
+    "tram",
+    "trams"
+   ],
+   "c": "A tram runs on rails in city streets.",
+   "cVi": "Tàu điện chạy trên ray giữa phố.",
+   "what": "an electric car on rails in a city",
+   "whatVi": "xe điện chạy trên ray trong phố"
+  },
+  {
+   "id": "plane",
+   "say": "a plane",
+   "vi": "máy bay",
+   "emoji": "✈️",
+   "cat": "veh",
+   "kw": [
+    "plane",
+    "planes",
+    "airplane*"
+   ],
+   "c": "A plane flies high above the clouds.",
+   "cVi": "Máy bay bay cao trên mây.",
+   "q": "Do you wave at planes?",
+   "qVi": "Thấy máy bay em có vẫy tay không?",
+   "yes": "Me too! Bye-bye, plane!",
+   "yesVi": "Thầy cũng thế! Tạm biệt máy bay!",
+   "no": "Look up next time. It is fun.",
+   "noVi": "Lần sau em ngước nhìn nhé. Vui lắm.",
+   "what": "a machine with wings that flies",
+   "whatVi": "máy có cánh biết bay"
+  },
+  {
+   "id": "boat",
+   "say": "a boat",
+   "vi": "chiếc thuyền",
+   "emoji": "⛵",
+   "cat": "veh",
+   "kw": [
+    "boat",
+    "boats"
+   ],
+   "c": "In a boat, wear a life jacket.",
+   "cVi": "Đi thuyền nhớ mặc áo phao.",
+   "q": "Do you like the water?",
+   "qVi": "Em có thích sông nước không?",
+   "yes": "Nice! Stay with an adult near water.",
+   "yesVi": "Hay! Gần nước phải có người lớn.",
+   "no": "That is OK. Land is nice, too.",
+   "noVi": "Không sao. Trên bờ cũng vui.",
+   "what": "a small thing that carries people on water",
+   "whatVi": "phương tiện nhỏ chở người trên nước"
+  },
+  {
+   "id": "ferry",
+   "say": "a ferry",
+   "vi": "phà",
+   "emoji": "⛴️",
+   "cat": "veh",
+   "kw": [
+    "ferry",
+    "ferries"
+   ],
+   "c": "A ferry takes people across the river.",
+   "cVi": "Phà chở người qua sông.",
+   "what": "a big boat that goes across water",
+   "whatVi": "thuyền lớn chở khách qua sông"
+  },
+  {
+   "id": "cablecar",
+   "say": "a cable car",
+   "vi": "cáp treo",
+   "emoji": "🚠",
+   "cat": "veh",
+   "kw": [
+    "cable car*"
+   ],
+   "c": "A cable car hangs high in the air.",
+   "cVi": "Cáp treo lơ lửng trên cao.",
+   "q": "Do you like high places?",
+   "qVi": "Em có thích chỗ cao không?",
+   "yes": "Wow! You can see so far.",
+   "yesVi": "Ồ! Em sẽ nhìn được rất xa.",
+   "no": "That is OK. Many people feel that way.",
+   "noVi": "Không sao. Nhiều người cũng thế.",
+   "what": "a small room that moves on a high wire",
+   "whatVi": "cabin chạy trên dây cáp cao"
+  },
+  {
+   "id": "station",
+   "say": "a station",
+   "vi": "nhà ga",
+   "emoji": "🚉",
+   "cat": "trip",
+   "kw": [
+    "station*"
+   ],
+   "c": "People wait for trains at a station.",
+   "cVi": "Mọi người đợi tàu ở nhà ga.",
+   "what": "a place where trains or buses stop",
+   "whatVi": "nơi tàu hoặc xe dừng đón khách"
+  },
+  {
+   "id": "helmet",
+   "say": "a helmet",
+   "vi": "mũ bảo hiểm",
+   "emoji": "⛑️",
+   "cat": "trip",
+   "kw": [
+    "helmet*"
+   ],
+   "c": "A helmet protects your head.",
+   "cVi": "Mũ bảo hiểm bảo vệ đầu em.",
+   "q": "Do you fasten the strap of your helmet?",
+   "qVi": "Em có cài quai mũ bảo hiểm không?",
+   "yes": "Excellent! That is very important.",
+   "yesVi": "Giỏi quá! Việc đó rất quan trọng.",
+   "no": "Please fasten it every time.",
+   "noVi": "Lần nào em cũng cài quai nhé.",
+   "what": "a hard hat that keeps your head safe",
+   "whatVi": "mũ cứng giữ an toàn cho đầu"
+  },
+  {
+   "id": "crosswalk",
+   "say": "a crosswalk",
+   "vi": "vạch qua đường",
+   "emoji": "🚸",
+   "cat": "trip",
+   "kw": [
+    "crosswalk*",
+    "zebra crossing"
+   ],
+   "c": "Look both ways at a crosswalk.",
+   "cVi": "Đến vạch qua đường nhớ nhìn hai bên.",
+   "what": "white lines where people cross the road",
+   "whatVi": "vạch trắng cho người đi bộ qua đường"
+  },
+  {
+   "id": "journey",
+   "say": "a journey",
+   "vi": "chuyến đi",
+   "emoji": "🧳",
+   "cat": "trip",
+   "kw": [
+    "journey*",
+    "trip"
+   ],
+   "c": "A journey can be short or long.",
+   "cVi": "Chuyến đi có thể ngắn hoặc dài.",
+   "what": "going from one place to another",
+   "whatVi": "đi từ nơi này đến nơi khác"
+  },
+  {
+   "id": "jam",
+   "say": "a traffic jam",
+   "vi": "tắc đường",
+   "emoji": "🚗",
+   "cat": "trip",
+   "kw": [
+    "traffic jam*"
+   ],
+   "c": "In a traffic jam, cars hardly move.",
+   "cVi": "Khi tắc đường, xe gần như đứng yên.",
+   "what": "too many cars, so they cannot move",
+   "whatVi": "xe quá đông nên không đi được"
+  },
+  {
+   "id": "onfoot",
+   "say": "on foot",
+   "vi": "đi bộ",
+   "emoji": "🚶",
+   "cat": "how",
+   "kw": [
+    "on foot",
+    "walk*"
+   ],
+   "c": "Going on foot is good for your legs.",
+   "cVi": "Đi bộ tốt cho đôi chân.",
+   "q": "Do you like walking?",
+   "qVi": "Em có thích đi bộ không?",
+   "yes": "Great! You see many things.",
+   "yesVi": "Tuyệt! Em thấy được nhiều điều.",
+   "no": "A short walk can be fun.",
+   "noVi": "Đi một đoạn ngắn cũng vui.",
+   "what": "walking, not riding",
+   "whatVi": "đi bằng chân, không đi xe"
+  },
+  {
+   "id": "fast",
+   "say": "fast",
+   "vi": "nhanh",
+   "emoji": "💨",
+   "cat": "how",
+   "kw": [
+    "fast",
+    "faster",
+    "fastest",
+    "quick"
+   ],
+   "c": "Fast is fun, but safe is better.",
+   "cVi": "Nhanh thì thích, nhưng an toàn hơn.",
+   "what": "moving with great speed",
+   "whatVi": "đi với tốc độ cao"
+  },
+  {
+   "id": "slow",
+   "say": "slow",
+   "vi": "chậm",
+   "emoji": "🐌",
+   "cat": "how",
+   "kw": [
+    "slow",
+    "slowest"
+   ],
+   "c": "Slow and careful is a good way.",
+   "cVi": "Chậm mà cẩn thận là tốt.",
+   "what": "not fast",
+   "whatVi": "không nhanh"
+  },
+  {
+   "id": "safe",
+   "say": "safe",
+   "vi": "an toàn",
+   "emoji": "🛡️",
+   "cat": "how",
+   "kw": [
+    "safe",
+    "safely"
+   ],
+   "c": "Safe travel keeps everyone happy.",
+   "cVi": "Đi an toàn thì ai cũng vui.",
+   "what": "not in danger",
+   "whatVi": "không gặp nguy hiểm"
+  },
+  {
+   "id": "dangerous",
+   "say": "dangerous",
+   "vi": "nguy hiểm",
+   "emoji": "⚠️",
+   "cat": "how",
+   "kw": [
+    "dangerous"
+   ],
+   "c": "Playing on the road is dangerous.",
+   "cVi": "Chơi ngoài đường rất nguy hiểm.",
+   "what": "that can hurt you",
+   "whatVi": "có thể làm em bị thương"
+  },
+  {
+   "id": "dragonbridge",
+   "say": "the Dragon Bridge",
+   "vi": "cầu Rồng",
+   "emoji": "🐉",
+   "cat": "place",
+   "kw": [
+    "dragon bridge"
+   ],
+   "c": "The Dragon Bridge is in Da Nang.",
+   "cVi": "Cầu Rồng ở Đà Nẵng.",
+   "what": "a famous bridge shaped like a dragon",
+   "whatVi": "cây cầu nổi tiếng hình con rồng"
+  },
+  {
+   "id": "operahouse",
+   "say": "Ha Noi Opera House",
+   "vi": "Nhà hát Lớn Hà Nội",
+   "emoji": "🎭",
+   "cat": "place",
+   "kw": [
+    "opera house"
+   ],
+   "c": "Ha Noi Opera House is old and beautiful.",
+   "cVi": "Nhà hát Lớn Hà Nội cổ kính và đẹp.",
+   "what": "a big theatre in Ha Noi",
+   "whatVi": "nhà hát lớn ở Hà Nội"
+  },
+  {
+   "id": "hcmmuseum",
+   "say": "Ho Chi Minh City Museum",
+   "vi": "Bảo tàng Thành phố Hồ Chí Minh",
+   "emoji": "🏛️",
+   "cat": "place",
+   "kw": [
+    "museum*"
+   ],
+   "c": "You can learn about the city's past there.",
+   "cVi": "Ở đó em biết về quá khứ của thành phố.",
+   "what": "a museum about Ho Chi Minh City",
+   "whatVi": "bảo tàng về Thành phố Hồ Chí Minh"
+  },
+  {
+   "id": "ngomon",
+   "say": "Ngo Mon Square",
+   "vi": "quảng trường Ngọ Môn",
+   "emoji": "🏯",
+   "cat": "place",
+   "kw": [
+    "ngo mon*"
+   ],
+   "c": "Ngo Mon Square is in Hue.",
+   "cVi": "Quảng trường Ngọ Môn ở Huế.",
+   "what": "a big square in front of an old gate in Hue",
+   "whatVi": "quảng trường trước cổng thành cổ ở Huế"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "school",
+   "q": [
+    {
+     "en": "How do you get to school?",
+     "vi": "Em đến trường bằng cách nào?"
+    },
+    {
+     "en": "Think about your way to school. How do you go?",
+     "vi": "Nghĩ về đường đến trường. Em đi thế nào?"
+    }
+   ],
+   "hint": "By ___. / On foot.",
+   "opts": [
+    {
+     "en": "On foot.",
+     "vi": "Em đi bộ.",
+     "emoji": "🚶",
+     "kw": [
+      "on foot",
+      "walk*"
+     ],
+     "r": {
+      "en": "Nice! You can see many things on the way.",
+      "vi": "Hay quá! Dọc đường em thấy nhiều thứ."
+     }
+    },
+    {
+     "en": "By bicycle.",
+     "vi": "Em đi xe đạp.",
+     "emoji": "🚲",
+     "kw": [
+      "bicycle*",
+      "bike"
+     ],
+     "r": {
+      "en": "Good exercise! Ride carefully.",
+      "vi": "Vận động tốt đấy! Đi cẩn thận nhé."
+     },
+     "next": "helmet"
+    },
+    {
+     "en": "By motorbike.",
+     "vi": "Em đi xe máy.",
+     "emoji": "🏍️",
+     "kw": [
+      "motorbike*",
+      "motor bike"
+     ],
+     "r": {
+      "en": "OK! Hold on and sit still.",
+      "vi": "Được! Em bám chắc và ngồi yên nhé."
+     },
+     "next": "helmet"
+    },
+    {
+     "en": "By bus.",
+     "vi": "Em đi xe buýt.",
+     "emoji": "🚌",
+     "kw": [
+      "bus"
+     ],
+     "r": {
+      "en": "Great! Maybe you sit with friends.",
+      "vi": "Tuyệt! Có khi em ngồi cùng bạn."
+     }
+    }
+   ],
+   "open": [
+    "i go",
+    "by",
+    "i get there"
+   ],
+   "any": {
+    "en": "Thank you! Be careful on the road.",
+    "vi": "Cảm ơn em! Đi đường cẩn thận nhé."
+   }
+  },
+  {
+   "id": "helmet",
+   "q": [
+    {
+     "en": "Do you wear a helmet?",
+     "vi": "Em có đội mũ bảo hiểm không?"
+    }
+   ],
+   "sub": true,
+   "opts": [
+    {
+     "en": "Yes, I do.",
+     "vi": "Có ạ.",
+     "emoji": "⛑️",
+     "kw": [
+      "yes",
+      "always",
+      "every day"
+     ],
+     "r": {
+      "en": "Super! Smart riders protect their heads.",
+      "vi": "Siêu quá! Người khôn biết bảo vệ đầu."
+     }
+    },
+    {
+     "en": "Not always.",
+     "vi": "Không phải lúc nào ạ.",
+     "emoji": "🙂",
+     "kw": [
+      "no",
+      "not always",
+      "sometimes"
+     ],
+     "r": {
+      "en": "Please wear it every time. It is important.",
+      "vi": "Lần nào em cũng đội nhé. Quan trọng lắm."
+     }
+    }
+   ],
+   "any": {
+    "en": "A helmet every time. That is the rule.",
+    "vi": "Lần nào cũng đội mũ nhé."
+   }
+  },
+  {
+   "id": "who",
+   "q": [
+    {
+     "en": "Who takes you to school?",
+     "vi": "Ai đưa em đến trường?"
+    }
+   ],
+   "hint": "___ takes me.",
+   "opts": [
+    {
+     "en": "My mom or dad takes me.",
+     "vi": "Mẹ hoặc bố đưa em đi.",
+     "emoji": "👪",
+     "kw": [
+      "mom",
+      "dad",
+      "mother",
+      "father",
+      "parents"
+     ],
+     "r": {
+      "en": "That is a nice time to chat.",
+      "vi": "Đó là lúc trò chuyện thật vui."
+     }
+    },
+    {
+     "en": "My grandma or grandpa takes me.",
+     "vi": "Bà hoặc ông đưa em đi.",
+     "emoji": "👵",
+     "kw": [
+      "grandma",
+      "grandpa",
+      "grandmother",
+      "grandfather"
+     ],
+     "r": {
+      "en": "Say thank you to them!",
+      "vi": "Em nhớ cảm ơn ông bà nhé!"
+     }
+    },
+    {
+     "en": "I go with my friends.",
+     "vi": "Em đi cùng các bạn.",
+     "emoji": "🧒",
+     "kw": [
+      "friend*",
+      "sister",
+      "brother"
+     ],
+     "r": {
+      "en": "Good! Walk or ride together carefully.",
+      "vi": "Tốt! Cùng nhau đi cẩn thận nhé."
+     }
+    },
+    {
+     "en": "I go by myself.",
+     "vi": "Em tự đi.",
+     "emoji": "🚶",
+     "kw": [
+      "myself",
+      "alone"
+     ],
+     "r": {
+      "en": "You are big now. Look both ways.",
+      "vi": "Em lớn rồi. Nhớ nhìn hai bên."
+     }
+    }
+   ],
+   "open": [
+    "my",
+    "i go",
+    "he",
+    "she"
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể."
+   }
+  },
+  {
+   "id": "fav",
+   "q": [
+    {
+     "en": "What is your favorite vehicle?",
+     "vi": "Em thích phương tiện nào nhất?"
+    },
+    {
+     "en": "Bus, train, plane or boat: what do you like best?",
+     "vi": "Xe buýt, tàu, máy bay hay thuyền: em thích nhất cái nào?"
+    }
+   ],
+   "hint": "My favorite vehicle is ___.",
+   "cat": "veh",
+   "say": "My favorite vehicle is {a}.",
+   "you": {
+    "en": "Your favorite vehicle is {a}.",
+    "vi": "em thích nhất là {a}."
+   },
+   "open": [
+    "my favorite vehicle is",
+    "i like",
+    "it is"
+   ],
+   "any": {
+    "en": "Thank you! That is a fun way to travel.",
+    "vi": "Cảm ơn em! Đi kiểu đó cũng thú vị."
+   }
+  },
+  {
+   "id": "fast",
+   "q": [
+    {
+     "en": "Which is faster, a plane or a train?",
+     "vi": "Máy bay hay tàu hỏa nhanh hơn?"
+    }
+   ],
+   "hint": "A ___ is faster.",
+   "opts": [
+    {
+     "en": "A plane is faster.",
+     "vi": "Máy bay nhanh hơn.",
+     "emoji": "✈️",
+     "kw": [
+      "plane*",
+      "airplane*"
+     ],
+     "r": {
+      "en": "Right! A plane is very fast.",
+      "vi": "Đúng rồi! Máy bay rất nhanh."
+     }
+    },
+    {
+     "en": "A train is faster.",
+     "vi": "Tàu hỏa nhanh hơn.",
+     "emoji": "🚆",
+     "kw": [
+      "train"
+     ],
+     "r": {
+      "en": "Trains are fast, but a plane is faster.",
+      "vi": "Tàu nhanh, nhưng máy bay còn nhanh hơn."
+     }
+    }
+   ],
+   "open": [
+    "i think"
+   ],
+   "any": {
+    "en": "A plane is faster than a train.",
+    "vi": "Máy bay nhanh hơn tàu hỏa."
+   }
+  },
+  {
+   "id": "how",
+   "q": [
+    {
+     "en": "How can I get to Ha Noi from Da Nang?",
+     "vi": "Từ Đà Nẵng đi Hà Nội thì đi bằng gì?"
+    }
+   ],
+   "hint": "You can get there by ___.",
+   "opts": [
+    {
+     "en": "You can get there by plane.",
+     "vi": "Thầy đi máy bay được.",
+     "emoji": "✈️",
+     "kw": [
+      "plane*",
+      "airplane*"
+     ],
+     "r": {
+      "en": "By plane! I can look at the clouds.",
+      "vi": "Đi máy bay! Thầy được ngắm mây."
+     }
+    },
+    {
+     "en": "You can get there by train.",
+     "vi": "Thầy đi tàu hỏa được.",
+     "emoji": "🚆",
+     "kw": [
+      "train"
+     ],
+     "r": {
+      "en": "By train! I can look out the window.",
+      "vi": "Đi tàu! Thầy được ngắm cảnh qua cửa sổ."
+     }
+    },
+    {
+     "en": "You can get there by bus.",
+     "vi": "Thầy đi xe khách được.",
+     "emoji": "🚌",
+     "kw": [
+      "bus"
+     ],
+     "r": {
+      "en": "By bus! It is a long ride.",
+      "vi": "Đi xe khách! Đường dài đấy."
+     }
+    }
+   ],
+   "open": [
+    "you can",
+    "by"
+   ],
+   "any": {
+    "en": "Thank you for helping me travel.",
+    "vi": "Cảm ơn em đã chỉ đường cho thầy."
+   }
+  },
+  {
+   "id": "past",
+   "q": [
+    {
+     "en": "Think of a place you went to. How did you go there?",
+     "vi": "Nghĩ về một nơi em đã đến. Em đi bằng gì?"
+    }
+   ],
+   "past": true,
+   "hint": "I went by ___.",
+   "opts": [
+    {
+     "en": "I went by motorbike.",
+     "vi": "Em đã đi xe máy.",
+     "emoji": "🏍️",
+     "kw": [
+      "motorbike*",
+      "motor bike"
+     ],
+     "r": {
+      "en": "A motorbike trip! I hope you wore a helmet.",
+      "vi": "Đi xe máy à! Mong em đã đội mũ."
+     }
+    },
+    {
+     "en": "I went by bus.",
+     "vi": "Em đã đi xe buýt.",
+     "emoji": "🚌",
+     "kw": [
+      "bus"
+     ],
+     "r": {
+      "en": "A bus ride! Did you look out?",
+      "vi": "Đi xe buýt! Em có ngắm cảnh không?"
+     }
+    },
+    {
+     "en": "I went by boat.",
+     "vi": "Em đã đi thuyền.",
+     "emoji": "⛵",
+     "kw": [
+      "boat"
+     ],
+     "r": {
+      "en": "On the water! How nice.",
+      "vi": "Đi trên nước! Thích thật."
+     }
+    },
+    {
+     "en": "I went on foot.",
+     "vi": "Em đã đi bộ.",
+     "emoji": "🚶",
+     "kw": [
+      "on foot",
+      "walk*"
+     ],
+     "r": {
+      "en": "A nice walk. Your legs are strong!",
+      "vi": "Đi bộ hay đấy. Chân em khỏe lắm!"
+     }
+    }
+   ],
+   "open": [
+    "i went"
+   ],
+   "any": {
+    "en": "Thank you. Every trip is a story.",
+    "vi": "Cảm ơn em. Chuyến đi nào cũng là một câu chuyện."
+   }
+  },
+  {
+   "id": "visit",
+   "q": [
+    {
+     "en": "Where do you want to visit?",
+     "vi": "Em muốn đến thăm nơi nào?"
+    }
+   ],
+   "hint": "I want to visit ___.",
+   "cat": "place",
+   "say": "I want to visit {a}.",
+   "you": {
+    "en": "You want to visit {a}.",
+    "vi": "em muốn thăm {a}."
+   },
+   "open": [
+    "i want to visit",
+    "i would like to visit"
+   ],
+   "any": {
+    "en": "That sounds like a nice place.",
+    "vi": "Nghe như một nơi rất hay."
+   }
+  },
+  {
+   "id": "jam",
+   "q": [
+    {
+     "en": "Oh no, a traffic jam! What do you do?",
+     "vi": "Ôi, tắc đường rồi! Em làm gì?"
+    }
+   ],
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I wait and stay calm.",
+     "vi": "Em đợi và bình tĩnh.",
+     "emoji": "😌",
+     "kw": [
+      "wait*",
+      "calm"
+     ],
+     "r": {
+      "en": "Very good. Waiting is safe.",
+      "vi": "Giỏi lắm. Chờ đợi là an toàn."
+     }
+    },
+    {
+     "en": "I sing a little song.",
+     "vi": "Em hát khe khẽ một bài.",
+     "emoji": "🎶",
+     "kw": [
+      "sing*",
+      "song*"
+     ],
+     "r": {
+      "en": "What a happy way to wait!",
+      "vi": "Đợi thế này vui quá!"
+     }
+    },
+    {
+     "en": "I look at the cars.",
+     "vi": "Em ngắm xe cộ.",
+     "emoji": "👀",
+     "kw": [
+      "look*",
+      "watch*",
+      "count*"
+     ],
+     "r": {
+      "en": "Count the red ones! It is a game.",
+      "vi": "Đếm xe màu đỏ nhé! Vui lắm."
+     }
+    }
+   ],
+   "open": [
+    "i"
+   ],
+   "any": {
+    "en": "Stay calm and stay with your adult.",
+    "vi": "Em bình tĩnh và ở cạnh người lớn nhé."
+   }
+  },
+  {
+   "id": "cross",
+   "q": [
+    {
+     "en": "How do you cross the road safely?",
+     "vi": "Em qua đường thế nào cho an toàn?"
+    }
+   ],
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I use the crosswalk.",
+     "vi": "Em đi trên vạch qua đường.",
+     "emoji": "🚸",
+     "kw": [
+      "crosswalk*",
+      "zebra"
+     ],
+     "r": {
+      "en": "Yes! That is the right place.",
+      "vi": "Đúng rồi! Đó là chỗ nên đi."
+     }
+    },
+    {
+     "en": "I look left and right.",
+     "vi": "Em nhìn trái và phải.",
+     "emoji": "👀",
+     "kw": [
+      "look*",
+      "left",
+      "right"
+     ],
+     "r": {
+      "en": "Great! Look, listen, then walk.",
+      "vi": "Tuyệt! Nhìn, nghe, rồi mới đi."
+     }
+    },
+    {
+     "en": "I hold an adult's hand.",
+     "vi": "Em nắm tay người lớn.",
+     "emoji": "🤝",
+     "kw": [
+      "hold*",
+      "hand",
+      "adult"
+     ],
+     "r": {
+      "en": "Very safe. Good choice!",
+      "vi": "Rất an toàn. Em chọn đúng!"
+     }
+    }
+   ],
+   "open": [
+    "i"
+   ],
+   "any": {
+    "en": "Cross slowly and never run.",
+    "vi": "Qua đường từ từ, đừng chạy nhé."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Now tell me about your favorite vehicle. Say two sentences.",
+     "vi": "Giờ kể về phương tiện em thích. Em nói hai câu nhé."
+    }
+   ],
+   "hint": "My favorite vehicle is ___. I want to ___.",
+   "cat": "veh",
+   "say": "My favorite vehicle is {a}. I want to try it.",
+   "you": {
+    "en": "Your favorite vehicle is {a}.",
+    "vi": "em thích nhất là {a}."
+   },
+   "open": [
+    "my favorite",
+    "i like",
+    "i want"
+   ],
+   "any": {
+    "en": "Well done! Now you can talk about travel.",
+    "vi": "Giỏi lắm! Giờ em nói được về đi lại rồi."
+   }
+  }
+ ],
+ "askme": [
+  "How do you get to school?",
+  "What is your favorite vehicle?",
+  "Where do you want to visit?",
+  "Why should I wear a helmet?",
+  "Do you like planes?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "how do you get to school",
+    "how do you go to school"
+   ],
+   "a": "I do not go to school. I live in this app!|Thầy không đi đến trường. Thầy ở ngay trong app này!"
+  },
+  {
+   "q": [
+    "what is your favorite vehicle",
+    "what vehicle do you like"
+   ],
+   "a": "I like trains. I can look out the window.|Thầy thích tàu hỏa. Được ngắm cảnh qua cửa sổ."
+  },
+  {
+   "q": [
+    "where do you want to visit",
+    "where would you like to visit"
+   ],
+   "a": "I want to visit Hue in my stories.|Thầy muốn đến thăm Huế trong các câu chuyện."
+  },
+  {
+   "q": [
+    "why do we wear a helmet",
+    "why should i wear a helmet"
+   ],
+   "a": "It protects your head if you fall.|Mũ bảo vệ đầu nếu em bị ngã."
+  },
+  {
+   "q": [
+    "can i ride a motorbike"
+   ],
+   "a": "Not yet. Only adults drive motorbikes.|Chưa được. Chỉ người lớn mới được lái xe máy."
+  },
+  {
+   "q": [
+    "what does by foot mean",
+    "how do you say di bo"
+   ],
+   "a": "We say on foot, not by foot.|Ta nói on foot, không nói by foot."
+  },
+  {
+   "q": [
+    "do you like planes",
+    "can you fly a plane"
+   ],
+   "a": "I like planes, but I cannot fly one.|Thầy thích máy bay, nhưng thầy không lái được."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess: how do we travel?",
+   "vi": "Nghe rồi đoán xem đó là gì nhé!"
+  },
+  "chip": "It is {a}.",
+  "hint": "It is ___."
+ },
+ "riddles": [
+  {
+   "a": "bus",
+   "clues": [
+    {
+     "en": "I am long and I have many seats.",
+     "vi": "Tôi dài và có nhiều ghế."
+    },
+    {
+     "en": "I stop at many stops.",
+     "vi": "Tôi dừng ở nhiều trạm."
+    },
+    {
+     "en": "I take many students on the road.",
+     "vi": "Tôi chở nhiều học sinh trên đường."
+    }
+   ]
+  },
+  {
+   "a": "taxi",
+   "clues": [
+    {
+     "en": "I have four wheels.",
+     "vi": "Tôi có bốn bánh."
+    },
+    {
+     "en": "You can call me by phone.",
+     "vi": "Em có thể gọi tôi bằng điện thoại."
+    },
+    {
+     "en": "I am a small car with a driver, and you pay me.",
+     "vi": "Tôi là ô tô nhỏ có tài xế, đi phải trả tiền."
+    }
+   ]
+  },
+  {
+   "a": "motorbike",
+   "clues": [
+    {
+     "en": "I have two wheels.",
+     "vi": "Tôi có hai bánh."
+    },
+    {
+     "en": "I drink petrol.",
+     "vi": "Tôi uống xăng."
+    },
+    {
+     "en": "Only an adult can drive me on the road.",
+     "vi": "Chỉ người lớn được lái tôi trên đường."
+    }
+   ]
+  },
+  {
+   "a": "bicycle",
+   "clues": [
+    {
+     "en": "I have two wheels and a little bell.",
+     "vi": "Tôi có hai bánh và chiếc chuông nhỏ."
+    },
+    {
+     "en": "I do not need petrol.",
+     "vi": "Tôi không cần xăng."
+    },
+    {
+     "en": "You move me with your feet on two pedals.",
+     "vi": "Em đạp hai bàn đạp để tôi chạy."
+    }
+   ]
+  },
+  {
+   "a": "cyclo",
+   "clues": [
+    {
+     "en": "I have three wheels.",
+     "vi": "Tôi có ba bánh."
+    },
+    {
+     "en": "A driver sits behind you and pedals.",
+     "vi": "Người lái ngồi phía sau em và đạp."
+    },
+    {
+     "en": "Visitors ride me slowly in old streets.",
+     "vi": "Du khách ngồi tôi đi chậm trên phố cổ."
+    }
+   ]
+  },
+  {
+   "a": "train",
+   "clues": [
+    {
+     "en": "I am very long.",
+     "vi": "Tôi rất dài."
+    },
+    {
+     "en": "I say “choo choo”.",
+     "vi": "Tôi kêu “xình xịch”."
+    },
+    {
+     "en": "I run on rails from city to city.",
+     "vi": "Tôi chạy trên ray từ thành phố này sang thành phố khác."
+    }
+   ]
+  },
+  {
+   "a": "subway",
+   "clues": [
+    {
+     "en": "I am a kind of train.",
+     "vi": "Tôi là một loại tàu."
+    },
+    {
+     "en": "You go down the stairs to find me.",
+     "vi": "Em đi xuống cầu thang để gặp tôi."
+    },
+    {
+     "en": "I run in tunnels under the city.",
+     "vi": "Tôi chạy trong đường hầm dưới thành phố."
+    }
+   ]
+  },
+  {
+   "a": "plane",
+   "clues": [
+    {
+     "en": "I have two wings.",
+     "vi": "Tôi có hai cánh."
+    },
+    {
+     "en": "I need a very long road to start.",
+     "vi": "Tôi cần đường băng thật dài."
+    },
+    {
+     "en": "I fly above the clouds.",
+     "vi": "Tôi bay trên những đám mây."
+    }
+   ]
+  },
+  {
+   "a": "ferry",
+   "clues": [
+    {
+     "en": "I live on the river.",
+     "vi": "Tôi sống trên sông."
+    },
+    {
+     "en": "I go back and forth all day.",
+     "vi": "Cả ngày tôi đi qua đi lại."
+    },
+    {
+     "en": "I carry people and motorbikes to the other side.",
+     "vi": "Tôi chở người và xe máy sang bờ bên kia."
+    }
+   ]
+  },
+  {
+   "a": "cablecar",
+   "clues": [
+    {
+     "en": "I am like a little room.",
+     "vi": "Tôi như một căn phòng nhỏ."
+    },
+    {
+     "en": "I go up to the mountain.",
+     "vi": "Tôi đi lên núi."
+    },
+    {
+     "en": "I hang from a long wire in the sky.",
+     "vi": "Tôi treo trên sợi dây dài giữa trời."
+    }
+   ]
+  },
+  {
+   "a": "helmet",
+   "clues": [
+    {
+     "en": "I am round and hard.",
+     "vi": "Tôi tròn và cứng."
+    },
+    {
+     "en": "I have a strap under your chin.",
+     "vi": "Tôi có quai dưới cằm em."
+    },
+    {
+     "en": "You wear me on your head on a motorbike.",
+     "vi": "Em đội tôi lên đầu khi ngồi xe máy."
+    }
+   ]
+  },
+  {
+   "a": "crosswalk",
+   "clues": [
+    {
+     "en": "I am on the road.",
+     "vi": "Tôi nằm trên đường."
+    },
+    {
+     "en": "I have white lines.",
+     "vi": "Tôi có những vạch trắng."
+    },
+    {
+     "en": "People walk on me to get to the other side.",
+     "vi": "Người đi bộ bước trên tôi để sang đường."
+    }
+   ]
+  },
+  {
+   "a": "station",
+   "clues": [
+    {
+     "en": "I am a big place with many people.",
+     "vi": "Tôi là nơi rộng, đông người."
+    },
+    {
+     "en": "You buy tickets here.",
+     "vi": "Em mua vé ở đây."
+    },
+    {
+     "en": "Trains stop here to let people get on.",
+     "vi": "Tàu dừng ở đây đón khách."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "How do you get to school? By bus, by bus!",
+    "vi": "Bạn đến trường bằng gì? Bằng xe buýt, xe buýt!"
+   },
+   {
+    "en": "How do you get to Ha Noi? By train, no fuss!",
+    "vi": "Bạn ra Hà Nội bằng gì? Bằng tàu hỏa, chẳng lo!"
+   },
+   {
+    "en": "By plane, by boat, by taxi too!",
+    "vi": "Cả máy bay, thuyền và taxi nữa!"
+   },
+   {
+    "en": "On foot, on foot, how about you?",
+    "vi": "Đi bộ, đi bộ, còn bạn thì sao?"
+   }
+  ]
+ },
+ "story": {
+  "title": "A Box for the Island School",
+  "titleVi": "Hộp quà cho trường ngoài đảo",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "📦🏫",
+    "lines": [
+     {
+      "en": "Minh packs a box of books for an island school.",
+      "vi": "Minh đóng một hộp sách gửi trường ngoài đảo."
+     },
+     {
+      "en": "His dad says, “The box has a long journey!”",
+      "vi": "Bố bạn nói: Hộp này sẽ đi đường xa đấy!"
+     }
+    ],
+    "q": {
+     "en": "Does the box go by cyclo or by motorbike first?",
+     "vi": "Đầu tiên hộp đi bằng xích lô hay xe máy?"
+    },
+    "opts": [
+     {
+      "en": "It goes by cyclo.",
+      "vi": "Hộp đi bằng xích lô.",
+      "emoji": "🛺",
+      "kw": [
+       "cyclo"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "It goes by motorbike.",
+      "vi": "Hộp đi bằng xe máy.",
+      "emoji": "🏍️",
+      "kw": [
+       "motorbike",
+       "motor bike"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "🛺📦",
+    "lines": [
+     {
+      "en": "Mr. Binh pedals his cyclo slowly to the station.",
+      "vi": "Bác Bình đạp xích lô chầm chậm ra ga."
+     },
+     {
+      "en": "The box sits on the seat like a happy king.",
+      "vi": "Hộp nằm trên ghế như một ông vua vui vẻ."
+     }
+    ],
+    "q": {
+     "en": "Does the box take the train or the bus next?",
+     "vi": "Tiếp theo hộp đi tàu hỏa hay xe buýt?"
+    },
+    "opts": [
+     {
+      "en": "It takes the train.",
+      "vi": "Hộp đi tàu hỏa.",
+      "emoji": "🚆",
+      "kw": [
+       "train"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "It takes the bus.",
+      "vi": "Hộp đi xe buýt.",
+      "emoji": "🚌",
+      "kw": [
+       "bus"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "🏍️📦",
+    "lines": [
+     {
+      "en": "Aunt Hoa puts on her helmet and ties the box.",
+      "vi": "Cô Hoa đội mũ bảo hiểm và buộc chặt chiếc hộp."
+     },
+     {
+      "en": "On the road, there is a big traffic jam.",
+      "vi": "Trên đường, xe cộ tắc dài."
+     }
+    ],
+    "q": {
+     "en": "Does Aunt Hoa wait or take a small road?",
+     "vi": "Cô Hoa chờ hay đi đường nhỏ?"
+    },
+    "opts": [
+     {
+      "en": "She waits.",
+      "vi": "Cô chờ.",
+      "emoji": "⏳",
+      "kw": [
+       "wait*"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "She takes a small road.",
+      "vi": "Cô đi đường nhỏ.",
+      "emoji": "🛣️",
+      "kw": [
+       "small road",
+       "road"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "🚆📚",
+    "lines": [
+     {
+      "en": "The train runs past green rice fields to the sea.",
+      "vi": "Tàu chạy qua cánh đồng lúa xanh ra biển."
+     },
+     {
+      "en": "At the pier, two boats are waiting.",
+      "vi": "Ở bến, có hai chiếc thuyền đang đợi."
+     }
+    ],
+    "q": {
+     "en": "Does the box go on the ferry or the fishing boat?",
+     "vi": "Hộp đi phà hay đi thuyền đánh cá?"
+    },
+    "opts": [
+     {
+      "en": "It goes on the ferry.",
+      "vi": "Hộp đi phà.",
+      "emoji": "⛴️",
+      "kw": [
+       "ferry"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "It goes on the fishing boat.",
+      "vi": "Hộp đi thuyền đánh cá.",
+      "emoji": "🛥️",
+      "kw": [
+       "fishing",
+       "boat"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "🚌📦",
+    "lines": [
+     {
+      "en": "The bus driver keeps the box next to his seat.",
+      "vi": "Bác lái xe đặt hộp ngay cạnh chỗ ngồi."
+     },
+     {
+      "en": "Then a plane takes it over the blue water.",
+      "vi": "Rồi máy bay chở hộp qua vùng biển xanh."
+     }
+    ],
+    "end": {
+     "en": "The island children cheer and open the box. The end.",
+     "vi": "Trẻ em trên đảo reo lên và mở hộp. Hết."
+    }
+   },
+   "f": {
+    "img": "⏳🚗",
+    "lines": [
+     {
+      "en": "Aunt Hoa waits and sings. The cars start to move.",
+      "vi": "Cô Hoa vừa chờ vừa hát. Xe bắt đầu chạy."
+     },
+     {
+      "en": "They arrive at the pier just in time.",
+      "vi": "Cô tới bến vừa kịp giờ."
+     }
+    ],
+    "q": {
+     "en": "Does she ask a sailor or a fisherman for help?",
+     "vi": "Cô nhờ anh thủy thủ hay bác ngư dân?"
+    },
+    "opts": [
+     {
+      "en": "She asks a sailor.",
+      "vi": "Cô nhờ anh thủy thủ.",
+      "emoji": "⚓",
+      "kw": [
+       "sailor"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "She asks a fisherman.",
+      "vi": "Cô nhờ bác ngư dân.",
+      "emoji": "🎣",
+      "kw": [
+       "fisherman"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "🛣️🌾",
+    "lines": [
+     {
+      "en": "The small road goes past farms and a white crosswalk.",
+      "vi": "Con đường nhỏ đi qua nông trại và vạch qua đường trắng."
+     },
+     {
+      "en": "Aunt Hoa stops, and some ducks cross first.",
+      "vi": "Cô Hoa dừng lại cho đàn vịt qua trước."
+     }
+    ],
+    "end": {
+     "en": "A ferry takes the box to the island. The end.",
+     "vi": "Chuyến phà đưa hộp ra đảo. Hết."
+    }
+   },
+   "h": {
+    "img": "⛴️🌊",
+    "lines": [
+     {
+      "en": "The ferry is slow, but it is safe.",
+      "vi": "Phà đi chậm nhưng an toàn."
+     },
+     {
+      "en": "A girl on the island, Na, gets the first book.",
+      "vi": "Bạn Na trên đảo nhận quyển sách đầu tiên."
+     }
+    ],
+    "end": {
+     "en": "Na writes to Minh: “Thank you, my friend!” The end.",
+     "vi": "Na viết cho Minh: Cảm ơn bạn nhé! Hết."
+    }
+   },
+   "i": {
+    "img": "🛥️🐬",
+    "lines": [
+     {
+      "en": "The fishing boat bumps on the waves. Dolphins jump!",
+      "vi": "Thuyền cá nhấp nhô trên sóng. Cá heo nhảy lên!"
+     },
+     {
+      "en": "The box stays dry under a big blue cover.",
+      "vi": "Chiếc hộp vẫn khô dưới tấm bạt xanh lớn."
+     }
+    ],
+    "end": {
+     "en": "The dolphins lead the books to school. The end.",
+     "vi": "Đàn cá heo dẫn đường cho sách đến trường. Hết."
+    }
+   },
+   "j": {
+    "img": "⚓📦",
+    "lines": [
+     {
+      "en": "The sailor carries the box onto his ship.",
+      "vi": "Anh thủy thủ bê hộp lên tàu."
+     },
+     {
+      "en": "“Books are the best cargo,” he says.",
+      "vi": "Anh nói: Sách là món hàng quý nhất."
+     }
+    ],
+    "end": {
+     "en": "The island school has a new little library. The end.",
+     "vi": "Trường trên đảo có thư viện nhỏ mới. Hết."
+    }
+   },
+   "k": {
+    "img": "🎣🏝️",
+    "lines": [
+     {
+      "en": "The fisherman puts the box next to his nets.",
+      "vi": "Bác ngư dân đặt hộp cạnh mấy tấm lưới."
+     },
+     {
+      "en": "The children on the island run to say hello.",
+      "vi": "Trẻ em trên đảo chạy ra chào."
+     }
+    ],
+    "end": {
+     "en": "They read the books together under a tree. The end.",
+     "vi": "Các bạn cùng đọc sách dưới gốc cây. Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "by-a",
+   "re": "\\bby (?:a|the|my) (bus|taxi|motorbike|bike|bicycle|train|plane|boat|car|ferry|subway|cyclo)",
+   "to": "by $1",
+   "tip": "Nói đi bằng phương tiện gì thì không có \"a\": by bus, by train."
+  },
+  {
+   "key": "on-foot",
+   "re": "\\bby (?:foot|walk|walking|feet)",
+   "to": "on foot",
+   "tip": "Đi bộ là \"on foot\", không nói \"by foot\"."
+  }
+ ]
+}
