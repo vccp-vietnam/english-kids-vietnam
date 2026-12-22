@@ -40,8 +40,8 @@ class Ear:
     def ipa(self, text):
         from phonemizer import phonemize
         from phonemizer.separator import Separator
-        s = phonemize(text, language='en-us', backend='espeak', strip=True, with_stress=False, separator=Separator(phone=' ', word=' ', syllable=''))
-        return [p for p in s.split() if p in self.v]
+        s = phonemize(text, language='en-us', backend='espeak', strip=True, with_stress=False, separator=Separator(phone=' ', word='|', syllable=''))
+        return [p for p in s.replace('|', ' ').split() if p in self.v]
 
     def logp(self, x):
         x = (x - x.mean()) / (x.std() + 1e-7)
