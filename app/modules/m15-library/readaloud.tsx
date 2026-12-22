@@ -1,9 +1,13 @@
-/** Bé đọc lại từng câu của trang truyện (mục 16): micro nghe, tô từ đúng/chưa đúng, đọc tốt cả trang thì được thưởng. Không lưu giọng. */
+/** Bé đọc lại từng câu của trang truyện (mục 16): micro nghe, tô từ đúng/chưa đúng, đọc tốt cả trang thì được thưởng. Giọng bé chỉ giữ tạm để nghe lại, không lưu. */
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { pause, sfx, stopClip } from '../m02-audio';
+import { pause, playClip, sfx, stopClip } from '../m02-audio';
 import * as Speech from '../m03-speech';
 import { cheerRight, cheerWrong } from '../m19-cheer/cheer';
 import { MiniFireworks } from '../m19-cheer/fx';
+import { startTake, type Take } from './recorder';
+
+/** Có máy Android không cho vừa thu vừa nhận dạng giọng: gặp một lần thì thôi thu, ưu tiên chấm điểm. */
+let canRecord = true;
 
 /** Tô màu theo từng chữ trên trang: máy chấm theo từ đã mở rút gọn ("can't" → "can not") nên phải gộp lại. */
 export function tokenMarks(line: string, words: { ok: boolean }[]): { text: string; ok: boolean }[] {
@@ -29,12 +33,16 @@ export function ReadAloud(p: { lines: string[]; level: 'kinder' | 'easy' | 'norm
   const best = useRef<number[]>(p.lines.map(() => 0));
   const gone = useRef(false);
   const timer = useRef<any>(0);
+  const [mine, setMine] = useState('');
+  const take = useRef<Take | null>(null);
+  // Đổi câu / thoát: bỏ bản thu.
+  useEffect(() => () => { if (mine) URL.revokeObjectURL(mine); }, [mine]);
   // Mầm non / chưa bật micro: không chấm, không tính sao.
   const scored = p.level !== 'kinder' && Speech.canUse();
-  useEffect(() => { document.body.classList.add('in-shop'); return () => { gone.current = true; document.body.classList.remove('in-shop'); Speech.stop(); clearTimeout(timer.current); }; }, []);
+  useEffect(() => { document.body.classList.add('in-shop'); return () => { gone.current = true; document.body.classList.remove('in-shop'); Speech.stop(); stopClip(); void take.current?.stop().then((u) => u && URL.revokeObjectURL(u)); clearTimeout(timer.current); }; }, []);
 
   const next = () => {
-    setRes(null); setTries(0);
+    stopClip(); setMine(''); setRes(null); setTries(0);
     if (n + 1 < p.lines.length) return setN(n + 1);
     const stars = scored ? pageStars(best.current) : 0;
     setEnd(stars);
@@ -49,9 +57,16 @@ export function ReadAloud(p: { lines: string[]; level: 'kinder' | 'easy' | 'norm
       return;
     }
     if (live) return Speech.stop();
-    setLive(true); setRes(null);
-    const r = await Speech.listen({ expected: p.lines[n], level: p.level === 'easy' ? 'easy' : 'normal', timeoutMs: 10000 });
-    if (gone.current) return;
+    setLive(true); setRes(null); setMine('');
+    // Gọi nhận dạng trước (ngay trong lần chạm), rồi mới mở thu âm song song.
+    const heard = Speech.listen({ expected: p.lines[n], level: p.level === 'easy' ? 'easy' : 'normal', timeoutMs: 10000 });
+    const t = (take.current = canRecord ? startTake() : null);
+    const r = await heard;
+    const url = t ? await t.stop() : null;
+    take.current = null;
+    if (gone.current) { if (url) URL.revokeObjectURL(url); return; }
+    if (t && (r.reason === 'error' || r.reason === 'no-speech')) canRecord = false;
+    if (url) { if (r.reason) URL.revokeObjectURL(url); else setMine(url); }
     setLive(false); setRes(r);
     if (r.reason) return;
     setTries((t) => t + 1);
@@ -81,10 +96,11 @@ export function ReadAloud(p: { lines: string[]; level: 'kinder' | 'easy' | 'norm
       </p>
       {res?.reason && <p class="muted">{Speech.REASON_VI[res.reason]}</p>}
       <div class="row">
-        <button class="btn" aria-label="Nghe mẫu" onClick={() => { Speech.stop(); p.hear(n); }}>🔊</button>
+        <button class="btn" aria-label="Nghe mẫu" onClick={() => { Speech.stop(); stopClip(); p.hear(n); }}>🔊</button>
         <button class={`btn pink ${live ? 'mic live' : ''}`} onClick={go}>{live ? '👂' : done ? '🎤 Again' : '🎤 Read'}</button>
         {(done && (res!.ok || tries >= 3)) && <button class="btn lime" onClick={next}>Next ➜</button>}
       </div>
+      {mine && !live && <button class="btn ghost" onClick={() => { pause(); stopClip(); void playClip(mine).catch(() => {}); }}>🎧 My voice</button>}
       {scored && !live && (res?.reason || (done && !res!.ok && tries < 3)) && <button class="link" onClick={next}>Skip ➜ · Bỏ qua câu này</button>}
       {p.level !== 'kinder' && !scored && <p class="muted">Bố mẹ: cho phép micro trong Sổ liên lạc (máy Chrome/Safari) thì app mới chấm được.</p>}
     </div>
