@@ -65,6 +65,30 @@ def sound_line(line, snd):
     return re.sub(r'\b(%s)\b(?=[,!.])' % alt, lambda m: f'[{m.group(1)}](/{ph}/)', line, flags=re.I)
 
 
+def sound_key(snd):
+    """Âm của Unit → tên file trong ngân hàng âm phonics (tools/phonics_cut.py); None = âm dài, máy đọc đúng tên chữ."""
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+    from phonics_unit import SOUND_MAP
+    return SOUND_MAP.get((snd[0].lower(), snd[1])) if snd else None
+
+
+def lead_sound(lines, snd):
+    """Dòng chant mở đầu bằng chữ cái đứng riêng ('B, b, bag…'): bỏ phần chữ khỏi lời máy đọc, ghi (số dòng, số lần) để ghép âm sạch vào."""
+    letters = snd[0]
+    alt = re.escape(letters) + ('|' + re.escape(letters[0]) if len(letters) > 1 else '')
+    out, idx = [], []
+    for i, ln in enumerate(lines):
+        m = re.match(r'^((?:(?:%s)\s*[,.!]\s*)+)' % alt, ln, re.I)
+        if m:
+            idx.append([i, len(re.findall(r'(?:%s)' % alt, m.group(1), re.I))])
+            ln = ln[m.end():]
+        out.append(ln)
+    return out, idx
+
+
+# Hai từ có hình cùng hợp với tiếng vừa nghe: không để chung một câu nghe chọn hình
+CLASH = [{'goodbye', 'bye'}, {'driver', 'ambulance'}, {'gray hair', 'Grandpa'}, {'confetti', 'party'}, {'relaxing', 'easy'}, {'humid', 'puddle'}]
+
 NOTE = ('Bám tên Unit và từ vựng cơ bản của Tiếng Anh {g} Global Success; lời, hội thoại, chant, bài tập tự soạn '
         '(không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.')
 
@@ -273,6 +297,7 @@ def build(g, u):
     def listen(i, w, pool):
         others = [x for x in pool if x != w]
         rnd.shuffle(others)
+        others = [x for x in others if {x, w} not in CLASH]
         opts = others[:2] + [w]
         rnd.shuffle(opts)
         return {'id': f'li-{i}', 'type': 'listen', 'prompt': 'Listen and choose.', 'promptVi': 'Nghe và chọn hình đúng.',
@@ -347,6 +372,17 @@ def build(g, u):
 
     ptitle, pnote, plist = [x.strip() for x in u['H'].split('|')]
     snd = unit_sound(ptitle)
+    if snd and sound_key(snd):  # âm riêng ghép sạch sau (tools/phonics_unit.py): lời máy đọc không có chữ cái đứng riêng
+        clean, idx = lead_sound(chant, snd)
+        if any('](/' in sound_line(x, snd) for x in clean):  # còn chữ cái giữa dòng: giữ cách cũ
+            clean, idx = None, None
+    else:
+        clean, idx = None, None
+    if clean is not None:
+        chant_audio = say('\n'.join(clean), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g])
+        if idx: next(t for t in tts if t['file'] == chant_audio).update(sound=sound_key(snd), soundLines=idx)
+    else:
+        chant_audio = say('\n'.join(sound_line(x, snd) for x in chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g])
     groups = {}
     for it in plist.split(','):
         grp, w, e = [x.strip() for x in it.split(':')]
@@ -368,8 +404,14 @@ def build(g, u):
     for key in keys:
         w, e = groups[key][-1]
         k += 1
-        model = say(f'[{snd[0]}](/{snd[1]}/).\n[{snd[0]}](/{snd[1]}/).\n{w}.', speed=0.72, name='ps-' + slug(w), pause=0.45) \
-            if snd and key == keys[0] else say(w, speed=0.75, name='p-' + slug(w))
+        skey = sound_key(snd)
+        if snd and key == keys[0] and skey:  # âm riêng của Unit: ghép âm sạch bằng tools/phonics_unit.py (máy đọc ký hiệu âm lẻ sai)
+            model = say(w + '.', speed=0.72, name='ps-' + slug(w), pause=0.45)
+            next(t for t in tts if t['file'] == model)['sound'] = skey
+        elif snd and key == keys[0]:
+            model = say(f'[{snd[0]}](/{snd[1]}/).\n[{snd[0]}](/{snd[1]}/).\n{w}.', speed=0.72, name='ps-' + slug(w), pause=0.45)
+        else:
+            model = say(w, speed=0.75, name='p-' + slug(w))
         phon.append({'id': f'ph-{k}', 'type': 'speak', 'prompt': 'Listen and say.', 'promptVi': 'Nghe rồi nói theo.', 'img': e,
                      'audio': model, 'say': w})
 
@@ -419,7 +461,7 @@ def build(g, u):
         game.insert(0, find_game(u, pid, W, say))
     steps = [
         {'kind': 'warmup', 'icon': '🎵', 'title': 'Chant', 'vi': 'Khởi động: hát nói',
-         'chant': {'audio': say('\n'.join(sound_line(x, snd) for x in chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g]), 'lines': chant, **({'imgs': [x.strip() for x in u['CI'].split('/')]} if u.get('CI') else {})}},
+         'chant': {'audio': chant_audio, 'lines': chant, **({'imgs': [x.strip() for x in u['CI'].split('/')]} if u.get('CI') else {})}},
         {'kind': 'vocab', 'icon': '🃏', 'title': 'Words', 'vi': 'Từ vựng', 'activities': vocab},
         {'kind': 'patterns', 'icon': '💬', 'title': 'Talk', 'vi': 'Mẫu câu', **({'scene': scene} if scene else {}), 'dialogue': dialog, 'activities': talk},
         {'kind': 'phonics', 'icon': '🔤', 'title': 'Sounds', 'vi': ptitle, 'note': pnote, 'activities': phon},

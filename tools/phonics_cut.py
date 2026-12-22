@@ -33,7 +33,7 @@ def save(x, f):
 
 def cut(w, t0, t1):
     f = os.path.join(AUD, f'src-{w}.mp3')
-    for st in (1, 2, 3):  # chặng sau dùng lại nguồn âm đã đạt của chặng trước
+    for st in (1, 2, 3, 4, 5):  # chặng sau dùng lại nguồn âm đã đạt của chặng trước
         if not os.path.exists(f): f = os.path.join(ROOT, f'ph-{st}', 'audio', f'src-{w}.mp3')
     return load(f)[int(t0 * SR):int(t1 * SR)].copy()
 
@@ -200,19 +200,42 @@ SRC = {
     'u': ('cup', 0.305, 0.402, 'tempo', 0.40, 0.28),    # /ʌ/ trong "cup"
     'r': ('run', 0.196, 0.250, 'tempo', 0.40, 0.26),    # /r/ đầu "run"
     'l': ('leg', 0.200, 0.282, 'tempo', 0.40, 0.26),    # /l/ đầu "leg"
+    # Chặng 4
+    'z': ('zoo', 0.205, 0.285, 'tempo', 0.50, 0.30),   # /z/ đầu "zoo": xì có giọng, giữ tiếng rè bằng WSOLA
+    'v': ('van', 0.205, 0.282, 'tempo', 0.50, 0.30),   # /v/ đầu "van"
+    'w': ('window', 0.205, 0.275, 'tempo', 0.40, 0.26),  # /w/ đầu "window"
+    'y': ('yes', 0.205, 0.265, 'tempo', 0.40, 0.26),   # /j/ (chữ y) đầu "yes"
+    'j': ('juice', 0.205, 0.300, 'vstop', 0, 0),       # /dʒ/ đầu "juice": đóng + bật + xì
+    'x': ('six', 0.495, 0.600, 'burst', 0, 0),         # /ks/ cuối "six"
+    'q': ('queen', 0.255, 0.345, 'burst', 0, 0),       # /kw/ đầu "queen" (chữ qu)
+    # Chặng 5 (cặp chữ)
+    'sh': ('ship', 0.205, 0.300, 'noise', 0.70, 0.40),    # /ʃ/ đầu "ship"
+    'ch': ('cheese', 0.225, 0.310, 'burst', 0, 0),        # /tʃ/ đầu "cheese": đóng + bật + xì
+    'th': ('three', 0.205, 0.285, 'noise', 0.50, 0.30),   # /θ/ đầu "three"
+    'ng': ('king', 0.545, 0.640, 'tempo', 0.40, 0.26),    # /ŋ/ cuối "king": âm mũi sau
+    'ee': ('bee', 0.325, 0.445, 'tempo', 0.65, 0.38),     # /iː/ trong "bee"
+    'oo': ('food', 0.450, 0.555, 'tempo', 0.40, 0.28),    # /uː/ trong "food"
+    'ar': ('car', 0.350, 0.500, 'tempo', 0.40, 0.28),     # /ɑr/ trong "car"
+    'or': ('fork', 0.310, 0.400, 'tempo', 0.40, 0.28),    # /ɔr/ trong "fork"
 }
-STAGE_LETTERS = {1: 'satpin', 2: 'mdgock', 3: 'ebfhlru'}
+STAGE_LETTERS = {1: ['s', 'a', 't', 'p', 'i', 'n'], 2: list('mdgock'), 3: list('ebfhlru'), 4: list('zvwyjxq'), 5: ['sh', 'ch', 'th', 'ng', 'ee', 'oo', 'ar', 'or']}
 SRC_ORIGIN = {  # nguồn chặng 2: từ mẫu Kokoro đã có sẵn trong các gói khác (chép một lần vào ph-2/audio/src-*.mp3, không đổi)
     'map': 'library/so-map/audio/w-map.mp3', 'dad': 'english/g3-u3-our-friends/audio/p-dad.mp3', 'pot': 'english/g1-u11-bus-stop/audio/p-pot.mp3',
     'cup': 'english/g1-u2-dining-room/audio/w-cup.mp3', 'goat': 'english/g1-u2-dining-room/audio/p-goat.mp3',
     'fish': 'english/g1-u5-fish-chips/audio/p-fish.mp3', 'hen': 'english/g2-u6-farm/audio/w-hen.mp3', 'bag': 'english/g1-u1-school-playground/audio/w-bag.mp3', 'bed': 'english/g1-u3-street-market/audio/p-bed.mp3',
     'egg': 'english/g1-u3-street-market/audio/p-egg.mp3', 'run': 'english/g1-u11-bus-stop/audio/w-run.mp3', 'leg': 'library/s-frog-life/audio/w-leg.mp3',
+    'zoo': 'english/g2-u10-zoo/audio/p-zoo.mp3', 'van': 'english/g1-u16-home/audio/p-van.mp3', 'window': 'english/g1-u16-home/audio/p-window.mp3',
+    'yes': 'english/g3-u3-our-friends/audio/w-yes.mp3', 'juice': 'english/g1-u1-school-playground/audio/w-juice.mp3',
+    'six': 'english/g1-u16-home/audio/w-six.mp3', 'queen': 'english/g2-u5-classroom/audio/p-queen.mp3',
+    'ship': 'english/g2-u3-seaside/audio/p-ship.mp3', 'cheese': 'english/g2-u7-kitchen/audio/p-cheese.mp3', 'three': 'english/g1-u13-canteen/audio/w-three.mp3',
+    'king': 'english/g5-u17-stories/audio/w-king.mp3', 'bee': 'english/g1-u7-garden/audio/w-bee.mp3', 'food': 'library/ant-grasshopper/audio/w-food.mp3',
+    'car': 'english/g1-u11-bus-stop/audio/w-car.mp3', 'fork': 'english/g1-u13-canteen/audio/w-fork.mp3',
 }
 LOUD = {'vstop': 0.17, 'noise': 0.13, 'burst': 0.13, 'voiced': 0.11, 'tempo': 0.11}
 
 
 VOWELS = 'aioeu'
-NASAL = 'nmlr'  # âm vang: kéo cao độ khớp nguyên âm bên cạnh
+NASAL = 'nmlrwyvz'  # âm vang: kéo cao độ khớp nguyên âm bên cạnh
 
 
 def make(l, short=False, tune=None, initial=False):
@@ -223,6 +246,8 @@ def make(l, short=False, tune=None, initial=False):
         if initial: a = a[-int(0.015 * SR):]
         if tune: a = retune(a, tune / f0(cut(w, t0, 0.258)))
         x = xfade(a * (0.3 if (tune or initial) else 0.2), cut(w, 0.262, t1) * 1.2, int(0.004 * SR))
+    elif l == 'q':
+        x = np.zeros(8, dtype=np.float32)  # dựng ở cuối hàm
     elif kind == 'vstop' and (tune or initial):
         # ghép trong từ: đoạn ngân giọng (trước 0,25 s) kéo cho khớp cao độ nguyên âm bên cạnh, nhỏ hơn và (đầu từ) chỉ giữ ~15 ms; tiếng bật giữ nguyên
         mid = 0.250 if l in 'dg' else t0 + 0.02
@@ -233,15 +258,23 @@ def make(l, short=False, tune=None, initial=False):
     else:
         x = cut(w, t0, t1)
     if l == 'p': x = lowpass(x, 2200)
+    if l in ('sh', 'ch'): x = highpass(x, 1500) if l == 'ch' else x
     if l == 'f': x = highpass(x, 600)  # bỏ tiếng ồn trầm có giọng (dễ nghe thành v)
     if l in 'ck': x = lowpass(highpass(x, 1400), 4200)  # /k/ nhiều năng lượng 2–4 kHz, khác /p/ (trầm) và /t/ (sáng)  # tiếng bật môi trầm hơn tiếng bật lưỡi /t/ để hai âm khác nhau
-    if tune and kind in ('voiced', 'tempo'): x = pitch_rb(x, tune / f0(x)) if l in 'rl' else retune(x, tune / f0(x))
+    if tune and kind in ('voiced', 'tempo'): x = pitch_rb(x, tune / f0(x)) if l in 'rlwyvz' else retune(x, tune / f0(x))
     tgt = ts if short else tl
     if kind == 'noise': x = stretch_noise(x, tgt)
     elif kind == 'voiced': x = stretch_voiced(x, tgt)
     elif kind == 'tempo': x = atempo(x, tgt)
-    if l == 'b': x = np.tanh(3 * x / float(np.abs(x).max())).astype(np.float32)  # nén: tiếng bật to hơn ngân giọng, không bị đỉnh nhọn ép nhỏ cả âm
-    x = level(x, LOUD[kind])
+    if l in ('b', 'th'): x = np.tanh(3 * x / float(np.abs(x).max())).astype(np.float32)  # nén: tiếng bật to hơn ngân giọng, không bị đỉnh nhọn ép nhỏ cả âm
+    if l == 'v':  # tiếng cọ môi–răng của giọng máy rất yếu: trộn thêm tiếng xì của /f/ (lọc ồn trầm) lên tiếng ngân
+        fz = highpass(cut('fish', 0.200, 0.258), 600)
+        x = x + 0.6 * level(stretch_noise(fz, len(x) / SR, seed=3), rms(x))[:len(x)]
+    if l == 'q':  # /kw/: tiếng bật k + /w/ có giọng (w của "queen" bị máy đọc vô thanh) lấy từ s-w, cao độ khớp
+        w = make('w', short=True)[:int(0.12 * SR)]
+        k = lowpass(highpass(cut('queen', 0.255, 0.292), 1400), 4200)
+        x = xfade(level(k, 0.13), level(w, 0.11), int(0.006 * SR))
+    x = level(x, LOUD[kind] * (0.7 if l == 'th' else 1.0))  # /θ/ rất nhẹ: nâng cho bé nghe rõ
     return fade(x, 0.003 if kind in ('burst', 'vstop') else 0.015, 0.008 if kind == 'burst' else 0.02 if kind == 'vstop' else 0.04)
 
 
@@ -252,18 +285,26 @@ def f0_at(x, start):
     return f0(np.concatenate([x[i:i + n]] * 3))
 
 
+VOWEL_UNITS = {'a', 'i', 'o', 'e', 'u', 'ee', 'oo', 'ar', 'or'}
+
+
 def blend(word):
-    cache = {c: make(c, short=True) for c in VOWELS}
+    """word: chuỗi chữ (mỗi chữ một âm) hoặc danh sách âm ['sh', 'i', 'p'] khi có cặp chữ."""
+    units = list(word)
+    cache = {}
+    def vow(c):
+        if c not in cache: cache[c] = make(c, short=True)
+        return cache[c]
     parts = []
-    for k, c in enumerate(word):
+    for k, c in enumerate(units):
         tune = None
-        if c in NASAL:  # âm mũi sát nguyên âm: kéo cao độ khớp điểm cuối nguyên âm đứng trước (hoặc điểm đầu nguyên âm đứng sau)
-            if k > 0 and word[k - 1] in VOWELS: tune = f0_at(cache[word[k - 1]], -0.09)
-            elif k + 1 < len(word) and word[k + 1] in VOWELS: tune = f0_at(cache[word[k + 1]], 0.03)
-        if c in 'dgb':
-            if k + 1 < len(word) and word[k + 1] in VOWELS: tune = f0_at(cache[word[k + 1]], 0.03)
-            elif k > 0 and word[k - 1] in VOWELS: tune = f0_at(cache[word[k - 1]], -0.03) * 0.93  # đúng cao độ cuối nguyên âm rồi hạ nhẹ
-        parts.append(cache[c] if c in VOWELS else make(c, short=True, tune=tune, initial=(k == 0)))
+        if c in set(NASAL) | {'ng'}:  # âm vang sát nguyên âm: kéo cao độ khớp điểm cuối nguyên âm đứng trước (hoặc điểm đầu nguyên âm đứng sau)
+            if k > 0 and units[k - 1] in VOWEL_UNITS: tune = f0_at(vow(units[k - 1]), -0.09)
+            elif k + 1 < len(units) and units[k + 1] in VOWEL_UNITS: tune = f0_at(vow(units[k + 1]), 0.03)
+        if c in set('dgb'):
+            if k + 1 < len(units) and units[k + 1] in VOWEL_UNITS: tune = f0_at(vow(units[k + 1]), 0.03)
+            elif k > 0 and units[k - 1] in VOWEL_UNITS: tune = f0_at(vow(units[k - 1]), -0.03) * 0.93  # đúng cao độ cuối nguyên âm rồi hạ nhẹ
+        parts.append(vow(c) if c in VOWEL_UNITS else make(c, short=True, tune=tune, initial=(k == 0)))
     out = parts[0]
     ends = [len(parts[0])]
     for p in parts[1:]:
@@ -295,23 +336,26 @@ def main(stage=1):
     for l in letters:
         tune = None
         if l == 'n': tune = nas_ref
+        if l == 'ng': tune = f0(cut(*SRC['i'][:3]))
         if l == 'r': tune = f0(cut(*SRC['i'][:3]))  # r giọng máy hơi trầm: kéo cho cùng tầm giọng các âm khác
         save(make(l, tune=tune), os.path.join(AUD, f's-{l}.mp3'))
     for st in range(1, stage):  # bé chạm chữ trong từ ghép phải nghe được MỌI âm đã học: chép âm các chặng trước vào gói này
         for f in os.listdir(os.path.join(ROOT, f'ph-{st}', 'audio')):
             if f.startswith('s-') and not os.path.exists(os.path.join(AUD, f)): shutil.copy(os.path.join(ROOT, f'ph-{st}', 'audio', f), os.path.join(AUD, f))
     if stage == 3: shutil.copy(os.path.join(ROOT, 'ph-2', 'audio', 's-k.mp3'), os.path.join(AUD, 's-ck.mp3'))  # ck đọc /k/
+    if stage == 4: shutil.move(os.path.join(AUD, 's-q.mp3'), os.path.join(AUD, 's-qu.mp3'))  # chữ qu đọc /kw/
     lesson_f = os.path.join(PACK, 'lesson.json')
     lesson = json.load(open(lesson_f, encoding='utf-8'))
     for b in lesson['blends']:
-        x, t = blend(b['w'])
+        x, t = blend(b.get('g') or b['w'])
         save(x, os.path.join(AUD, f'b-{b["w"]}.mp3'))
         b['t'] = t
     json.dump(lesson, open(lesson_f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     trim_silence()
-    cut_words = ['tas'] if stage == 1 else [n[k] for n in lesson['nonsense'] for k in ('w', 'd')]  # kể cả đáp án nhiễu (bé bấm nghe)
+    cut_words = ['tas'] if stage == 1 else [(n[k], n.get('g' if k == 'w' else 'dg')) for n in lesson['nonsense'] for k in ('w', 'd')]  # kể cả đáp án nhiễu (bé bấm nghe)
     for w in cut_words:  # từ vô nghĩa đọc bằng đúng các âm đã đạt
-        x, _ = blend(w)
+        w, units = (w, None) if isinstance(w, str) else w
+        x, _ = blend(units or w)
         save(np.concatenate([np.zeros(int(0.06 * SR), dtype=np.float32), x, np.zeros(int(0.06 * SR), dtype=np.float32)]), os.path.join(AUD, f'w-{w}.mp3'))
     import qa.phonics_sounds as Q
     bad = Q.check_all(AUD, letters)

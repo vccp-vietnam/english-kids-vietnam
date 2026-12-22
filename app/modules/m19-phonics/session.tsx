@@ -16,7 +16,7 @@ const SEP = '|';
 /** Câu ôn cho từng âm: nghe âm chọn chữ → nghe âm chọn hình → nghe từ ghép chọn hình (khi đủ âm) hoặc nói từ. */
 export function reviewActivities(sounds: string[], lesson: PLesson, learned: string[]): Activity[] {
   const by = new Map(lesson.letters.map((l) => [l.l, l]));
-  const blends = lesson.blends.filter((b) => [...b.w].every((c) => learned.includes(c)));
+  const blends = lesson.blends.filter((b) => (b.g ?? [...b.w]).every((c) => learned.includes(c)));
   return sounds.map((x, i): Activity => {
     const L = by.get(x)!;
     const pool = lesson.letters.filter((o) => o.l !== x && learned.includes(o.l));
