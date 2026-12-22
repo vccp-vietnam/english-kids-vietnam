@@ -1,7 +1,7 @@
 # M11 · Toán tiếng Anh (Mảng C) — `m11-v0.2` (đã duyệt 14/12, có trên bản chính)
 
 Đảo Toán 6 vùng, Mầm non → lớp 5, mỗi vùng một bài mẫu. Bài chạy bằng **trình 7 bước của M10** (`LessonPlayer`), nội dung là gói M4 (`content/math/`).
-Cần: M1, M2, M4, M6, M7, M10. Trang thử: `/beta/lab/m11/` · Mã: `app/modules/m11-math/` · Thử tự động: `tests/m11-math.test.ts`
+Cần: M1, M2, M4, M6, M7, M10. Mã: `app/modules/m11-math/` · Thử tự động: `tests/m11-math.test.ts`
 
 ## Khung chương trình (v0.2, anh yêu cầu 13/12)
 Dựng lại theo khung mạch chủ đề của bộ sách Toán – Tiếng Anh "I learn Maths" anh chọn: **Numbers · Calculations · Fractions & decimals · Shapes & patterns · Measures · Time · Position & movement · Graphs & data**. Mỗi lớp (Mầm non → lớp 5) có danh sách chủ đề theo từng mạch (`CURRICULUM` trong `curriculum.ts`); kiến thức từng chủ đề vẫn khớp bài Toán Kết nối tri thức trên lớp. Chỉ dùng khung chủ đề, không chép nội dung sách. Chủ đề chưa có bài hiện "soon".

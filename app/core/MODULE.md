@@ -1,7 +1,7 @@
 # M1 · Lõi — `m01-v1.0` (đã duyệt, đóng băng 12/12/2026)
 
 Phần móng chạy ngầm cho mọi module. Không cần module nào trước.
-Trang thử: `/beta/lab/m01/` · Mã: `app/core/` · Thử tự động: `tests/core.test.ts`
+ Mã: `app/core/` · Thử tự động: `tests/core.test.ts`
 
 ## Danh sách hàm cố định (module khác chỉ dùng `import … from 'app/core'`)
 
