@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 16449 file, 449 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 16939 file, 450 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -391,6 +391,7 @@
 | 0.67 | content/preschool/k-food/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/preschool/k-me/audio/title.mp3 | me | made |
 | 0.68 | content/english/g5-u14-staying-healthy/audio/d2.mp3 | i do morning exercise and take a walk | i do morning exercise every day |
+| 0.68 | content/english/g4-u10-summer-holiday/audio/n4.mp3 | i swam and ate seafood | i swam in eight c food |
 | 0.69 | content/library/vn-my-chau/audio/q2.mp3 | what did do | what did chong tui do |
 | 0.69 | content/english/g1-u11-bus-stop/audio/m1o1.mp3 | a boy and a girl please | a boy and eight girls a blaze |
 | 0.70 | content/english/g3-u20-at-the-zoo/audio/s4.mp3 | it's eating | it's running |
