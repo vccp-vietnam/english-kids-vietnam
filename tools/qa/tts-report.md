@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 18661 file, 464 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 18680 file, 464 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -423,6 +423,7 @@
 | 0.71 | content/english/g4-u14-daily-activities/audio/s2.mp3 | i walk the dog | i make the bed |
 | 0.71 | content/english/g5-u15-our-health/audio/w-a-cold.mp3 | a cold | get cold |
 | 0.71 | content/english/g5-u20-summer-holiday/audio/w-phu-quoc-island.mp3 | phu quoc island | fuquak island |
+| 0.71 | content/library/h-hello/audio/l05.mp3 | hi leo | ties leo |
 | 0.71 | content/library/so-vietnam/audio/title.mp3 | my country | my country vietnam |
 | 0.71 | content/math/m-g2-metres-money/audio/q-fi-1.mp3 | one m | one meter |
 | 0.71 | content/math/m-g5-cubes-cuboids/audio/d3.mp3 | and a cuboid | and a cube by it |
@@ -436,7 +437,6 @@
 | 0.73 | content/english/g5-u12-tet-holiday/audio/p-yellow.mp3 | yellow | hello |
 | 0.73 | content/english/g5-u15-our-health/audio/w-earache.mp3 | earache | you're ache |
 | 0.73 | content/english/g5-u20-summer-holiday/audio/p-she-ll.mp3 | she'll | sheil |
-| 0.73 | content/library/h-hello/audio/l06.mp3 | hi pu | hi poo |
 | 0.73 | content/library/hansel-gretel/audio/w-oven.mp3 | oven | love in |
 | 0.73 | content/library/honest-woodcutter/audio/w-greedy.mp3 | greedy | grady |
 | 0.73 | content/library/k-hide-seek/audio/w-under.mp3 | under | zonder |
@@ -445,7 +445,6 @@
 | 0.73 | content/library/n-busy-ants/audio/w-carry.mp3 | carry | carrie |
 | 0.73 | content/library/pl-eiffel/audio/w-steps.mp3 | steps | stapsa |
 | 0.73 | content/library/pp-van-gogh/audio/w-yellow.mp3 | yellow | hello |
-| 0.73 | content/library/r-beach/audio/q1.mp3 | where are pu and lucky | wear a poo and luckies |
 | 0.73 | content/library/r-i-see/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/library/r-where-pu/audio/w-under.mp3 | under | zonder |
 | 0.73 | content/library/s-ants/audio/w-carry.mp3 | carry | carrie |
@@ -458,6 +457,7 @@
 | 0.73 | content/math/m-g2-divide-2-5/audio/w-each.mp3 | each | we each |
 | 0.73 | content/math/m-g2-regrouping/audio/w-carry.mp3 | carry | carrie |
 | 0.73 | content/math/m-g5-ratio/audio/w-ratio.mp3 | ratio | eratia |
+| 0.73 | content/phonics/ph-4/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/preschool/k-colours/audio/w-yellow.mp3 | yellow | hello |
 | 0.74 | content/english/g4-u20-summer-camp/audio/w-counselor.mp3 | counselor | councillor |
 | 0.74 | content/library/red-hen/audio/l15.mp3 | me me me | mi mei meis |
