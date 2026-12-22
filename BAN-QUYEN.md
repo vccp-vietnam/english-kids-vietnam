@@ -28,6 +28,7 @@ Mã phát hành, tranh và gói nội dung có gắn dấu ấn nhận diện Vi
 |---|---|---|
 | Giọng đọc Kokoro-82M (sinh file MP3) | hexgrad | Apache 2.0 |
 | Phông chữ Baloo 2, Nunito (qua @fontsource) | Ek Type; Vernon Adams và cộng sự | SIL Open Font License 1.1 |
+| Noto Color Emoji (rút gọn, `app/ui/emoji.woff2`) | Google Inc. | SIL Open Font License 1.1 |
 | Preact | Jason Miller và cộng sự | MIT |
 | idb | Jake Archibald | ISC |
 | jsQR | Cozmo | Apache 2.0 |

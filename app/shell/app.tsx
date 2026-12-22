@@ -206,5 +206,6 @@ function InAppBannerWhenSetUp() {
   // Tắt màn hình không đổi màn hình nên bài nghe nền vẫn phát tiếp.
   on('route:changed', () => stopAll());
   if (import.meta.env.PROD) registerOffline();
+  if (/Android/.test(navigator.userAgent)) document.documentElement.classList.add('android'); // máy cũ thiếu emoji mới: dùng phông kèm app (ui/emoji.css)
   render(<><NotOriginalBanner />{isEmbedded() && <InAppBannerWhenSetUp />}<App info={info} /></>, document.getElementById('app')!);
 })();
