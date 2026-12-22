@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 18696 file, 447 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 24063 file, 485 file khớp dưới 0.75 (cần nghe lại). Còn 2322 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -55,6 +55,7 @@
 | 0.29 | content/english/g4-u7-timetables/audio/d2.mp3 | ok what subjects do you have today | i have maths english and art |
 | 0.29 | content/english/g4-u11-my-home/audio/s3.mp3 | i live in a big flat | what's it like |
 | 0.29 | content/english/g5-u12-tet-holiday/audio/d6.mp3 | we eat pickled onions and candied fruit | i make banchung with my grandma |
+| 0.29 | content/tutor/g5-u15/v/8cc484f4.mp3 | huh huh huh | cause cause cause cause |
 | 0.30 | content/english/g5-u12-tet-holiday/audio/d3.mp3 | we buy a kumquat tree every year | do you get lucky money |
 | 0.30 | content/english/g4-u15-family-weekend/audio/d3.mp3 | we go camping we sleep in a tent | what does your father do on sundays |
 | 0.30 | content/english/g5-u12-tet-holiday/audio/d4.mp3 | do you make banh chung | yes i do and i wear new clothes |
@@ -85,11 +86,25 @@
 | 0.33 | content/library/pp-mandela/audio/w-law.mp3 | law | lie |
 | 0.33 | content/library/r-where-pu/audio/w-in.mp3 | in | then |
 | 0.33 | content/library/vn-toad-sky/audio/w-bee.mp3 | bee | b b |
+| 0.33 | content/tutor/g5-u11/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u12/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u13/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u14/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u15/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u16/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u17/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u18/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u19/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u2/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u20/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u3/v/8b864c91.mp3 | ha ha | it was fun |
 | 0.35 | content/english/g1-u12-lake/audio/d3.mp3 | i see a duck | the leave falls |
 | 0.35 | content/english/g4-u15-family-weekend/audio/d6.mp3 | my mom goes shopping on saturdays | we go camping |
 | 0.36 | content/english/g4-u15-family-weekend/audio/d4.mp3 | what does your father do on sundays | he goes fishing |
 | 0.36 | content/english/g4-u6-school-facilities/audio/s3.mp3 | yes there is i play the piano there | there's a music room |
 | 0.36 | content/math/m-g2-kg-litres/audio/w-litre.mp3 | litre | leader |
+| 0.36 | content/tutor/g5-u1/v/8b864c91.mp3 | ha ha | you're a fool |
+| 0.36 | content/tutor/g5-u10/v/8b864c91.mp3 | ha ha | you're a fool |
 | 0.38 | content/english/g1-u14-toy-shop/audio/s3.mp3 | two robots please | i like the turtle |
 | 0.38 | content/english/g4-u6-school-facilities/audio/s2.mp3 | is there a music room at your school | yes there is |
 | 0.38 | content/english/g3-u20-at-the-zoo/audio/d2.mp3 | it's an elephant it's walking | it's a monkey |
@@ -105,9 +120,12 @@
 | 0.40 | content/library/s-tides/audio/w-bulge.mp3 | bulge | balls |
 | 0.40 | content/library/so-helpers/audio/w-cook.mp3 | cook | cucket |
 | 0.40 | content/library/vn-thach-sanh/audio/w-eagle.mp3 | eagle | legal |
+| 0.40 | content/tutor/g5-u17/v/603aea02.mp3 | ha | huh |
+| 0.40 | content/tutor/g5-u3/v/e018543b.mp3 | thai | i |
 | 0.41 | content/english/g1-u15-football-match/audio/s1.mp3 | point to your foot | if football |
 | 0.42 | content/english/g5-u14-staying-healthy/audio/d3.mp3 | how often do you take a walk | do you eat fast food |
 | 0.42 | content/english/g5-u15-our-health/audio/d3.mp3 | do you have a fever | you should go to the dentist |
+| 0.42 | content/tutor/g5-u19/v/753860e4.mp3 | a citadel | i sit down |
 | 0.42 | content/english/g5-u13-special-days/audio/d4.mp3 | i'll have a party with my cousins | i'll give my teacher some flowers |
 | 0.43 | content/english/g4-u12-jobs/audio/s4.mp3 | she works at the hospital near my house | she works in an office |
 | 0.43 | content/english/g1-u12-lake/audio/s3.mp3 | water please | i look at the lake |
@@ -161,6 +179,9 @@
 | 0.50 | content/library/s-tides/audio/w-pull.mp3 | pull | well |
 | 0.50 | content/library/sch-school-play/audio/w-stage.mp3 | stage | stay in |
 | 0.50 | content/math/m-g4-seconds-centuries/audio/w-second.mp3 | second | two nd |
+| 0.50 | content/tutor/g5-u1/v/54b9fede.mp3 | oh | though |
+| 0.50 | content/tutor/g5-u11/v/54b9fede.mp3 | oh | though |
+| 0.50 | content/tutor/g5-u4/v/67343942.mp3 | oh | though |
 | 0.52 | content/english/g3-u18-playing-doing/audio/s2.mp3 | i'm writing a letter | i'm reading |
 | 0.52 | content/english/g3-u19-outdoor/audio/s2.mp3 | he's riding a horse | he's cycling |
 | 0.52 | content/english/g3-u20-at-the-zoo/audio/d4.mp3 | it's eating leaves | it's climbing |
@@ -175,6 +196,7 @@
 | 0.55 | content/english/g5-u15-our-health/audio/s2.mp3 | i have sore eyes and a cold | i have a sore throat |
 | 0.56 | content/english/g1-u14-toy-shop/audio/d1.mp3 | look a big toy shop | look a teddy bear |
 | 0.56 | content/english/g5-u3-foreign-friends/audio/p-malaysian.mp3 | malaysian | emolation |
+| 0.56 | content/tutor/g5-u15/v/735afb21.mp3 | doctor doctor | dr dr |
 | 0.56 | content/library/vn-ly-ong-trong/audio/title.mp3 | the giant | li aung chang the giant |
 | 0.56 | content/english/g4-u10-summer-holiday/audio/d4.mp3 | i swam and built a sandcastle | i swam in the sea |
 | 0.57 | content/english/g4-u6-school-facilities/audio/s1.mp3 | there's a library next to my classroom | is there a library |
@@ -210,6 +232,9 @@
 | 0.57 | content/math/m-k-count10/audio/w-six.mp3 | six | sexa |
 | 0.57 | content/phonics/ph-3/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/preschool/k-numbers/audio/w-six.mp3 | six | sexa |
+| 0.57 | content/tutor/g5-u12/v/31976b14.mp3 | an ao dai | and i'll die |
+| 0.57 | content/tutor/g5-u14/v/8e420701.mp3 | nuts | not |
+| 0.57 | content/tutor/g5-u16/v/68e6c545.mp3 | brr | the ruhr |
 | 0.58 | content/english/g1-u14-toy-shop/audio/d3.mp3 | a tiger and a turtle | i see a turtle too |
 | 0.58 | content/english/g3-u19-outdoor/audio/s4.mp3 | yes she is | is she skating |
 | 0.58 | content/english/g4-u7-timetables/audio/d4.mp3 | i have vietnamese science and history | i have it on tuesdays and thursdays |
@@ -384,10 +409,15 @@
 | 0.67 | content/preschool/k-body/audio/w-ears.mp3 | ears | deers |
 | 0.67 | content/preschool/k-food/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/preschool/k-me/audio/title.mp3 | me | made |
+| 0.67 | content/tutor/brain/v/663437af.mp3 | ok | okay |
+| 0.67 | content/tutor/g5-u12/v/a701d1b2.mp3 | tet | ted |
+| 0.67 | content/tutor/g5-u17/v/ab2b3eb6.mp3 | a hare | i hear |
+| 0.67 | content/tutor/g5-u19/v/e38d6359.mp3 | hue | hui |
 | 0.68 | content/english/g5-u14-staying-healthy/audio/d2.mp3 | i do morning exercise and take a walk | i do morning exercise every day |
 | 0.68 | content/english/g4-u10-summer-holiday/audio/n4.mp3 | i swam and ate seafood | i swam in eight c food |
 | 0.69 | content/library/vn-my-chau/audio/q2.mp3 | what did do | what did chong tui do |
 | 0.69 | content/english/g1-u11-bus-stop/audio/m1o1.mp3 | a boy and a girl please | a boy and eight girls a blaze |
+| 0.69 | content/tutor/g5-u19/v/e124af2d.mp3 | phong nha cave | fongmya cave |
 | 0.70 | content/english/g3-u20-at-the-zoo/audio/s4.mp3 | it's eating | it's running |
 | 0.70 | content/english/g4-u13-appearance/audio/d1.mp3 | who's that girl in the photo | who's that girl |
 | 0.70 | content/english/g2-u11-playground/audio/r1.mp3 | hi i'm bi | ties i'm by |
@@ -408,6 +438,9 @@
 | 0.71 | content/library/so-vietnam/audio/title.mp3 | my country | my country vietnam |
 | 0.71 | content/math/m-g2-metres-money/audio/q-fi-1.mp3 | one m | one meter |
 | 0.71 | content/math/m-g5-cubes-cuboids/audio/d3.mp3 | and a cuboid | and a cube by it |
+| 0.71 | content/tutor/g5-u10/v/c7cda952.mp3 | hoan kiem lake | juan tiam lake |
+| 0.71 | content/tutor/g5-u18/v/70d193a0.mp3 | a ferry | a fairy |
+| 0.71 | content/tutor/g5-u20/v/66b56579.mp3 | phu quoc island | fuquak island |
 | 0.72 | content/english/g4-u14-daily-activities/audio/s3.mp3 | what does your sister do | what does he do |
 | 0.72 | content/english/g3-u17-our-toys/audio/d3.mp3 | does your sister have a unicorn | does your brother have a robot |
 | 0.72 | content/library/vn-trang-quynh/audio/q2.mp3 | what did cook | what did chongqing cook |
@@ -442,8 +475,13 @@
 | 0.73 | content/math/m-g5-ratio/audio/w-ratio.mp3 | ratio | eratia |
 | 0.73 | content/phonics/ph-4/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/preschool/k-colours/audio/w-yellow.mp3 | yellow | hello |
+| 0.73 | content/tutor/g5-u1/v/69eb0a7d.mp3 | a pet | le pet |
+| 0.73 | content/tutor/g5-u15/v/ce32702c.mp3 | a cut | or cut |
+| 0.73 | content/tutor/g5-u4/v/416b7bc2.mp3 | skip | skipper |
 | 0.74 | content/english/g4-u20-summer-camp/audio/w-counselor.mp3 | counselor | councillor |
 | 0.74 | content/library/red-hen/audio/l15.mp3 | me me me | mi mei meis |
+| 0.74 | content/tutor/g5-u1/v/c3609ace.mp3 | it is easy | it is icy |
+| 0.74 | content/tutor/g5-u15/v/c3609ace.mp3 | it is easy | it is icy |
 | 0.74 | content/english/g5-u13-special-days/audio/s4.mp3 | i'll have dinner with my family | i'll go to the park with my family |
 | 0.74 | content/english/g5-u13-special-days/audio/d1.mp3 | when is children's day pu | when is teacher's day |
 | 0.74 | content/library/don-quixote/audio/title.mp3 | and the windmills | don quixote and the windmills |
