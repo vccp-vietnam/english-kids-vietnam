@@ -42,7 +42,7 @@ export function FindV({ a, ctx }: { a: Find; ctx: Ctx }) {
   const play = (m?: Media) => (m ? playClip(ctx.resolve(m)).catch(() => {}) : Promise.resolve());
   const ask = () => play(want.ask.audio);
   // Nút nổi 'Ask' che góc dưới của cảnh: ẩn trong lúc chơi (dùng chung lớp với trò đi chợ)
-  useEffect(() => { document.body.classList.add('in-shop'); return () => { document.body.classList.remove('in-shop'); timers.current.forEach(clearTimeout); stopClip(); }; }, []);
+  useEffect(() => { document.body.classList.add('in-shop'); return () => { document.body.classList.remove('in-shop'); seq.current++; timers.current.forEach(clearTimeout); stopClip(); }; }, []);
   useEffect(() => { setHit(''); setBad(''); setRWrong(0); busy.current = false; const id = setTimeout(ask, 350); return () => clearTimeout(id); }, [n]);
   const tap = (word: string, audio?: Media) => {
     if (hit) return;
@@ -65,7 +65,7 @@ export function FindV({ a, ctx }: { a: Find; ctx: Ctx }) {
       <div class="ask glass">
         <img class="guide" src={`${import.meta.env.BASE_URL}img/${ctx.guide === 'pu' ? 'pu' : 'sam'}.svg`} alt="" />
         <div class="txt">{ctx.showText ? want.ask.text : '👂 Listen and find!'}</div>
-        <button class="btn spk" aria-label="Nghe lại" onClick={ask}>🔊</button>
+        <button class="btn spk" aria-label="Nghe lại" onClick={() => { seq.current++; busy.current = false; setBad(''); void ask(); }}>🔊</button>
       </div>
       <svg class="find-scene" viewBox="0 0 360 430" data-want={want.word}>
         <Zoo />

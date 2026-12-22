@@ -1,6 +1,6 @@
 /** Bé đọc lại từng câu của trang truyện (mục 16): micro nghe, tô từ đúng/chưa đúng, đọc tốt cả trang thì được thưởng. Không lưu giọng. */
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { sfx } from '../m02-audio';
+import { pause, sfx, stopClip } from '../m02-audio';
 import * as Speech from '../m03-speech';
 import { cheerRight, cheerWrong } from '../m19-cheer/cheer';
 import { MiniFireworks } from '../m19-cheer/fx';
@@ -41,6 +41,7 @@ export function ReadAloud(p: { lines: string[]; level: 'kinder' | 'easy' | 'norm
     if (!scored || stars >= 2) void cheerRight();
   };
   const go = async () => {
+    stopClip(); pause(); // ngắt giọng mẫu / giọng truyện: micro chỉ được nghe bé
     if (!scored) {
       if (live) return;
       setLive(true); sfx('cham');

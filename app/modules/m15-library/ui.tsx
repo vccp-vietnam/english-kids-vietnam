@@ -245,6 +245,9 @@ export function StoryReader(props: { child: Child; storyId: string; onExit: () =
       {pg && (
         <div class="pg glass">
           <div class="pic"><SceneView scene={pg.scene} art={pg.art} active={playing} /></div>
+          {READ_ALOUD.includes(st.id) && (reading === page
+            ? <ReadAloud key={page} lines={pg.lines.map((l) => l.en)} level={levelOf(st.level)} hear={hearLine} onClose={() => { Audio.stopClip(); turn(page + 1); }} />
+            : <button class="btn pink ra-go" onClick={() => { Audio.pause(); Audio.sfx('cham'); follow.current = false; setReading(page); }}>🎤 My turn to read</button>)}
           <div class={`lines ${text && reading !== page ? '' : 'hide'}`}>
             {pg.lines.map((l, li) => {
               const idx = items.findIndex((it) => it.page === page && it.line === li);
@@ -252,9 +255,6 @@ export function StoryReader(props: { child: Child; storyId: string; onExit: () =
               return <Line text={l.en} vi={l.vi} who={l.who} active={active} showVi={vi} word={active ? curWord : -1} onTap={() => playFrom(idx)} />;
             })}
           </div>
-          {READ_ALOUD.includes(st.id) && (reading === page
-            ? <ReadAloud key={page} lines={pg.lines.map((l) => l.en)} level={levelOf(st.level)} hear={hearLine} onClose={() => { Audio.stopClip(); turn(page + 1); }} />
-            : <button class="btn pink ra-go" onClick={() => { Audio.pause(); Audio.sfx('cham'); follow.current = false; setReading(page); }}>🎤 My turn to read</button>)}
           {!text && reading !== page && <p class="muted listen-hint">👂 Listen and look!</p>}
         </div>
       )}
