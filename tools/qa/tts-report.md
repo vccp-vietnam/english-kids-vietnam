@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 17448 file, 456 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 17775 file, 464 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -108,6 +108,7 @@
 | 0.40 | content/english/g2-u6-farm/audio/ps-six.mp3 | six | x x s x |
 | 0.40 | content/english/g3-u2-our-names/audio/w-mai.mp3 | mai | my |
 | 0.40 | content/english/g3-u3-our-friends/audio/w-who.mp3 | who | ew |
+| 0.40 | content/english/g4-u5-things-we-can-do/audio/w-sew.mp3 | sew | so |
 | 0.40 | content/library/aladdin/audio/w-genie.mp3 | genie | jenny |
 | 0.40 | content/library/r-count/audio/w-two.mp3 | two | do |
 | 0.40 | content/library/s-tides/audio/w-bulge.mp3 | bulge | balls |
@@ -130,6 +131,7 @@
 | 0.44 | content/english/g2-u9-grocery-store/audio/p-juice.mp3 | juice | jews |
 | 0.44 | content/english/g3-u13-my-house/audio/p-the.mp3 | the | though |
 | 0.44 | content/english/g4-u10-summer-holiday/audio/d2.mp3 | i was on an island | i was at the beach |
+| 0.44 | content/english/g4-u12-jobs/audio/w-judge.mp3 | judge | july |
 | 0.44 | content/english/g5-u8-in-our-classroom/audio/w-wall.mp3 | wall | while |
 | 0.44 | content/library/n-camouflage/audio/w-spot.mp3 | spot | smart |
 | 0.44 | content/library/pl-colosseum/audio/w-rome.mp3 | rome | realm |
@@ -215,6 +217,7 @@
 | 0.57 | content/english/g3-u2-our-names/audio/w-six.mp3 | six | sexa |
 | 0.57 | content/english/g4-u4-birthday-party/audio/p-six.mp3 | six | sexa |
 | 0.57 | content/english/g5-u3-foreign-friends/audio/w-thai.mp3 | thai | tie |
+| 0.57 | content/english/g5-u4-free-time/audio/w-knit.mp3 | knit | net |
 | 0.57 | content/library/an-little-chick/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/library/henny-penny/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/library/jack-beanstalk/audio/w-hen.mp3 | hen | hand |
@@ -253,8 +256,11 @@
 | 0.60 | content/english/g4-u13-appearance/audio/w-mouth.mp3 | mouth | mouse |
 | 0.60 | content/english/g4-u14-daily-activities/audio/w-sponge.mp3 | sponge | spun |
 | 0.60 | content/english/g4-u15-family-weekend/audio/s2.mp3 | no we go boating | we go swimming |
+| 0.60 | content/english/g4-u19-animal-world/audio/w-bee.mp3 | bee | bye bye |
 | 0.60 | content/english/g5-u15-our-health/audio/k-aches.mp3 | aches | makes |
+| 0.60 | content/english/g5-u17-stories/audio/w-genie.mp3 | genie | janie |
 | 0.60 | content/english/g5-u18-transport/audio/w-ferry.mp3 | ferry | sorry |
+| 0.60 | content/english/g5-u18-transport/audio/w-seat.mp3 | seat | see it |
 | 0.60 | content/english/g5-u20-summer-holiday/audio/p-we-ll.mp3 | we'll | wheel |
 | 0.60 | content/library/g1-garden/audio/w-bee.mp3 | bee | bye bye |
 | 0.60 | content/library/n-caterpillar/audio/w-leaf.mp3 | leaf | belief |
@@ -276,6 +282,7 @@
 | 0.61 | content/english/g2-u12-cafe/audio/w-menu.mp3 | menu | amend you |
 | 0.61 | content/english/g2-u13-maths-class/audio/k-numbers-16-20.mp3 | numbers sixteen twenty | numbers one thousand six hundred and twenty |
 | 0.61 | content/english/g3-u17-our-toys/audio/s4.mp3 | i have two skateboards | i have two planes |
+| 0.61 | content/english/g5-u16-seasons/audio/w-mittens.mp3 | mittens | metons |
 | 0.61 | content/math/m-g1-pictograms/audio/w-fewest.mp3 | fewest | viewist |
 | 0.62 | content/library/vn-weigh-elephant/audio/q2.mp3 | what did mark | what did lu and tei ving mark |
 | 0.62 | content/english/g5-u11-family-time/audio/s1.mp3 | what did you do on sunday | what did your family do last weekend |
@@ -335,6 +342,7 @@
 | 0.67 | content/english/g4-u20-summer-camp/audio/w-canoe.mp3 | canoe | can you |
 | 0.67 | content/english/g4-u3-my-week/audio/w-p-e.mp3 | p e | p a |
 | 0.67 | content/english/g4-u7-timetables/audio/w-p-e.mp3 | p e | p a |
+| 0.67 | content/english/g5-u12-tet-holiday/audio/w-ao-dai.mp3 | ao dai | ow die |
 | 0.67 | content/english/g5-u13-special-days/audio/s3.mp3 | what will you do on thanksgiving | what will you do |
 | 0.67 | content/english/g5-u15-our-health/audio/p-bed.mp3 | bed | bad |
 | 0.67 | content/english/g5-u8-in-our-classroom/audio/p-tin.mp3 | tin | ten |
