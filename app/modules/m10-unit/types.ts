@@ -52,7 +52,7 @@ export const PRAISE: Record<1 | 2 | 3, string[]> = {
 
 /** Bước còn yếu: điểm dưới 0.6 (gợi ý ôn). */
 export function weakSteps(scores: Record<string, number>, steps: Step[]): Step[] {
-  return steps.filter((s) => s.activities?.some((a) => a.type !== 'flashcard') && (scores[s.kind] ?? 1) < 0.6);
+  return steps.filter((s) => s.activities?.some((a) => a.type !== 'flashcard' && a.type !== 'read') && (scores[s.kind] ?? 1) < 0.6);
 }
 
 /** Biến lời thoại của vai con chọn thành hoạt động nói theo (nhập vai). */

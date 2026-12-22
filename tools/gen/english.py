@@ -71,16 +71,51 @@ def parse(path):
             continue
         if line.startswith('## '):
             n, title, vi, emoji, sl = [x.strip() for x in line[3:].split('|')]
-            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': [], 'L': [], 'Q': [], 'M': []}
+            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': [], 'L': [], 'Q': [], 'M': [], 'RQ': []}
             units.append(cur)
             continue
         k, _, v = line.partition(':')
         k, v = k.strip(), v.strip()
-        if k in ('D', 'F', 'S', 'G', 'L', 'Q', 'M'):
+        if k in ('D', 'F', 'S', 'G', 'L', 'Q', 'M', 'RQ'):
             cur[k].append(v)
         else:
             cur[k] = v
     return units
+
+
+def reading_writing(u, say, words):
+    """Bước Đọc hiểu (RD: tên bài | hình | câu = nghĩa | ...; RQ: câu hỏi | nghĩa câu hỏi | lựa chọn / ... | đáp án)
+    và bước Viết (WL: từ ghép chữ; WT: từ nghe rồi gõ; WF: câu khung ___ > từ; ...). Unit không khai thì không có."""
+    steps = []
+    pic = {w['word']: w['img'] for w in words}
+    mean = {w['word']: w['vi'] for w in words}
+    if u.get('RD'):
+        title, img, *sents = [x.strip() for x in u['RD'].split('|')]
+        S = []
+        for i, s in enumerate(sents):
+            en, _, vi = [x.strip() for x in s.partition('=')]
+            S.append({'text': en, 'vi': vi, 'audio': say(en, speed=0.75, name=f'r{i + 1}')})
+        acts = [{'id': 'rd-1', 'type': 'read', 'prompt': 'Listen and read.', 'promptVi': 'Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.', 'title': title, 'img': img, 'sentences': S}]
+        acts += [{'id': f'ra-{i + 1}', 'type': 'speak', 'silent': True, 'prompt': 'Read aloud.', 'promptVi': 'Con tự đọc to câu này.', 'say': s['text'], 'audio': s['audio']} for i, s in enumerate(S)]
+        text = ' '.join(s['text'] for s in S)
+        for i, q in enumerate(u.get('RQ', [])):
+            ask, ask_vi, ch, ans = [x.strip() for x in q.split('|')]
+            acts.append({'id': f'rq-{i + 1}', 'type': 'choice', 'prompt': ask, 'promptVi': ask_vi, 'audio': say(ask, speed=0.8, name=f'q{i + 1}'), 'passage': text,
+                         'choices': [{'text': c.strip()} for c in ch.split('/')], 'answer': int(ans)})
+        steps.append({'kind': 'reading', 'icon': '📖', 'title': 'Reading', 'vi': 'Đọc hiểu', 'activities': acts})
+    acts = []
+    for mode, key in (('letters', 'WL'), ('type', 'WT')):
+        for w in [x.strip() for x in u.get(key, '').split(',') if x.strip()]:
+            acts.append({'id': f'w{mode[0]}-{slug(w)}', 'type': 'write', 'mode': mode, 'word': w, 'vi': mean[w], 'img': pic[w], 'audio': 'audio/w-' + slug(w) + '.mp3',
+                         **({'prompt': 'Spell the word.', 'promptVi': 'Nghe rồi ghép chữ thành từ.'} if mode == 'letters'
+                            else {'prompt': 'Listen and type.', 'promptVi': 'Nghe rồi gõ từ.'})})
+    for i, f in enumerate([x.strip() for x in u.get('WF', '').split(';') if x.strip()]):
+        frame, w = [x.strip() for x in f.split('>')]
+        acts.append({'id': f'wf-{i + 1}', 'type': 'write', 'mode': 'type', 'word': w, 'vi': mean[w], 'img': pic[w], 'frame': frame,
+                     'prompt': 'Look and write.', 'promptVi': 'Nhìn hình, viết từ còn thiếu.'})
+    if acts:
+        steps.append({'kind': 'writing', 'icon': '✏️', 'title': 'Writing', 'vi': 'Tập viết', 'activities': acts})
+    return steps
 
 
 def build(g, u):
@@ -244,6 +279,7 @@ def build(g, u):
         {'kind': 'patterns', 'icon': '💬', 'title': 'Talk', 'vi': 'Mẫu câu', **({'scene': scene} if scene else {}), 'dialogue': dialog, 'activities': talk},
         {'kind': 'phonics', 'icon': '🔤', 'title': 'Sounds', 'vi': ptitle, 'note': pnote, 'activities': phon},
         {'kind': 'speak', 'icon': '🎤', 'title': 'Speak', 'vi': 'Thử thách nói', 'activities': speak},
+        *reading_writing(u, say, W),
         {'kind': 'game', 'icon': '🎲', 'title': 'Game', 'vi': 'Trò chơi ôn tập', 'activities': game},
     ]
     lesson = {'id': f"{g}-u{u['n']}", 'strand': 'B', 'grade': g, 'unit': u['n'], 'title': u['title'], 'titleVi': u['vi'], 'emoji': u['emoji'],

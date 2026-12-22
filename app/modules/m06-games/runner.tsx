@@ -42,7 +42,7 @@ export function Runner(p: RunnerProps) {
       results.current.push({ id: a.id, type: a.type, firstTry, tries, missedWords });
       // Khen bằng giọng (mục 6): chờ đọc xong (tối đa ~1,8 giây) rồi mới sang câu sau, để giọng không bị cắt.
       let wait: Promise<unknown> = Promise.resolve();
-      if (a.type !== 'flashcard') {
+      if (a.type !== 'flashcard' && a.type !== 'read') {
         const c = cheerRight();
         setCheer({ text: c.text, star: c.star }); setTimeout(() => setCheer(null), 1400);
         wait = Promise.race([c.spoken, new Promise((r) => setTimeout(r, 1800))]);

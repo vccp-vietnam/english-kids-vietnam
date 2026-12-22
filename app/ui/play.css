@@ -221,3 +221,19 @@ body.in-shop .ask-mia { display: none; }
 .stall { gap: 6px; } .stall .opt { min-height: 58px; padding: 4px 3px; } .stall .opt .emo { font-size: 36px; }
 .basket { min-height: 40px; padding: 4px 10px; font-size: 26px; }
 .stall .opt { min-height: 52px; } .stall .opt .emo { font-size: 32px; } .shop-order { padding: 4px 8px; } .shop-sold { font-size: 18px; }
+
+/* Đọc hiểu và viết (bước 5) */
+.passage { padding: 14px 16px; border-radius: 22px; font: 700 21px/1.6 var(--font-title); }
+.passage h3 { margin: 0 0 6px; color: var(--glow); text-align: center; }
+.passage span { cursor: pointer; border-radius: 8px; }
+.passage span.now { background: rgba(255,214,107,.28); }
+.passage small { display: block; margin-top: 10px; color: var(--muted); font-size: 16px; }
+.passage.small { font-size: 17px; line-height: 1.45; }
+.opts.long { grid-template-columns: 1fr; }
+.opts.long .opt { min-height: 56px; }
+.slots.letters { justify-content: center; }
+.slots.letters i { width: 40px; height: 48px; border-bottom: 4px solid var(--glass-line); display: grid; place-items: center; font: 800 30px var(--font-title); font-style: normal; }
+.slots.letters i.on { border-color: var(--lime); }
+.writebox { display: flex; gap: 8px; align-items: center; }
+.writebox input { flex: 1; min-width: 0; box-sizing: border-box; text-align: center; font: 800 32px var(--font-title); padding: 12px; border-radius: 18px; border: 2px solid var(--glass-line); background: rgba(255,255,255,.08); color: var(--text); }
+body.in-write .ask-mia { display: none; }
