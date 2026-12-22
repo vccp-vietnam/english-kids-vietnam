@@ -215,6 +215,7 @@ def build(g, u):
             GROUPS.append({'id': gid, 'name': gn, 'vi': gvi, 'img': ge, 'audio': say(gn, speed=0.8, name='k-' + slug(gn))})
     E = {w['word']: w['img'] for w in W}
     A = {w['word']: w['audio'] for w in W}
+    BYWORD = {w['word']: w for w in W}
 
     def listen(i, w, pool):
         others = [x for x in pool if x != w]
@@ -361,6 +362,16 @@ def build(g, u):
       game.append(listen(3, names[rnd.randrange(len(names))], names))
 
     speak += open_speaking(u, say)
+    # FD: con@x,y,cỡ; ... (trò Tìm hình: cảnh ghép 360×430, mỗi con là một từ trong W)
+    if u.get('FD'):
+        items = []
+        for item in u['FD'].split(';'):
+            w, pos = item.strip().split('@')
+            x, y, size = [int(v) for v in pos.split(',')]
+            text = f'Find the {w}!'
+            src = BYWORD[w]
+            items.append({'word': w, 'img': src['img'], 'audio': src['audio'], 'x': x, 'y': y, 'size': size, 'ask': {'text': text, 'audio': say(text)}})
+        game.insert(0, {'id': 'find-1', 'type': 'find', 'scene': 'zoo', 'rounds': 5, 'items': items})
     steps = [
         {'kind': 'warmup', 'icon': '🎵', 'title': 'Chant', 'vi': 'Khởi động: hát nói',
          'chant': {'audio': say('\n'.join(sound_line(x, snd) for x in chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g]), 'lines': chant, **({'imgs': [x.strip() for x in u['CI'].split('/')]} if u.get('CI') else {})}},

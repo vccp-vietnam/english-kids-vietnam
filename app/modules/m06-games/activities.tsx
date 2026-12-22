@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { playClip, sfx, stopClip } from '../m02-audio';
 import { emit } from '../../core';
+import { FindV } from './find';
 import * as Speech from '../m03-speech';
 import { shuffle, shuffleDifferent, type Activity, type Media, type PlayLevel } from './types';
 
@@ -523,6 +524,7 @@ export function ActivityView({ a, ctx }: { a: Activity; ctx: Ctx }) {
     case 'count': return <CountV key={a.id} a={a} ctx={ctx} />;
     case 'number': return <NumberV key={a.id} a={a} ctx={ctx} />;
     case 'fill': return <FillV key={a.id} a={a} ctx={ctx} />;
+    case 'find': return <FindV key={a.id} a={a} ctx={ctx} />;
     case 'shop': return <ShopV key={a.id} a={a} ctx={ctx} />;
   }
 }

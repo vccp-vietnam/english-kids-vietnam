@@ -173,7 +173,7 @@ function SettingsTab() {
       </section>
       <section class="bk-card">
         <h3>⚙️ Học tập</h3>
-        <Switch on={s.micConsent} label="Cho phép dùng micro" sub="Để con luyện nói; VietKids English không ghi âm, không lưu giọng con (NĐ 13/2023)" onChange={(v) => updateSettings({ micConsent: v })} />
+        <Switch on={s.micConsent} label="Cho phép dùng micro" sub="Để con luyện nói; VietKids English không lưu, không gửi giọng con; đọc truyện chỉ giữ tạm để con nghe lại (NĐ 13/2023)" onChange={(v) => updateSettings({ micConsent: v })} />
         <Switch on={bg} label="Nghe khi tắt màn hình" sub="Bài nghe tiếp tục phát khi khóa máy" onChange={(v) => setFlag('backgroundAudio', v)} />
         <Switch on={s.leaderboard} label="Bảng vinh danh trong nhà" sub="Mặc định tắt; chỉ so các con trong nhà" onChange={(v) => updateSettings({ leaderboard: v })} />
         <p class="bk-muted">🎤 <b>Gia sư AI Thầy Mía</b> luôn có trong mọi bài học: nút tròn "Ask" ở góc màn bài. Bố mẹ ngồi cùng con, đăng nhập Claude một lần; thầy Mía chỉ nói về đúng bài đang học. <a class="bk-link" href={TUTOR_URL} target="_blank" rel="noopener">Mở thử trang Thầy Mía</a></p>
