@@ -231,6 +231,15 @@
    "tags": [
     "talk"
    ]
+  },
+  {
+   "word": "quiz",
+   "vi": "câu đố",
+   "img": "📝",
+   "audio": "audio/w-quiz.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -261,6 +270,13 @@
    "vi": "Trong giờ học",
    "img": "🧑‍🏫",
    "audio": "audio/k-in-class.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -448,16 +464,16 @@
      "audio": "audio/w-paper-clip.mp3",
      "choices": [
       {
-       "img": "🖍️"
-      },
-      {
        "img": "📎"
       },
       {
-       "img": "✉️"
+       "img": "🤫"
+      },
+      {
+       "img": "👸"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-paper",
@@ -467,16 +483,16 @@
      "audio": "audio/w-map.mp3",
      "choices": [
       {
+       "img": "⭐"
+      },
+      {
+       "img": "✂️"
+      },
+      {
        "img": "🗺️"
-      },
-      {
-       "img": "🖊️"
-      },
-      {
-       "img": "👸"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-shapes",
@@ -486,16 +502,16 @@
      "audio": "audio/w-heart.mp3",
      "choices": [
       {
-       "img": "🧑‍🎓"
-      },
-      {
        "img": "❤️"
       },
       {
-       "img": "🔴"
+       "img": "🖌️"
+      },
+      {
+       "img": "🖍️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-talk",
@@ -505,16 +521,35 @@
      "audio": "audio/w-quiet.mp3",
      "choices": [
       {
-       "img": "📄"
+       "img": "📓"
       },
       {
        "img": "🤫"
       },
       {
-       "img": "🖊️"
+       "img": "📏"
       }
      ],
      "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-quiz.mp3",
+     "choices": [
+      {
+       "img": "📝"
+      },
+      {
+       "img": "✉️"
+      },
+      {
+       "img": "🗺️"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -624,16 +659,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🗺️"
+       "img": "📅"
       },
       {
-       "img": "📅"
+       "img": "🗺️"
       },
       {
        "img": "📓"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -662,16 +697,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "📁"
+      },
+      {
        "img": "📓"
       },
       {
        "img": "📄"
-      },
-      {
-       "img": "📁"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -681,16 +716,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🧑‍🏫"
+       "img": "🧑‍🎓"
       },
       {
        "img": "👸"
       },
       {
-       "img": "🧑‍🎓"
+       "img": "🧑‍🏫"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -700,16 +735,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "❓"
+      },
+      {
        "img": "💬"
       },
       {
        "img": "🤫"
-      },
-      {
-       "img": "❓"
       }
      ],
-     "answer": 0
+     "answer": 1
     }
    ]
   },
@@ -728,15 +763,15 @@
      "audio": "audio/p-queen.mp3",
      "choices": [
       {
-       "img": "👸",
-       "text": "queen"
-      },
-      {
        "img": "🪁",
        "text": "kite"
+      },
+      {
+       "img": "👸",
+       "text": "queen"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -746,15 +781,15 @@
      "audio": "audio/p-quiet.mp3",
      "choices": [
       {
-       "img": "🤫",
-       "text": "quiet"
-      },
-      {
        "img": "🔑",
        "text": "key"
+      },
+      {
+       "img": "🤫",
+       "text": "quiet"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -764,15 +799,15 @@
      "audio": "audio/p-key.mp3",
      "choices": [
       {
-       "img": "🔑",
-       "text": "key"
-      },
-      {
        "img": "👸",
        "text": "queen"
+      },
+      {
+       "img": "🔑",
+       "text": "key"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",

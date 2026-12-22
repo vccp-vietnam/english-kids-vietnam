@@ -204,6 +204,24 @@
    "tags": [
     "food"
    ]
+  },
+  {
+   "word": "teapot",
+   "vi": "ấm trà",
+   "img": "🫖",
+   "audio": "audio/w-teapot.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "blanket",
+   "vi": "cái chăn",
+   "img": "🛌",
+   "audio": "audio/w-blanket.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -234,11 +252,19 @@
    "vi": "Đồ ăn cắm trại",
    "img": "🍴",
    "audio": "audio/k-camp-food.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Look at the ___!",
-  "It's in the tent."
+  "It's in the tent.",
+  "Is the ___ near the ___? – No, it isn't."
  ],
  "review": "Buổi tối cùng con ngắm trời, nói \"Look at the moon / stars!\". Giả vờ đi cắm trại trong nhà: dựng lều bằng chăn, hỏi \"Where's the flashlight?\" để con đáp \"It's in the tent.\"",
  "steps": [
@@ -414,6 +440,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🫖"
+       },
+       "right": "teapot",
+       "audio": "audio/w-teapot.mp3"
+      },
+      {
+       "left": {
+        "img": "🛌"
+       },
+       "right": "blanket",
+       "audio": "audio/w-blanket.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-gear",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -421,10 +469,10 @@
      "audio": "audio/w-lantern.mp3",
      "choices": [
       {
-       "img": "🍢"
+       "img": "⭐"
       },
       {
-       "img": "🔥"
+       "img": "🪵"
       },
       {
        "img": "🏮"
@@ -440,35 +488,35 @@
      "audio": "audio/w-sky.mp3",
      "choices": [
       {
-       "img": "🦌"
-      },
-      {
-       "img": "🍞"
-      },
-      {
        "img": "🌌"
+      },
+      {
+       "img": "🍢"
+      },
+      {
+       "img": "🌭"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-animal",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-wolf.mp3",
+     "audio": "audio/w-raccoon.mp3",
      "choices": [
       {
        "img": "🌰"
       },
       {
-       "img": "🐺"
+       "img": "🦉"
       },
       {
-       "img": "🪵"
+       "img": "🦝"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-food",
@@ -478,16 +526,35 @@
      "audio": "audio/w-kebab.mp3",
      "choices": [
       {
-       "img": "🐺"
+       "img": "🏮"
       },
       {
        "img": "🍢"
       },
       {
-       "img": "⛺"
+       "img": "🔥"
       }
      ],
      "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-blanket.mp3",
+     "choices": [
+      {
+       "img": "🦌"
+      },
+      {
+       "img": "🦇"
+      },
+      {
+       "img": "🛌"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -611,16 +678,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🦝"
+      },
+      {
        "img": "🦇"
       },
       {
        "img": "🦔"
-      },
-      {
-       "img": "🦝"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -630,16 +697,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🌠"
+       "img": "🪐"
       },
       {
        "img": "🌙"
       },
       {
-       "img": "🪐"
+       "img": "🌠"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -652,13 +719,13 @@
        "img": "🌭"
       },
       {
-       "img": "🥓"
+       "img": "🍢"
       },
       {
-       "img": "🍢"
+       "img": "🥓"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -668,16 +735,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🦇"
+      },
+      {
        "img": "🦉"
       },
       {
        "img": "🦔"
-      },
-      {
-       "img": "🦇"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -687,16 +754,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🏮"
+       "img": "🧭"
       },
       {
        "img": "🔦"
       },
       {
-       "img": "🧭"
+       "img": "🏮"
       }
      ],
-     "answer": 2
+     "answer": 0
     }
    ]
   },
@@ -733,15 +800,15 @@
      "audio": "audio/p-zoo.mp3",
      "choices": [
       {
-       "img": "🦁",
-       "text": "zoo"
-      },
-      {
        "img": "🐶",
        "text": "dog"
+      },
+      {
+       "img": "🦁",
+       "text": "zoo"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -751,15 +818,15 @@
      "audio": "audio/p-dog.mp3",
      "choices": [
       {
-       "img": "🐶",
-       "text": "dog"
-      },
-      {
        "img": "🌙",
        "text": "moon"
+      },
+      {
+       "img": "🐶",
+       "text": "dog"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -769,15 +836,15 @@
      "audio": "audio/p-box.mp3",
      "choices": [
       {
-       "img": "📦",
-       "text": "box"
-      },
-      {
        "img": "🦁",
        "text": "zoo"
+      },
+      {
+       "img": "📦",
+       "text": "box"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -844,6 +911,22 @@
      "audio": "audio/s5.mp3",
      "say": "Look at the wolf!",
      "promptVi": "Nói: Nhìn con chó sói kìa!"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "⛺🔥",
+     "audio": "audio/s6.mp3",
+     "say": "Is the tent near the campfire?",
+     "promptVi": "Hỏi: Cái lều có gần lửa trại không?"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🙅",
+     "audio": "audio/s7.mp3",
+     "say": "No, it isn't.",
+     "promptVi": "Trả lời: Không, không gần"
     }
    ]
   },

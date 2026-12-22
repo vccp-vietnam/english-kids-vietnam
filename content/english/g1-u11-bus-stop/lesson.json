@@ -275,7 +275,9 @@
  "patterns": [
   "Run to the bus!",
   "I see a ___.",
-  "Wait for the bus."
+  "Wait for the bus.",
+  "He's running.",
+  "She's running."
  ],
  "review": "Ngồi chờ xe cùng con, chỉ \"bus, truck, car, taxi, bike\" để con gọi tên; hỏi \"Who is this?\" để con nói \"A boy! A woman!\". Chơi \"Run!\" và \"Stop!\" như trò đèn xanh đèn đỏ.",
  "steps": [
@@ -881,6 +883,22 @@
      "audio": "audio/s5.mp3",
      "say": "One ticket, please.",
      "promptVi": "Nói: Cho mình một vé"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🏃",
+     "audio": "audio/s6.mp3",
+     "say": "He's running.",
+     "promptVi": "Nói: Bạn trai đang chạy"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🏃‍♀️",
+     "audio": "audio/s7.mp3",
+     "say": "She's running.",
+     "promptVi": "Nói: Bạn gái đang chạy"
     }
    ]
   },

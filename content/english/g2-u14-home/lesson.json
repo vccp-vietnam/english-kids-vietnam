@@ -222,6 +222,33 @@
    "tags": [
     "bath"
    ]
+  },
+  {
+   "word": "brother",
+   "vi": "anh, em trai",
+   "img": "👦",
+   "audio": "audio/w-brother.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "sister",
+   "vi": "chị, em gái",
+   "img": "👧",
+   "audio": "audio/w-sister.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "grandmother",
+   "vi": "bà",
+   "img": "👵",
+   "audio": "audio/w-grandmother.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -252,11 +279,19 @@
    "vi": "Đồ phòng tắm, cửa",
    "img": "🚪",
    "audio": "audio/k-bath-and-door.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Where's ___? – He's / She's in the ___.",
-  "This is my ___."
+  "This is my ___.",
+  "How old is your brother? – He's ___."
  ],
  "review": "Chơi trốn tìm trong nhà, hỏi \"Where's Dad?\" để con đáp \"He's in the kitchen!\". Dẫn con đi từng phòng, chỉ đồ vật và nói \"This is my bedroom / sofa / toy.\"",
  "steps": [
@@ -432,6 +467,35 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👦"
+       },
+       "right": "brother",
+       "audio": "audio/w-brother.mp3"
+      },
+      {
+       "left": {
+        "img": "👧"
+       },
+       "right": "sister",
+       "audio": "audio/w-sister.mp3"
+      },
+      {
+       "left": {
+        "img": "👵"
+       },
+       "right": "grandmother",
+       "audio": "audio/w-grandmother.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-rooms",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -439,10 +503,10 @@
      "audio": "audio/w-toilet.mp3",
      "choices": [
       {
-       "img": "📚"
+       "img": "🧼"
       },
       {
-       "img": "🧺"
+       "img": "🪥"
       },
       {
        "img": "🚽"
@@ -458,32 +522,32 @@
      "audio": "audio/w-bookshelf.mp3",
      "choices": [
       {
+       "img": "⏰"
+      },
+      {
+       "img": "🛏️"
+      },
+      {
        "img": "📚"
-      },
-      {
-       "img": "🧸"
-      },
-      {
-       "img": "💡"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-chore",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-laundry.mp3",
+     "audio": "audio/w-soap.mp3",
      "choices": [
       {
-       "img": "📚"
+       "img": "🔪"
       },
       {
-       "img": "🧺"
+       "img": "🧼"
       },
       {
-       "img": "🧴"
+       "img": "🪴"
       }
      ],
      "answer": 1
@@ -499,13 +563,32 @@
        "img": "🛁"
       },
       {
-       "img": "🧹"
+       "img": "👦"
       },
       {
        "img": "🔔"
       }
      ],
      "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-grandmother.mp3",
+     "choices": [
+      {
+       "img": "🔔"
+      },
+      {
+       "img": "👵"
+      },
+      {
+       "img": "📺"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -629,16 +712,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🚗"
+       "img": "🛏️"
       },
       {
        "img": "🍳"
       },
       {
-       "img": "🛏️"
+       "img": "🚗"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -686,16 +769,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🔪"
+      },
+      {
        "img": "🧹"
       },
       {
        "img": "🍽️"
-      },
-      {
-       "img": "🔪"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -708,13 +791,13 @@
        "img": "🛁"
       },
       {
-       "img": "🚿"
+       "img": "🚽"
       },
       {
-       "img": "🚽"
+       "img": "🚿"
       }
      ],
-     "answer": 2
+     "answer": 1
     }
    ]
   },
@@ -733,15 +816,15 @@
      "audio": "audio/p-sleep.mp3",
      "choices": [
       {
-       "img": "🪑",
-       "text": "sit"
-      },
-      {
        "img": "😴",
        "text": "sleep"
+      },
+      {
+       "img": "🪑",
+       "text": "sit"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -787,15 +870,15 @@
      "audio": "audio/p-fish.mp3",
      "choices": [
       {
-       "img": "🌳",
-       "text": "tree"
-      },
-      {
        "img": "🐟",
        "text": "fish"
+      },
+      {
+       "img": "🌳",
+       "text": "tree"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -862,6 +945,22 @@
      "audio": "audio/s5.mp3",
      "say": "He's in the kitchen.",
      "promptVi": "Trả lời: Bố ở trong bếp"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "👦",
+     "audio": "audio/s6.mp3",
+     "say": "How old is your brother?",
+     "promptVi": "Hỏi: Anh của bạn mấy tuổi?"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "1️⃣9️⃣",
+     "audio": "audio/s7.mp3",
+     "say": "He's nineteen.",
+     "promptVi": "Trả lời: Anh ấy mười chín tuổi"
     }
    ]
   },

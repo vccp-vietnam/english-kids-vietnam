@@ -215,8 +215,16 @@ def build(g, u):
         vocab = []
         for gi, gr in enumerate(GROUPS):
             gw = [w['word'] for w in W if gr['id'] in w['tags']]
-            vocab.append({'id': f'ma-{gr["id"]}', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
-                          'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in gw[:4]]})
+            # Nhóm "sgk" (từ bổ sung theo sách): từ nào cũng phải được luyện, nên chia đủ các bài nối 4 cặp
+            chunks = [gw[:4]]
+            if gr['id'] == 'sgk':
+                chunks = [gw[i:i + 4] for i in range(0, len(gw), 4)]
+                if len(chunks) > 1 and len(chunks[-1]) < 2:
+                    chunks[-2] += chunks.pop()
+            for ci, ch in enumerate(chunks):
+                if len(ch) > 1:
+                    vocab.append({'id': f'ma-{gr["id"]}' + (str(ci + 1) if ci else ''), 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
+                                  'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in ch]})
         for gr in GROUPS:
             gw = [w['word'] for w in W if gr['id'] in w['tags']]
             vocab.append(listen(gr['id'], gw[4 + rnd.randrange(len(gw) - 4)] if len(gw) > 4 else gw[-1], names))
@@ -232,6 +240,15 @@ def build(g, u):
             vocab += [listen(1, names[8], names), listen(2, names[len(names) - 1], names)]
         else:
             vocab += [listen(1, names[4 % len(names)], names), listen(2, names[5 % len(names)], names)]
+
+    if not GROUPS:  # từ bổ sung theo sách (nhãn sgk): thêm bài nối để từ nào cũng được luyện
+        more = [w['word'] for w in W if 'sgk' in w['tags']]
+        if more:
+            if len(more) % 4 == 1:  # bài nối cần ít nhất 2 cặp: lấy thêm một từ cũ cho đủ
+                more.append(names[0])
+            for ci in range(0, len(more), 4):
+                vocab.append({'id': f'ma-sgk{ci // 4 + 1}', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
+                              'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in more[ci:ci + 4]]})
 
     chant = [x.strip() for x in u['C'].split('/')]
     dialog = []

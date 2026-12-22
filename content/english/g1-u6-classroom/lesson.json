@@ -240,6 +240,24 @@
    "tags": [
     "color"
    ]
+  },
+  {
+   "word": "pen",
+   "vi": "bút mực",
+   "img": "🖊️",
+   "audio": "audio/w-pen.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "pencil",
+   "vi": "bút chì",
+   "img": "✏️",
+   "audio": "audio/w-pencil.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -270,12 +288,20 @@
    "vi": "Màu sắc",
    "img": "🎨",
    "audio": "audio/k-colors.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Look at the ___!",
   "I like ___.",
-  "Can you see ___?"
+  "Can you see ___?",
+  "It's a ___."
  ],
  "review": "Ở nhà, chỉ đồ trong lớp hoặc cặp sách và hỏi \"What colour is it?\"; con đáp \"It's red.\" Cùng con hát, vẽ, đọc sách và nói \"Hello, teacher!\" mỗi sáng.",
  "steps": [
@@ -451,6 +477,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🖊️"
+       },
+       "right": "pen",
+       "audio": "audio/w-pen.mp3"
+      },
+      {
+       "left": {
+        "img": "✏️"
+       },
+       "right": "pencil",
+       "audio": "audio/w-pencil.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-room",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -464,7 +512,7 @@
        "img": "🏆"
       },
       {
-       "img": "🔴"
+       "img": "🧑‍🏫"
       }
      ],
      "answer": 0
@@ -477,10 +525,10 @@
      "audio": "audio/w-telescope.mp3",
      "choices": [
       {
-       "img": "🧑‍🏫"
+       "img": "🎸"
       },
       {
-       "img": "🚩"
+       "img": "🟡"
       },
       {
        "img": "🔭"
@@ -496,7 +544,7 @@
      "audio": "audio/w-guard.mp3",
      "choices": [
       {
-       "img": "⚫"
+       "img": "🖊️"
       },
       {
        "img": "🧑‍🏫"
@@ -521,10 +569,29 @@
        "img": "🟣"
       },
       {
-       "img": "💂"
+       "img": "🟡"
       }
      ],
      "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-pencil.mp3",
+     "choices": [
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "🧑‍🎓"
+      },
+      {
+       "img": "🔵"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -648,16 +715,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🟣"
+       "img": "🟤"
       },
       {
-       "img": "🟤"
+       "img": "🟣"
       },
       {
        "img": "🔵"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -667,13 +734,13 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🟡"
+       "img": "⚫"
       },
       {
        "img": "⚪"
       },
       {
-       "img": "⚫"
+       "img": "🟡"
       }
      ],
      "answer": 1
@@ -689,13 +756,13 @@
        "img": "🚩"
       },
       {
-       "img": "🗺️"
+       "img": "📅"
       },
       {
-       "img": "📅"
+       "img": "🗺️"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -705,16 +772,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🎸"
+       "img": "🎤"
       },
       {
-       "img": "🎤"
+       "img": "🎸"
       },
       {
        "img": "🎹"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -724,10 +791,10 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🎶"
+       "img": "🎨"
       },
       {
-       "img": "🎨"
+       "img": "🎶"
       },
       {
        "img": "🔢"
@@ -752,15 +819,15 @@
      "audio": "audio/p-bell.mp3",
      "choices": [
       {
-       "img": "🔔",
-       "text": "bell"
-      },
-      {
        "img": "🐷",
        "text": "pig"
+      },
+      {
+       "img": "🔔",
+       "text": "bell"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -770,15 +837,15 @@
      "audio": "audio/p-pen.mp3",
      "choices": [
       {
-       "img": "6️⃣",
-       "text": "six"
-      },
-      {
        "img": "🖊️",
        "text": "pen"
+      },
+      {
+       "img": "6️⃣",
+       "text": "six"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -881,6 +948,22 @@
      "audio": "audio/s5.mp3",
      "say": "I write my name.",
      "promptVi": "Nói: Mình viết tên mình"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🖊️",
+     "audio": "audio/s6.mp3",
+     "say": "It's a pen.",
+     "promptVi": "Nói: Đó là cái bút mực"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "✏️",
+     "audio": "audio/s7.mp3",
+     "say": "It's a pencil.",
+     "promptVi": "Nói: Đó là cái bút chì"
     }
    ]
   },
