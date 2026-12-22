@@ -46,7 +46,7 @@ function Lab() {
         <button class="btn star" onClick={sim}>Giả lập 1 tuần học</button>
         {msg && <p class="msg">{msg}</p>}
       </Card>
-      <Card n={2} title="Sổ liên lạc" hint="Nền sáng, tiếng Việt. Tab Các con: báo cáo tuần + quá trình + gợi ý. Cài đặt: hồ sơ, micro, giới hạn giờ, đổi PIN. Sao lưu: tải file / khôi phục. Có gì mới.">
+      <Card n={2} title="Sổ liên lạc" hint="Nền sáng, tiếng Việt. Tab Các con: báo cáo tuần + quá trình + gợi ý. Cài đặt: hồ sơ, micro, giới hạn giờ, đổi PIN. Sao lưu: tải file / khôi phục.">
         <div style={{ margin: '0 -16px', borderRadius: '18px', overflow: 'hidden', minHeight: '640px' }}>
           <M13.ParentBook key={ver} onExit={() => setMsg('Đóng Sổ liên lạc → về màn chọn hồ sơ (M14).')} />
         </div>

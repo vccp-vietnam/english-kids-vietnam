@@ -10,7 +10,6 @@ let streak = 0;
 let lastKey = '';
 
 export const resetStreak = () => { streak = 0; };
-export const rightStreak = () => streak;
 
 /** Chọn câu khen: đúng liên tiếp 3 lần → "You're a star!", còn lại ngẫu nhiên, không trùng câu trước. */
 export function pickPraise(n: number, rnd = Math.random): [string, string] {
