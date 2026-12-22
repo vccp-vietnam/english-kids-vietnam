@@ -10,6 +10,8 @@ export interface Base {
   /** Audio đọc lời đề. */
   audio?: Media;
   img?: Media;
+  /** Số lần được bấm 🔊 nghe lại (bài kiểm tra); không khai = không giới hạn. */
+  replays?: number;
 }
 export interface Flashcard extends Base { type: 'flashcard'; word: string; vi?: string }
 /** `passage`: đoạn văn hiện kèm câu hỏi (đọc hiểu). */
@@ -61,6 +63,8 @@ export interface ActivityResult {
   tries: number;
   /** Từ phát âm chưa đúng (từ M3), để M12 gom. */
   missedWords?: string[];
+  /** Bỏ qua vì micro không dùng được (bị chặn, lỗi): bài kiểm tra không tính điểm. */
+  noMic?: boolean;
 }
 
 /** Điểm 0..1 và số sao (luôn ít nhất 1 sao để con không nản). */

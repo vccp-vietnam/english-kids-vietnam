@@ -13,7 +13,7 @@ export interface Ctx {
   /** Đổi đường dẫn trong gói thành URL (M4 fileUrl). */
   resolve: (m: Media) => string;
   /** Báo xong hoạt động: đúng ngay lần đầu?, số lần thử, từ phát âm chưa đúng. */
-  done: (firstTry: boolean, tries: number, missedWords?: string[]) => void;
+  done: (firstTry: boolean, tries: number, missedWords?: string[], noMic?: boolean) => void;
   /** Hiện chữ tiếng Anh trên lời đề (lớp 3–5) hay chỉ đọc (Mầm non, lớp 1–2). */
   showText: boolean;
   guide: 'pu' | 'sam';
@@ -50,6 +50,8 @@ export const say = (ctx: Ctx, m?: Media) => (m ? playClip(ctx.resolve(m)) : Prom
 /** Lời đề: linh vật + chữ (tùy lớp) + nút nghe lại + chạm xem nghĩa tiếng Việt. */
 export function Ask({ a, ctx, children }: { a: Activity; ctx: Ctx; children?: ComponentChildren }) {
   const [vi, setVi] = useState(false);
+  const [used, setUsed] = useState(0);
+  useEffect(() => setUsed(0), [a.id]);
   useEffect(() => { if (a.audio && a.type !== 'listen' && !(a.type === 'speak' && a.silent)) say(ctx, a.audio); }, [a.id]);
   const base = import.meta.env.BASE_URL;
   // Đọc hiểu / tự đọc to: lớp nhỏ cũng phải thấy chữ lời đề, không thay bằng "Listen!"
@@ -64,7 +66,7 @@ export function Ask({ a, ctx, children }: { a: Activity; ctx: Ctx; children?: Co
         {/* Bé chưa đọc được (Mầm non, lớp 1–2) mà lời đề không có tiếng: hiện luôn nghĩa tiếng Việt để bố mẹ đọc giúp. */}
         {a.promptVi && (vi || !a.prompt || (!show && !a.audio)) && <span class="vi">{a.promptVi}</span>}
       </div>
-      {a.audio && <button class="btn spk" aria-label="Nghe lại" onClick={() => { seqRun++; void say(ctx, a.audio); }}>🔊</button>}
+      {a.audio && <button class="btn spk" aria-label="Nghe lại" disabled={a.replays != null && used >= a.replays} onClick={() => { seqRun++; setUsed(used + 1); void say(ctx, a.audio); }}>🔊</button>}
     </div>
   );
 }
@@ -341,10 +343,10 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
       </div>
       {/* Micro lỗi / máy không nghe được / con nói mãi chưa được: luôn có lối đi tiếp, không kẹt bài. */}
       {scored && !live && (res?.reason || tries > 0) && (
-        <button class="link" style={{ alignSelf: 'center' }} onClick={() => { sfx('cham'); ctx.done(false, Math.max(1, tries), res && !res.reason && !a.frame ? res.words.filter((w) => !w.ok).map((w) => w.word) : undefined); }}>Skip ➜ · Bỏ qua câu này</button>
+        <button class="link" style={{ alignSelf: 'center' }} onClick={() => { sfx('cham'); ctx.done(false, Math.max(1, tries), res && !res.reason && !a.frame ? res.words.filter((w) => !w.ok).map((w) => w.word) : undefined, res?.reason === 'denied' || res?.reason === 'error' || res?.reason === 'unsupported'); }}>Skip ➜ · Bỏ qua câu này</button>
       )}
       <div class="row" style={{ justifyContent: 'center' }}>
-        <button class="btn" onClick={() => say(ctx, a.audio)}>🔊 Listen</button>
+        {a.audio && <button class="btn" onClick={() => say(ctx, a.audio)}>🔊 Listen</button>}
         <button class={`btn pink ${live ? 'mic live' : ''}`} style={live ? { width: '80px', height: '80px', fontSize: '32px' } : undefined} onClick={go}>{live ? '👂' : '🎤 Say it!'}</button>
       </div>
     </>

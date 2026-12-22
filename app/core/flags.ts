@@ -22,6 +22,7 @@ export const FLAGS = {
   donate: { on: false, label: 'Ủng hộ & Cửa hàng (tạm hoãn)' },
   library: { on: true, label: 'Thư viện truyện' },
   step8: { on: false, betaOn: true, label: 'Mẫu thử: Tìm hình (lớp 1 Unit 10) và bé đọc lại truyện Sư tử và chuột' },
+  exam: { on: false, betaOn: true, label: 'Mẫu thử: bài kiểm tra 4 kỹ năng (lớp 3 Unit 1–5)' },
 } satisfies Record<string, FlagDef>;
 
 export type FlagName = keyof typeof FLAGS;
