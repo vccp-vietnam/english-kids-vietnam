@@ -1,0 +1,26 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 19652.18it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 32338.97it/s]
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 24.6 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+3 | ok | Tokyo | -4.92 | thay oʊ→aʊ@4 | t aʊ k i aʊ | Tokyo | Now listen... 1.02! af_heart | [-4.71, 'mất oʊ@4'] | 176
+3 | ok | knit | -4.05 | thay ɪ→ɛ@1 | n ɛ t | Knit | Okay. 0.80. af_heart,af_bella | [-3.03, 'thay ɪ→ɛ@1'] | 357
+1 | doubt | chick | -3.88 | thay ɪ→ɛ@1 | tʃ e k | Check | cũ | [-4.68, 'thay ɪ→ɛ@1'] | 343
+3 | ok | octopus | -2.33 | thay ə→ɪ@3 | ɑ k t ɪ p ɛ s | Octopus | Now listen... 1.02! af_heart | [-1.25, 'thay ə→ɪ@3'] | 424
+3 | ok | grain | 2.82 |  | ɡ ɹ eɪ n | grain | Now listen... 0.78. af_heart | [3.27, 'thay eɪ→æ@2'] | 13
+3 | ok | sick | 4.08 |  | s ɪ k | Sick | Okay. 0.80. af_heart | [2.28, 'thay ɪ→ɛ@1'] | 24
+3 | ok | boxing | 3.78 |  | b ɑː k s ɪ ŋ | Boxing | Now listen... 0.80. af_heart | [2.14, 'thay ɑː→aʊ@1'] | 25
+3 | ok | dangerous | 2.74 |  | d eɪ n dʒ ɚ ɹ ə s | Dangerous | cũ | [1.81, 'thay ə→ɪ@6'] | 9
+3 | ok | light | 3.91 |  | l aɪ t | Light | Now listen... 0.74. af_heart | [3.26, 'thay aɪ→æ@1'] | 13
+3 | ok | light | 4.38 |  | l aɪ t | light | Now listen... 0.80. af_heart | [3.42, 'thay aɪ→ɑː@1'] | 13
+3 | ok | protect | 3.66 |  | p ɹ ə t ɛ k t | Protect. | cũ | [1.58, 'mất ə@2'] | 9
