@@ -5,7 +5,7 @@ import { ConsentAsk, ConsentSwitch, FeedbackTab } from '../m16-insights';
 import { GiftsParent } from '../m17-gifts/parent';
 import { TUTOR_URL } from '../m18-tutor';
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { updateSettings, setFlag, APP_VERSION } from '../../core';
+import { updateSettings, setFlag } from '../../core';
 import { useSettings, useFlag } from '../../core/preact';
 import { listProgress, type Progress } from '../m06-games';
 import { ProfileEditor, useChildren } from '../m07-profiles';
@@ -24,6 +24,7 @@ const DOW = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
 export function lessonName(id: string): string {
   let m;
   if ((m = id.match(/^g(\d)-review(\d)/))) return `Tiếng Anh lớp ${m[1]} · Review ${m[2]}`;
+  if ((m = id.match(/^g(\d)-test(\d)/))) return `Tiếng Anh lớp ${m[1]} · Kiểm tra ${m[2]}`;
   if ((m = id.match(/^g(\d)-u(\d+)/))) return `Tiếng Anh lớp ${m[1]} · Unit ${m[2]}`;
   if ((m = id.match(/^m-(k|g\d)-(.+)/))) return `Toán ${m[1] === 'k' ? 'Mầm non' : 'lớp ' + m[1].slice(1)} · ${m[2]}`;
   if ((m = id.match(/^k-(.+)/))) return `Mầm non · ${m[1]}`;
@@ -231,12 +232,11 @@ function MoveTab() {
       {recv ? <ReceiveTransfer replaceWarning onDone={() => restartApp()} />
         : <section class="bk-card"><h3>📥 Nhận dữ liệu từ máy khác</h3><p>Máy này sẽ nhận dữ liệu của máy khác (thay dữ liệu hiện có).</p><button class="bk-btn ghost" onClick={() => setRecv(true)}>Nhận dữ liệu vào máy này</button></section>}
       <WipeDevice onDone={() => restartApp('#/')} />
-      <p class="bk-muted" style={{ fontSize: '13px' }}>Đồng bộ tự động qua đám mây sẽ có ở bản sau.</p>
+      <p class="bk-muted" style={{ fontSize: '14px' }}>Đồng bộ tự động qua đám mây sẽ có ở bản sau.</p>
     </>
   );
 }
 
-export function hasNews(_seen: string) { return false; }
 
 /** Sổ liên lạc. Gọi sau khi đã qua cổng PIN (M5). */
 export function ParentBook(p: { onExit: () => void; day?: string }) {

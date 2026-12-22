@@ -21,10 +21,13 @@ export interface RunnerProps {
   title?: string;
   onFinish: (r: { results: ActivityResult[]; score: number; stars: 1 | 2 | 3 }) => void;
   onExit?: () => void;
+  /** Không hiện màn khen cuối (bài kiểm tra có bảng điểm riêng). */
+  noEnd?: boolean;
 }
 
 export function Runner(p: RunnerProps) {
-  useEffect(() => { resetStreak(); return () => stopClip(); }, []); // rời bước/màn hình: ngắt tiếng đang đọc
+  const alive = useRef(true);
+  useEffect(() => { resetStreak(); alive.current = true; return () => { alive.current = false; stopClip(); }; }, []); // rời bước/màn hình: ngắt tiếng đang đọc
   const [i, setI] = useState(0);
   const [cheer, setCheer] = useState<{ text: string; star: boolean } | null>(null);
   const [end, setEnd] = useState<ReturnType<typeof summarize> | null>(null);
@@ -37,9 +40,9 @@ export function Runner(p: RunnerProps) {
     guide: p.guide ?? 'pu',
     activityId: a?.id,
     activityType: a?.type,
-    done: (firstTry, tries, missedWords) => {
+    done: (firstTry, tries, missedWords, noMic) => {
       if (results.current.some((r) => r.id === a.id)) return; // chạm 2 lần
-      results.current.push({ id: a.id, type: a.type, firstTry, tries, missedWords });
+      results.current.push({ id: a.id, type: a.type, firstTry, tries, missedWords, ...(noMic && { noMic }) });
       // Khen bằng giọng (mục 6): chờ đọc xong (tối đa ~1,8 giây) rồi mới sang câu sau, để giọng không bị cắt.
       let wait: Promise<unknown> = Promise.resolve();
       if (a.type !== 'flashcard' && a.type !== 'read') {
@@ -51,7 +54,7 @@ export function Runner(p: RunnerProps) {
       if (i + 1 < p.activities.length) next().then(() => setI(i + 1));
       else {
         const s = summarize(results.current);
-        next().then(() => { sfx('sao'); setEnd(s); });
+        next().then(() => { if (p.noEnd) return alive.current && p.onFinish({ results: results.current, ...s }); sfx('sao'); setEnd(s); });
       }
     },
   };
@@ -59,9 +62,11 @@ export function Runner(p: RunnerProps) {
   if (end)
     return (
       <div class="play">
+        {/* ✕ ở màn khen: vẫn lưu kết quả như Continue rồi về danh sách bước */}
+        <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={() => p.onFinish({ results: results.current, ...end })}>✕</button></div>
         <div class="done-scr glass" style={{ borderRadius: '28px' }}>
           <img class="mascot" src={`${import.meta.env.BASE_URL}img/${ctx.guide}.svg`} alt="" />
-          <h2 style={{ fontSize: '34px', color: 'var(--glow)' }}>{end.stars === 3 ? 'Amazing!' : end.stars === 2 ? 'Great job!' : 'Good try!'}</h2>
+          <h2 style={{ fontSize: '34px', color: 'var(--glow-ink)' }}>{end.stars === 3 ? 'Amazing!' : end.stars === 2 ? 'Great job!' : 'Good try!'}</h2>
           <div class="stars">{[1, 2, 3].map((k) => <i class={k <= end.stars ? '' : 'off'} style={{ animationDelay: `${k * 0.2}s` }}>⭐</i>)}</div>
           <Reward childId={currentChildId()} stars={end.stars} />
           <button class="btn lime wide" onClick={() => p.onFinish({ results: results.current, ...end })}>Continue ➜</button>
@@ -77,7 +82,7 @@ export function Runner(p: RunnerProps) {
         <span class="muted" style={{ fontSize: '14px' }}>{i + 1}/{p.activities.length}</span>
       </div>
       {a && <ActivityView a={a} ctx={ctx} />}
-      {cheer && <div class="cheer"><div>{cheer.text}</div><MiniFireworks /></div>}
+      {cheer && <div class="cheer"><div class="cheer-bar"><img src={`${import.meta.env.BASE_URL}img/${ctx.guide}.svg`} alt="" />{cheer.text}</div><MiniFireworks /></div>}
     </div>
   );
 }

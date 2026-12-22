@@ -1,7 +1,7 @@
 # M12 · Sổ từ vựng — `m12-v0.1` (đã duyệt 14/12, có trên bản chính)
 
 Mỗi từ một thẻ (hình + tiếng + nghĩa). Học xong bài nào, từ của bài đó (cả thuật ngữ Toán) tự vào sổ. Ôn ngắt quãng **1 → 2 → 4 → 7 → 14 ngày**, sai thì ôn lại từ đầu. Mỗi ngày một lượt ôn tối đa 8 từ (3–5 phút) dạng trò chơi.
-Cần: M1, M2, M4, M6, M7. Trang thử: `/beta/lab/m12/` · Mã: `app/modules/m12-vocab/` · Thử tự động: `tests/m12-vocab.test.ts`
+Cần: M1, M2, M4, M6, M7. Mã: `app/modules/m12-vocab/` · Thử tự động: `tests/m12-vocab.test.ts`
 
 ## Danh sách hàm cố định
 | Hàm | Ghi chú |

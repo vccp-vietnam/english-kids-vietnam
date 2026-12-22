@@ -213,6 +213,96 @@
    "tags": [
     "date"
    ]
+  },
+  {
+   "word": "apple juice",
+   "vi": "nước táo",
+   "img": "🧃",
+   "audio": "audio/w-apple-juice.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "milk tea",
+   "vi": "trà sữa",
+   "img": "🧋",
+   "audio": "audio/w-milk-tea.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "pizza",
+   "vi": "bánh pi-za",
+   "img": "🍕",
+   "audio": "audio/w-pizza.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "burger",
+   "vi": "bánh mì kẹp thịt",
+   "img": "🍔",
+   "audio": "audio/w-burger.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Sports Day",
+   "vi": "Ngày hội thể thao",
+   "img": "🏅",
+   "audio": "audio/w-sports-day.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "wedding",
+   "vi": "đám cưới",
+   "img": "💒",
+   "audio": "audio/w-wedding.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "graduation",
+   "vi": "lễ tốt nghiệp",
+   "img": "🎓",
+   "audio": "audio/w-graduation.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "Easter",
+   "vi": "lễ Phục sinh",
+   "img": "🐣",
+   "audio": "audio/w-easter.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "Mother's Day",
+   "vi": "Ngày của Mẹ",
+   "img": "👩‍👧",
+   "audio": "audio/w-mother-s-day.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "lion dance",
+   "vi": "múa lân",
+   "img": "🦁",
+   "audio": "audio/w-lion-dance.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -243,11 +333,28 @@
    "vi": "Ngày tháng",
    "img": "📆",
    "audio": "audio/k-dates.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
   "When is ___? – It's on ___.",
-  "What will you do on ___? – I'll ___."
+  "What will you do on ___? – I'll ___.",
+  "Will you have ___? – Yes, we will. / No, we won't.",
+  "What food will you have at the party? – We'll have ___.",
+  "What drinks will you have at the party? – We'll have ___."
  ],
  "review": "Trước mỗi ngày lễ, hỏi con \"What will you do on …?\".",
  "steps": [
@@ -423,6 +530,92 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧃"
+       },
+       "right": "apple juice",
+       "audio": "audio/w-apple-juice.mp3"
+      },
+      {
+       "left": {
+        "img": "🧋"
+       },
+       "right": "milk tea",
+       "audio": "audio/w-milk-tea.mp3"
+      },
+      {
+       "left": {
+        "img": "🍕"
+       },
+       "right": "pizza",
+       "audio": "audio/w-pizza.mp3"
+      },
+      {
+       "left": {
+        "img": "🍔"
+       },
+       "right": "burger",
+       "audio": "audio/w-burger.mp3"
+      },
+      {
+       "left": {
+        "img": "🏅"
+       },
+       "right": "Sports Day",
+       "audio": "audio/w-sports-day.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "💒"
+       },
+       "right": "wedding",
+       "audio": "audio/w-wedding.mp3"
+      },
+      {
+       "left": {
+        "img": "🎓"
+       },
+       "right": "graduation",
+       "audio": "audio/w-graduation.mp3"
+      },
+      {
+       "left": {
+        "img": "🐣"
+       },
+       "right": "Easter",
+       "audio": "audio/w-easter.mp3"
+      },
+      {
+       "left": {
+        "img": "👩‍👧"
+       },
+       "right": "Mother's Day",
+       "audio": "audio/w-mother-s-day.mp3"
+      },
+      {
+       "left": {
+        "img": "🦁"
+       },
+       "right": "lion dance",
+       "audio": "audio/w-lion-dance.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-vn",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -430,35 +623,35 @@
      "audio": "audio/w-mid-autumn-festival.mp3",
      "choices": [
       {
-       "img": "🦃"
-      },
-      {
-       "img": "2️⃣"
+       "img": "🦁"
       },
       {
        "img": "🌕"
+      },
+      {
+       "img": "🥳"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-world",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-valentine-s-day.mp3",
+     "audio": "audio/w-birthday.mp3",
      "choices": [
       {
-       "img": "🎂"
-      },
-      {
-       "img": "💝"
-      },
-      {
        "img": "🎃"
+      },
+      {
+       "img": "🥳"
+      },
+      {
+       "img": "🎂"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-act",
@@ -468,16 +661,16 @@
      "audio": "audio/w-have-a-party.mp3",
      "choices": [
       {
-       "img": "🎂"
-      },
-      {
-       "img": "🥮"
+       "img": "🦁"
       },
       {
        "img": "🥳"
+      },
+      {
+       "img": "🌕"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-date",
@@ -487,13 +680,51 @@
      "audio": "audio/w-the-twenty-fifth-of-december.mp3",
      "choices": [
       {
-       "img": "1️⃣"
-      },
-      {
-       "img": "🌕"
+       "img": "🐣"
       },
       {
        "img": "🗓️"
+      },
+      {
+       "img": "🎁"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-sports-day.mp3",
+     "choices": [
+      {
+       "img": "🥳"
+      },
+      {
+       "img": "🎁"
+      },
+      {
+       "img": "🏅"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-lion-dance.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🏫"
+      },
+      {
+       "img": "👩"
+      },
+      {
+       "img": "🦁"
       }
      ],
      "answer": 2
@@ -639,16 +870,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "🥮"
+      },
+      {
        "img": "🎁"
       },
       {
        "img": "🎂"
-      },
-      {
-       "img": "🥮"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -658,16 +889,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🎃"
+       "img": "🎄"
       },
       {
        "img": "🎂"
       },
       {
-       "img": "🎄"
+       "img": "🎃"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -677,16 +908,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🎊"
+       "img": "🎄"
       },
       {
        "img": "🎂"
       },
       {
-       "img": "🎄"
+       "img": "🎊"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -696,16 +927,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "💌"
-      },
-      {
        "img": "🌕"
       },
       {
        "img": "💐"
+      },
+      {
+       "img": "💌"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -840,15 +1071,15 @@
      "audio": "audio/p-party.mp3",
      "choices": [
       {
-       "img": "🎂",
-       "text": "birthday"
-      },
-      {
        "img": "🎉",
        "text": "party"
+      },
+      {
+       "img": "🎂",
+       "text": "birthday"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -941,6 +1172,365 @@
      "audio": "audio/s6.mp3",
      "say": "Merry Christmas and Happy New Year!",
      "promptVi": "Chúc: Giáng sinh vui vẻ và chúc mừng năm mới!"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🍕",
+     "audio": "audio/s7.mp3",
+     "say": "Will you have pizza at the party?",
+     "promptVi": "Hỏi: Ở bữa tiệc các bạn sẽ ăn pizza chứ?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s8.mp3",
+     "say": "Yes, we will.",
+     "promptVi": "Trả lời: Có chứ"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🍽️",
+     "audio": "audio/s9.mp3",
+     "say": "What food will you have at the party?",
+     "promptVi": "Hỏi: Bữa tiệc các bạn sẽ ăn gì?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🍕",
+     "audio": "audio/s10.mp3",
+     "say": "We'll have pizza.",
+     "promptVi": "Trả lời: Bọn mình sẽ ăn pizza"
+    },
+    {
+     "id": "sp-11",
+     "type": "speak",
+     "img": "🥤",
+     "audio": "audio/s11.mp3",
+     "say": "What drinks will you have at the party?",
+     "promptVi": "Hỏi: Bữa tiệc các bạn sẽ uống gì?"
+    },
+    {
+     "id": "sp-12",
+     "type": "speak",
+     "img": "🧋",
+     "audio": "audio/s12.mp3",
+     "say": "We'll have milk tea.",
+     "promptVi": "Trả lời: Bọn mình sẽ uống trà sữa"
+    },
+    {
+     "id": "sp-13",
+     "type": "speak",
+     "img": "👩‍👧",
+     "audio": "audio/s13.mp3",
+     "say": "What will you do on Mother's Day?",
+     "promptVi": "Hỏi: Ngày của Mẹ bạn sẽ làm gì?"
+    },
+    {
+     "id": "sp-14",
+     "type": "speak",
+     "img": "💌",
+     "audio": "audio/s14.mp3",
+     "say": "I will make a card for my mom.",
+     "promptVi": "Trả lời: Mình sẽ làm thiệp tặng mẹ"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What will you do at the Mid-Autumn Festival?",
+     "promptVi": "Trung thu bạn sẽ làm gì?",
+     "say": "I'll carry a lantern.",
+     "accept": [
+      "I'll eat mooncakes.",
+      "I'll have a party.",
+      "I'll dress up."
+     ],
+     "frame": "I'll ___.",
+     "bank": [
+      "carry a lantern",
+      "eat mooncakes",
+      "have a party",
+      "dress up"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What will you do on Children's Day?",
+     "promptVi": "Ngày Thiếu nhi bạn sẽ làm gì?",
+     "say": "I'll have a party.",
+     "accept": [
+      "I'll open presents.",
+      "I'll play with my friends.",
+      "I'll visit my grandparents."
+     ],
+     "frame": "I'll ___.",
+     "bank": [
+      "have a party",
+      "open presents",
+      "play with my friends",
+      "visit my grandparents"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "\"in\" với tháng, \"on\" với ngày lễ có ngày cụ thể và \"Day\".",
+     "title": "In, on",
+     "img": "📅",
+     "sentences": [
+      {
+       "text": "Tet is in January or February.",
+       "vi": "Tết vào tháng Một hoặc tháng Hai.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "Teachers' Day is on the twentieth of November.",
+       "vi": "Ngày Nhà giáo là 20 tháng 11.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "We have a party on Children's Day.",
+       "vi": "Chúng mình có tiệc vào Tết Thiếu nhi.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Children's Day is ___ June.",
+     "choices": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We give flowers ___ Women's Day.",
+     "choices": [
+      "on",
+      "in",
+      "to"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "National Day is ___ the second of September.",
+     "choices": [
+      "in",
+      "at",
+      "on"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The Mid-Autumn Festival is often ___ September.",
+     "choices": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Teachers'",
+      "Day",
+      "is",
+      "in",
+      "November."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "When",
+      "is",
+      "National",
+      "Day?"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "My and Son",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Son, when is your birthday?",
+       "vi": "Sơn ơi, sinh nhật bạn khi nào?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's on the second of May, My.",
+       "vi": "Ngày mùng hai tháng Năm, My ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What will you do on your birthday?",
+       "vi": "Sinh nhật bạn sẽ làm gì?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "I'll have a party and open presents.",
+       "vi": "Mình sẽ tổ chức tiệc và mở quà.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "When is Christmas?",
+       "vi": "Giáng sinh là khi nào?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "It's on the twenty-fifth of December.",
+       "vi": "Ngày 25 tháng Mười Hai.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "I'll make a card for you, Son.",
+       "vi": "Mình sẽ làm thiệp cho bạn, Sơn.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Thank you! I'll give you flowers on Women's Day.",
+       "vi": "Cảm ơn! Ngày Phụ nữ mình sẽ tặng bạn hoa.",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "When is Son's birthday?",
+     "promptVi": "Sinh nhật Sơn khi nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The first of June."
+      },
+      {
+       "text": "The second of May."
+      },
+      {
+       "text": "The second of September."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What will Son do on his birthday?",
+     "promptVi": "Sinh nhật Sơn sẽ làm gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Have a party."
+      },
+      {
+       "text": "Carry a lantern."
+      },
+      {
+       "text": "Eat mooncakes."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What will My make for Son?",
+     "promptVi": "My sẽ làm gì cho Sơn?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A lantern."
+      },
+      {
+       "text": "A cake."
+      },
+      {
+       "text": "A card."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1144,6 +1734,55 @@
      "audio": "audio/w-halloween.mp3",
      "prompt": "Spell the word.",
      "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "Children's Day",
+     "vi": "Ngày đặc biệt mình thích nhất là ...",
+     "frame": "My favorite special day is ___.",
+     "accept": [
+      "Children's Day",
+      "Teachers' Day",
+      "Christmas",
+      "Halloween",
+      "the Mid-Autumn Festival"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "have a party",
+     "vi": "Sinh nhật mình sẽ ...",
+     "frame": "On my birthday, I'll ___.",
+     "accept": [
+      "have a party",
+      "open presents",
+      "dress up",
+      "make a wish"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "give flowers to my teacher",
+     "vi": "Ngày Nhà giáo, mình sẽ ...",
+     "frame": "On Teachers' Day, I'll ___.",
+     "accept": [
+      "give flowers to my teacher",
+      "make a card",
+      "sing a song",
+      "draw a picture"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

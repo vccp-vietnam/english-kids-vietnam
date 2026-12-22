@@ -238,7 +238,8 @@
  ],
  "patterns": [
   "Would you like some ___? – Yes, please.",
-  "I'd like some ___."
+  "I'd like some ___.",
+  "The ___ is on the table."
  ],
  "review": "Chơi bán quán: con làm phục vụ, hỏi \"Would you like some cake?\" để bố mẹ đáp \"Yes, please. I'd like some tea.\" Cho con xem thực đơn, chỉ từng món bánh, trái cây, đồ uống và đọc tên bằng tiếng Anh.",
  "steps": [
@@ -837,6 +838,22 @@
      "audio": "audio/s5.mp3",
      "say": "I'd like a peach, a kiwi and a pear.",
      "promptVi": "Nói: Mình muốn ăn đào, kiwi và lê"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🍰",
+     "audio": "audio/s6.mp3",
+     "say": "The cake is on the table.",
+     "promptVi": "Nói: Cái bánh ở trên bàn"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🫖",
+     "audio": "audio/s7.mp3",
+     "say": "The teapot is on the table.",
+     "promptVi": "Nói: Ấm trà ở trên bàn"
     }
    ]
   },
@@ -1054,6 +1071,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "coffee",
+       "img": "☕",
+       "audio": "audio/w-coffee.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the coffee!",
+        "audio": "audio/find-the-coffee.mp3"
+       }
+      },
+      {
+       "word": "milkshake",
+       "img": "🥤",
+       "audio": "audio/w-milkshake.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the milkshake!",
+        "audio": "audio/find-the-milkshake.mp3"
+       }
+      },
+      {
+       "word": "cupcake",
+       "img": "🧁",
+       "audio": "audio/w-cupcake.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the cupcake!",
+        "audio": "audio/find-the-cupcake.mp3"
+       }
+      },
+      {
+       "word": "croissant",
+       "img": "🥐",
+       "audio": "audio/w-croissant.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the croissant!",
+        "audio": "audio/find-the-croissant.mp3"
+       }
+      },
+      {
+       "word": "pancake",
+       "img": "🥞",
+       "audio": "audio/w-pancake.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the pancake!",
+        "audio": "audio/find-the-pancake.mp3"
+       }
+      },
+      {
+       "word": "grapes",
+       "img": "🍇",
+       "audio": "audio/w-grapes.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the grapes!",
+        "audio": "audio/find-the-grapes.mp3"
+       }
+      },
+      {
+       "word": "cherries",
+       "img": "🍒",
+       "audio": "audio/w-cherries.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the cherries!",
+        "audio": "audio/find-the-cherries.mp3"
+       }
+      },
+      {
+       "word": "peach",
+       "img": "🍑",
+       "audio": "audio/w-peach.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the peach!",
+        "audio": "audio/find-the-peach.mp3"
+       }
+      },
+      {
+       "word": "pear",
+       "img": "🍐",
+       "audio": "audio/w-pear.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the pear!",
+        "audio": "audio/find-the-pear.mp3"
+       }
+      },
+      {
+       "word": "teapot",
+       "img": "🫖",
+       "audio": "audio/w-teapot.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the teapot!",
+        "audio": "audio/find-the-teapot.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

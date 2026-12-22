@@ -195,6 +195,24 @@
    "tags": [
     "table"
    ]
+  },
+  {
+   "word": "bean",
+   "vi": "hạt đậu",
+   "img": "🫘",
+   "audio": "audio/w-bean.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "meat",
+   "vi": "thịt",
+   "img": "🥩",
+   "audio": "audio/w-meat.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -225,11 +243,19 @@
    "vi": "Bát đĩa",
    "img": "🍽️",
    "audio": "audio/k-tableware.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Would you like some ___? – Yes, please. / No, thank you.",
-  "What would you like to eat / drink?"
+  "What would you like to eat / drink?",
+  "I'd like some ___."
  ],
  "review": "Trong bữa ăn, mời con \"Would you like some fish?\" để con đáp \"Yes, please / No, thank you\". Cùng gọi tên bát, đĩa, đũa, thìa trên bàn.",
  "steps": [
@@ -405,6 +431,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🫘"
+       },
+       "right": "bean",
+       "audio": "audio/w-bean.mp3"
+      },
+      {
+       "left": {
+        "img": "🥩"
+       },
+       "right": "meat",
+       "audio": "audio/w-meat.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-food",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -415,7 +463,7 @@
        "img": "🍜"
       },
       {
-       "img": "🍽️"
+       "img": "🍴"
       },
       {
        "img": "🧃"
@@ -431,13 +479,13 @@
      "audio": "audio/w-cucumber.mp3",
      "choices": [
       {
-       "img": "🥔"
+       "img": "🥛"
       },
       {
        "img": "🥒"
       },
       {
-       "img": "💧"
+       "img": "🍵"
       }
      ],
      "answer": 1
@@ -453,7 +501,7 @@
        "img": "🥚"
       },
       {
-       "img": "🥒"
+       "img": "🥢"
       },
       {
        "img": "🥥"
@@ -469,13 +517,32 @@
      "audio": "audio/w-spoon.mp3",
      "choices": [
       {
-       "img": "🧀"
+       "img": "🍲"
+      },
+      {
+       "img": "🥄"
+      },
+      {
+       "img": "🍗"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-meat.mp3",
+     "choices": [
+      {
+       "img": "🥒"
       },
       {
        "img": "🍲"
       },
       {
-       "img": "🥄"
+       "img": "🥩"
       }
      ],
      "answer": 2
@@ -595,16 +662,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🍲"
+       "img": "🍜"
       },
       {
-       "img": "🍜"
+       "img": "🍲"
       },
       {
        "img": "🍚"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -633,16 +700,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🥔"
+       "img": "🍅"
       },
       {
-       "img": "🍅"
+       "img": "🥔"
       },
       {
        "img": "🥒"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -652,16 +719,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🥥"
-      },
-      {
        "img": "💧"
       },
       {
        "img": "🥛"
+      },
+      {
+       "img": "🥥"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -671,16 +738,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🥣"
+       "img": "🍽️"
       },
       {
-       "img": "🍽️"
+       "img": "🥣"
       },
       {
        "img": "🍴"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -777,15 +844,15 @@
      "audio": "audio/p-chicken.mp3",
      "choices": [
       {
-       "img": "🧃",
-       "text": "juice"
-      },
-      {
        "img": "🍗",
        "text": "chicken"
+      },
+      {
+       "img": "🧃",
+       "text": "juice"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -831,15 +898,15 @@
      "audio": "audio/p-jelly.mp3",
      "choices": [
       {
-       "img": "🍮",
-       "text": "jelly"
-      },
-      {
        "img": "🧀",
        "text": "cheese"
+      },
+      {
+       "img": "🍮",
+       "text": "jelly"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -914,6 +981,198 @@
      "audio": "audio/s6.mp3",
      "say": "Some cucumber, please.",
      "promptVi": "Nói: Cho mình ít dưa leo nhé"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🫘",
+     "audio": "audio/s7.mp3",
+     "say": "I'd like some beans.",
+     "promptVi": "Nói: Cho mình ít đậu nhé"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🥩",
+     "audio": "audio/s8.mp3",
+     "say": "I'd like some meat.",
+     "promptVi": "Nói: Cho mình ít thịt nhé"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What would you like to eat?",
+     "promptVi": "Bạn muốn ăn gì?",
+     "say": "I'd like some rice.",
+     "accept": [
+      "I'd like some fish.",
+      "I'd like some chicken.",
+      "I'd like some noodles.",
+      "I'd like some soup.",
+      "I'd like some bread."
+     ],
+     "frame": "I'd like some ___.",
+     "bank": [
+      "rice",
+      "fish",
+      "chicken",
+      "noodles",
+      "soup",
+      "bread"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What would you like to drink?",
+     "promptVi": "Bạn muốn uống gì?",
+     "say": "Some milk, please.",
+     "accept": [
+      "Some water, please.",
+      "Some juice, please.",
+      "Some tea, please.",
+      "Some coconut water, please."
+     ],
+     "frame": "Some ___, please.",
+     "bank": [
+      "milk",
+      "water",
+      "juice",
+      "tea",
+      "coconut water"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Thao and Kevin",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Kevin, would you like some noodles?",
+       "vi": "Kevin ơi, bạn ăn mì nhé?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "No, thank you, Thao. Some rice, please.",
+       "vi": "Không, cảm ơn Thao. Cho mình cơm nhé.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Here you are. And some fish?",
+       "vi": "Của bạn đây. Thêm cá nhé?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Yes, please. It's good, Thao!",
+       "vi": "Vâng. Ngon quá, Thao!",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "What would you like to drink, Kevin?",
+       "vi": "Kevin muốn uống gì?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Some juice, please.",
+       "vi": "Cho mình nước ép nhé.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What doesn't Kevin want?",
+     "promptVi": "Kevin không muốn ăn gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Rice"
+      },
+      {
+       "text": "Fish"
+      },
+      {
+       "text": "Noodles"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What does Kevin eat with rice?",
+     "promptVi": "Kevin ăn cơm với gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Fish"
+      },
+      {
+       "text": "Chicken"
+      },
+      {
+       "text": "Egg"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What would Kevin like to drink?",
+     "promptVi": "Kevin muốn uống gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Milk"
+      },
+      {
+       "text": "Juice"
+      },
+      {
+       "text": "Water"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1183,6 +1442,56 @@
      "frame": "Take a ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "rice",
+     "vi": "Mình muốn ăn một ít ...",
+     "frame": "I'd like some ___.",
+     "accept": [
+      "rice",
+      "fish",
+      "chicken",
+      "noodles",
+      "soup",
+      "bread"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "a spoon",
+     "vi": "Mình ăn bằng ...",
+     "frame": "I eat with ___.",
+     "accept": [
+      "a spoon",
+      "a fork",
+      "chopsticks"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "milk",
+     "vi": "Mình uống ...",
+     "frame": "I drink ___.",
+     "accept": [
+      "milk",
+      "water",
+      "juice",
+      "tea",
+      "coconut water"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -1192,6 +1501,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "rice",
+       "img": "🍚",
+       "audio": "audio/w-rice.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the rice!",
+        "audio": "audio/find-the-rice.mp3"
+       }
+      },
+      {
+       "word": "fish",
+       "img": "🐟",
+       "audio": "audio/w-fish.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the fish!",
+        "audio": "audio/find-the-fish.mp3"
+       }
+      },
+      {
+       "word": "egg",
+       "img": "🥚",
+       "audio": "audio/w-egg.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the egg!",
+        "audio": "audio/find-the-egg.mp3"
+       }
+      },
+      {
+       "word": "chicken",
+       "img": "🍗",
+       "audio": "audio/w-chicken.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the chicken!",
+        "audio": "audio/find-the-chicken.mp3"
+       }
+      },
+      {
+       "word": "noodles",
+       "img": "🍜",
+       "audio": "audio/w-noodles.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the noodles!",
+        "audio": "audio/find-the-noodles.mp3"
+       }
+      },
+      {
+       "word": "juice",
+       "img": "🧃",
+       "audio": "audio/w-juice.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the juice!",
+        "audio": "audio/find-the-juice.mp3"
+       }
+      },
+      {
+       "word": "bread",
+       "img": "🍞",
+       "audio": "audio/w-bread.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the bread!",
+        "audio": "audio/find-the-bread.mp3"
+       }
+      },
+      {
+       "word": "cheese",
+       "img": "🧀",
+       "audio": "audio/w-cheese.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the cheese!",
+        "audio": "audio/find-the-cheese.mp3"
+       }
+      },
+      {
+       "word": "potato",
+       "img": "🥔",
+       "audio": "audio/w-potato.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the potato!",
+        "audio": "audio/find-the-potato.mp3"
+       }
+      },
+      {
+       "word": "chopsticks",
+       "img": "🥢",
+       "audio": "audio/w-chopsticks.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the chopsticks!",
+        "audio": "audio/find-the-chopsticks.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

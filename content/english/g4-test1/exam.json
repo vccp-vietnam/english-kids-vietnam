@@ -1,0 +1,345 @@
+{
+ "id": "g4-test1",
+ "grade": "g4",
+ "k": 1,
+ "units": "1–5",
+ "parts": [
+  {
+   "key": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "t-l1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🇰🇷"
+      },
+      {
+       "img": "🇯🇵"
+      },
+      {
+       "img": "🇹🇭"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🕕"
+      },
+      {
+       "img": "🕗"
+      },
+      {
+       "img": "🕙"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-l3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🚴"
+      },
+      {
+       "img": "⚽"
+      },
+      {
+       "img": "🏊"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-l4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🍕"
+      },
+      {
+       "img": "🍟"
+      },
+      {
+       "img": "🍔"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🚲"
+      },
+      {
+       "img": "🎹"
+      },
+      {
+       "img": "🛹"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc",
+   "activities": [
+    {
+     "id": "t-r1",
+     "type": "choice",
+     "prompt": "Where is Akiko from?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r1.mp3",
+     "passage": "Hi, I'm Akiko. I'm from Japan. I get up at six o'clock. On Saturdays, I play the piano. My birthday is in May. I can swim, but I can't skate.",
+     "choices": [
+      {
+       "text": "Korea"
+      },
+      {
+       "text": "China"
+      },
+      {
+       "text": "Japan"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r2",
+     "type": "choice",
+     "prompt": "What time does Akiko get up?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r2.mp3",
+     "passage": "Hi, I'm Akiko. I'm from Japan. I get up at six o'clock. On Saturdays, I play the piano. My birthday is in May. I can swim, but I can't skate.",
+     "choices": [
+      {
+       "text": "at six"
+      },
+      {
+       "text": "at seven"
+      },
+      {
+       "text": "at eight"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-r3",
+     "type": "choice",
+     "prompt": "What does Akiko do on Saturdays?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r3.mp3",
+     "passage": "Hi, I'm Akiko. I'm from Japan. I get up at six o'clock. On Saturdays, I play the piano. My birthday is in May. I can swim, but I can't skate.",
+     "choices": [
+      {
+       "text": "goes swimming"
+      },
+      {
+       "text": "plays the piano"
+      },
+      {
+       "text": "plays football"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r4",
+     "type": "choice",
+     "prompt": "When is Akiko's birthday?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r4.mp3",
+     "passage": "Hi, I'm Akiko. I'm from Japan. I get up at six o'clock. On Saturdays, I play the piano. My birthday is in May. I can swim, but I can't skate.",
+     "choices": [
+      {
+       "text": "in March"
+      },
+      {
+       "text": "in June"
+      },
+      {
+       "text": "in May"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r5",
+     "type": "choice",
+     "prompt": "What can't Akiko do?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r5.mp3",
+     "passage": "Hi, I'm Akiko. I'm from Japan. I get up at six o'clock. On Saturdays, I play the piano. My birthday is in May. I can swim, but I can't skate.",
+     "choices": [
+      {
+       "text": "skate"
+      },
+      {
+       "text": "swim"
+      },
+      {
+       "text": "sing"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Viết",
+   "activities": [
+    {
+     "id": "t-w1",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ.",
+     "word": "piano",
+     "img": "🎹",
+     "vi": "đàn piano"
+    },
+    {
+     "id": "t-w2",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "Nam",
+     "frame": "I'm from Viet ___.",
+     "img": "🇻🇳",
+     "vi": "Việt Nam"
+    },
+    {
+     "id": "t-w3",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới.",
+     "word": "swim",
+     "frame": "I can ___.",
+     "accept": [
+      "swim",
+      "skate",
+      "run",
+      "climb"
+     ]
+    },
+    {
+     "id": "t-w4",
+     "type": "write",
+     "mode": "letters",
+     "prompt": "Spell the word.",
+     "promptVi": "Ghép chữ thành từ.",
+     "word": "Monday",
+     "img": "📅",
+     "vi": "thứ Hai"
+    },
+    {
+     "id": "t-w5",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "May",
+     "frame": "When's your birthday? It's in ___.",
+     "img": "🎂",
+     "vi": "tháng Năm"
+    }
+   ]
+  },
+  {
+   "key": "speak",
+   "icon": "🎤",
+   "title": "Speaking",
+   "vi": "Nói",
+   "activities": [
+    {
+     "id": "t-s1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "What time do you go to school?"
+    },
+    {
+     "id": "t-s2",
+     "type": "speak",
+     "prompt": "What day is it today?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s2.mp3",
+     "say": "It's Monday.",
+     "accept": [
+      "It's Tuesday.",
+      "It's Friday.",
+      "It's Sunday."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "Monday",
+      "Tuesday",
+      "Friday",
+      "Sunday"
+     ]
+    },
+    {
+     "id": "t-s3",
+     "type": "speak",
+     "prompt": "What can you do?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s3.mp3",
+     "say": "I can swim.",
+     "accept": [
+      "I can sing.",
+      "I can ride a bike.",
+      "I can play football."
+     ],
+     "frame": "I can ___.",
+     "bank": [
+      "swim",
+      "sing",
+      "ride a bike",
+      "play football"
+     ]
+    }
+   ]
+  }
+ ]
+}

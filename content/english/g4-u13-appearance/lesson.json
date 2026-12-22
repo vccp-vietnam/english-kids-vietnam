@@ -204,6 +204,69 @@
    "tags": [
     "family"
    ]
+  },
+  {
+   "word": "face",
+   "vi": "khuôn mặt",
+   "img": "🙂",
+   "audio": "audio/w-face.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "round",
+   "vi": "tròn",
+   "img": "⭕",
+   "audio": "audio/w-round.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "big smile",
+   "vi": "nụ cười tươi",
+   "img": "😁",
+   "audio": "audio/w-big-smile.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "bald",
+   "vi": "hói đầu",
+   "img": "🧑‍🦲",
+   "audio": "audio/w-bald.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "red hair",
+   "vi": "tóc đỏ",
+   "img": "🧑‍🦰",
+   "audio": "audio/w-red-hair.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "strong",
+   "vi": "khỏe mạnh",
+   "img": "💪",
+   "audio": "audio/w-strong.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "cute",
+   "vi": "dễ thương",
+   "img": "🥰",
+   "audio": "audio/w-cute.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -234,6 +297,20 @@
    "vi": "Gia đình",
    "img": "👨‍👩‍👧",
    "audio": "audio/k-family.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -414,6 +491,71 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🙂"
+       },
+       "right": "face",
+       "audio": "audio/w-face.mp3"
+      },
+      {
+       "left": {
+        "img": "⭕"
+       },
+       "right": "round",
+       "audio": "audio/w-round.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "😁"
+       },
+       "right": "big smile",
+       "audio": "audio/w-big-smile.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🦲"
+       },
+       "right": "bald",
+       "audio": "audio/w-bald.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🦰"
+       },
+       "right": "red hair",
+       "audio": "audio/w-red-hair.mp3"
+      },
+      {
+       "left": {
+        "img": "💪"
+       },
+       "right": "strong",
+       "audio": "audio/w-strong.mp3"
+      },
+      {
+       "left": {
+        "img": "🥰"
+       },
+       "right": "cute",
+       "audio": "audio/w-cute.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-size",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -421,16 +563,16 @@
      "audio": "audio/w-old.mp3",
      "choices": [
       {
+       "img": "🦒"
+      },
+      {
+       "img": "💪"
+      },
+      {
        "img": "👴"
-      },
-      {
-       "img": "👨"
-      },
-      {
-       "img": "🐿️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-hair",
@@ -440,13 +582,13 @@
      "audio": "audio/w-gray-hair.mp3",
      "choices": [
       {
-       "img": "👓"
+       "img": "🦒"
       },
       {
        "img": "🧓"
       },
       {
-       "img": "🧑‍🦱"
+       "img": "👄"
       }
      ],
      "answer": 1
@@ -456,16 +598,16 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-glasses.mp3",
+     "audio": "audio/w-beard.mp3",
      "choices": [
       {
-       "img": "👓"
+       "img": "🧔"
       },
       {
-       "img": "🧍"
+       "img": "👴"
       },
       {
-       "img": "👧"
+       "img": "💇‍♂️"
       }
      ],
      "answer": 0
@@ -478,16 +620,54 @@
      "audio": "audio/w-dad.mp3",
      "choices": [
       {
-       "img": "🧑‍🦱"
+       "img": "👧"
       },
       {
-       "img": "👶"
+       "img": "🐘"
       },
       {
        "img": "👨"
       }
      ],
      "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-round.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🦰"
+      },
+      {
+       "img": "👓"
+      },
+      {
+       "img": "⭕"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cute.mp3",
+     "choices": [
+      {
+       "img": "👧"
+      },
+      {
+       "img": "🥰"
+      },
+      {
+       "img": "👩"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -607,13 +787,13 @@
        "img": "💇‍♂️"
       },
       {
-       "img": "👱"
+       "img": "🧑‍🦱"
       },
       {
-       "img": "🧑‍🦱"
+       "img": "👱"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -623,16 +803,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🧔"
+       "img": "👓"
       },
       {
        "img": "👨"
       },
       {
-       "img": "👓"
+       "img": "🧔"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -642,16 +822,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "👀"
+       "img": "👃"
       },
       {
        "img": "👂"
       },
       {
-       "img": "👃"
+       "img": "👀"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -661,16 +841,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🐿️"
-      },
-      {
        "img": "🦒"
       },
       {
        "img": "🐘"
+      },
+      {
+       "img": "🐿️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -680,16 +860,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🧓"
+       "img": "🧒"
       },
       {
        "img": "👱"
       },
       {
-       "img": "🧒"
+       "img": "🧓"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -787,15 +967,15 @@
      "audio": "audio/p-curly.mp3",
      "choices": [
       {
-       "img": "🧑‍🦱",
-       "text": "curly"
-      },
-      {
        "img": "🌑",
        "text": "dark"
+      },
+      {
+       "img": "🧑‍🦱",
+       "text": "curly"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -805,15 +985,15 @@
      "audio": "audio/p-girl.mp3",
      "choices": [
       {
-       "img": "👧",
-       "text": "girl"
-      },
-      {
        "img": "💪",
        "text": "arm"
+      },
+      {
+       "img": "👧",
+       "text": "girl"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -823,15 +1003,15 @@
      "audio": "audio/p-arm.mp3",
      "choices": [
       {
-       "img": "💪",
-       "text": "arm"
-      },
-      {
        "img": "🧑‍🦱",
        "text": "curly"
+      },
+      {
+       "img": "💪",
+       "text": "arm"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -841,15 +1021,15 @@
      "audio": "audio/p-car.mp3",
      "choices": [
       {
-       "img": "👧",
-       "text": "girl"
-      },
-      {
        "img": "🚗",
        "text": "car"
+      },
+      {
+       "img": "👧",
+       "text": "girl"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -924,6 +1104,317 @@
      "audio": "audio/s6.mp3",
      "say": "No, but he wears glasses.",
      "promptVi": "Trả lời: Không, nhưng ông ấy đeo kính"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "😁",
+     "audio": "audio/s7.mp3",
+     "say": "Does your uncle have a big smile?",
+     "promptVi": "Hỏi: Chú của cậu có nụ cười tươi không?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🧑‍🦲💪",
+     "audio": "audio/s8.mp3",
+     "say": "Yes. He's bald and strong.",
+     "promptVi": "Trả lời: Có, chú ấy hói đầu và khỏe mạnh"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What does your father look like?",
+     "promptVi": "Bố bạn trông thế nào?",
+     "say": "He's tall.",
+     "accept": [
+      "He's short.",
+      "He's big.",
+      "He's slim.",
+      "He's young."
+     ],
+     "frame": "He's ___.",
+     "bank": [
+      "tall",
+      "short",
+      "big",
+      "slim",
+      "young"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What does your mother look like?",
+     "promptVi": "Mẹ bạn trông thế nào?",
+     "say": "She has long hair.",
+     "accept": [
+      "She has short hair.",
+      "She has curly hair.",
+      "She has big eyes.",
+      "She has a small nose."
+     ],
+     "frame": "She has ___.",
+     "bank": [
+      "long hair",
+      "short hair",
+      "curly hair",
+      "big eyes",
+      "a small nose"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "So sánh hai người: tính từ + \"er\" + than. tall → taller, short → shorter, young → younger, big → bigger.",
+     "title": "Taller than",
+     "img": "📏",
+     "sentences": [
+      {
+       "text": "My dad is taller than my mum.",
+       "vi": "Bố mình cao hơn mẹ mình.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "I am younger than my sister.",
+       "vi": "Mình nhỏ tuổi hơn chị mình.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "His hair is longer than my hair.",
+       "vi": "Tóc bạn ấy dài hơn tóc mình.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "My brother is ___ than me.",
+     "choices": [
+      "tall",
+      "taller",
+      "tallest"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Grandpa is older ___ Dad.",
+     "choices": [
+      "than",
+      "that",
+      "then"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Her hair is ___ than my hair.",
+     "choices": [
+      "short",
+      "shortest",
+      "shorter"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I am ___ than my father.",
+     "choices": [
+      "younger",
+      "young",
+      "more young"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "My",
+      "dad",
+      "is",
+      "taller",
+      "than",
+      "my",
+      "mum."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "am",
+      "younger",
+      "than",
+      "my",
+      "brother."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Ngoc and David",
+     "img": "🧍",
+     "sentences": [
+      {
+       "text": "David, is this your brother?",
+       "vi": "David ơi, đây là anh bạn à?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Yes, it is, Ngoc. He's tall and slim.",
+       "vi": "Đúng vậy, Ngọc. Anh ấy cao và mảnh khảnh.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Who's that girl, David?",
+       "vi": "Bạn gái kia là ai, David?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "That's my sister. She has long hair.",
+       "vi": "Đó là chị mình. Chị ấy có tóc dài.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "What does your grandpa look like?",
+       "vi": "Ông bạn trông thế nào?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "He's old. He has gray hair and glasses.",
+       "vi": "Ông già rồi. Ông có tóc bạc và đeo kính.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "My grandma has short curly hair.",
+       "vi": "Bà mình có tóc xoăn ngắn.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What does David's brother look like?",
+     "promptVi": "Anh của David trông thế nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Short and big."
+      },
+      {
+       "text": "Old and short."
+      },
+      {
+       "text": "Tall and slim."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Who has long hair?",
+     "promptVi": "Ai có tóc dài?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "David's sister."
+      },
+      {
+       "text": "David's grandpa."
+      },
+      {
+       "text": "Ngoc's grandma."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What hair does Ngoc's grandma have?",
+     "promptVi": "Bà của Ngọc có tóc thế nào?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Long gray hair."
+      },
+      {
+       "text": "Short curly hair."
+      },
+      {
+       "text": "Long blond hair."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1193,6 +1684,56 @@
      "frame": "She's thin. She's ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "tall",
+     "vi": "Mình ...",
+     "frame": "I am ___.",
+     "accept": [
+      "tall",
+      "short",
+      "big",
+      "slim",
+      "young"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "long",
+     "vi": "Mình có tóc ...",
+     "frame": "I have ___ hair.",
+     "accept": [
+      "long",
+      "short",
+      "curly",
+      "black"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "long hair",
+     "vi": "Mẹ mình có ...",
+     "frame": "My mother has ___.",
+     "accept": [
+      "long hair",
+      "short hair",
+      "curly hair",
+      "big eyes",
+      "glasses"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -1358,7 +1899,7 @@
        ]
       },
       {
-       "say": "Baby has blond hair, big eyes, small mouth.",
+       "say": "The baby has blond hair, big eyes and a small mouth.",
        "audio": "audio/m2o3.mp3",
        "want": [
         "blond hair",

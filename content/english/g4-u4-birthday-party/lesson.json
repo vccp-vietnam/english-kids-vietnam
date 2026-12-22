@@ -204,6 +204,96 @@
    "tags": [
     "food"
    ]
+  },
+  {
+   "word": "grapes",
+   "vi": "quả nho",
+   "img": "🍇",
+   "audio": "audio/w-grapes.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "jam",
+   "vi": "mứt",
+   "img": "🫙🍓",
+   "audio": "audio/w-jam.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "water",
+   "vi": "nước lọc",
+   "img": "💧",
+   "audio": "audio/w-water.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "invitation",
+   "vi": "thiệp mời",
+   "img": "💌",
+   "audio": "audio/w-invitation.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "cupcake",
+   "vi": "bánh nướng nhỏ",
+   "img": "🧁",
+   "audio": "audio/w-cupcake.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "chocolate",
+   "vi": "sô cô la",
+   "img": "🍫",
+   "audio": "audio/w-chocolate.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "lollipop",
+   "vi": "kẹo mút",
+   "img": "🍭",
+   "audio": "audio/w-lollipop.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "party hat",
+   "vi": "mũ dự tiệc",
+   "img": "🥳",
+   "audio": "audio/w-party-hat.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "confetti",
+   "vi": "pháo giấy",
+   "img": "🎊",
+   "audio": "audio/w-confetti.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "milkshake",
+   "vi": "sữa lắc",
+   "img": "🥤",
+   "audio": "audio/w-milkshake.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -227,11 +317,26 @@
    "vi": "Ăn uống",
    "img": "🍽️",
    "audio": "audio/k-food-and-drink.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
   "When's your birthday? – It's in ___.",
-  "What would you like to eat / drink? – I'd like some ___."
+  "What would you like to eat / drink? – I'd like some ___.",
+  "What do you want to eat / drink? – I want some ___."
  ],
  "review": "Hỏi con \"When's my birthday?\" về sinh nhật cả nhà; cùng đọc tên 12 tháng và chọn món cho một bữa tiệc.",
  "steps": [
@@ -371,6 +476,100 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍇"
+       },
+       "right": "grapes",
+       "audio": "audio/w-grapes.mp3"
+      },
+      {
+       "left": {
+        "img": "🫙🍓"
+       },
+       "right": "jam",
+       "audio": "audio/w-jam.mp3"
+      },
+      {
+       "left": {
+        "img": "💧"
+       },
+       "right": "water",
+       "audio": "audio/w-water.mp3"
+      },
+      {
+       "left": {
+        "img": "💌"
+       },
+       "right": "invitation",
+       "audio": "audio/w-invitation.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧁"
+       },
+       "right": "cupcake",
+       "audio": "audio/w-cupcake.mp3"
+      },
+      {
+       "left": {
+        "img": "🍫"
+       },
+       "right": "chocolate",
+       "audio": "audio/w-chocolate.mp3"
+      },
+      {
+       "left": {
+        "img": "🍭"
+       },
+       "right": "lollipop",
+       "audio": "audio/w-lollipop.mp3"
+      },
+      {
+       "left": {
+        "img": "🥳"
+       },
+       "right": "party hat",
+       "audio": "audio/w-party-hat.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎊"
+       },
+       "right": "confetti",
+       "audio": "audio/w-confetti.mp3"
+      },
+      {
+       "left": {
+        "img": "🥤"
+       },
+       "right": "milkshake",
+       "audio": "audio/w-milkshake.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-months",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -378,16 +577,16 @@
      "audio": "audio/w-july.mp3",
      "choices": [
       {
+       "img": "🎂"
+      },
+      {
        "img": "🎆"
       },
       {
-       "img": "🦃"
-      },
-      {
-       "img": "🍂"
+       "img": "🍭"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-party",
@@ -397,16 +596,16 @@
      "audio": "audio/w-candle.mp3",
      "choices": [
       {
-       "img": "💝"
-      },
-      {
        "img": "🕯️"
       },
       {
-       "img": "🎆"
+       "img": "🌼"
+      },
+      {
+       "img": "🧁"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-food",
@@ -416,13 +615,51 @@
      "audio": "audio/w-pizza.mp3",
      "choices": [
       {
-       "img": "🎄"
-      },
-      {
-       "img": "🕯️"
+       "img": "🎁"
       },
       {
        "img": "🍕"
+      },
+      {
+       "img": "🌸"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-invitation.mp3",
+     "choices": [
+      {
+       "img": "🌞"
+      },
+      {
+       "img": "🎒"
+      },
+      {
+       "img": "💌"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-confetti.mp3",
+     "choices": [
+      {
+       "img": "🍇"
+      },
+      {
+       "img": "🧁"
+      },
+      {
+       "img": "🎊"
       }
      ],
      "answer": 2
@@ -542,16 +779,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🎆"
-      },
-      {
        "img": "🌞"
       },
       {
        "img": "❄️"
+      },
+      {
+       "img": "🎆"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -561,16 +798,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🍋"
+       "img": "🧃"
       },
       {
-       "img": "🧃"
+       "img": "🍋"
       },
       {
        "img": "🥛"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -583,10 +820,10 @@
        "img": "🕯️"
       },
       {
-       "img": "🔦"
+       "img": "🎈"
       },
       {
-       "img": "🎈"
+       "img": "🔦"
       }
      ],
      "answer": 0
@@ -599,16 +836,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🍰"
-      },
-      {
        "img": "🎁"
       },
       {
        "img": "🎈"
+      },
+      {
+       "img": "🍰"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -618,16 +855,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "🍂"
+      },
+      {
        "img": "🎒"
       },
       {
        "img": "🌞"
-      },
-      {
-       "img": "🍂"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -723,15 +960,15 @@
      "audio": "audio/p-birthday.mp3",
      "choices": [
       {
-       "img": "🎂",
-       "text": "birthday"
-      },
-      {
        "img": "🎤",
        "text": "sing"
+      },
+      {
+       "img": "🎂",
+       "text": "birthday"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -741,15 +978,15 @@
      "audio": "audio/p-three.mp3",
      "choices": [
       {
-       "img": "3️⃣",
-       "text": "three"
-      },
-      {
        "img": "6️⃣",
        "text": "six"
+      },
+      {
+       "img": "3️⃣",
+       "text": "three"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -759,15 +996,15 @@
      "audio": "audio/p-six.mp3",
      "choices": [
       {
-       "img": "6️⃣",
-       "text": "six"
-      },
-      {
        "img": "🎂",
        "text": "birthday"
+      },
+      {
+       "img": "6️⃣",
+       "text": "six"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -777,15 +1014,15 @@
      "audio": "audio/p-sun.mp3",
      "choices": [
       {
-       "img": "☀️",
-       "text": "sun"
-      },
-      {
        "img": "3️⃣",
        "text": "three"
+      },
+      {
+       "img": "☀️",
+       "text": "sun"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -860,6 +1097,332 @@
      "audio": "audio/s6.mp3",
      "say": "I like January and April.",
      "promptVi": "Nói: Mình thích tháng Một và tháng Tư"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🍽️",
+     "audio": "audio/s7.mp3",
+     "say": "What do you want to eat?",
+     "promptVi": "Hỏi: Bạn muốn ăn gì?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🍟",
+     "audio": "audio/s8.mp3",
+     "say": "I want some chips.",
+     "promptVi": "Trả lời: Mình muốn ít khoai tây chiên"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🧁",
+     "audio": "audio/s9.mp3",
+     "say": "Would you like a cupcake?",
+     "promptVi": "Hỏi: Cậu ăn bánh nướng nhỏ nhé?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🥤",
+     "audio": "audio/s10.mp3",
+     "say": "Yes, please. And a milkshake!",
+     "promptVi": "Trả lời: Có, cảm ơn. Thêm một ly sữa lắc nữa!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "When's your birthday?",
+     "promptVi": "Sinh nhật bạn khi nào?",
+     "say": "It's in January.",
+     "accept": [
+      "It's in February.",
+      "It's in April.",
+      "It's in June.",
+      "It's in August.",
+      "It's in October.",
+      "It's in December."
+     ],
+     "frame": "It's in ___.",
+     "bank": [
+      "January",
+      "February",
+      "April",
+      "June",
+      "August",
+      "October",
+      "December"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What would you like to drink?",
+     "promptVi": "Bạn muốn uống gì?",
+     "say": "I'd like some juice.",
+     "accept": [
+      "I'd like some lemonade.",
+      "I'd like some milk.",
+      "I'd like some water."
+     ],
+     "frame": "I'd like some ___.",
+     "bank": [
+      "juice",
+      "lemonade",
+      "milk",
+      "water"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "\"Would you like...?\" là lời mời lịch sự. Trả lời: Yes, please. / No, thank you. I'd like = I would like (mình muốn).",
+     "title": "Would like",
+     "img": "🎂",
+     "sentences": [
+      {
+       "text": "Would you like some cake?",
+       "vi": "Bạn dùng chút bánh nhé?",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "I'd like some juice.",
+       "vi": "Mình muốn một ít nước ép.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "Would you like to dance?",
+       "vi": "Bạn muốn nhảy không?",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ you like some chips?",
+     "choices": [
+      "Would",
+      "Are",
+      "Is"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I'd ___ some water.",
+     "choices": [
+      "likes",
+      "like",
+      "liking"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Would you like some milk? Yes, ___.",
+     "choices": [
+      "thanks you",
+      "please",
+      "I would not"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I ___ like a pizza.",
+     "choices": [
+      "am",
+      "is",
+      "would"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Would",
+      "you",
+      "like",
+      "some",
+      "cake?"
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "would",
+      "like",
+      "some",
+      "juice."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Ha and Bill",
+     "img": "🎂",
+     "sentences": [
+      {
+       "text": "Hi, Bill! When's your birthday?",
+       "vi": "Chào Bill! Sinh nhật bạn khi nào?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Hi, Ha! It's in May.",
+       "vi": "Chào Hà! Vào tháng Năm.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "My birthday is in August.",
+       "vi": "Sinh nhật mình vào tháng Tám.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "What would you like to eat at my party?",
+       "vi": "Ở tiệc của mình bạn muốn ăn gì?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I'd like some cake, please.",
+       "vi": "Mình muốn ăn bánh ngọt.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "What would you like to drink, Ha?",
+       "vi": "Bạn muốn uống gì, Hà?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "I'd like some lemonade. Here's your present, Bill!",
+       "vi": "Mình muốn nước chanh. Quà của bạn đây, Bill!",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "When is Bill's birthday?",
+     "promptVi": "Sinh nhật Bill khi nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "In May."
+      },
+      {
+       "text": "In August."
+      },
+      {
+       "text": "In March."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What would Ha like to eat?",
+     "promptVi": "Hà muốn ăn gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Some pizza."
+      },
+      {
+       "text": "Some chips."
+      },
+      {
+       "text": "Some cake."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What would Ha like to drink?",
+     "promptVi": "Hà muốn uống gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Some juice."
+      },
+      {
+       "text": "Some lemonade."
+      },
+      {
+       "text": "Some milk."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1129,6 +1692,57 @@
      "frame": "I'd like some ___, please.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "January",
+     "vi": "Sinh nhật mình vào ...",
+     "frame": "My birthday is in ___.",
+     "accept": [
+      "January",
+      "March",
+      "May",
+      "July",
+      "September",
+      "November"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "chips",
+     "vi": "Mình muốn ít ...",
+     "frame": "I'd like some ___.",
+     "accept": [
+      "chips",
+      "cake",
+      "pizza",
+      "juice",
+      "lemonade"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "cake",
+     "vi": "Ở tiệc của mình, mình có một ...",
+     "frame": "At my party, I have a ___.",
+     "accept": [
+      "cake",
+      "balloon",
+      "present",
+      "candle"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -1138,6 +1752,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "balloon",
+       "img": "🎈",
+       "audio": "audio/w-balloon.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the balloon!",
+        "audio": "audio/find-the-balloon.mp3"
+       }
+      },
+      {
+       "word": "present",
+       "img": "🎁",
+       "audio": "audio/w-present.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the present!",
+        "audio": "audio/find-the-present.mp3"
+       }
+      },
+      {
+       "word": "candle",
+       "img": "🕯️",
+       "audio": "audio/w-candle.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the candle!",
+        "audio": "audio/find-the-candle.mp3"
+       }
+      },
+      {
+       "word": "chips",
+       "img": "🍟",
+       "audio": "audio/w-chips.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the chips!",
+        "audio": "audio/find-the-chips.mp3"
+       }
+      },
+      {
+       "word": "chocolate",
+       "img": "🍫",
+       "audio": "audio/w-chocolate.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the chocolate!",
+        "audio": "audio/find-the-chocolate.mp3"
+       }
+      },
+      {
+       "word": "cake",
+       "img": "🍰",
+       "audio": "audio/w-cake.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the cake!",
+        "audio": "audio/find-the-cake.mp3"
+       }
+      },
+      {
+       "word": "pizza",
+       "img": "🍕",
+       "audio": "audio/w-pizza.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the pizza!",
+        "audio": "audio/find-the-pizza.mp3"
+       }
+      },
+      {
+       "word": "grapes",
+       "img": "🍇",
+       "audio": "audio/w-grapes.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the grapes!",
+        "audio": "audio/find-the-grapes.mp3"
+       }
+      },
+      {
+       "word": "lollipop",
+       "img": "🍭",
+       "audio": "audio/w-lollipop.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the lollipop!",
+        "audio": "audio/find-the-lollipop.mp3"
+       }
+      },
+      {
+       "word": "cupcake",
+       "img": "🧁",
+       "audio": "audio/w-cupcake.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the cupcake!",
+        "audio": "audio/find-the-cupcake.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

@@ -231,6 +231,105 @@
    "tags": [
     "prep"
    ]
+  },
+  {
+   "word": "beside",
+   "vi": "bên cạnh",
+   "img": "👫",
+   "audio": "audio/w-beside.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "in front of",
+   "vi": "phía trước",
+   "img": "🧍📦",
+   "audio": "audio/w-in-front-of.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "crayon",
+   "vi": "bút sáp màu",
+   "img": "🖍️",
+   "audio": "audio/w-crayon.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "glue stick",
+   "vi": "hồ dán khô",
+   "img": "🧴",
+   "audio": "audio/w-glue-stick.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "pencil sharpener",
+   "vi": "gọt bút chì",
+   "img": "🔪✏️",
+   "audio": "audio/w-pencil-sharpener.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "set square",
+   "vi": "ê ke",
+   "img": "📐",
+   "audio": "audio/w-set-square.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "battery",
+   "vi": "cục pin",
+   "img": "🔋",
+   "audio": "audio/w-battery.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "cabinet",
+   "vi": "tủ hồ sơ",
+   "img": "🗄️",
+   "audio": "audio/w-cabinet.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "socket",
+   "vi": "ổ cắm điện",
+   "img": "🔌",
+   "audio": "audio/w-socket.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "sand timer",
+   "vi": "đồng hồ cát",
+   "img": "⌛",
+   "audio": "audio/w-sand-timer.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "envelope",
+   "vi": "phong bì",
+   "img": "✉️",
+   "audio": "audio/w-envelope.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -261,11 +360,26 @@
    "vi": "Ở đâu?",
    "img": "📍",
    "audio": "audio/k-where.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
   "Where's the ___? – It's on / in / under / next to the ___.",
-  "Where are the ___? – They're ___ the ___."
+  "Where are the ___? – They're ___ the ___.",
+  "Whose ___ is this? – It's ___'s."
  ],
  "review": "Giấu đồ vật trong phòng, hỏi \"Where's the pen?\" để con tìm và nói vị trí.",
  "steps": [
@@ -441,6 +555,107 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👫"
+       },
+       "right": "beside",
+       "audio": "audio/w-beside.mp3"
+      },
+      {
+       "left": {
+        "img": "🧍📦"
+       },
+       "right": "in front of",
+       "audio": "audio/w-in-front-of.mp3"
+      },
+      {
+       "left": {
+        "img": "🖍️"
+       },
+       "right": "crayon",
+       "audio": "audio/w-crayon.mp3"
+      },
+      {
+       "left": {
+        "img": "🧴"
+       },
+       "right": "glue stick",
+       "audio": "audio/w-glue-stick.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🔪✏️"
+       },
+       "right": "pencil sharpener",
+       "audio": "audio/w-pencil-sharpener.mp3"
+      },
+      {
+       "left": {
+        "img": "📐"
+       },
+       "right": "set square",
+       "audio": "audio/w-set-square.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🔋"
+       },
+       "right": "battery",
+       "audio": "audio/w-battery.mp3"
+      },
+      {
+       "left": {
+        "img": "🗄️"
+       },
+       "right": "cabinet",
+       "audio": "audio/w-cabinet.mp3"
+      },
+      {
+       "left": {
+        "img": "🔌"
+       },
+       "right": "socket",
+       "audio": "audio/w-socket.mp3"
+      },
+      {
+       "left": {
+        "img": "⌛"
+       },
+       "right": "sand timer",
+       "audio": "audio/w-sand-timer.mp3"
+      },
+      {
+       "left": {
+        "img": "✉️"
+       },
+       "right": "envelope",
+       "audio": "audio/w-envelope.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-wall",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -448,32 +663,32 @@
      "audio": "audio/w-ceiling-light.mp3",
      "choices": [
       {
+       "img": "🌿"
+      },
+      {
+       "img": "⌛"
+      },
+      {
        "img": "💡"
-      },
-      {
-       "img": "🖊️"
-      },
-      {
-       "img": "❄️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-thing",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-stool.mp3",
+     "audio": "audio/w-shoe-rack.mp3",
      "choices": [
       {
-       "img": "🚰"
+       "img": "🧴"
       },
       {
-       "img": "🪑"
+       "img": "👟"
       },
       {
-       "img": "📱"
+       "img": "🖊️"
       }
      ],
      "answer": 1
@@ -489,10 +704,10 @@
        "img": "🖊️"
       },
       {
-       "img": "⬇️"
+       "img": "👟"
       },
       {
-       "img": "⬅️"
+       "img": "📱"
       }
      ],
      "answer": 0
@@ -502,19 +717,57 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-on-the-right.mp3",
+     "audio": "audio/w-on-the-left.mp3",
      "choices": [
+      {
+       "img": "🔋"
+      },
+      {
+       "img": "🖊️"
+      },
+      {
+       "img": "⬅️"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-set-square.mp3",
+     "choices": [
+      {
+       "img": "⬅️"
+      },
       {
        "img": "📥"
       },
       {
-       "img": "➡️"
-      },
-      {
-       "img": "🗒️"
+       "img": "📐"
       }
      ],
-     "answer": 1
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-envelope.mp3",
+     "choices": [
+      {
+       "img": "🧴"
+      },
+      {
+       "img": "🔝"
+      },
+      {
+       "img": "✉️"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -638,16 +891,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "💡"
+       "img": "❄️"
       },
       {
-       "img": "❄️"
+       "img": "💡"
       },
       {
        "img": "🔊"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -657,10 +910,10 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🗒️"
+       "img": "📒"
       },
       {
-       "img": "📒"
+       "img": "🗒️"
       },
       {
        "img": "🎨"
@@ -676,16 +929,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "👟"
+       "img": "🪑"
       },
       {
        "img": "🌿"
       },
       {
-       "img": "🪑"
+       "img": "👟"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -695,16 +948,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🐠"
+      },
+      {
        "img": "♻️"
       },
       {
        "img": "🚰"
-      },
-      {
-       "img": "🐠"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -714,10 +967,10 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "📽️"
+       "img": "❄️"
       },
       {
-       "img": "❄️"
+       "img": "📽️"
       },
       {
        "img": "🔊"
@@ -820,15 +1073,15 @@
      "audio": "audio/p-in.mp3",
      "choices": [
       {
-       "img": "🍲",
-       "text": "pot"
-      },
-      {
        "img": "📥",
        "text": "in"
+      },
+      {
+       "img": "🍲",
+       "text": "pot"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -838,15 +1091,15 @@
      "audio": "audio/p-pin.mp3",
      "choices": [
       {
-       "img": "📌",
-       "text": "pin"
-      },
-      {
        "img": "🚫",
        "text": "not"
+      },
+      {
+       "img": "📌",
+       "text": "pin"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -957,6 +1210,332 @@
      "audio": "audio/s6.mp3",
      "say": "The air conditioner is on the wall.",
      "promptVi": "Nói: Máy điều hòa ở trên tường"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🖍️❓",
+     "audio": "audio/s7.mp3",
+     "say": "Whose crayon is this?",
+     "promptVi": "Hỏi: Bút sáp này của ai?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "👧",
+     "audio": "audio/s8.mp3",
+     "say": "It's Mai's.",
+     "promptVi": "Trả lời: Của bạn Mai"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "✉️",
+     "audio": "audio/s9.mp3",
+     "say": "Where's the envelope?",
+     "promptVi": "Hỏi: Phong bì ở đâu?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🗄️",
+     "audio": "audio/s10.mp3",
+     "say": "It's on top of the cabinet.",
+     "promptVi": "Trả lời: Ở trên nóc tủ hồ sơ"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Where's your pencil case?",
+     "promptVi": "Hộp bút của bạn ở đâu?",
+     "say": "It's on the desk.",
+     "accept": [
+      "It's under the desk.",
+      "It's in my bag.",
+      "It's next to my book."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "on the desk",
+      "under the desk",
+      "in my bag",
+      "next to my book"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What is on your classroom wall?",
+     "promptVi": "Trên tường lớp bạn có gì?",
+     "say": "There is a poster on the wall.",
+     "accept": [
+      "There is a map on the wall.",
+      "There is a bulletin board on the wall.",
+      "There is a picture on the wall."
+     ],
+     "frame": "There is ___ on the wall.",
+     "bank": [
+      "a poster",
+      "a map",
+      "a bulletin board",
+      "a picture"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Whose...? hỏi \"của ai?\". mine = của mình, yours = của bạn, his = của bạn nam, hers = của bạn nữ.",
+     "title": "Mine, yours",
+     "img": "🎒",
+     "sentences": [
+      {
+       "text": "Whose bag is this?",
+       "vi": "Cặp này của ai?",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "It's mine.",
+       "vi": "Của mình.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "Is this pen yours?",
+       "vi": "Bút này của bạn à?",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ book is this?",
+     "choices": [
+      "Who",
+      "Whose",
+      "Who's"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "This is my ruler. It's ___.",
+     "choices": [
+      "mine",
+      "my",
+      "me"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "That is her eraser. It's ___.",
+     "choices": [
+      "her",
+      "she",
+      "hers"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Is this pencil ___?",
+     "choices": [
+      "yours",
+      "your",
+      "you"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Whose",
+      "bag",
+      "is",
+      "this?"
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "This",
+      "book",
+      "is",
+      "mine."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Nhi and Khoa",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Khoa, where's my binder?",
+       "vi": "Khoa ơi, bìa kẹp hồ sơ của mình đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's under your stool, Nhi.",
+       "vi": "Nó ở dưới ghế đẩu của bạn, Nhi ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Thank you! Where are the watercolors?",
+       "vi": "Cảm ơn! Màu nước ở đâu?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "They're next to the sink.",
+       "vi": "Ở cạnh bồn rửa.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "And where's the speaker?",
+       "vi": "Còn cái loa đâu?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "It's above the bulletin board.",
+       "vi": "Nó ở phía trên bảng tin.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "I can't find the tablet.",
+       "vi": "Mình không tìm thấy máy tính bảng.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "It's inside the laptop bag.",
+       "vi": "Nó ở trong túi đựng máy tính.",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where is Nhi's binder?",
+     "promptVi": "Bìa kẹp của Nhi ở đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "On the stool."
+      },
+      {
+       "text": "Under the stool."
+      },
+      {
+       "text": "Next to the sink."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Where are the watercolors?",
+     "promptVi": "Màu nước ở đâu?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Next to the sink."
+      },
+      {
+       "text": "Inside the bag."
+      },
+      {
+       "text": "Under the laptop."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Where is the speaker?",
+     "promptVi": "Cái loa ở đâu?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "On the left."
+      },
+      {
+       "text": "Under the board."
+      },
+      {
+       "text": "Above the bulletin board."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1226,6 +1805,55 @@
      "frame": "I can hear music from the ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "a projector",
+     "vi": "Trong lớp mình có ...",
+     "frame": "In my classroom, there is ___.",
+     "accept": [
+      "a projector",
+      "a fish tank",
+      "a bulletin board",
+      "an air conditioner",
+      "a recycling bin"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "on",
+     "vi": "Cặp của mình ở ... bàn",
+     "frame": "My school bag is ___ my desk.",
+     "accept": [
+      "on",
+      "under",
+      "next to",
+      "on top of"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "binder",
+     "vi": "Trong cặp mình có ...",
+     "frame": "I have a ___ in my school bag.",
+     "accept": [
+      "binder",
+      "highlighter",
+      "tablet",
+      "laptop"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -1235,6 +1863,110 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "speaker",
+       "img": "🔊",
+       "audio": "audio/w-speaker.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the speaker!",
+        "audio": "audio/find-the-speaker.mp3"
+       }
+      },
+      {
+       "word": "laptop",
+       "img": "💻",
+       "audio": "audio/w-laptop.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the laptop!",
+        "audio": "audio/find-the-laptop.mp3"
+       }
+      },
+      {
+       "word": "tablet",
+       "img": "📱",
+       "audio": "audio/w-tablet.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the tablet!",
+        "audio": "audio/find-the-tablet.mp3"
+       }
+      },
+      {
+       "word": "sand timer",
+       "img": "⌛",
+       "audio": "audio/w-sand-timer.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the sand timer!",
+        "audio": "audio/find-the-sand-timer.mp3"
+       }
+      },
+      {
+       "word": "set square",
+       "img": "📐",
+       "audio": "audio/w-set-square.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the set square!",
+        "audio": "audio/find-the-set-square.mp3"
+       }
+      },
+      {
+       "word": "crayon",
+       "img": "🖍️",
+       "audio": "audio/w-crayon.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the crayon!",
+        "audio": "audio/find-the-crayon.mp3"
+       }
+      },
+      {
+       "word": "envelope",
+       "img": "✉️",
+       "audio": "audio/w-envelope.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the envelope!",
+        "audio": "audio/find-the-envelope.mp3"
+       }
+      },
+      {
+       "word": "battery",
+       "img": "🔋",
+       "audio": "audio/w-battery.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the battery!",
+        "audio": "audio/find-the-battery.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

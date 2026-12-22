@@ -256,7 +256,8 @@
  ],
  "patterns": [
   "Can I have some ___?",
-  "Yes, here you are."
+  "Yes, here you are.",
+  "What do you want? – I want some ___."
  ],
  "review": "Đi siêu thị cùng con, nhờ con xin hàng bằng \"Can I have some …, please?\" và đáp lại \"Yes, here you are.\" Chỉ màu sắc của đồ vật (\"a yellow yo-yo\", \"a blue robot\") và gọi tên món trong xe đẩy bằng tiếng Anh.",
  "steps": [
@@ -862,6 +863,22 @@
      "audio": "audio/s5.mp3",
      "say": "Put it on the scale, please.",
      "promptVi": "Nói: Đặt lên cái cân nhé"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🛒",
+     "audio": "audio/s6.mp3",
+     "say": "What do you want?",
+     "promptVi": "Hỏi: Bạn muốn gì?"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🥚🥚",
+     "audio": "audio/s7.mp3",
+     "say": "I want some eggs.",
+     "promptVi": "Trả lời: Mình muốn mấy quả trứng"
     }
    ]
   },
@@ -1079,6 +1096,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "egg",
+       "img": "🥚",
+       "audio": "audio/w-egg.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the egg!",
+        "audio": "audio/find-the-egg.mp3"
+       }
+      },
+      {
+       "word": "cart",
+       "img": "🛒",
+       "audio": "audio/w-cart.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the cart!",
+        "audio": "audio/find-the-cart.mp3"
+       }
+      },
+      {
+       "word": "dumpling",
+       "img": "🥟",
+       "audio": "audio/w-dumpling.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the dumpling!",
+        "audio": "audio/find-the-dumpling.mp3"
+       }
+      },
+      {
+       "word": "salt",
+       "img": "🧂",
+       "audio": "audio/w-salt.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the salt!",
+        "audio": "audio/find-the-salt.mp3"
+       }
+      },
+      {
+       "word": "puzzle",
+       "img": "🧩",
+       "audio": "audio/w-puzzle.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the puzzle!",
+        "audio": "audio/find-the-puzzle.mp3"
+       }
+      },
+      {
+       "word": "teddy bear",
+       "img": "🧸",
+       "audio": "audio/w-teddy-bear.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the teddy bear!",
+        "audio": "audio/find-the-teddy-bear.mp3"
+       }
+      },
+      {
+       "word": "robot",
+       "img": "🤖",
+       "audio": "audio/w-robot.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the robot!",
+        "audio": "audio/find-the-robot.mp3"
+       }
+      },
+      {
+       "word": "dice",
+       "img": "🎲",
+       "audio": "audio/w-dice.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the dice!",
+        "audio": "audio/find-the-dice.mp3"
+       }
+      },
+      {
+       "word": "money",
+       "img": "💵",
+       "audio": "audio/w-money.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the money!",
+        "audio": "audio/find-the-money.mp3"
+       }
+      },
+      {
+       "word": "scale",
+       "img": "⚖️",
+       "audio": "audio/w-scale.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the scale!",
+        "audio": "audio/find-the-scale.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

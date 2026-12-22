@@ -10,7 +10,7 @@
   {
    "word": "head",
    "vi": "cái đầu",
-   "img": "🙆",
+   "img": "👤",
    "audio": "audio/w-head.mp3",
    "tags": [
     "body"
@@ -305,7 +305,7 @@
      "pairs": [
       {
        "left": {
-        "img": "🙆"
+        "img": "👤"
        },
        "right": "head",
        "audio": "audio/w-head.mp3"
@@ -882,13 +882,13 @@
    "vi": "Tập viết",
    "activities": [
     {
-     "id": "wl-head",
+     "id": "wl-ear",
      "type": "write",
      "mode": "letters",
-     "word": "head",
-     "vi": "cái đầu",
-     "img": "🙆",
-     "audio": "audio/w-head.mp3",
+     "word": "ear",
+     "vi": "cái tai",
+     "img": "👂",
+     "audio": "audio/w-ear.mp3",
      "prompt": "Spell the word.",
      "promptVi": "Nghe rồi ghép chữ thành từ."
     },
@@ -933,6 +933,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "balloon",
+       "img": "🎈",
+       "audio": "audio/w-balloon.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the balloon!",
+        "audio": "audio/find-the-balloon.mp3"
+       }
+      },
+      {
+       "word": "kite",
+       "img": "🪁",
+       "audio": "audio/w-kite.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the kite!",
+        "audio": "audio/find-the-kite.mp3"
+       }
+      },
+      {
+       "word": "tree",
+       "img": "🌳",
+       "audio": "audio/w-tree.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the tree!",
+        "audio": "audio/find-the-tree.mp3"
+       }
+      },
+      {
+       "word": "horse",
+       "img": "🐴",
+       "audio": "audio/w-horse.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the horse!",
+        "audio": "audio/find-the-horse.mp3"
+       }
+      },
+      {
+       "word": "scooter",
+       "img": "🛴",
+       "audio": "audio/w-scooter.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the scooter!",
+        "audio": "audio/find-the-scooter.mp3"
+       }
+      },
+      {
+       "word": "dog",
+       "img": "🐶",
+       "audio": "audio/w-dog.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the dog!",
+        "audio": "audio/find-the-dog.mp3"
+       }
+      },
+      {
+       "word": "duck",
+       "img": "🦆",
+       "audio": "audio/w-duck.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the duck!",
+        "audio": "audio/find-the-duck.mp3"
+       }
+      },
+      {
+       "word": "squirrel",
+       "img": "🐿️",
+       "audio": "audio/w-squirrel.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the squirrel!",
+        "audio": "audio/find-the-squirrel.mp3"
+       }
+      },
+      {
+       "word": "skateboard",
+       "img": "🛹",
+       "audio": "audio/w-skateboard.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the skateboard!",
+        "audio": "audio/find-the-skateboard.mp3"
+       }
+      },
+      {
+       "word": "basket",
+       "img": "🧺",
+       "audio": "audio/w-basket.mp3",
+       "x": 255,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the basket!",
+        "audio": "audio/find-the-basket.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

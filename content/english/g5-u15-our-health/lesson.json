@@ -195,6 +195,78 @@
    "tags": [
     "no"
    ]
+  },
+  {
+   "word": "go to the dentist",
+   "vi": "đi khám răng",
+   "img": "🧑‍⚕️🦷",
+   "audio": "audio/w-go-to-the-dentist.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "have a rest",
+   "vi": "nghỉ ngơi",
+   "img": "😌",
+   "audio": "audio/w-have-a-rest.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "cough",
+   "vi": "ho",
+   "img": "😫",
+   "audio": "audio/w-cough.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "dizzy",
+   "vi": "chóng mặt",
+   "img": "😵",
+   "audio": "audio/w-dizzy.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "injection",
+   "vi": "mũi tiêm",
+   "img": "💉",
+   "audio": "audio/w-injection.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "X-ray",
+   "vi": "phim chụp X-quang",
+   "img": "🦴",
+   "audio": "audio/w-x-ray.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "ambulance",
+   "vi": "xe cứu thương",
+   "img": "🚑",
+   "audio": "audio/w-ambulance.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "cut",
+   "vi": "vết đứt tay",
+   "img": "🩸",
+   "audio": "audio/w-cut.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -225,6 +297,20 @@
    "vi": "Em không nên",
    "img": "🚫",
    "audio": "audio/k-you-shouldn-t.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -405,6 +491,86 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧑‍⚕️🦷"
+       },
+       "right": "go to the dentist",
+       "audio": "audio/w-go-to-the-dentist.mp3"
+      },
+      {
+       "left": {
+        "img": "😌"
+       },
+       "right": "have a rest",
+       "audio": "audio/w-have-a-rest.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "😫"
+       },
+       "right": "cough",
+       "audio": "audio/w-cough.mp3"
+      },
+      {
+       "left": {
+        "img": "😵"
+       },
+       "right": "dizzy",
+       "audio": "audio/w-dizzy.mp3"
+      },
+      {
+       "left": {
+        "img": "💉"
+       },
+       "right": "injection",
+       "audio": "audio/w-injection.mp3"
+      },
+      {
+       "left": {
+        "img": "🦴"
+       },
+       "right": "X-ray",
+       "audio": "audio/w-x-ray.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚑"
+       },
+       "right": "ambulance",
+       "audio": "audio/w-ambulance.mp3"
+      },
+      {
+       "left": {
+        "img": "🩸"
+       },
+       "right": "cut",
+       "audio": "audio/w-cut.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-ache",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -412,16 +578,16 @@
      "audio": "audio/w-sore-eyes.mp3",
      "choices": [
       {
-       "img": "🦶"
-      },
-      {
-       "img": "🤢"
+       "img": "😌"
       },
       {
        "img": "👁️"
+      },
+      {
+       "img": "⚽"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-ill",
@@ -431,16 +597,16 @@
      "audio": "audio/w-sprained-ankle.mp3",
      "choices": [
       {
-       "img": "🏃"
-      },
-      {
        "img": "🦶"
       },
       {
-       "img": "🤕"
+       "img": "😫"
+      },
+      {
+       "img": "🧂"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-rx",
@@ -450,16 +616,16 @@
      "audio": "audio/w-gargle-with-salt-water.mp3",
      "choices": [
       {
+       "img": "🩸"
+      },
+      {
+       "img": "🤒"
+      },
+      {
        "img": "🧂"
-      },
-      {
-       "img": "🦶"
-      },
-      {
-       "img": "🏫"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-no",
@@ -469,16 +635,54 @@
      "audio": "audio/w-go-to-school.mp3",
      "choices": [
       {
-       "img": "🍬"
-      },
-      {
-       "img": "🏫"
+       "img": "😌"
       },
       {
        "img": "🤕"
+      },
+      {
+       "img": "🏫"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-have-a-rest.mp3",
+     "choices": [
+      {
+       "img": "💉"
+      },
+      {
+       "img": "😌"
+      },
+      {
+       "img": "🧑‍⚕️🦷"
       }
      ],
      "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-ambulance.mp3",
+     "choices": [
+      {
+       "img": "🚑"
+      },
+      {
+       "img": "🧑‍⚕️🦷"
+      },
+      {
+       "img": "👁️"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -602,16 +806,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🤕"
+      },
+      {
        "img": "🦷"
       },
       {
        "img": "👂"
-      },
-      {
-       "img": "🤕"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -621,16 +825,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "🧂"
+      },
+      {
        "img": "🍵"
       },
       {
        "img": "💊"
-      },
-      {
-       "img": "🧂"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -640,16 +844,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🦶"
-      },
-      {
        "img": "🩹"
       },
       {
        "img": "🤕"
+      },
+      {
+       "img": "🦶"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -659,16 +863,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "😷"
-      },
-      {
        "img": "🤒"
       },
       {
        "img": "🥶"
+      },
+      {
+       "img": "😷"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -678,16 +882,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🏃"
-      },
-      {
        "img": "🌧️"
       },
       {
        "img": "🏫"
+      },
+      {
+       "img": "🏃"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -787,15 +991,15 @@
      "audio": "audio/p-headache.mp3",
      "choices": [
       {
-       "img": "🙆",
-       "text": "head"
-      },
-      {
        "img": "🤕",
        "text": "headache"
+      },
+      {
+       "img": "🙆",
+       "text": "head"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -924,6 +1128,317 @@
      "audio": "audio/s6.mp3",
      "say": "You should see a doctor.",
      "promptVi": "Khuyên: Bạn nên đi khám bác sĩ"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s7.mp3",
+     "say": "What's the matter with you?",
+     "promptVi": "Hỏi: Bạn bị làm sao thế?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "😫😵",
+     "audio": "audio/s8.mp3",
+     "say": "I have a cough and I'm dizzy.",
+     "promptVi": "Trả lời: Mình bị ho và chóng mặt"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What should you do when you have a sore throat?",
+     "promptVi": "Đau họng thì nên làm gì?",
+     "say": "I should drink warm water.",
+     "accept": [
+      "I should gargle with salt water.",
+      "I should see a doctor.",
+      "I should rest in bed."
+     ],
+     "frame": "I should ___.",
+     "bank": [
+      "drink warm water",
+      "gargle with salt water",
+      "see a doctor",
+      "rest in bed"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What shouldn't you do when you have a toothache?",
+     "promptVi": "Đau răng thì không nên làm gì?",
+     "say": "I shouldn't eat candy.",
+     "accept": [
+      "I shouldn't drink sugary drinks.",
+      "I shouldn't stay up late."
+     ],
+     "frame": "I shouldn't ___.",
+     "bank": [
+      "eat candy",
+      "drink sugary drinks",
+      "stay up late"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Khuyên nhủ: should = nên, shouldn't = không nên. Sau đó là động từ nguyên mẫu.",
+     "title": "Should",
+     "img": "🤒",
+     "sentences": [
+      {
+       "text": "You should see a doctor.",
+       "vi": "Bạn nên đi khám bác sĩ.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "You should drink warm water.",
+       "vi": "Bạn nên uống nước ấm.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "You shouldn't eat ice cream.",
+       "vi": "Bạn không nên ăn kem.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I have a toothache. You ___ eat candy.",
+     "choices": [
+      "should",
+      "shouldn't",
+      "are"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "You are tired. You ___ rest.",
+     "choices": [
+      "should",
+      "shouldn't",
+      "aren't"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She should ___ to bed early.",
+     "choices": [
+      "goes",
+      "going",
+      "go"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "What ___ I do?",
+     "choices": [
+      "should",
+      "am",
+      "does"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "You",
+      "should",
+      "drink",
+      "warm",
+      "water."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "You",
+      "shouldn't",
+      "watch",
+      "too",
+      "much",
+      "TV."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Hanh and Dat",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Dat, what's the matter?",
+       "vi": "Đạt ơi, bạn bị sao thế?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I have a toothache, Hanh.",
+       "vi": "Mình bị đau răng, Hạnh ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Oh! You shouldn't eat candy.",
+       "vi": "Ôi! Bạn không nên ăn kẹo.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Should I see a doctor?",
+       "vi": "Mình có nên đi khám bác sĩ không?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "Yes, you should.",
+       "vi": "Có, bạn nên đi.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "How about you, Hanh? Are you OK?",
+       "vi": "Còn bạn, Hạnh? Bạn ổn không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "I have a sore throat today.",
+       "vi": "Hôm nay mình bị đau họng.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "You should gargle with salt water.",
+       "vi": "Bạn nên súc miệng bằng nước muối.",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What's the matter with Dat?",
+     "promptVi": "Đạt bị sao?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "He has a headache."
+      },
+      {
+       "text": "He has a toothache."
+      },
+      {
+       "text": "He has a fever."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What shouldn't Dat do?",
+     "promptVi": "Đạt không nên làm gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Eat candy."
+      },
+      {
+       "text": "Play soccer."
+      },
+      {
+       "text": "Go to school."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What should Hanh do?",
+     "promptVi": "Hạnh nên làm gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Rest in bed."
+      },
+      {
+       "text": "Take medicine."
+      },
+      {
+       "text": "Gargle with salt water."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1149,6 +1664,55 @@
      "frame": "I ate too much candy. Now I have a ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "drink warm water",
+     "vi": "Khi bị cảm, mình ...",
+     "frame": "When I have a cold, I ___.",
+     "accept": [
+      "drink warm water",
+      "rest in bed",
+      "take medicine",
+      "see a doctor"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "go out in the rain",
+     "vi": "Khi sốt, bạn không nên ...",
+     "frame": "When you have a fever, you shouldn't ___.",
+     "accept": [
+      "go out in the rain",
+      "run around",
+      "play soccer",
+      "go to school"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "a headache",
+     "vi": "Thỉnh thoảng mình bị ...",
+     "frame": "I sometimes have ___.",
+     "accept": [
+      "a headache",
+      "a toothache",
+      "a stomach ache",
+      "a cold",
+      "a runny nose"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

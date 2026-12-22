@@ -276,7 +276,8 @@
   "Look! An apple.",
   "I like ___.",
   "___, please!",
-  "Here you are."
+  "Here you are.",
+  "This is my ___."
  ],
  "review": "Đi chợ cùng con: chỉ rau, quả và hỏi \"What's this?\"; con nói \"Carrots, please!\" khi mua, bố mẹ đáp \"Here you are.\" Nhờ con gọi tên các món trong giỏ bằng tiếng Anh.",
  "steps": [
@@ -882,6 +883,22 @@
      "audio": "audio/s5.mp3",
      "say": "Meat, please!",
      "promptVi": "Nói: Cho mình thịt!"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🧺",
+     "audio": "audio/s6.mp3",
+     "say": "This is my basket.",
+     "promptVi": "Nói: Đây là cái giỏ của mình"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🍎",
+     "audio": "audio/s7.mp3",
+     "say": "This is my apple.",
+     "promptVi": "Nói: Đây là quả táo của mình"
     }
    ]
   },
@@ -943,6 +960,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "apple",
+       "img": "🍎",
+       "audio": "audio/w-apple.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the apple!",
+        "audio": "audio/find-the-apple.mp3"
+       }
+      },
+      {
+       "word": "banana",
+       "img": "🍌",
+       "audio": "audio/w-banana.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the banana!",
+        "audio": "audio/find-the-banana.mp3"
+       }
+      },
+      {
+       "word": "orange",
+       "img": "🍊",
+       "audio": "audio/w-orange.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the orange!",
+        "audio": "audio/find-the-orange.mp3"
+       }
+      },
+      {
+       "word": "mango",
+       "img": "🥭",
+       "audio": "audio/w-mango.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the mango!",
+        "audio": "audio/find-the-mango.mp3"
+       }
+      },
+      {
+       "word": "grapes",
+       "img": "🍇",
+       "audio": "audio/w-grapes.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the grapes!",
+        "audio": "audio/find-the-grapes.mp3"
+       }
+      },
+      {
+       "word": "watermelon",
+       "img": "🍉",
+       "audio": "audio/w-watermelon.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the watermelon!",
+        "audio": "audio/find-the-watermelon.mp3"
+       }
+      },
+      {
+       "word": "carrot",
+       "img": "🥕",
+       "audio": "audio/w-carrot.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the carrot!",
+        "audio": "audio/find-the-carrot.mp3"
+       }
+      },
+      {
+       "word": "tomato",
+       "img": "🍅",
+       "audio": "audio/w-tomato.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the tomato!",
+        "audio": "audio/find-the-tomato.mp3"
+       }
+      },
+      {
+       "word": "corn",
+       "img": "🌽",
+       "audio": "audio/w-corn.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the corn!",
+        "audio": "audio/find-the-corn.mp3"
+       }
+      },
+      {
+       "word": "basket",
+       "img": "🧺",
+       "audio": "audio/w-basket.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the basket!",
+        "audio": "audio/find-the-basket.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

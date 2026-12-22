@@ -207,7 +207,7 @@
   },
   {
    "word": "shake",
-   "vi": "bắt tay",
+   "vi": "lắc, bắt tay",
    "img": "🤝",
    "audio": "audio/w-shake.mp3",
    "tags": [
@@ -230,6 +230,24 @@
    "audio": "audio/w-smile.mp3",
    "tags": [
     "moves"
+   ]
+  },
+  {
+   "word": "touch",
+   "vi": "chạm vào",
+   "img": "🫳",
+   "audio": "audio/w-touch.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "open",
+   "vi": "mở ra",
+   "img": "📂",
+   "audio": "audio/w-open.mp3",
+   "tags": [
+    "sgk"
    ]
   }
  ],
@@ -261,11 +279,19 @@
    "vi": "Cử động",
    "img": "👏",
    "audio": "audio/k-body-moves.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "What's this? – It's a ___. / It's an ___.",
-  "Touch your ___!"
+  "Touch your ___!",
+  "Open your ___!"
  ],
  "review": "Chơi \"Simon says\" ở nhà: bố mẹ nói \"Touch your nose!\", con làm theo, rồi đổi vai. Khi tắm, chỉ từng bộ phận và hỏi \"What's this?\".",
  "steps": [
@@ -441,6 +467,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🫳"
+       },
+       "right": "touch",
+       "audio": "audio/w-touch.mp3"
+      },
+      {
+       "left": {
+        "img": "📂"
+       },
+       "right": "open",
+       "audio": "audio/w-open.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-face",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -454,7 +502,7 @@
        "img": "🙂"
       },
       {
-       "img": "🪥"
+       "img": "💇"
       }
      ],
      "answer": 1
@@ -467,13 +515,13 @@
      "audio": "audio/w-arm.mp3",
      "choices": [
       {
-       "img": "😀"
+       "img": "👉"
       },
       {
        "img": "💪"
       },
       {
-       "img": "🧼"
+       "img": "🤝"
       }
      ],
      "answer": 1
@@ -489,10 +537,10 @@
        "img": "🧴"
       },
       {
-       "img": "🤗"
+       "img": "💇"
       },
       {
-       "img": "✋"
+       "img": "👉"
       }
      ],
      "answer": 0
@@ -505,16 +553,35 @@
      "audio": "audio/w-smile.mp3",
      "choices": [
       {
-       "img": "🤗"
+       "img": "👂"
       },
       {
        "img": "😀"
       },
       {
-       "img": "👏"
+       "img": "🚿"
       }
      ],
      "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-open.mp3",
+     "choices": [
+      {
+       "img": "🧴"
+      },
+      {
+       "img": "🦷"
+      },
+      {
+       "img": "📂"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -638,16 +705,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🪥"
-      },
-      {
        "img": "🧴"
       },
       {
        "img": "🧼"
+      },
+      {
+       "img": "🪥"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -657,10 +724,10 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🚿"
+       "img": "🧼"
       },
       {
-       "img": "🧼"
+       "img": "🚿"
       },
       {
        "img": "🛁"
@@ -676,10 +743,10 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🦶"
+       "img": "💪"
       },
       {
-       "img": "💪"
+       "img": "🦶"
       },
       {
        "img": "🦵"
@@ -695,16 +762,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🤝"
+      },
+      {
        "img": "🤗"
       },
       {
        "img": "👏"
-      },
-      {
-       "img": "🤝"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -815,15 +882,15 @@
      "audio": "audio/p-ear.mp3",
      "choices": [
       {
-       "img": "👂👂",
-       "text": "ears"
-      },
-      {
        "img": "👂",
        "text": "ear"
+      },
+      {
+       "img": "👂👂",
+       "text": "ears"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -833,15 +900,15 @@
      "audio": "audio/p-eye.mp3",
      "choices": [
       {
-       "img": "👁️",
-       "text": "eye"
-      },
-      {
        "img": "👀",
        "text": "eyes"
+      },
+      {
+       "img": "👁️",
+       "text": "eye"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -851,15 +918,15 @@
      "audio": "audio/p-eyes.mp3",
      "choices": [
       {
-       "img": "👀",
-       "text": "eyes"
-      },
-      {
        "img": "👂",
        "text": "ear"
+      },
+      {
+       "img": "👀",
+       "text": "eyes"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -869,15 +936,15 @@
      "audio": "audio/p-hands.mp3",
      "choices": [
       {
-       "img": "👁️",
-       "text": "eye"
-      },
-      {
        "img": "🙌",
        "text": "hands"
+      },
+      {
+       "img": "👁️",
+       "text": "eye"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -952,6 +1019,198 @@
      "audio": "audio/s6.mp3",
      "say": "My nose, ears and eyes!",
      "promptVi": "Nói: Mũi, tai và mắt của mình!"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "👀",
+     "audio": "audio/s7.mp3",
+     "say": "Open your eyes!",
+     "promptVi": "Ra lệnh: Mở mắt ra"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "👄",
+     "audio": "audio/s8.mp3",
+     "say": "Open your mouth!",
+     "promptVi": "Ra lệnh: Há miệng ra"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What's this? Point and say.",
+     "promptVi": "Đây là gì? Chỉ rồi nói.",
+     "say": "It's my nose.",
+     "accept": [
+      "It's my mouth.",
+      "It's my face.",
+      "It's my head.",
+      "It's my hand.",
+      "It's my foot."
+     ],
+     "frame": "It's my ___.",
+     "bank": [
+      "nose",
+      "mouth",
+      "face",
+      "head",
+      "hand",
+      "foot"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What do you wash with soap?",
+     "promptVi": "Bạn rửa gì bằng xà phòng?",
+     "say": "I wash my hands.",
+     "accept": [
+      "I wash my face.",
+      "I wash my feet.",
+      "I wash my arms.",
+      "I wash my legs."
+     ],
+     "frame": "I wash my ___.",
+     "bank": [
+      "hands",
+      "face",
+      "feet",
+      "arms",
+      "legs"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Mai and Bin",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Bin, touch your nose!",
+       "vi": "Bin ơi, chạm vào mũi đi!",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "OK, Mai. This is my nose.",
+       "vi": "Được, Mai. Đây là mũi mình.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Now wash your hands with soap, Bin.",
+       "vi": "Giờ rửa tay bằng xà phòng nhé, Bin.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Yes! What's this, Mai?",
+       "vi": "Ừ! Mai ơi, đây là cái gì?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "It's a toothbrush. Brush your teeth!",
+       "vi": "Là bàn chải. Đánh răng đi!",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Look, Mai! My teeth are clean.",
+       "vi": "Nhìn này, Mai! Răng mình sạch rồi.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What does Bin touch?",
+     "promptVi": "Bin chạm vào đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "His nose"
+      },
+      {
+       "text": "His ear"
+      },
+      {
+       "text": "His leg"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What does Bin use for his hands?",
+     "promptVi": "Bin rửa tay bằng gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Shampoo"
+      },
+      {
+       "text": "A toothbrush"
+      },
+      {
+       "text": "Soap"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is clean now?",
+     "promptVi": "Bây giờ cái gì đã sạch?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "His hair"
+      },
+      {
+       "text": "His teeth"
+      },
+      {
+       "text": "His feet"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1221,6 +1480,55 @@
      "frame": "Wash your hands with ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "hands",
+     "vi": "Mình rửa ... bằng xà phòng.",
+     "frame": "I wash my ___ with soap.",
+     "accept": [
+      "hands",
+      "face",
+      "feet",
+      "arms",
+      "legs"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "teeth",
+     "vi": "Mình chải ...",
+     "frame": "I brush my ___.",
+     "accept": [
+      "teeth",
+      "hair",
+      "tongue"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "clap my hands",
+     "vi": "Mình có thể ...",
+     "frame": "I can ___.",
+     "accept": [
+      "clap my hands",
+      "touch my nose",
+      "wave my hand",
+      "shake hands",
+      "smile"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -1230,6 +1538,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "ear",
+       "img": "👂",
+       "audio": "audio/w-ear.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the ear!",
+        "audio": "audio/find-the-ear.mp3"
+       }
+      },
+      {
+       "word": "eye",
+       "img": "👁️",
+       "audio": "audio/w-eye.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the eye!",
+        "audio": "audio/find-the-eye.mp3"
+       }
+      },
+      {
+       "word": "nose",
+       "img": "👃",
+       "audio": "audio/w-nose.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the nose!",
+        "audio": "audio/find-the-nose.mp3"
+       }
+      },
+      {
+       "word": "mouth",
+       "img": "👄",
+       "audio": "audio/w-mouth.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the mouth!",
+        "audio": "audio/find-the-mouth.mp3"
+       }
+      },
+      {
+       "word": "tooth",
+       "img": "🦷",
+       "audio": "audio/w-tooth.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the tooth!",
+        "audio": "audio/find-the-tooth.mp3"
+       }
+      },
+      {
+       "word": "tongue",
+       "img": "👅",
+       "audio": "audio/w-tongue.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the tongue!",
+        "audio": "audio/find-the-tongue.mp3"
+       }
+      },
+      {
+       "word": "hand",
+       "img": "✋",
+       "audio": "audio/w-hand.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the hand!",
+        "audio": "audio/find-the-hand.mp3"
+       }
+      },
+      {
+       "word": "foot",
+       "img": "🦶",
+       "audio": "audio/w-foot.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the foot!",
+        "audio": "audio/find-the-foot.mp3"
+       }
+      },
+      {
+       "word": "leg",
+       "img": "🦵",
+       "audio": "audio/w-leg.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the leg!",
+        "audio": "audio/find-the-leg.mp3"
+       }
+      },
+      {
+       "word": "soap",
+       "img": "🧼",
+       "audio": "audio/w-soap.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the soap!",
+        "audio": "audio/find-the-soap.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",
@@ -1376,7 +1812,7 @@
        ]
       },
       {
-       "say": "Take a shower and wash your foot.",
+       "say": "Take a shower and wash one foot.",
        "audio": "audio/m2o2.mp3",
        "want": [
         "shower",

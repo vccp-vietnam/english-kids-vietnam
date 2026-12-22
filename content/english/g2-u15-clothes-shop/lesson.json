@@ -238,7 +238,8 @@
  ],
  "patterns": [
   "I like this ___.",
-  "These ___ are nice."
+  "These ___ are nice.",
+  "Where are the shoes? – Over there."
  ],
  "review": "Lúc thay đồ hoặc đi mua sắm, cho con chọn và nói \"I like this shirt.\" hay \"These shoes are nice.\" Chỉ từng món quần áo, phụ kiện và nhờ con gọi tên bằng tiếng Anh.",
  "steps": [
@@ -844,6 +845,22 @@
      "audio": "audio/s5.mp3",
      "say": "I have a credit card.",
      "promptVi": "Nói: Mình có thẻ ngân hàng"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "👟",
+     "audio": "audio/s6.mp3",
+     "say": "Where are the shoes?",
+     "promptVi": "Hỏi: Đôi giày ở đâu?"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "👉",
+     "audio": "audio/s7.mp3",
+     "say": "Over there.",
+     "promptVi": "Trả lời: Ở đằng kia"
     }
    ]
   },
@@ -1061,6 +1078,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "shirt",
+       "img": "👔",
+       "audio": "audio/w-shirt.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the shirt!",
+        "audio": "audio/find-the-shirt.mp3"
+       }
+      },
+      {
+       "word": "shorts",
+       "img": "🩳",
+       "audio": "audio/w-shorts.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the shorts!",
+        "audio": "audio/find-the-shorts.mp3"
+       }
+      },
+      {
+       "word": "dress",
+       "img": "👗",
+       "audio": "audio/w-dress.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the dress!",
+        "audio": "audio/find-the-dress.mp3"
+       }
+      },
+      {
+       "word": "jeans",
+       "img": "👖",
+       "audio": "audio/w-jeans.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the jeans!",
+        "audio": "audio/find-the-jeans.mp3"
+       }
+      },
+      {
+       "word": "coat",
+       "img": "🧥",
+       "audio": "audio/w-coat.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the coat!",
+        "audio": "audio/find-the-coat.mp3"
+       }
+      },
+      {
+       "word": "socks",
+       "img": "🧦",
+       "audio": "audio/w-socks.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the socks!",
+        "audio": "audio/find-the-socks.mp3"
+       }
+      },
+      {
+       "word": "glasses",
+       "img": "👓",
+       "audio": "audio/w-glasses.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the glasses!",
+        "audio": "audio/find-the-glasses.mp3"
+       }
+      },
+      {
+       "word": "crown",
+       "img": "👑",
+       "audio": "audio/w-crown.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the crown!",
+        "audio": "audio/find-the-crown.mp3"
+       }
+      },
+      {
+       "word": "gloves",
+       "img": "🧤",
+       "audio": "audio/w-gloves.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the gloves!",
+        "audio": "audio/find-the-gloves.mp3"
+       }
+      },
+      {
+       "word": "handbag",
+       "img": "👜",
+       "audio": "audio/w-handbag.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the handbag!",
+        "audio": "audio/find-the-handbag.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

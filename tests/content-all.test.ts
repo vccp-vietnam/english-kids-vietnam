@@ -10,7 +10,7 @@ describe('Toàn bộ Unit tiếng Anh', () => {
       it(`${g} Unit ${u.n} · ${u.title}`, () => {
         const L = checkPack(`content/english/${u.pack}/`);
         expect(L.id).toBe(`${g}-u${u.n}`);
-        expect(L.steps.map((s) => s.kind).filter((k) => k !== 'reading' && k !== 'writing')).toEqual(['warmup', 'vocab', 'patterns', 'phonics', 'speak', 'game']); // reading/writing: mẫu bước 5
+        expect(L.steps.map((s) => s.kind).filter((k) => k !== 'listening' && k !== 'reading' && k !== 'writing' && k !== 'grammar')).toEqual(['warmup', 'vocab', 'patterns', 'phonics', 'speak', 'game']); // reading/writing: mẫu bước 5
         for (const s of L.steps) for (const a of s.activities ?? []) {
           if (a.type === 'listen' || a.type === 'choice') expect(a.answer, a.id).toBeLessThan(a.choices.length);
         }

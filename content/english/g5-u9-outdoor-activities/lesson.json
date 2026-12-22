@@ -204,6 +204,141 @@
    "tags": [
     "time"
    ]
+  },
+  {
+   "word": "aquarium",
+   "vi": "thủy cung",
+   "img": "🐠",
+   "audio": "audio/w-aquarium.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "campsite",
+   "vi": "khu cắm trại",
+   "img": "🏕️",
+   "audio": "audio/w-campsite.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "funfair",
+   "vi": "hội chợ vui chơi",
+   "img": "🎡",
+   "audio": "audio/w-funfair.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "theatre",
+   "vi": "nhà hát",
+   "img": "🎭",
+   "audio": "audio/w-theatre.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "stadium",
+   "vi": "sân vận động",
+   "img": "🏟️",
+   "audio": "audio/w-stadium.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "play chess",
+   "vi": "chơi cờ vua",
+   "img": "♟️",
+   "audio": "audio/w-play-chess.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "watch the fish",
+   "vi": "ngắm cá",
+   "img": "🐟",
+   "audio": "audio/w-watch-the-fish.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "listen to music",
+   "vi": "nghe nhạc",
+   "img": "🎧",
+   "audio": "audio/w-listen-to-music.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "dance around",
+   "vi": "nhảy múa vòng quanh",
+   "img": "💃",
+   "audio": "audio/w-dance-around.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "dance around the campfire",
+   "vi": "nhảy múa quanh lửa trại",
+   "img": "🔥",
+   "audio": "audio/w-dance-around-the-campfire.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "went skiing",
+   "vi": "đã đi trượt tuyết",
+   "img": "⛷️",
+   "audio": "audio/w-went-skiing.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "went surfing",
+   "vi": "đã đi lướt sóng",
+   "img": "🏄",
+   "audio": "audio/w-went-surfing.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "climbed a mountain",
+   "vi": "đã leo núi",
+   "img": "🧗",
+   "audio": "audio/w-climbed-a-mountain.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "rowed a boat",
+   "vi": "đã chèo thuyền",
+   "img": "🚣",
+   "audio": "audio/w-rowed-a-boat.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "built a snowman",
+   "vi": "đã đắp người tuyết",
+   "img": "⛄",
+   "audio": "audio/w-built-a-snowman.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -234,11 +369,26 @@
    "vi": "Khi nào?",
    "img": "⏰",
    "audio": "audio/k-when.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
   "What did you do yesterday? – I ___.",
-  "Did you ___? – Yes, I did. / No, I didn't."
+  "Did you ___? – Yes, I did. / No, I didn't.",
+  "Were you at the ___ yesterday? – Yes, I was. / No, I wasn't."
  ],
  "review": "Tối hỏi con \"What did you do today?\" để con tập kể việc đã làm.",
  "steps": [
@@ -414,6 +564,143 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐠"
+       },
+       "right": "aquarium",
+       "audio": "audio/w-aquarium.mp3"
+      },
+      {
+       "left": {
+        "img": "🏕️"
+       },
+       "right": "campsite",
+       "audio": "audio/w-campsite.mp3"
+      },
+      {
+       "left": {
+        "img": "🎡"
+       },
+       "right": "funfair",
+       "audio": "audio/w-funfair.mp3"
+      },
+      {
+       "left": {
+        "img": "🎭"
+       },
+       "right": "theatre",
+       "audio": "audio/w-theatre.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏟️"
+       },
+       "right": "stadium",
+       "audio": "audio/w-stadium.mp3"
+      },
+      {
+       "left": {
+        "img": "♟️"
+       },
+       "right": "play chess",
+       "audio": "audio/w-play-chess.mp3"
+      },
+      {
+       "left": {
+        "img": "🐟"
+       },
+       "right": "watch the fish",
+       "audio": "audio/w-watch-the-fish.mp3"
+      },
+      {
+       "left": {
+        "img": "🎧"
+       },
+       "right": "listen to music",
+       "audio": "audio/w-listen-to-music.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk3",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "💃"
+       },
+       "right": "dance around",
+       "audio": "audio/w-dance-around.mp3"
+      },
+      {
+       "left": {
+        "img": "🔥"
+       },
+       "right": "dance around the campfire",
+       "audio": "audio/w-dance-around-the-campfire.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⛷️"
+       },
+       "right": "went skiing",
+       "audio": "audio/w-went-skiing.mp3"
+      },
+      {
+       "left": {
+        "img": "🏄"
+       },
+       "right": "went surfing",
+       "audio": "audio/w-went-surfing.mp3"
+      },
+      {
+       "left": {
+        "img": "🧗"
+       },
+       "right": "climbed a mountain",
+       "audio": "audio/w-climbed-a-mountain.mp3"
+      },
+      {
+       "left": {
+        "img": "🚣"
+       },
+       "right": "rowed a boat",
+       "audio": "audio/w-rowed-a-boat.mp3"
+      },
+      {
+       "left": {
+        "img": "⛄"
+       },
+       "right": "built a snowman",
+       "audio": "audio/w-built-a-snowman.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-sp",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -424,10 +711,10 @@
        "img": "🏐"
       },
       {
-       "img": "🗓️"
+       "img": "🚣"
       },
       {
-       "img": "⚽"
+       "img": "🍎"
       }
      ],
      "answer": 0
@@ -440,16 +727,16 @@
      "audio": "audio/w-planted-a-tree.mp3",
      "choices": [
       {
-       "img": "🥾"
-      },
-      {
-       "img": "⛺"
+       "img": "🚲"
       },
       {
        "img": "🌱"
+      },
+      {
+       "img": "⛄"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-trip",
@@ -459,16 +746,16 @@
      "audio": "audio/w-went-sailing.mp3",
      "choices": [
       {
+       "img": "⛄"
+      },
+      {
        "img": "⛵"
       },
       {
-       "img": "🏖️"
-      },
-      {
-       "img": "⛺"
+       "img": "🍎"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-time",
@@ -484,10 +771,48 @@
        "img": "🍂"
       },
       {
-       "img": "🎾"
+       "img": "🚲"
       }
      ],
      "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-listen-to-music.mp3",
+     "choices": [
+      {
+       "img": "🎧"
+      },
+      {
+       "img": "⛷️"
+      },
+      {
+       "img": "🥾"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-built-a-snowman.mp3",
+     "choices": [
+      {
+       "img": "🗓️"
+      },
+      {
+       "img": "⛄"
+      },
+      {
+       "img": "🏕️"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -604,16 +929,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🏖️"
-      },
-      {
        "img": "⛺"
       },
       {
        "img": "⛵"
+      },
+      {
+       "img": "🏖️"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -642,16 +967,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🚲"
+       "img": "🏃"
       },
       {
-       "img": "🏃"
+       "img": "🚲"
       },
       {
        "img": "🪁"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -661,16 +986,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🍂"
+       "img": "🌱"
       },
       {
-       "img": "🌱"
+       "img": "🍂"
       },
       {
        "img": "🍎"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -680,16 +1005,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🧺"
+       "img": "🥾"
       },
       {
        "img": "⛺"
       },
       {
-       "img": "🥾"
+       "img": "🧺"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -789,15 +1114,15 @@
      "audio": "audio/p-went.mp3",
      "choices": [
       {
-       "img": "🚶",
-       "text": "went"
-      },
-      {
        "img": "🏃",
        "text": "go"
+      },
+      {
+       "img": "🚶",
+       "text": "went"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -825,15 +1150,15 @@
      "audio": "audio/p-fly.mp3",
      "choices": [
       {
-       "img": "🕊️",
-       "text": "fly"
-      },
-      {
        "img": "🚶",
        "text": "went"
+      },
+      {
+       "img": "🕊️",
+       "text": "fly"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -926,6 +1251,335 @@
      "audio": "audio/s6.mp3",
      "say": "We went to the beach last weekend.",
      "promptVi": "Nói: Cuối tuần trước bọn mình đi biển"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🎡",
+     "audio": "audio/s7.mp3",
+     "say": "Were you at the funfair yesterday?",
+     "promptVi": "Hỏi: Hôm qua bạn ở hội chợ vui chơi à?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s8.mp3",
+     "say": "Yes, I was.",
+     "promptVi": "Trả lời: Đúng vậy"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🗓️",
+     "audio": "audio/s9.mp3",
+     "say": "What did you do last weekend?",
+     "promptVi": "Hỏi: Cuối tuần trước bạn đã làm gì?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🚣",
+     "audio": "audio/s10.mp3",
+     "say": "I rowed a boat on the lake.",
+     "promptVi": "Trả lời: Mình đã chèo thuyền trên hồ"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What did you do last weekend?",
+     "promptVi": "Cuối tuần trước bạn làm gì?",
+     "say": "I played soccer.",
+     "accept": [
+      "I rode a bike.",
+      "I planted a tree.",
+      "I flew a kite.",
+      "I went hiking."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "played soccer",
+      "rode a bike",
+      "planted a tree",
+      "flew a kite",
+      "went hiking"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Where did you go last summer?",
+     "promptVi": "Hè trước bạn đi đâu?",
+     "say": "I went to the beach.",
+     "accept": [
+      "I went camping.",
+      "I went hiking.",
+      "I went to my hometown."
+     ],
+     "frame": "I went ___.",
+     "bank": [
+      "to the beach",
+      "camping",
+      "hiking",
+      "to my hometown"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Việc đã qua: thêm \"ed\" (play → played). Một số từ đổi hẳn: ride → rode, run → ran. Câu hỏi: Did + động từ nguyên mẫu.",
+     "title": "Quá khứ",
+     "img": "🏸",
+     "sentences": [
+      {
+       "text": "I played badminton yesterday.",
+       "vi": "Hôm qua mình chơi cầu lông.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "She rode a bike.",
+       "vi": "Bạn ấy đã đạp xe.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "Did you play tennis?",
+       "vi": "Bạn có chơi quần vợt không?",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Yesterday, I ___ soccer.",
+     "choices": [
+      "play",
+      "played",
+      "playing"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "He ___ a race last Sunday.",
+     "choices": [
+      "ran",
+      "run",
+      "runs"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Did you ___ a bike?",
+     "choices": [
+      "rode",
+      "riding",
+      "ride"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I didn't ___ tennis.",
+     "choices": [
+      "play",
+      "played",
+      "plays"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "played",
+      "soccer",
+      "yesterday."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Did",
+      "you",
+      "ride",
+      "a",
+      "bike?"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "An and Phong",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hi, Phong! What did you do last Sunday?",
+       "vi": "Chào Phong! Chủ nhật tuần trước bạn làm gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Hi, An! I went camping with my dad.",
+       "vi": "Chào An! Mình đi cắm trại với bố.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Did you go sailing?",
+       "vi": "Bạn có đi thuyền buồm không?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "No, I didn't. I ran a race.",
+       "vi": "Không. Mình chạy đua.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I played badminton yesterday.",
+       "vi": "Hôm qua mình chơi cầu lông.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Did you ride a bike too?",
+       "vi": "Bạn cũng đạp xe chứ?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Yes, I did. I rode a bike this morning.",
+       "vi": "Có. Sáng nay mình đạp xe.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "That sounds fun, An!",
+       "vi": "Nghe vui đấy, An!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What did Phong do last Sunday?",
+     "promptVi": "Chủ nhật trước Phong làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "He went camping."
+      },
+      {
+       "text": "He went hiking."
+      },
+      {
+       "text": "He went sailing."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Did Phong go sailing?",
+     "promptVi": "Phong có đi thuyền buồm không?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Yes, he did."
+      },
+      {
+       "text": "No, he didn't."
+      },
+      {
+       "text": "Yes, with An."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "When did An ride a bike?",
+     "promptVi": "An đạp xe khi nào?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Yesterday."
+      },
+      {
+       "text": "Last Sunday."
+      },
+      {
+       "text": "This morning."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1107,6 +1761,56 @@
      "audio": "audio/w-yesterday.mp3",
      "prompt": "Spell the word.",
      "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "rode a bike",
+     "vi": "Cuối tuần trước, mình đã ...",
+     "frame": "Last weekend, I ___.",
+     "accept": [
+      "rode a bike",
+      "flew a kite",
+      "played soccer",
+      "played badminton",
+      "went to the beach",
+      "had a picnic"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "soccer",
+     "vi": "Chủ nhật trước mình chơi ...",
+     "frame": "I played ___ last Sunday.",
+     "accept": [
+      "soccer",
+      "tennis",
+      "volleyball",
+      "badminton"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "yesterday",
+     "vi": "Mình thả diều ...",
+     "frame": "I flew a kite ___.",
+     "accept": [
+      "yesterday",
+      "last weekend",
+      "last Sunday",
+      "two days ago"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -1172,7 +1876,7 @@
      ],
      "orders": [
       {
-       "say": "I rode a bike, played soccer, ran a race.",
+       "say": "I rode a bike, played soccer and ran a race.",
        "audio": "audio/m1o1.mp3",
        "want": [
         "rode a bike",

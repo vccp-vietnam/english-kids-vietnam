@@ -195,6 +195,69 @@
    "tags": [
     "things"
    ]
+  },
+  {
+   "word": "big",
+   "vi": "to, lớn",
+   "img": "🐘",
+   "audio": "audio/w-big.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "live",
+   "vi": "sống ở",
+   "img": "🏡",
+   "audio": "audio/w-live.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "bathtub",
+   "vi": "bồn tắm",
+   "img": "🛀",
+   "audio": "audio/w-bathtub.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "telephone",
+   "vi": "điện thoại bàn",
+   "img": "☎️",
+   "audio": "audio/w-telephone.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "teaspoon",
+   "vi": "thìa nhỏ",
+   "img": "🥄",
+   "audio": "audio/w-teaspoon.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "broom",
+   "vi": "cái chổi",
+   "img": "🧹",
+   "audio": "audio/w-broom.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "toilet paper",
+   "vi": "giấy vệ sinh",
+   "img": "🧻",
+   "audio": "audio/w-toilet-paper.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -225,6 +288,20 @@
    "vi": "Đồ trong phòng",
    "img": "🛋️",
    "audio": "audio/k-in-the-rooms.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -405,6 +482,71 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐘"
+       },
+       "right": "big",
+       "audio": "audio/w-big.mp3"
+      },
+      {
+       "left": {
+        "img": "🏡"
+       },
+       "right": "live",
+       "audio": "audio/w-live.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🛀"
+       },
+       "right": "bathtub",
+       "audio": "audio/w-bathtub.mp3"
+      },
+      {
+       "left": {
+        "img": "☎️"
+       },
+       "right": "telephone",
+       "audio": "audio/w-telephone.mp3"
+      },
+      {
+       "left": {
+        "img": "🥄"
+       },
+       "right": "teaspoon",
+       "audio": "audio/w-teaspoon.mp3"
+      },
+      {
+       "left": {
+        "img": "🧹"
+       },
+       "right": "broom",
+       "audio": "audio/w-broom.mp3"
+      },
+      {
+       "left": {
+        "img": "🧻"
+       },
+       "right": "toilet paper",
+       "audio": "audio/w-toilet-paper.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-places",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -412,13 +554,13 @@
      "audio": "audio/w-village.mp3",
      "choices": [
       {
-       "img": "🛣️"
+       "img": "💡"
       },
       {
        "img": "🏘️"
       },
       {
-       "img": "🍳"
+       "img": "🛏️"
       }
      ],
      "answer": 1
@@ -431,16 +573,16 @@
      "audio": "audio/w-clean.mp3",
      "choices": [
       {
-       "img": "🤫"
-      },
-      {
-       "img": "🏢"
-      },
-      {
        "img": "🧼"
+      },
+      {
+       "img": "🍽️"
+      },
+      {
+       "img": "📺"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-rooms",
@@ -453,10 +595,10 @@
        "img": "🍽️"
       },
       {
-       "img": "🍳"
+       "img": "💡"
       },
       {
-       "img": "🧼"
+       "img": "📚"
       }
      ],
      "answer": 0
@@ -469,13 +611,51 @@
      "audio": "audio/w-bookcase.mp3",
      "choices": [
       {
-       "img": "🏠"
-      },
-      {
-       "img": "💡"
+       "img": "🏡"
       },
       {
        "img": "📚"
+      },
+      {
+       "img": "🛣️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-live.mp3",
+     "choices": [
+      {
+       "img": "🧻"
+      },
+      {
+       "img": "🏡"
+      },
+      {
+       "img": "🧹"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-toilet-paper.mp3",
+     "choices": [
+      {
+       "img": "🤫"
+      },
+      {
+       "img": "🚪"
+      },
+      {
+       "img": "🧻"
       }
      ],
      "answer": 2
@@ -605,13 +785,13 @@
        "img": "🏙️"
       },
       {
-       "img": "🏘️"
+       "img": "🏠"
       },
       {
-       "img": "🏠"
+       "img": "🏘️"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -621,10 +801,10 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "📺"
+       "img": "🔦"
       },
       {
-       "img": "🔦"
+       "img": "📺"
       },
       {
        "img": "💡"
@@ -640,16 +820,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "🛏️"
+      },
+      {
        "img": "🛁"
       },
       {
        "img": "🍳"
-      },
-      {
-       "img": "🛏️"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -659,16 +839,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🏙️"
-      },
-      {
        "img": "🏠"
       },
       {
        "img": "🌳"
+      },
+      {
+       "img": "🏙️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -678,16 +858,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🚪"
-      },
-      {
        "img": "🛋️"
       },
       {
        "img": "🪑"
+      },
+      {
+       "img": "🚪"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -784,15 +964,15 @@
      "audio": "audio/p-book.mp3",
      "choices": [
       {
-       "img": "📖",
-       "text": "book"
-      },
-      {
        "img": "🛋️",
        "text": "room"
+      },
+      {
+       "img": "📖",
+       "text": "book"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -921,6 +1101,312 @@
      "audio": "audio/s6.mp3",
      "say": "Please turn off the TV.",
      "promptVi": "Nói: Làm ơn tắt ti vi đi"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🛀",
+     "audio": "audio/s7.mp3",
+     "say": "Where is the bathtub?",
+     "promptVi": "Hỏi: Cái bồn tắm ở đâu?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🛁🚪",
+     "audio": "audio/s8.mp3",
+     "say": "It's in the bathroom, next to the door.",
+     "promptVi": "Trả lời: Ở trong phòng tắm, cạnh cửa ra vào"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Where do you live?",
+     "promptVi": "Bạn sống ở đâu?",
+     "say": "I live in a house.",
+     "accept": [
+      "I live in a flat.",
+      "I live in a village.",
+      "I live in the city."
+     ],
+     "frame": "I live in ___.",
+     "bank": [
+      "a house",
+      "a flat",
+      "a village",
+      "the city"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What's your home like?",
+     "promptVi": "Nhà bạn thế nào?",
+     "say": "It's quiet.",
+     "accept": [
+      "It's noisy.",
+      "It's clean.",
+      "It's beautiful.",
+      "It's busy."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "quiet",
+      "noisy",
+      "clean",
+      "beautiful",
+      "busy"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "So sánh từ ba thứ trở lên: the + tính từ + \"est\". big → the biggest, tall → the tallest, small → the smallest.",
+     "title": "The biggest",
+     "img": "🏠",
+     "sentences": [
+      {
+       "text": "My room is the smallest room.",
+       "vi": "Phòng mình là phòng nhỏ nhất.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "This tower is the tallest.",
+       "vi": "Tòa tháp này cao nhất.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "That is the biggest house.",
+       "vi": "Kia là ngôi nhà to nhất.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "This is the ___ flat of all.",
+     "choices": [
+      "small",
+      "smallest",
+      "smaller"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "That tower is ___ tallest.",
+     "choices": [
+      "the",
+      "a",
+      "than"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "My house is the ___ of the three.",
+     "choices": [
+      "big",
+      "bigger",
+      "biggest"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It is the ___ road in my village. (dài nhất)",
+     "choices": [
+      "longest",
+      "longer",
+      "long"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "This",
+      "is",
+      "the",
+      "biggest",
+      "house."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "That",
+      "tower",
+      "is",
+      "the",
+      "tallest."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Hung and Emma",
+     "img": "🏡",
+     "sentences": [
+      {
+       "text": "Hung, where do you live?",
+       "vi": "Hùng ơi, bạn sống ở đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I live in a flat in the city, Emma.",
+       "vi": "Mình sống trong một căn hộ ở thành phố.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What's it like?",
+       "vi": "Nó thế nào?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "It's clean, but the street is noisy.",
+       "vi": "Nó sạch sẽ, nhưng đường phố ồn ào.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I live in a village, Hung.",
+       "vi": "Mình sống ở một ngôi làng, Hùng ạ.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "What's your village like, Emma?",
+       "vi": "Làng bạn thế nào, Emma?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "It's quiet and beautiful.",
+       "vi": "Nó yên tĩnh và đẹp.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where does Hung live?",
+     "promptVi": "Hùng sống ở đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "In a village."
+      },
+      {
+       "text": "In a house."
+      },
+      {
+       "text": "In a flat."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What is Hung's street like?",
+     "promptVi": "Đường phố chỗ Hùng thế nào?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Noisy."
+      },
+      {
+       "text": "Quiet."
+      },
+      {
+       "text": "Beautiful."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is Emma's village like?",
+     "promptVi": "Làng của Emma thế nào?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Busy and noisy."
+      },
+      {
+       "text": "Quiet and beautiful."
+      },
+      {
+       "text": "Clean and busy."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1190,6 +1676,56 @@
      "frame": "I wash my hands in the ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "house",
+     "vi": "Mình sống trong một ...",
+     "frame": "I live in a ___.",
+     "accept": [
+      "house",
+      "flat",
+      "village",
+      "tower",
+      "small house"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "quiet",
+     "vi": "Nhà mình ...",
+     "frame": "My home is ___.",
+     "accept": [
+      "quiet",
+      "beautiful",
+      "noisy",
+      "clean"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "lamp",
+     "vi": "Trong phòng ngủ của mình có một ...",
+     "frame": "In my bedroom, there is a ___.",
+     "accept": [
+      "lamp",
+      "door",
+      "chair",
+      "TV",
+      "bookcase"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -1199,6 +1735,110 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "door",
+       "img": "🚪",
+       "audio": "audio/w-door.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the door!",
+        "audio": "audio/find-the-door.mp3"
+       }
+      },
+      {
+       "word": "chair",
+       "img": "🪑",
+       "audio": "audio/w-chair.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the chair!",
+        "audio": "audio/find-the-chair.mp3"
+       }
+      },
+      {
+       "word": "TV",
+       "img": "📺",
+       "audio": "audio/w-tv.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the TV!",
+        "audio": "audio/find-the-tv.mp3"
+       }
+      },
+      {
+       "word": "bathtub",
+       "img": "🛀",
+       "audio": "audio/w-bathtub.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the bathtub!",
+        "audio": "audio/find-the-bathtub.mp3"
+       }
+      },
+      {
+       "word": "telephone",
+       "img": "☎️",
+       "audio": "audio/w-telephone.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the telephone!",
+        "audio": "audio/find-the-telephone.mp3"
+       }
+      },
+      {
+       "word": "teaspoon",
+       "img": "🥄",
+       "audio": "audio/w-teaspoon.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the teaspoon!",
+        "audio": "audio/find-the-teaspoon.mp3"
+       }
+      },
+      {
+       "word": "broom",
+       "img": "🧹",
+       "audio": "audio/w-broom.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the broom!",
+        "audio": "audio/find-the-broom.mp3"
+       }
+      },
+      {
+       "word": "toilet paper",
+       "img": "🧻",
+       "audio": "audio/w-toilet-paper.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the toilet paper!",
+        "audio": "audio/find-the-toilet-paper.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

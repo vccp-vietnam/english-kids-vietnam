@@ -257,7 +257,8 @@
  "patterns": [
   "I see a ___.",
   "The monkey likes mangoes.",
-  "___ for the ___!"
+  "___ for the ___!",
+  "That's a ___."
  ],
  "review": "Xem tranh hoặc đi sở thú cùng con: hỏi \"What's this?\" để con nói \"A monkey!\". Cho con đoán thú thích ăn gì: \"Monkeys like bananas.\" rồi nhờ con gọi tên các thành viên: Mom, Dad, Baby.",
  "steps": [
@@ -863,6 +864,22 @@
      "audio": "audio/s5.mp3",
      "say": "The monkey is funny.",
      "promptVi": "Nói: Con khỉ vui nhộn"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🐯",
+     "audio": "audio/s6.mp3",
+     "say": "That's a tiger.",
+     "promptVi": "Nói: Kia là một con hổ"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🐒",
+     "audio": "audio/s7.mp3",
+     "say": "That's a monkey.",
+     "promptVi": "Nói: Kia là một con khỉ"
     }
    ]
   },
@@ -924,6 +941,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "zoo",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "monkey",
+       "img": "🐒",
+       "audio": "audio/w-monkey.mp3",
+       "x": 132,
+       "y": 100,
+       "size": 50,
+       "ask": {
+        "text": "Find the monkey!",
+        "audio": "audio/find-the-monkey.mp3"
+       }
+      },
+      {
+       "word": "parrot",
+       "img": "🦜",
+       "audio": "audio/w-parrot.mp3",
+       "x": 108,
+       "y": 44,
+       "size": 46,
+       "ask": {
+        "text": "Find the parrot!",
+        "audio": "audio/find-the-parrot.mp3"
+       }
+      },
+      {
+       "word": "giraffe",
+       "img": "🦒",
+       "audio": "audio/w-giraffe.mp3",
+       "x": 308,
+       "y": 132,
+       "size": 92,
+       "ask": {
+        "text": "Find the giraffe!",
+        "audio": "audio/find-the-giraffe.mp3"
+       }
+      },
+      {
+       "word": "elephant",
+       "img": "🐘",
+       "audio": "audio/w-elephant.mp3",
+       "x": 196,
+       "y": 168,
+       "size": 80,
+       "ask": {
+        "text": "Find the elephant!",
+        "audio": "audio/find-the-elephant.mp3"
+       }
+      },
+      {
+       "word": "zebra",
+       "img": "🦓",
+       "audio": "audio/w-zebra.mp3",
+       "x": 74,
+       "y": 256,
+       "size": 68,
+       "ask": {
+        "text": "Find the zebra!",
+        "audio": "audio/find-the-zebra.mp3"
+       }
+      },
+      {
+       "word": "lion",
+       "img": "🦁",
+       "audio": "audio/w-lion.mp3",
+       "x": 298,
+       "y": 258,
+       "size": 64,
+       "ask": {
+        "text": "Find the lion!",
+        "audio": "audio/find-the-lion.mp3"
+       }
+      },
+      {
+       "word": "bear",
+       "img": "🐻",
+       "audio": "audio/w-bear.mp3",
+       "x": 180,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the bear!",
+        "audio": "audio/find-the-bear.mp3"
+       }
+      },
+      {
+       "word": "crocodile",
+       "img": "🐊",
+       "audio": "audio/w-crocodile.mp3",
+       "x": 76,
+       "y": 362,
+       "size": 72,
+       "ask": {
+        "text": "Find the crocodile!",
+        "audio": "audio/find-the-crocodile.mp3"
+       }
+      },
+      {
+       "word": "penguin",
+       "img": "🐧",
+       "audio": "audio/w-penguin.mp3",
+       "x": 298,
+       "y": 348,
+       "size": 60,
+       "ask": {
+        "text": "Find the penguin!",
+        "audio": "audio/find-the-penguin.mp3"
+       }
+      },
+      {
+       "word": "snake",
+       "img": "🐍",
+       "audio": "audio/w-snake.mp3",
+       "x": 188,
+       "y": 370,
+       "size": 54,
+       "ask": {
+        "text": "Find the snake!",
+        "audio": "audio/find-the-snake.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

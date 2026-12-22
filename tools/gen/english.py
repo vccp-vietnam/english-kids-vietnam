@@ -28,6 +28,16 @@ import json, os, random, re, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SPEC = os.path.join(os.path.dirname(__file__), 'english')
 GRADES = ['g1', 'g2', 'g3', 'g4', 'g5']
+# Tên nước: hỏi "Find Japan!", không có "the"
+NO_THE = {'Viet Nam', 'Japan', 'Thailand', 'China', 'Korea', 'America', 'Australia', 'Canada', 'France', 'Italy'}
+# Chỗ đặt vật trong từng cảnh Tìm hình (khung 360×430), khớp với hình nền ở app/modules/m06-games/find.tsx
+_SHELVES = [(60, 82), (180, 82), (300, 82), (60, 192), (180, 192), (300, 192), (60, 310), (180, 310), (300, 310), (180, 390)]
+FIND_SLOTS = {
+    'room': _SHELVES, 'shop': _SHELVES,
+    'park': [(70, 62), (280, 66), (60, 172), (180, 160), (300, 172), (70, 268), (190, 272), (305, 268), (110, 375), (255, 375)],
+    'lake': [(70, 60), (280, 68), (60, 170), (180, 160), (300, 170), (75, 282), (195, 300), (300, 278), (100, 390), (260, 390)],
+    'street': [(300, 55), (60, 168), (180, 164), (300, 168), (75, 272), (200, 272), (312, 282), (60, 380), (180, 384), (300, 380)],
+}
 # Chant/bài thơ: mỗi dòng đọc riêng, nghỉ giữa các dòng cho bé kịp đọc theo; lớp nhỏ chậm hơn.
 CHANT_SPEED = {'k': 0.72, 'g1': 0.72, 'g2': 0.75, 'g3': 0.78, 'g4': 0.8, 'g5': 0.8}
 CHANT_PAUSE = {'k': 0.8, 'g1': 0.8, 'g2': 0.75, 'g3': 0.7, 'g4': 0.6, 'g5': 0.6}
@@ -55,6 +65,30 @@ def sound_line(line, snd):
     return re.sub(r'\b(%s)\b(?=[,!.])' % alt, lambda m: f'[{m.group(1)}](/{ph}/)', line, flags=re.I)
 
 
+def sound_key(snd):
+    """Âm của Unit → tên file trong ngân hàng âm phonics (tools/phonics_cut.py); None = âm dài, máy đọc đúng tên chữ."""
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+    from phonics_unit import SOUND_MAP
+    return SOUND_MAP.get((snd[0].lower(), snd[1])) if snd else None
+
+
+def lead_sound(lines, snd):
+    """Dòng chant mở đầu bằng chữ cái đứng riêng ('B, b, bag…'): bỏ phần chữ khỏi lời máy đọc, ghi (số dòng, số lần) để ghép âm sạch vào."""
+    letters = snd[0]
+    alt = re.escape(letters) + ('|' + re.escape(letters[0]) if len(letters) > 1 else '')
+    out, idx = [], []
+    for i, ln in enumerate(lines):
+        m = re.match(r'^((?:(?:%s)\s*[,.!]\s*)+)' % alt, ln, re.I)
+        if m:
+            idx.append([i, len(re.findall(r'(?:%s)' % alt, m.group(1), re.I))])
+            ln = ln[m.end():]
+        out.append(ln)
+    return out, idx
+
+
+# Hai từ có hình cùng hợp với tiếng vừa nghe: không để chung một câu nghe chọn hình
+CLASH = [{'goodbye', 'bye'}, {'driver', 'ambulance'}, {'gray hair', 'Grandpa'}, {'confetti', 'party'}, {'relaxing', 'easy'}, {'humid', 'puddle'}]
+
 NOTE = ('Bám tên Unit và từ vựng cơ bản của Tiếng Anh {g} Global Success; lời, hội thoại, chant, bài tập tự soạn '
         '(không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.')
 
@@ -71,16 +105,66 @@ def parse(path):
             continue
         if line.startswith('## '):
             n, title, vi, emoji, sl = [x.strip() for x in line[3:].split('|')]
-            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': [], 'L': [], 'Q': [], 'M': [], 'RQ': []}
+            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': [], 'L': [], 'Q': [], 'M': [], 'RQ': [], 'LQ': [], 'SW': [], 'SO': [], 'GF': [], 'GO': []}
             units.append(cur)
             continue
         k, _, v = line.partition(':')
         k, v = k.strip(), v.strip()
-        if k in ('D', 'F', 'S', 'G', 'L', 'Q', 'M', 'RQ'):
+        if k in ('D', 'F', 'S', 'G', 'L', 'Q', 'M', 'RQ', 'LQ', 'SW', 'SO', 'GF', 'GO'):
             cur[k].append(v)
         else:
             cur[k] = v
     return units
+
+
+def open_speaking(u, say):
+    """SO: câu hỏi | nghĩa | khung ___ | ý 1, ý 2, ... → bé tự trả lời (không đọc mẫu trước)."""
+    acts = []
+    for i, f in enumerate(u.get('SO', [])):
+        ask, vi, frame, opts = [x.strip() for x in f.split('|')]
+        opts = [x.strip() for x in opts.split(',')]
+        full = [frame.replace('___', o) for o in opts]
+        acts.append({'id': f'so-{i + 1}', 'type': 'speak', 'prompt': ask, 'promptVi': vi, 'say': full[0], 'accept': full[1:],
+                     'frame': frame, 'bank': opts, 'audio': say(ask, speed=0.8, name=f'o{i + 1}')})
+    return acts
+
+
+def listening(u, say):
+    """LD: tên bài | hình | w: câu = nghĩa | m: câu = nghĩa | ... (w giọng nữ, m giọng nam); LQ: như RQ."""
+    if not u.get('LD'):
+        return []
+    title, img, *lines = [x.strip() for x in u['LD'].split('|')]
+    S = []
+    for i, s in enumerate(lines):
+        who, _, rest = s.partition(':')
+        en, _, vi = [x.strip() for x in rest.partition('=')]
+        S.append({'text': en, 'vi': vi, 'audio': say(en, voice='sam' if who.strip() == 'w' else 'pu', speed=0.8, name=f'n{i + 1}')})
+    acts = [{'id': 'ld-1', 'type': 'read', 'hidden': True, 'prompt': 'Listen to the talk.', 'promptVi': 'Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.',
+             'title': title, 'img': img, 'sentences': S}]
+    for i, q in enumerate(u['LQ']):
+        ask, ask_vi, ch, ans = [x.strip() for x in q.split('|')]
+        acts.append({'id': f'lq-{i + 1}', 'type': 'choice', 'prompt': ask, 'promptVi': ask_vi, 'audio': say(ask, speed=0.8, name=f'lq{i + 1}'),
+                     'again': [s['audio'] for s in S], 'choices': [{'text': c.strip()} for c in ch.split('/')], 'answer': int(ans)})
+    return [{'kind': 'listening', 'icon': '🎧', 'title': 'Listening', 'vi': 'Nghe đoạn dài', 'activities': acts}]
+
+
+def grammar(u, say):
+    """GR: tên bài | hình | quy tắc (tiếng Việt) | câu = nghĩa | ...; GF: câu ___ | a / b / c | đáp án; GO: câu để xếp từ. Chỉ Unit có khai."""
+    if not u.get('GR'):
+        return []
+    title, img, rule, *ex = [x.strip() for x in u['GR'].split('|')]
+    S = []
+    for i, s in enumerate(ex):
+        en, _, vi = [x.strip() for x in s.partition('=')]
+        S.append({'text': en, 'vi': vi, 'audio': say(en, speed=0.75, name=f'gr{i + 1}')})
+    acts = [{'id': 'gr-1', 'type': 'read', 'promptVi': rule, 'title': title, 'img': img, 'sentences': S}]
+    for i, f in enumerate(u['GF']):
+        sent, ch, ans = [x.strip() for x in f.split('|')]
+        acts.append({'id': f'gf-{i + 1}', 'type': 'fill', 'prompt': 'Choose the word.', 'promptVi': 'Chọn từ đúng.', 'sentence': sent,
+                     'choices': [c.strip() for c in ch.split('/')], 'answer': int(ans)})
+    for i, s in enumerate(u['GO']):
+        acts.append({'id': f'go-{i + 1}', 'type': 'order', 'prompt': 'Put the words in order.', 'promptVi': 'Xếp từ thành câu.', 'words': s.split()})
+    return [{'kind': 'grammar', 'icon': '🧩', 'title': 'Grammar', 'vi': 'Ngữ pháp', 'activities': acts}]
 
 
 def reading_writing(u, say, words):
@@ -113,25 +197,69 @@ def reading_writing(u, say, words):
         frame, w = [x.strip() for x in f.split('>')]
         acts.append({'id': f'wf-{i + 1}', 'type': 'write', 'mode': 'type', 'word': w, 'vi': mean[w], 'img': pic[w], 'frame': frame,
                      'prompt': 'Look and write.', 'promptVi': 'Nhìn hình, viết từ còn thiếu.'})
+    # SW: câu khung ___ | nghĩa | ý 1, ý 2, ... → bé tự viết câu của mình bằng một trong các ý
+    for i, f in enumerate(u.get('SW', [])):
+        frame, vi, opts = [x.strip() for x in f.split('|')]
+        opts = [x.strip() for x in opts.split(',')]
+        acts.append({'id': f'ws-{i + 1}', 'type': 'write', 'mode': 'type', 'word': opts[0], 'vi': vi, 'frame': frame, 'accept': opts,
+                     'prompt': 'Write about you.', 'promptVi': 'Viết câu về chính con, chọn một ý bên dưới.'})
     if acts:
         steps.append({'kind': 'writing', 'icon': '✏️', 'title': 'Writing', 'vi': 'Tập viết', 'activities': acts})
     return steps
 
 
+def find_game(u, pid, words, say):
+    """FD: trò Tìm hình. "con@x,y,cỡ; ..." (cảnh vườn thú, đặt tay) hoặc "cảnh; từ từ ..." (7 từ trở lên, xếp vào chỗ sẵn của cảnh; từ ghép nối bằng _)."""
+    by = {w['word']: w for w in words}
+    fd = u['FD']
+    if '@' in fd:
+        scene, places = 'zoo', [(w, [int(v) for v in pos.split(',')]) for w, pos in (i.strip().split('@') for i in fd.split(';'))]
+    else:
+        scene, names = [x.strip() for x in fd.split(';', 1)]
+        ws = names.split()
+        if not 7 <= len(ws) <= len(FIND_SLOTS[scene]):
+            raise SystemExit(f'{pid}: FD cảnh {scene} cần 7–{len(FIND_SLOTS[scene])} từ')
+        places = [(w.replace('_', ' '), [x, y, 62]) for w, (x, y) in zip(ws, FIND_SLOTS[scene])]
+    items = []
+    for w, (x, y, size) in places:
+        text = f'Find {w}!' if w in NO_THE else f'Find the {w}!'
+        src = by[w]
+        items.append({'word': w, 'img': src['img'], 'audio': src['audio'], 'x': x, 'y': y, 'size': size,
+                      'ask': {'text': text, 'audio': say(text, name=slug(text))}})
+    return {'id': 'find-1', 'type': 'find', 'scene': scene, 'rounds': 5, 'items': items}
+
+
 def add_to_kept(pid, u):
-    """Gói soạn tay (keep:): chỉ chèn thêm bước Đọc hiểu và Tập viết trước Game, giữ nguyên phần còn lại."""
+    """Gói soạn tay (keep:): chỉ chèn thêm Nghe đoạn dài, Đọc hiểu, Tập viết, nói mở và từ bổ sung (W), giữ nguyên phần còn lại."""
     d = os.path.join(ROOT, 'content', 'english', pid)
     read = lambda f: json.load(open(os.path.join(d, f), encoding='utf-8'))
     lesson, pack = read('lesson.json'), read('pack.json')
-    tts = [t for t in pack['tts'] if not re.match(r'audio/[rq]\d+\.mp3$', t['file'])]
+    tts = [t for t in pack['tts'] if not re.match(r'audio/(([rqno]|lq)\d+|find-.*)\.mp3$', t['file'])]
 
     def say(text, voice='narrator', speed=0.85, name=None):
         f = 'audio/' + name + '.mp3'
         tts.append({'file': f, 'text': text, 'voice': voice, 'speed': speed})
         return f
-    steps = [s for s in lesson['steps'] if s['kind'] not in ('reading', 'writing')]
+    steps = [s for s in lesson['steps'] if s['kind'] not in ('listening', 'reading', 'writing')]
+    extra = [[x.strip() for x in i.split('=')] for i in u.get('W', '').split(';') if i.strip()]
+    if extra:  # từ bổ sung theo sách: thêm vào danh sách từ và một bài nối
+        names = [e[0] for e in extra]
+        lesson['words'] = [w for w in lesson['words'] if w['word'] not in names]
+        first = lesson['words'][0]
+        tts = [t for t in tts if t['file'] not in {'audio/w-' + slug(n) + '.mp3' for n in names}]
+        new = [{'word': w, 'vi': vi, 'img': e, 'audio': say(w, speed=0.8, name='w-' + slug(w)), 'tags': ['sgk']} for w, vi, e, *_ in extra]
+        lesson['words'] += new
+        vocab = next(s for s in steps if s['kind'] == 'vocab')
+        vocab['activities'] = [a for a in vocab['activities'] if a['id'] != 'ma-sgk1'] + [
+            {'id': 'ma-sgk1', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
+             'pairs': [{'left': {'img': w['img']}, 'right': w['word'], 'audio': w['audio']} for w in (new + [first])[:4]]}]
+    speak = next(s for s in steps if s['kind'] == 'speak')
+    speak['activities'] = [a for a in speak['activities'] if not a['id'].startswith('so-')] + open_speaking(u, say)
     at = next(i for i, s in enumerate(steps) if s['kind'] == 'game')
-    steps[at:at] = reading_writing(u, say, lesson['words'])
+    steps[at:at] = listening(u, say) + reading_writing(u, say, lesson['words'])
+    if u.get('FD'):
+        game = next(s for s in steps if s['kind'] == 'game')
+        game['activities'] = [find_game(u, pid, lesson['words'], say)] + [a for a in game['activities'] if a['id'] != 'find-1']
     lesson['steps'], pack['tts'] = steps, tts
     for f, x in (('pack.json', pack), ('lesson.json', lesson)):
         json.dump(x, open(os.path.join(d, f), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -164,10 +292,12 @@ def build(g, u):
             GROUPS.append({'id': gid, 'name': gn, 'vi': gvi, 'img': ge, 'audio': say(gn, speed=0.8, name='k-' + slug(gn))})
     E = {w['word']: w['img'] for w in W}
     A = {w['word']: w['audio'] for w in W}
+    BYWORD = {w['word']: w for w in W}
 
     def listen(i, w, pool):
         others = [x for x in pool if x != w]
         rnd.shuffle(others)
+        others = [x for x in others if {x, w} not in CLASH]
         opts = others[:2] + [w]
         rnd.shuffle(opts)
         return {'id': f'li-{i}', 'type': 'listen', 'prompt': 'Listen and choose.', 'promptVi': 'Nghe và chọn hình đúng.',
@@ -178,8 +308,17 @@ def build(g, u):
         vocab = []
         for gi, gr in enumerate(GROUPS):
             gw = [w['word'] for w in W if gr['id'] in w['tags']]
-            vocab.append({'id': f'ma-{gr["id"]}', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
-                          'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in gw[:4]]})
+            # Nhóm "sgk" (từ bổ sung theo sách): từ nào cũng phải được luyện, nên chia đủ các bài nối 4 cặp
+            chunks = [gw[:4]]
+            if gr['id'] in ('sgk', 'ext'):  # ext: từ mở rộng Movers/Flyers
+                chunks = [gw[i:i + 4] for i in range(0, len(gw), 4)]
+                if len(chunks) > 1 and len(chunks[-1]) < 2:
+                    last = chunks.pop()
+                    chunks[-1] += last
+            for ci, ch in enumerate(chunks):
+                if len(ch) > 1:
+                    vocab.append({'id': f'ma-{gr["id"]}' + (str(ci + 1) if ci else ''), 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
+                                  'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in ch]})
         for gr in GROUPS:
             gw = [w['word'] for w in W if gr['id'] in w['tags']]
             vocab.append(listen(gr['id'], gw[4 + rnd.randrange(len(gw) - 4)] if len(gw) > 4 else gw[-1], names))
@@ -195,6 +334,15 @@ def build(g, u):
             vocab += [listen(1, names[8], names), listen(2, names[len(names) - 1], names)]
         else:
             vocab += [listen(1, names[4 % len(names)], names), listen(2, names[5 % len(names)], names)]
+
+    if not GROUPS:  # từ bổ sung theo sách (nhãn sgk): thêm bài nối để từ nào cũng được luyện
+        more = [w['word'] for w in W if 'sgk' in w['tags']]
+        if more:
+            if len(more) % 4 == 1:  # bài nối cần ít nhất 2 cặp: lấy thêm một từ cũ cho đủ
+                more.append(names[0])
+            for ci in range(0, len(more), 4):
+                vocab.append({'id': f'ma-sgk{ci // 4 + 1}', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
+                              'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in more[ci:ci + 4]]})
 
     chant = [x.strip() for x in u['C'].split('/')]
     dialog = []
@@ -224,6 +372,17 @@ def build(g, u):
 
     ptitle, pnote, plist = [x.strip() for x in u['H'].split('|')]
     snd = unit_sound(ptitle)
+    if snd and sound_key(snd):  # âm riêng ghép sạch sau (tools/phonics_unit.py): lời máy đọc không có chữ cái đứng riêng
+        clean, idx = lead_sound(chant, snd)
+        if any('](/' in sound_line(x, snd) for x in clean):  # còn chữ cái giữa dòng: giữ cách cũ
+            clean, idx = None, None
+    else:
+        clean, idx = None, None
+    if clean is not None:
+        chant_audio = say('\n'.join(clean), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g])
+        if idx: next(t for t in tts if t['file'] == chant_audio).update(sound=sound_key(snd), soundLines=idx)
+    else:
+        chant_audio = say('\n'.join(sound_line(x, snd) for x in chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g])
     groups = {}
     for it in plist.split(','):
         grp, w, e = [x.strip() for x in it.split(':')]
@@ -245,8 +404,14 @@ def build(g, u):
     for key in keys:
         w, e = groups[key][-1]
         k += 1
-        model = say(f'[{snd[0]}](/{snd[1]}/).\n[{snd[0]}](/{snd[1]}/).\n{w}.', speed=0.72, name='ps-' + slug(w), pause=0.45) \
-            if snd and key == keys[0] else say(w, speed=0.75, name='p-' + slug(w))
+        skey = sound_key(snd)
+        if snd and key == keys[0] and skey:  # âm riêng của Unit: ghép âm sạch bằng tools/phonics_unit.py (máy đọc ký hiệu âm lẻ sai)
+            model = say(w + '.', speed=0.72, name='ps-' + slug(w), pause=0.45)
+            next(t for t in tts if t['file'] == model)['sound'] = skey
+        elif snd and key == keys[0]:
+            model = say(f'[{snd[0]}](/{snd[1]}/).\n[{snd[0]}](/{snd[1]}/).\n{w}.', speed=0.72, name='ps-' + slug(w), pause=0.45)
+        else:
+            model = say(w, speed=0.75, name='p-' + slug(w))
         phon.append({'id': f'ph-{k}', 'type': 'speak', 'prompt': 'Listen and say.', 'promptVi': 'Nghe rồi nói theo.', 'img': e,
                      'audio': model, 'say': w})
 
@@ -291,13 +456,18 @@ def build(g, u):
       game.append({'id': 'ma-2', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.', 'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in rest[:4]]})
       game.append(listen(3, names[rnd.randrange(len(names))], names))
 
+    speak += open_speaking(u, say)
+    if u.get('FD'):
+        game.insert(0, find_game(u, pid, W, say))
     steps = [
         {'kind': 'warmup', 'icon': '🎵', 'title': 'Chant', 'vi': 'Khởi động: hát nói',
-         'chant': {'audio': say('\n'.join(sound_line(x, snd) for x in chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g]), 'lines': chant, **({'imgs': [x.strip() for x in u['CI'].split('/')]} if u.get('CI') else {})}},
+         'chant': {'audio': chant_audio, 'lines': chant, **({'imgs': [x.strip() for x in u['CI'].split('/')]} if u.get('CI') else {})}},
         {'kind': 'vocab', 'icon': '🃏', 'title': 'Words', 'vi': 'Từ vựng', 'activities': vocab},
         {'kind': 'patterns', 'icon': '💬', 'title': 'Talk', 'vi': 'Mẫu câu', **({'scene': scene} if scene else {}), 'dialogue': dialog, 'activities': talk},
         {'kind': 'phonics', 'icon': '🔤', 'title': 'Sounds', 'vi': ptitle, 'note': pnote, 'activities': phon},
         {'kind': 'speak', 'icon': '🎤', 'title': 'Speak', 'vi': 'Thử thách nói', 'activities': speak},
+        *grammar(u, say),
+        *listening(u, say),
         *reading_writing(u, say, W),
         {'kind': 'game', 'icon': '🎲', 'title': 'Game', 'vi': 'Trò chơi ôn tập', 'activities': game},
     ]
@@ -324,7 +494,7 @@ def main():
             pack = None
             if u['slug'].startswith('keep:'):
                 pack = u['slug'][5:]
-                if u.get('RD') or u.get('WL'):
+                if any(u.get(k) for k in ('RD', 'WL', 'LD', 'SO', 'W', 'FD')):
                     add_to_kept(pack, u)
             elif u['slug'] != '-' and 'W' in u:
                 pack, n = build(g, u)

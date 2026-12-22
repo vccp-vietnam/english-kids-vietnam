@@ -154,7 +154,7 @@
   {
    "word": "skip",
    "vi": "nhảy dây",
-   "img": "🤸",
+   "img": "🏃🪢",
    "audio": "audio/w-skip.mp3",
    "tags": [
     "outside"
@@ -195,6 +195,24 @@
    "tags": [
     "outside"
    ]
+  },
+  {
+   "word": "do word puzzles",
+   "vi": "giải ô chữ",
+   "img": "🔠",
+   "audio": "audio/w-do-word-puzzles.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "play badminton",
+   "vi": "chơi cầu lông",
+   "img": "🏸",
+   "audio": "audio/w-play-badminton.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -225,6 +243,13 @@
    "vi": "Vui ngoài sân",
    "img": "🏃",
    "audio": "audio/k-outside-fun.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -376,7 +401,7 @@
      "pairs": [
       {
        "left": {
-        "img": "🤸"
+        "img": "🏃🪢"
        },
        "right": "skip",
        "audio": "audio/w-skip.mp3"
@@ -405,6 +430,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🔠"
+       },
+       "right": "do word puzzles",
+       "audio": "audio/w-do-word-puzzles.mp3"
+      },
+      {
+       "left": {
+        "img": "🏸"
+       },
+       "right": "play badminton",
+       "audio": "audio/w-play-badminton.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-balls",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -415,7 +462,7 @@
        "img": "♟️"
       },
       {
-       "img": "🤸"
+       "img": "🏓"
       },
       {
        "img": "🎾"
@@ -434,10 +481,10 @@
        "img": "🎧"
       },
       {
-       "img": "🎾"
+       "img": "🏃🪢"
       },
       {
-       "img": "🏀"
+       "img": "🍪"
       }
      ],
      "answer": 0
@@ -450,13 +497,13 @@
      "audio": "audio/w-eat-an-apple.mp3",
      "choices": [
       {
-       "img": "📚"
+       "img": "🪀"
       },
       {
        "img": "🍎"
       },
       {
-       "img": "🪀"
+       "img": "🏓"
       }
      ],
      "answer": 1
@@ -469,16 +516,35 @@
      "audio": "audio/w-play-with-a-yo-yo.mp3",
      "choices": [
       {
-       "img": "🎧"
+       "img": "🎾"
+      },
+      {
+       "img": "🙈"
       },
       {
        "img": "🪀"
-      },
-      {
-       "img": "🥛"
       }
      ],
-     "answer": 1
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-play-badminton.mp3",
+     "choices": [
+      {
+       "img": "🎧"
+      },
+      {
+       "img": "🥪"
+      },
+      {
+       "img": "🏸"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -602,16 +668,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🏃"
+      },
+      {
        "img": "🏁"
       },
       {
        "img": "🪀"
-      },
-      {
-       "img": "🏃"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -621,16 +687,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🤸"
-      },
-      {
        "img": "🏃"
       },
       {
        "img": "🏁"
+      },
+      {
+       "img": "🤸"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -659,16 +725,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🎾"
+       "img": "🏓"
       },
       {
        "img": "🏐"
       },
       {
-       "img": "🏓"
+       "img": "🎾"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -678,10 +744,10 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🏃"
+       "img": "🤸"
       },
       {
-       "img": "🤸"
+       "img": "🏃"
       },
       {
        "img": "🙈"
@@ -783,15 +849,15 @@
      "audio": "audio/p-chat.mp3",
      "choices": [
       {
-       "img": "💬",
-       "text": "chat"
-      },
-      {
        "img": "👧",
        "text": "she"
+      },
+      {
+       "img": "💬",
+       "text": "chat"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -920,6 +986,180 @@
      "audio": "audio/s6.mp3",
      "say": "Let's skip, Pu!",
      "promptVi": "Rủ: Cùng nhảy dây nào Pu!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What do you do at break time?",
+     "promptVi": "Giờ ra chơi bạn làm gì?",
+     "say": "I play football.",
+     "accept": [
+      "I play tag.",
+      "I read comics.",
+      "I listen to music.",
+      "I have a snack."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "play football",
+      "play tag",
+      "read comics",
+      "listen to music",
+      "have a snack"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Ask your friend to play!",
+     "promptVi": "Rủ bạn chơi cùng đi!",
+     "say": "Let's play football!",
+     "accept": [
+      "Let's play basketball!",
+      "Let's play tag!",
+      "Let's play hide-and-seek!",
+      "Let's play chess!"
+     ],
+     "frame": "Let's ___!",
+     "bank": [
+      "play football",
+      "play basketball",
+      "play tag",
+      "play hide-and-seek",
+      "play chess"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Trang and Leo",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Leo, what do you do at break time?",
+       "vi": "Leo ơi, giờ ra chơi bạn làm gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I play football, Trang. And you?",
+       "vi": "Mình đá bóng, Trang ạ. Còn Trang?",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "I read comics and drink milk.",
+       "vi": "Mình đọc truyện tranh và uống sữa.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Let's play chess today, Trang!",
+       "vi": "Trang ơi, hôm nay chơi cờ đi!",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "OK, Leo. First, I eat an apple.",
+       "vi": "Được, Leo. Mình ăn táo trước đã.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Me too! I have a snack.",
+       "vi": "Mình cũng vậy! Mình ăn bữa phụ.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What does Leo do at break time?",
+     "promptVi": "Giờ ra chơi Leo làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "He plays football."
+      },
+      {
+       "text": "He reads comics."
+      },
+      {
+       "text": "He plays tag."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What does Trang drink?",
+     "promptVi": "Trang uống gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Juice"
+      },
+      {
+       "text": "Water"
+      },
+      {
+       "text": "Milk"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What game does Leo want to play today?",
+     "promptVi": "Hôm nay Leo muốn chơi gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Cards"
+      },
+      {
+       "text": "Chess"
+      },
+      {
+       "text": "Tennis"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1108,7 +1348,7 @@
      "mode": "type",
      "word": "skip",
      "vi": "nhảy dây",
-     "img": "🤸",
+     "img": "🏃🪢",
      "audio": "audio/w-skip.mp3",
      "prompt": "Listen and type.",
      "promptVi": "Nghe rồi gõ từ."
@@ -1123,6 +1363,56 @@
      "frame": "Let's ___!",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "play football",
+     "vi": "Giờ ra chơi, mình ...",
+     "frame": "At break time, I ___.",
+     "accept": [
+      "play football",
+      "play chess",
+      "read comics",
+      "chat",
+      "skip"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "play tag",
+     "vi": "Mình ... với các bạn.",
+     "frame": "I ___ with my friends.",
+     "accept": [
+      "play tag",
+      "play cards",
+      "play volleyball",
+      "chat",
+      "race"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "eat an apple",
+     "vi": "Bữa phụ, mình ...",
+     "frame": "For my snack, I ___.",
+     "accept": [
+      "eat an apple",
+      "eat a sandwich",
+      "drink milk",
+      "drink juice"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -1259,7 +1549,7 @@
       },
       {
        "word": "skip",
-       "img": "🤸",
+       "img": "🏃🪢",
        "audio": "audio/w-skip.mp3"
       },
       {

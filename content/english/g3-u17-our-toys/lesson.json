@@ -195,6 +195,24 @@
    "tags": [
     "play"
    ]
+  },
+  {
+   "word": "bus",
+   "vi": "xe buýt",
+   "img": "🚌",
+   "audio": "audio/w-bus.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "truck",
+   "vi": "xe tải",
+   "img": "🚚",
+   "audio": "audio/w-truck.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -218,11 +236,20 @@
    "vi": "Trò chơi",
    "img": "🎲",
    "audio": "audio/k-games-and-fun.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Does he / she have a ___? – Yes, he / she does.",
-  "I have ___ ___s."
+  "I have ___ ___s.",
+  "He / She has ___.",
+  "They have ___."
  ],
  "review": "Cùng con xếp đồ chơi, đếm và nói \"I have three cars\". Hỏi \"Does he have a robot?\" khi xem tranh đồ chơi.",
  "steps": [
@@ -362,6 +389,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚌"
+       },
+       "right": "bus",
+       "audio": "audio/w-bus.mp3"
+      },
+      {
+       "left": {
+        "img": "🚚"
+       },
+       "right": "truck",
+       "audio": "audio/w-truck.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-dolls",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -369,54 +418,73 @@
      "audio": "audio/w-unicorn.mp3",
      "choices": [
       {
-       "img": "🚢"
-      },
-      {
        "img": "🦄"
       },
       {
        "img": "⚽"
+      },
+      {
+       "img": "🧸"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-ride",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-helicopter.mp3",
+     "audio": "audio/w-rocket.mp3",
      "choices": [
       {
-       "img": "🚁"
+       "img": "🧱"
       },
       {
-       "img": "🎎"
+       "img": "⚽"
       },
       {
-       "img": "🦄"
+       "img": "🚀"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-play",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-skateboard.mp3",
+     "audio": "audio/w-trumpet.mp3",
      "choices": [
       {
-       "img": "🪁"
+       "img": "🛴"
       },
       {
-       "img": "🎎"
+       "img": "🎺"
       },
       {
-       "img": "🛹"
+       "img": "🚒"
       }
      ],
-     "answer": 2
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-truck.mp3",
+     "choices": [
+      {
+       "img": "🚚"
+      },
+      {
+       "img": "🛴"
+      },
+      {
+       "img": "🚒"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -540,10 +608,10 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🎲"
+       "img": "🏀"
       },
       {
-       "img": "🏀"
+       "img": "🎲"
       },
       {
        "img": "⚽"
@@ -559,16 +627,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🐥"
-      },
-      {
        "img": "🦆"
       },
       {
        "img": "🧸"
+      },
+      {
+       "img": "🐥"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -581,10 +649,10 @@
        "img": "🧱"
       },
       {
-       "img": "🎲"
+       "img": "🧩"
       },
       {
-       "img": "🧩"
+       "img": "🎲"
       }
      ],
      "answer": 0
@@ -597,16 +665,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🎺"
+      },
+      {
        "img": "🎸"
       },
       {
        "img": "🥁"
-      },
-      {
-       "img": "🎺"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -616,16 +684,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🚑"
-      },
-      {
        "img": "🚒"
       },
       {
        "img": "🚌"
+      },
+      {
+       "img": "🚑"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -757,15 +825,15 @@
      "audio": "audio/p-train.mp3",
      "choices": [
       {
-       "img": "🚆",
-       "text": "train"
-      },
-      {
        "img": "🪁",
        "text": "kite"
+      },
+      {
+       "img": "🚆",
+       "text": "train"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -775,15 +843,15 @@
      "audio": "audio/p-cake.mp3",
      "choices": [
       {
-       "img": "🚲",
-       "text": "bike"
-      },
-      {
        "img": "🎂",
        "text": "cake"
+      },
+      {
+       "img": "🚲",
+       "text": "bike"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -858,6 +926,200 @@
      "audio": "audio/s6.mp3",
      "say": "No, he doesn't. He has blocks.",
      "promptVi": "Trả lời: Không. Bạn ấy có khối xếp hình"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "👦🚚",
+     "audio": "audio/s7.mp3",
+     "say": "He has a truck.",
+     "promptVi": "Nói: Bạn ấy có một chiếc xe tải"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🚌🚌",
+     "audio": "audio/s8.mp3",
+     "say": "They have two buses.",
+     "promptVi": "Nói: Các bạn ấy có hai chiếc xe buýt"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What toys do you have?",
+     "promptVi": "Bạn có đồ chơi gì?",
+     "say": "I have a doll.",
+     "accept": [
+      "I have a robot.",
+      "I have a teddy bear.",
+      "I have a car.",
+      "I have a kite.",
+      "I have a ball."
+     ],
+     "frame": "I have a ___.",
+     "bank": [
+      "doll",
+      "robot",
+      "teddy bear",
+      "car",
+      "kite",
+      "ball"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "How many cars do you have?",
+     "promptVi": "Bạn có mấy ô tô đồ chơi?",
+     "say": "I have no cars.",
+     "accept": [
+      "I have one car.",
+      "I have two cars.",
+      "I have three cars.",
+      "I have four cars.",
+      "I have five cars."
+     ],
+     "frame": "I have ___.",
+     "bank": [
+      "no cars",
+      "one car",
+      "two cars",
+      "three cars",
+      "four cars",
+      "five cars"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Ly and Mark",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Mark, do you have a robot?",
+       "vi": "Mark ơi, bạn có rô-bốt không?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Yes, I do, Ly. I have two robots.",
+       "vi": "Có, Ly. Mình có hai con rô-bốt.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Does your sister have a doll?",
+       "vi": "Em gái bạn có búp bê không?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "No, she doesn't. She has a unicorn.",
+       "vi": "Không. Em có ngựa một sừng.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I have a kite, Mark.",
+       "vi": "Mark ơi, mình có con diều.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Cool! Let's play, Ly!",
+       "vi": "Hay quá! Chơi thôi, Ly!",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "How many robots does Mark have?",
+     "promptVi": "Mark có mấy rô-bốt?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "one"
+      },
+      {
+       "text": "two"
+      },
+      {
+       "text": "three"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What does Mark's sister have?",
+     "promptVi": "Em gái Mark có gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A doll"
+      },
+      {
+       "text": "A teddy bear"
+      },
+      {
+       "text": "A unicorn"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Who has a kite?",
+     "promptVi": "Ai có con diều?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Ly"
+      },
+      {
+       "text": "Mark"
+      },
+      {
+       "text": "Mark's sister"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -1127,6 +1389,58 @@
      "frame": "He has a ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "doll",
+     "vi": "Mình có một ...",
+     "frame": "I have a ___.",
+     "accept": [
+      "doll",
+      "robot",
+      "teddy bear",
+      "car",
+      "kite",
+      "ball"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "cars",
+     "vi": "Mình có hai ...",
+     "frame": "I have two ___.",
+     "accept": [
+      "cars",
+      "dolls",
+      "balls",
+      "robots",
+      "kites"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "train",
+     "vi": "Bạn mình có một ...",
+     "frame": "My friend has a ___.",
+     "accept": [
+      "train",
+      "plane",
+      "scooter",
+      "skateboard",
+      "dinosaur"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -1136,6 +1450,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "robot",
+       "img": "🤖",
+       "audio": "audio/w-robot.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the robot!",
+        "audio": "audio/find-the-robot.mp3"
+       }
+      },
+      {
+       "word": "dinosaur",
+       "img": "🦖",
+       "audio": "audio/w-dinosaur.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the dinosaur!",
+        "audio": "audio/find-the-dinosaur.mp3"
+       }
+      },
+      {
+       "word": "unicorn",
+       "img": "🦄",
+       "audio": "audio/w-unicorn.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the unicorn!",
+        "audio": "audio/find-the-unicorn.mp3"
+       }
+      },
+      {
+       "word": "clown",
+       "img": "🤡",
+       "audio": "audio/w-clown.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the clown!",
+        "audio": "audio/find-the-clown.mp3"
+       }
+      },
+      {
+       "word": "car",
+       "img": "🚗",
+       "audio": "audio/w-car.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the car!",
+        "audio": "audio/find-the-car.mp3"
+       }
+      },
+      {
+       "word": "train",
+       "img": "🚆",
+       "audio": "audio/w-train.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the train!",
+        "audio": "audio/find-the-train.mp3"
+       }
+      },
+      {
+       "word": "plane",
+       "img": "✈️",
+       "audio": "audio/w-plane.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the plane!",
+        "audio": "audio/find-the-plane.mp3"
+       }
+      },
+      {
+       "word": "ball",
+       "img": "⚽",
+       "audio": "audio/w-ball.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the ball!",
+        "audio": "audio/find-the-ball.mp3"
+       }
+      },
+      {
+       "word": "trumpet",
+       "img": "🎺",
+       "audio": "audio/w-trumpet.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the trumpet!",
+        "audio": "audio/find-the-trumpet.mp3"
+       }
+      },
+      {
+       "word": "dice",
+       "img": "🎲",
+       "audio": "audio/w-dice.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the dice!",
+        "audio": "audio/find-the-dice.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

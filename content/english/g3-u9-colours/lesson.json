@@ -936,6 +936,184 @@
      "audio": "audio/s6.mp3",
      "say": "Red, orange, yellow, green!",
      "promptVi": "Đọc: Đỏ, cam, vàng, xanh lá!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What color is your bag?",
+     "promptVi": "Cặp của bạn màu gì?",
+     "say": "It's red.",
+     "accept": [
+      "It's blue.",
+      "It's green.",
+      "It's pink.",
+      "It's black.",
+      "It's purple."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "red",
+      "blue",
+      "green",
+      "pink",
+      "black",
+      "purple"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What color do you like?",
+     "promptVi": "Bạn thích màu nào?",
+     "say": "I like red.",
+     "accept": [
+      "I like yellow.",
+      "I like green.",
+      "I like blue.",
+      "I like orange.",
+      "I like pink."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "red",
+      "yellow",
+      "green",
+      "blue",
+      "orange",
+      "pink"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Yen and Max",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Max, look at my flower!",
+       "vi": "Max ơi, nhìn bông hoa của mình này!",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Wow, Yen! What color is it?",
+       "vi": "Ồ, Yen! Nó màu gì vậy?",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "It's pink. What color is your frog?",
+       "vi": "Màu hồng. Con ếch của bạn màu gì?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "It's green, Yen. My apples are red.",
+       "vi": "Màu xanh lá, Yen ạ. Táo của mình màu đỏ.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "What color is the sun, Max?",
+       "vi": "Max ơi, mặt trời màu gì?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "It's yellow and big!",
+       "vi": "Màu vàng và to lắm!",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What color is Yen's flower?",
+     "promptVi": "Hoa của Yen màu gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Red"
+      },
+      {
+       "text": "Purple"
+      },
+      {
+       "text": "Pink"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What color is the frog?",
+     "promptVi": "Con ếch màu gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Green"
+      },
+      {
+       "text": "Brown"
+      },
+      {
+       "text": "Blue"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is red?",
+     "promptVi": "Cái gì màu đỏ?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The sun"
+      },
+      {
+       "text": "The apples"
+      },
+      {
+       "text": "The frog"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1205,6 +1383,59 @@
      "frame": "It's ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "red",
+     "vi": "Cặp sách của mình màu ...",
+     "frame": "My school bag is ___.",
+     "accept": [
+      "red",
+      "blue",
+      "green",
+      "pink",
+      "black",
+      "purple"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "white",
+     "vi": "Giày của mình màu ...",
+     "frame": "My shoes are ___.",
+     "accept": [
+      "white",
+      "black",
+      "brown",
+      "pink",
+      "blue"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "red",
+     "vi": "Mình thích màu ...",
+     "frame": "I like ___.",
+     "accept": [
+      "red",
+      "yellow",
+      "green",
+      "blue",
+      "orange",
+      "purple"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -1214,6 +1445,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "apple",
+       "img": "🍎",
+       "audio": "audio/w-apple.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the apple!",
+        "audio": "audio/find-the-apple.mp3"
+       }
+      },
+      {
+       "word": "banana",
+       "img": "🍌",
+       "audio": "audio/w-banana.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the banana!",
+        "audio": "audio/find-the-banana.mp3"
+       }
+      },
+      {
+       "word": "grapes",
+       "img": "🍇",
+       "audio": "audio/w-grapes.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the grapes!",
+        "audio": "audio/find-the-grapes.mp3"
+       }
+      },
+      {
+       "word": "carrot",
+       "img": "🥕",
+       "audio": "audio/w-carrot.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the carrot!",
+        "audio": "audio/find-the-carrot.mp3"
+       }
+      },
+      {
+       "word": "strawberry",
+       "img": "🍓",
+       "audio": "audio/w-strawberry.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the strawberry!",
+        "audio": "audio/find-the-strawberry.mp3"
+       }
+      },
+      {
+       "word": "frog",
+       "img": "🐸",
+       "audio": "audio/w-frog.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the frog!",
+        "audio": "audio/find-the-frog.mp3"
+       }
+      },
+      {
+       "word": "sun",
+       "img": "☀️",
+       "audio": "audio/w-sun.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the sun!",
+        "audio": "audio/find-the-sun.mp3"
+       }
+      },
+      {
+       "word": "leaf",
+       "img": "🍃",
+       "audio": "audio/w-leaf.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the leaf!",
+        "audio": "audio/find-the-leaf.mp3"
+       }
+      },
+      {
+       "word": "cloud",
+       "img": "☁️",
+       "audio": "audio/w-cloud.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the cloud!",
+        "audio": "audio/find-the-cloud.mp3"
+       }
+      },
+      {
+       "word": "rainbow",
+       "img": "🌈",
+       "audio": "audio/w-rainbow.mp3",
+       "x": 255,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the rainbow!",
+        "audio": "audio/find-the-rainbow.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

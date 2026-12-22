@@ -63,7 +63,7 @@ export function FeedbackTab() {
       <div class="bk-stars">{[1, 2, 3, 4, 5].map((k) => <button aria-label={`${k} sao`} class={k <= rating ? 'on' : ''} onClick={() => setRating(k)}>{['😣', '😕', '🙂', '😀', '🤩'][k - 1]}</button>)}</div>
       <textarea class="bk-input" rows={5} maxLength={2000} placeholder="Ví dụ: Bé 5 tuổi thích phần Move, nhưng phần Say it bé chưa hiểu phải làm gì…" value={text} onInput={(e) => setText((e.target as HTMLTextAreaElement).value)} />
       <input class="bk-input" placeholder="Zalo hoặc email (không bắt buộc, nếu muốn được trả lời)" value={contact} onInput={(e) => setContact((e.target as HTMLInputElement).value)} />
-      <p class="bk-muted" style={{ fontSize: '12px' }}>Xin đừng ghi họ tên đầy đủ hay thông tin riêng của con.</p>
+      <p class="bk-muted" style={{ fontSize: '14px' }}>Xin đừng ghi họ tên đầy đủ hay thông tin riêng của con.</p>
       <button class="bk-btn" disabled={state === 'sending' || (!rating && text.trim().length < 3)} onClick={send}>{state === 'sending' ? 'Đang gửi…' : 'Gửi góp ý'}</button>
       {state === 'wait' && <p class="bk-msg">Bố mẹ vừa gửi góp ý rồi. Đợi khoảng {I.feedbackWait()} phút nữa rồi gửi tiếp nhé.</p>}
       {state === 'err' && <p class="bk-msg" style={{ background: '#fdecea', color: '#8a1c1c' }}>Chưa gửi được (mất mạng?). Bố mẹ thử lại sau nhé.</p>}

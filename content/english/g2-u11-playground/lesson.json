@@ -256,7 +256,10 @@
  ],
  "patterns": [
   "I'm ___ing.",
-  "Let's play on the ___."
+  "Let's play on the ___.",
+  "They're riding.",
+  "They're driving.",
+  "They're sliding."
  ],
  "review": "Ra sân chơi, hỏi con \"What are you doing?\" để con đáp \"I'm sliding!\" hay \"I'm riding my bike!\". Rủ con \"Let's play on the slide!\" rồi chỉ từng trò, từng quả bóng và gọi tên bằng tiếng Anh.",
  "steps": [
@@ -855,6 +858,22 @@
      "audio": "audio/s5.mp3",
      "say": "I have a rugby ball and a tennis ball.",
      "promptVi": "Nói: Mình có quả bóng bầu dục và quả bóng tennis"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🚲🚲",
+     "audio": "audio/s6.mp3",
+     "say": "They're riding bicycles.",
+     "promptVi": "Nói: Các bạn ấy đang đạp xe"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🛝",
+     "audio": "audio/s7.mp3",
+     "say": "They're sliding.",
+     "promptVi": "Nói: Các bạn ấy đang chơi cầu trượt"
     }
    ]
   },
@@ -1072,6 +1091,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "slide",
+       "img": "🛝",
+       "audio": "audio/w-slide.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the slide!",
+        "audio": "audio/find-the-slide.mp3"
+       }
+      },
+      {
+       "word": "ferris wheel",
+       "img": "🎡",
+       "audio": "audio/w-ferris-wheel.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the ferris wheel!",
+        "audio": "audio/find-the-ferris-wheel.mp3"
+       }
+      },
+      {
+       "word": "fountain",
+       "img": "⛲",
+       "audio": "audio/w-fountain.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the fountain!",
+        "audio": "audio/find-the-fountain.mp3"
+       }
+      },
+      {
+       "word": "basketball",
+       "img": "🏀",
+       "audio": "audio/w-basketball.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the basketball!",
+        "audio": "audio/find-the-basketball.mp3"
+       }
+      },
+      {
+       "word": "kite",
+       "img": "🪁",
+       "audio": "audio/w-kite.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the kite!",
+        "audio": "audio/find-the-kite.mp3"
+       }
+      },
+      {
+       "word": "frisbee",
+       "img": "🥏",
+       "audio": "audio/w-frisbee.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the frisbee!",
+        "audio": "audio/find-the-frisbee.mp3"
+       }
+      },
+      {
+       "word": "balloon",
+       "img": "🎈",
+       "audio": "audio/w-balloon.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the balloon!",
+        "audio": "audio/find-the-balloon.mp3"
+       }
+      },
+      {
+       "word": "bicycle",
+       "img": "🚲",
+       "audio": "audio/w-bicycle.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the bicycle!",
+        "audio": "audio/find-the-bicycle.mp3"
+       }
+      },
+      {
+       "word": "helicopter",
+       "img": "🚁",
+       "audio": "audio/w-helicopter.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the helicopter!",
+        "audio": "audio/find-the-helicopter.mp3"
+       }
+      },
+      {
+       "word": "rocket",
+       "img": "🚀",
+       "audio": "audio/w-rocket.mp3",
+       "x": 255,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the rocket!",
+        "audio": "audio/find-the-rocket.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

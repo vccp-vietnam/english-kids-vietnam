@@ -257,7 +257,8 @@
  "patterns": [
   "I see a ___.",
   "I like the ___.",
-  "A ___, please!"
+  "A ___, please!",
+  "I can see a ___."
  ],
  "review": "Xếp đồ chơi lên kệ, hỏi \"What do you see?\" để con nói \"I see a teddy bear\". Chơi cửa hàng với đồ chơi ở nhà: bố mẹ làm người bán, con xin \"A car, please!\".",
  "steps": [
@@ -863,6 +864,22 @@
      "audio": "audio/s5.mp3",
      "say": "Roar, tiger!",
      "promptVi": "Nói: Gầm lên nào, hổ!"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🪁",
+     "audio": "audio/s6.mp3",
+     "say": "I can see a kite.",
+     "promptVi": "Nói: Mình nhìn thấy con diều"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🥁",
+     "audio": "audio/s7.mp3",
+     "say": "I can see a drum.",
+     "promptVi": "Nói: Mình nhìn thấy cái trống"
     }
    ]
   },
@@ -924,6 +941,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "teddy bear",
+       "img": "🧸",
+       "audio": "audio/w-teddy-bear.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the teddy bear!",
+        "audio": "audio/find-the-teddy-bear.mp3"
+       }
+      },
+      {
+       "word": "rabbit",
+       "img": "🐰",
+       "audio": "audio/w-rabbit.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the rabbit!",
+        "audio": "audio/find-the-rabbit.mp3"
+       }
+      },
+      {
+       "word": "turtle",
+       "img": "🐢",
+       "audio": "audio/w-turtle.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the turtle!",
+        "audio": "audio/find-the-turtle.mp3"
+       }
+      },
+      {
+       "word": "ball",
+       "img": "⚽",
+       "audio": "audio/w-ball.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the ball!",
+        "audio": "audio/find-the-ball.mp3"
+       }
+      },
+      {
+       "word": "car",
+       "img": "🚗",
+       "audio": "audio/w-car.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the car!",
+        "audio": "audio/find-the-car.mp3"
+       }
+      },
+      {
+       "word": "robot",
+       "img": "🤖",
+       "audio": "audio/w-robot.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the robot!",
+        "audio": "audio/find-the-robot.mp3"
+       }
+      },
+      {
+       "word": "puzzle",
+       "img": "🧩",
+       "audio": "audio/w-puzzle.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the puzzle!",
+        "audio": "audio/find-the-puzzle.mp3"
+       }
+      },
+      {
+       "word": "train",
+       "img": "🚆",
+       "audio": "audio/w-train.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the train!",
+        "audio": "audio/find-the-train.mp3"
+       }
+      },
+      {
+       "word": "drum",
+       "img": "🥁",
+       "audio": "audio/w-drum.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the drum!",
+        "audio": "audio/find-the-drum.mp3"
+       }
+      },
+      {
+       "word": "kite",
+       "img": "🪁",
+       "audio": "audio/w-kite.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the kite!",
+        "audio": "audio/find-the-kite.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

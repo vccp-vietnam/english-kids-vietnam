@@ -14,12 +14,12 @@ export interface Region { id: string; name: string; vi: string; grade: Grade; em
 
 /** 6 vùng của Đảo Toán theo giáo trình Toán tiếng Anh đã duyệt; bài xếp theo thứ tự bài Toán Kết nối tri thức. */
 export const REGIONS: Region[] = [
-  { id: 'counting-cove', name: 'Counting Cove', vi: 'Vịnh Đếm Số', grade: 'k', emoji: '🐚', color: '#7DF9FF', get lessons() { return lessonsOf(this.grade); } },
-  { id: 'number-garden', name: 'Number Garden', vi: 'Vườn Con Số', grade: 'g1', emoji: '🌻', color: '#B6FF6B', get lessons() { return lessonsOf(this.grade); } },
-  { id: 'clock-tower-town', name: 'Clock Tower Town', vi: 'Phố Tháp Đồng Hồ', grade: 'g2', emoji: '🕰️', color: '#FFD66B', get lessons() { return lessonsOf(this.grade); } },
-  { id: 'multiplication-mountain', name: 'Multiplication Mountain', vi: 'Núi Phép Nhân', grade: 'g3', emoji: '⛰️', color: '#FF7BE5', get lessons() { return lessonsOf(this.grade); } },
-  { id: 'fraction-falls', name: 'Fraction Falls', vi: 'Thác Phân Số', grade: 'g4', emoji: '🌊', color: '#7DF9FF', get lessons() { return lessonsOf(this.grade); } },
-  { id: 'decimal-space-station', name: 'Decimal Space Station', vi: 'Trạm Vũ Trụ Thập Phân', grade: 'g5', emoji: '🚀', color: '#FFD66B', get lessons() { return lessonsOf(this.grade); } },
+  { id: 'counting-cove', name: 'Counting Cove', vi: 'Vịnh Đếm Số', grade: 'k', emoji: '🐚', color: '#6bb8e0', get lessons() { return lessonsOf(this.grade); } },
+  { id: 'number-garden', name: 'Number Garden', vi: 'Vườn Con Số', grade: 'g1', emoji: '🌻', color: '#8cc95a', get lessons() { return lessonsOf(this.grade); } },
+  { id: 'clock-tower-town', name: 'Clock Tower Town', vi: 'Phố Tháp Đồng Hồ', grade: 'g2', emoji: '🕰️', color: '#f7b733', get lessons() { return lessonsOf(this.grade); } },
+  { id: 'multiplication-mountain', name: 'Multiplication Mountain', vi: 'Núi Phép Nhân', grade: 'g3', emoji: '⛰️', color: '#ee7f9f', get lessons() { return lessonsOf(this.grade); } },
+  { id: 'fraction-falls', name: 'Fraction Falls', vi: 'Thác Phân Số', grade: 'g4', emoji: '🌊', color: '#6bb8e0', get lessons() { return lessonsOf(this.grade); } },
+  { id: 'decimal-space-station', name: 'Decimal Space Station', vi: 'Trạm Vũ Trụ Thập Phân', grade: 'g5', emoji: '🚀', color: '#f7b733', get lessons() { return lessonsOf(this.grade); } },
 ];
 
 /** Bài đã có của một lớp. */
@@ -39,7 +39,7 @@ export function MathIsland(p: { child: Child; onOpen: (packId: string) => void; 
     <div class="play">
       <div class="play-top">
         <button class="xbtn" aria-label="Quay lại" onClick={p.onBack}>←</button>
-        <h2 style={{ flex: 1, fontSize: '24px', color: 'var(--glow)' }}>🔢 Math Island</h2>
+        <h2 style={{ flex: 1, fontSize: '24px', color: 'var(--glow-ink)' }}>🔢 Math Island</h2>
         <span class="chip">⭐ {total}</span>
       </div>
       <div class="rtabs">

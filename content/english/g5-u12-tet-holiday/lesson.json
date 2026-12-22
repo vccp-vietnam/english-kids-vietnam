@@ -204,6 +204,123 @@
    "tags": [
     "time"
    ]
+  },
+  {
+   "word": "decorate the house",
+   "vi": "trang trí nhà cửa",
+   "img": "🏠",
+   "audio": "audio/w-decorate-the-house.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "do the shopping",
+   "vi": "đi mua sắm",
+   "img": "🛒",
+   "audio": "audio/w-do-the-shopping.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "make banh chung",
+   "vi": "gói bánh chưng",
+   "img": "🫔",
+   "audio": "audio/w-make-banh-chung.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "make spring rolls",
+   "vi": "làm nem rán",
+   "img": "🌯",
+   "audio": "audio/w-make-spring-rolls.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "buy roses",
+   "vi": "mua hoa hồng",
+   "img": "🌹",
+   "audio": "audio/w-buy-roses.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "fireworks show",
+   "vi": "màn pháo hoa",
+   "img": "🎇",
+   "audio": "audio/w-fireworks-show.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "flower festival",
+   "vi": "lễ hội hoa",
+   "img": "💐",
+   "audio": "audio/w-flower-festival.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "New Year party",
+   "vi": "tiệc năm mới",
+   "img": "🥳",
+   "audio": "audio/w-new-year-party.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "firecracker",
+   "vi": "pháo",
+   "img": "🧨",
+   "audio": "audio/w-firecracker.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "ao dai",
+   "vi": "áo dài",
+   "img": "👗",
+   "audio": "audio/w-ao-dai.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "boiled chicken",
+   "vi": "gà luộc",
+   "img": "🍗",
+   "audio": "audio/w-boiled-chicken.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "green bean cake",
+   "vi": "bánh đậu xanh",
+   "img": "🥮",
+   "audio": "audio/w-green-bean-cake.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "lantern",
+   "vi": "đèn lồng",
+   "img": "🏮",
+   "audio": "audio/w-lantern.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -234,11 +351,27 @@
    "vi": "Thời gian",
    "img": "⏰",
    "audio": "audio/k-tet-time.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
   "What do you do at Tet? – I ___.",
-  "What will you do this Tet? – I'll ___."
+  "What will you do this Tet? – I'll ___.",
+  "Where will you go at Tet? – I'll go to ___.",
+  "Will you ___ for Tet? – Yes, I will. / No, I won't."
  ],
  "review": "Dịp Tết, nhờ con chúc Tết ông bà bằng tiếng Anh: \"Happy New Year!\".",
  "steps": [
@@ -414,6 +547,121 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏠"
+       },
+       "right": "decorate the house",
+       "audio": "audio/w-decorate-the-house.mp3"
+      },
+      {
+       "left": {
+        "img": "🛒"
+       },
+       "right": "do the shopping",
+       "audio": "audio/w-do-the-shopping.mp3"
+      },
+      {
+       "left": {
+        "img": "🫔"
+       },
+       "right": "make banh chung",
+       "audio": "audio/w-make-banh-chung.mp3"
+      },
+      {
+       "left": {
+        "img": "🌯"
+       },
+       "right": "make spring rolls",
+       "audio": "audio/w-make-spring-rolls.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌹"
+       },
+       "right": "buy roses",
+       "audio": "audio/w-buy-roses.mp3"
+      },
+      {
+       "left": {
+        "img": "🎇"
+       },
+       "right": "fireworks show",
+       "audio": "audio/w-fireworks-show.mp3"
+      },
+      {
+       "left": {
+        "img": "💐"
+       },
+       "right": "flower festival",
+       "audio": "audio/w-flower-festival.mp3"
+      },
+      {
+       "left": {
+        "img": "🥳"
+       },
+       "right": "New Year party",
+       "audio": "audio/w-new-year-party.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧨"
+       },
+       "right": "firecracker",
+       "audio": "audio/w-firecracker.mp3"
+      },
+      {
+       "left": {
+        "img": "👗"
+       },
+       "right": "ao dai",
+       "audio": "audio/w-ao-dai.mp3"
+      },
+      {
+       "left": {
+        "img": "🍗"
+       },
+       "right": "boiled chicken",
+       "audio": "audio/w-boiled-chicken.mp3"
+      },
+      {
+       "left": {
+        "img": "🥮"
+       },
+       "right": "green bean cake",
+       "audio": "audio/w-green-bean-cake.mp3"
+      },
+      {
+       "left": {
+        "img": "🏮"
+       },
+       "right": "lantern",
+       "audio": "audio/w-lantern.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-food",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -421,16 +669,16 @@
      "audio": "audio/w-melon-seeds.mp3",
      "choices": [
       {
-       "img": "🍬"
-      },
-      {
-       "img": "🌼"
-      },
-      {
        "img": "🌻"
+      },
+      {
+       "img": "🌠"
+      },
+      {
+       "img": "🐉"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-deco",
@@ -440,35 +688,35 @@
      "audio": "audio/w-red-couplets.mp3",
      "choices": [
       {
-       "img": "🍊"
+       "img": "🌯"
+      },
+      {
+       "img": "🎍"
       },
       {
        "img": "📜"
-      },
-      {
-       "img": "🧅"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-act",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-dragon-dance.mp3",
+     "audio": "audio/w-make-a-wish.mp3",
      "choices": [
       {
        "img": "🌠"
       },
       {
-       "img": "🎍"
+       "img": "🥮"
       },
       {
-       "img": "🐉"
+       "img": "💰"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-time",
@@ -478,13 +726,51 @@
      "audio": "audio/w-at-midnight.mp3",
      "choices": [
       {
-       "img": "🔄"
-      },
-      {
        "img": "🌃"
       },
       {
+       "img": "🍇"
+      },
+      {
+       "img": "🏮"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-buy-roses.mp3",
+     "choices": [
+      {
+       "img": "🌯"
+      },
+      {
+       "img": "🌹"
+      },
+      {
+       "img": "🍬"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-lantern.mp3",
+     "choices": [
+      {
        "img": "🎆"
+      },
+      {
+       "img": "🏮"
+      },
+      {
+       "img": "🏠"
       }
      ],
      "answer": 1
@@ -614,13 +900,13 @@
        "img": "🍚"
       },
       {
-       "img": "🍬"
+       "img": "🌻"
       },
       {
-       "img": "🌻"
+       "img": "🍬"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -630,16 +916,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "🍇"
+      },
+      {
        "img": "🌸"
       },
       {
        "img": "🍊"
-      },
-      {
-       "img": "🍇"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -649,10 +935,10 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🎆"
+       "img": "🦁"
       },
       {
-       "img": "🦁"
+       "img": "🎆"
       },
       {
        "img": "🐉"
@@ -690,13 +976,13 @@
        "img": "👘"
       },
       {
-       "img": "🍬"
+       "img": "💰"
       },
       {
-       "img": "💰"
+       "img": "🍬"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -798,15 +1084,15 @@
      "audio": "audio/p-year.mp3",
      "choices": [
       {
-       "img": "🎊",
-       "text": "year"
-      },
-      {
        "img": "👂",
        "text": "ear"
+      },
+      {
+       "img": "🎊",
+       "text": "year"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -816,15 +1102,15 @@
      "audio": "audio/p-yellow.mp3",
      "choices": [
       {
-       "img": "💛",
-       "text": "yellow"
-      },
-      {
        "img": "💌",
        "text": "dear"
+      },
+      {
+       "img": "💛",
+       "text": "yellow"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -834,15 +1120,15 @@
      "audio": "audio/p-dear.mp3",
      "choices": [
       {
-       "img": "💌",
-       "text": "dear"
-      },
-      {
        "img": "🎊",
        "text": "year"
+      },
+      {
+       "img": "💌",
+       "text": "dear"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -935,6 +1221,353 @@
      "audio": "audio/s6.mp3",
      "say": "Happy New Year! Good health to you!",
      "promptVi": "Chúc: Chúc mừng năm mới! Chúc bạn nhiều sức khỏe!"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🧧❓",
+     "audio": "audio/s7.mp3",
+     "say": "Where will you go at Tet?",
+     "promptVi": "Hỏi: Tết bạn sẽ đi đâu?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "💐",
+     "audio": "audio/s8.mp3",
+     "say": "I'll go to the flower festival.",
+     "promptVi": "Trả lời: Mình sẽ đi lễ hội hoa"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🟩",
+     "audio": "audio/s9.mp3",
+     "say": "Will you make banh chung for Tet?",
+     "promptVi": "Hỏi: Tết bạn có gói bánh chưng không?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🙅",
+     "audio": "audio/s10.mp3",
+     "say": "No, I won't.",
+     "promptVi": "Trả lời: Không"
+    },
+    {
+     "id": "sp-11",
+     "type": "speak",
+     "img": "👗🧧",
+     "audio": "audio/s11.mp3",
+     "say": "Will you wear an ao dai at Tet?",
+     "promptVi": "Hỏi: Tết này bạn sẽ mặc áo dài chứ?"
+    },
+    {
+     "id": "sp-12",
+     "type": "speak",
+     "img": "🥮",
+     "audio": "audio/s12.mp3",
+     "say": "Yes, I will. And I will eat green bean cake.",
+     "promptVi": "Trả lời: Có chứ, mình cũng sẽ ăn bánh đậu xanh"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What do you do at Tet?",
+     "promptVi": "Ngày Tết bạn làm gì?",
+     "say": "I get lucky money.",
+     "accept": [
+      "I wear new clothes.",
+      "I watch fireworks.",
+      "I visit my relatives.",
+      "I make a wish."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "get lucky money",
+      "wear new clothes",
+      "watch fireworks",
+      "visit my relatives",
+      "make a wish"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What will you do this Tet?",
+     "promptVi": "Tết này bạn sẽ làm gì?",
+     "say": "I'll make banh chung.",
+     "accept": [
+      "I'll watch fireworks.",
+      "I'll visit my relatives.",
+      "I'll decorate the house."
+     ],
+     "frame": "I'll ___.",
+     "bank": [
+      "make banh chung",
+      "watch fireworks",
+      "visit my relatives",
+      "decorate the house"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "will = sẽ, won't = sẽ không. Sau đó là động từ nguyên mẫu.",
+     "title": "Will, won't",
+     "img": "🧧",
+     "sentences": [
+      {
+       "text": "I will make banh chung.",
+       "vi": "Mình sẽ gói bánh chưng.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "We will visit our grandparents.",
+       "vi": "Chúng mình sẽ thăm ông bà.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "I won't go to bed early.",
+       "vi": "Mình sẽ không đi ngủ sớm.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "This Tet, I ___ help my mum.",
+     "choices": [
+      "am",
+      "will",
+      "was"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We will ___ flowers.",
+     "choices": [
+      "buy",
+      "buys",
+      "bought"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "At Tet, we ___ go to school. It's a holiday.",
+     "choices": [
+      "will",
+      "are",
+      "won't"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Where will you ___ at Tet?",
+     "choices": [
+      "go",
+      "going",
+      "went"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "will",
+      "visit",
+      "my",
+      "grandparents."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "will",
+      "you",
+      "do",
+      "at",
+      "Tet?"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Lan and Huy",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Huy, what will you do this Tet?",
+       "vi": "Huy ơi, Tết này bạn sẽ làm gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I'll visit my relatives, Lan.",
+       "vi": "Mình sẽ đi thăm họ hàng, Lan ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Will you make banh chung?",
+       "vi": "Bạn sẽ gói bánh chưng chứ?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Yes, I will. I'll help my grandma.",
+       "vi": "Có. Mình sẽ giúp bà.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I'll decorate our house with apricot blossoms.",
+       "vi": "Mình sẽ trang trí nhà bằng hoa mai.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Do you watch fireworks at midnight?",
+       "vi": "Bạn có xem pháo hoa lúc nửa đêm không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Yes, I do. Then I make a wish.",
+       "vi": "Có. Sau đó mình ước một điều.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "I love dragon dances at Tet!",
+       "vi": "Mình thích xem múa rồng ngày Tết!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What will Huy do this Tet?",
+     "promptVi": "Tết này Huy sẽ làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Visit his relatives."
+      },
+      {
+       "text": "Watch fireworks."
+      },
+      {
+       "text": "Buy new clothes."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What will Lan decorate the house with?",
+     "promptVi": "Lan sẽ trang trí nhà bằng gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Peach blossoms."
+      },
+      {
+       "text": "A kumquat tree."
+      },
+      {
+       "text": "Apricot blossoms."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What does Huy love at Tet?",
+     "promptVi": "Huy thích gì ngày Tết?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Lucky money."
+      },
+      {
+       "text": "Dragon dances."
+      },
+      {
+       "text": "Candied fruit."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1149,6 +1782,56 @@
      "frame": "We ___ our house before Tet.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "banh chung",
+     "vi": "Ngày Tết, mình ăn ...",
+     "frame": "At Tet, I eat ___.",
+     "accept": [
+      "banh chung",
+      "sticky rice",
+      "pickled onions",
+      "candied fruit",
+      "melon seeds"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "decorate the house",
+     "vi": "Ngày Tết, mình ...",
+     "frame": "At Tet, I ___.",
+     "accept": [
+      "decorate the house",
+      "get lucky money",
+      "wear new clothes",
+      "watch fireworks",
+      "make a wish"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "visit my relatives",
+     "vi": "Tết này, mình sẽ ...",
+     "frame": "This Tet, I'll ___.",
+     "accept": [
+      "visit my relatives",
+      "make banh chung",
+      "watch a dragon dance",
+      "decorate the house"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

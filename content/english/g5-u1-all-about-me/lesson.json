@@ -195,6 +195,105 @@
    "tags": [
     "fav"
    ]
+  },
+  {
+   "word": "city",
+   "vi": "thành phố",
+   "img": "🏙️",
+   "audio": "audio/w-city.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "countryside",
+   "vi": "nông thôn",
+   "img": "🌾",
+   "audio": "audio/w-countryside.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "dolphin",
+   "vi": "cá heo",
+   "img": "🐬",
+   "audio": "audio/w-dolphin.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "pink",
+   "vi": "màu hồng",
+   "img": "🩷",
+   "audio": "audio/w-pink.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "sandwich",
+   "vi": "bánh mì kẹp",
+   "img": "🥪",
+   "audio": "audio/w-sandwich.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "table tennis",
+   "vi": "bóng bàn",
+   "img": "🏓",
+   "audio": "audio/w-table-tennis.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "cheerful",
+   "vi": "vui vẻ",
+   "img": "😊",
+   "audio": "audio/w-cheerful.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "confident",
+   "vi": "tự tin",
+   "img": "😎",
+   "audio": "audio/w-confident.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "curious",
+   "vi": "tò mò",
+   "img": "🧐",
+   "audio": "audio/w-curious.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "sporty",
+   "vi": "mê thể thao",
+   "img": "⛹️",
+   "audio": "audio/w-sporty.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "talkative",
+   "vi": "hay nói",
+   "img": "🗣️",
+   "audio": "audio/w-talkative.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -218,11 +317,26 @@
    "vi": "Em yêu thích",
    "img": "❤️",
    "audio": "audio/k-my-favorites.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
   "Can you tell me about yourself? – I'm ___. I'm in class ___.",
-  "What are you like? – I'm ___."
+  "What are you like? – I'm ___.",
+  "What's your favourite ___? – It's ___."
  ],
  "review": "Nhờ con tự giới thiệu bằng tiếng Anh 3–4 câu: tên, lớp, tính cách, sở thích.",
  "steps": [
@@ -362,6 +476,107 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏙️"
+       },
+       "right": "city",
+       "audio": "audio/w-city.mp3"
+      },
+      {
+       "left": {
+        "img": "🌾"
+       },
+       "right": "countryside",
+       "audio": "audio/w-countryside.mp3"
+      },
+      {
+       "left": {
+        "img": "🐬"
+       },
+       "right": "dolphin",
+       "audio": "audio/w-dolphin.mp3"
+      },
+      {
+       "left": {
+        "img": "🩷"
+       },
+       "right": "pink",
+       "audio": "audio/w-pink.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🥪"
+       },
+       "right": "sandwich",
+       "audio": "audio/w-sandwich.mp3"
+      },
+      {
+       "left": {
+        "img": "🏓"
+       },
+       "right": "table tennis",
+       "audio": "audio/w-table-tennis.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "😊"
+       },
+       "right": "cheerful",
+       "audio": "audio/w-cheerful.mp3"
+      },
+      {
+       "left": {
+        "img": "😎"
+       },
+       "right": "confident",
+       "audio": "audio/w-confident.mp3"
+      },
+      {
+       "left": {
+        "img": "🧐"
+       },
+       "right": "curious",
+       "audio": "audio/w-curious.mp3"
+      },
+      {
+       "left": {
+        "img": "⛹️"
+       },
+       "right": "sporty",
+       "audio": "audio/w-sporty.mp3"
+      },
+      {
+       "left": {
+        "img": "🗣️"
+       },
+       "right": "talkative",
+       "audio": "audio/w-talkative.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-cls",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -369,10 +584,10 @@
      "audio": "audio/w-deskmate.mp3",
      "choices": [
       {
-       "img": "5️⃣"
+       "img": "🎨"
       },
       {
-       "img": "🐾"
+       "img": "🌾"
       },
       {
        "img": "🪑"
@@ -385,38 +600,76 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-helpful.mp3",
+     "audio": "audio/w-creative.mp3",
      "choices": [
       {
-       "img": "🤝"
+       "img": "🏓"
       },
       {
-       "img": "💖"
+       "img": "🩷"
       },
       {
-       "img": "🏷️"
+       "img": "🎨"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-fav",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-pet.mp3",
+     "audio": "audio/w-hobby.mp3",
      "choices": [
       {
-       "img": "🏅"
+       "img": "🧠"
       },
       {
-       "img": "🪑"
+       "img": "🎯"
+      },
+      {
+       "img": "🥪"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-sandwich.mp3",
+     "choices": [
+      {
+       "img": "😊"
+      },
+      {
+       "img": "🥪"
+      },
+      {
+       "img": "🏅"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-talkative.mp3",
+     "choices": [
+      {
+       "img": "🗣️"
       },
       {
        "img": "🐾"
+      },
+      {
+       "img": "5️⃣"
       }
      ],
-     "answer": 2
+     "answer": 0
     }
    ]
   },
@@ -540,16 +793,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "📋"
-      },
-      {
        "img": "🏷️"
       },
       {
        "img": "🏅"
+      },
+      {
+       "img": "📋"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -578,16 +831,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🎨"
-      },
-      {
        "img": "🤝"
       },
       {
        "img": "🏅"
+      },
+      {
+       "img": "🎨"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -597,16 +850,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "⚽"
+       "img": "🎹"
       },
       {
-       "img": "🎹"
+       "img": "⚽"
       },
       {
        "img": "📚"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -616,16 +869,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "🪁"
+      },
+      {
        "img": "🐹"
       },
       {
        "img": "🧢"
-      },
-      {
-       "img": "🪁"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -740,15 +993,15 @@
      "audio": "audio/p-active.mp3",
      "choices": [
       {
-       "img": "🏃",
-       "text": "active"
-      },
-      {
        "img": "👋",
        "text": "hello"
+      },
+      {
+       "img": "🏃",
+       "text": "active"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -776,15 +1029,15 @@
      "audio": "audio/p-today.mp3",
      "choices": [
       {
-       "img": "🏃",
-       "text": "active"
-      },
-      {
        "img": "📅",
        "text": "today"
+      },
+      {
+       "img": "🏃",
+       "text": "active"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -859,6 +1112,339 @@
      "audio": "audio/s6.mp3",
      "say": "Painting! And swimming is my sport.",
      "promptVi": "Nói: Vẽ tranh! Còn bơi là môn thể thao của mình"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🐾❓",
+     "audio": "audio/s7.mp3",
+     "say": "What's your favourite animal?",
+     "promptVi": "Hỏi: Con vật bạn thích nhất là gì?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🐬",
+     "audio": "audio/s8.mp3",
+     "say": "It's the dolphin.",
+     "promptVi": "Trả lời: Là cá heo"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "⛹️",
+     "audio": "audio/s9.mp3",
+     "say": "Are you sporty?",
+     "promptVi": "Hỏi: Bạn có mê thể thao không?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "😊😎",
+     "audio": "audio/s10.mp3",
+     "say": "Yes, I am. I'm cheerful and confident, too.",
+     "promptVi": "Trả lời: Có, mình còn vui vẻ và tự tin nữa"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What are you like?",
+     "promptVi": "Bạn là người thế nào?",
+     "say": "I'm friendly.",
+     "accept": [
+      "I'm clever.",
+      "I'm active.",
+      "I'm polite.",
+      "I'm creative.",
+      "I'm funny."
+     ],
+     "frame": "I'm ___.",
+     "bank": [
+      "friendly",
+      "clever",
+      "active",
+      "polite",
+      "creative",
+      "funny"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What's your favorite subject?",
+     "promptVi": "Môn học yêu thích của bạn là gì?",
+     "say": "My favorite subject is Math.",
+     "accept": [
+      "My favorite subject is English.",
+      "My favorite subject is Art.",
+      "My favorite subject is Music.",
+      "My favorite subject is Science."
+     ],
+     "frame": "My favorite subject is ___.",
+     "bank": [
+      "Math",
+      "English",
+      "Art",
+      "Music",
+      "Science"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Nói sở thích: like + động từ thêm \"ing\". \"but\" nối hai ý trái nhau.",
+     "title": "Like + V-ing",
+     "img": "🎨",
+     "sentences": [
+      {
+       "text": "I like drawing.",
+       "vi": "Mình thích vẽ.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "She likes reading books.",
+       "vi": "Bạn ấy thích đọc sách.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "I like singing, but I don't like dancing.",
+       "vi": "Mình thích hát nhưng không thích nhảy.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I like ___ football.",
+     "choices": [
+      "play",
+      "playing",
+      "plays"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She ___ drawing.",
+     "choices": [
+      "likes",
+      "like",
+      "liking"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I like swimming, ___ I don't like running.",
+     "choices": [
+      "because",
+      "so",
+      "but"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "He doesn't ___ singing.",
+     "choices": [
+      "like",
+      "likes",
+      "liking"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "like",
+      "reading",
+      "books."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "do",
+      "you",
+      "like",
+      "doing?"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Mai and Tom",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hi, Tom! Can you tell me about yourself?",
+       "vi": "Chào Tom! Bạn kể về bản thân được không?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Sure, Mai. I'm in class 5D.",
+       "vi": "Được chứ Mai. Mình học lớp 5D.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What are you like?",
+       "vi": "Bạn là người thế nào?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "I'm active but a little shy.",
+       "vi": "Mình năng động nhưng hơi nhút nhát.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "What's your favorite subject?",
+       "vi": "Môn học yêu thích của bạn là gì?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "It's Art. I'm creative.",
+       "vi": "Đó là Mỹ thuật. Mình sáng tạo.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "My favorite sport is badminton.",
+       "vi": "Môn thể thao yêu thích của mình là cầu lông.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Cool! You're very friendly, Mai.",
+       "vi": "Hay quá! Bạn rất thân thiện, Mai ạ.",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What class is Tom in?",
+     "promptVi": "Tom học lớp nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "5A"
+      },
+      {
+       "text": "5D"
+      },
+      {
+       "text": "5B"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What is Tom's favorite subject?",
+     "promptVi": "Môn học yêu thích của Tom là gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Art"
+      },
+      {
+       "text": "Math"
+      },
+      {
+       "text": "Music"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is Mai's favorite sport?",
+     "promptVi": "Môn thể thao yêu thích của Mai là gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Swimming"
+      },
+      {
+       "text": "Soccer"
+      },
+      {
+       "text": "Badminton"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1128,6 +1714,57 @@
      "frame": "Swimming is my favorite ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "friendly",
+     "vi": "Mình ... (tính cách)",
+     "frame": "I'm ___.",
+     "accept": [
+      "friendly",
+      "kind",
+      "active",
+      "helpful",
+      "funny",
+      "shy"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "blue",
+     "vi": "Màu yêu thích của mình là ...",
+     "frame": "My favorite color is ___.",
+     "accept": [
+      "blue",
+      "pink",
+      "red",
+      "green",
+      "yellow"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "swimming",
+     "vi": "Môn thể thao yêu thích của mình là ...",
+     "frame": "My favorite sport is ___.",
+     "accept": [
+      "swimming",
+      "soccer",
+      "badminton",
+      "table tennis"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

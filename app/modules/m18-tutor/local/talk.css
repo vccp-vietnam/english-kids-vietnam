@@ -1,0 +1,47 @@
+/* Thầy Mía 2.0: màn trò chuyện phủ lên bài học */
+.mia { position: fixed; inset: 0; z-index: 40; background: var(--page); display: flex; flex-direction: column; align-items: center; padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); }
+.mia > * { width: 100%; max-width: 560px; }
+.mia header { display: flex; align-items: center; gap: 10px; padding: 10px 12px 6px; }
+.mia header img { width: 56px; height: 56px; border-radius: 50%; background: #d6ecf6; border: 3px solid var(--card); }
+.mia header img.talking { animation: miatalk .5s ease-in-out infinite; }
+@keyframes miatalk { 50% { transform: translateY(-3px) scale(1.05); } }
+.mia header b { display: block; font: 800 22px/1.1 var(--font-title); }
+.mia header small { color: var(--muted); }
+.mia nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; padding: 4px 12px 8px; }
+.mia nav button { min-height: 52px; padding: 4px 2px; border: 2px solid var(--glass-line); border-radius: 16px; background: var(--card); color: var(--text); font: 700 14px/1.15 var(--font-body); cursor: pointer; }
+.mia nav button.on { border-color: var(--star); background: #fff4d3; }
+.mia i { font-style: normal; }
+.mia nav i { display: block; font-size: 18px; }
+.mia-log { flex: 1; min-height: 0; overflow-y: auto; padding: 6px 12px 12px; display: flex; flex-direction: column; gap: 8px; }
+.mia-log > :first-child { margin-top: auto; }
+.mia .b { max-width: 88%; margin: 0; padding: 10px 14px; border-radius: 6px 20px 20px; background: var(--card); border: 2px solid transparent; font: 700 19px/1.35 var(--font-body); align-self: flex-start; box-shadow: 0 2px 0 var(--shade); }
+.mia .b.now { border-color: var(--glow); }
+.mia .b.me { align-self: flex-end; border-radius: 20px 6px 20px 20px; background: #cfe8f5; }
+.mia .b.fix { background: #e6f4dc; }
+.mia .b.safe { background: #fff4d3; }
+.mia .b em { display: block; font: 400 16px/1.4 var(--font-body); color: var(--muted); }
+.mia .line { display: block; width: 100%; min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.mia .line i { font-size: 15px; }
+.mia .tr { display: block; min-width: 52px; min-height: 44px; padding: 0; margin: -6px 0 -10px; text-align: left; border: 0; background: none; color: var(--muted); font: 700 14px var(--font-body); text-decoration: underline; cursor: pointer; }
+.mia-pic { align-self: center; font-size: 72px; line-height: 1.1; }
+.mia footer { padding: 8px 12px 10px; display: flex; flex-direction: column; gap: 8px; background: var(--card); border-radius: 22px 22px 0 0; box-shadow: 0 -2px 0 var(--shade); }
+.mia footer p { margin: 0; text-align: center; }
+.mia-chips { display: flex; flex-direction: column; gap: 6px; }
+.mia-chips button { min-height: 46px; padding: 8px 14px; border: 2px solid var(--glass-line); border-radius: 16px; background: var(--card); color: var(--text); font: 700 17px/1.2 var(--font-body); text-align: left; cursor: pointer; }
+.mia-chips i { margin-right: 8px; }
+.mia-hint { color: var(--glow-ink); font: 700 16px/1.3 var(--font-body); text-align: center; }
+.mia-bar { display: grid; grid-template-columns: 76px 1fr 76px; align-items: center; justify-items: center; gap: 8px; }
+.mia-bar .side { min-width: 72px; min-height: 48px; border: 0; background: none; color: var(--muted); font: 700 14px/1.2 var(--font-body); cursor: pointer; }
+.mia-bar .side i { display: block; font-size: 20px; }
+.mia-bar .mic { width: 76px; height: 76px; border: 0; border-radius: 50%; background: var(--star); box-shadow: inset 0 -5px 0 #d9940f; font-size: 34px; cursor: pointer; }
+.mia-bar .mic.live { background: #f7b7c6; box-shadow: inset 0 -5px 0 #dd7f98; animation: mialive 1s ease-in-out infinite; }
+@keyframes mialive { 50% { transform: scale(1.08); } }
+.mia form { display: flex; gap: 6px; align-items: center; }
+.mia form .field { flex: 1; min-width: 0; margin: 0; }
+.mia-end { background: var(--card); border-radius: 22px; padding: 16px; box-shadow: 0 3px 0 var(--shade); }
+.mia-end h3 { font-size: 26px; text-align: center; }
+.mia-end h4 { margin: 12px 0 4px; font: 800 18px var(--font-title); }
+.mia-end ul { margin: 0; padding-left: 20px; line-height: 1.45; }
+.mia-end small { display: block; color: var(--muted); }
+@media (max-height: 700px) { .mia-chips button { min-height: 44px; padding: 5px 12px; font-size: 16px; } .mia-bar .mic { width: 64px; height: 64px; } .mia-pic { font-size: 52px; } .mia header img { width: 46px; height: 46px; } }
+@media (prefers-reduced-motion: reduce) { .mia header img.talking, .mia-bar .mic.live { animation: none; } }

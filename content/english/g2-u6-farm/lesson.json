@@ -204,6 +204,24 @@
    "tags": [
     "count"
    ]
+  },
+  {
+   "word": "fox",
+   "vi": "con cáo",
+   "img": "🦊",
+   "audio": "audio/w-fox.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "farm",
+   "vi": "trang trại",
+   "img": "🏡🌾",
+   "audio": "audio/w-farm.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -234,11 +252,21 @@
    "vi": "Số đếm",
    "img": "🔢",
    "audio": "audio/k-numbers.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "The ___ is in the box.",
-  "I see six ___s."
+  "I see six ___s.",
+  "Is there a / an ___? – Yes, there is. / No, there isn't.",
+  "There's a ___ in the ___.",
+  "I can see a / an ___."
  ],
  "review": "Xem tranh trang trại cùng con, hỏi \"What do you see?\" để con đáp \"I see six hens.\" Cùng đếm từ hai đến sáu, rồi chơi giấu con vật trong hộp: \"The hen is in the box!\" Nhờ con gọi tên các con vật và đồ ăn của chúng.",
  "steps": [
@@ -414,6 +442,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🦊"
+       },
+       "right": "fox",
+       "audio": "audio/w-fox.mp3"
+      },
+      {
+       "left": {
+        "img": "🏡🌾"
+       },
+       "right": "farm",
+       "audio": "audio/w-farm.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-animal",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -427,7 +477,7 @@
        "img": "🐥"
       },
       {
-       "img": "🥕"
+       "img": "🍎"
       }
      ],
      "answer": 1
@@ -443,10 +493,10 @@
        "img": "🍅"
       },
       {
-       "img": "🥔"
+       "img": "🦃"
       },
       {
-       "img": "🦃"
+       "img": "🐂"
       }
      ],
      "answer": 0
@@ -459,16 +509,16 @@
      "audio": "audio/w-bell.mp3",
      "choices": [
       {
-       "img": "🌽"
-      },
-      {
-       "img": "3️⃣"
-      },
-      {
        "img": "🔔"
+      },
+      {
+       "img": "6️⃣"
+      },
+      {
+       "img": "🏡🌾"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-count",
@@ -478,13 +528,32 @@
      "audio": "audio/w-six.mp3",
      "choices": [
       {
-       "img": "🥔"
+       "img": "🥕"
+      },
+      {
+       "img": "6️⃣"
+      },
+      {
+       "img": "👜"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-farm.mp3",
+     "choices": [
+      {
+       "img": "🪣"
       },
       {
        "img": "👜"
       },
       {
-       "img": "6️⃣"
+       "img": "🏡🌾"
       }
      ],
      "answer": 2
@@ -604,16 +673,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🐓"
-      },
-      {
        "img": "🐔"
       },
       {
        "img": "🦃"
+      },
+      {
+       "img": "🐓"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -626,10 +695,10 @@
        "img": "🐑"
       },
       {
-       "img": "🐖"
+       "img": "🐐"
       },
       {
-       "img": "🐐"
+       "img": "🐖"
       }
      ],
      "answer": 0
@@ -680,16 +749,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🌽"
-      },
-      {
        "img": "🥕"
       },
       {
        "img": "🥔"
+      },
+      {
+       "img": "🌽"
       }
      ],
-     "answer": 1
+     "answer": 0
     }
    ]
   },
@@ -726,15 +795,15 @@
      "audio": "audio/p-box.mp3",
      "choices": [
       {
-       "img": "🌊",
-       "text": "sea"
-      },
-      {
        "img": "📦",
        "text": "box"
+      },
+      {
+       "img": "🌊",
+       "text": "sea"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -762,15 +831,15 @@
      "audio": "audio/p-sand.mp3",
      "choices": [
       {
-       "img": "📦",
-       "text": "box"
-      },
-      {
        "img": "🏖️",
        "text": "sand"
+      },
+      {
+       "img": "📦",
+       "text": "box"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -837,6 +906,54 @@
      "audio": "audio/s5.mp3",
      "say": "Look at my bucket!",
      "promptVi": "Nói: Nhìn cái xô của mình nè!"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🦊❓",
+     "audio": "audio/s6.mp3",
+     "say": "Is there a fox?",
+     "promptVi": "Hỏi: Có con cáo không?"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s7.mp3",
+     "say": "Yes, there is.",
+     "promptVi": "Trả lời: Có"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🐔📦",
+     "audio": "audio/s8.mp3",
+     "say": "There's a hen in the box.",
+     "promptVi": "Nói: Có con gà mái trong hộp"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🔔👜",
+     "audio": "audio/s9.mp3",
+     "say": "There's a bell in the bag.",
+     "promptVi": "Nói: Có cái chuông trong túi"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🐂",
+     "audio": "audio/s10.mp3",
+     "say": "I can see an ox.",
+     "promptVi": "Nói: Mình thấy con bò đực"
+    },
+    {
+     "id": "sp-11",
+     "type": "speak",
+     "img": "🚜",
+     "audio": "audio/s11.mp3",
+     "say": "I can see a farm.",
+     "promptVi": "Nói: Mình thấy trang trại"
     }
    ]
   },
@@ -1054,6 +1171,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "cow",
+       "img": "🐄",
+       "audio": "audio/w-cow.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the cow!",
+        "audio": "audio/find-the-cow.mp3"
+       }
+      },
+      {
+       "word": "hen",
+       "img": "🐔",
+       "audio": "audio/w-hen.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the hen!",
+        "audio": "audio/find-the-hen.mp3"
+       }
+      },
+      {
+       "word": "rooster",
+       "img": "🐓",
+       "audio": "audio/w-rooster.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the rooster!",
+        "audio": "audio/find-the-rooster.mp3"
+       }
+      },
+      {
+       "word": "chick",
+       "img": "🐥",
+       "audio": "audio/w-chick.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the chick!",
+        "audio": "audio/find-the-chick.mp3"
+       }
+      },
+      {
+       "word": "sheep",
+       "img": "🐑",
+       "audio": "audio/w-sheep.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the sheep!",
+        "audio": "audio/find-the-sheep.mp3"
+       }
+      },
+      {
+       "word": "turkey",
+       "img": "🦃",
+       "audio": "audio/w-turkey.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the turkey!",
+        "audio": "audio/find-the-turkey.mp3"
+       }
+      },
+      {
+       "word": "fox",
+       "img": "🦊",
+       "audio": "audio/w-fox.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the fox!",
+        "audio": "audio/find-the-fox.mp3"
+       }
+      },
+      {
+       "word": "corn",
+       "img": "🌽",
+       "audio": "audio/w-corn.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the corn!",
+        "audio": "audio/find-the-corn.mp3"
+       }
+      },
+      {
+       "word": "carrot",
+       "img": "🥕",
+       "audio": "audio/w-carrot.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the carrot!",
+        "audio": "audio/find-the-carrot.mp3"
+       }
+      },
+      {
+       "word": "basket",
+       "img": "🧺",
+       "audio": "audio/w-basket.mp3",
+       "x": 255,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the basket!",
+        "audio": "audio/find-the-basket.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

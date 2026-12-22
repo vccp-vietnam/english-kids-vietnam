@@ -186,6 +186,15 @@
    "tags": [
     "rules"
    ]
+  },
+  {
+   "word": "speak",
+   "vi": "nói",
+   "img": "🗣️",
+   "audio": "audio/w-speak.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -209,6 +218,13 @@
    "vi": "Nền nếp lớp học",
    "img": "🤫",
    "audio": "audio/k-class-rules.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -379,13 +395,13 @@
      "audio": "audio/w-look-at-the-board.mp3",
      "choices": [
       {
-       "img": "✍️"
+       "img": "🤫"
       },
       {
        "img": "👀"
       },
       {
-       "img": "🤫"
+       "img": "👂"
       }
      ],
      "answer": 1
@@ -398,13 +414,32 @@
      "audio": "audio/w-clean-the-board.mp3",
      "choices": [
       {
-       "img": "📖"
-      },
-      {
-       "img": "📃"
-      },
-      {
        "img": "🧽"
+      },
+      {
+       "img": "🚪"
+      },
+      {
+       "img": "👀"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-speak.mp3",
+     "choices": [
+      {
+       "img": "📕"
+      },
+      {
+       "img": "🖌️"
+      },
+      {
+       "img": "🗣️"
       }
      ],
      "answer": 2
@@ -569,16 +604,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🚶"
-      },
-      {
        "img": "🚪"
       },
       {
        "img": "👋"
+      },
+      {
+       "img": "🚶"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -588,16 +623,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "📃"
+       "img": "✍️"
       },
       {
        "img": "🖌️"
       },
       {
-       "img": "✍️"
+       "img": "📃"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -711,15 +746,15 @@
      "audio": "audio/p-come.mp3",
      "choices": [
       {
-       "img": "👋",
-       "text": "come"
-      },
-      {
        "img": "🚶",
        "text": "go"
+      },
+      {
+       "img": "👋",
+       "text": "come"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -729,15 +764,15 @@
      "audio": "audio/p-close.mp3",
      "choices": [
       {
-       "img": "👍",
-       "text": "good"
-      },
-      {
        "img": "📕",
        "text": "close"
+      },
+      {
+       "img": "👍",
+       "text": "good"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -747,15 +782,15 @@
      "audio": "audio/p-good.mp3",
      "choices": [
       {
-       "img": "👍",
-       "text": "good"
-      },
-      {
        "img": "👋",
        "text": "come"
+      },
+      {
+       "img": "👍",
+       "text": "good"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -765,15 +800,15 @@
      "audio": "audio/p-girl.mp3",
      "choices": [
       {
-       "img": "📕",
-       "text": "close"
-      },
-      {
        "img": "👧",
        "text": "girl"
+      },
+      {
+       "img": "📕",
+       "text": "close"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -848,6 +883,176 @@
      "audio": "audio/s6.mp3",
      "say": "Please listen and write.",
      "promptVi": "Ra lệnh: Hãy lắng nghe và viết"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "You are at the door. What do you say?",
+     "promptVi": "Con đứng ở cửa. Con nói gì?",
+     "say": "May I come in?",
+     "accept": [
+      "May I go out?",
+      "May I open the door?"
+     ],
+     "frame": "May I ___?",
+     "bank": [
+      "come in",
+      "go out",
+      "open the door"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Say a class rule!",
+     "promptVi": "Nói một nội quy lớp nhé!",
+     "say": "Listen, please!",
+     "accept": [
+      "Be quiet, please!",
+      "Line up, please!",
+      "Raise your hand, please!",
+      "Sit down, please!"
+     ],
+     "frame": "___, please!",
+     "bank": [
+      "Listen",
+      "Be quiet",
+      "Line up",
+      "Raise your hand",
+      "Sit down"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Quynh and Sam",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "May I come in?",
+       "vi": "Mình vào được không?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Yes, you can, Quynh. Sit down, please.",
+       "vi": "Được, Quynh. Mời bạn ngồi.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Thank you, Sam. May I draw?",
+       "vi": "Cảm ơn Sam. Mình vẽ được không?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "No, you can't, Quynh. Open your book.",
+       "vi": "Không được, Quynh. Mở sách ra.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "OK, Sam. Let's read!",
+       "vi": "Được, Sam. Mình cùng đọc nào!",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Yes! Read, then write.",
+       "vi": "Ừ! Đọc rồi viết nhé.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What does Quynh ask first?",
+     "promptVi": "Đầu tiên Quynh xin làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "To go out"
+      },
+      {
+       "text": "To come in"
+      },
+      {
+       "text": "To sing"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Can Quynh draw?",
+     "promptVi": "Quynh có được vẽ không?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "No, she can't."
+      },
+      {
+       "text": "Yes, she can."
+      },
+      {
+       "text": "We don't know."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What do they do after reading?",
+     "promptVi": "Đọc xong hai bạn làm gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Sing"
+      },
+      {
+       "text": "Draw"
+      },
+      {
+       "text": "Write"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1084,6 +1289,57 @@
      "frame": "Be quiet and ___, please.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "listen",
+     "vi": "Trong lớp, mình ...",
+     "frame": "In class, I ___.",
+     "accept": [
+      "listen",
+      "read",
+      "write",
+      "draw",
+      "sing",
+      "raise my hand"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "come in",
+     "vi": "Cho mình ... được không ạ?",
+     "frame": "May I ___, please?",
+     "accept": [
+      "come in",
+      "go out",
+      "sit down",
+      "ask a question",
+      "draw"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "read",
+     "vi": "Ở nhà, mình ...",
+     "frame": "At home, I ___.",
+     "accept": [
+      "read",
+      "write",
+      "draw",
+      "sing"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

@@ -1,0 +1,208 @@
+# Unit 16: mùa và thời tiết. Biên dịch: python3 tools/gen/tutor_unit.py g5-u16
+topic: seasons and the weather | mùa và thời tiết
+riddle: Listen and guess the weather word!|Nghe rồi đoán từ về mùa và thời tiết nhé!
+chip: It is {a}.
+
+[fix]
+it-is ~ ^it (sunny|rainy|cloudy|windy|snowy|stormy|foggy|hot|cold|warm|cool|humid) ~ it is $1 ~ Nói thời tiết cần có "is": It is sunny.
+
+[words]
+spring|spring|mùa xuân|🌸|ss|spring|Spring brings new leaves and flowers.|Mùa xuân mang đến lá non và hoa.|Do you see flowers in spring?|Mùa xuân em có thấy hoa nở không?|Lovely! Spring is very colorful.|Đẹp quá! Mùa xuân thật nhiều màu.|Look for one little flower next spring.|Mùa xuân tới em tìm một bông hoa nhỏ nhé.|the season when flowers start to grow|mùa hoa bắt đầu nở
+summer|summer|mùa hè|☀️|ss|summer*|Summer days are long and bright.|Ngày hè dài và rực rỡ.|Do you eat watermelon in summer?|Mùa hè em có ăn dưa hấu không?|Yum! It is sweet and cool.|Ngon! Vừa ngọt vừa mát.|A glass of water is nice, too.|Một cốc nước cũng ngon lành.|the hottest season of the year|mùa nóng nhất trong năm
+autumn|autumn|mùa thu|🍂|ss|autumn*;fall|In autumn, the sky is often clear.|Mùa thu trời thường trong xanh.|Do you like yellow leaves?|Em có thích lá vàng không?|Me too! They dance in the wind.|Thầy cũng thế! Lá bay trong gió.|Green leaves are beautiful, too.|Lá xanh cũng đẹp lắm.|the season between summer and winter|mùa giữa hè và đông
+winter|winter|mùa đông|❄️|ss|winter*|Winter can be cold. Keep warm!|Mùa đông có thể lạnh. Giữ ấm nhé!|Do you wear socks in winter?|Mùa đông em có đi tất không?|Good! Warm feet feel nice.|Tốt! Chân ấm dễ chịu lắm.|Try them on a cold night.|Đêm lạnh em thử đi tất nhé.|the coldest season of the year|mùa lạnh nhất trong năm
+season|a season|một mùa|🗓️|thg|season;seasons|Some places have four seasons. Some have two.|Có nơi có bốn mùa. Có nơi có hai mùa.|||||||a part of the year with its own weather|một phần của năm có thời tiết riêng
+sunny|sunny|có nắng|🌞|wx|sunny;sunshine|Sunny days are good for drying clothes.|Ngày nắng phơi quần áo rất tốt.|Do you wear a hat when it is sunny?|Trời nắng em có đội mũ không?|Very good! Your head stays cool.|Giỏi lắm! Đầu em được mát.|Please take a hat next time.|Lần sau em nhớ đội mũ nhé.|with a lot of light from the sun|có nhiều nắng
+rainy|rainy|có mưa|🌧️|wx|rainy;rain;raining|Rain gives water to rice and trees.|Mưa cho lúa và cây uống nước.|Do you like the sound of rain?|Em có thích tiếng mưa không?|It is like soft music.|Nghe như tiếng nhạc êm.|That is OK. The sun will come back.|Không sao. Nắng sẽ lại về.|with a lot of water from the sky|có nhiều nước rơi từ trời
+cloudy|cloudy|nhiều mây|☁️|wx|cloudy;cloud*|Clouds can look like funny animals.|Mây có thể giống những con vật ngộ nghĩnh.|Do you like watching clouds?|Em có thích ngắm mây không?|Fun! What shapes do you see?|Vui nhỉ! Em thấy những hình gì?|Look up one day. It is fun!|Hôm nào ngước lên nhé. Vui lắm!|with many clouds in the sky|trời có nhiều mây
+windy|windy|có gió|💨|wx|windy;wind|A windy day is good for kites.|Ngày có gió thả diều rất thích.|Can you fly a kite?|Em có biết thả diều không?|Great! Fly it far from power lines.|Tuyệt! Nhớ thả xa dây điện nhé.|You can learn with an adult.|Em có thể học cùng người lớn.|with a lot of moving air|có nhiều gió
+snowy|snowy|có tuyết|🌨️|wx|snowy;snow;snowing|Snow is white, soft and very cold.|Tuyết trắng, mềm và rất lạnh.|||||||with soft white ice falling|có tuyết trắng rơi
+stormy|stormy|có bão|⛈️|wx|stormy;storm*|In a storm, stay inside with your family.|Khi có bão, em ở trong nhà với gia đình.|||||||with strong wind and heavy rain|có gió mạnh và mưa to
+foggy|foggy|có sương mù|🌫️|wx|foggy;fog|Fog is like a cloud near the ground.|Sương mù giống đám mây sát mặt đất.|||||||hard to see because of white air|khó nhìn vì sương trắng
+hot|hot|nóng|🥵|wx|hot|When it is hot, drink more water.|Trời nóng em uống thêm nước nhé.|Do you like hot days?|Em có thích ngày nóng không?|You are a summer friend!|Em hợp với mùa hè đấy!|Sit in the shade and stay cool.|Em ngồi chỗ râm cho mát nhé.|with a very high temperature|nhiệt độ rất cao
+cold|cold|lạnh|🥶|wx|cold|When it is cold, wear warm clothes.|Trời lạnh em mặc ấm nhé.|Do you like cold days?|Em có thích ngày lạnh không?|Cool! Warm soup is nice then.|Hay đấy! Lúc đó ăn canh nóng rất ngon.|The warm sun will come again.|Nắng ấm sẽ quay lại thôi.|with a very low temperature|nhiệt độ rất thấp
+warm|warm|ấm áp|🌤️|wx|warm|Warm days are nice for playing outside.|Ngày ấm chơi ngoài trời rất thích.|||||||a little hot, in a nice way|hơi nóng, dễ chịu
+cool|cool|mát mẻ|🍃|wx|cool|Cool air feels fresh and nice.|Không khí mát thật trong lành.|||||||a little cold, in a nice way|hơi lạnh, dễ chịu
+snowman|a snowman|người tuyết|⛄|thg|snowman;snowmen|A snowman has a round white body.|Người tuyết có thân trắng tròn.|Do you want to make a snowman?|Em có muốn đắp người tuyết không?|Give it two stick arms!|Cho nó hai cánh tay bằng que nhé!|You can draw one on paper.|Em có thể vẽ một người tuyết.|a figure of a person made of snow|hình người làm bằng tuyết
+puddle|a puddle|vũng nước|💦|thg|puddle*|A puddle is a mirror for the sky.|Vũng nước như tấm gương soi bầu trời.|||||||a small pool of rain water on the ground|chỗ nước mưa đọng trên đất
+lightning|lightning|tia chớp|⚡|thg|lightning|See lightning? Go inside, away from trees.|Thấy chớp thì vào nhà, tránh xa cây.|||||||a bright light in the sky in a storm|ánh sáng lóe trên trời khi có giông
+chocolate|hot chocolate|ca cao nóng|☕|thg|hot chocolate;chocolate;cocoa|Hot chocolate is sweet. Blow on it first!|Ca cao nóng rất ngọt. Thổi nguội đã nhé!|||||||a warm sweet brown drink|đồ uống nâu, ngọt và ấm
+sunflower|a sunflower|hoa hướng dương|🌻|thg|sunflower*|A young sunflower turns to face the sun.|Hoa hướng dương non quay mặt về nắng.|||||||a tall flower with big yellow petals|hoa cao, cánh vàng to
+raincoat|a raincoat|áo mưa|🧥|wear|raincoat*;rain coat|A raincoat keeps you dry.|Áo mưa giữ cho em khô ráo.|Do you have a favorite color?|Em có thích màu nào nhất không?|Nice! A bright raincoat is easy to see.|Hay! Áo mưa màu sáng rất dễ thấy.|That is OK. All colors are nice.|Không sao. Màu nào cũng đẹp.|a coat that keeps the rain out|áo che mưa
+jeans|jeans|quần bò|👖|wear|jeans|Jeans are strong and blue.|Quần bò bền và có màu xanh.|||||||strong trousers, often blue|quần vải dày, thường màu xanh
+trousers|trousers|quần dài|🩳|wear|trousers;pants|Long trousers keep your legs warm.|Quần dài giữ ấm đôi chân.|||||||clothes that cover your two legs|quần che cả hai chân
+jumper|a warm jumper|áo len chui đầu|🧶|wear|jumper*;sweater*|A jumper is soft and cozy.|Áo len mềm và ấm.|Can you put on your jumper by yourself?|Em tự mặc áo len được chứ?|Good job! You are so big now.|Giỏi quá! Em lớn thật rồi.|Keep trying. You will do it.|Cứ thử nhé. Em sẽ làm được.|a warm top you pull over your head|áo ấm mặc chui đầu
+blouse|a warm blouse|áo sơ mi nữ ấm|👚|wear|blouse*|A blouse is a kind of shirt.|Blouse là một kiểu áo sơ mi nữ.|||||||a shirt for women and girls|áo sơ mi cho phụ nữ và bé gái
+
+[beats]
+@weather
+q: What is the weather like today?|Hôm nay thời tiết thế nào?
+q: Look out of the window. What is the weather like?|Em nhìn ra cửa sổ. Trời thế nào?
+hint: It is ___.
+cat: wx
+say: It is {a}.
+you: It was {a} one day.|có hôm trời {a}.
+open: it is;today it is;today is
+any: Thank you for the weather news!|Cảm ơn em đã báo thời tiết!
+@season
+q: Which season do you like best?|Em thích mùa nào nhất?
+q: Spring, summer, autumn or winter: what do you like?|Xuân, hạ, thu hay đông: em thích mùa nào?
+hint: I like ___.
+cat: ss
+say: I like {a}.
+you: You like {a}.|em thích {a}.
+open: i like;my favorite season is;i love
+any: Thank you! Every season has something nice.|Cảm ơn em! Mùa nào cũng có cái hay.
+@why
+q: Think of your favorite season. Why is it nice?|Nghĩ về mùa em thích nhất. Mùa đó hay ở chỗ nào?
+hint: Because ___.
+- Because it is warm.|Vì trời ấm áp.|🌤️|warm;hot;sunny;sun|Warm days feel like a big hug.|Ngày ấm như một cái ôm thật to.
+- Because it is cool.|Vì trời mát mẻ.|🍃|cool;cold;fresh|Fresh cool air is very nice.|Không khí mát lành thật dễ chịu.
+- Because there are many flowers.|Vì có nhiều hoa.|🌸|flower*|Flowers make every road pretty.|Hoa làm con đường nào cũng đẹp.
+- Because I can play outside.|Vì em được chơi ngoài trời.|🤸|play*;outside;games|Playing outside is great fun.|Chơi ngoài trời vui lắm.
+open: because;it is;i can
+any: That is a nice reason.|Lý do hay đấy.
+@summer
+q: What do you do in summer?|Mùa hè em làm gì?
+hint: I ___.
+- I fly a kite.|Em thả diều.|🪁|kite*|Up, up goes your kite! Stay away from power lines.|Diều bay lên cao! Nhớ tránh xa dây điện.
+- I go swimming with an adult.|Em đi bơi cùng người lớn.|🏊|swim*|Great! Always swim with an adult.|Tuyệt! Luôn bơi cùng người lớn nhé.
+- I help my grandma.|Em giúp bà.|👵|help*;grandma;grandpa|What a kind summer!|Một mùa hè thật tốt bụng!
+- I read comic books.|Em đọc truyện tranh.|📚|read*;book*;comic*|Stories are cool on hot days.|Ngày nóng đọc truyện thật thích.
+open: i;in summer i
+any: Sounds like a nice summer.|Nghe như một mùa hè vui.
+@winter
+q: What do you usually wear in winter?|Mùa đông em thường mặc gì?
+q: Brr! It is cold. What do you wear?|Brr! Lạnh quá. Em mặc gì?
+hint: I usually wear ___.
+cat: wear
+say: I usually wear {a}.
+you: You usually wear {a} in winter.|mùa đông em thường mặc {a}.
+open: i usually wear;i wear;in winter i
+any: Good. Stay warm and cozy!|Tốt. Em giữ ấm nhé!
+@rainy
+q: What do you do on a rainy day?|Ngày mưa em làm gì?
+hint: I ___.
+- I read at home.|Em đọc sách ở nhà.|📖|read*;book*|A book and the rain: so nice.|Có sách, có mưa: thích thật.
+- I play games inside.|Em chơi trò chơi trong nhà.|🎲|play*;game*|Fun! Who plays with you?|Vui quá! Ai chơi cùng em?
+- I watch the rain.|Em ngắm mưa.|🪟|watch*;window|Drip, drop. It is like music.|Tí tách. Nghe như nhạc.
+- I draw pictures.|Em vẽ tranh.|🖍️|draw*;picture*|Lovely! Draw a big rainbow, too.|Hay quá! Vẽ thêm cầu vồng to nhé.
+open: i;on rainy days i
+any: Rainy days can be fun, too.|Ngày mưa cũng có thể vui.
+@storm
+q: A big storm is coming! What do you do?|Sắp có bão to! Em làm gì?
+hint: I ___.
+- I stay inside.|Em ở trong nhà.|🏠|inside;indoors;at home|Yes! Inside is the safe place.|Đúng rồi! Trong nhà là an toàn.
+- I tell an adult.|Em báo người lớn.|🙋|tell*;adult;mom;dad|Smart! Adults know what to do.|Khôn lắm! Người lớn biết phải làm gì.
+- I play outside.|Em chơi ở ngoài.|🌳|outside;tree*|Oh, not in a storm! Go inside quickly.|Ôi, bão thì đừng! Vào nhà ngay nhé.
+open: i will;i would
+any: Stay inside and stay with an adult.|Em ở trong nhà và ở cạnh người lớn nhé.
+@snow
+q: Have you ever seen snow?|Em đã từng thấy tuyết chưa?
+hint: Yes, ___. / No, ___.
+- Yes, I have.|Em thấy rồi ạ.|❄️|yes|Wow! Lucky you. It is so white.|Ồ! Thích thế. Tuyết trắng lắm.|make
+- Only on TV.|Em chỉ thấy trên ti vi.|📺|tv;picture*;video*;film*|Pictures show snow very well.|Qua hình cũng thấy tuyết rõ lắm.|make
+- No, not yet.|Em chưa ạ.|🌱|no;not yet;never|No problem. Many children have not.|Không sao. Nhiều bạn cũng chưa thấy.|make
+any: Snow is a fun thing to think about.|Nghĩ về tuyết cũng thú vị.
+@make sub
+q: Imagine there is snow! What do you make?|Tưởng tượng có tuyết nhé! Em đắp gì?
+- I make a snowman.|Em đắp người tuyết.|⛄|snowman|Put a funny hat on its head!|Đội cho nó chiếc mũ ngộ nghĩnh nhé!
+- I make snowballs.|Em nặn những quả bóng tuyết.|⚪|snowball*;ball*|Small, round and very cold!|Nhỏ, tròn và lạnh buốt!
+- I make a snow house.|Em làm nhà bằng tuyết.|🛖|house;home|A tiny white house. How cute!|Ngôi nhà trắng tí hon. Dễ thương quá!
+open: i make;i will make
+any: What a fun idea!|Ý tưởng vui quá!
+@tell
+q: Now tell me about your favorite season. Say two sentences.|Giờ kể thầy nghe về mùa em thích. Em nói hai câu nhé.
+hint: I like ___. It is ___.
+cat: ss
+say: I like {a}. It is my favorite season.
+you: You like {a} best.|em thích {a} nhất.
+open: i like;i love;my favorite
+any: Great talking! You know your seasons.|Nói hay lắm! Em biết các mùa rồi.
+
+[faq]
+what season do you like;what is your favorite season|I like spring. The flowers make me happy.|Thầy thích mùa xuân. Hoa làm thầy vui.|What season do you like?
+what is the weather like;how is the weather|In this app, it is always sunny for me!|Trong app này, với thầy lúc nào cũng nắng!|What is the weather like?
+do you like rain;do you like rainy days|Yes, I do. Rain helps the plants grow.|Có chứ. Mưa giúp cây lớn.|Do you like rain?
+why is it hot in summer;why is summer hot|The sun is high and the days are long.|Mặt trời lên cao và ngày rất dài.|Why is summer hot?
+how many seasons are there;how many seasons does vietnam have|The North has four. The South has two: rainy and dry.|Miền Bắc có bốn mùa. Miền Nam có hai: mưa và khô.|How many seasons are there?
+what does season mean;what is a season|A season is a part of the year.|Season là một phần của năm, tức là mùa.
+have you ever seen snow;do you like snow|I only know snow from pictures. It looks fun!|Thầy chỉ biết tuyết qua tranh ảnh. Trông vui lắm!|Do you like snow?
+
+[riddles]
+spring|Many people celebrate Tet at my start.=Lúc tôi đến, nhiều người đón Tết.|Trees get new green leaves.=Cây đâm chồi lá xanh.|I am the season after winter.=Tôi là mùa sau mùa đông.
+summer|Children often have no school.=Học sinh thường được nghỉ học.|Fans are busy all day.=Quạt chạy suốt ngày.|I am the hottest season.=Tôi là mùa nóng nhất.
+autumn|The sky is high and blue.=Trời cao và xanh.|Yellow leaves fall from some trees.=Lá vàng rụng từ vài loài cây.|I come after summer and before winter.=Tôi đến sau mùa hè, trước mùa đông.
+winter|People eat hot soup.=Người ta ăn canh nóng.|The nights are long.=Đêm rất dài.|I am the coldest season.=Tôi là mùa lạnh nhất.
+windy|The trees are dancing.=Cây cối đang nhảy múa.|Your hat may fly away.=Mũ của em có thể bay mất.|The air moves fast, and kites go up.=Không khí chuyển động mạnh, diều bay lên.
+cloudy|The sky is grey or white.=Trời màu xám hoặc trắng.|You cannot see the sun well.=Em khó thấy mặt trời.|Big soft shapes cover the sky, but no water falls.=Những hình to mềm che kín trời, nhưng không có nước rơi.
+foggy|Cars must go slowly.=Xe cộ phải đi chậm.|The mountain hides from you.=Ngọn núi trốn mất.|A white cloud sits on the ground.=Một đám mây trắng nằm sát đất.
+rainy|People open umbrellas.=Người ta mở ô.|Ducks are very happy.=Vịt vui lắm.|Water drops fall from the sky all day.=Những giọt nước rơi từ trời cả ngày.
+stormy|Stay in the house today!=Hôm nay ở trong nhà nhé!|The sky is dark and loud.=Trời tối sầm và ầm ĩ.|Thunder, heavy rain and strong wind come together.=Sấm, mưa to và gió mạnh cùng đến.
+snowman|I wear a hat and a scarf.=Tôi đội mũ và quàng khăn.|I have a carrot nose.=Mũi tôi là củ cà rốt.|The warm sun makes me melt.=Nắng ấm làm tôi tan chảy.
+raincoat|You can fold me.=Em có thể gấp tôi lại.|You wear me on your bike.=Em mặc tôi khi đi xe đạp.|I keep the rain off your body.=Tôi che mưa cho người em.
+puddle|I am small and low.=Tôi nhỏ và nằm thấp.|Boots can jump in me.=Đôi ủng có thể nhảy vào tôi.|I am rain water on the ground.=Tôi là nước mưa đọng trên đất.
+lightning|I am very fast.=Tôi rất nhanh.|Thunder comes after me.=Sấm đến sau tôi.|I am a bright line of light in the dark sky.=Tôi là vệt sáng chói trên trời tối.
+
+[song]
+Mùa xuân ấm áp, mùa hè nóng nực!
+Mùa thu mát mẻ, tôi thích lắm!
+Mùa đông lạnh giá, hãy mặc áo khoác!
+Bốn mùa, bốn mùa, hát vang từng nốt!
+
+[story]
+One Umbrella, Four Friends|Một chiếc ô, bốn người bạn
+@a 🐸☂️
+It is a rainy day. A little frog finds a red umbrella.|Hôm ấy trời mưa. Chú ếch nhỏ tìm được chiếc ô đỏ.
+He sees a duck and a kitten in the rain.|Chú thấy một bạn vịt và một bạn mèo con dưới mưa.
+? Does the frog help the duck or the kitten first?|Ếch giúp bạn vịt hay bạn mèo trước?
+> He helps the duck.|Ếch giúp bạn vịt.|🦆|duck*|b
+> He helps the kitten.|Ếch giúp bạn mèo.|🐱|kitten*;cat*|c
+@b 🦆🌧️
+“I like rain,” says the duck. “Let's get the kitten!”|Vịt nói: Tớ thích mưa. Mình đón mèo con nữa nhé!
+Soon the rain stops. Now it is very windy.|Chẳng mấy chốc mưa tạnh. Giờ gió thổi rất mạnh.
+? Do they hold the umbrella or fly a kite?|Các bạn giữ chiếc ô hay thả diều?
+> They hold the umbrella.|Các bạn giữ chiếc ô.|☂️|umbrella;hold*|d
+> They fly a kite.|Các bạn thả diều.|🪁|kite*|e
+@c 🐱☔
+The kitten is wet and cold. She says, “Thank you!”|Mèo con ướt và lạnh. Bạn nói: Cảm ơn cậu!
+It rains harder. Lightning! Grandma Turtle lives near.|Mưa to hơn. Có chớp! Nhà bà Rùa ở gần đó.
+? Do they stand under a tree or run into her house?|Các bạn đứng dưới gốc cây hay chạy vào nhà bà?
+> They run into her house.|Các bạn chạy vào nhà bà.|🏠|house;run*;inside|f
+> They stand under a tree.|Các bạn đứng dưới gốc cây.|🌳|tree|g
+@d ☂️💨
+Whoosh! The wind pulls the umbrella up, up, up.|Vù! Gió kéo chiếc ô lên cao mãi.
+It lands next to a small rabbit in a big puddle.|Nó đáp xuống cạnh một bạn thỏ nhỏ giữa vũng nước to.
+? Do they give the rabbit the umbrella or a warm scarf?|Các bạn đưa thỏ chiếc ô hay khăn ấm?
+> They give the rabbit the umbrella.|Các bạn đưa thỏ chiếc ô.|☂️|umbrella|h
+> They give the rabbit a scarf.|Các bạn đưa thỏ chiếc khăn.|🧣|scarf|i
+@e 🪁🌤️
+The kite flies high. The clouds go away.|Diều bay cao. Mây tan dần.
+The duck laughs, “Wind is fun, too!”|Vịt cười: Gió cũng vui ghê!
+! They play until the sun goes down. The end.|Các bạn chơi đến khi mặt trời lặn. Hết.
+@f 🏠🕯️
+It is warm inside the house. Grandma Turtle opens the door.|Trong nhà thật ấm. Bà Rùa mở cửa đón các bạn.
+She gives them towels and sits by the window.|Bà đưa khăn cho các bạn và ngồi bên cửa sổ.
+? Do they drink hot chocolate or hear a story?|Các bạn uống ca cao nóng hay nghe kể chuyện?
+> They drink hot chocolate.|Các bạn uống ca cao nóng.|☕|chocolate;drink*|j
+> They hear a story.|Các bạn nghe kể chuyện.|📖|story;hear*|k
+@g 🌳⚡
+“Stop!” says the frog. “Trees are not safe in a storm.”|Ếch nói: Dừng lại! Có giông thì cây không an toàn.
+So they run to Grandma Turtle's house instead.|Thế là các bạn chạy sang nhà bà Rùa.
+! Everyone is safe and dry. Good thinking, frog! The end.|Ai cũng an toàn và khô ráo. Ếch giỏi quá! Hết.
+@h 🐰☂️
+The rabbit holds the umbrella and smiles.|Thỏ cầm ô và mỉm cười.
+Then the sun comes out, and they see a rainbow.|Rồi nắng lên, các bạn thấy cầu vồng.
+! Four friends walk home under the rainbow. The end.|Bốn người bạn đi về dưới cầu vồng. Hết.
+@i 🧣🐰
+The soft scarf is warm. The rabbit feels much better.|Chiếc khăn mềm thật ấm. Thỏ thấy đỡ hơn nhiều.
+They all walk home close together under the umbrella.|Cả nhóm nép vào nhau dưới ô đi về nhà.
+! One umbrella, many happy friends. The end.|Một chiếc ô, bao bạn vui. Hết.
+@j ☕😊
+The chocolate is sweet. Everyone blows on it first.|Ca cao ngọt lịm. Ai cũng thổi nguội trước.
+The kitten sleeps next to the frog.|Mèo con ngủ cạnh chú ếch.
+! What a warm rainy day! The end.|Một ngày mưa thật ấm áp! Hết.
+@k 📖🐢
+Grandma Turtle tells a story about four seasons.|Bà Rùa kể chuyện về bốn mùa.
+The friends listen while the rain sings outside.|Các bạn lắng nghe trong khi mưa hát ngoài hiên.
+! They all want to hear it again tomorrow. The end.|Mai các bạn lại muốn nghe tiếp. Hết.

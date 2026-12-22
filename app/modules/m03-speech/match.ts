@@ -13,6 +13,8 @@ const CONTRACT: Record<string, string> = {
   "there's": 'there is', "don't": 'do not', "doesn't": 'does not', "can't": 'can not', "cannot": 'can not',
   "isn't": 'is not', "aren't": 'are not', "let's": 'let us', "you're": 'you are', "they're": 'they are', "we're": 'we are',
   "where's": 'where is', "how's": 'how is', "who's": 'who is', "i've": 'i have', "o'clock": 'oclock',
+  "i'd": 'i would', "you'd": 'you would', "i'll": 'i will', "we'll": 'we will', "you'll": 'you will', "he'll": 'he will', "she'll": 'she will', "they'll": 'they will', "it'll": 'it will', "won't": 'will not',
+  "didn't": 'did not', "wasn't": 'was not', "weren't": 'were not', "shouldn't": 'should not', "couldn't": 'could not', "haven't": 'have not', "hasn't": 'has not',
 };
 
 function numWords(n: number): string {

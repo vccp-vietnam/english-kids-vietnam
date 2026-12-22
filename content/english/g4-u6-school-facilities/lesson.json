@@ -168,6 +168,87 @@
    "tags": [
     "things"
    ]
+  },
+  {
+   "word": "city",
+   "vi": "thành phố",
+   "img": "🏙️",
+   "audio": "audio/w-city.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "mountains",
+   "vi": "vùng núi",
+   "img": "⛰️",
+   "audio": "audio/w-mountains.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "town",
+   "vi": "thị trấn",
+   "img": "🏘️",
+   "audio": "audio/w-town.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "village",
+   "vi": "làng quê",
+   "img": "🛖",
+   "audio": "audio/w-village.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "drinking fountain",
+   "vi": "vòi nước uống",
+   "img": "🚰",
+   "audio": "audio/w-drinking-fountain.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "school bell",
+   "vi": "chuông trường",
+   "img": "🔔",
+   "audio": "audio/w-school-bell.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "printer",
+   "vi": "máy in",
+   "img": "🖨️",
+   "audio": "audio/w-printer.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "keyboard",
+   "vi": "bàn phím",
+   "img": "⌨️",
+   "audio": "audio/w-keyboard.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "computer mouse",
+   "vi": "chuột máy tính",
+   "img": "🖱️",
+   "audio": "audio/w-computer-mouse.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -191,11 +272,26 @@
    "vi": "Đồ trong phòng",
    "img": "🎒",
    "audio": "audio/k-in-the-rooms.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
   "Is there a ___ at your school? – Yes, there is. / No, there isn't.",
-  "Where's your school? – It's in ___."
+  "Where's your school? – It's in ___.",
+  "How many ___ are there? – There are ___."
  ],
  "review": "Hỏi con \"Is there a library at your school?\" và để con kể trường có những phòng gì. Cùng con vẽ sơ đồ trường và dán nhãn từng phòng bằng tiếng Anh.",
  "steps": [
@@ -335,6 +431,85 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏙️"
+       },
+       "right": "city",
+       "audio": "audio/w-city.mp3"
+      },
+      {
+       "left": {
+        "img": "⛰️"
+       },
+       "right": "mountains",
+       "audio": "audio/w-mountains.mp3"
+      },
+      {
+       "left": {
+        "img": "🏘️"
+       },
+       "right": "town",
+       "audio": "audio/w-town.mp3"
+      },
+      {
+       "left": {
+        "img": "🛖"
+       },
+       "right": "village",
+       "audio": "audio/w-village.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚰"
+       },
+       "right": "drinking fountain",
+       "audio": "audio/w-drinking-fountain.mp3"
+      },
+      {
+       "left": {
+        "img": "🔔"
+       },
+       "right": "school bell",
+       "audio": "audio/w-school-bell.mp3"
+      },
+      {
+       "left": {
+        "img": "🖨️"
+       },
+       "right": "printer",
+       "audio": "audio/w-printer.mp3"
+      },
+      {
+       "left": {
+        "img": "⌨️"
+       },
+       "right": "keyboard",
+       "audio": "audio/w-keyboard.mp3"
+      },
+      {
+       "left": {
+        "img": "🖱️"
+       },
+       "right": "computer mouse",
+       "audio": "audio/w-computer-mouse.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-rooms",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -342,13 +517,13 @@
      "audio": "audio/w-gym.mp3",
      "choices": [
       {
-       "img": "🎨"
+       "img": "⛰️"
       },
       {
        "img": "🏋️"
       },
       {
-       "img": "🖥️"
+       "img": "🚰"
       }
      ],
      "answer": 1
@@ -361,10 +536,10 @@
      "audio": "audio/w-flagpole.mp3",
      "choices": [
       {
-       "img": "🎤"
+       "img": "🚰"
       },
       {
-       "img": "📽️"
+       "img": "🏃"
       },
       {
        "img": "🚩"
@@ -380,16 +555,54 @@
      "audio": "audio/w-projector.mp3",
      "choices": [
       {
-       "img": "🎹"
+       "img": "📽️"
       },
       {
-       "img": "🏃"
+       "img": "🍽️"
+      },
+      {
+       "img": "📚"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-village.mp3",
+     "choices": [
+      {
+       "img": "🚪"
+      },
+      {
+       "img": "🎵"
+      },
+      {
+       "img": "🛖"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-computer-mouse.mp3",
+     "choices": [
+      {
+       "img": "🖱️"
+      },
+      {
+       "img": "🏢"
       },
       {
        "img": "📽️"
       }
      ],
-     "answer": 2
+     "answer": 0
     }
    ]
   },
@@ -513,16 +726,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🍽️"
-      },
-      {
        "img": "📚"
       },
       {
        "img": "🏋️"
+      },
+      {
+       "img": "🍽️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -532,13 +745,13 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🏢"
+       "img": "🏫"
       },
       {
        "img": "🚪"
       },
       {
-       "img": "🏫"
+       "img": "🏢"
       }
      ],
      "answer": 1
@@ -551,16 +764,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🎸"
+       "img": "🎤"
       },
       {
        "img": "🎧"
       },
       {
-       "img": "🎤"
+       "img": "🎸"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -570,16 +783,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "⚽"
+      },
+      {
        "img": "🌳"
       },
       {
        "img": "🚩"
-      },
-      {
-       "img": "⚽"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -589,13 +802,13 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🖌️"
+       "img": "🎹"
       },
       {
        "img": "📽️"
       },
       {
-       "img": "🎹"
+       "img": "🖌️"
       }
      ],
      "answer": 1
@@ -733,15 +946,15 @@
      "audio": "audio/p-ear.mp3",
      "choices": [
       {
-       "img": "👂",
-       "text": "ear"
-      },
-      {
        "img": "👉",
        "text": "there"
+      },
+      {
+       "img": "👂",
+       "text": "ear"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -834,6 +1047,328 @@
      "audio": "audio/s6.mp3",
      "say": "Yes, there is. Let's go!",
      "promptVi": "Trả lời: Có. Mình đi thôi"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🏢❓",
+     "audio": "audio/s7.mp3",
+     "say": "How many buildings are there?",
+     "promptVi": "Hỏi: Có mấy tòa nhà?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🏢🏢🏢",
+     "audio": "audio/s8.mp3",
+     "say": "There are three buildings.",
+     "promptVi": "Trả lời: Có ba tòa nhà"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🚰",
+     "audio": "audio/s9.mp3",
+     "say": "Is there a drinking fountain at your school?",
+     "promptVi": "Hỏi: Trường cậu có vòi nước uống không?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🔔",
+     "audio": "audio/s10.mp3",
+     "say": "Yes. There is a school bell, too.",
+     "promptVi": "Trả lời: Có, còn có cả chuông trường nữa"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What's at your school?",
+     "promptVi": "Trường bạn có gì?",
+     "say": "There is a library.",
+     "accept": [
+      "There is a computer room.",
+      "There is a music room.",
+      "There is a garden.",
+      "There is a playground."
+     ],
+     "frame": "There is a ___.",
+     "bank": [
+      "library",
+      "computer room",
+      "music room",
+      "garden",
+      "playground"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Where's your school?",
+     "promptVi": "Trường bạn ở đâu?",
+     "say": "It's in the village.",
+     "accept": [
+      "It's in the city.",
+      "It's in Ha Noi.",
+      "It's in Da Nang."
+     ],
+     "frame": "It's in ___.",
+     "bank": [
+      "the village",
+      "the city",
+      "Ha Noi",
+      "Da Nang"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "\"There is\" cho một thứ, \"There are\" cho nhiều thứ.",
+     "title": "There is, there are",
+     "img": "🏫",
+     "sentences": [
+      {
+       "text": "There is a library.",
+       "vi": "Có một thư viện.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "There are two gardens.",
+       "vi": "Có hai khu vườn.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "Is there a gym?",
+       "vi": "Có phòng tập không?",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "There ___ a computer room.",
+     "choices": [
+      "are",
+      "is",
+      "be"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "There ___ three music rooms.",
+     "choices": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ there a canteen?",
+     "choices": [
+      "Are",
+      "Do",
+      "Is"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "There are two ___.",
+     "choices": [
+      "playgrounds",
+      "playground",
+      "a playground"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "There",
+      "is",
+      "a",
+      "big",
+      "library."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "There",
+      "are",
+      "two",
+      "computer",
+      "rooms."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Thu and Jack",
+     "img": "🏫",
+     "sentences": [
+      {
+       "text": "Jack, is there a library at your school?",
+       "vi": "Jack ơi, trường bạn có thư viện không?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Yes, there is, Thu. It's in the new building.",
+       "vi": "Có, Thu ạ. Nó ở trong tòa nhà mới.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Is there a computer room?",
+       "vi": "Có phòng máy tính không?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Yes, there is. Is there a gym at your school?",
+       "vi": "Có. Trường bạn có phòng thể dục không?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "No, there isn't. But there's a big playground.",
+       "vi": "Không có. Nhưng có một sân chơi lớn.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Where's your school, Thu?",
+       "vi": "Trường bạn ở đâu, Thu?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "It's in the village. There's a garden too.",
+       "vi": "Ở trong làng. Có cả một khu vườn nữa.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where is the library at Jack's school?",
+     "promptVi": "Thư viện trường Jack ở đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "In the new building."
+      },
+      {
+       "text": "In the garden."
+      },
+      {
+       "text": "In the village."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Is there a gym at Thu's school?",
+     "promptVi": "Trường Thu có phòng thể dục không?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Yes, there is."
+      },
+      {
+       "text": "Yes, there are."
+      },
+      {
+       "text": "No, there isn't."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Where is Thu's school?",
+     "promptVi": "Trường Thu ở đâu?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "In the city."
+      },
+      {
+       "text": "In the village."
+      },
+      {
+       "text": "In the new building."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1103,6 +1638,58 @@
      "frame": "The ___ shows pictures on the wall.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "library",
+     "vi": "Ở trường mình có một ...",
+     "frame": "At my school, there is a ___.",
+     "accept": [
+      "library",
+      "computer room",
+      "music room",
+      "gym",
+      "garden",
+      "playground"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "computer",
+     "vi": "Lớp mình có một ...",
+     "frame": "My classroom has a ___.",
+     "accept": [
+      "computer",
+      "projector",
+      "piano",
+      "microphone"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "library",
+     "vi": "Mình thích ... ở trường.",
+     "frame": "I like the ___ at my school.",
+     "accept": [
+      "library",
+      "art room",
+      "music room",
+      "canteen",
+      "playground",
+      "garden"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -1112,6 +1699,122 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "computer",
+       "img": "🖥️",
+       "audio": "audio/w-computer.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the computer!",
+        "audio": "audio/find-the-computer.mp3"
+       }
+      },
+      {
+       "word": "piano",
+       "img": "🎹",
+       "audio": "audio/w-piano.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the piano!",
+        "audio": "audio/find-the-piano.mp3"
+       }
+      },
+      {
+       "word": "microphone",
+       "img": "🎤",
+       "audio": "audio/w-microphone.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the microphone!",
+        "audio": "audio/find-the-microphone.mp3"
+       }
+      },
+      {
+       "word": "paintbrush",
+       "img": "🖌️",
+       "audio": "audio/w-paintbrush.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the paintbrush!",
+        "audio": "audio/find-the-paintbrush.mp3"
+       }
+      },
+      {
+       "word": "projector",
+       "img": "📽️",
+       "audio": "audio/w-projector.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the projector!",
+        "audio": "audio/find-the-projector.mp3"
+       }
+      },
+      {
+       "word": "school bell",
+       "img": "🔔",
+       "audio": "audio/w-school-bell.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the school bell!",
+        "audio": "audio/find-the-school-bell.mp3"
+       }
+      },
+      {
+       "word": "printer",
+       "img": "🖨️",
+       "audio": "audio/w-printer.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the printer!",
+        "audio": "audio/find-the-printer.mp3"
+       }
+      },
+      {
+       "word": "keyboard",
+       "img": "⌨️",
+       "audio": "audio/w-keyboard.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the keyboard!",
+        "audio": "audio/find-the-keyboard.mp3"
+       }
+      },
+      {
+       "word": "computer mouse",
+       "img": "🖱️",
+       "audio": "audio/w-computer-mouse.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the computer mouse!",
+        "audio": "audio/find-the-computer-mouse.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

@@ -1,0 +1,345 @@
+{
+ "id": "g5-test2",
+ "grade": "g5",
+ "k": 2,
+ "units": "6–10",
+ "parts": [
+  {
+   "key": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "t-l1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "📚"
+      },
+      {
+       "img": "🔬"
+      },
+      {
+       "img": "🎵"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "📖"
+      },
+      {
+       "img": "🎨"
+      },
+      {
+       "img": "🧮"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-l3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🖥️"
+      },
+      {
+       "img": "🪑"
+      },
+      {
+       "img": "🕐"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-l4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🏃"
+      },
+      {
+       "img": "🚲"
+      },
+      {
+       "img": "⚽"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🐠"
+      },
+      {
+       "img": "🌳"
+      },
+      {
+       "img": "🏭"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc",
+   "activities": [
+    {
+     "id": "t-r1",
+     "type": "choice",
+     "prompt": "Where did the class go?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r1.mp3",
+     "passage": "Yesterday, our class went to the science center. We went by bus. We saw robots and did experiments. The trip was exciting. I like doing projects because it's useful.",
+     "choices": [
+      {
+       "text": "to the pagoda"
+      },
+      {
+       "text": "to the farm"
+      },
+      {
+       "text": "to the science center"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r2",
+     "type": "choice",
+     "prompt": "How did they go there?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r2.mp3",
+     "passage": "Yesterday, our class went to the science center. We went by bus. We saw robots and did experiments. The trip was exciting. I like doing projects because it's useful.",
+     "choices": [
+      {
+       "text": "by bus"
+      },
+      {
+       "text": "by train"
+      },
+      {
+       "text": "on foot"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-r3",
+     "type": "choice",
+     "prompt": "What did they see?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r3.mp3",
+     "passage": "Yesterday, our class went to the science center. We went by bus. We saw robots and did experiments. The trip was exciting. I like doing projects because it's useful.",
+     "choices": [
+      {
+       "text": "fish"
+      },
+      {
+       "text": "robots"
+      },
+      {
+       "text": "cows"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r4",
+     "type": "choice",
+     "prompt": "How was the trip?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r4.mp3",
+     "passage": "Yesterday, our class went to the science center. We went by bus. We saw robots and did experiments. The trip was exciting. I like doing projects because it's useful.",
+     "choices": [
+      {
+       "text": "boring"
+      },
+      {
+       "text": "tiring"
+      },
+      {
+       "text": "exciting"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r5",
+     "type": "choice",
+     "prompt": "Why does the child like doing projects?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r5.mp3",
+     "passage": "Yesterday, our class went to the science center. We went by bus. We saw robots and did experiments. The trip was exciting. I like doing projects because it's useful.",
+     "choices": [
+      {
+       "text": "because it's useful"
+      },
+      {
+       "text": "because it's easy"
+      },
+      {
+       "text": "because it's funny"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Viết",
+   "activities": [
+    {
+     "id": "t-w1",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ.",
+     "word": "clock",
+     "img": "🕐",
+     "vi": "đồng hồ"
+    },
+    {
+     "id": "t-w2",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "floor",
+     "frame": "The library is on the first ___.",
+     "img": "🏫",
+     "vi": "tầng"
+    },
+    {
+     "id": "t-w3",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới.",
+     "word": "reading books",
+     "frame": "I like ___.",
+     "accept": [
+      "reading books",
+      "writing stories",
+      "drawing pictures",
+      "doing projects"
+     ]
+    },
+    {
+     "id": "t-w4",
+     "type": "write",
+     "mode": "letters",
+     "prompt": "Spell the word.",
+     "promptVi": "Ghép chữ thành từ.",
+     "word": "farm",
+     "img": "🚜",
+     "vi": "nông trại"
+    },
+    {
+     "id": "t-w5",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "played",
+     "frame": "Yesterday, I ___ football.",
+     "img": "⚽",
+     "vi": "đã chơi"
+    }
+   ]
+  },
+  {
+   "key": "speak",
+   "icon": "🎤",
+   "title": "Speaking",
+   "vi": "Nói",
+   "activities": [
+    {
+     "id": "t-s1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Where did you go yesterday?"
+    },
+    {
+     "id": "t-s2",
+     "type": "speak",
+     "prompt": "What school activity do you like?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s2.mp3",
+     "say": "I like reading books.",
+     "accept": [
+      "I like doing experiments.",
+      "I like drawing pictures.",
+      "I like solving math problems."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "reading books",
+      "doing experiments",
+      "drawing pictures",
+      "solving math problems"
+     ]
+    },
+    {
+     "id": "t-s3",
+     "type": "speak",
+     "prompt": "What did you do yesterday?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s3.mp3",
+     "say": "I played soccer.",
+     "accept": [
+      "I rode a bike.",
+      "I read a book.",
+      "I cleaned the house."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "played soccer",
+      "rode a bike",
+      "read a book",
+      "cleaned the house"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -5,8 +5,10 @@
  * Trang chạy bằng tài khoản Claude của bố mẹ; lời nhắc khóa chặt trong bài, tối đa 12 lượt/buổi.
  * Mã trang: /mnt/project-files/code/ai-tutor/ (tpl.html + tools/gen/ai_index.py sinh danh mục bài).
  */
-import { useState } from 'preact/hooks';
-import { on } from '../../core';
+import { useEffect, useState } from 'preact/hooks';
+import { isOn, on } from '../../core';
+import { LocalMia } from './local/ui';
+import { LOCAL_UNITS } from './local/units';
 import './tutor.css';
 
 export const TUTOR_URL = 'https://claude.ai/artifact/GezxgckQDRNo8CCyxFkuBL';
@@ -25,6 +27,11 @@ export function tutorLink(pack: string, s: string | null = step): string {
 /** Nút tròn Thầy Mía ở góc màn bài học. */
 export function AskMia(p: { pack: string }) {
   const [open, setOpen] = useState(false);
+  // Trong bài: nút nằm trên thanh đầu (CSS chừa sẵn chỗ) để không bao giờ che đáp án
+  useEffect(() => { document.body.classList.add('has-ask'); return () => document.body.classList.remove('has-ask'); }, []);
+  // Thầy Mía 2.0: Unit đã soạn thì nói chuyện ngay trong app, không cần mạng, không cần tài khoản.
+  const unit = isOn('mia2') ? LOCAL_UNITS[p.pack] : undefined;
+  if (unit && open) return <LocalMia unit={unit} onClose={() => setOpen(false)} />;
   return (
     <>
       <button class="ask-mia" aria-label="Hỏi thầy Mía" onClick={() => setOpen(true)}>
@@ -37,7 +44,7 @@ export function AskMia(p: { pack: string }) {
             <h2 style={{ margin: '4px 0' }}>Ask Mía!</h2>
             <p>👨‍👩‍👧 <b>Em gọi bố mẹ ngồi cùng nhé!</b> Thầy Mía mở trên claude.ai, đã nạp sẵn đúng bài em đang học. Thầy ra 6 câu ôn đúng bài này (khoảng 5 phút), em bấm chọn hoặc nói, không trò chuyện tự do.</p>
             <a class="btn lime wide" href={tutorLink(p.pack)} target="_blank" rel="noopener" onClick={() => setOpen(false)}>Mở thầy Mía ➜</a>
-            <p class="muted" style={{ fontSize: '13px' }}>Lần đầu bố mẹ đăng nhập tài khoản Claude của mình. VietKids English không thu phí.</p>
+            <p class="muted" style={{ fontSize: '14px' }}>Lần đầu bố mẹ đăng nhập tài khoản Claude của mình. VietKids English không thu phí.</p>
             <button class="btn ghost wide" onClick={() => setOpen(false)}>Để sau</button>
           </div>
         </div>

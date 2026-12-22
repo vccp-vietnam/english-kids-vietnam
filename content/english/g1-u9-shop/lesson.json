@@ -934,6 +934,134 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "clock",
+       "img": "⏰",
+       "audio": "audio/w-clock.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the clock!",
+        "audio": "audio/find-the-clock.mp3"
+       }
+      },
+      {
+       "word": "bin",
+       "img": "🗑️",
+       "audio": "audio/w-bin.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the bin!",
+        "audio": "audio/find-the-bin.mp3"
+       }
+      },
+      {
+       "word": "mirror",
+       "img": "🪞",
+       "audio": "audio/w-mirror.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the mirror!",
+        "audio": "audio/find-the-mirror.mp3"
+       }
+      },
+      {
+       "word": "bowl",
+       "img": "🥣",
+       "audio": "audio/w-bowl.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the bowl!",
+        "audio": "audio/find-the-bowl.mp3"
+       }
+      },
+      {
+       "word": "cup",
+       "img": "☕",
+       "audio": "audio/w-cup.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the cup!",
+        "audio": "audio/find-the-cup.mp3"
+       }
+      },
+      {
+       "word": "key",
+       "img": "🔑",
+       "audio": "audio/w-key.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the key!",
+        "audio": "audio/find-the-key.mp3"
+       }
+      },
+      {
+       "word": "umbrella",
+       "img": "☂️",
+       "audio": "audio/w-umbrella.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the umbrella!",
+        "audio": "audio/find-the-umbrella.mp3"
+       }
+      },
+      {
+       "word": "sponge",
+       "img": "🧽",
+       "audio": "audio/w-sponge.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the sponge!",
+        "audio": "audio/find-the-sponge.mp3"
+       }
+      },
+      {
+       "word": "soap",
+       "img": "🧼",
+       "audio": "audio/w-soap.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the soap!",
+        "audio": "audio/find-the-soap.mp3"
+       }
+      },
+      {
+       "word": "bucket",
+       "img": "🪣",
+       "audio": "audio/w-bucket.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the bucket!",
+        "audio": "audio/find-the-bucket.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Shopping time!",

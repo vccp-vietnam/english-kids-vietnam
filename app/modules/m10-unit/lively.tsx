@@ -1,8 +1,8 @@
 /** Bài sinh động (bước 4 bản 2.0): Chant có ảnh theo dòng (mục 18), sơ đồ tư duy (mục 13), lượt bé nói thêm (mục 14). */
 import { useEffect, useRef, useState } from 'preact/hooks';
+import { spread } from './spread';
 import * as Audio from '../m02-audio';
 import type { Media } from '../m06-games';
-import { chantLineAt } from './player-util';
 import type { Lesson7, Step, Word } from './types';
 
 const isEmo = (m?: string) => !!m && !/\.[a-z0-9]{2,4}$/i.test(m);
@@ -42,14 +42,12 @@ export function ChantPics(p: { lines: string[]; imgs: Media[]; cur: number; reso
 
 type Layout = 'sun' | 'tree' | 'bubble';
 const LAYOUTS: Layout[] = ['sun', 'tree', 'bubble'];
-export const layoutOf = (lesson: Lesson7): Layout => LAYOUTS[((lesson.unit ?? 0) + (lesson.grade.charCodeAt(1) || 0)) % 3];
 
 function place(layout: Layout, n: number): { x: number; y: number }[] {
   return Array.from({ length: n }, (_, i) => {
     if (layout === 'tree') { const two = n > 4, col = two ? i % 2 : 0, rows = two ? Math.ceil(n / 2) : n, r = two ? Math.floor(i / 2) : i; return { x: two ? 58 + col * 28 : 76, y: rows === 1 ? 50 : 12 + (76 * r) / (rows - 1) }; }
     const a = -Math.PI / 2 + (2 * Math.PI * i) / n;
-    const r = layout === 'sun' ? 1 : i % 2 ? 0.78 : 1;
-    return { x: 50 + 34 * r * Math.cos(a), y: 50 + 37 * r * Math.sin(a) };
+    return { x: 50 + 35 * Math.cos(a), y: 50 + 41 * Math.sin(a) };
   });
 }
 
@@ -70,8 +68,24 @@ function MindPage(p: { title: string; emoji?: Media; audio?: Media; words: Word[
   const words = p.words;
   const dense = words.length > 8;
   const layout = dense ? 'tree' : LAYOUTS[p.layoutKey % 3];
-  const pos = place(layout, words.length);
   const cx = layout === 'tree' ? 16 : 50;
+  const [pos, setPos] = useState(() => place(layout, words.length));
+  const box = useRef<HTMLDivElement>(null);
+  // Cụm từ dài làm ô to ra: đo ô thật (sau khi có phông chữ) rồi đẩy các ô chạm nhau ra xa
+  useEffect(() => {
+    let on = true;
+    void (document.fonts?.ready ?? Promise.resolve()).then(() => {
+      const el = box.current;
+      if (!on || !el) return;
+      const W = el.clientWidth, H = el.clientHeight;
+      const cells = [...el.querySelectorAll<HTMLElement>('.mm-c, .mm-n')];
+      if (!W || !H) return;
+      const at = [{ x: cx, y: 50 }, ...pos];
+      const out = spread(cells.map((c, i) => ({ x: (at[i].x * W) / 100, y: (at[i].y * H) / 100, w: c.offsetWidth, h: c.offsetHeight })), W, H);
+      setPos(out.slice(1).map((o) => ({ x: (o.x / W) * 100, y: (o.y / H) * 100 })));
+    });
+    return () => { on = false; };
+  }, []);
   const [now, setNow] = useState(-1);
   const [auto, setAuto] = useState(true);
   const alive = useRef(true);
@@ -89,7 +103,7 @@ function MindPage(p: { title: string; emoji?: Media; audio?: Media; words: Word[
   return (
     <div class="play">
       <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">{auto ? 'Từ nào sáng, nghe từ đó nhé!' : 'Chạm vào từng hình để nghe lại'}{p.note && ` · ${p.note}`}</span></div>
-      <div class={`mm mm-${layout}${dense ? ' dense' : ''}${now >= 0 ? ' focus' : ''}`}>
+      <div ref={box} class={`mm mm-${layout}${dense ? ' dense' : ''}${now >= 0 ? ' focus' : ''}`}>
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
           {pos.map((q, i) => <line x1={cx} y1={50} x2={q.x} y2={q.y} class={i === now ? 'on' : ''} />)}
         </svg>
@@ -111,4 +125,4 @@ function MindPage(p: { title: string; emoji?: Media; audio?: Media; words: Word[
 
 /** Lượt bé nói thêm (mục 14): đọc theo từng dòng chant / từng từ. */
 export const sayAlong = (lines: string[], tag: string, max = 4, imgs: Media[] = []) =>
-  lines.slice(0, max).map((l, i) => ({ id: `say-${tag}-${i}`, type: 'speak' as const, say: l.replace(/[!?.,]+$/g, '').trim(), ...(imgs[i] ? { img: imgs[i] } : {}) }));
+  lines.slice(0, max).map((l, i) => ({ id: `say-${tag}-${i}`, type: 'speak' as const, prompt: 'Your turn!', promptVi: 'Con đọc to câu này.', say: l.replace(/[!?.,]+$/g, '').trim(), ...(imgs[i] ? { img: imgs[i] } : {}) }));

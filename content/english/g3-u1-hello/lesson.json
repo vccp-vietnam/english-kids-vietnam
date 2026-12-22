@@ -108,7 +108,7 @@
   },
   {
    "word": "teacher",
-   "vi": "cô giáo",
+   "vi": "giáo viên",
    "img": "🧑‍🏫",
    "audio": "audio/w-teacher.mp3",
    "tags": [
@@ -424,10 +424,10 @@
        "img": "🌇"
       },
       {
-       "img": "🤚"
+       "img": "🙇"
       },
       {
-       "img": "🙇"
+       "img": "🤒"
       }
      ],
      "answer": 0
@@ -918,6 +918,180 @@
      "audio": "audio/s6.mp3",
      "say": "Goodbye, Mom and Dad!",
      "promptVi": "Nói: Tạm biệt bố mẹ!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "How are you?",
+     "promptVi": "Bạn khỏe không?",
+     "say": "I'm fine.",
+     "accept": [
+      "I'm happy.",
+      "I'm tired.",
+      "I'm sad.",
+      "I'm sick."
+     ],
+     "frame": "I'm ___.",
+     "bank": [
+      "fine",
+      "happy",
+      "tired",
+      "sad",
+      "sick"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Good morning!",
+     "promptVi": "Chào buổi sáng!",
+     "say": "Good morning, Mom!",
+     "accept": [
+      "Good morning, Dad!",
+      "Good morning, Grandma!",
+      "Good morning, Grandpa!",
+      "Good morning, teacher!"
+     ],
+     "frame": "Good morning, ___!",
+     "bank": [
+      "Mom",
+      "Dad",
+      "Grandma",
+      "Grandpa",
+      "teacher"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Lan and Minh",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hello, Minh! How are you?",
+       "vi": "Chào Minh! Bạn khỏe không?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I'm fine, thank you, Lan. And you?",
+       "vi": "Mình khỏe, cảm ơn Lan. Còn bạn?",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "I'm tired, Minh.",
+       "vi": "Mình mệt, Minh ạ.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Sorry, Lan. Is the baby fine?",
+       "vi": "Tiếc quá, Lan. Em bé có khỏe không?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "The baby is happy.",
+       "vi": "Em bé vui lắm.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Good! Goodbye, Lan!",
+       "vi": "Tốt quá! Tạm biệt Lan!",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "How is Minh?",
+     "promptVi": "Minh thế nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "tired"
+      },
+      {
+       "text": "fine"
+      },
+      {
+       "text": "sick"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Who is tired?",
+     "promptVi": "Ai bị mệt?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Lan"
+      },
+      {
+       "text": "Minh"
+      },
+      {
+       "text": "The baby"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "How is the baby?",
+     "promptVi": "Em bé thế nào?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "sad"
+      },
+      {
+       "text": "sick"
+      },
+      {
+       "text": "happy"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1187,6 +1361,57 @@
      "frame": "I love my ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "fine",
+     "vi": "Xin chào! Mình ...",
+     "frame": "Hello! I'm ___.",
+     "accept": [
+      "fine",
+      "happy",
+      "tired",
+      "sad",
+      "sick"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "Mom",
+     "vi": "Chúc ... ngủ ngon!",
+     "frame": "Good night, ___!",
+     "accept": [
+      "Mom",
+      "Dad",
+      "Grandma",
+      "Grandpa",
+      "baby"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "Mom",
+     "vi": "Cảm ơn ...!",
+     "frame": "Thank you, ___!",
+     "accept": [
+      "Mom",
+      "Dad",
+      "Grandma",
+      "Grandpa",
+      "teacher"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

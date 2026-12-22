@@ -144,7 +144,7 @@
   },
   {
    "word": "palm tree",
-   "vi": "cây dừa",
+   "vi": "cây cọ",
    "img": "🌴",
    "audio": "audio/w-palm-tree.mp3",
    "tags": [
@@ -256,7 +256,8 @@
  ],
  "patterns": [
   "Look at the ___!",
-  "I like the countryside."
+  "I like the countryside.",
+  "What can you see? – I can see ___."
  ],
  "review": "Về quê hoặc xem tranh cùng con, chỉ và nói \"Look at the river / rice field / buffalo!\" Hỏi \"Do you like the countryside?\" để con đáp \"I like the countryside.\" Nhờ con kể tên các con vật nuôi và cây cối nhìn thấy.",
  "steps": [
@@ -855,6 +856,22 @@
      "audio": "audio/s5.mp3",
      "say": "Look at my boat!",
      "promptVi": "Nói: Nhìn chiếc thuyền của mình nè!"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "👀",
+     "audio": "audio/s6.mp3",
+     "say": "What can you see?",
+     "promptVi": "Hỏi: Bạn nhìn thấy gì?"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🌈",
+     "audio": "audio/s7.mp3",
+     "say": "I can see a rainbow.",
+     "promptVi": "Trả lời: Mình thấy cầu vồng"
     }
    ]
   },
@@ -1072,6 +1089,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "rainbow",
+       "img": "🌈",
+       "audio": "audio/w-rainbow.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the rainbow!",
+        "audio": "audio/find-the-rainbow.mp3"
+       }
+      },
+      {
+       "word": "cloud",
+       "img": "☁️",
+       "audio": "audio/w-cloud.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the cloud!",
+        "audio": "audio/find-the-cloud.mp3"
+       }
+      },
+      {
+       "word": "mushroom",
+       "img": "🍄",
+       "audio": "audio/w-mushroom.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the mushroom!",
+        "audio": "audio/find-the-mushroom.mp3"
+       }
+      },
+      {
+       "word": "rabbit",
+       "img": "🐰",
+       "audio": "audio/w-rabbit.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the rabbit!",
+        "audio": "audio/find-the-rabbit.mp3"
+       }
+      },
+      {
+       "word": "cow",
+       "img": "🐄",
+       "audio": "audio/w-cow.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the cow!",
+        "audio": "audio/find-the-cow.mp3"
+       }
+      },
+      {
+       "word": "pig",
+       "img": "🐖",
+       "audio": "audio/w-pig.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the pig!",
+        "audio": "audio/find-the-pig.mp3"
+       }
+      },
+      {
+       "word": "horse",
+       "img": "🐴",
+       "audio": "audio/w-horse.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the horse!",
+        "audio": "audio/find-the-horse.mp3"
+       }
+      },
+      {
+       "word": "duck",
+       "img": "🦆",
+       "audio": "audio/w-duck.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the duck!",
+        "audio": "audio/find-the-duck.mp3"
+       }
+      },
+      {
+       "word": "tractor",
+       "img": "🚜",
+       "audio": "audio/w-tractor.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the tractor!",
+        "audio": "audio/find-the-tractor.mp3"
+       }
+      },
+      {
+       "word": "farmer",
+       "img": "🧑‍🌾",
+       "audio": "audio/w-farmer.mp3",
+       "x": 255,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the farmer!",
+        "audio": "audio/find-the-farmer.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

@@ -1,7 +1,7 @@
 """
 Sinh giọng đọc cho gói nội dung bằng Kokoro-82M (Apache 2.0).
 Chạy trên GitHub Actions (quy trình "Sinh giọng đọc"). Mỗi gói khai các câu cần đọc trong pack.json → "tts":
-  {"file": "audio/w-cat.mp3", "text": "cat", "voice": "pu" | "sam" | "narrator", "speed"?: 0.8, "pause"?: 0.9}
+  {"file": "audio/w-cat.mp3", "text": "cat", "voice": "pu" | "sam" | "narrator" | "mia", "speed"?: 0.8, "pause"?: 0.9}
 Chant/bài thơ: viết mỗi câu một dòng ("\n") và khai "pause" (giây) → mỗi dòng đọc riêng, nghỉ đúng nhịp giữa các dòng.
 Chỉ đọc câu mới hoặc câu đã sửa (so dấu vân tay trong audio/.tts.json).
 """
@@ -11,7 +11,14 @@ VOICES = {  # giọng Kokoro (Anh-Mỹ) cho từng nhân vật, tốc độ mặ
     'pu': ('am_puck', 0.95),        # Pu: bạn trai
     'sam': ('af_bella', 0.95),      # Lucky: bạn gái
     'narrator': ('af_heart', 0.9),  # Người kể: giọng nữ ấm
+    'mia': ('am_michael', 0.9),     # Thầy Mía: giọng đàn ông
 }
+LIGHT = {'mia': ('24k', 0.08)}  # nén nhẹ và lề ngắn (hàng nghìn câu); giọng khác 48k, lề 0,2 giây
+VOICE_LEX = {'mia': {  # tên riêng trong lời Thầy Mía (để riêng cho khỏi phải đọc lại các gói cũ)
+    'Linh': 'lˈɪŋ', 'Khoa': 'kwˈɑ', 'Kiet': 'kjˈɛt', 'Minh': 'mˈɪŋ', 'Binh': 'bˈɪŋ', 'Huong': 'hwˈɔŋ', 'Ngo': 'nˈO', 'Nha': 'njˈɑ', 'Nhi': 'njˈi',
+    'Phong': 'fˈɔŋ', 'Quan': 'kwˈɑn', 'Quoc': 'kwˈɔk', 'Vy': 'vˈi', 'Hoa': 'hwˈɑ', 'Hoan': 'hwˈɑn', 'Tuan': 'twˈɑn', 'Nam': 'nˈɑm', 'Lan': 'lˈɑn',
+    'Brr': 'bəɹɹˈɜɹ', 'Zzz': 'zˈɜz', 'Annyeong': 'ˈɑnjʌŋ', 'Ni hao': 'nˈi hˈW', 'Kiem': 'kˈiəm',
+}}
 SR = 24000
 
 # ---- Chuẩn hóa phát âm (đã soát bằng misaki G2P cho toàn bộ câu) ----
@@ -45,7 +52,7 @@ def spell(word):
     return f'[{word}](/' + ' '.join(LETTER[c] for c in word) + '/)'
 
 
-def normalize(text):
+def normalize(text, voice=None):
     """Câu đưa vào máy đọc: sửa số, đơn vị, chữ viết tắt, tên riêng, từ đồng hình."""
     keep = []
     def stash(m):  # giữ nguyên phần [..](/../) đã ép âm
@@ -68,6 +75,8 @@ def normalize(text):
                lambda m: ' in ' + (m.group(1) or '') + UNIT[m.group(2)] + 's', t)   # (cm) → in centimetres
     t = re.sub(r"(?<![\w\[])(" + '|'.join(sorted(WORDS, key=len, reverse=True)) + r")(s|'s)?(?![\w\]])",
                lambda m: stash_ph(m.group(0), word_ph(m), keep), t, flags=re.I)
+    for k in VOICE_LEX.get(voice, {}):
+        t = re.sub(r'(?<![\w\[])' + k + r'(?![\w\]])', lambda m: stash_ph(m.group(0), VOICE_LEX[voice][k], keep), t)
     for k in sorted(LEX, key=len, reverse=True):
         t = re.sub(r'(?<![\w\[])' + re.escape(k) + r'(?![\w\]])', lambda m: stash_ph(m.group(0), LEX[k], keep), t)
     if not re.search(r'\b(yesterday|last|ago)\b', t):    # "read" hiện tại /riːd/
@@ -164,7 +173,7 @@ def trim_onset(results):
 
 def fingerprint(t):
     v, sp = VOICES[t['voice']]
-    key = [normalize(t['text']), v, t.get('speed', sp)] + ([t['pause']] if t.get('pause') else [])
+    key = [normalize(t['text'], t['voice']), v, t.get('speed', sp)] + ([t['pause']] if t.get('pause') else [])
     if t.get('trim'):
         key.append('cut1')
     if is_short(t):
@@ -197,16 +206,17 @@ def main(root='content'):
     pipe = KPipeline(lang_code='a')
     for d, t, side, out in todo:
         voice, sp = VOICES[t['voice']]
-        pad = np.zeros(int(SR * 0.2), dtype=np.float32)
+        kbps, lead = LIGHT.get(t['voice'], ('48k', 0.2))
+        pad = np.zeros(int(SR * lead), dtype=np.float32)
         if t.get('pause'):
             gap = np.zeros(int(SR * float(t['pause'])), dtype=np.float32)
             parts = []
-            for line in [normalize(x) for x in t['text'].split('\n') if x.strip()]:
+            for line in [normalize(x, t['voice']) for x in t['text'].split('\n') if x.strip()]:
                 parts += [np.asarray(a, dtype=np.float32) for _, _, a in pipe(line, voice=voice, speed=t.get('speed', sp))] + [gap]
             chunks = parts[:-1]
         elif t.get('trim'):
             # Lời chào/khen nối nhau: đọc một mạch (không tách câu, không hạ tốc theo cấp), cắt lặng đầu/đuôi còn ~60 ms để các mảnh nối liền.
-            audio = np.concatenate([np.asarray(r.audio, dtype=np.float32) for r in pipe(normalize(t['text']), voice=voice, speed=t.get('speed', sp))])
+            audio = np.concatenate([np.asarray(r.audio, dtype=np.float32) for r in pipe(normalize(t['text'], t['voice']), voice=voice, speed=t.get('speed', sp))])
             loud = np.where(np.abs(audio) > 0.02 * (float(np.abs(audio).max()) or 1.0))[0]
             if len(loud):
                 keep = int(SR * 0.06)
@@ -215,20 +225,20 @@ def main(root='content'):
             chunks = [audio]
         else:
             if is_short(t):
-                chunks = [trim_onset(list(pipe(normalize(t['text']), voice=voice, speed=t.get('speed', sp))))]
+                chunks = [trim_onset(list(pipe(normalize(t['text'], t['voice']), voice=voice, speed=t.get('speed', sp))))]
             else:
                 sp2, texts, g = plan(t)
                 gap = np.zeros(int(SR * g), dtype=np.float32)
                 chunks = []
                 for x in texts:
-                    chunks += [np.asarray(r.audio, dtype=np.float32) for r in pipe(normalize(x), voice=voice, speed=sp2)] + [gap]
+                    chunks += [np.asarray(r.audio, dtype=np.float32) for r in pipe(normalize(x, t['voice']), voice=voice, speed=sp2)] + [gap]
                 chunks = chunks[:-1]
         audio = np.concatenate([pad, *chunks, pad])
         peak = float(np.abs(audio).max()) or 1.0
         pcm = (audio / peak * 0.9 * 32767).astype(np.int16).tobytes()
         os.makedirs(os.path.dirname(out), exist_ok=True)
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-',
-                        '-codec:a', 'libmp3lame', '-b:a', '48k', out], input=pcm, check=True)
+                        '-codec:a', 'libmp3lame', '-b:a', kbps, out], input=pcm, check=True)
         prints = json.load(open(side)) if os.path.exists(side) else {}
         prints[os.path.basename(t['file'])] = fingerprint(t)
         json.dump(prints, open(side, 'w'), indent=1, sort_keys=True)

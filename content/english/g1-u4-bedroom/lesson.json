@@ -248,7 +248,8 @@
  "patterns": [
   "I see a ___.",
   "The ___ is near the ___.",
-  "Put the ___ in the basket."
+  "Put the ___ in the basket.",
+  "This is a ___."
  ],
  "review": "Cùng con dọn phòng ngủ: chỉ đồ vật và nói \"Put the ball in the basket\"; chơi \"I see a …\" để con tìm và gọi tên đồ trong phòng.",
  "steps": [
@@ -854,6 +855,22 @@
      "audio": "audio/s5.mp3",
      "say": "Open the door!",
      "promptVi": "Nói: Mở cửa ra!"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🛏️",
+     "audio": "audio/s6.mp3",
+     "say": "This is a bed.",
+     "promptVi": "Nói: Đây là cái giường"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🪑",
+     "audio": "audio/s7.mp3",
+     "say": "This is a chair.",
+     "promptVi": "Nói: Đây là cái ghế"
     }
    ]
   },
@@ -915,6 +932,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "shirt",
+       "img": "👕",
+       "audio": "audio/w-shirt.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the shirt!",
+        "audio": "audio/find-the-shirt.mp3"
+       }
+      },
+      {
+       "word": "dress",
+       "img": "👗",
+       "audio": "audio/w-dress.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the dress!",
+        "audio": "audio/find-the-dress.mp3"
+       }
+      },
+      {
+       "word": "hat",
+       "img": "👒",
+       "audio": "audio/w-hat.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the hat!",
+        "audio": "audio/find-the-hat.mp3"
+       }
+      },
+      {
+       "word": "teddy bear",
+       "img": "🧸",
+       "audio": "audio/w-teddy-bear.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the teddy bear!",
+        "audio": "audio/find-the-teddy-bear.mp3"
+       }
+      },
+      {
+       "word": "robot",
+       "img": "🤖",
+       "audio": "audio/w-robot.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the robot!",
+        "audio": "audio/find-the-robot.mp3"
+       }
+      },
+      {
+       "word": "bed",
+       "img": "🛏️",
+       "audio": "audio/w-bed.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the bed!",
+        "audio": "audio/find-the-bed.mp3"
+       }
+      },
+      {
+       "word": "chair",
+       "img": "🪑",
+       "audio": "audio/w-chair.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the chair!",
+        "audio": "audio/find-the-chair.mp3"
+       }
+      },
+      {
+       "word": "shoes",
+       "img": "👟",
+       "audio": "audio/w-shoes.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the shoes!",
+        "audio": "audio/find-the-shoes.mp3"
+       }
+      },
+      {
+       "word": "socks",
+       "img": "🧦",
+       "audio": "audio/w-socks.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the socks!",
+        "audio": "audio/find-the-socks.mp3"
+       }
+      },
+      {
+       "word": "ball",
+       "img": "⚽",
+       "audio": "audio/w-ball.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the ball!",
+        "audio": "audio/find-the-ball.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",
@@ -987,7 +1132,7 @@
        ]
       },
       {
-       "say": "A robot, a dog, a duck, please!",
+       "say": "A robot, a dog and a duck, please!",
        "audio": "audio/m1o3.mp3",
        "want": [
         "robot",

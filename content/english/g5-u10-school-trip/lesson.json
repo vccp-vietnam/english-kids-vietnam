@@ -222,6 +222,132 @@
    "tags": [
     "when"
    ]
+  },
+  {
+   "word": "Bai Dinh Pagoda",
+   "vi": "chùa Bái Đính",
+   "img": "🙏",
+   "audio": "audio/w-bai-dinh-pagoda.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Ba Na Hills",
+   "vi": "Bà Nà Hills",
+   "img": "🚠",
+   "audio": "audio/w-ba-na-hills.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Hoan Kiem Lake",
+   "vi": "hồ Hoàn Kiếm",
+   "img": "🐢",
+   "audio": "audio/w-hoan-kiem-lake.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Suoi Tien Theme Park",
+   "vi": "công viên Suối Tiên",
+   "img": "🎢",
+   "audio": "audio/w-suoi-tien-theme-park.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "plant trees",
+   "vi": "trồng cây",
+   "img": "🌱",
+   "audio": "audio/w-plant-trees.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "play games",
+   "vi": "chơi trò chơi",
+   "img": "🎲",
+   "audio": "audio/w-play-games.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "visit the buildings",
+   "vi": "tham quan các tòa nhà",
+   "img": "🏢",
+   "audio": "audio/w-visit-the-buildings.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "walk around the lake",
+   "vi": "đi bộ quanh hồ",
+   "img": "🚶",
+   "audio": "audio/w-walk-around-the-lake.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "saw penguins",
+   "vi": "đã xem chim cánh cụt",
+   "img": "🐧",
+   "audio": "audio/w-saw-penguins.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "saw monkeys",
+   "vi": "đã xem khỉ",
+   "img": "🐒",
+   "audio": "audio/w-saw-monkeys.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "fed the rabbits",
+   "vi": "đã cho thỏ ăn",
+   "img": "🐰",
+   "audio": "audio/w-fed-the-rabbits.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "picked strawberries",
+   "vi": "đã hái dâu tây",
+   "img": "🍓",
+   "audio": "audio/w-picked-strawberries.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "circus",
+   "vi": "rạp xiếc",
+   "img": "🎪",
+   "audio": "audio/w-circus.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "tour bus",
+   "vi": "xe du lịch",
+   "img": "🚍",
+   "audio": "audio/w-tour-bus.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -252,11 +378,28 @@
    "vi": "Thời gian",
    "img": "⏰",
    "audio": "audio/k-trip-time.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
   "Where did you go? – We went to ___.",
-  "What did you do there? – We ___."
+  "What did you do there? – We ___.",
+  "How was the trip? – It was ___.",
+  "Did they go to ___? – Yes, they did. / No, they didn't.",
+  "What did they do there? – They ___."
  ],
  "review": "Sau chuyến đi chơi, hỏi con \"Where did you go? What did you see?\".",
  "steps": [
@@ -432,6 +575,136 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🙏"
+       },
+       "right": "Bai Dinh Pagoda",
+       "audio": "audio/w-bai-dinh-pagoda.mp3"
+      },
+      {
+       "left": {
+        "img": "🚠"
+       },
+       "right": "Ba Na Hills",
+       "audio": "audio/w-ba-na-hills.mp3"
+      },
+      {
+       "left": {
+        "img": "🐢"
+       },
+       "right": "Hoan Kiem Lake",
+       "audio": "audio/w-hoan-kiem-lake.mp3"
+      },
+      {
+       "left": {
+        "img": "🎢"
+       },
+       "right": "Suoi Tien Theme Park",
+       "audio": "audio/w-suoi-tien-theme-park.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌱"
+       },
+       "right": "plant trees",
+       "audio": "audio/w-plant-trees.mp3"
+      },
+      {
+       "left": {
+        "img": "🎲"
+       },
+       "right": "play games",
+       "audio": "audio/w-play-games.mp3"
+      },
+      {
+       "left": {
+        "img": "🏢"
+       },
+       "right": "visit the buildings",
+       "audio": "audio/w-visit-the-buildings.mp3"
+      },
+      {
+       "left": {
+        "img": "🚶"
+       },
+       "right": "walk around the lake",
+       "audio": "audio/w-walk-around-the-lake.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐧"
+       },
+       "right": "saw penguins",
+       "audio": "audio/w-saw-penguins.mp3"
+      },
+      {
+       "left": {
+        "img": "🐒"
+       },
+       "right": "saw monkeys",
+       "audio": "audio/w-saw-monkeys.mp3"
+      },
+      {
+       "left": {
+        "img": "🐰"
+       },
+       "right": "fed the rabbits",
+       "audio": "audio/w-fed-the-rabbits.mp3"
+      },
+      {
+       "left": {
+        "img": "🍓"
+       },
+       "right": "picked strawberries",
+       "audio": "audio/w-picked-strawberries.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎪"
+       },
+       "right": "circus",
+       "audio": "audio/w-circus.mp3"
+      },
+      {
+       "left": {
+        "img": "🚍"
+       },
+       "right": "tour bus",
+       "audio": "audio/w-tour-bus.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-pl",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -439,35 +712,35 @@
      "audio": "audio/w-farm.mp3",
      "choices": [
       {
-       "img": "🔊"
-      },
-      {
-       "img": "📅"
-      },
-      {
        "img": "🧑‍🌾"
+      },
+      {
+       "img": "🏮"
+      },
+      {
+       "img": "🎪"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-did",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-rode-a-tractor.mp3",
+     "audio": "audio/w-made-a-lantern.mp3",
      "choices": [
       {
-       "img": "🐠"
+       "img": "🏮"
       },
       {
-       "img": "🚜"
+       "img": "🌇"
       },
       {
-       "img": "🔊"
+       "img": "🌙"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-how",
@@ -477,16 +750,16 @@
      "audio": "audio/w-tiring.mp3",
      "choices": [
       {
+       "img": "🔬"
+      },
+      {
        "img": "😫"
       },
       {
-       "img": "🚜"
-      },
-      {
-       "img": "🌙"
+       "img": "🍯"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-when",
@@ -496,16 +769,54 @@
      "audio": "audio/w-in-the-afternoon.mp3",
      "choices": [
       {
-       "img": "😱"
-      },
-      {
-       "img": "😫"
-      },
-      {
        "img": "🌇"
+      },
+      {
+       "img": "📅"
+      },
+      {
+       "img": "🚌"
       }
      ],
-     "answer": 2
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-visit-the-buildings.mp3",
+     "choices": [
+      {
+       "img": "🏢"
+      },
+      {
+       "img": "🎪"
+      },
+      {
+       "img": "🌺"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-circus.mp3",
+     "choices": [
+      {
+       "img": "🎲"
+      },
+      {
+       "img": "🎪"
+      },
+      {
+       "img": "📅"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -632,13 +943,13 @@
        "img": "🥚"
       },
       {
-       "img": "🚜"
+       "img": "🐄"
       },
       {
-       "img": "🐄"
+       "img": "🚜"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -651,13 +962,13 @@
        "img": "🏭"
       },
       {
-       "img": "🏺"
+       "img": "🛕"
       },
       {
-       "img": "🛕"
+       "img": "🏺"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -667,16 +978,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🍯"
+       "img": "🥚"
       },
       {
        "img": "🏮"
       },
       {
-       "img": "🥚"
+       "img": "🍯"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -686,16 +997,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🔬"
+       "img": "🌺"
       },
       {
-       "img": "🌺"
+       "img": "🔬"
       },
       {
        "img": "🧑‍🌾"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -705,16 +1016,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "✨"
+       "img": "😫"
       },
       {
-       "img": "😫"
+       "img": "✨"
       },
       {
        "img": "😋"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -812,15 +1123,15 @@
      "audio": "audio/p-visited.mp3",
      "choices": [
       {
-       "img": "🏛️",
-       "text": "visited"
-      },
-      {
        "img": "🚶",
        "text": "walked"
+      },
+      {
+       "img": "🏛️",
+       "text": "visited"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -949,6 +1260,371 @@
      "audio": "audio/s6.mp3",
      "say": "We tasted honey in the afternoon.",
      "promptVi": "Nói: Buổi chiều bọn mình nếm mật ong"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🚌❓",
+     "audio": "audio/s7.mp3",
+     "say": "How was the school trip?",
+     "promptVi": "Hỏi: Chuyến tham quan thế nào?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "✨",
+     "audio": "audio/s8.mp3",
+     "say": "It was amazing.",
+     "promptVi": "Trả lời: Tuyệt vời lắm"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🐠",
+     "audio": "audio/s9.mp3",
+     "say": "Did they go to the aquarium?",
+     "promptVi": "Hỏi: Họ có đi thủy cung không?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s10.mp3",
+     "say": "Yes, they did.",
+     "promptVi": "Trả lời: Có"
+    },
+    {
+     "id": "sp-11",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s11.mp3",
+     "say": "What did they do there?",
+     "promptVi": "Hỏi: Họ đã làm gì ở đó?"
+    },
+    {
+     "id": "sp-12",
+     "type": "speak",
+     "img": "🦈",
+     "audio": "audio/s12.mp3",
+     "say": "They saw sharks.",
+     "promptVi": "Trả lời: Họ đã xem cá mập"
+    },
+    {
+     "id": "sp-13",
+     "type": "speak",
+     "img": "🎪",
+     "audio": "audio/s13.mp3",
+     "say": "Did you go to the circus?",
+     "promptVi": "Hỏi: Bạn đã đi xem xiếc à?"
+    },
+    {
+     "id": "sp-14",
+     "type": "speak",
+     "img": "🐧",
+     "audio": "audio/s14.mp3",
+     "say": "No. We saw penguins.",
+     "promptVi": "Trả lời: Không, chúng mình đã xem chim cánh cụt"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Where did you go on your last school trip?",
+     "promptVi": "Chuyến dã ngoại trước bạn đi đâu?",
+     "say": "We went to a farm.",
+     "accept": [
+      "We went to a pagoda.",
+      "We went to a factory.",
+      "We went to a history museum.",
+      "We went to an aquarium."
+     ],
+     "frame": "We went to ___.",
+     "bank": [
+      "a farm",
+      "a pagoda",
+      "a factory",
+      "a history museum",
+      "an aquarium"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "How was your school trip?",
+     "promptVi": "Chuyến đi của bạn thế nào?",
+     "say": "It was amazing.",
+     "accept": [
+      "It was fun.",
+      "It was interesting.",
+      "It was tiring.",
+      "It was noisy."
+     ],
+     "frame": "It was ___.",
+     "bank": [
+      "amazing",
+      "fun",
+      "interesting",
+      "tiring",
+      "noisy"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Việc đã từng làm: have / has + động từ dạng đã làm. visit → visited, see → seen, be → been.",
+     "title": "Have visited",
+     "img": "🏛️",
+     "sentences": [
+      {
+       "text": "I have visited a museum.",
+       "vi": "Mình đã từng thăm bảo tàng.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "She has seen a dolphin.",
+       "vi": "Bạn ấy đã từng thấy cá heo.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "Have you been to a farm?",
+       "vi": "Bạn đã đến nông trại bao giờ chưa?",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I have ___ the aquarium.",
+     "choices": [
+      "visit",
+      "visited",
+      "visiting"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She ___ seen a big fish.",
+     "choices": [
+      "has",
+      "have",
+      "is"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Have you ever ___ to a pagoda?",
+     "choices": [
+      "be",
+      "was",
+      "been"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We ___ visited the science center.",
+     "choices": [
+      "have",
+      "has",
+      "are"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "have",
+      "visited",
+      "a",
+      "farm."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Have",
+      "you",
+      "been",
+      "to",
+      "the",
+      "aquarium?"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Trang and Hung",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hung, where did you go last Friday?",
+       "vi": "Hùng ơi, thứ Sáu tuần trước bạn đi đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "We went to the botanical garden, Trang.",
+       "vi": "Bọn mình đến vườn bách thảo, Trang ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What did you do there?",
+       "vi": "Các bạn làm gì ở đó?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "We saw many flowers. It was amazing!",
+       "vi": "Bọn mình ngắm nhiều hoa. Thật tuyệt!",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "My class went to a farm.",
+       "vi": "Lớp mình đi nông trại.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Did you ride a tractor?",
+       "vi": "Bạn có đi máy kéo không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Yes, I did. I tasted honey, too.",
+       "vi": "Có. Mình còn nếm mật ong nữa.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Yummy! Was it delicious?",
+       "vi": "Ngon quá! Có ngon không?",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where did Hung go?",
+     "promptVi": "Hùng đã đi đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "To a pagoda."
+      },
+      {
+       "text": "To a factory."
+      },
+      {
+       "text": "To the botanical garden."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Where did Trang's class go?",
+     "promptVi": "Lớp Trang đi đâu?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "To a farm."
+      },
+      {
+       "text": "To an aquarium."
+      },
+      {
+       "text": "To a science center."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What did Trang taste?",
+     "promptVi": "Trang đã nếm gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Eggs."
+      },
+      {
+       "text": "Honey."
+      },
+      {
+       "text": "Milk."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1218,6 +1894,59 @@
      "frame": "The honey was ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "aquarium",
+     "vi": "Bọn mình đã đến ...",
+     "frame": "We went to the ___.",
+     "accept": [
+      "aquarium",
+      "botanical garden",
+      "science center",
+      "farm",
+      "history museum",
+      "pagoda"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "amazing",
+     "vi": "Chuyến đi thật ...",
+     "frame": "The school trip was ___.",
+     "accept": [
+      "amazing",
+      "scary",
+      "noisy",
+      "tiring",
+      "fun"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "saw sharks",
+     "vi": "Trong chuyến đi, mình đã ...",
+     "frame": "On my school trip, I ___.",
+     "accept": [
+      "saw sharks",
+      "milked a cow",
+      "collected eggs",
+      "rode a tractor",
+      "made a lantern",
+      "tasted honey"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

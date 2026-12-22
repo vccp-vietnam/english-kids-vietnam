@@ -213,6 +213,123 @@
    "tags": [
     "when"
    ]
+  },
+  {
+   "word": "Dam Sen Aquarium",
+   "vi": "thủy cung Đầm Sen",
+   "img": "🐠",
+   "audio": "audio/w-dam-sen-aquarium.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "go camping",
+   "vi": "đi cắm trại",
+   "img": "🏕️",
+   "audio": "audio/w-go-camping.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Huong River",
+   "vi": "sông Hương",
+   "img": "🛶",
+   "audio": "audio/w-huong-river.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "join a music club",
+   "vi": "tham gia câu lạc bộ âm nhạc",
+   "img": "🎵",
+   "audio": "audio/w-join-a-music-club.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Phong Nha Cave",
+   "vi": "động Phong Nha",
+   "img": "🦇",
+   "audio": "audio/w-phong-nha-cave.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Phu Quoc Island",
+   "vi": "đảo Phú Quốc",
+   "img": "🏝️",
+   "audio": "audio/w-phu-quoc-island.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "practise swimming",
+   "vi": "luyện bơi",
+   "img": "🤽",
+   "audio": "audio/w-practise-swimming.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "visit an eco-farm",
+   "vi": "thăm nông trại sinh thái",
+   "img": "🚜",
+   "audio": "audio/w-visit-an-eco-farm.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "go on a cruise",
+   "vi": "đi du thuyền",
+   "img": "🛳️",
+   "audio": "audio/w-go-on-a-cruise.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "go surfing",
+   "vi": "đi lướt sóng",
+   "img": "🏄",
+   "audio": "audio/w-go-surfing.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "see the dolphins",
+   "vi": "ngắm cá heo",
+   "img": "🐬",
+   "audio": "audio/w-see-the-dolphins.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "ride a camel",
+   "vi": "cưỡi lạc đà",
+   "img": "🐫",
+   "audio": "audio/w-ride-a-camel.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "write postcards",
+   "vi": "viết bưu thiếp",
+   "img": "💌",
+   "audio": "audio/w-write-postcards.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -243,11 +360,27 @@
    "vi": "Khi nào",
    "img": "📅",
    "audio": "audio/k-when.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
   "Where will you go this summer? – I'll go to ___.",
-  "What will you do there? – I'll ___."
+  "What will you do there? – I'll ___.",
+  "Where are you going to visit? – I'm going to visit ___.",
+  "What are you going to do? – I'm going to ___."
  ],
  "review": "Cùng con lên kế hoạch hè bằng tiếng Anh: \"This summer, I'll…\" và cho con tự soạn danh sách đồ mang theo.",
  "steps": [
@@ -423,6 +556,121 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐠"
+       },
+       "right": "Dam Sen Aquarium",
+       "audio": "audio/w-dam-sen-aquarium.mp3"
+      },
+      {
+       "left": {
+        "img": "🏕️"
+       },
+       "right": "go camping",
+       "audio": "audio/w-go-camping.mp3"
+      },
+      {
+       "left": {
+        "img": "🛶"
+       },
+       "right": "Huong River",
+       "audio": "audio/w-huong-river.mp3"
+      },
+      {
+       "left": {
+        "img": "🎵"
+       },
+       "right": "join a music club",
+       "audio": "audio/w-join-a-music-club.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🦇"
+       },
+       "right": "Phong Nha Cave",
+       "audio": "audio/w-phong-nha-cave.mp3"
+      },
+      {
+       "left": {
+        "img": "🏝️"
+       },
+       "right": "Phu Quoc Island",
+       "audio": "audio/w-phu-quoc-island.mp3"
+      },
+      {
+       "left": {
+        "img": "🤽"
+       },
+       "right": "practise swimming",
+       "audio": "audio/w-practise-swimming.mp3"
+      },
+      {
+       "left": {
+        "img": "🚜"
+       },
+       "right": "visit an eco-farm",
+       "audio": "audio/w-visit-an-eco-farm.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🛳️"
+       },
+       "right": "go on a cruise",
+       "audio": "audio/w-go-on-a-cruise.mp3"
+      },
+      {
+       "left": {
+        "img": "🏄"
+       },
+       "right": "go surfing",
+       "audio": "audio/w-go-surfing.mp3"
+      },
+      {
+       "left": {
+        "img": "🐬"
+       },
+       "right": "see the dolphins",
+       "audio": "audio/w-see-the-dolphins.mp3"
+      },
+      {
+       "left": {
+        "img": "🐫"
+       },
+       "right": "ride a camel",
+       "audio": "audio/w-ride-a-camel.mp3"
+      },
+      {
+       "left": {
+        "img": "💌"
+       },
+       "right": "write postcards",
+       "audio": "audio/w-write-postcards.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-where",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -433,10 +681,10 @@
        "img": "🏡"
       },
       {
-       "img": "🌊"
+       "img": "☀️"
       },
       {
-       "img": "🎡"
+       "img": "🛏️"
       }
      ],
      "answer": 0
@@ -446,16 +694,16 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-watch-the-sunrise.mp3",
+     "audio": "audio/w-join-a-summer-camp.mp3",
      "choices": [
       {
-       "img": "🌅"
+       "img": "⛺"
       },
       {
-       "img": "⏭️"
+       "img": "🦺"
       },
       {
-       "img": "🧳"
+       "img": "➡️"
       }
      ],
      "answer": 0
@@ -468,13 +716,13 @@
      "audio": "audio/w-binoculars.mp3",
      "choices": [
       {
-       "img": "⏭️"
+       "img": "🥽"
       },
       {
        "img": "🔭"
       },
       {
-       "img": "🥾"
+       "img": "🦇"
       }
      ],
      "answer": 1
@@ -484,19 +732,57 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-next-month.mp3",
+     "audio": "audio/w-tomorrow.mp3",
      "choices": [
       {
-       "img": "🎢"
+       "img": "⏭️"
       },
       {
-       "img": "🗓️"
+       "img": "🦇"
       },
       {
-       "img": "➡️"
+       "img": "🏖️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-visit-an-eco-farm.mp3",
+     "choices": [
+      {
+       "img": "⛺"
+      },
+      {
+       "img": "🚜"
+      },
+      {
+       "img": "⏭️"
       }
      ],
      "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-write-postcards.mp3",
+     "choices": [
+      {
+       "img": "💌"
+      },
+      {
+       "img": "🐬"
+      },
+      {
+       "img": "🐠"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -623,13 +909,13 @@
        "img": "🌭"
       },
       {
-       "img": "🍖"
+       "img": "🍔"
       },
       {
-       "img": "🍔"
+       "img": "🍖"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -658,16 +944,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🏰"
-      },
-      {
        "img": "🎡"
       },
       {
        "img": "🎢"
+      },
+      {
+       "img": "🏰"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -677,13 +963,13 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🏜️"
+       "img": "🌋"
       },
       {
        "img": "⛰️"
       },
       {
-       "img": "🌋"
+       "img": "🏜️"
       }
      ],
      "answer": 1
@@ -696,16 +982,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🐚"
+       "img": "🦀"
       },
       {
        "img": "⛱️"
       },
       {
-       "img": "🦀"
+       "img": "🐚"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -843,15 +1129,15 @@
      "audio": "audio/p-hill.mp3",
      "choices": [
       {
-       "img": "⛰️",
-       "text": "hill"
-      },
-      {
        "img": "➡️",
        "text": "I'll"
+      },
+      {
+       "img": "⛰️",
+       "text": "hill"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -861,15 +1147,15 @@
      "audio": "audio/p-fill.mp3",
      "choices": [
       {
-       "img": "🥤",
-       "text": "fill"
-      },
-      {
        "img": "🙌",
        "text": "we'll"
+      },
+      {
+       "img": "🥤",
+       "text": "fill"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -944,6 +1230,337 @@
      "audio": "audio/s6.mp3",
      "say": "Have a great summer!",
      "promptVi": "Chúc: Chúc bạn một mùa hè tuyệt vời!"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🧳❓",
+     "audio": "audio/s7.mp3",
+     "say": "Where are you going to visit?",
+     "promptVi": "Hỏi: Bạn định đi thăm đâu?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🏝️",
+     "audio": "audio/s8.mp3",
+     "say": "I'm going to visit Phu Quoc Island.",
+     "promptVi": "Trả lời: Mình sẽ thăm đảo Phú Quốc"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "☀️",
+     "audio": "audio/s9.mp3",
+     "say": "What will you do this summer?",
+     "promptVi": "Hỏi: Hè này bạn sẽ làm gì?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🛳️🐬",
+     "audio": "audio/s10.mp3",
+     "say": "I will go on a cruise and see the dolphins.",
+     "promptVi": "Trả lời: Mình sẽ đi du thuyền và ngắm cá heo"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Where will you go this summer?",
+     "promptVi": "Hè này bạn sẽ đi đâu?",
+     "say": "I'll go to the seaside.",
+     "accept": [
+      "I'll go to the mountains.",
+      "I'll go to a water park.",
+      "I'll go to my hometown."
+     ],
+     "frame": "I'll go to ___.",
+     "bank": [
+      "the seaside",
+      "the mountains",
+      "a water park",
+      "my hometown"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What will you do this summer?",
+     "promptVi": "Hè này bạn sẽ làm gì?",
+     "say": "I'll learn to swim.",
+     "accept": [
+      "I'll go hiking.",
+      "I'll watch the sunrise.",
+      "I'll visit my grandparents.",
+      "I'll join a summer camp."
+     ],
+     "frame": "I'll ___.",
+     "bank": [
+      "learn to swim",
+      "go hiking",
+      "watch the sunrise",
+      "visit my grandparents",
+      "join a summer camp"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "may / might = có thể sẽ (chưa chắc). Sau đó là động từ nguyên mẫu.",
+     "title": "May, might",
+     "img": "🏝️",
+     "sentences": [
+      {
+       "text": "I may go to the seaside.",
+       "vi": "Có thể mình sẽ đi biển.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "We might visit a water park.",
+       "vi": "Có thể chúng mình sẽ đi công viên nước.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "It might rain.",
+       "vi": "Trời có thể mưa.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I ___ go camping, but I'm not sure.",
+     "choices": [
+      "am",
+      "might",
+      "did"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She may ___ her hometown.",
+     "choices": [
+      "visit",
+      "visits",
+      "visiting"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It might ___ sunny tomorrow.",
+     "choices": [
+      "is",
+      "being",
+      "be"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We may ___ sandcastles.",
+     "choices": [
+      "build",
+      "built",
+      "builds"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "might",
+      "visit",
+      "my",
+      "hometown."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "We",
+      "may",
+      "go",
+      "to",
+      "the",
+      "mountains."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Diep and Hai",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hai, where will you go this summer?",
+       "vi": "Hải ơi, hè này bạn sẽ đi đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I'll go to the seaside, Diep.",
+       "vi": "Mình sẽ đi biển, Diệp ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What will you do there?",
+       "vi": "Bạn sẽ làm gì ở đó?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "I'll go snorkeling and have a barbecue.",
+       "vi": "Mình sẽ lặn ống thở và ăn tiệc nướng.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I'll go to my hometown next month.",
+       "vi": "Tháng sau mình sẽ về quê.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Will you go to the water park?",
+       "vi": "Bạn có đi công viên nước không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "No, I won't. I'll learn to swim.",
+       "vi": "Không. Mình sẽ học bơi.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Good luck, Diep!",
+       "vi": "Chúc may mắn, Diệp!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where will Hai go this summer?",
+     "promptVi": "Hè này Hải đi đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "To the seaside."
+      },
+      {
+       "text": "To the mountains."
+      },
+      {
+       "text": "To a theme park."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What will Hai do there?",
+     "promptVi": "Hải sẽ làm gì ở đó?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Go hiking."
+      },
+      {
+       "text": "Join a summer camp."
+      },
+      {
+       "text": "Go snorkeling."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What will Diep do?",
+     "promptVi": "Diệp sẽ làm gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Watch the sunrise."
+      },
+      {
+       "text": "Learn to swim."
+      },
+      {
+       "text": "Build sandcastles."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1191,6 +1808,56 @@
      "frame": "I can see birds far away with my ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "the seaside",
+     "vi": "Hè này, mình sẽ đến ...",
+     "frame": "This summer, I'll go to ___.",
+     "accept": [
+      "the seaside",
+      "the mountains",
+      "a water park",
+      "a theme park",
+      "my hometown"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "learn to swim",
+     "vi": "Hè này mình sẽ ...",
+     "frame": "I'll ___ this summer.",
+     "accept": [
+      "learn to swim",
+      "build sandcastles",
+      "go hiking",
+      "join a summer camp",
+      "have a barbecue"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "swim goggles",
+     "vi": "Mình sẽ xếp ... vào va li",
+     "frame": "I'll pack my ___ in my suitcase.",
+     "accept": [
+      "swim goggles",
+      "life jacket",
+      "sleeping bag",
+      "binoculars"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

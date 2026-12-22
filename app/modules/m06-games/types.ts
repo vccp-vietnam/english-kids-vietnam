@@ -10,10 +10,12 @@ export interface Base {
   /** Audio đọc lời đề. */
   audio?: Media;
   img?: Media;
+  /** Số lần được bấm 🔊 nghe lại (bài kiểm tra); không khai = không giới hạn. */
+  replays?: number;
 }
 export interface Flashcard extends Base { type: 'flashcard'; word: string; vi?: string }
 /** `passage`: đoạn văn hiện kèm câu hỏi (đọc hiểu). */
-export interface Choice extends Base { type: 'choice'; choices: { text?: string; img?: Media }[]; answer: number; passage?: string }
+export interface Choice extends Base { type: 'choice'; choices: { text?: string; img?: Media }[]; answer: number; passage?: string; again?: Media[] }
 /** Nghe audio rồi chọn hình đúng. */
 export interface Listen extends Base { type: 'listen'; audio: Media; choices: { img?: Media; text?: string }[]; answer: number }
 /** `audio` của từng cặp: đọc từ khi chạm (cho bé chưa biết đọc). */
@@ -24,7 +26,9 @@ export interface Order extends Base { type: 'order'; words: string[] }
 export interface Sort extends Base { type: 'sort'; bins: string[]; items: { img?: Media; text?: string; bin: number }[] }
 /** Nói theo (Mầm non: chỉ nhại và khen; lớp 1–5: chấm bằng M3 nếu được phép). */
 /** `silent`: không tự đọc mẫu trước (bé tự đọc to). */
-export interface Speak extends Base { type: 'speak'; say: string; accept?: string[]; silent?: boolean }
+export interface Speak extends Base { type: 'speak'; say: string; accept?: string[]; silent?: boolean;
+  /** Trả lời tự do theo khung ("I ___."): `bank` là các ý gợi ý, `accept` là các câu được tính đúng. */
+  frame?: string; bank?: string[] }
 /** Đếm vật rồi chọn số. */
 export interface Count extends Base { type: 'count'; thing: Media; n: number; choices?: number[] }
 /** Nhập số bằng bàn phím. */
@@ -36,11 +40,16 @@ export interface Fill extends Base { type: 'fill'; sentence: string; choices: st
 export interface Shop extends Base { type: 'shop'; seller?: string; basket?: string; stall: { word: string; img: Media; audio?: Media }[]; orders: { say: string; audio?: Media; want: string[] }[] }
 
 /** Đoạn đọc: nghe cả đoạn (tô sáng từng câu), chạm câu để nghe lại và xem nghĩa. Không chấm điểm. */
-export interface Read extends Base { type: 'read'; title?: string; sentences: { text: string; vi?: string; audio?: Media }[] }
+export interface Read extends Base { type: 'read'; title?: string; /** Nghe đoạn dài: giấu chữ, chỉ nghe. */ hidden?: boolean; sentences: { text: string; vi?: string; audio?: Media }[] }
 /** Viết từ: `letters` ghép chữ cái, `type` tự gõ. `frame`: câu khung có ___ . */
-export interface Write extends Base { type: 'write'; mode: 'letters' | 'type'; word: string; vi?: string; frame?: string }
+export interface Write extends Base { type: 'write'; mode: 'letters' | 'type'; word: string; vi?: string; frame?: string;
+  /** Viết câu theo khung: chấp nhận bất kỳ cụm nào trong `accept` (hiện làm gợi ý). */
+  accept?: string[] }
 
-export type Activity = Read | Write | Flashcard | Choice | Listen | Match | Order | Sort | Speak | Count | NumberIn | Fill | Shop;
+/** Tìm hình: nghe "Find the monkey!" rồi chạm đúng vật trong cảnh ghép 360×430; mỗi lượt hỏi `rounds` vật. */
+export interface Find extends Base { type: 'find'; scene: 'zoo' | 'room' | 'shop' | 'park' | 'lake' | 'street'; rounds: number; items: { word: string; img: Media; audio?: Media; x: number; y: number; size: number; ask: { text: string; audio?: Media } }[] }
+
+export type Activity = Find | Read | Write | Flashcard | Choice | Listen | Match | Order | Sort | Speak | Count | NumberIn | Fill | Shop;
 export type ActivityType = Activity['type'];
 
 /** Mức: kinder = Mầm non (không chấm sai, chỉ khen); easy = lớp 1–2; normal = lớp 3–5. */
@@ -54,6 +63,8 @@ export interface ActivityResult {
   tries: number;
   /** Từ phát âm chưa đúng (từ M3), để M12 gom. */
   missedWords?: string[];
+  /** Bỏ qua vì micro không dùng được (bị chặn, lỗi): bài kiểm tra không tính điểm. */
+  noMic?: boolean;
 }
 
 /** Điểm 0..1 và số sao (luôn ít nhất 1 sao để con không nản). */
@@ -91,6 +102,7 @@ export function validateActivity(a: Activity): string[] {
     case 'flashcard': need(!!a.word, 'thiếu từ'); break;
     case 'read': need(a.sentences?.length >= 2, 'đoạn đọc cần ít nhất 2 câu'); break;
     case 'write': need(!!a.word, 'thiếu từ'); need(!a.frame || a.frame.includes('___'), 'câu khung phải có ___'); break;
+    case 'find': need(a.rounds >= 1 && a.items?.length > a.rounds, 'số vật phải nhiều hơn số lượt hỏi'); need(new Set(a.items.map((i) => i.word)).size === a.items.length, 'trùng từ'); break;
     case 'shop': {
       const ws = new Set((a.stall ?? []).map((s) => s.word));
       need(ws.size >= 4, 'quầy cần ít nhất 4 hàng khác nhau'); need(a.orders?.length >= 1, 'cần ít nhất 1 đơn hàng');

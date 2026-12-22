@@ -213,6 +213,15 @@
    "tags": [
     "free"
    ]
+  },
+  {
+   "word": "walking",
+   "vi": "đi bộ",
+   "img": "🚶",
+   "audio": "audio/w-walking.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -243,6 +252,13 @@
    "vi": "Giờ rảnh",
    "img": "🛋️",
    "audio": "audio/k-free-time.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -430,16 +446,16 @@
      "audio": "audio/w-violin.mp3",
      "choices": [
       {
+       "img": "🏃"
+      },
+      {
+       "img": "📷"
+      },
+      {
        "img": "🎻"
-      },
-      {
-       "img": "🎣"
-      },
-      {
-       "img": "♟️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-art",
@@ -449,16 +465,16 @@
      "audio": "audio/w-scissors.mp3",
      "choices": [
       {
-       "img": "🥁"
-      },
-      {
-       "img": "🧗"
+       "img": "✏️"
       },
       {
        "img": "✂️"
+      },
+      {
+       "img": "📷"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-sport",
@@ -468,16 +484,16 @@
      "audio": "audio/w-skating.mp3",
      "choices": [
       {
+       "img": "🚴"
+      },
+      {
+       "img": "🏃"
+      },
+      {
        "img": "⛸️"
-      },
-      {
-       "img": "🎹"
-      },
-      {
-       "img": "📖"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-free",
@@ -487,13 +503,32 @@
      "audio": "audio/w-camera.mp3",
      "choices": [
       {
-       "img": "🎹"
+       "img": "📷"
       },
+      {
+       "img": "🚶"
+      },
+      {
+       "img": "💃"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-walking.mp3",
+     "choices": [
       {
        "img": "📷"
       },
       {
-       "img": "💃"
+       "img": "🚶"
+      },
+      {
+       "img": "🎨"
       }
      ],
      "answer": 1
@@ -620,16 +655,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "⛸️"
+       "img": "🏊"
       },
       {
        "img": "🚴"
       },
       {
-       "img": "🏊"
+       "img": "⛸️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -639,16 +674,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🎻"
-      },
-      {
        "img": "🎸"
       },
       {
        "img": "🥁"
+      },
+      {
+       "img": "🎻"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -658,10 +693,10 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🖌️"
+       "img": "🖍️"
       },
       {
-       "img": "🖍️"
+       "img": "🖌️"
       },
       {
        "img": "✂️"
@@ -677,16 +712,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🧗"
-      },
-      {
        "img": "🏃"
       },
       {
        "img": "🚴"
+      },
+      {
+       "img": "🧗"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -696,16 +731,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "📷"
+       "img": "📖"
       },
       {
-       "img": "📖"
+       "img": "📷"
       },
       {
        "img": "🖼️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -798,15 +833,15 @@
      "audio": "audio/p-singing.mp3",
      "choices": [
       {
-       "img": "🎤",
-       "text": "singing"
-      },
-      {
        "img": "🏃‍♂️",
        "text": "run"
+      },
+      {
+       "img": "🎤",
+       "text": "singing"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -816,15 +851,15 @@
      "audio": "audio/p-dancing.mp3",
      "choices": [
       {
-       "img": "☀️",
-       "text": "sun"
-      },
-      {
        "img": "💃",
        "text": "dancing"
+      },
+      {
+       "img": "☀️",
+       "text": "sun"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -852,15 +887,15 @@
      "audio": "audio/p-fun.mp3",
      "choices": [
       {
-       "img": "🥳",
-       "text": "fun"
-      },
-      {
        "img": "💃",
        "text": "dancing"
+      },
+      {
+       "img": "🥳",
+       "text": "fun"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -935,6 +970,182 @@
      "audio": "audio/s6.mp3",
      "say": "Skating is fun!",
      "promptVi": "Nói: Trượt băng vui lắm!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What's your hobby?",
+     "promptVi": "Sở thích của bạn là gì?",
+     "say": "It's singing.",
+     "accept": [
+      "It's dancing.",
+      "It's drawing.",
+      "It's painting.",
+      "It's swimming.",
+      "It's reading."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "singing",
+      "dancing",
+      "drawing",
+      "painting",
+      "swimming",
+      "reading"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What do you like?",
+     "promptVi": "Bạn thích gì?",
+     "say": "I like running.",
+     "accept": [
+      "I like badminton.",
+      "I like chess.",
+      "I like cycling.",
+      "I like skating."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "running",
+      "badminton",
+      "chess",
+      "cycling",
+      "skating"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Nhi and Khoa",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Khoa, what's your hobby?",
+       "vi": "Khoa ơi, sở thích của bạn là gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's swimming, Nhi. What's your hobby?",
+       "vi": "Là bơi, Nhi ạ. Còn Nhi thích gì?",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "My hobby is drawing.",
+       "vi": "Sở thích của mình là vẽ.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Do you like singing, Nhi?",
+       "vi": "Nhi có thích hát không?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "Yes, Khoa. I like the piano, too.",
+       "vi": "Có, Khoa. Mình cũng thích đàn piano.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Cool! I like the drum.",
+       "vi": "Hay quá! Mình thích cái trống.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What is Khoa's hobby?",
+     "promptVi": "Sở thích của Khoa là gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Drawing"
+      },
+      {
+       "text": "Swimming"
+      },
+      {
+       "text": "Cooking"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What is Nhi's hobby?",
+     "promptVi": "Sở thích của Nhi là gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Drawing"
+      },
+      {
+       "text": "Running"
+      },
+      {
+       "text": "Fishing"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What does Khoa like?",
+     "promptVi": "Khoa thích gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The piano"
+      },
+      {
+       "text": "The violin"
+      },
+      {
+       "text": "The drum"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1204,6 +1415,57 @@
      "frame": "Mom's hobby is ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "singing",
+     "vi": "Sở thích của mình là ...",
+     "frame": "My hobby is ___.",
+     "accept": [
+      "singing",
+      "dancing",
+      "drawing",
+      "swimming",
+      "reading",
+      "cycling"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "piano",
+     "vi": "Mình thích đàn/trống ...",
+     "frame": "I like the ___.",
+     "accept": [
+      "piano",
+      "guitar",
+      "drum",
+      "violin"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "cooking",
+     "vi": "Mẹ mình thích ...",
+     "frame": "My mom likes ___.",
+     "accept": [
+      "cooking",
+      "reading",
+      "singing",
+      "dancing",
+      "swimming"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -1213,6 +1475,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "piano",
+       "img": "🎹",
+       "audio": "audio/w-piano.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the piano!",
+        "audio": "audio/find-the-piano.mp3"
+       }
+      },
+      {
+       "word": "guitar",
+       "img": "🎸",
+       "audio": "audio/w-guitar.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the guitar!",
+        "audio": "audio/find-the-guitar.mp3"
+       }
+      },
+      {
+       "word": "drum",
+       "img": "🥁",
+       "audio": "audio/w-drum.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the drum!",
+        "audio": "audio/find-the-drum.mp3"
+       }
+      },
+      {
+       "word": "violin",
+       "img": "🎻",
+       "audio": "audio/w-violin.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the violin!",
+        "audio": "audio/find-the-violin.mp3"
+       }
+      },
+      {
+       "word": "paintbrush",
+       "img": "🖌️",
+       "audio": "audio/w-paintbrush.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the paintbrush!",
+        "audio": "audio/find-the-paintbrush.mp3"
+       }
+      },
+      {
+       "word": "scissors",
+       "img": "✂️",
+       "audio": "audio/w-scissors.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the scissors!",
+        "audio": "audio/find-the-scissors.mp3"
+       }
+      },
+      {
+       "word": "camera",
+       "img": "📷",
+       "audio": "audio/w-camera.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the camera!",
+        "audio": "audio/find-the-camera.mp3"
+       }
+      },
+      {
+       "word": "crayon",
+       "img": "🖍️",
+       "audio": "audio/w-crayon.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the crayon!",
+        "audio": "audio/find-the-crayon.mp3"
+       }
+      },
+      {
+       "word": "picture",
+       "img": "🖼️",
+       "audio": "audio/w-picture.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the picture!",
+        "audio": "audio/find-the-picture.mp3"
+       }
+      },
+      {
+       "word": "chess",
+       "img": "♟️",
+       "audio": "audio/w-chess.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the chess!",
+        "audio": "audio/find-the-chess.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

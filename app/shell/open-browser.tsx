@@ -49,7 +49,7 @@ export function OpenInBrowser() {
       <MenuSteps app={app} ios={ios} />
       <p class="ob-icon">📱 Máy đã có <b>biểu tượng Pu</b> ngoài màn hình? Thoát {app} và chạm vào biểu tượng đó.</p>
       <button class="btn ghost wide" onClick={copy}>{copied ? `✓ Đã sao chép link, dán vào ${target}` : 'Sao chép link'}</button>
-      <p class="muted" style={{ fontSize: '13px' }}>Mẹo: chọn một trình duyệt cố định (Chrome hoặc Safari) cho VietKids English. Lỡ học ở trình duyệt khác: chuyển dữ liệu bằng Sổ liên lạc → <b>Chuyển máy</b>.</p>
+      <p class="muted" style={{ fontSize: '14px' }}>Mẹo: chọn một trình duyệt cố định (Chrome hoặc Safari) cho VietKids English. Lỡ học ở trình duyệt khác: chuyển dữ liệu bằng Sổ liên lạc → <b>Chuyển máy</b>.</p>
     </div>
   );
 }

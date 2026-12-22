@@ -27,10 +27,19 @@ async function run(url) {
     const ov = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
     L.add({ part: 'c', id: `c-ovf-${v.id}`, name: `${nm}: không tràn ngang`, sev: 'vừa', pass: ov <= 1, detail: ov > 1 ? `thừa ${ov}px` : 'ổn', shots: [sh] });
     const hint = /Mở bằng (Chrome|Safari|trình duyệt)|Mở trong Safari|trình duyệt ngoài/i.test(txt);
-    const inst = /Cài|Thêm vào màn hình|Add to Home|Tải về máy/i.test(txt);
     if (v.zalo) L.add({ part: 'c', id: `c-hint-${v.id}`, name: `${nm}: có gợi ý "Mở bằng trình duyệt" (dữ liệu Zalo bị tách riêng)`, sev: 'vừa', pass: hint, detail: hint ? 'có gợi ý mở bằng trình duyệt' : 'không thấy gợi ý trên màn đầu: ' + txt.slice(0, 80), shots: [sh] });
     else L.add({ part: 'c', id: `c-hint-${v.id}`, name: `${nm}: không hiện nhầm gợi ý "mở bằng trình duyệt" (đã ở trình duyệt thật)`, sev: 'nhẹ', pass: !hint, detail: hint ? 'hiện gợi ý thừa' : 'ổn', shots: [sh] });
-    if (!v.zalo) L.add({ part: 'c', id: `c-install-${v.id}`, name: `${nm}: có hướng dẫn cài lên màn hình chính (ở màn đầu hoặc sau thiết lập)`, sev: 'nhẹ', pass: inst, detail: inst ? 'thấy gợi ý cài' : 'màn đầu chưa có gợi ý cài (có thể chỉ hiện sau thiết lập – cần xem tay)', shots: [sh] });
+    if (!v.zalo) {
+      // App chủ ý hướng dẫn cài sau khi xếp lớp xong (không chen vào màn đầu): đi hết thiết lập rồi mới xem.
+      const box = p.locator('.install');
+      let inst = false;
+      try {
+        await L.setup(p, url, { grade: 'Lớp 1' });
+        for (let k = 0; k < 60 && !(await box.count()); k++) { await L.stepAct(p); await p.waitForTimeout(250); }
+        inst = (await box.count()) > 0 && (await box.locator('.steps li').count()) >= 3;
+      } catch (e) { L.checks.at(-1).detail += ' | lỗi khi thiết lập: ' + e.message.slice(0, 80); }
+      L.add({ part: 'c', id: `c-install-${v.id}`, name: `${nm}: có hướng dẫn cài lên màn hình chính sau thiết lập`, sev: 'nhẹ', pass: inst, detail: inst ? 'thấy hướng dẫn từng bước' : 'thiết lập xong không thấy hướng dẫn cài', shots: [await L.shot(p, 'var-install-' + v.id)] });
+    }
     await ctx.close();
   }
   L.add({ part: 'c', id: 'c-webkit', name: 'Thử trên WebKit/Safari thật', sev: 'nhẹ', pass: null, detail: WEBKIT ? 'có WebKit nhưng chưa nối vào bộ này' : 'chưa thử WebKit thật (máy kiểm thử chỉ có Chromium) – iPhone Safari chỉ giả lập UA', shots: [] });

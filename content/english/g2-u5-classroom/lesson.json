@@ -231,6 +231,15 @@
    "tags": [
     "talk"
    ]
+  },
+  {
+   "word": "quiz",
+   "vi": "câu đố",
+   "img": "📝",
+   "audio": "audio/w-quiz.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -261,11 +270,19 @@
    "vi": "Trong giờ học",
    "img": "🧑‍🏫",
    "audio": "audio/k-in-class.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Be quiet, please.",
-  "I have a question."
+  "I have a question.",
+  "What's he / she doing? – He's / She's ___."
  ],
  "review": "Chơi làm cô giáo cùng con: con giơ tay nói \"I have a question.\", bố mẹ nhắc \"Be quiet, please.\" Hỏi \"What's this?\" khi chỉ bút, thước, hình vuông, hình tròn để con trả lời bằng tiếng Anh.",
  "steps": [
@@ -448,16 +465,16 @@
      "audio": "audio/w-paper-clip.mp3",
      "choices": [
       {
-       "img": "🖍️"
-      },
-      {
        "img": "📎"
       },
       {
-       "img": "✉️"
+       "img": "🤫"
+      },
+      {
+       "img": "👸"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-paper",
@@ -467,16 +484,16 @@
      "audio": "audio/w-map.mp3",
      "choices": [
       {
+       "img": "⭐"
+      },
+      {
+       "img": "✂️"
+      },
+      {
        "img": "🗺️"
-      },
-      {
-       "img": "🖊️"
-      },
-      {
-       "img": "👸"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-shapes",
@@ -486,16 +503,16 @@
      "audio": "audio/w-heart.mp3",
      "choices": [
       {
-       "img": "🧑‍🎓"
-      },
-      {
        "img": "❤️"
       },
       {
-       "img": "🔴"
+       "img": "🖌️"
+      },
+      {
+       "img": "🖍️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-talk",
@@ -505,16 +522,35 @@
      "audio": "audio/w-quiet.mp3",
      "choices": [
       {
-       "img": "📄"
+       "img": "📓"
       },
       {
        "img": "🤫"
       },
       {
-       "img": "🖊️"
+       "img": "📏"
       }
      ],
      "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-quiz.mp3",
+     "choices": [
+      {
+       "img": "📝"
+      },
+      {
+       "img": "✉️"
+      },
+      {
+       "img": "🗺️"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -624,16 +660,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🗺️"
+       "img": "📅"
       },
       {
-       "img": "📅"
+       "img": "🗺️"
       },
       {
        "img": "📓"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -662,16 +698,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "📁"
+      },
+      {
        "img": "📓"
       },
       {
        "img": "📄"
-      },
-      {
-       "img": "📁"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -681,16 +717,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🧑‍🏫"
+       "img": "🧑‍🎓"
       },
       {
        "img": "👸"
       },
       {
-       "img": "🧑‍🎓"
+       "img": "🧑‍🏫"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -700,16 +736,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "❓"
+      },
+      {
        "img": "💬"
       },
       {
        "img": "🤫"
-      },
-      {
-       "img": "❓"
       }
      ],
-     "answer": 0
+     "answer": 1
     }
    ]
   },
@@ -728,15 +764,15 @@
      "audio": "audio/p-queen.mp3",
      "choices": [
       {
-       "img": "👸",
-       "text": "queen"
-      },
-      {
        "img": "🪁",
        "text": "kite"
+      },
+      {
+       "img": "👸",
+       "text": "queen"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -746,15 +782,15 @@
      "audio": "audio/p-quiet.mp3",
      "choices": [
       {
-       "img": "🤫",
-       "text": "quiet"
-      },
-      {
        "img": "🔑",
        "text": "key"
+      },
+      {
+       "img": "🤫",
+       "text": "quiet"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -764,15 +800,15 @@
      "audio": "audio/p-key.mp3",
      "choices": [
       {
-       "img": "🔑",
-       "text": "key"
-      },
-      {
        "img": "👸",
        "text": "queen"
+      },
+      {
+       "img": "🔑",
+       "text": "key"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -857,6 +893,22 @@
      "audio": "audio/s5.mp3",
      "say": "A paper clip, please!",
      "promptVi": "Nói: Cho mình cái kẹp giấy!"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "👦❓",
+     "audio": "audio/s6.mp3",
+     "say": "What's he doing?",
+     "promptVi": "Hỏi: Bạn ấy đang làm gì?"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🖍️🟥",
+     "audio": "audio/s7.mp3",
+     "say": "He's colouring a square.",
+     "promptVi": "Trả lời: Bạn ấy đang tô màu hình vuông"
     }
    ]
   },
@@ -1074,6 +1126,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "pencil",
+       "img": "✏️",
+       "audio": "audio/w-pencil.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the pencil!",
+        "audio": "audio/find-the-pencil.mp3"
+       }
+      },
+      {
+       "word": "ruler",
+       "img": "📏",
+       "audio": "audio/w-ruler.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the ruler!",
+        "audio": "audio/find-the-ruler.mp3"
+       }
+      },
+      {
+       "word": "scissors",
+       "img": "✂️",
+       "audio": "audio/w-scissors.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the scissors!",
+        "audio": "audio/find-the-scissors.mp3"
+       }
+      },
+      {
+       "word": "paintbrush",
+       "img": "🖌️",
+       "audio": "audio/w-paintbrush.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the paintbrush!",
+        "audio": "audio/find-the-paintbrush.mp3"
+       }
+      },
+      {
+       "word": "notebook",
+       "img": "📓",
+       "audio": "audio/w-notebook.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the notebook!",
+        "audio": "audio/find-the-notebook.mp3"
+       }
+      },
+      {
+       "word": "folder",
+       "img": "📁",
+       "audio": "audio/w-folder.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the folder!",
+        "audio": "audio/find-the-folder.mp3"
+       }
+      },
+      {
+       "word": "calendar",
+       "img": "📅",
+       "audio": "audio/w-calendar.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the calendar!",
+        "audio": "audio/find-the-calendar.mp3"
+       }
+      },
+      {
+       "word": "map",
+       "img": "🗺️",
+       "audio": "audio/w-map.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the map!",
+        "audio": "audio/find-the-map.mp3"
+       }
+      },
+      {
+       "word": "envelope",
+       "img": "✉️",
+       "audio": "audio/w-envelope.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the envelope!",
+        "audio": "audio/find-the-envelope.mp3"
+       }
+      },
+      {
+       "word": "star",
+       "img": "⭐",
+       "audio": "audio/w-star.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the star!",
+        "audio": "audio/find-the-star.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

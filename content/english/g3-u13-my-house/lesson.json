@@ -168,6 +168,24 @@
    "tags": [
     "things"
    ]
+  },
+  {
+   "word": "lamp",
+   "vi": "cái đèn",
+   "img": "💡",
+   "audio": "audio/w-lamp.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "table",
+   "vi": "cái bàn",
+   "img": "🪑🍽️",
+   "audio": "audio/w-table.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -191,11 +209,19 @@
    "vi": "Quanh nhà",
    "img": "🔑",
    "audio": "audio/k-around-the-house.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "This is my ___.",
-  "Where's the ___? – It's here / there."
+  "Where's the ___? – It's here / there.",
+  "Where are the ___? – They're ___."
  ],
  "review": "Dẫn con đi một vòng nhà, hỏi \"Where's the kitchen?\" để con chỉ và nói \"It's here/there\". Ra vườn tìm tree, grass, flower.",
  "steps": [
@@ -335,6 +361,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "💡"
+       },
+       "right": "lamp",
+       "audio": "audio/w-lamp.mp3"
+      },
+      {
+       "left": {
+        "img": "🪑🍽️"
+       },
+       "right": "table",
+       "audio": "audio/w-table.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-rooms",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -342,16 +390,16 @@
      "audio": "audio/w-garage.mp3",
      "choices": [
       {
+       "img": "🛁"
+      },
+      {
        "img": "🚗"
       },
       {
        "img": "🍳"
-      },
-      {
-       "img": "🛁"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-garden",
@@ -361,13 +409,13 @@
      "audio": "audio/w-chair.mp3",
      "choices": [
       {
-       "img": "🚽"
+       "img": "🪟"
       },
       {
        "img": "🪑"
       },
       {
-       "img": "🛁"
+       "img": "🔑"
       }
      ],
      "answer": 1
@@ -380,16 +428,35 @@
      "audio": "audio/w-doorbell.mp3",
      "choices": [
       {
-       "img": "🚪"
+       "img": "🚗"
       },
       {
-       "img": "🚗"
+       "img": "☎️"
       },
       {
        "img": "🛎️"
       }
      ],
      "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-table.mp3",
+     "choices": [
+      {
+       "img": "🪟"
+      },
+      {
+       "img": "🪑🍽️"
+      },
+      {
+       "img": "🌳"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -513,16 +580,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "📬"
-      },
-      {
        "img": "🛎️"
       },
       {
        "img": "☎️"
+      },
+      {
+       "img": "📬"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -532,16 +599,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "📬"
-      },
-      {
        "img": "☎️"
       },
       {
        "img": "🛎️"
+      },
+      {
+       "img": "📬"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -551,16 +618,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🛁"
+       "img": "🚽"
       },
       {
-       "img": "🚽"
+       "img": "🛁"
       },
       {
        "img": "🚿"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -589,16 +656,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "📦"
+      },
+      {
        "img": "📬"
       },
       {
        "img": "🔑"
-      },
-      {
-       "img": "📦"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -690,15 +757,15 @@
      "audio": "audio/p-here.mp3",
      "choices": [
       {
-       "img": "👇",
-       "text": "here"
-      },
-      {
        "img": "👉",
        "text": "there"
+      },
+      {
+       "img": "👇",
+       "text": "here"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -726,15 +793,15 @@
      "audio": "audio/p-the.mp3",
      "choices": [
       {
-       "img": "👇",
-       "text": "here"
-      },
-      {
        "img": "🔤",
        "text": "the"
+      },
+      {
+       "img": "👇",
+       "text": "here"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -744,15 +811,15 @@
      "audio": "audio/p-this.mp3",
      "choices": [
       {
-       "img": "🏠",
-       "text": "house"
-      },
-      {
        "img": "☝️",
        "text": "this"
+      },
+      {
+       "img": "🏠",
+       "text": "house"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -827,6 +894,190 @@
      "audio": "audio/s6.mp3",
      "say": "I like my house!",
      "promptVi": "Nói: Mình thích nhà của mình!"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🪑🪑",
+     "audio": "audio/s7.mp3",
+     "say": "Where are the chairs?",
+     "promptVi": "Hỏi: Những cái ghế ở đâu?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🍳",
+     "audio": "audio/s8.mp3",
+     "say": "They're in the kitchen.",
+     "promptVi": "Trả lời: Chúng ở trong bếp"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What room do you like?",
+     "promptVi": "Bạn thích phòng nào?",
+     "say": "I like the living room.",
+     "accept": [
+      "I like the kitchen.",
+      "I like the bedroom.",
+      "I like the bathroom."
+     ],
+     "frame": "I like the ___.",
+     "bank": [
+      "living room",
+      "kitchen",
+      "bedroom",
+      "bathroom"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Where's your TV?",
+     "promptVi": "Ti vi nhà bạn ở đâu?",
+     "say": "It's in the living room.",
+     "accept": [
+      "It's in the bedroom.",
+      "It's in the kitchen."
+     ],
+     "frame": "It's in the ___.",
+     "bank": [
+      "living room",
+      "bedroom",
+      "kitchen"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Ngoc and Alex",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Alex, is this your house?",
+       "vi": "Alex ơi, đây là nhà bạn à?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Yes, Ngoc. This is the living room.",
+       "vi": "Ừ, Ngoc. Đây là phòng khách.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Where's the kitchen, Alex?",
+       "vi": "Alex ơi, bếp ở đâu?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "It's there. My dad is cooking.",
+       "vi": "Ở đằng kia. Bố mình đang nấu ăn.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I like your garden.",
+       "vi": "Mình thích khu vườn nhà bạn.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Thank you, Ngoc. It has a big tree.",
+       "vi": "Cảm ơn Ngoc. Vườn có cây to.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Which room are they in first?",
+     "promptVi": "Lúc đầu hai bạn ở phòng nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The bedroom"
+      },
+      {
+       "text": "The bathroom"
+      },
+      {
+       "text": "The living room"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Who is cooking?",
+     "promptVi": "Ai đang nấu ăn?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Alex's dad"
+      },
+      {
+       "text": "Alex's mom"
+      },
+      {
+       "text": "Ngoc"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is in the garden?",
+     "promptVi": "Trong vườn có gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A car"
+      },
+      {
+       "text": "A big tree"
+      },
+      {
+       "text": "A mailbox"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1096,6 +1347,57 @@
      "frame": "Where's my ___?",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "house",
+     "vi": "Đây là ... của mình.",
+     "frame": "This is my ___.",
+     "accept": [
+      "house",
+      "bedroom",
+      "living room",
+      "kitchen",
+      "bathroom"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "living room",
+     "vi": "Mình thích ...",
+     "frame": "I like the ___.",
+     "accept": [
+      "living room",
+      "kitchen",
+      "bedroom",
+      "bathroom",
+      "garden"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "garden",
+     "vi": "Nhà mình có một ...",
+     "frame": "My house has a ___.",
+     "accept": [
+      "garden",
+      "garage",
+      "doorbell",
+      "mailbox",
+      "telephone"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -1105,6 +1407,98 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "chair",
+       "img": "🪑",
+       "audio": "audio/w-chair.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the chair!",
+        "audio": "audio/find-the-chair.mp3"
+       }
+      },
+      {
+       "word": "window",
+       "img": "🪟",
+       "audio": "audio/w-window.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the window!",
+        "audio": "audio/find-the-window.mp3"
+       }
+      },
+      {
+       "word": "door",
+       "img": "🚪",
+       "audio": "audio/w-door.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the door!",
+        "audio": "audio/find-the-door.mp3"
+       }
+      },
+      {
+       "word": "telephone",
+       "img": "☎️",
+       "audio": "audio/w-telephone.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the telephone!",
+        "audio": "audio/find-the-telephone.mp3"
+       }
+      },
+      {
+       "word": "mailbox",
+       "img": "📬",
+       "audio": "audio/w-mailbox.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the mailbox!",
+        "audio": "audio/find-the-mailbox.mp3"
+       }
+      },
+      {
+       "word": "toilet",
+       "img": "🚽",
+       "audio": "audio/w-toilet.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the toilet!",
+        "audio": "audio/find-the-toilet.mp3"
+       }
+      },
+      {
+       "word": "key",
+       "img": "🔑",
+       "audio": "audio/w-key.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the key!",
+        "audio": "audio/find-the-key.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

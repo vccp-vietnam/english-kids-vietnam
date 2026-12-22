@@ -48,22 +48,22 @@
  "pages": [
   {
    "scene": "home",
-   "art": "^🌅 @pu+ ~😊",
+   "art": "^🌅 👧+ ~😊",
    "lines": [
     {
      "who": "narrator",
-     "en": "It is morning. Pu is happy.",
-     "vi": "Trời sáng rồi. Pu thật vui.",
+     "en": "It is morning. Lan is happy.",
+     "vi": "Trời sáng rồi. Lan thật vui.",
      "audio": "audio/l01.mp3"
     }
    ]
   },
   {
    "scene": "home",
-   "art": "👵 @pu ~👋",
+   "art": "👵 👧 ~👋",
    "lines": [
     {
-     "who": "pu",
+     "who": "sam",
      "en": "Good morning, Grandma!",
      "vi": "Cháu chào bà buổi sáng ạ!",
      "audio": "audio/l02.mp3"
@@ -72,10 +72,10 @@
   },
   {
    "scene": "town",
-   "art": "👮 @pu ~👋",
+   "art": "👮 👧 ~👋",
    "lines": [
     {
-     "who": "pu",
+     "who": "sam",
      "en": "Hello, Mr. Policeman!",
      "vi": "Cháu chào chú công an ạ!",
      "audio": "audio/l03.mp3"
@@ -84,10 +84,10 @@
   },
   {
    "scene": "school",
-   "art": "👩‍🏫+ @pu ~👋",
+   "art": "👩‍🏫+ 👧 ~👋",
    "lines": [
     {
-     "who": "pu",
+     "who": "sam",
      "en": "Good morning, teacher!",
      "vi": "Em chào cô buổi sáng ạ!",
      "audio": "audio/l04.mp3"
@@ -96,25 +96,25 @@
   },
   {
    "scene": "school",
-   "art": "@lucky @pu ~👋",
+   "art": "👦🏾 👧 ~👋",
    "lines": [
     {
-     "who": "pu",
-     "en": "Hi, Lucky!",
-     "vi": "Chào Lucky!",
+     "who": "sam",
+     "en": "Hi, Leo!",
+     "vi": "Chào Leo!",
      "audio": "audio/l05.mp3"
     },
     {
-     "who": "sam",
-     "en": "Hi, Pu!",
-     "vi": "Chào Pu!",
+     "who": "pu",
+     "en": "Hi, Lan!",
+     "vi": "Chào Lan!",
      "audio": "audio/l06.mp3"
     }
    ]
   },
   {
    "scene": "school",
-   "art": "👩‍🏫 ~😊 @pu ~😊 @lucky ~😊",
+   "art": "👩‍🏫 ~😊 👧 ~😊 👦🏾 ~😊",
    "lines": [
     {
      "who": "narrator",
@@ -129,8 +129,8 @@
   {
    "id": "h-hello-q1",
    "type": "choice",
-   "prompt": "What does Pu say to Grandma?",
-   "promptVi": "Pu nói gì với bà?",
+   "prompt": "What does Lan say to Grandma?",
+   "promptVi": "Lan nói gì với bà?",
    "img": "👵",
    "audio": "audio/q1.mp3",
    "choices": [
@@ -149,8 +149,8 @@
   {
    "id": "h-hello-q2",
    "type": "choice",
-   "prompt": "Who does Pu see at school?",
-   "promptVi": "Pu gặp ai ở trường?",
+   "prompt": "Who does Lan see at school?",
+   "promptVi": "Lan gặp ai ở trường?",
    "img": "🏫",
    "audio": "audio/q2.mp3",
    "choices": [

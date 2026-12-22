@@ -222,7 +222,9 @@
  ],
  "patterns": [
   "I want some ___.",
-  "Can I have some ___?"
+  "Can I have some ___?",
+  "Pass me the ___, please. – Here you are.",
+  "I like ___."
  ],
  "review": "Cùng con chuẩn bị bữa sáng: hỏi \"What do you want?\" để con đáp \"I want some jam.\" hoặc xin đồ bằng \"Can I have some juice?\" Chỉ đồ dùng trong bếp (bát, thìa, đũa, nồi) và nhờ con gọi tên bằng tiếng Anh.",
  "steps": [
@@ -773,6 +775,38 @@
      "audio": "audio/s5.mp3",
      "say": "The noodles are in the pot.",
      "promptVi": "Nói: Mì ở trong nồi"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🍯",
+     "audio": "audio/s6.mp3",
+     "say": "Pass me the jam, please.",
+     "promptVi": "Nhờ: Đưa giúp mình hũ mứt"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🤲",
+     "audio": "audio/s7.mp3",
+     "say": "Here you are.",
+     "promptVi": "Đáp: Của bạn đây"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🧃",
+     "audio": "audio/s8.mp3",
+     "say": "I like juice.",
+     "promptVi": "Nói: Mình thích nước ép"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🍮",
+     "audio": "audio/s9.mp3",
+     "say": "I like jelly.",
+     "promptVi": "Nói: Mình thích thạch"
     }
    ]
   },
@@ -990,6 +1024,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "bread",
+       "img": "🍞",
+       "audio": "audio/w-bread.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the bread!",
+        "audio": "audio/find-the-bread.mp3"
+       }
+      },
+      {
+       "word": "cheese",
+       "img": "🧀",
+       "audio": "audio/w-cheese.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the cheese!",
+        "audio": "audio/find-the-cheese.mp3"
+       }
+      },
+      {
+       "word": "butter",
+       "img": "🧈",
+       "audio": "audio/w-butter.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the butter!",
+        "audio": "audio/find-the-butter.mp3"
+       }
+      },
+      {
+       "word": "strawberry",
+       "img": "🍓",
+       "audio": "audio/w-strawberry.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the strawberry!",
+        "audio": "audio/find-the-strawberry.mp3"
+       }
+      },
+      {
+       "word": "lemon",
+       "img": "🍋",
+       "audio": "audio/w-lemon.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the lemon!",
+        "audio": "audio/find-the-lemon.mp3"
+       }
+      },
+      {
+       "word": "pineapple",
+       "img": "🍍",
+       "audio": "audio/w-pineapple.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the pineapple!",
+        "audio": "audio/find-the-pineapple.mp3"
+       }
+      },
+      {
+       "word": "banana",
+       "img": "🍌",
+       "audio": "audio/w-banana.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the banana!",
+        "audio": "audio/find-the-banana.mp3"
+       }
+      },
+      {
+       "word": "spoon",
+       "img": "🥄",
+       "audio": "audio/w-spoon.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the spoon!",
+        "audio": "audio/find-the-spoon.mp3"
+       }
+      },
+      {
+       "word": "noodles",
+       "img": "🍜",
+       "audio": "audio/w-noodles.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the noodles!",
+        "audio": "audio/find-the-noodles.mp3"
+       }
+      },
+      {
+       "word": "fork",
+       "img": "🍴",
+       "audio": "audio/w-fork.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the fork!",
+        "audio": "audio/find-the-fork.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

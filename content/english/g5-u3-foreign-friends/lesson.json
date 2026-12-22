@@ -177,6 +177,87 @@
    "tags": [
     "friends"
    ]
+  },
+  {
+   "word": "active",
+   "vi": "năng động",
+   "img": "🏃",
+   "audio": "audio/w-active.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "clever",
+   "vi": "thông minh",
+   "img": "🧠",
+   "audio": "audio/w-clever.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "friendly",
+   "vi": "thân thiện",
+   "img": "🤗",
+   "audio": "audio/w-friendly.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "helpful",
+   "vi": "hay giúp đỡ",
+   "img": "🤝",
+   "audio": "audio/w-helpful.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Spanish",
+   "vi": "người Tây Ban Nha",
+   "img": "🇪🇸",
+   "audio": "audio/w-spanish.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "German",
+   "vi": "người Đức",
+   "img": "🇩🇪",
+   "audio": "audio/w-german.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "Indian",
+   "vi": "người Ấn Độ",
+   "img": "🇮🇳",
+   "audio": "audio/w-indian.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "Russian",
+   "vi": "người Nga",
+   "img": "🇷🇺",
+   "audio": "audio/w-russian.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "Brazilian",
+   "vi": "người Bra-xin",
+   "img": "🇧🇷",
+   "audio": "audio/w-brazilian.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -200,6 +281,20 @@
    "vi": "Kết bạn",
    "img": "✉️",
    "audio": "audio/k-making-friends.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -344,6 +439,85 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏃"
+       },
+       "right": "active",
+       "audio": "audio/w-active.mp3"
+      },
+      {
+       "left": {
+        "img": "🧠"
+       },
+       "right": "clever",
+       "audio": "audio/w-clever.mp3"
+      },
+      {
+       "left": {
+        "img": "🤗"
+       },
+       "right": "friendly",
+       "audio": "audio/w-friendly.mp3"
+      },
+      {
+       "left": {
+        "img": "🤝"
+       },
+       "right": "helpful",
+       "audio": "audio/w-helpful.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🇪🇸"
+       },
+       "right": "Spanish",
+       "audio": "audio/w-spanish.mp3"
+      },
+      {
+       "left": {
+        "img": "🇩🇪"
+       },
+       "right": "German",
+       "audio": "audio/w-german.mp3"
+      },
+      {
+       "left": {
+        "img": "🇮🇳"
+       },
+       "right": "Indian",
+       "audio": "audio/w-indian.mp3"
+      },
+      {
+       "left": {
+        "img": "🇷🇺"
+       },
+       "right": "Russian",
+       "audio": "audio/w-russian.mp3"
+      },
+      {
+       "left": {
+        "img": "🇧🇷"
+       },
+       "right": "Brazilian",
+       "audio": "audio/w-brazilian.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-asia",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -351,10 +525,10 @@
      "audio": "audio/w-vietnamese.mp3",
      "choices": [
       {
-       "img": "🇹🇭"
+       "img": "🇦🇺"
       },
       {
-       "img": "🇦🇺"
+       "img": "📧"
       },
       {
        "img": "🇻🇳"
@@ -367,16 +541,16 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-italian.mp3",
+     "audio": "audio/w-french.mp3",
      "choices": [
       {
-       "img": "🇮🇹"
+       "img": "🇫🇷"
       },
       {
-       "img": "🇬🇧"
+       "img": "🇨🇦"
       },
       {
-       "img": "🇹🇭"
+       "img": "✉️"
       }
      ],
      "answer": 0
@@ -386,19 +560,57 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-nationality.mp3",
+     "audio": "audio/w-language.mp3",
      "choices": [
       {
-       "img": "📹"
+       "img": "🇪🇸"
       },
       {
-       "img": "🇮🇹"
+       "img": "🇰🇷"
       },
       {
-       "img": "🛂"
+       "img": "🗣️"
       }
      ],
      "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-helpful.mp3",
+     "choices": [
+      {
+       "img": "🤝"
+      },
+      {
+       "img": "🛂"
+      },
+      {
+       "img": "✉️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-brazilian.mp3",
+     "choices": [
+      {
+       "img": "🇧🇷"
+      },
+      {
+       "img": "🗣️"
+      },
+      {
+       "img": "📹"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -522,16 +734,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🇫🇷"
+      },
+      {
        "img": "🇮🇹"
       },
       {
        "img": "🇨🇦"
-      },
-      {
-       "img": "🇫🇷"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -544,10 +756,10 @@
        "img": "💌"
       },
       {
-       "img": "🎁"
+       "img": "📧"
       },
       {
-       "img": "📧"
+       "img": "🎁"
       }
      ],
      "answer": 0
@@ -560,16 +772,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🇨🇳"
-      },
-      {
        "img": "🇨🇦"
       },
       {
        "img": "🇺🇸"
+      },
+      {
+       "img": "🇨🇳"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -579,16 +791,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🎁"
-      },
-      {
        "img": "✉️"
       },
       {
        "img": "📹"
+      },
+      {
+       "img": "🎁"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -598,10 +810,10 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🇬🇧"
+       "img": "🇮🇹"
       },
       {
-       "img": "🇮🇹"
+       "img": "🇬🇧"
       },
       {
        "img": "🇲🇾"
@@ -725,15 +937,15 @@
      "audio": "audio/p-vietnamese.mp3",
      "choices": [
       {
-       "img": "🇻🇳",
-       "text": "Vietnamese"
-      },
-      {
        "img": "🇦🇺",
        "text": "Australian"
+      },
+      {
+       "img": "🇻🇳",
+       "text": "Vietnamese"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -761,15 +973,15 @@
      "audio": "audio/p-malaysian.mp3",
      "choices": [
       {
-       "img": "🇲🇾",
-       "text": "Malaysian"
-      },
-      {
        "img": "🇻🇳",
        "text": "Vietnamese"
+      },
+      {
+       "img": "🇲🇾",
+       "text": "Malaysian"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -844,6 +1056,321 @@
      "audio": "audio/s6.mp3",
      "say": "I send an email every week.",
      "promptVi": "Nói: Mình gửi thư điện tử mỗi tuần"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "✉️🇪🇸",
+     "audio": "audio/s7.mp3",
+     "say": "Is your pen pal Spanish?",
+     "promptVi": "Hỏi: Bạn qua thư của bạn là người Tây Ban Nha à?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🇮🇳",
+     "audio": "audio/s8.mp3",
+     "say": "No, she's Indian.",
+     "promptVi": "Trả lời: Không, bạn ấy là người Ấn Độ"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What nationality are you?",
+     "promptVi": "Bạn là người nước nào?",
+     "say": "I'm Vietnamese.",
+     "accept": [
+      "I'm from Vietnam.",
+      "I'm a Vietnamese pupil."
+     ],
+     "frame": "I'm ___.",
+     "bank": [
+      "Vietnamese",
+      "from Vietnam",
+      "a Vietnamese pupil"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What's your friend like?",
+     "promptVi": "Bạn của con là người thế nào?",
+     "say": "My friend is friendly.",
+     "accept": [
+      "My friend is kind.",
+      "My friend is clever.",
+      "My friend is funny.",
+      "My friend is shy.",
+      "My friend is helpful."
+     ],
+     "frame": "My friend is ___.",
+     "bank": [
+      "friendly",
+      "kind",
+      "clever",
+      "funny",
+      "shy",
+      "helpful"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "\"who\" (người mà) dùng để nói thêm về một người.",
+     "title": "Who",
+     "img": "🌏",
+     "sentences": [
+      {
+       "text": "I have a friend who is from Japan.",
+       "vi": "Mình có một người bạn đến từ Nhật.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "She is the girl who speaks English.",
+       "vi": "Bạn ấy là cô bé nói tiếng Anh.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "He is a boy who likes football.",
+       "vi": "Cậu ấy là cậu bé thích bóng đá.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I have a friend ___ is Korean.",
+     "choices": [
+      "what",
+      "who",
+      "where"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Tom is the boy ___ can speak Thai.",
+     "choices": [
+      "who",
+      "which",
+      "when"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She has a brother who ___ to draw.",
+     "choices": [
+      "like",
+      "liking",
+      "likes"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Who is the girl ___ is singing?",
+     "choices": [
+      "who",
+      "she",
+      "her"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "have",
+      "a",
+      "friend",
+      "who",
+      "likes",
+      "football."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Who",
+      "is",
+      "the",
+      "boy?"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Vy and Long",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hi, Long! Who is that boy in the photo?",
+       "vi": "Chào Long! Bạn trai trong ảnh là ai thế?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "He's my pen pal, Vy. His name is Hiro.",
+       "vi": "Bạn qua thư của mình đó Vy. Bạn ấy tên Hiro.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What nationality is he?",
+       "vi": "Bạn ấy là người nước nào?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "He's Japanese.",
+       "vi": "Bạn ấy là người Nhật.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "What's he like?",
+       "vi": "Bạn ấy là người thế nào?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "He's kind and clever.",
+       "vi": "Bạn ấy tốt bụng và thông minh.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "My pen pal is Canadian. She sends me postcards.",
+       "vi": "Bạn qua thư của mình là người Canada. Bạn ấy gửi bưu thiếp cho mình.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Cool! I send Hiro an email every week, Vy.",
+       "vi": "Hay quá! Tuần nào mình cũng gửi thư điện tử cho Hiro, Vy ạ.",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What nationality is Hiro?",
+     "promptVi": "Hiro là người nước nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Korean"
+      },
+      {
+       "text": "Japanese"
+      },
+      {
+       "text": "Chinese"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What's Hiro like?",
+     "promptVi": "Hiro là người thế nào?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Kind and clever."
+      },
+      {
+       "text": "Shy and quiet."
+      },
+      {
+       "text": "Funny and active."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What does Vy's pen pal send her?",
+     "promptVi": "Bạn qua thư của Vy gửi gì cho Vy?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Emails"
+      },
+      {
+       "text": "Souvenirs"
+      },
+      {
+       "text": "Postcards"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1113,6 +1640,56 @@
      "frame": "I can speak one foreign ___: English.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "Vietnamese",
+     "vi": "Mình là người ...",
+     "frame": "I'm ___.",
+     "accept": [
+      "Vietnamese",
+      "friendly",
+      "kind",
+      "funny"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "Vietnamese",
+     "vi": "Mình thích đồ ăn ...",
+     "frame": "I like ___ food.",
+     "accept": [
+      "Vietnamese",
+      "Japanese",
+      "Chinese",
+      "Korean",
+      "Thai",
+      "Italian"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "an email",
+     "vi": "Mình có thể gửi bạn mình ...",
+     "frame": "I can send my friend ___.",
+     "accept": [
+      "an email",
+      "a postcard",
+      "a souvenir",
+      "a photo"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

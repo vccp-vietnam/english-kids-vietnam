@@ -256,7 +256,9 @@
  ],
  "patterns": [
   "I'm flying a kite.",
-  "Look at the ___."
+  "Look at the ___.",
+  "Is he ___ing? – Yes, he is.",
+  "Is she ___ing? – Yes, she is."
  ],
  "review": "Ra sân chơi cùng con, chơi \"Look at the ___!\" để con chỉ và gọi tên cây, hoa, côn trùng, đồ chơi. Khi chơi diều hoặc đá bóng, nhờ con nói \"I'm flying a kite.\" hay \"Kick the ball!\"",
  "steps": [
@@ -855,6 +857,22 @@
      "audio": "audio/s5.mp3",
      "say": "I have an umbrella.",
      "promptVi": "Nói: Mình có cái ô"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🪁",
+     "audio": "audio/s6.mp3",
+     "say": "Is he flying a kite? Yes, he is.",
+     "promptVi": "Nói: Bạn trai đang thả diều phải không? Đúng vậy"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🚲",
+     "audio": "audio/s7.mp3",
+     "say": "Is she riding a bike? Yes, she is.",
+     "promptVi": "Nói: Bạn gái đang đạp xe phải không? Đúng vậy"
     }
    ]
   },
@@ -1072,6 +1090,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "tree",
+       "img": "🌳",
+       "audio": "audio/w-tree.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the tree!",
+        "audio": "audio/find-the-tree.mp3"
+       }
+      },
+      {
+       "word": "kitten",
+       "img": "🐱",
+       "audio": "audio/w-kitten.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the kitten!",
+        "audio": "audio/find-the-kitten.mp3"
+       }
+      },
+      {
+       "word": "puppy",
+       "img": "🐶",
+       "audio": "audio/w-puppy.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the puppy!",
+        "audio": "audio/find-the-puppy.mp3"
+       }
+      },
+      {
+       "word": "butterfly",
+       "img": "🦋",
+       "audio": "audio/w-butterfly.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the butterfly!",
+        "audio": "audio/find-the-butterfly.mp3"
+       }
+      },
+      {
+       "word": "bee",
+       "img": "🐝",
+       "audio": "audio/w-bee.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the bee!",
+        "audio": "audio/find-the-bee.mp3"
+       }
+      },
+      {
+       "word": "frog",
+       "img": "🐸",
+       "audio": "audio/w-frog.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the frog!",
+        "audio": "audio/find-the-frog.mp3"
+       }
+      },
+      {
+       "word": "snail",
+       "img": "🐌",
+       "audio": "audio/w-snail.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the snail!",
+        "audio": "audio/find-the-snail.mp3"
+       }
+      },
+      {
+       "word": "kite",
+       "img": "🪁",
+       "audio": "audio/w-kite.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the kite!",
+        "audio": "audio/find-the-kite.mp3"
+       }
+      },
+      {
+       "word": "ball",
+       "img": "⚽",
+       "audio": "audio/w-ball.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the ball!",
+        "audio": "audio/find-the-ball.mp3"
+       }
+      },
+      {
+       "word": "bucket",
+       "img": "🪣",
+       "audio": "audio/w-bucket.mp3",
+       "x": 255,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the bucket!",
+        "audio": "audio/find-the-bucket.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

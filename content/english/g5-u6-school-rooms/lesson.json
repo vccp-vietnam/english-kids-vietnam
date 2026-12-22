@@ -222,6 +222,60 @@
    "tags": [
     "near"
    ]
+  },
+  {
+   "word": "go past",
+   "vi": "đi ngang qua",
+   "img": "⏩",
+   "audio": "audio/w-go-past.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "changing room",
+   "vi": "phòng thay đồ",
+   "img": "🎽",
+   "audio": "audio/w-changing-room.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "security room",
+   "vi": "phòng bảo vệ",
+   "img": "💂",
+   "audio": "audio/w-security-room.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "broadcasting room",
+   "vi": "phòng phát thanh",
+   "img": "🎙️",
+   "audio": "audio/w-broadcasting-room.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "chemistry lab",
+   "vi": "phòng thí nghiệm hóa",
+   "img": "⚗️",
+   "audio": "audio/w-chemistry-lab.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "dance studio",
+   "vi": "phòng tập múa",
+   "img": "🩰",
+   "audio": "audio/w-dance-studio.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -252,11 +306,26 @@
    "vi": "Ở vị trí nào?",
    "img": "📍",
    "audio": "audio/k-where-exactly.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
   "Where's the ___? – It's on the ___ floor.",
-  "Go along the corridor. Turn left / right."
+  "Go along the corridor. Turn left / right.",
+  "Could you tell me the way to the ___, please?"
  ],
  "review": "Nhờ con vẽ sơ đồ trường và chỉ đường: \"The library is on the first floor. Go straight, turn left.\"",
  "steps": [
@@ -432,6 +501,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎽"
+       },
+       "right": "changing room",
+       "audio": "audio/w-changing-room.mp3"
+      },
+      {
+       "left": {
+        "img": "💂"
+       },
+       "right": "security room",
+       "audio": "audio/w-security-room.mp3"
+      },
+      {
+       "left": {
+        "img": "🎙️"
+       },
+       "right": "broadcasting room",
+       "audio": "audio/w-broadcasting-room.mp3"
+      },
+      {
+       "left": {
+        "img": "⚗️"
+       },
+       "right": "chemistry lab",
+       "audio": "audio/w-chemistry-lab.mp3"
+      },
+      {
+       "left": {
+        "img": "🩰"
+       },
+       "right": "dance studio",
+       "audio": "audio/w-dance-studio.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-rm",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -439,16 +551,16 @@
      "audio": "audio/w-dining-hall.mp3",
      "choices": [
       {
+       "img": "🩰"
+      },
+      {
        "img": "🍽️"
       },
       {
-       "img": "🚪"
-      },
-      {
-       "img": "0️⃣"
+       "img": "🎭"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-fl",
@@ -458,35 +570,35 @@
      "audio": "audio/w-top-floor.mp3",
      "choices": [
       {
+       "img": "↔️"
+      },
+      {
+       "img": "🏥"
+      },
+      {
        "img": "🔝"
-      },
-      {
-       "img": "🚶"
-      },
-      {
-       "img": "🆚"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-way",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-turn-right.mp3",
+     "audio": "audio/w-upstairs.mp3",
      "choices": [
       {
-       "img": "👩‍🏫"
+       "img": "🔼"
       },
       {
-       "img": "↔️"
+       "img": "0️⃣"
       },
       {
-       "img": "➡️"
+       "img": "🔽"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-near",
@@ -499,13 +611,51 @@
        "img": "🧲"
       },
       {
-       "img": "🔬"
+       "img": "🚶"
       },
       {
-       "img": "↔️"
+       "img": "👩‍🏫"
       }
      ],
      "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-go-past.mp3",
+     "choices": [
+      {
+       "img": "➡️"
+      },
+      {
+       "img": "💂"
+      },
+      {
+       "img": "⏩"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-dance-studio.mp3",
+     "choices": [
+      {
+       "img": "🎙️"
+      },
+      {
+       "img": "🩰"
+      },
+      {
+       "img": "⬆️"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -632,13 +782,13 @@
        "img": "🎭"
       },
       {
-       "img": "🍽️"
+       "img": "📦"
       },
       {
-       "img": "📦"
+       "img": "🍽️"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -648,16 +798,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🍽️"
+       "img": "🔬"
       },
       {
        "img": "🏥"
       },
       {
-       "img": "🔬"
+       "img": "🍽️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -670,13 +820,13 @@
        "img": "🔽"
       },
       {
-       "img": "🔼"
+       "img": "⬅️"
       },
       {
-       "img": "⬅️"
+       "img": "🔼"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -686,16 +836,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🏥"
+      },
+      {
        "img": "🧑‍💼"
       },
       {
        "img": "📦"
-      },
-      {
-       "img": "🏥"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -813,15 +963,15 @@
      "audio": "audio/p-first.mp3",
      "choices": [
       {
-       "img": "1️⃣",
-       "text": "first"
-      },
-      {
        "img": "☝️",
        "text": "one"
+      },
+      {
+       "img": "1️⃣",
+       "text": "first"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -831,15 +981,15 @@
      "audio": "audio/p-second.mp3",
      "choices": [
       {
-       "img": "✌️",
-       "text": "two"
-      },
-      {
        "img": "2️⃣",
        "text": "second"
+      },
+      {
+       "img": "✌️",
+       "text": "two"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -950,6 +1100,337 @@
      "audio": "audio/s6.mp3",
      "say": "My class is near the science lab.",
      "promptVi": "Nói: Lớp mình gần phòng thí nghiệm"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🔬",
+     "audio": "audio/s7.mp3",
+     "say": "Could you tell me the way to the science lab, please?",
+     "promptVi": "Hỏi: Chỉ giúp mình đường đến phòng thí nghiệm?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "⬆️⬅️",
+     "audio": "audio/s8.mp3",
+     "say": "Go straight and turn left.",
+     "promptVi": "Trả lời: Đi thẳng rồi rẽ trái"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🩰",
+     "audio": "audio/s9.mp3",
+     "say": "Where's the dance studio?",
+     "promptVi": "Hỏi: Phòng tập múa ở đâu?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🎽",
+     "audio": "audio/s10.mp3",
+     "say": "It's next to the changing room.",
+     "promptVi": "Trả lời: Ở cạnh phòng thay đồ"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Which floor is your classroom on?",
+     "promptVi": "Lớp bạn ở tầng mấy?",
+     "say": "It's on the ground floor.",
+     "accept": [
+      "It's on the first floor.",
+      "It's on the second floor.",
+      "It's on the third floor.",
+      "It's on the top floor."
+     ],
+     "frame": "It's on the ___ floor.",
+     "bank": [
+      "ground",
+      "first",
+      "second",
+      "third",
+      "top"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What is near your classroom?",
+     "promptVi": "Gần lớp bạn có gì?",
+     "say": "The staff room is near my classroom.",
+     "accept": [
+      "The science lab is near my classroom.",
+      "The nurse's office is near my classroom.",
+      "The principal's office is near my classroom.",
+      "The storeroom is near my classroom."
+     ],
+     "frame": "The ___ is near my classroom.",
+     "bank": [
+      "staff room",
+      "science lab",
+      "nurse's office",
+      "principal's office",
+      "storeroom"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Câu chỉ đường bắt đầu bằng động từ: Go, Turn, Walk. past = đi qua.",
+     "title": "Chỉ đường",
+     "img": "🧭",
+     "sentences": [
+      {
+       "text": "Go along the corridor.",
+       "vi": "Đi dọc hành lang.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "Turn left at the library.",
+       "vi": "Rẽ trái ở thư viện.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "Walk past the science lab.",
+       "vi": "Đi qua phòng thí nghiệm.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ along the corridor.",
+     "choices": [
+      "Going",
+      "Go",
+      "Goes"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ right at the stairs.",
+     "choices": [
+      "Turn",
+      "Turns",
+      "Turning"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Walk ___ the staff room. (đi qua)",
+     "choices": [
+      "to",
+      "passing",
+      "past"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The library is ___ the second floor.",
+     "choices": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Go",
+      "along",
+      "the",
+      "corridor."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Turn",
+      "left",
+      "at",
+      "the",
+      "library."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Thu and Bao",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hi, Bao! Where's the music room?",
+       "vi": "Chào Bảo! Phòng âm nhạc ở đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's on the second floor, Thu.",
+       "vi": "Nó ở tầng hai, Thu ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "How can I get there?",
+       "vi": "Mình đến đó thế nào?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Go upstairs and turn right.",
+       "vi": "Đi lên cầu thang rồi rẽ phải.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "Is it next to the science lab?",
+       "vi": "Nó cạnh phòng thí nghiệm khoa học à?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "No, it's opposite the science lab.",
+       "vi": "Không, nó đối diện phòng thí nghiệm khoa học.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "And where's the storeroom?",
+       "vi": "Còn nhà kho ở đâu?",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "It's on the ground floor, behind the dining hall.",
+       "vi": "Ở tầng trệt, phía sau phòng ăn.",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Which floor is the music room on?",
+     "promptVi": "Phòng âm nhạc ở tầng mấy?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The first floor."
+      },
+      {
+       "text": "The second floor."
+      },
+      {
+       "text": "The third floor."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Where is the music room?",
+     "promptVi": "Phòng âm nhạc ở đâu?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Opposite the science lab."
+      },
+      {
+       "text": "Next to the science lab."
+      },
+      {
+       "text": "Behind the dining hall."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Where is the storeroom?",
+     "promptVi": "Nhà kho ở đâu?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "On the top floor."
+      },
+      {
+       "text": "On the second floor."
+      },
+      {
+       "text": "On the ground floor."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1197,6 +1678,57 @@
      "frame": "My desk is ___ Nam's desk and Mai's desk.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "ground",
+     "vi": "Lớp mình ở tầng ...",
+     "frame": "My classroom is on the ___ floor.",
+     "accept": [
+      "ground",
+      "first",
+      "second",
+      "third",
+      "top"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "science lab",
+     "vi": "Lớp mình gần ...",
+     "frame": "My classroom is near the ___.",
+     "accept": [
+      "science lab",
+      "staff room",
+      "assembly hall",
+      "dining hall",
+      "storeroom"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "science lab",
+     "vi": "Mình thích ...",
+     "frame": "I like the ___.",
+     "accept": [
+      "science lab",
+      "assembly hall",
+      "dining hall",
+      "music room",
+      "art room"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

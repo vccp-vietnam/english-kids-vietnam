@@ -72,7 +72,7 @@
   },
   {
    "word": "boy",
-   "vi": "bạn trai",
+   "vi": "bé trai",
    "img": "👦",
    "audio": "audio/w-boy.mp3",
    "tags": [
@@ -81,7 +81,7 @@
   },
   {
    "word": "girl",
-   "vi": "bạn gái",
+   "vi": "bé gái",
    "img": "👧",
    "audio": "audio/w-girl.mp3",
    "tags": [
@@ -275,7 +275,9 @@
  "patterns": [
   "Run to the bus!",
   "I see a ___.",
-  "Wait for the bus."
+  "Wait for the bus.",
+  "He's running.",
+  "She's running."
  ],
  "review": "Ngồi chờ xe cùng con, chỉ \"bus, truck, car, taxi, bike\" để con gọi tên; hỏi \"Who is this?\" để con nói \"A boy! A woman!\". Chơi \"Run!\" và \"Stop!\" như trò đèn xanh đèn đỏ.",
  "steps": [
@@ -881,6 +883,22 @@
      "audio": "audio/s5.mp3",
      "say": "One ticket, please.",
      "promptVi": "Nói: Cho mình một vé"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🏃",
+     "audio": "audio/s6.mp3",
+     "say": "He's running.",
+     "promptVi": "Nói: Bạn trai đang chạy"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🏃‍♀️",
+     "audio": "audio/s7.mp3",
+     "say": "She's running.",
+     "promptVi": "Nói: Bạn gái đang chạy"
     }
    ]
   },
@@ -942,6 +960,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "street",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "sun",
+       "img": "☀️",
+       "audio": "audio/w-sun.mp3",
+       "x": 300,
+       "y": 55,
+       "size": 62,
+       "ask": {
+        "text": "Find the sun!",
+        "audio": "audio/find-the-sun.mp3"
+       }
+      },
+      {
+       "word": "grandma",
+       "img": "👵",
+       "audio": "audio/w-grandma.mp3",
+       "x": 60,
+       "y": 168,
+       "size": 62,
+       "ask": {
+        "text": "Find the grandma!",
+        "audio": "audio/find-the-grandma.mp3"
+       }
+      },
+      {
+       "word": "boy",
+       "img": "👦",
+       "audio": "audio/w-boy.mp3",
+       "x": 180,
+       "y": 164,
+       "size": 62,
+       "ask": {
+        "text": "Find the boy!",
+        "audio": "audio/find-the-boy.mp3"
+       }
+      },
+      {
+       "word": "girl",
+       "img": "👧",
+       "audio": "audio/w-girl.mp3",
+       "x": 300,
+       "y": 168,
+       "size": 62,
+       "ask": {
+        "text": "Find the girl!",
+        "audio": "audio/find-the-girl.mp3"
+       }
+      },
+      {
+       "word": "bus",
+       "img": "🚌",
+       "audio": "audio/w-bus.mp3",
+       "x": 75,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the bus!",
+        "audio": "audio/find-the-bus.mp3"
+       }
+      },
+      {
+       "word": "truck",
+       "img": "🚚",
+       "audio": "audio/w-truck.mp3",
+       "x": 200,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the truck!",
+        "audio": "audio/find-the-truck.mp3"
+       }
+      },
+      {
+       "word": "taxi",
+       "img": "🚕",
+       "audio": "audio/w-taxi.mp3",
+       "x": 312,
+       "y": 282,
+       "size": 62,
+       "ask": {
+        "text": "Find the taxi!",
+        "audio": "audio/find-the-taxi.mp3"
+       }
+      },
+      {
+       "word": "bike",
+       "img": "🚲",
+       "audio": "audio/w-bike.mp3",
+       "x": 60,
+       "y": 380,
+       "size": 62,
+       "ask": {
+        "text": "Find the bike!",
+        "audio": "audio/find-the-bike.mp3"
+       }
+      },
+      {
+       "word": "motorbike",
+       "img": "🏍️",
+       "audio": "audio/w-motorbike.mp3",
+       "x": 180,
+       "y": 384,
+       "size": 62,
+       "ask": {
+        "text": "Find the motorbike!",
+        "audio": "audio/find-the-motorbike.mp3"
+       }
+      },
+      {
+       "word": "train",
+       "img": "🚆",
+       "audio": "audio/w-train.mp3",
+       "x": 300,
+       "y": 380,
+       "size": 62,
+       "ask": {
+        "text": "Find the train!",
+        "audio": "audio/find-the-train.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

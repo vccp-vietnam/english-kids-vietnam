@@ -5,6 +5,7 @@ import * as Audio from '../m02-audio';
 import { listPacks, fileUrl } from '../m04-packs';
 import { Runner, shuffle, isEmoji, type Activity } from '../m06-games';
 import type { Child } from '../m07-profiles';
+import { findFromCards } from './find';
 import { listCards, dueCards, saveReview, stats, ymd, MASTERED, type Card } from './vocab';
 import '../../ui/kit.css';
 import '../../ui/play.css';
@@ -66,7 +67,7 @@ export function DailyReview(p: { child: Child; onExit: () => void; day?: string 
       <div class="play">
         <div class="done-scr glass" style={{ borderRadius: '28px' }}>
           <div style={{ fontSize: '72px' }}>📒</div>
-          <h2 style={{ fontSize: '30px', color: 'var(--glow)' }}>{end.right === end.total ? 'Perfect!' : 'Well done!'}</h2>
+          <h2 style={{ fontSize: '30px', color: 'var(--glow-ink)' }}>{end.right === end.total ? 'Perfect!' : 'Well done!'}</h2>
           <p style={{ fontSize: '20px' }}>✅ {end.right} / {end.total} · ⬆️ {end.up}</p>
         </div>
         <button class="btn lime wide" onClick={p.onExit}>OK ➜</button>
@@ -104,15 +105,21 @@ export function VocabBook(p: { child: Child; onReview: () => void; onBack?: () =
   const [tab, setTab] = useState<'all' | 'A' | 'B' | 'C'>('all');
   const [res, setRes] = useState<Card[]>([]);
   useEffect(() => { if (cards) resolveCards(cards).then(setRes); }, [cards]);
+  const [find, setFind] = useState<Activity | null>(null);
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => { if (cards) findFromCards(cards).then(setFind, () => setFind(null)); }, [cards]);
   if (!cards) return null;
   const day = p.day ?? ymd();
   const s = stats(cards, day);
   const list = res.filter((c) => tab === 'all' || c.strand === tab).sort((a, b) => a.box - b.box || a.word.localeCompare(b.word));
+  if (playing && find)
+    return <Runner activities={[find]} level={p.child.level === 'k' ? 'kinder' : 'easy'} showText={['g3', 'g4', 'g5'].includes(p.child.level ?? p.child.grade ?? '')} resolve={(m) => m} guide="pu" title="Find the words" noEnd
+      onExit={() => setPlaying(false)} onFinish={() => { setPlaying(false); findFromCards(cards).then(setFind); }} />;
   return (
     <div class="play">
       <div class="play-top">
         {p.onBack && <button class="xbtn" aria-label="Quay lại" onClick={p.onBack}>←</button>}
-        <h2 style={{ flex: 1, fontSize: '24px', color: 'var(--glow)' }}>📒 My words</h2>
+        <h2 style={{ flex: 1, fontSize: '24px', color: 'var(--glow-ink)' }}>📒 My words</h2>
         <span class="chip">🏆 {s.mastered}/{s.total}</span>
       </div>
       <div class="glass" style={{ padding: '16px', borderRadius: '24px', textAlign: 'center' }}>
@@ -121,6 +128,7 @@ export function VocabBook(p: { child: Child; onReview: () => void; onBack?: () =
           <button class="btn lime wide" style={{ fontSize: '22px' }} onClick={p.onReview}>▶ Review (3 min)</button>
         </> : <p style={{ margin: 0, fontWeight: 800 }}>🎉 No review today. See you tomorrow!</p>}
       </div>
+      {find && <button class="btn wide" style={{ fontSize: '20px' }} onClick={() => { Audio.sfx('cham'); setPlaying(true); }}>🔍 Find it!</button>}
       <div class="seg">
         {(['all', 'A', 'B', 'C'] as const).map((t) => <button class={tab === t ? 'on' : ''} onClick={() => setTab(t)}>{t === 'all' ? '⭐ All' : STRAND[t]}</button>)}
       </div>

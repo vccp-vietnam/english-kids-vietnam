@@ -117,7 +117,7 @@
   },
   {
    "word": "boy",
-   "vi": "bạn trai",
+   "vi": "bạn nam",
    "img": "👦",
    "audio": "audio/w-boy.mp3",
    "tags": [
@@ -126,7 +126,7 @@
   },
   {
    "word": "girl",
-   "vi": "bạn gái",
+   "vi": "bạn nữ",
    "img": "👧",
    "audio": "audio/w-girl.mp3",
    "tags": [
@@ -204,6 +204,69 @@
    "tags": [
     "travel"
    ]
+  },
+  {
+   "word": "Singapore",
+   "vi": "nước Xin-ga-po",
+   "img": "🇸🇬",
+   "audio": "audio/w-singapore.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "best friend",
+   "vi": "bạn thân",
+   "img": "🤗",
+   "audio": "audio/w-best-friend.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "world",
+   "vi": "thế giới",
+   "img": "🌎",
+   "audio": "audio/w-world.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "castle",
+   "vi": "lâu đài",
+   "img": "🏰",
+   "audio": "audio/w-castle.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "sushi",
+   "vi": "món su-si",
+   "img": "🍣",
+   "audio": "audio/w-sushi.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "kimono",
+   "vi": "áo ki-mô-nô",
+   "img": "👘",
+   "audio": "audio/w-kimono.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "Statue of Liberty",
+   "vi": "tượng Nữ thần Tự do",
+   "img": "🗽",
+   "audio": "audio/w-statue-of-liberty.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -234,6 +297,20 @@
    "vi": "Du lịch",
    "img": "🧳",
    "audio": "audio/k-travel.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -414,6 +491,64 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🤗"
+       },
+       "right": "best friend",
+       "audio": "audio/w-best-friend.mp3"
+      },
+      {
+       "left": {
+        "img": "🌎"
+       },
+       "right": "world",
+       "audio": "audio/w-world.mp3"
+      },
+      {
+       "left": {
+        "img": "🏰"
+       },
+       "right": "castle",
+       "audio": "audio/w-castle.mp3"
+      },
+      {
+       "left": {
+        "img": "🍣"
+       },
+       "right": "sushi",
+       "audio": "audio/w-sushi.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👘"
+       },
+       "right": "kimono",
+       "audio": "audio/w-kimono.mp3"
+      },
+      {
+       "left": {
+        "img": "🗽"
+       },
+       "right": "Statue of Liberty",
+       "audio": "audio/w-statue-of-liberty.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-asia",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -421,16 +556,16 @@
      "audio": "audio/w-china.mp3",
      "choices": [
       {
-       "img": "🇦🇺"
-      },
-      {
-       "img": "🇲🇾"
+       "img": "👦"
       },
       {
        "img": "🇨🇳"
+      },
+      {
+       "img": "🌎"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-world",
@@ -440,16 +575,16 @@
      "audio": "audio/w-italy.mp3",
      "choices": [
       {
-       "img": "🚩"
+       "img": "🇨🇦"
+      },
+      {
+       "img": "🇺🇸"
       },
       {
        "img": "🇮🇹"
-      },
-      {
-       "img": "👦"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-people",
@@ -465,7 +600,7 @@
        "img": "🇻🇳"
       },
       {
-       "img": "🇨🇳"
+       "img": "🗺️"
       }
      ],
      "answer": 0
@@ -478,16 +613,54 @@
      "audio": "audio/w-passport.mp3",
      "choices": [
       {
-       "img": "🇯🇵"
-      },
-      {
-       "img": "🇨🇳"
-      },
-      {
        "img": "🛂"
+      },
+      {
+       "img": "🧑‍🤝‍🧑"
+      },
+      {
+       "img": "🇲🇾"
       }
      ],
-     "answer": 2
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-singapore.mp3",
+     "choices": [
+      {
+       "img": "🇸🇬"
+      },
+      {
+       "img": "🧑‍🏫"
+      },
+      {
+       "img": "🇻🇳"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-kimono.mp3",
+     "choices": [
+      {
+       "img": "🌎"
+      },
+      {
+       "img": "👘"
+      },
+      {
+       "img": "🇺🇸"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -611,16 +784,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🇹🇭"
+       "img": "🇲🇾"
       },
       {
        "img": "🇻🇳"
       },
       {
-       "img": "🇲🇾"
+       "img": "🇹🇭"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -649,16 +822,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🇬🇧"
-      },
-      {
        "img": "🇦🇺"
       },
       {
        "img": "🇺🇸"
+      },
+      {
+       "img": "🇬🇧"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -668,16 +841,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🌐"
+      },
+      {
        "img": "🗺️"
       },
       {
        "img": "🚩"
-      },
-      {
-       "img": "🌐"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -690,10 +863,10 @@
        "img": "🛂"
       },
       {
-       "img": "🎫"
+       "img": "✈️"
       },
       {
-       "img": "✈️"
+       "img": "🎫"
       }
      ],
      "answer": 0
@@ -791,15 +964,15 @@
      "audio": "audio/p-thailand.mp3",
      "choices": [
       {
-       "img": "🇯🇵",
-       "text": "Japan"
-      },
-      {
        "img": "🇹🇭",
        "text": "Thailand"
+      },
+      {
+       "img": "🇯🇵",
+       "text": "Japan"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -809,15 +982,15 @@
      "audio": "audio/p-britain.mp3",
      "choices": [
       {
-       "img": "🇺🇸",
-       "text": "America"
-      },
-      {
        "img": "🇬🇧",
        "text": "Britain"
+      },
+      {
+       "img": "🇺🇸",
+       "text": "America"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -827,15 +1000,15 @@
      "audio": "audio/p-america.mp3",
      "choices": [
       {
-       "img": "🇺🇸",
-       "text": "America"
-      },
-      {
        "img": "🇹🇭",
        "text": "Thailand"
+      },
+      {
+       "img": "🇺🇸",
+       "text": "America"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -928,6 +1101,314 @@
      "audio": "audio/s6.mp3",
      "say": "I like my globe.",
      "promptVi": "Nói: Mình thích quả địa cầu của mình"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🤗🇯🇵",
+     "audio": "audio/s7.mp3",
+     "say": "Is your best friend from Japan?",
+     "promptVi": "Hỏi: Bạn thân của cậu đến từ Nhật Bản à?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🍣",
+     "audio": "audio/s8.mp3",
+     "say": "Yes, she is. She likes sushi.",
+     "promptVi": "Trả lời: Đúng vậy, bạn ấy thích món su-si"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Where are you from?",
+     "promptVi": "Bạn đến từ đâu?",
+     "say": "I'm from Viet Nam.",
+     "accept": [
+      "I'm from Japan.",
+      "I'm from Korea.",
+      "I'm from America.",
+      "I'm from Britain."
+     ],
+     "frame": "I'm from ___.",
+     "bank": [
+      "Viet Nam",
+      "Japan",
+      "Korea",
+      "America",
+      "Britain"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Where's your teacher from?",
+     "promptVi": "Cô giáo của bạn đến từ đâu?",
+     "say": "My teacher is from Viet Nam.",
+     "accept": [
+      "My teacher is from America.",
+      "My teacher is from Britain.",
+      "My teacher is from Australia.",
+      "My teacher is from Canada."
+     ],
+     "frame": "My teacher is from ___.",
+     "bank": [
+      "Viet Nam",
+      "America",
+      "Britain",
+      "Australia",
+      "Canada"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Nói về người khác (he, she): động từ thêm \"s\". I come → He comes.",
+     "title": "He / She comes from",
+     "img": "🌏",
+     "sentences": [
+      {
+       "text": "I come from Viet Nam.",
+       "vi": "Mình đến từ Việt Nam.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "She comes from Japan.",
+       "vi": "Bạn ấy đến từ Nhật Bản.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "He comes from China.",
+       "vi": "Bạn ấy đến từ Trung Quốc.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She ___ from Korea.",
+     "choices": [
+      "come",
+      "comes",
+      "coming"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I ___ from Viet Nam.",
+     "choices": [
+      "come",
+      "comes",
+      "coming"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "He ___ from Thailand.",
+     "choices": [
+      "comes",
+      "come",
+      "to come"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Where ___ she come from?",
+     "choices": [
+      "do",
+      "does",
+      "is"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "My",
+      "friend",
+      "comes",
+      "from",
+      "Japan."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "come",
+      "from",
+      "Viet",
+      "Nam."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Mai and Ken",
+     "img": "🌏",
+     "sentences": [
+      {
+       "text": "Hi, Ken! Where are you from?",
+       "vi": "Chào Ken! Bạn đến từ đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Hi, Mai! I'm from Japan.",
+       "vi": "Chào Mai! Mình đến từ Nhật Bản.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "I'm from Viet Nam. Look at this map.",
+       "vi": "Mình đến từ Việt Nam. Nhìn bản đồ này nhé.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Who's that girl? Where's she from?",
+       "vi": "Bạn gái kia là ai? Bạn ấy đến từ đâu?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "That's Lisa. She's from Australia.",
+       "vi": "Đó là Lisa. Bạn ấy đến từ nước Úc.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "And that boy? Is he from America?",
+       "vi": "Còn bạn trai kia? Bạn ấy đến từ Mỹ à?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "No, he's from Britain. He's my classmate.",
+       "vi": "Không, bạn ấy đến từ Anh. Bạn ấy cùng lớp mình.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where is Ken from?",
+     "promptVi": "Ken đến từ đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Japan"
+      },
+      {
+       "text": "Viet Nam"
+      },
+      {
+       "text": "Britain"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Where is Lisa from?",
+     "promptVi": "Lisa đến từ đâu?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "America"
+      },
+      {
+       "text": "Britain"
+      },
+      {
+       "text": "Australia"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Who is the boy from Britain?",
+     "promptVi": "Bạn trai đến từ Anh là ai?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Ken's friend."
+      },
+      {
+       "text": "Mai's classmate."
+      },
+      {
+       "text": "Lisa's teacher."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1104,7 +1585,7 @@
      "type": "write",
      "mode": "letters",
      "word": "boy",
-     "vi": "bạn trai",
+     "vi": "bạn nam",
      "img": "👦",
      "audio": "audio/w-boy.mp3",
      "prompt": "Spell the word.",
@@ -1115,7 +1596,7 @@
      "type": "write",
      "mode": "letters",
      "word": "girl",
-     "vi": "bạn gái",
+     "vi": "bạn nữ",
      "img": "👧",
      "audio": "audio/w-girl.mp3",
      "prompt": "Spell the word.",
@@ -1197,6 +1678,56 @@
      "frame": "Miss Hoa is our ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "Viet Nam",
+     "vi": "Mình đến từ ...",
+     "frame": "I'm from ___.",
+     "accept": [
+      "Viet Nam",
+      "Japan",
+      "Korea",
+      "America",
+      "Australia"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "Viet Nam",
+     "vi": "Bạn của mình đến từ ...",
+     "frame": "My friend is from ___.",
+     "accept": [
+      "Viet Nam",
+      "Japan",
+      "Thailand",
+      "China",
+      "Korea"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "map",
+     "vi": "Mình có một ...",
+     "frame": "I have a ___.",
+     "accept": [
+      "map",
+      "globe",
+      "flag",
+      "passport"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -1206,6 +1737,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "Viet Nam",
+       "img": "🇻🇳",
+       "audio": "audio/w-viet-nam.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find Viet Nam!",
+        "audio": "audio/find-viet-nam.mp3"
+       }
+      },
+      {
+       "word": "Japan",
+       "img": "🇯🇵",
+       "audio": "audio/w-japan.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find Japan!",
+        "audio": "audio/find-japan.mp3"
+       }
+      },
+      {
+       "word": "Thailand",
+       "img": "🇹🇭",
+       "audio": "audio/w-thailand.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find Thailand!",
+        "audio": "audio/find-thailand.mp3"
+       }
+      },
+      {
+       "word": "China",
+       "img": "🇨🇳",
+       "audio": "audio/w-china.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find China!",
+        "audio": "audio/find-china.mp3"
+       }
+      },
+      {
+       "word": "Korea",
+       "img": "🇰🇷",
+       "audio": "audio/w-korea.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find Korea!",
+        "audio": "audio/find-korea.mp3"
+       }
+      },
+      {
+       "word": "America",
+       "img": "🇺🇸",
+       "audio": "audio/w-america.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find America!",
+        "audio": "audio/find-america.mp3"
+       }
+      },
+      {
+       "word": "Australia",
+       "img": "🇦🇺",
+       "audio": "audio/w-australia.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find Australia!",
+        "audio": "audio/find-australia.mp3"
+       }
+      },
+      {
+       "word": "Canada",
+       "img": "🇨🇦",
+       "audio": "audio/w-canada.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find Canada!",
+        "audio": "audio/find-canada.mp3"
+       }
+      },
+      {
+       "word": "France",
+       "img": "🇫🇷",
+       "audio": "audio/w-france.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find France!",
+        "audio": "audio/find-france.mp3"
+       }
+      },
+      {
+       "word": "Italy",
+       "img": "🇮🇹",
+       "audio": "audio/w-italy.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find Italy!",
+        "audio": "audio/find-italy.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

@@ -126,7 +126,7 @@
   },
   {
    "word": "van",
-   "vi": "xe tải nhỏ",
+   "vi": "xe van",
    "img": "🚐",
    "audio": "audio/w-van.mp3",
    "tags": [
@@ -265,7 +265,9 @@
  ],
  "patterns": [
   "I see a ___.",
-  "They're playing volleyball."
+  "They're playing volleyball.",
+  "This is a ___.",
+  "Can you draw a ___? – Yes, I can. / No, I can't."
  ],
  "review": "Đi dạo khu phố hoặc về quê cùng con, chơi \"I see a ___\" để con gọi tên xe, cầu, chợ, bệnh viện. Hỏi \"What are they playing?\" để con đáp \"They're playing volleyball.\" Cùng gọi tên các loại rau củ khi đi chợ.",
  "steps": [
@@ -871,6 +873,38 @@
      "audio": "audio/s5.mp3",
      "say": "I like my village.",
      "promptVi": "Nói: Mình thích ngôi làng của mình"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🚐",
+     "audio": "audio/s6.mp3",
+     "say": "This is a van.",
+     "promptVi": "Nói: Đây là xe tải nhỏ"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🏺",
+     "audio": "audio/s7.mp3",
+     "say": "This is a vase.",
+     "promptVi": "Nói: Đây là cái bình hoa"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🖍️🚌",
+     "audio": "audio/s8.mp3",
+     "say": "Can you draw a bus?",
+     "promptVi": "Hỏi: Bạn vẽ được xe buýt không?"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s9.mp3",
+     "say": "Yes, I can.",
+     "promptVi": "Trả lời: Được"
     }
    ]
   },
@@ -1052,7 +1086,7 @@
      "type": "write",
      "mode": "type",
      "word": "van",
-     "vi": "xe tải nhỏ",
+     "vi": "xe van",
      "img": "🚐",
      "audio": "audio/w-van.mp3",
      "prompt": "Listen and type.",
@@ -1088,6 +1122,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "cucumber",
+       "img": "🥒",
+       "audio": "audio/w-cucumber.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the cucumber!",
+        "audio": "audio/find-the-cucumber.mp3"
+       }
+      },
+      {
+       "word": "carrot",
+       "img": "🥕",
+       "audio": "audio/w-carrot.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the carrot!",
+        "audio": "audio/find-the-carrot.mp3"
+       }
+      },
+      {
+       "word": "tomato",
+       "img": "🍅",
+       "audio": "audio/w-tomato.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the tomato!",
+        "audio": "audio/find-the-tomato.mp3"
+       }
+      },
+      {
+       "word": "corn",
+       "img": "🌽",
+       "audio": "audio/w-corn.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the corn!",
+        "audio": "audio/find-the-corn.mp3"
+       }
+      },
+      {
+       "word": "onion",
+       "img": "🧅",
+       "audio": "audio/w-onion.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the onion!",
+        "audio": "audio/find-the-onion.mp3"
+       }
+      },
+      {
+       "word": "broccoli",
+       "img": "🥦",
+       "audio": "audio/w-broccoli.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the broccoli!",
+        "audio": "audio/find-the-broccoli.mp3"
+       }
+      },
+      {
+       "word": "eggplant",
+       "img": "🍆",
+       "audio": "audio/w-eggplant.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the eggplant!",
+        "audio": "audio/find-the-eggplant.mp3"
+       }
+      },
+      {
+       "word": "garlic",
+       "img": "🧄",
+       "audio": "audio/w-garlic.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the garlic!",
+        "audio": "audio/find-the-garlic.mp3"
+       }
+      },
+      {
+       "word": "basketball",
+       "img": "🏀",
+       "audio": "audio/w-basketball.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the basketball!",
+        "audio": "audio/find-the-basketball.mp3"
+       }
+      },
+      {
+       "word": "volleyball",
+       "img": "🏐",
+       "audio": "audio/w-volleyball.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the volleyball!",
+        "audio": "audio/find-the-volleyball.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

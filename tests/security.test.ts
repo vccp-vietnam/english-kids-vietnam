@@ -20,7 +20,7 @@ describe('A3 chặn mã lạ', () => {
     expect(connect.split(' ').slice(1).sort()).toEqual(["'self'", 'https://script.google.com', 'https://script.googleusercontent.com']);
   });
   it('không dùng innerHTML, eval, new Function trong mã app', () => {
-    const bad = walk('app').concat(walk('lab'))
+    const bad = walk('app')
       .filter((f) => /\.(ts|tsx)$/.test(f))
       .filter((f) => /dangerouslySetInnerHTML|\.innerHTML\s*=|insertAdjacentHTML|\beval\(|new Function\(|document\.write/.test(readFileSync(f, 'utf8')));
     expect(bad).toEqual([]);

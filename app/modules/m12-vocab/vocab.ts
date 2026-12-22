@@ -80,7 +80,7 @@ export async function removeCard(childId: string, id: string): Promise<void> { a
 /** Từ của một bài: words.json (Mầm non) hoặc lesson.words (bài 7 bước). */
 export async function wordsOfLesson(lessonId: string): Promise<{ pack: PackInfo; words: WordIn[] } | null> {
   for (const p of await listPacks()) {
-    if (p.id.startsWith('lib-')) continue; // gói truyện Thư viện: từ được M15 tự thêm
+    if (p.id.startsWith('lib-') || p.id.startsWith('tutor-') || p.id.endsWith('-demo') || p.id.includes('-test') || p.path.startsWith('ui/')) continue; // truyện Thư viện: M15 tự thêm; gói thử không có lesson.json (tránh lỗi 404)
     let L: any;
     try { L = await readJson(p, 'lesson.json'); } catch { continue; }
     if (L?.id !== lessonId && p.id !== lessonId) continue;

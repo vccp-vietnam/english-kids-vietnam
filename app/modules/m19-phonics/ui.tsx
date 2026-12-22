@@ -142,7 +142,7 @@ export function BlendLesson(p: { child: Child; d: Awaited<ReturnType<typeof load
         <div class="play-top"><button class="xbtn" onClick={p.onExit}>←</button><div class="pbar"><i style={{ width: `${(i / (words.length + 1)) * 100}%` }} /></div></div>
         <div class="pic">{b.emoji}</div>
         <div class={'tiles' + (merged ? ' merged' : '')}>
-          {[...b.w].map((c, k) => <button key={k} class={'tile' + (lit === k ? ' lit' : '')} onClick={() => play(resolve, `s-${c}`)}>{c}</button>)}
+          {(b.g ?? [...b.w]).map((c, k) => <button key={k} class={'tile' + (lit === k ? ' lit' : '')} onClick={() => play(resolve, `s-${c}`)}>{c}</button>)}
         </div>
         <div class="cap">{merged ? <>{b.w} <small style={{ color: 'var(--muted)' }}>· {b.vi}</small></> : '…'}</div>
         <button class="btn star wide" onClick={blend}>🧩 Blend!</button>

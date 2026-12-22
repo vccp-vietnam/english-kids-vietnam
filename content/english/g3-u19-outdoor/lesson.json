@@ -195,6 +195,42 @@
    "tags": [
     "camp"
    ]
+  },
+  {
+   "word": "painting",
+   "vi": "vẽ tranh màu",
+   "img": "🎨",
+   "audio": "audio/w-painting.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "skipping",
+   "vi": "nhảy dây",
+   "img": "🏃🪢",
+   "audio": "audio/w-skipping.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "playing football",
+   "vi": "chơi bóng đá",
+   "img": "⚽",
+   "audio": "audio/w-playing-football.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "playing volleyball",
+   "vi": "chơi bóng chuyền",
+   "img": "🏐",
+   "audio": "audio/w-playing-volleyball.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -218,6 +254,13 @@
    "vi": "Cắm trại, dã ngoại",
    "img": "⛺",
    "audio": "audio/k-camp-and-trails.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -362,6 +405,42 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎨"
+       },
+       "right": "painting",
+       "audio": "audio/w-painting.mp3"
+      },
+      {
+       "left": {
+        "img": "🏃🪢"
+       },
+       "right": "skipping",
+       "audio": "audio/w-skipping.mp3"
+      },
+      {
+       "left": {
+        "img": "⚽"
+       },
+       "right": "playing football",
+       "audio": "audio/w-playing-football.mp3"
+      },
+      {
+       "left": {
+        "img": "🏐"
+       },
+       "right": "playing volleyball",
+       "audio": "audio/w-playing-volleyball.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-park",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -369,54 +448,73 @@
      "audio": "audio/w-walking-the-dog.mp3",
      "choices": [
       {
-       "img": "🥾"
-      },
-      {
-       "img": "🎣"
+       "img": "🏸"
       },
       {
        "img": "🐕"
+      },
+      {
+       "img": "🚴"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-water",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-diving.mp3",
+     "audio": "audio/w-building-a-sandcastle.mp3",
      "choices": [
       {
-       "img": "🏸"
+       "img": "🏖️"
       },
       {
-       "img": "🤿"
+       "img": "⛺"
       },
       {
-       "img": "🐦"
+       "img": "🏃🪢"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-camp",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-riding-a-horse.mp3",
+     "audio": "audio/w-playing-frisbee.mp3",
      "choices": [
       {
-       "img": "🏸"
+       "img": "🥏"
       },
       {
-       "img": "🥾"
+       "img": "🚶"
       },
       {
-       "img": "🏇"
+       "img": "⛸️"
       }
      ],
-     "answer": 2
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-playing-volleyball.mp3",
+     "choices": [
+      {
+       "img": "🐕"
+      },
+      {
+       "img": "🏐"
+      },
+      {
+       "img": "🚣"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -562,13 +660,13 @@
        "img": "🚣"
       },
       {
-       "img": "🏄"
+       "img": "🏊"
       },
       {
-       "img": "🏊"
+       "img": "🏄"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -578,13 +676,13 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🐕"
+       "img": "🚴"
       },
       {
        "img": "🏇"
       },
       {
-       "img": "🚴"
+       "img": "🐕"
       }
      ],
      "answer": 1
@@ -597,16 +695,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🏸"
+       "img": "🥏"
       },
       {
-       "img": "🥏"
+       "img": "🏸"
       },
       {
        "img": "🪁"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -718,15 +816,15 @@
      "audio": "audio/p-skating.mp3",
      "choices": [
       {
-       "img": "🪁",
-       "text": "kite"
-      },
-      {
        "img": "⛸️",
        "text": "skating"
+      },
+      {
+       "img": "🪁",
+       "text": "kite"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -736,15 +834,15 @@
      "audio": "audio/p-sky.mp3",
      "choices": [
       {
-       "img": "🌌",
-       "text": "sky"
-      },
-      {
        "img": "🦵",
        "text": "kick"
+      },
+      {
+       "img": "🌌",
+       "text": "sky"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -754,15 +852,15 @@
      "audio": "audio/p-kick.mp3",
      "choices": [
       {
-       "img": "⛸️",
-       "text": "skating"
-      },
-      {
        "img": "🦵",
        "text": "kick"
+      },
+      {
+       "img": "⛸️",
+       "text": "skating"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -855,6 +953,180 @@
      "audio": "audio/s6.mp3",
      "say": "He's walking the dog.",
      "promptVi": "Nói: Bạn ấy đang dắt chó đi dạo"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What do you like doing at the park?",
+     "promptVi": "Ở công viên bạn thích làm gì?",
+     "say": "I like cycling.",
+     "accept": [
+      "I like running.",
+      "I like flying a kite.",
+      "I like playing badminton.",
+      "I like walking the dog."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "cycling",
+      "running",
+      "flying a kite",
+      "playing badminton",
+      "walking the dog"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What do you like doing at the beach?",
+     "promptVi": "Ở bãi biển bạn thích làm gì?",
+     "say": "I like swimming.",
+     "accept": [
+      "I like building a sandcastle.",
+      "I like fishing.",
+      "I like sailing.",
+      "I like walking."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "swimming",
+      "building a sandcastle",
+      "fishing",
+      "sailing",
+      "walking"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Vi and Henry",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Henry, look at that girl!",
+       "vi": "Henry ơi, nhìn bạn gái kia!",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "What's she doing, Vi?",
+       "vi": "Bạn ấy đang làm gì, Vi?",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "She's flying a kite.",
+       "vi": "Bạn ấy đang thả diều.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Look, Vi! That boy is fishing.",
+       "vi": "Nhìn kìa, Vi! Bạn trai kia đang câu cá.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "Is your dad running, Henry?",
+       "vi": "Henry ơi, bố bạn đang chạy à?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "No, he isn't. He's swimming.",
+       "vi": "Không. Bố đang bơi.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What is the girl doing?",
+     "promptVi": "Bạn gái đang làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Skating"
+      },
+      {
+       "text": "Cycling"
+      },
+      {
+       "text": "Flying a kite"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What is the boy doing?",
+     "promptVi": "Bạn trai đang làm gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Fishing"
+      },
+      {
+       "text": "Diving"
+      },
+      {
+       "text": "Running"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is Henry's dad doing?",
+     "promptVi": "Bố Henry đang làm gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Running"
+      },
+      {
+       "text": "Swimming"
+      },
+      {
+       "text": "Fishing"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1124,6 +1396,58 @@
      "frame": "They're ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "cycling",
+     "vi": "Mình thích ...",
+     "frame": "I like ___.",
+     "accept": [
+      "cycling",
+      "skating",
+      "swimming",
+      "camping",
+      "hiking",
+      "flying a kite"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "walking",
+     "vi": "Ở công viên, mình thích ...",
+     "frame": "At the park, I like ___.",
+     "accept": [
+      "walking",
+      "running",
+      "cycling",
+      "playing badminton",
+      "playing frisbee"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "swimming",
+     "vi": "Bạn mình thích ...",
+     "frame": "My friend likes ___.",
+     "accept": [
+      "swimming",
+      "fishing",
+      "skating",
+      "having a picnic",
+      "picking flowers"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
