@@ -249,6 +249,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "cheerful",
+   "vi": "vui vẻ",
+   "img": "😊",
+   "audio": "audio/w-cheerful.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "confident",
+   "vi": "tự tin",
+   "img": "😎",
+   "audio": "audio/w-confident.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "curious",
+   "vi": "tò mò",
+   "img": "🧐",
+   "audio": "audio/w-curious.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "sporty",
+   "vi": "mê thể thao",
+   "img": "⛹️",
+   "audio": "audio/w-sporty.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "talkative",
+   "vi": "hay nói",
+   "img": "🗣️",
+   "audio": "audio/w-talkative.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -279,6 +324,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -482,6 +534,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "😊"
+       },
+       "right": "cheerful",
+       "audio": "audio/w-cheerful.mp3"
+      },
+      {
+       "left": {
+        "img": "😎"
+       },
+       "right": "confident",
+       "audio": "audio/w-confident.mp3"
+      },
+      {
+       "left": {
+        "img": "🧐"
+       },
+       "right": "curious",
+       "audio": "audio/w-curious.mp3"
+      },
+      {
+       "left": {
+        "img": "⛹️"
+       },
+       "right": "sporty",
+       "audio": "audio/w-sporty.mp3"
+      },
+      {
+       "left": {
+        "img": "🗣️"
+       },
+       "right": "talkative",
+       "audio": "audio/w-talkative.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-cls",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -489,32 +584,32 @@
      "audio": "audio/w-deskmate.mp3",
      "choices": [
       {
-       "img": "🎖️"
+       "img": "🎨"
+      },
+      {
+       "img": "🌾"
       },
       {
        "img": "🪑"
-      },
-      {
-       "img": "🏅"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-me",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-funny.mp3",
+     "audio": "audio/w-creative.mp3",
      "choices": [
       {
-       "img": "🤗"
+       "img": "🏓"
       },
       {
-       "img": "🏙️"
+       "img": "🩷"
       },
       {
-       "img": "😂"
+       "img": "🎨"
       }
      ],
      "answer": 2
@@ -527,32 +622,51 @@
      "audio": "audio/w-hobby.mp3",
      "choices": [
       {
-       "img": "🏃"
-      },
-      {
-       "img": "🐾"
+       "img": "🧠"
       },
       {
        "img": "🎯"
+      },
+      {
+       "img": "🥪"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-sgk",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-table-tennis.mp3",
+     "audio": "audio/w-sandwich.mp3",
      "choices": [
       {
-       "img": "🏓"
+       "img": "😊"
       },
       {
-       "img": "🎩"
+       "img": "🥪"
       },
       {
-       "img": "🏙️"
+       "img": "🏅"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-talkative.mp3",
+     "choices": [
+      {
+       "img": "🗣️"
+      },
+      {
+       "img": "🐾"
+      },
+      {
+       "img": "5️⃣"
       }
      ],
      "answer": 0
@@ -698,16 +812,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "🙈"
+      },
+      {
        "img": "😂"
       },
       {
        "img": "🎩"
-      },
-      {
-       "img": "🙈"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -717,16 +831,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🎨"
-      },
-      {
        "img": "🤝"
       },
       {
        "img": "🏅"
+      },
+      {
+       "img": "🎨"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -736,16 +850,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🎹"
+      },
+      {
        "img": "⚽"
       },
       {
        "img": "📚"
-      },
-      {
-       "img": "🎹"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -879,15 +993,15 @@
      "audio": "audio/p-active.mp3",
      "choices": [
       {
-       "img": "🏃",
-       "text": "active"
-      },
-      {
        "img": "👋",
        "text": "hello"
+      },
+      {
+       "img": "🏃",
+       "text": "active"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -897,15 +1011,15 @@
      "audio": "audio/p-hello.mp3",
      "choices": [
       {
-       "img": "👋",
-       "text": "hello"
-      },
-      {
        "img": "🤗",
        "text": "friendly"
+      },
+      {
+       "img": "👋",
+       "text": "hello"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -1014,6 +1128,22 @@
      "audio": "audio/s8.mp3",
      "say": "It's the dolphin.",
      "promptVi": "Trả lời: Là cá heo"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "⛹️",
+     "audio": "audio/s9.mp3",
+     "say": "Are you sporty?",
+     "promptVi": "Hỏi: Bạn có mê thể thao không?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "😊😎",
+     "audio": "audio/s10.mp3",
+     "say": "Yes, I am. I'm cheerful and confident, too.",
+     "promptVi": "Trả lời: Có, mình còn vui vẻ và tự tin nữa"
     },
     {
      "id": "so-1",

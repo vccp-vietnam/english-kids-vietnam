@@ -79,12 +79,12 @@ def parse(path):
             continue
         if line.startswith('## '):
             n, title, vi, emoji, sl = [x.strip() for x in line[3:].split('|')]
-            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': [], 'L': [], 'Q': [], 'M': [], 'RQ': [], 'LQ': [], 'SW': [], 'SO': []}
+            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': [], 'L': [], 'Q': [], 'M': [], 'RQ': [], 'LQ': [], 'SW': [], 'SO': [], 'GF': [], 'GO': []}
             units.append(cur)
             continue
         k, _, v = line.partition(':')
         k, v = k.strip(), v.strip()
-        if k in ('D', 'F', 'S', 'G', 'L', 'Q', 'M', 'RQ', 'LQ', 'SW', 'SO'):
+        if k in ('D', 'F', 'S', 'G', 'L', 'Q', 'M', 'RQ', 'LQ', 'SW', 'SO', 'GF', 'GO'):
             cur[k].append(v)
         else:
             cur[k] = v
@@ -120,6 +120,25 @@ def listening(u, say):
         acts.append({'id': f'lq-{i + 1}', 'type': 'choice', 'prompt': ask, 'promptVi': ask_vi, 'audio': say(ask, speed=0.8, name=f'lq{i + 1}'),
                      'again': [s['audio'] for s in S], 'choices': [{'text': c.strip()} for c in ch.split('/')], 'answer': int(ans)})
     return [{'kind': 'listening', 'icon': '🎧', 'title': 'Listening', 'vi': 'Nghe đoạn dài', 'activities': acts}]
+
+
+def grammar(u, say):
+    """GR: tên bài | hình | quy tắc (tiếng Việt) | câu = nghĩa | ...; GF: câu ___ | a / b / c | đáp án; GO: câu để xếp từ. Chỉ Unit có khai."""
+    if not u.get('GR'):
+        return []
+    title, img, rule, *ex = [x.strip() for x in u['GR'].split('|')]
+    S = []
+    for i, s in enumerate(ex):
+        en, _, vi = [x.strip() for x in s.partition('=')]
+        S.append({'text': en, 'vi': vi, 'audio': say(en, speed=0.75, name=f'gr{i + 1}')})
+    acts = [{'id': 'gr-1', 'type': 'read', 'promptVi': rule, 'title': title, 'img': img, 'sentences': S}]
+    for i, f in enumerate(u['GF']):
+        sent, ch, ans = [x.strip() for x in f.split('|')]
+        acts.append({'id': f'gf-{i + 1}', 'type': 'fill', 'prompt': 'Choose the word.', 'promptVi': 'Chọn từ đúng.', 'sentence': sent,
+                     'choices': [c.strip() for c in ch.split('/')], 'answer': int(ans)})
+    for i, s in enumerate(u['GO']):
+        acts.append({'id': f'go-{i + 1}', 'type': 'order', 'prompt': 'Put the words in order.', 'promptVi': 'Xếp từ thành câu.', 'words': s.split()})
+    return [{'kind': 'grammar', 'icon': '🧩', 'title': 'Grammar', 'vi': 'Ngữ pháp', 'activities': acts}]
 
 
 def reading_writing(u, say, words):
@@ -240,7 +259,7 @@ def build(g, u):
             gw = [w['word'] for w in W if gr['id'] in w['tags']]
             # Nhóm "sgk" (từ bổ sung theo sách): từ nào cũng phải được luyện, nên chia đủ các bài nối 4 cặp
             chunks = [gw[:4]]
-            if gr['id'] == 'sgk':
+            if gr['id'] in ('sgk', 'ext'):  # ext: từ mở rộng Movers/Flyers
                 chunks = [gw[i:i + 4] for i in range(0, len(gw), 4)]
                 if len(chunks) > 1 and len(chunks[-1]) < 2:
                     last = chunks.pop()
@@ -394,6 +413,7 @@ def build(g, u):
         {'kind': 'patterns', 'icon': '💬', 'title': 'Talk', 'vi': 'Mẫu câu', **({'scene': scene} if scene else {}), 'dialogue': dialog, 'activities': talk},
         {'kind': 'phonics', 'icon': '🔤', 'title': 'Sounds', 'vi': ptitle, 'note': pnote, 'activities': phon},
         {'kind': 'speak', 'icon': '🎤', 'title': 'Speak', 'vi': 'Thử thách nói', 'activities': speak},
+        *grammar(u, say),
         *listening(u, say),
         *reading_writing(u, say, W),
         {'kind': 'game', 'icon': '🎲', 'title': 'Game', 'vi': 'Trò chơi ôn tập', 'activities': game},

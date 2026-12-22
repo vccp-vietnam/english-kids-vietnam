@@ -141,7 +141,7 @@ self.addEventListener('fetch', (e) => {
       }
       const hit = await fromShell(url.pathname, isNav && isApp);
       if (hit) return hit;
-      // Ngoài danh sách đã kiểm tra (trang thử lab/, âm thanh thử…): lấy mạng, mất mạng thì dùng bản lưu gần nhất.
+      // Ngoài danh sách đã kiểm tra (âm thanh, tệp phụ…): lấy mạng, mất mạng thì dùng bản lưu gần nhất.
       const LOOSE = BETA ? 'vk-beta-loose' : 'vk-loose';
       try {
         const res = await fetch(req);

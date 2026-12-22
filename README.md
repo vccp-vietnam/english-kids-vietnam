@@ -5,7 +5,7 @@ PWA học tiếng Anh và Toán tiếng Anh cho trẻ 5–11 tuổi (Mầm non t
 - Bản chính: https://vccp-vietnam.github.io/english-kids-vietnam/ (nhánh `main`)
 - Bản thử: https://vccp-vietnam.github.io/english-kids-vietnam/beta/ (nhánh `staging`)
 
-Làm từng module M1–M14, mỗi module có trang thử ở `/beta/lab/mNN/` (danh sách: `/beta/#/labs`) và một file `MODULE.md`. App ghép hoàn chỉnh (M14) mở ở `/beta/`.
+Làm từng module M1–M14, mỗi module có một file `MODULE.md`. App ghép hoàn chỉnh (M14) mở ở `/beta/`.
 
 | Module | Trạng thái | Tài liệu |
 |---|---|---|

@@ -1,7 +1,7 @@
 # M13 · Sổ liên lạc — `m13-v0.1` (đã duyệt 14/12, có trên bản chính)
 
-Khu phụ huynh (mở sau cổng PIN của M5), nền sáng, tiếng Việt: theo dõi từng con, báo cáo tuần, báo cáo quá trình, gợi ý cho bố mẹ, cài đặt, đổi PIN, sao lưu file, "Có gì mới".
-Cần: M1, M5, M6, M7, M8, M12. Trang thử: `/beta/lab/m13/` (PIN thử 1234) · Mã: `app/modules/m13-parent/` · Thử tự động: `tests/m13-parent.test.ts`
+Khu phụ huynh (mở sau cổng PIN của M5), nền sáng, tiếng Việt: theo dõi từng con, báo cáo tuần, báo cáo quá trình, gợi ý cho bố mẹ, cài đặt, đổi PIN, sao lưu file.
+Cần: M1, M5, M6, M7, M8, M12. Mã: `app/modules/m13-parent/` · Thử tự động: `tests/m13-parent.test.ts`
 
 ## Danh sách hàm cố định
 | Hàm | Ghi chú |
@@ -12,7 +12,6 @@ Cần: M1, M5, M6, M7, M8, M12. Trang thử: `/beta/lab/m13/` (PIN thử 1234) �
 | `skills(progress[])` → Nghe / Nói / Đọc–nhận biết / Viết / Toán (0..1) | Gom điểm từng bước bài (`SKILL_STEPS`) |
 | `weakLessons(progress[])`, `tips(tuần, kỹNăng, sốTừĐếnHạn)`, `lessonName(id)` | |
 | `makeBackup()`, `downloadBackup()`, `restoreFromText(text)`, `daysSince(iso)` | File `vietkids-sao-luu-YYYYMMDD.json`; trên điện thoại mở bảng Chia sẻ (Zalo, Drive…) |
-| `WHATS_NEW`, `hasNews(seen)` | Chấm cam ở tab "Có gì mới" đến khi bố mẹ mở xem |
 | Giao diện: `<ParentBook onExit day?>`, `<ChildReport child day?>` | |
 
 ## Quy tắc

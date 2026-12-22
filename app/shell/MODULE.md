@@ -1,7 +1,7 @@
 # M14 · Ghép thành app — `m14-v0.1` (đã duyệt 14/12, có trên bản chính)
 
 App hoàn chỉnh ở `/beta/` (bản chính `/` sau khi anh duyệt). Nối M1–M13 bằng đường dẫn `#/…`.
-Mã: `app/shell/` (`app.tsx` điều hướng, `time.ts` giới hạn giờ, `labs.tsx` danh sách trang thử) · Thử tự động: `tests/m14-shell.test.ts`
+Mã: `app/shell/` (`app.tsx` điều hướng, `time.ts` giới hạn giờ) · Thử tự động: `tests/m14-shell.test.ts`
 
 ## Luồng màn hình
 | Đường dẫn | Màn | Module |
@@ -19,7 +19,6 @@ Mã: `app/shell/` (`app.tsx` điều hướng, `time.ts` giới hạn giờ, `la
 | `#/parent` | Cổng PIN → Sổ liên lạc (mở 30 phút) | M5, M13 |
 | `#/library`, `#/library/:id` | Thư viện truyện | M15 |
 | `#/share` | Chia sẻ app: mã QR (mức H, Pu ở giữa ~5%), sao chép link, Web Share API (link + ảnh `public/share/vietkids-english-qr.jpg`). Link ở `#/who`, Giới thiệu, Sổ liên lạc → Chia sẻ app. Luôn trỏ bản chính (`ORIGINAL`). Mã: `share.tsx`, thử `tests/share.test.ts`. Ảnh in/gửi: thư mục dự án design/qr | — |
-| `#/labs` | Danh sách trang thử module | — |
 
 ## Khởi động
 `initCore()` → âm hiệu ứng → `startRewards()` (M8), `startVocab()` (M12), `startLog()` (M13) → đăng ký chạy offline (M4, chỉ bản build).
@@ -41,4 +40,4 @@ Mỗi trình duyệt/ứng dụng có kho dữ liệu riêng, không máy chủ 
 - Dấu ấn build: `tools/brand.mjs` (dòng /*! … VKE-2026-TSP */ đầu mọi file JS/CSS, sửa ở generateBundle để mã băm SRI tính đúng); `tools/pack.mjs` ghi `copyright` vào mọi manifest; SVG có chú thích ©. Giấy phép: LICENSE (code), LICENSE-CONTENT.txt (nội dung), BAN-QUYEN.md.
 
 ## Kiểm thử theo vai (14/12)
-Bộ script Playwright đóng vai bố mẹ/bé ở `tools/qa/e2e/` (xem README trong đó): build, phục vụ `dist/` ở cổng 8765, chạy `node tools/qa/e2e/<kịch bản>.cjs`; `QA_URL` đổi sang bản thử /beta/.
+Bộ kiểm thử theo vai ở `tools/qa/gate/` (xem README trong đó): `node tools/qa/gate/run.cjs`; `QA_URL` đổi sang bản thử /beta/.

@@ -1,5 +1,5 @@
 /** Nhật ký học (M13): ghi mỗi ngày con học gì, bao lâu; tổng hợp báo cáo tuần và báo cáo quá trình. */
-import { db, on, APP_VERSION } from '../../core';
+import { db, on } from '../../core';
 import type { Progress } from '../m06-games';
 
 export interface DayLog {
@@ -70,7 +70,7 @@ export async function weekReport(childId: string, end = ymd()): Promise<Week> {
 export const SKILL_STEPS: Record<'listen' | 'speak' | 'read' | 'write', string[]> = {
   listen: ['listen', 'listening', 'vocab', 'warmup'],
   speak: ['repeat', 'speak', 'patterns'],
-  read: ['reading', 'phonics', 'game', 'play', 'move'],
+  read: ['reading', 'grammar', 'phonics', 'game', 'play', 'move'],
   write: ['writing'],
 };
 export type Skills = { listen: number | null; speak: number | null; read: number | null; write: number | null; math: number | null };
@@ -106,17 +106,3 @@ export function tips(w: Week, sk: Skills, due: number): string[] {
   if (due > 0) t.push(`Có ${due} từ đến hạn ôn trong Sổ từ vựng, nhắc con ôn 3 phút.`);
   return t;
 }
-
-/** Danh sách "Có gì mới" hiện cho bố mẹ sau mỗi bản cập nhật. */
-export const WHATS_NEW: { version: string; date: string; items: string[] }[] = [
-  { version: APP_VERSION, date: '13/12/2026', items: [
-    'Gia sư AI đổi thành Thầy Mía (mặc vest cầm micro, xưng "thầy", gọi con là "em"): nút "Ask" ở góc mọi bài, mở Thầy Mía trên claude.ai đã nạp sẵn đúng bài; thầy Mía chỉ nói trong bài, bố mẹ ngồi cùng con và chọn được giọng thầy.',
-    'Tủ quà 🎁: con tích ngọc chăm chỉ để đổi quà, quà đẹp cần học đều nhiều ngày; bố mẹ thêm được quà thật trong Sổ liên lạc → Tủ quà.',
-    'Bài ôn tập Review (rương báu 🎁) sau mỗi cụm Unit, như sách Global Success.',
-    'Tab Góp ý trong Sổ liên lạc; bố mẹ có thể đồng ý chia sẻ tiến độ học tập của con với đội ngũ VietKids English.',
-    'Làng Mầm Non đủ 12 chủ đề; Tiếng Anh lớp 1–5 đủ 92 Unit theo Global Success; Đảo Toán tiếng Anh Mầm non – lớp 5 bám Kết nối tri thức.',
-    'Cây truyện: truyện cổ tích, ngụ ngôn, sách tập đọc phân cấp và truyện nề nếp Pu & Lucky, có "Truyện hôm nay".',
-    'Linh vật mới Lucky (rồng-mèo xanh) cùng chó Pu. Giọng đọc chuẩn Mỹ, chant đọc chậm từng dòng.',
-    'Sổ từ vựng tự ôn ngắt quãng; Sổ liên lạc có báo cáo tuần (kể cả truyện con đã đọc), chuyển máy bằng QR.',
-  ] },
-];

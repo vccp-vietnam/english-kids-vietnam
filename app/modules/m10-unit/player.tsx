@@ -28,6 +28,7 @@ export async function loadLesson(packId: string): Promise<{ pack: PackInfo; less
   if (lesson.strand === 'B' && (lesson.grade === 'g1' || lesson.grade === 'g2'))
     lesson.steps = lesson.steps.map((x) => (x.kind === 'phonics' ? { ...x, title: 'Letters & Sounds', vi: 'Chữ & âm', note: `${x.note ?? ''} Sau đó ôn các âm bé đã học (âm hay sai quay lại thường xuyên).`.trim() } : x));
   // Trò Tìm hình đang thử: tắt cờ thì bỏ khỏi bài.
+  if (!isOn('grammar')) lesson.steps = lesson.steps.filter((x) => x.kind !== 'grammar');
   if (!isOn('step8')) lesson.steps = lesson.steps.map((x) => (x.activities?.some((a) => a.type === 'find') ? { ...x, activities: x.activities.filter((a) => a.type !== 'find') } : x));
   return { pack, lesson };
 }
