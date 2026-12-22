@@ -1,6 +1,6 @@
 # M3 · Giọng nói — `m03-v0.1` (đã duyệt 14/12, có trên bản chính)
 
-Nhận dạng giọng nói có sẵn trong trình duyệt (Chrome/Android dùng Google, Safari/iPhone dùng Apple) và chấm câu con nói. M3 không ghi âm, không lưu giọng (riêng phần bé đọc truyện của M15 thu tạm trong bộ nhớ để bé nghe lại).
+Nhận dạng giọng nói có sẵn trong trình duyệt (Chrome/Android dùng Google, Safari/iPhone dùng Apple) và chấm câu con nói. Không ghi âm, không lưu giọng.
 Cần: M1. Trang thử: `/beta/lab/m03/` · Mã: `app/modules/m03-speech/` · Thử tự động: `tests/m03-speech.test.ts`
 
 ## Danh sách hàm cố định
