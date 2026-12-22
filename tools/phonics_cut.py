@@ -213,7 +213,7 @@ SRC = {
     'ch': ('cheese', 0.225, 0.310, 'burst', 0, 0),        # /tʃ/ đầu "cheese": đóng + bật + xì
     'th': ('three', 0.205, 0.285, 'noise', 0.50, 0.30),   # /θ/ đầu "three"
     'ng': ('king', 0.545, 0.640, 'tempo', 0.40, 0.26),    # /ŋ/ cuối "king": âm mũi sau
-    'ee': ('bee', 0.325, 0.445, 'tempo', 0.50, 0.28),     # /iː/ trong "bee"
+    'ee': ('bee', 0.325, 0.445, 'tempo', 0.65, 0.38),     # /iː/ trong "bee"
     'oo': ('food', 0.450, 0.555, 'tempo', 0.40, 0.28),    # /uː/ trong "food"
     'ar': ('car', 0.350, 0.500, 'tempo', 0.40, 0.28),     # /ɑr/ trong "car"
     'or': ('fork', 0.310, 0.400, 'tempo', 0.40, 0.28),    # /ɔr/ trong "fork"
