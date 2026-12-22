@@ -231,6 +231,15 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "invitation",
+   "vi": "thiệp mời",
+   "img": "💌",
+   "audio": "audio/w-invitation.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -265,7 +274,8 @@
  ],
  "patterns": [
   "When's your birthday? – It's in ___.",
-  "What would you like to eat / drink? – I'd like some ___."
+  "What would you like to eat / drink? – I'd like some ___.",
+  "What do you want to eat / drink? – I want some ___."
  ],
  "review": "Hỏi con \"When's my birthday?\" về sinh nhật cả nhà; cùng đọc tên 12 tháng và chọn món cho một bữa tiệc.",
  "steps": [
@@ -430,6 +440,13 @@
        },
        "right": "water",
        "audio": "audio/w-water.mp3"
+      },
+      {
+       "left": {
+        "img": "💌"
+       },
+       "right": "invitation",
+       "audio": "audio/w-invitation.mp3"
       }
      ]
     },
@@ -441,16 +458,16 @@
      "audio": "audio/w-july.mp3",
      "choices": [
       {
+       "img": "🍂"
+      },
+      {
        "img": "🎆"
       },
       {
        "img": "🏖️"
-      },
-      {
-       "img": "🍂"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-party",
@@ -460,7 +477,7 @@
      "audio": "audio/w-candle.mp3",
      "choices": [
       {
-       "img": "🎄"
+       "img": "🎂"
       },
       {
        "img": "🏖️"
@@ -482,10 +499,10 @@
        "img": "🍕"
       },
       {
-       "img": "❄️"
+       "img": "🏖️"
       },
       {
-       "img": "☔"
+       "img": "💝"
       }
      ],
      "answer": 0
@@ -495,19 +512,19 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-water.mp3",
+     "audio": "audio/w-invitation.mp3",
      "choices": [
       {
-       "img": "🧃"
+       "img": "💝"
       },
       {
-       "img": "🌼"
+       "img": "💌"
       },
       {
-       "img": "💧"
+       "img": "❄️"
       }
      ],
-     "answer": 2
+     "answer": 1
     }
    ]
   },
@@ -624,16 +641,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🌞"
+      },
+      {
        "img": "🎆"
       },
       {
        "img": "❄️"
-      },
-      {
-       "img": "🌞"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -643,16 +660,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🧃"
+       "img": "🍋"
       },
       {
-       "img": "🍋"
+       "img": "🧃"
       },
       {
        "img": "🥛"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -662,16 +679,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "🕯️"
+      },
+      {
        "img": "🔦"
       },
       {
        "img": "🎈"
-      },
-      {
-       "img": "🕯️"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -681,13 +698,13 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🎈"
+       "img": "🍰"
       },
       {
        "img": "🎁"
       },
       {
-       "img": "🍰"
+       "img": "🎈"
       }
      ],
      "answer": 1
@@ -700,16 +717,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "🍂"
+      },
+      {
        "img": "🌞"
       },
       {
        "img": "🎒"
-      },
-      {
-       "img": "🍂"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -805,15 +822,15 @@
      "audio": "audio/p-birthday.mp3",
      "choices": [
       {
-       "img": "🎂",
-       "text": "birthday"
-      },
-      {
        "img": "🎤",
        "text": "sing"
+      },
+      {
+       "img": "🎂",
+       "text": "birthday"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -859,15 +876,15 @@
      "audio": "audio/p-sun.mp3",
      "choices": [
       {
-       "img": "3️⃣",
-       "text": "three"
-      },
-      {
        "img": "☀️",
        "text": "sun"
+      },
+      {
+       "img": "3️⃣",
+       "text": "three"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -942,6 +959,22 @@
      "audio": "audio/s6.mp3",
      "say": "I like January and April.",
      "promptVi": "Nói: Mình thích tháng Một và tháng Tư"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🍽️",
+     "audio": "audio/s7.mp3",
+     "say": "What do you want to eat?",
+     "promptVi": "Hỏi: Bạn muốn ăn gì?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🍟",
+     "audio": "audio/s8.mp3",
+     "say": "I want some chips.",
+     "promptVi": "Trả lời: Mình muốn ít khoai tây chiên"
     },
     {
      "id": "so-1",

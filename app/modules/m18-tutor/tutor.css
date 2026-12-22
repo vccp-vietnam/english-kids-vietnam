@@ -1,4 +1,4 @@
-.ask-mia { position: fixed; right: max(10px, calc(50% - 300px)); bottom: calc(96px + env(safe-area-inset-bottom)); z-index: 25; width: 62px; height: 62px; border-radius: 50%; padding: 0; border: 2px solid #7DF9FF; background: radial-gradient(circle at 40% 35%, #1d3f7a, #0a1d3f); box-shadow: 0 0 16px rgba(125,249,255,.55); cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.ask-mia { position: fixed; right: max(10px, calc(50% - 300px)); bottom: calc(96px + env(safe-area-inset-bottom)); z-index: 25; width: 62px; height: 62px; border-radius: 50%; padding: 0; border: 2px solid #7DF9FF; background: radial-gradient(circle at 40% 35%, #1d3f7a, #0a1d3f); box-shadow: 0 0 16px rgba(125,249,255,.55); cursor: pointer; font-size: 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .ask-mia img { width: 50px; margin-top: -6px; border-radius: 50%; }
-.ask-mia span { font: 800 12px var(--font-title); color: #7DF9FF; margin-top: -6px; }
+.ask-mia span { font: 800 14px var(--font-title); color: #7DF9FF; margin-top: -6px; }
 a.btn { display: block; text-align: center; text-decoration: none; box-sizing: border-box; }
