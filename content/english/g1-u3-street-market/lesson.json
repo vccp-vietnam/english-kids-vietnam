@@ -535,12 +535,7 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
-   "scene": {
-    "text": "Pu and Lucky go to the market. They have a bag and a basket.",
-    "vi": "Pu và Lucky đi chợ. Hai bạn có một cái túi và một cái giỏ.",
-    "img": "img/p01.webp",
-    "audio": "audio/scene.mp3"
-   },
+   "scene": "shop",
    "dialogue": [
     {
      "who": "pu",
@@ -960,6 +955,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "apple",
+       "img": "🍎",
+       "audio": "audio/w-apple.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the apple!",
+        "audio": "audio/find-the-apple.mp3"
+       }
+      },
+      {
+       "word": "banana",
+       "img": "🍌",
+       "audio": "audio/w-banana.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the banana!",
+        "audio": "audio/find-the-banana.mp3"
+       }
+      },
+      {
+       "word": "orange",
+       "img": "🍊",
+       "audio": "audio/w-orange.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the orange!",
+        "audio": "audio/find-the-orange.mp3"
+       }
+      },
+      {
+       "word": "mango",
+       "img": "🥭",
+       "audio": "audio/w-mango.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the mango!",
+        "audio": "audio/find-the-mango.mp3"
+       }
+      },
+      {
+       "word": "grapes",
+       "img": "🍇",
+       "audio": "audio/w-grapes.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the grapes!",
+        "audio": "audio/find-the-grapes.mp3"
+       }
+      },
+      {
+       "word": "watermelon",
+       "img": "🍉",
+       "audio": "audio/w-watermelon.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the watermelon!",
+        "audio": "audio/find-the-watermelon.mp3"
+       }
+      },
+      {
+       "word": "carrot",
+       "img": "🥕",
+       "audio": "audio/w-carrot.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the carrot!",
+        "audio": "audio/find-the-carrot.mp3"
+       }
+      },
+      {
+       "word": "tomato",
+       "img": "🍅",
+       "audio": "audio/w-tomato.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the tomato!",
+        "audio": "audio/find-the-tomato.mp3"
+       }
+      },
+      {
+       "word": "corn",
+       "img": "🌽",
+       "audio": "audio/w-corn.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the corn!",
+        "audio": "audio/find-the-corn.mp3"
+       }
+      },
+      {
+       "word": "basket",
+       "img": "🧺",
+       "audio": "audio/w-basket.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the basket!",
+        "audio": "audio/find-the-basket.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

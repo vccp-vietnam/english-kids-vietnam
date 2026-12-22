@@ -28,6 +28,14 @@ import json, os, random, re, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SPEC = os.path.join(os.path.dirname(__file__), 'english')
 GRADES = ['g1', 'g2', 'g3', 'g4', 'g5']
+# Chỗ đặt vật trong từng cảnh Tìm hình (khung 360×430), khớp với hình nền ở app/modules/m06-games/find.tsx
+_SHELVES = [(60, 82), (180, 82), (300, 82), (60, 192), (180, 192), (300, 192), (60, 310), (180, 310), (300, 310), (180, 390)]
+FIND_SLOTS = {
+    'room': _SHELVES, 'shop': _SHELVES,
+    'park': [(70, 62), (280, 66), (60, 172), (180, 160), (300, 172), (70, 268), (190, 272), (305, 268), (110, 375), (255, 375)],
+    'lake': [(70, 60), (280, 68), (60, 170), (180, 160), (300, 170), (75, 282), (195, 300), (300, 278), (100, 390), (260, 390)],
+    'street': [(300, 55), (60, 168), (180, 164), (300, 168), (75, 272), (200, 272), (312, 282), (60, 380), (180, 384), (300, 380)],
+}
 # Chant/bài thơ: mỗi dòng đọc riêng, nghỉ giữa các dòng cho bé kịp đọc theo; lớp nhỏ chậm hơn.
 CHANT_SPEED = {'k': 0.72, 'g1': 0.72, 'g2': 0.75, 'g3': 0.78, 'g4': 0.8, 'g5': 0.8}
 CHANT_PAUSE = {'k': 0.8, 'g1': 0.8, 'g2': 0.75, 'g3': 0.7, 'g4': 0.6, 'g5': 0.6}
@@ -381,16 +389,23 @@ def build(g, u):
       game.append(listen(3, names[rnd.randrange(len(names))], names))
 
     speak += open_speaking(u, say)
-    # FD: con@x,y,cỡ; ... (trò Tìm hình: cảnh ghép 360×430, mỗi con là một từ trong W)
+    # FD: trò Tìm hình. Hai cách viết: "con@x,y,cỡ; ..." (cảnh vườn thú, đặt tay) hoặc "cảnh; từ từ ..." (xếp vào chỗ sẵn của cảnh, từ ghép nối bằng _)
     if u.get('FD'):
+        fd = u['FD']
+        if '@' in fd:
+            scene, places = 'zoo', [(w, [int(v) for v in pos.split(',')]) for w, pos in (i.strip().split('@') for i in fd.split(';'))]
+        else:
+            scene, names_fd = [x.strip() for x in fd.split(';', 1)]
+            ws = names_fd.split()
+            if len(ws) != len(FIND_SLOTS[scene]):
+                raise SystemExit(f'{pid}: FD cần đúng {len(FIND_SLOTS[scene])} từ')
+            places = [(w.replace('_', ' '), [x, y, 62]) for w, (x, y) in zip(ws, FIND_SLOTS[scene])]
         items = []
-        for item in u['FD'].split(';'):
-            w, pos = item.strip().split('@')
-            x, y, size = [int(v) for v in pos.split(',')]
+        for w, (x, y, size) in places:
             text = f'Find the {w}!'
             src = BYWORD[w]
             items.append({'word': w, 'img': src['img'], 'audio': src['audio'], 'x': x, 'y': y, 'size': size, 'ask': {'text': text, 'audio': say(text)}})
-        game.insert(0, {'id': 'find-1', 'type': 'find', 'scene': 'zoo', 'rounds': 5, 'items': items})
+        game.insert(0, {'id': 'find-1', 'type': 'find', 'scene': scene, 'rounds': 5, 'items': items})
     steps = [
         {'kind': 'warmup', 'icon': '🎵', 'title': 'Chant', 'vi': 'Khởi động: hát nói',
          'chant': {'audio': say('\n'.join(sound_line(x, snd) for x in chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g]), 'lines': chant, **({'imgs': [x.strip() for x in u['CI'].split('/')]} if u.get('CI') else {})}},
