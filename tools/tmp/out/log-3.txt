@@ -1,14 +1,3 @@
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 38214.43it/s]
-Traceback (most recent call last):
-  File "/home/runner/work/english-kids-vietnam/english-kids-vietnam/tools/qa/words.py", line 121, in <module>
-    {'audit': audit}[sys.argv[1]](*sys.argv[2:])
-  File "/home/runner/work/english-kids-vietnam/english-kids-vietnam/tools/qa/words.py", line 111, in audit
-    want = ear.ipa(plain(t['text']).strip('.!?'))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/english-kids-vietnam/english-kids-vietnam/tools/qa/words.py", line 43, in ipa
-    s = phonemize(text, language='en-us', backend='espeak', strip=True, with_stress=False, separator=Separator(phone=' ', word=' ', syllable=''))
-                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/phonemizer/separator.py", line 29, in __init__
-    raise ValueError(
-ValueError: illegal separator with word=" ", syllable="" and phone=" ", must be all differents if not empty
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 46366.44it/s]
+859 từ
