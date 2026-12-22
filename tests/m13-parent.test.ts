@@ -36,6 +36,7 @@ describe('Sổ liên lạc', () => {
     expect(sk.listen).toBe(1);
     expect(sk.speak).toBeCloseTo(0.5);
     expect(sk.read).toBe(0.5);
+    expect(L.skills([p('B', { writing: 0.8 })]).write).toBe(0.8);
     expect(sk.math).toBe(0.75);
     expect(L.weakLessons([p('B', { a: 0.9 }), p('B', { a: 0.5 }), p('B', {}, 0.4)])).toHaveLength(2);
     expect(L.tips({ activeDays: 0, listen: 0 } as any, sk, 3).length).toBeGreaterThanOrEqual(3);
