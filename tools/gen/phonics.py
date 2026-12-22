@@ -79,6 +79,29 @@ BLENDS3 = [
     dict(w='run', emoji='🏃', vi='chạy', real=True), dict(w='bus', emoji='🚌', vi='xe buýt', real=True),
 ]
 NONSENSE3 = [dict(w='lub', d='lup'), dict(w='bem', d='bep'), dict(w='fup', d='fub'), dict(w='hef', d='hep'), dict(w='rul', d='rup')]
+LETTERS4 = [
+    dict(l='j', word='juice', emoji='🧃', vi='nước ép', hint='Lưỡi chạm vòm miệng rồi thổi: j (dʒ), như "gi" ngắn có hơi.',
+         strokes=['M60 30 L60 80 C60 96 40 98 30 88', 'M60 14 L60 15']),
+    dict(l='v', word='violin', emoji='🎻', vi='đàn vi-ô-lông', hint='Răng trên chạm môi dưới, rung giọng: vvvv (không đọc "vờ").',
+         strokes=['M28 30 L50 82 L72 30']),
+    dict(l='w', word='watch', emoji='⌚', vi='đồng hồ', hint='Môi tròn như thổi nến rồi mở: w (không đọc "quờ").',
+         strokes=['M20 30 L36 82 L50 46 L64 82 L80 30']),
+    dict(l='x', word='ox', emoji='🐂', vi='con bò đực', hint='Hai âm k và s liền nhau: ks (x thường đứng cuối từ).',
+         strokes=['M28 30 L72 82', 'M72 30 L28 82']),
+    dict(l='y', word='yellow', emoji='💛', vi='màu vàng', hint='Lưỡi nâng gần vòm miệng như "i" rồi mở: y (không đọc "i-ờ").',
+         strokes=['M28 30 L50 66', 'M72 30 L46 92 C42 100 34 98 30 92']),
+    dict(l='z', word='zebra', emoji='🦓', vi='ngựa vằn', hint='Giống s nhưng rung giọng: zzzz (như tiếng ong).',
+         strokes=['M28 30 L72 30 L28 80 L72 80']),
+    dict(l='qu', word='queen', emoji='👸', vi='nữ hoàng', hint='Chữ q luôn đi với u: đọc kw (không đọc "quờ").',
+         strokes=['M40 30 C20 30 20 70 40 70 C58 70 58 30 40 30', 'M48 62 L62 92', 'M70 40 L70 70 C70 84 88 84 92 70 L92 40']),
+]
+BLENDS4 = [
+    dict(w='zip', emoji='🤐', vi='dây kéo', real=True), dict(w='van', emoji='🚐', vi='xe tải nhỏ', real=True),
+    dict(w='web', emoji='🕸️', vi='mạng nhện', real=True), dict(w='jet', emoji='✈️', vi='máy bay phản lực', real=True),
+    dict(w='jug', emoji='🏺', vi='cái bình', real=True), dict(w='yam', emoji='🍠', vi='khoai lang', real=True),
+    dict(w='box', emoji='📦', vi='cái hộp', real=True), dict(w='fox', emoji='🦊', vi='con cáo', real=True),
+]
+NONSENSE4 = [dict(w='zub', d='zup'), dict(w='vem', d='vep'), dict(w='wix', d='wib'), dict(w='yeb', d='yem'), dict(w='jub', d='jup')]
 # Từ vô nghĩa chặng 2: đọc bằng cách ghép âm đã đạt (tools/phonics_cut.py), không dùng máy đọc
 NONSENSE2 = [dict(w='mip', d='pim'), dict(w='gom', d='gop'), dict(w='cag', d='com'), dict(w='dop', d='nop'), dict(w='nok', d='pok')]
 
@@ -86,6 +109,7 @@ NONSENSE2 = [dict(w='mip', d='pim'), dict(w='gom', d='gop'), dict(w='cag', d='co
 def main(stage):
     if stage == 1: letters, blends, nonsense, cut_words, source_words, extra = LETTERS, BLENDS, NONSENSE, CUT_WORDS, SOURCE_WORDS + ['pan'], []
     elif stage == 2: letters, blends, nonsense, cut_words, source_words = LETTERS2, BLENDS2, NONSENSE2, [n['w'] for n in NONSENSE2] + [n['d'] for n in NONSENSE2], []
+    elif stage == 4: letters, blends, nonsense, cut_words, source_words = LETTERS4, BLENDS4, NONSENSE4, [n['w'] for n in NONSENSE4] + [n['d'] for n in NONSENSE4], []
     else: letters, blends, nonsense, cut_words, source_words = LETTERS3, BLENDS3, NONSENSE3, [n['w'] for n in NONSENSE3] + [n['d'] for n in NONSENSE3], []
     out = os.path.join(ROOT, f'ph-{stage}')
     os.makedirs(out, exist_ok=True)
@@ -100,7 +124,7 @@ def main(stage):
     seen, uniq = set(), []
     for t in tts:
         if t['file'] not in seen: seen.add(t['file']); uniq.append(t)
-    sounds = {1: 's a t p i n', 2: 'm d g o c k', 3: 'ck e u r h b f l'}[stage]
+    sounds = {1: 's a t p i n', 2: 'm d g o c k', 3: 'ck e u r h b f l', 4: 'j v w x y z qu'}[stage]
     pack = dict(id=f'ph-{stage}', strand='B', level='k', title=f'Phonics · Stage {stage}', titleVi=f'Chữ & âm · Chặng {stage} ({sounds})', version='0.1.0',
                 sources=['vk-self-001', 'kokoro-82m'],
                 note='Phonics tổng hợp kiểu Anh, giọng Mỹ máy Kokoro. Âm dạy trước, tên chữ sau. Lời, từ, bài tự soạn.', tts=uniq)
@@ -115,4 +139,4 @@ def main(stage):
 
 
 import sys
-for st in ([int(sys.argv[1])] if len(sys.argv) > 1 else [1, 2, 3]): main(st)
+for st in ([int(sys.argv[1])] if len(sys.argv) > 1 else [1, 2, 3, 4]): main(st)
