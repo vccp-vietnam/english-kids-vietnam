@@ -70,7 +70,7 @@ export async function weekReport(childId: string, end = ymd()): Promise<Week> {
 export const SKILL_STEPS: Record<'listen' | 'speak' | 'read' | 'write', string[]> = {
   listen: ['listen', 'listening', 'vocab', 'warmup'],
   speak: ['repeat', 'speak', 'patterns'],
-  read: ['reading', 'phonics', 'game', 'play', 'move'],
+  read: ['reading', 'grammar', 'phonics', 'game', 'play', 'move'],
   write: ['writing'],
 };
 export type Skills = { listen: number | null; speak: number | null; read: number | null; write: number | null; math: number | null };

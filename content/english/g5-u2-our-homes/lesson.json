@@ -1136,6 +1136,125 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "So sánh hai thứ: thêm \"er\" vào tính từ rồi thêm \"than\". big → bigger (gấp đôi chữ g), tall → taller, noisy → noisier (đổi y thành i).",
+     "title": "Comparatives",
+     "img": "📏",
+     "sentences": [
+      {
+       "text": "A villa is bigger than a flat.",
+       "vi": "Biệt thự to hơn căn hộ.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "A tower is taller than a house.",
+       "vi": "Tòa tháp cao hơn ngôi nhà.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "A village is smaller than a city.",
+       "vi": "Ngôi làng nhỏ hơn thành phố.",
+       "audio": "audio/gr3.mp3"
+      },
+      {
+       "text": "The city is noisier than the village.",
+       "vi": "Thành phố ồn hơn ngôi làng.",
+       "audio": "audio/gr4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "A tower is ___ than a house.",
+     "choices": [
+      "tall",
+      "taller",
+      "tallest"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "My flat is ___ than your villa.",
+     "choices": [
+      "smaller",
+      "small",
+      "more small"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The town is ___ than the village.",
+     "choices": [
+      "big",
+      "biggest",
+      "bigger"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "A hotel is bigger ___ a house.",
+     "choices": [
+      "that",
+      "than",
+      "then"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "A",
+      "villa",
+      "is",
+      "bigger",
+      "than",
+      "a",
+      "flat."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "My",
+      "house",
+      "is",
+      "smaller",
+      "than",
+      "the",
+      "hotel."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",
