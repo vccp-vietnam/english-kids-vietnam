@@ -852,6 +852,198 @@
      "audio": "audio/s6.mp3",
      "say": "I often surf the Internet.",
      "promptVi": "Nói: Mình thường lướt mạng"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What do you do in your free time?",
+     "promptVi": "Lúc rảnh bạn làm gì?",
+     "say": "I do puzzles.",
+     "accept": [
+      "I build models.",
+      "I go skating.",
+      "I do yoga.",
+      "I watch cartoons.",
+      "I go jogging."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "do puzzles",
+      "build models",
+      "go skating",
+      "do yoga",
+      "watch cartoons",
+      "go jogging"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "How often do you go to the library?",
+     "promptVi": "Bạn đi thư viện bao lâu một lần?",
+     "say": "Once a week.",
+     "accept": [
+      "Twice a week.",
+      "Three times a week.",
+      "Every night.",
+      "Two times a week."
+     ],
+     "frame": "___.",
+     "bank": [
+      "Once a week",
+      "Twice a week",
+      "Three times a week",
+      "Every night",
+      "Two times a week"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Linh and Nam",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hi, Nam! What do you do in your free time?",
+       "vi": "Chào Nam! Lúc rảnh bạn làm gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Hi, Linh! I build models and I go skating.",
+       "vi": "Chào Linh! Mình lắp ráp mô hình và đi trượt băng.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "How often do you go skating?",
+       "vi": "Bạn đi trượt băng bao lâu một lần?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Three times a week. What about you?",
+       "vi": "Ba lần một tuần. Còn bạn?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I do yoga every night.",
+       "vi": "Tối nào mình cũng tập yoga.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Do you go to the library?",
+       "vi": "Bạn có đi thư viện không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Yes, I do. I go there twice a week.",
+       "vi": "Có. Mình đến đó hai lần một tuần.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Great! Let's go together on Friday.",
+       "vi": "Hay quá! Thứ Sáu mình cùng đi nhé.",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What does Nam do in his free time?",
+     "promptVi": "Lúc rảnh Nam làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "He does yoga."
+      },
+      {
+       "text": "He builds models."
+      },
+      {
+       "text": "He waters the flowers."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "How often does Nam go skating?",
+     "promptVi": "Nam đi trượt băng bao lâu một lần?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Once a week."
+      },
+      {
+       "text": "Twice a week."
+      },
+      {
+       "text": "Three times a week."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "How often does Linh go to the library?",
+     "promptVi": "Linh đi thư viện bao lâu một lần?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Twice a week."
+      },
+      {
+       "text": "Every night."
+      },
+      {
+       "text": "Once a week."
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -1044,6 +1236,56 @@
      "audio": "audio/w-never.mp3",
      "prompt": "Spell the word.",
      "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "do puzzles",
+     "vi": "Lúc rảnh, mình ...",
+     "frame": "In my free time, I ___.",
+     "accept": [
+      "do puzzles",
+      "build models",
+      "go skating",
+      "do yoga",
+      "water the flowers",
+      "watch cartoons"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "go bowling",
+     "vi": "Mình ... hai lần một tuần.",
+     "frame": "I ___ twice a week.",
+     "accept": [
+      "go bowling",
+      "go jogging",
+      "go to the mall",
+      "go to the library"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "once a week",
+     "vi": "Mình xem hoạt hình ... (bao lâu một lần)",
+     "frame": "I watch cartoons ___.",
+     "accept": [
+      "once a week",
+      "twice a week",
+      "three times a week",
+      "every night"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

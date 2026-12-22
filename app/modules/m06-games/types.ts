@@ -13,7 +13,7 @@ export interface Base {
 }
 export interface Flashcard extends Base { type: 'flashcard'; word: string; vi?: string }
 /** `passage`: đoạn văn hiện kèm câu hỏi (đọc hiểu). */
-export interface Choice extends Base { type: 'choice'; choices: { text?: string; img?: Media }[]; answer: number; passage?: string }
+export interface Choice extends Base { type: 'choice'; choices: { text?: string; img?: Media }[]; answer: number; passage?: string; again?: Media[] }
 /** Nghe audio rồi chọn hình đúng. */
 export interface Listen extends Base { type: 'listen'; audio: Media; choices: { img?: Media; text?: string }[]; answer: number }
 /** `audio` của từng cặp: đọc từ khi chạm (cho bé chưa biết đọc). */
@@ -24,7 +24,9 @@ export interface Order extends Base { type: 'order'; words: string[] }
 export interface Sort extends Base { type: 'sort'; bins: string[]; items: { img?: Media; text?: string; bin: number }[] }
 /** Nói theo (Mầm non: chỉ nhại và khen; lớp 1–5: chấm bằng M3 nếu được phép). */
 /** `silent`: không tự đọc mẫu trước (bé tự đọc to). */
-export interface Speak extends Base { type: 'speak'; say: string; accept?: string[]; silent?: boolean }
+export interface Speak extends Base { type: 'speak'; say: string; accept?: string[]; silent?: boolean;
+  /** Trả lời tự do theo khung ("I ___."): `bank` là các ý gợi ý, `accept` là các câu được tính đúng. */
+  frame?: string; bank?: string[] }
 /** Đếm vật rồi chọn số. */
 export interface Count extends Base { type: 'count'; thing: Media; n: number; choices?: number[] }
 /** Nhập số bằng bàn phím. */
@@ -36,9 +38,11 @@ export interface Fill extends Base { type: 'fill'; sentence: string; choices: st
 export interface Shop extends Base { type: 'shop'; seller?: string; basket?: string; stall: { word: string; img: Media; audio?: Media }[]; orders: { say: string; audio?: Media; want: string[] }[] }
 
 /** Đoạn đọc: nghe cả đoạn (tô sáng từng câu), chạm câu để nghe lại và xem nghĩa. Không chấm điểm. */
-export interface Read extends Base { type: 'read'; title?: string; sentences: { text: string; vi?: string; audio?: Media }[] }
+export interface Read extends Base { type: 'read'; title?: string; /** Nghe đoạn dài: giấu chữ, chỉ nghe. */ hidden?: boolean; sentences: { text: string; vi?: string; audio?: Media }[] }
 /** Viết từ: `letters` ghép chữ cái, `type` tự gõ. `frame`: câu khung có ___ . */
-export interface Write extends Base { type: 'write'; mode: 'letters' | 'type'; word: string; vi?: string; frame?: string }
+export interface Write extends Base { type: 'write'; mode: 'letters' | 'type'; word: string; vi?: string; frame?: string;
+  /** Viết câu theo khung: chấp nhận bất kỳ cụm nào trong `accept` (hiện làm gợi ý). */
+  accept?: string[] }
 
 export type Activity = Read | Write | Flashcard | Choice | Listen | Match | Order | Sort | Speak | Count | NumberIn | Fill | Shop;
 export type ActivityType = Activity['type'];

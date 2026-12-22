@@ -237,3 +237,5 @@ body.in-shop .ask-mia { display: none; }
 .writebox { display: flex; gap: 8px; align-items: center; }
 .writebox input { flex: 1; min-width: 0; box-sizing: border-box; text-align: center; font: 800 32px var(--font-title); padding: 12px; border-radius: 18px; border: 2px solid var(--glass-line); background: rgba(255,255,255,.08); color: var(--text); }
 body.in-write .ask-mia { display: none; }
+.bank { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 8px 0 0; }
+.bank span { padding: 4px 10px; border-radius: 99px; background: rgba(255,214,107,.18); font-weight: 800; font-size: 15px; }
