@@ -1,4 +1,4 @@
-import type { Activity } from '../../app/modules/m06-games';
+import type { Activity } from '../app/modules/m06-games';
 /** Mỗi dạng một ví dụ (dùng hình/âm thanh trong gói thử Con vật + emoji). */
 export const SAMPLES: Activity[] = [
   { id: 'f1', type: 'flashcard', word: 'cat', vi: 'con mèo', img: 'img/cat.svg', audio: 'audio/cat.mp3' },

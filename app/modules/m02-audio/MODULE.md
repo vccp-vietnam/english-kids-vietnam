@@ -1,7 +1,7 @@
 # M2 · Âm thanh — `m02-v0.1` (đã duyệt 14/12, có trên bản chính)
 
 Phát bài nghe, danh sách phát, phát nền khi tắt màn hình, nút trên màn hình khóa, tiếng động, đếm phút nghe.
-Cần: M1. Trang thử: `/beta/lab/m02/` · Mã: `app/modules/m02-audio/` · Thử tự động: `tests/m02-audio.test.ts`
+Cần: M1. Mã: `app/modules/m02-audio/` · Thử tự động: `tests/m02-audio.test.ts`
 
 ## Danh sách hàm cố định
 | Hàm | Ghi chú |

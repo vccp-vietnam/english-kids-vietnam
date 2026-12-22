@@ -1,7 +1,7 @@
 # M9 · Mầm non (Mảng A) — `m09-v0.1` (đã duyệt 14/12, có trên bản chính)
 
 Làng Mầm Non theo Thông tư 50: 12 chủ đề; mẫu đầu làm **Animals** (8 con vật). Mỗi chủ đề = một gói nội dung (M4) gồm bài 4 bước + thư viện nghe.
-Cần: M1, M2, M4, M6, M7. Trang thử: `/beta/lab/m09/` · Mã: `app/modules/m09-kinder/` · Nội dung: `content/preschool/k-animals/` · Thử tự động: `tests/m09-kinder.test.ts`
+Cần: M1, M2, M4, M6, M7. Mã: `app/modules/m09-kinder/` · Nội dung: `content/preschool/k-animals/` · Thử tự động: `tests/m09-kinder.test.ts`
 
 ## Danh sách hàm cố định
 | Hàm | Ghi chú |
