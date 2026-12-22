@@ -231,6 +231,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "collect stamps",
+   "vi": "sưu tầm tem",
+   "img": "📮",
+   "audio": "audio/w-collect-stamps.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "knit",
+   "vi": "đan len",
+   "img": "🧶",
+   "audio": "audio/w-knit.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "make videos",
+   "vi": "quay video",
+   "img": "🎥",
+   "audio": "audio/w-make-videos.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "go rock climbing",
+   "vi": "đi leo núi đá",
+   "img": "🧗",
+   "audio": "audio/w-go-rock-climbing.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "do magic tricks",
+   "vi": "làm ảo thuật",
+   "img": "🎩",
+   "audio": "audio/w-do-magic-tricks.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -261,6 +306,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -450,6 +502,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "📮"
+       },
+       "right": "collect stamps",
+       "audio": "audio/w-collect-stamps.mp3"
+      },
+      {
+       "left": {
+        "img": "🧶"
+       },
+       "right": "knit",
+       "audio": "audio/w-knit.mp3"
+      },
+      {
+       "left": {
+        "img": "🎥"
+       },
+       "right": "make videos",
+       "audio": "audio/w-make-videos.mp3"
+      },
+      {
+       "left": {
+        "img": "🧗"
+       },
+       "right": "go rock climbing",
+       "audio": "audio/w-go-rock-climbing.mp3"
+      },
+      {
+       "left": {
+        "img": "🎩"
+       },
+       "right": "do magic tricks",
+       "audio": "audio/w-do-magic-tricks.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-home",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -457,16 +552,16 @@
      "audio": "audio/w-watch-cartoons.mp3",
      "choices": [
       {
-       "img": "3️⃣"
-      },
-      {
        "img": "📺"
       },
       {
-       "img": "💯"
+       "img": "🌷"
+      },
+      {
+       "img": "🏃"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-out",
@@ -479,10 +574,10 @@
        "img": "🏃"
       },
       {
-       "img": "🎬"
+       "img": "🌐"
       },
       {
-       "img": "🚫"
+       "img": "📅"
       }
      ],
      "answer": 0
@@ -495,16 +590,16 @@
      "audio": "audio/w-never.mp3",
      "choices": [
       {
+       "img": "📅"
+      },
+      {
+       "img": "📮"
+      },
+      {
        "img": "🚫"
-      },
-      {
-       "img": "🎳"
-      },
-      {
-       "img": "📚"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-sgk",
@@ -514,16 +609,35 @@
      "audio": "audio/w-sometimes.mp3",
      "choices": [
       {
-       "img": "⛸️"
+       "img": "🧘"
       },
       {
-       "img": "🧩"
+       "img": "3️⃣"
       },
       {
        "img": "🌤️"
       }
      ],
      "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-do-magic-tricks.mp3",
+     "choices": [
+      {
+       "img": "🎩"
+      },
+      {
+       "img": "🧶"
+      },
+      {
+       "img": "2️⃣"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -647,16 +761,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🎳"
+      },
+      {
        "img": "⛸️"
       },
       {
        "img": "📚"
-      },
-      {
-       "img": "🎳"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -666,16 +780,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🧩"
-      },
-      {
        "img": "🎬"
       },
       {
        "img": "🏃"
+      },
+      {
+       "img": "🧩"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -688,10 +802,10 @@
        "img": "📔"
       },
       {
-       "img": "📺"
+       "img": "🎲"
       },
       {
-       "img": "🎲"
+       "img": "📺"
       }
      ],
      "answer": 0
@@ -704,16 +818,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🌐"
+      },
+      {
        "img": "🌷"
       },
       {
        "img": "🧘"
-      },
-      {
-       "img": "🌐"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -723,16 +837,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "📚"
+       "img": "🛍️"
       },
       {
        "img": "⛸️"
       },
       {
-       "img": "🛍️"
+       "img": "📚"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -867,15 +981,15 @@
      "audio": "audio/p-visit.mp3",
      "choices": [
       {
-       "img": "🧳",
-       "text": "visit"
-      },
-      {
        "img": "📅",
        "text": "week"
+      },
+      {
+       "img": "🧳",
+       "text": "visit"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -885,15 +999,15 @@
      "audio": "audio/p-van.mp3",
      "choices": [
       {
-       "img": "2️⃣",
-       "text": "twice"
-      },
-      {
        "img": "🚐",
        "text": "van"
+      },
+      {
+       "img": "2️⃣",
+       "text": "twice"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -1000,6 +1114,22 @@
      "audio": "audio/s10.mp3",
      "say": "I go bowling.",
      "promptVi": "Trả lời: Mình đi chơi bowling"
+    },
+    {
+     "id": "sp-11",
+     "type": "speak",
+     "img": "📮",
+     "audio": "audio/s11.mp3",
+     "say": "Do you collect stamps?",
+     "promptVi": "Hỏi: Bạn có sưu tầm tem không?"
+    },
+    {
+     "id": "sp-12",
+     "type": "speak",
+     "img": "🎥",
+     "audio": "audio/s12.mp3",
+     "say": "No. I make videos in my free time.",
+     "promptVi": "Trả lời: Không, lúc rảnh mình quay video"
     },
     {
      "id": "so-1",

@@ -1,5 +1,6 @@
 /** Bài sinh động (bước 4 bản 2.0): Chant có ảnh theo dòng (mục 18), sơ đồ tư duy (mục 13), lượt bé nói thêm (mục 14). */
 import { useEffect, useRef, useState } from 'preact/hooks';
+import { spread } from './spread';
 import * as Audio from '../m02-audio';
 import type { Media } from '../m06-games';
 import type { Lesson7, Step, Word } from './types';
@@ -67,8 +68,24 @@ function MindPage(p: { title: string; emoji?: Media; audio?: Media; words: Word[
   const words = p.words;
   const dense = words.length > 8;
   const layout = dense ? 'tree' : LAYOUTS[p.layoutKey % 3];
-  const pos = place(layout, words.length);
   const cx = layout === 'tree' ? 16 : 50;
+  const [pos, setPos] = useState(() => place(layout, words.length));
+  const box = useRef<HTMLDivElement>(null);
+  // Cụm từ dài làm ô to ra: đo ô thật (sau khi có phông chữ) rồi đẩy các ô chạm nhau ra xa
+  useEffect(() => {
+    let on = true;
+    void (document.fonts?.ready ?? Promise.resolve()).then(() => {
+      const el = box.current;
+      if (!on || !el) return;
+      const W = el.clientWidth, H = el.clientHeight;
+      const cells = [...el.querySelectorAll<HTMLElement>('.mm-c, .mm-n')];
+      if (!W || !H) return;
+      const at = [{ x: cx, y: 50 }, ...pos];
+      const out = spread(cells.map((c, i) => ({ x: (at[i].x * W) / 100, y: (at[i].y * H) / 100, w: c.offsetWidth, h: c.offsetHeight })), W, H);
+      setPos(out.slice(1).map((o) => ({ x: (o.x / W) * 100, y: (o.y / H) * 100 })));
+    });
+    return () => { on = false; };
+  }, []);
   const [now, setNow] = useState(-1);
   const [auto, setAuto] = useState(true);
   const alive = useRef(true);
@@ -86,7 +103,7 @@ function MindPage(p: { title: string; emoji?: Media; audio?: Media; words: Word[
   return (
     <div class="play">
       <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">{auto ? 'Từ nào sáng, nghe từ đó nhé!' : 'Chạm vào từng hình để nghe lại'}{p.note && ` · ${p.note}`}</span></div>
-      <div class={`mm mm-${layout}${dense ? ' dense' : ''}${now >= 0 ? ' focus' : ''}`}>
+      <div ref={box} class={`mm mm-${layout}${dense ? ' dense' : ''}${now >= 0 ? ' focus' : ''}`}>
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
           {pos.map((q, i) => <line x1={cx} y1={50} x2={q.x} y2={q.y} class={i === now ? 'on' : ''} />)}
         </svg>

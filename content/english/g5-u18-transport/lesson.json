@@ -249,6 +249,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "lorry",
+   "vi": "xe tải",
+   "img": "🚚",
+   "audio": "audio/w-lorry.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "speedboat",
+   "vi": "ca nô",
+   "img": "🚤",
+   "audio": "audio/w-speedboat.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "monorail",
+   "vi": "tàu một ray",
+   "img": "🚝",
+   "audio": "audio/w-monorail.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "garbage truck",
+   "vi": "xe chở rác",
+   "img": "🚛",
+   "audio": "audio/w-garbage-truck.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "seat",
+   "vi": "ghế ngồi",
+   "img": "💺",
+   "audio": "audio/w-seat.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -286,6 +331,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -511,6 +563,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚚"
+       },
+       "right": "lorry",
+       "audio": "audio/w-lorry.mp3"
+      },
+      {
+       "left": {
+        "img": "🚤"
+       },
+       "right": "speedboat",
+       "audio": "audio/w-speedboat.mp3"
+      },
+      {
+       "left": {
+        "img": "🚝"
+       },
+       "right": "monorail",
+       "audio": "audio/w-monorail.mp3"
+      },
+      {
+       "left": {
+        "img": "🚛"
+       },
+       "right": "garbage truck",
+       "audio": "audio/w-garbage-truck.mp3"
+      },
+      {
+       "left": {
+        "img": "💺"
+       },
+       "right": "seat",
+       "audio": "audio/w-seat.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-road",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -518,35 +613,35 @@
      "audio": "audio/w-electric-bike.mp3",
      "choices": [
       {
-       "img": "🚋"
-      },
-      {
-       "img": "🧳"
-      },
-      {
        "img": "🚲"
+      },
+      {
+       "img": "🚇"
+      },
+      {
+       "img": "🏯"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-rail",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-ferry.mp3",
+     "audio": "audio/w-cable-car.mp3",
      "choices": [
       {
        "img": "🚠"
       },
       {
-       "img": "⛴️"
+       "img": "💺"
       },
       {
-       "img": "🐌"
+       "img": "🏛️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-trip",
@@ -556,16 +651,16 @@
      "audio": "audio/w-traffic-jam.mp3",
      "choices": [
       {
-       "img": "🏯"
-      },
-      {
-       "img": "🏍️"
-      },
-      {
        "img": "🚗"
+      },
+      {
+       "img": "🚤"
+      },
+      {
+       "img": "🏯"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-how",
@@ -575,16 +670,16 @@
      "audio": "audio/w-dangerous.mp3",
      "choices": [
       {
-       "img": "🚠"
-      },
-      {
-       "img": "🚗"
+       "img": "🛺"
       },
       {
        "img": "⚠️"
+      },
+      {
+       "img": "🚋"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-sgk",
@@ -594,16 +689,35 @@
      "audio": "audio/w-ngo-mon-square.mp3",
      "choices": [
       {
-       "img": "💨"
-      },
-      {
-       "img": "🧳"
+       "img": "🚋"
       },
       {
        "img": "🏯"
+      },
+      {
+       "img": "🚌"
       }
      ],
-     "answer": 2
+     "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-seat.mp3",
+     "choices": [
+      {
+       "img": "🚚"
+      },
+      {
+       "img": "💺"
+      },
+      {
+       "img": "🚗"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -727,16 +841,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🚇"
-      },
-      {
        "img": "🚆"
       },
       {
        "img": "🚋"
+      },
+      {
+       "img": "🚇"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -746,16 +860,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "⛴️"
+       "img": "⛵"
       },
       {
        "img": "🚤"
       },
       {
-       "img": "⛵"
+       "img": "⛴️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -765,16 +879,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "🚠"
+      },
+      {
        "img": "🚂"
       },
       {
        "img": "🚁"
-      },
-      {
-       "img": "🚠"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -784,16 +898,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🧢"
+       "img": "⛑️"
       },
       {
-       "img": "⛑️"
+       "img": "🧢"
       },
       {
        "img": "👒"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -803,16 +917,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "🚧"
+      },
+      {
        "img": "🚸"
       },
       {
        "img": "🚦"
-      },
-      {
-       "img": "🚧"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -965,15 +1079,15 @@
      "audio": "audio/p-bus-stop.mp3",
      "choices": [
       {
-       "img": "🚏",
-       "text": "bus stop"
-      },
-      {
        "img": "🚶",
        "text": "go"
+      },
+      {
+       "img": "🚏",
+       "text": "bus stop"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -1064,6 +1178,22 @@
      "audio": "audio/s8.mp3",
      "say": "How can I get to Dragon Bridge? By taxi.",
      "promptVi": "Hỏi và đáp: Đến cầu Rồng bằng cách nào? Bằng tắc xi"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🏝️",
+     "audio": "audio/s9.mp3",
+     "say": "How can we get to the island?",
+     "promptVi": "Hỏi: Chúng mình đến đảo bằng cách nào?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🚤",
+     "audio": "audio/s10.mp3",
+     "say": "We can go by speedboat.",
+     "promptVi": "Trả lời: Chúng mình có thể đi bằng ca nô"
     },
     {
      "id": "so-1",

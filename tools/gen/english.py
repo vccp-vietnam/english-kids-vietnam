@@ -232,7 +232,7 @@ def build(g, u):
             gw = [w['word'] for w in W if gr['id'] in w['tags']]
             # Nhóm "sgk" (từ bổ sung theo sách): từ nào cũng phải được luyện, nên chia đủ các bài nối 4 cặp
             chunks = [gw[:4]]
-            if gr['id'] == 'sgk':
+            if gr['id'] in ('sgk', 'ext'):  # ext: từ mở rộng Movers/Flyers
                 chunks = [gw[i:i + 4] for i in range(0, len(gw), 4)]
                 if len(chunks) > 1 and len(chunks[-1]) < 2:
                     last = chunks.pop()

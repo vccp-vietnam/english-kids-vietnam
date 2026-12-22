@@ -249,6 +249,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "planet",
+   "vi": "hành tinh",
+   "img": "🪐",
+   "audio": "audio/w-planet.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "volcano",
+   "vi": "núi lửa",
+   "img": "🌋",
+   "audio": "audio/w-volcano.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "skeleton",
+   "vi": "bộ xương",
+   "img": "🦴",
+   "audio": "audio/w-skeleton.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "brain",
+   "vi": "bộ não",
+   "img": "🧠",
+   "audio": "audio/w-brain.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "plant",
+   "vi": "cái cây non",
+   "img": "🌱",
+   "audio": "audio/w-plant.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -279,6 +324,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -488,6 +540,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🪐"
+       },
+       "right": "planet",
+       "audio": "audio/w-planet.mp3"
+      },
+      {
+       "left": {
+        "img": "🌋"
+       },
+       "right": "volcano",
+       "audio": "audio/w-volcano.mp3"
+      },
+      {
+       "left": {
+        "img": "🦴"
+       },
+       "right": "skeleton",
+       "audio": "audio/w-skeleton.mp3"
+      },
+      {
+       "left": {
+        "img": "🧠"
+       },
+       "right": "brain",
+       "audio": "audio/w-brain.mp3"
+      },
+      {
+       "left": {
+        "img": "🌱"
+       },
+       "right": "plant",
+       "audio": "audio/w-plant.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-subjects",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -495,51 +590,51 @@
      "audio": "audio/w-physics.mp3",
      "choices": [
       {
-       "img": "⚡"
-      },
-      {
-       "img": "🌍"
-      },
-      {
        "img": "🏗️"
+      },
+      {
+       "img": "💻"
+      },
+      {
+       "img": "⚡"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-jobs",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-astronaut.mp3",
+     "audio": "audio/w-explorer.mp3",
      "choices": [
       {
-       "img": "🔬"
+       "img": "🧭"
       },
       {
-       "img": "🧑‍🚀"
+       "img": "💡"
       },
       {
-       "img": "🗺️"
+       "img": "🧑‍⚕️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-tools",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-atlas.mp3",
+     "audio": "audio/w-storybook.mp3",
      "choices": [
       {
-       "img": "👩‍🏫"
-      },
-      {
-       "img": "🗺️"
+       "img": "🧪"
       },
       {
        "img": "📖"
+      },
+      {
+       "img": "🌱"
       }
      ],
      "answer": 1
@@ -549,16 +644,35 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-painter.mp3",
+     "audio": "audio/w-singer.mp3",
      "choices": [
       {
-       "img": "🔬"
+       "img": "🧑‍🎤"
       },
       {
-       "img": "🧑‍⚕️"
+       "img": "🧑‍🏫"
       },
       {
-       "img": "🧑‍🎨"
+       "img": "🌱"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-plant.mp3",
+     "choices": [
+      {
+       "img": "🗺️"
+      },
+      {
+       "img": "📜"
+      },
+      {
+       "img": "🌱"
       }
      ],
      "answer": 2
@@ -704,16 +818,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "🔭"
+      },
+      {
        "img": "🧪"
       },
       {
        "img": "🔬"
-      },
-      {
-       "img": "🔭"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -726,10 +840,10 @@
        "img": "📖"
       },
       {
-       "img": "🧮"
+       "img": "🎸"
       },
       {
-       "img": "🎸"
+       "img": "🧮"
       }
      ],
      "answer": 0
@@ -742,16 +856,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🧲"
+      },
+      {
        "img": "🔢"
       },
       {
        "img": "🧪"
-      },
-      {
-       "img": "🧲"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -869,15 +983,15 @@
      "audio": "audio/p-favourite.mp3",
      "choices": [
       {
-       "img": "⭐",
-       "text": "favourite"
-      },
-      {
        "img": "🧲",
        "text": "magnet"
+      },
+      {
+       "img": "⭐",
+       "text": "favourite"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -887,15 +1001,15 @@
      "audio": "audio/p-play.mp3",
      "choices": [
       {
-       "img": "🍎",
-       "text": "apple"
-      },
-      {
        "img": "🎮",
        "text": "play"
+      },
+      {
+       "img": "🍎",
+       "text": "apple"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -905,15 +1019,15 @@
      "audio": "audio/p-apple.mp3",
      "choices": [
       {
-       "img": "⭐",
-       "text": "favourite"
-      },
-      {
        "img": "🍎",
        "text": "apple"
+      },
+      {
+       "img": "⭐",
+       "text": "favourite"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -923,15 +1037,15 @@
      "audio": "audio/p-cat.mp3",
      "choices": [
       {
-       "img": "🎮",
-       "text": "play"
-      },
-      {
        "img": "🐱",
        "text": "cat"
+      },
+      {
+       "img": "🎮",
+       "text": "play"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -1006,6 +1120,22 @@
      "audio": "audio/s6.mp3",
      "say": "Let's look at the atlas together.",
      "promptVi": "Nói: Mình cùng xem tập bản đồ nhé"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🔬",
+     "audio": "audio/s7.mp3",
+     "say": "Why do you like Science?",
+     "promptVi": "Hỏi: Sao cậu thích môn Khoa học?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🪐🌋",
+     "audio": "audio/s8.mp3",
+     "say": "Because I like planets and volcanoes.",
+     "promptVi": "Trả lời: Vì mình thích hành tinh và núi lửa"
     },
     {
      "id": "so-1",

@@ -240,6 +240,60 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "cupcake",
+   "vi": "bánh nướng nhỏ",
+   "img": "🧁",
+   "audio": "audio/w-cupcake.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "chocolate",
+   "vi": "sô cô la",
+   "img": "🍫",
+   "audio": "audio/w-chocolate.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "lollipop",
+   "vi": "kẹo mút",
+   "img": "🍭",
+   "audio": "audio/w-lollipop.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "party hat",
+   "vi": "mũ dự tiệc",
+   "img": "🥳",
+   "audio": "audio/w-party-hat.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "confetti",
+   "vi": "pháo giấy",
+   "img": "🎊",
+   "audio": "audio/w-confetti.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "milkshake",
+   "vi": "sữa lắc",
+   "img": "🥤",
+   "audio": "audio/w-milkshake.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -270,6 +324,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -451,6 +512,64 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧁"
+       },
+       "right": "cupcake",
+       "audio": "audio/w-cupcake.mp3"
+      },
+      {
+       "left": {
+        "img": "🍫"
+       },
+       "right": "chocolate",
+       "audio": "audio/w-chocolate.mp3"
+      },
+      {
+       "left": {
+        "img": "🍭"
+       },
+       "right": "lollipop",
+       "audio": "audio/w-lollipop.mp3"
+      },
+      {
+       "left": {
+        "img": "🥳"
+       },
+       "right": "party hat",
+       "audio": "audio/w-party-hat.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎊"
+       },
+       "right": "confetti",
+       "audio": "audio/w-confetti.mp3"
+      },
+      {
+       "left": {
+        "img": "🥤"
+       },
+       "right": "milkshake",
+       "audio": "audio/w-milkshake.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-months",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -458,13 +577,13 @@
      "audio": "audio/w-july.mp3",
      "choices": [
       {
-       "img": "🍂"
+       "img": "🎂"
       },
       {
        "img": "🎆"
       },
       {
-       "img": "🏖️"
+       "img": "🍭"
       }
      ],
      "answer": 1
@@ -477,16 +596,16 @@
      "audio": "audio/w-candle.mp3",
      "choices": [
       {
-       "img": "🎂"
-      },
-      {
-       "img": "🏖️"
-      },
-      {
        "img": "🕯️"
+      },
+      {
+       "img": "🌼"
+      },
+      {
+       "img": "🧁"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-food",
@@ -496,16 +615,16 @@
      "audio": "audio/w-pizza.mp3",
      "choices": [
       {
+       "img": "🎁"
+      },
+      {
        "img": "🍕"
       },
       {
-       "img": "🏖️"
-      },
-      {
-       "img": "💝"
+       "img": "🌸"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-sgk",
@@ -515,16 +634,35 @@
      "audio": "audio/w-invitation.mp3",
      "choices": [
       {
-       "img": "💝"
+       "img": "🌞"
+      },
+      {
+       "img": "🎒"
       },
       {
        "img": "💌"
-      },
-      {
-       "img": "❄️"
       }
      ],
-     "answer": 1
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-confetti.mp3",
+     "choices": [
+      {
+       "img": "🍇"
+      },
+      {
+       "img": "🎉"
+      },
+      {
+       "img": "🎊"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -644,13 +782,13 @@
        "img": "🌞"
       },
       {
-       "img": "🎆"
+       "img": "❄️"
       },
       {
-       "img": "❄️"
+       "img": "🎆"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -660,16 +798,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🍋"
+       "img": "🧃"
       },
       {
-       "img": "🧃"
+       "img": "🍋"
       },
       {
        "img": "🥛"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -682,10 +820,10 @@
        "img": "🕯️"
       },
       {
-       "img": "🔦"
+       "img": "🎈"
       },
       {
-       "img": "🎈"
+       "img": "🔦"
       }
      ],
      "answer": 0
@@ -698,16 +836,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🍰"
-      },
-      {
        "img": "🎁"
       },
       {
        "img": "🎈"
+      },
+      {
+       "img": "🍰"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -720,13 +858,13 @@
        "img": "🍂"
       },
       {
-       "img": "🌞"
+       "img": "🎒"
       },
       {
-       "img": "🎒"
+       "img": "🌞"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -840,15 +978,15 @@
      "audio": "audio/p-three.mp3",
      "choices": [
       {
-       "img": "3️⃣",
-       "text": "three"
-      },
-      {
        "img": "6️⃣",
        "text": "six"
+      },
+      {
+       "img": "3️⃣",
+       "text": "three"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -876,15 +1014,15 @@
      "audio": "audio/p-sun.mp3",
      "choices": [
       {
-       "img": "☀️",
-       "text": "sun"
-      },
-      {
        "img": "3️⃣",
        "text": "three"
+      },
+      {
+       "img": "☀️",
+       "text": "sun"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -975,6 +1113,22 @@
      "audio": "audio/s8.mp3",
      "say": "I want some chips.",
      "promptVi": "Trả lời: Mình muốn ít khoai tây chiên"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🧁",
+     "audio": "audio/s9.mp3",
+     "say": "Would you like a cupcake?",
+     "promptVi": "Hỏi: Cậu ăn bánh nướng nhỏ nhé?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🥤",
+     "audio": "audio/s10.mp3",
+     "say": "Yes, please. And a milkshake!",
+     "promptVi": "Trả lời: Có, cảm ơn. Thêm một ly sữa lắc nữa!"
     },
     {
      "id": "so-1",

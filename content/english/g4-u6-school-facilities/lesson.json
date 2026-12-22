@@ -204,6 +204,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "drinking fountain",
+   "vi": "vòi nước uống",
+   "img": "🚰",
+   "audio": "audio/w-drinking-fountain.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "school bell",
+   "vi": "chuông trường",
+   "img": "🔔",
+   "audio": "audio/w-school-bell.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "printer",
+   "vi": "máy in",
+   "img": "🖨️",
+   "audio": "audio/w-printer.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "keyboard",
+   "vi": "bàn phím",
+   "img": "⌨️",
+   "audio": "audio/w-keyboard.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "computer mouse",
+   "vi": "chuột máy tính",
+   "img": "🖱️",
+   "audio": "audio/w-computer-mouse.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -234,6 +279,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -415,6 +467,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚰"
+       },
+       "right": "drinking fountain",
+       "audio": "audio/w-drinking-fountain.mp3"
+      },
+      {
+       "left": {
+        "img": "🔔"
+       },
+       "right": "school bell",
+       "audio": "audio/w-school-bell.mp3"
+      },
+      {
+       "left": {
+        "img": "🖨️"
+       },
+       "right": "printer",
+       "audio": "audio/w-printer.mp3"
+      },
+      {
+       "left": {
+        "img": "⌨️"
+       },
+       "right": "keyboard",
+       "audio": "audio/w-keyboard.mp3"
+      },
+      {
+       "left": {
+        "img": "🖱️"
+       },
+       "right": "computer mouse",
+       "audio": "audio/w-computer-mouse.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-rooms",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -422,16 +517,16 @@
      "audio": "audio/w-gym.mp3",
      "choices": [
       {
-       "img": "🚩"
-      },
-      {
-       "img": "🍽️"
+       "img": "⛰️"
       },
       {
        "img": "🏋️"
+      },
+      {
+       "img": "🚰"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-outside",
@@ -441,16 +536,16 @@
      "audio": "audio/w-flagpole.mp3",
      "choices": [
       {
+       "img": "🚰"
+      },
+      {
+       "img": "🏃"
+      },
+      {
        "img": "🚩"
-      },
-      {
-       "img": "🚪"
-      },
-      {
-       "img": "📚"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-things",
@@ -460,16 +555,16 @@
      "audio": "audio/w-projector.mp3",
      "choices": [
       {
-       "img": "⛰️"
-      },
-      {
        "img": "📽️"
       },
       {
-       "img": "🏘️"
+       "img": "🍽️"
+      },
+      {
+       "img": "📚"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-sgk",
@@ -479,13 +574,32 @@
      "audio": "audio/w-village.mp3",
      "choices": [
       {
-       "img": "🛖"
-      },
-      {
        "img": "🚪"
       },
       {
-       "img": "🏘️"
+       "img": "🎵"
+      },
+      {
+       "img": "🛖"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-computer-mouse.mp3",
+     "choices": [
+      {
+       "img": "🖱️"
+      },
+      {
+       "img": "🏢"
+      },
+      {
+       "img": "📽️"
       }
      ],
      "answer": 0
@@ -631,16 +745,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🏢"
-      },
-      {
        "img": "🏫"
       },
       {
        "img": "🚪"
+      },
+      {
+       "img": "🏢"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -650,16 +764,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🎧"
+       "img": "🎤"
       },
       {
-       "img": "🎤"
+       "img": "🎧"
       },
       {
        "img": "🎸"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -669,16 +783,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🚩"
+       "img": "⚽"
       },
       {
        "img": "🌳"
       },
       {
-       "img": "⚽"
+       "img": "🚩"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -688,13 +802,13 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🖌️"
+       "img": "🎹"
       },
       {
        "img": "📽️"
       },
       {
-       "img": "🎹"
+       "img": "🖌️"
       }
      ],
      "answer": 1
@@ -796,15 +910,15 @@
      "audio": "audio/p-there.mp3",
      "choices": [
       {
-       "img": "👇",
-       "text": "here"
-      },
-      {
        "img": "👉",
        "text": "there"
+      },
+      {
+       "img": "👇",
+       "text": "here"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -814,15 +928,15 @@
      "audio": "audio/p-chair.mp3",
      "choices": [
       {
-       "img": "👂",
-       "text": "ear"
-      },
-      {
        "img": "🪑",
        "text": "chair"
+      },
+      {
+       "img": "👂",
+       "text": "ear"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -850,15 +964,15 @@
      "audio": "audio/p-near.mp3",
      "choices": [
       {
-       "img": "📍",
-       "text": "near"
-      },
-      {
        "img": "🪑",
        "text": "chair"
+      },
+      {
+       "img": "📍",
+       "text": "near"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -949,6 +1063,22 @@
      "audio": "audio/s8.mp3",
      "say": "There are three buildings.",
      "promptVi": "Trả lời: Có ba tòa nhà"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🚰",
+     "audio": "audio/s9.mp3",
+     "say": "Is there a drinking fountain at your school?",
+     "promptVi": "Hỏi: Trường cậu có vòi nước uống không?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🔔",
+     "audio": "audio/s10.mp3",
+     "say": "Yes. There is a school bell, too.",
+     "promptVi": "Trả lời: Có, còn có cả chuông trường nữa"
     },
     {
      "id": "so-1",

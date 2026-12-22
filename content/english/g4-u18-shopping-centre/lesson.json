@@ -267,6 +267,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "necklace",
+   "vi": "dây chuyền",
+   "img": "📿",
+   "audio": "audio/w-necklace.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "high heels",
+   "vi": "giày cao gót",
+   "img": "👠",
+   "audio": "audio/w-high-heels.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "swimming trunks",
+   "vi": "quần bơi",
+   "img": "🩲",
+   "audio": "audio/w-swimming-trunks.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "credit card",
+   "vi": "thẻ tín dụng",
+   "img": "💳",
+   "audio": "audio/w-credit-card.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "shopping trolley",
+   "vi": "xe đẩy hàng",
+   "img": "🛒",
+   "audio": "audio/w-shopping-trolley.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -297,6 +342,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -536,6 +588,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "📿"
+       },
+       "right": "necklace",
+       "audio": "audio/w-necklace.mp3"
+      },
+      {
+       "left": {
+        "img": "👠"
+       },
+       "right": "high heels",
+       "audio": "audio/w-high-heels.mp3"
+      },
+      {
+       "left": {
+        "img": "🩲"
+       },
+       "right": "swimming trunks",
+       "audio": "audio/w-swimming-trunks.mp3"
+      },
+      {
+       "left": {
+        "img": "💳"
+       },
+       "right": "credit card",
+       "audio": "audio/w-credit-card.mp3"
+      },
+      {
+       "left": {
+        "img": "🛒"
+       },
+       "right": "shopping trolley",
+       "audio": "audio/w-shopping-trolley.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-clothes",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -543,16 +638,16 @@
      "audio": "audio/w-shorts.mp3",
      "choices": [
       {
-       "img": "👗"
-      },
-      {
        "img": "🩳"
       },
       {
-       "img": "👖"
+       "img": "📿"
+      },
+      {
+       "img": "🩴"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-wear",
@@ -562,54 +657,73 @@
      "audio": "audio/w-ring.mp3",
      "choices": [
       {
-       "img": "🧑‍💼"
-      },
-      {
-       "img": "💲"
-      },
-      {
        "img": "💍"
+      },
+      {
+       "img": "🩳"
+      },
+      {
+       "img": "🧢"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-counter",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-sale.mp3",
+     "audio": "audio/w-size.mp3",
      "choices": [
       {
-       "img": "👛"
+       "img": "🪙"
       },
       {
-       "img": "👖"
+       "img": "📏"
       },
       {
-       "img": "💲"
+       "img": "🩲"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-sgk",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-pet-shop.mp3",
+     "audio": "audio/w-dong.mp3",
      "choices": [
       {
-       "img": "🐾"
+       "img": "🎒"
       },
       {
        "img": "🧢"
       },
       {
-       "img": "🧑‍💼"
+       "img": "🪙"
       }
      ],
-     "answer": 0
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-shopping-trolley.mp3",
+     "choices": [
+      {
+       "img": "🧑‍💼"
+      },
+      {
+       "img": "🩳"
+      },
+      {
+       "img": "🛒"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -736,13 +850,13 @@
        "img": "🩳"
       },
       {
-       "img": "👗"
+       "img": "👖"
       },
       {
-       "img": "👖"
+       "img": "👗"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -752,16 +866,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🧦"
+       "img": "🩴"
       },
       {
-       "img": "🩴"
+       "img": "🧦"
       },
       {
        "img": "👟"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -771,16 +885,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "💵"
+      },
+      {
        "img": "🧾"
       },
       {
        "img": "🏷️"
-      },
-      {
-       "img": "💵"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -790,16 +904,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "💍"
-      },
-      {
        "img": "💵"
       },
       {
        "img": "👛"
+      },
+      {
+       "img": "💍"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -812,10 +926,10 @@
        "img": "🧢"
       },
       {
-       "img": "👓"
+       "img": "👜"
       },
       {
-       "img": "👜"
+       "img": "👓"
       }
      ],
      "answer": 0
@@ -914,15 +1028,15 @@
      "audio": "audio/p-jacket.mp3",
      "choices": [
       {
-       "img": "👟",
-       "text": "shoes"
-      },
-      {
        "img": "🧥",
        "text": "jacket"
+      },
+      {
+       "img": "👟",
+       "text": "shoes"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -968,15 +1082,15 @@
      "audio": "audio/p-shop.mp3",
      "choices": [
       {
-       "img": "👖",
-       "text": "jeans"
-      },
-      {
        "img": "🏪",
        "text": "shop"
+      },
+      {
+       "img": "👖",
+       "text": "jeans"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -1067,6 +1181,22 @@
      "audio": "audio/s8.mp3",
      "say": "It's behind the bookshop.",
      "promptVi": "Trả lời: Nó ở phía sau hiệu sách"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "📿",
+     "audio": "audio/s9.mp3",
+     "say": "How much is the necklace?",
+     "promptVi": "Hỏi: Sợi dây chuyền này giá bao nhiêu?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "💵",
+     "audio": "audio/s10.mp3",
+     "say": "It's fifty thousand dong.",
+     "promptVi": "Trả lời: Năm mươi nghìn đồng"
     },
     {
      "id": "so-1",

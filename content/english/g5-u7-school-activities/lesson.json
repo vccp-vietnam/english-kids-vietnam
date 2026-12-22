@@ -231,6 +231,51 @@
    "tags": [
     "when"
    ]
+  },
+  {
+   "word": "growing vegetables",
+   "vi": "trồng rau",
+   "img": "🥕",
+   "audio": "audio/w-growing-vegetables.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "recycling paper",
+   "vi": "tái chế giấy",
+   "img": "♻️",
+   "audio": "audio/w-recycling-paper.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "playing the trumpet",
+   "vi": "thổi kèn",
+   "img": "🎺",
+   "audio": "audio/w-playing-the-trumpet.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "making robots",
+   "vi": "làm rô-bốt",
+   "img": "🤖",
+   "audio": "audio/w-making-robots.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "boring",
+   "vi": "nhàm chán",
+   "img": "🥱",
+   "audio": "audio/w-boring.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -261,6 +306,13 @@
    "vi": "Khi nào, với ai",
    "img": "⏰",
    "audio": "audio/k-when-and-who.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -444,6 +496,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🥕"
+       },
+       "right": "growing vegetables",
+       "audio": "audio/w-growing-vegetables.mp3"
+      },
+      {
+       "left": {
+        "img": "♻️"
+       },
+       "right": "recycling paper",
+       "audio": "audio/w-recycling-paper.mp3"
+      },
+      {
+       "left": {
+        "img": "🎺"
+       },
+       "right": "playing the trumpet",
+       "audio": "audio/w-playing-the-trumpet.mp3"
+      },
+      {
+       "left": {
+        "img": "🤖"
+       },
+       "right": "making robots",
+       "audio": "audio/w-making-robots.mp3"
+      },
+      {
+       "left": {
+        "img": "🥱"
+       },
+       "right": "boring",
+       "audio": "audio/w-boring.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-cls",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -451,13 +546,13 @@
      "audio": "audio/w-writing-stories.mp3",
      "choices": [
       {
-       "img": "🌳"
+       "img": "👥"
       },
       {
        "img": "📝"
       },
       {
-       "img": "😰"
+       "img": "🛋️"
       }
      ],
      "answer": 1
@@ -467,32 +562,32 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-playing-the-drums.mp3",
+     "audio": "audio/w-acting-in-plays.mp3",
      "choices": [
       {
-       "img": "✂️"
+       "img": "🎭"
       },
       {
-       "img": "🏫"
+       "img": "🧑‍🤝‍🧑"
       },
       {
-       "img": "🥁"
+       "img": "🥱"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-why",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-difficult.mp3",
+     "audio": "audio/w-relaxing.mp3",
      "choices": [
       {
-       "img": "😰"
+       "img": "🛋️"
       },
       {
-       "img": "✂️"
+       "img": "😌"
       },
       {
        "img": "🧑‍🤝‍🧑"
@@ -511,13 +606,32 @@
        "img": "🧑‍🤝‍🧑"
       },
       {
-       "img": "🥁"
+       "img": "🛋️"
       },
       {
-       "img": "😄"
+       "img": "🛠️"
       }
      ],
      "answer": 0
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-boring.mp3",
+     "choices": [
+      {
+       "img": "🌳"
+      },
+      {
+       "img": "🧮"
+      },
+      {
+       "img": "🥱"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -641,16 +755,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🌱"
-      },
-      {
        "img": "✂️"
       },
       {
        "img": "🌼"
+      },
+      {
+       "img": "🌱"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -660,16 +774,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "😌"
+       "img": "😰"
       },
       {
-       "img": "😰"
+       "img": "😌"
       },
       {
        "img": "😄"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -682,13 +796,13 @@
        "img": "🎤"
       },
       {
-       "img": "🎭"
+       "img": "🥁"
       },
       {
-       "img": "🥁"
+       "img": "🎭"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -698,16 +812,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "📝"
+       "img": "🖍️"
       },
       {
        "img": "📖"
       },
       {
-       "img": "🖍️"
+       "img": "📝"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -720,13 +834,13 @@
        "img": "🧮"
       },
       {
-       "img": "🗂️"
+       "img": "🧪"
       },
       {
-       "img": "🧪"
+       "img": "🗂️"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -879,15 +993,15 @@
      "audio": "audio/p-pen.mp3",
      "choices": [
       {
-       "img": "🎤",
-       "text": "singing"
-      },
-      {
        "img": "🖊️",
        "text": "pen"
+      },
+      {
+       "img": "🎤",
+       "text": "singing"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -1010,6 +1124,22 @@
      "audio": "audio/s12.mp3",
      "say": "Because it's fun.",
      "promptVi": "Trả lời: Vì nó vui"
+    },
+    {
+     "id": "sp-13",
+     "type": "speak",
+     "img": "🤖",
+     "audio": "audio/s13.mp3",
+     "say": "Do you like making robots?",
+     "promptVi": "Hỏi: Bạn có thích làm rô-bốt không?"
+    },
+    {
+     "id": "sp-14",
+     "type": "speak",
+     "img": "🥱🚫",
+     "audio": "audio/s14.mp3",
+     "say": "Yes. It isn't boring!",
+     "promptVi": "Trả lời: Có, chẳng nhàm chán chút nào!"
     },
     {
      "id": "so-1",

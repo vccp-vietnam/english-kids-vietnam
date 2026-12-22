@@ -231,6 +231,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "golf",
+   "vi": "môn đánh gôn",
+   "img": "⛳",
+   "audio": "audio/w-golf.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "hockey",
+   "vi": "khúc côn cầu",
+   "img": "🏑",
+   "audio": "audio/w-hockey.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "rugby",
+   "vi": "bóng bầu dục",
+   "img": "🏉",
+   "audio": "audio/w-rugby.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "archery",
+   "vi": "bắn cung",
+   "img": "🏹",
+   "audio": "audio/w-archery.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "finish line",
+   "vi": "vạch đích",
+   "img": "🏁",
+   "audio": "audio/w-finish-line.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -261,6 +306,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -472,6 +524,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⛳"
+       },
+       "right": "golf",
+       "audio": "audio/w-golf.mp3"
+      },
+      {
+       "left": {
+        "img": "🏑"
+       },
+       "right": "hockey",
+       "audio": "audio/w-hockey.mp3"
+      },
+      {
+       "left": {
+        "img": "🏉"
+       },
+       "right": "rugby",
+       "audio": "audio/w-rugby.mp3"
+      },
+      {
+       "left": {
+        "img": "🏹"
+       },
+       "right": "archery",
+       "audio": "audio/w-archery.mp3"
+      },
+      {
+       "left": {
+        "img": "🏁"
+       },
+       "right": "finish line",
+       "audio": "audio/w-finish-line.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-ball",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -482,10 +577,10 @@
        "img": "🎾"
       },
       {
-       "img": "🍂"
+       "img": "⏱️"
       },
       {
-       "img": "⚽"
+       "img": "🏖️"
       }
      ],
      "answer": 0
@@ -498,16 +593,16 @@
      "audio": "audio/w-karate.mp3",
      "choices": [
       {
+       "img": "🏁"
+      },
+      {
        "img": "🎒"
       },
       {
        "img": "🥋"
-      },
-      {
-       "img": "👥"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-day",
@@ -517,16 +612,16 @@
      "audio": "audio/w-coach.mp3",
      "choices": [
       {
-       "img": "👥"
+       "img": "🏃"
+      },
+      {
+       "img": "🥋"
       },
       {
        "img": "📣"
-      },
-      {
-       "img": "🏖️"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-sgk",
@@ -539,13 +634,32 @@
        "img": "🍂"
       },
       {
-       "img": "🏖️"
+       "img": "🏸"
       },
       {
-       "img": "🌞"
+       "img": "🥇"
       }
      ],
      "answer": 0
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-finish-line.mp3",
+     "choices": [
+      {
+       "img": "👥"
+      },
+      {
+       "img": "🏖️"
+      },
+      {
+       "img": "🏁"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -669,16 +783,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🏊"
+       "img": "🚴"
       },
       {
-       "img": "🚴"
+       "img": "🏊"
       },
       {
        "img": "🏃"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -707,16 +821,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "🥇"
+      },
+      {
        "img": "🎈"
       },
       {
        "img": "👟"
-      },
-      {
-       "img": "🥇"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -726,16 +840,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "⏰"
+       "img": "⏱️"
       },
       {
-       "img": "⏱️"
+       "img": "⏰"
       },
       {
        "img": "⌚"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -868,15 +982,15 @@
      "audio": "audio/p-ball.mp3",
      "choices": [
       {
-       "img": "⚽",
-       "text": "ball"
-      },
-      {
        "img": "🔝",
        "text": "top"
+      },
+      {
+       "img": "⚽",
+       "text": "ball"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -886,15 +1000,15 @@
      "audio": "audio/p-top.mp3",
      "choices": [
       {
-       "img": "🔝",
-       "text": "top"
-      },
-      {
        "img": "🏅",
        "text": "sports"
+      },
+      {
+       "img": "🔝",
+       "text": "top"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -1019,6 +1133,22 @@
      "audio": "audio/s10.mp3",
      "say": "Yes, it is.",
      "promptVi": "Trả lời: Đúng vậy"
+    },
+    {
+     "id": "sp-11",
+     "type": "speak",
+     "img": "🏑",
+     "audio": "audio/s11.mp3",
+     "say": "Do you want to play hockey?",
+     "promptVi": "Hỏi: Cậu muốn chơi khúc côn cầu không?"
+    },
+    {
+     "id": "sp-12",
+     "type": "speak",
+     "img": "🏹",
+     "audio": "audio/s12.mp3",
+     "say": "No. I want to try archery.",
+     "promptVi": "Trả lời: Không, mình muốn thử bắn cung"
     },
     {
      "id": "so-1",
