@@ -80,7 +80,7 @@ async function runSteps(p, tag, needed, rec) {
 async function role5(browser, url, vp) {
   const tag = `k-${vp.w}`; const { ctx, p } = await newPage(browser, url, vp);
   await L.setup(p, url, { grade: 'Mầm non' });
-  if (!(await L.toMap(p))) { await p.goto(url + '#/map'); await p.waitForTimeout(600); }
+  if (!(await L.toMap(p))) { await p.goto(url + '#/map'); await p.waitForTimeout(600); await L.closeHello(p); }
   await L.audit(p, P, `${tag}-map`);
   const rec = { taps: 0 };
   await p.locator('.hot').nth(0).click({ force: true }); rec.taps++; await p.waitForTimeout(500);

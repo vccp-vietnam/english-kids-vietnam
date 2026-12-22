@@ -285,6 +285,15 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "dance around the campfire",
+   "vi": "nhảy múa quanh lửa trại",
+   "img": "🔥",
+   "audio": "audio/w-dance-around-the-campfire.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -571,13 +580,28 @@
        },
        "right": "listen to music",
        "audio": "audio/w-listen-to-music.mp3"
-      },
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk3",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
       {
        "left": {
         "img": "💃"
        },
        "right": "dance around",
        "audio": "audio/w-dance-around.mp3"
+      },
+      {
+       "left": {
+        "img": "🔥"
+       },
+       "right": "dance around the campfire",
+       "audio": "audio/w-dance-around-the-campfire.mp3"
       }
      ]
     },
@@ -592,7 +616,7 @@
        "img": "🏐"
       },
       {
-       "img": "🎧"
+       "img": "💃"
       },
       {
        "img": "🎭"
@@ -665,16 +689,16 @@
      "audio": "audio/w-watch-the-fish.mp3",
      "choices": [
       {
-       "img": "🌅"
-      },
-      {
-       "img": "🎡"
-      },
-      {
        "img": "🐟"
+      },
+      {
+       "img": "🚲"
+      },
+      {
+       "img": "🔥"
       }
      ],
-     "answer": 2
+     "answer": 0
     }
    ]
   },
@@ -791,16 +815,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "⛵"
+      },
+      {
        "img": "⛺"
       },
       {
        "img": "🏖️"
-      },
-      {
-       "img": "⛵"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -810,16 +834,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "⚽"
+       "img": "🎾"
       },
       {
-       "img": "🎾"
+       "img": "⚽"
       },
       {
        "img": "🏐"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -829,13 +853,13 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🪁"
+       "img": "🚲"
       },
       {
        "img": "🏃"
       },
       {
-       "img": "🚲"
+       "img": "🪁"
       }
      ],
      "answer": 1
@@ -976,15 +1000,15 @@
      "audio": "audio/p-went.mp3",
      "choices": [
       {
-       "img": "🏃",
-       "text": "go"
-      },
-      {
        "img": "🚶",
        "text": "went"
+      },
+      {
+       "img": "🏃",
+       "text": "go"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -1012,15 +1036,15 @@
      "audio": "audio/p-fly.mp3",
      "choices": [
       {
-       "img": "🕊️",
-       "text": "fly"
-      },
-      {
        "img": "🚶",
        "text": "went"
+      },
+      {
+       "img": "🕊️",
+       "text": "fly"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -1030,15 +1054,15 @@
      "audio": "audio/p-take.mp3",
      "choices": [
       {
-       "img": "🪁",
-       "text": "flew"
-      },
-      {
        "img": "🤲",
        "text": "take"
+      },
+      {
+       "img": "🪁",
+       "text": "flew"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",

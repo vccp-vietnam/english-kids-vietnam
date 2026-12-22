@@ -303,6 +303,42 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "twenty-nine",
+   "vi": "hai mươi chín",
+   "img": "2️⃣9️⃣",
+   "audio": "audio/w-twenty-nine.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "forty",
+   "vi": "bốn mươi",
+   "img": "4️⃣0️⃣",
+   "audio": "audio/w-forty.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "one hundred",
+   "vi": "một trăm",
+   "img": "💯",
+   "audio": "audio/w-one-hundred.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "one hundred and twenty-nine",
+   "vi": "một trăm hai mươi chín",
+   "img": "1️⃣2️⃣9️⃣",
+   "audio": "audio/w-one-hundred-and-twenty-nine.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -612,6 +648,42 @@
        },
        "right": "old town",
        "audio": "audio/w-old-town.mp3"
+      },
+      {
+       "left": {
+        "img": "2️⃣9️⃣"
+       },
+       "right": "twenty-nine",
+       "audio": "audio/w-twenty-nine.mp3"
+      },
+      {
+       "left": {
+        "img": "4️⃣0️⃣"
+       },
+       "right": "forty",
+       "audio": "audio/w-forty.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk4",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "💯"
+       },
+       "right": "one hundred",
+       "audio": "audio/w-one-hundred.mp3"
+      },
+      {
+       "left": {
+        "img": "1️⃣2️⃣9️⃣"
+       },
+       "right": "one hundred and twenty-nine",
+       "audio": "audio/w-one-hundred-and-twenty-nine.mp3"
       }
      ]
     },
@@ -623,16 +695,16 @@
      "audio": "audio/w-mekong-delta.mp3",
      "choices": [
       {
-       "img": "🏯"
-      },
-      {
-       "img": "👥"
+       "img": "💯"
       },
       {
        "img": "🛶"
+      },
+      {
+       "img": "🏙️"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-sight",
@@ -642,35 +714,35 @@
      "audio": "audio/w-rice-terraces.mp3",
      "choices": [
       {
-       "img": "👥"
-      },
-      {
        "img": "🌾"
       },
       {
-       "img": "⛩️"
+       "img": "2️⃣9️⃣"
+      },
+      {
+       "img": "🏛️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-desc",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-colorful.mp3",
+     "audio": "audio/w-crowded.mp3",
      "choices": [
       {
-       "img": "🏘️"
+       "img": "2️⃣9️⃣"
       },
       {
-       "img": "🛕"
+       "img": "👥"
       },
       {
-       "img": "🌈"
+       "img": "🏯"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-visit",
@@ -680,35 +752,35 @@
      "audio": "audio/w-gift-shop.mp3",
      "choices": [
       {
+       "img": "🖼️"
+      },
+      {
+       "img": "👥"
+      },
+      {
        "img": "🎁"
-      },
-      {
-       "img": "🏮"
-      },
-      {
-       "img": "⛩️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-sgk",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-old-town.mp3",
+     "audio": "audio/w-city.mp3",
      "choices": [
       {
-       "img": "🏙️"
+       "img": "🏛️"
       },
       {
-       "img": "🌈"
+       "img": "🌆"
       },
       {
-       "img": "🏮🏘️"
+       "img": "😍"
       }
      ],
-     "answer": 2
+     "answer": 1
     }
    ]
   },
@@ -832,16 +904,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "⛲"
+       "img": "🏞️"
       },
       {
-       "img": "🏞️"
+       "img": "⛲"
       },
       {
        "img": "🌊"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -851,16 +923,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "⛪"
-      },
-      {
        "img": "🏯"
       },
       {
        "img": "🏰"
+      },
+      {
+       "img": "⛪"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -870,16 +942,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🛒"
-      },
-      {
        "img": "🍜"
       },
       {
        "img": "🎁"
+      },
+      {
+       "img": "🛒"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -889,13 +961,13 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "👜"
+       "img": "🎒"
       },
       {
        "img": "🧳"
       },
       {
-       "img": "🎒"
+       "img": "👜"
       }
      ],
      "answer": 1
@@ -908,16 +980,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "🍔"
+      },
+      {
        "img": "🍕"
       },
       {
        "img": "🍜"
-      },
-      {
-       "img": "🍔"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -1048,15 +1120,15 @@
      "audio": "audio/p-full.mp3",
      "choices": [
       {
-       "img": "😍",
-       "text": "beautiful"
-      },
-      {
        "img": "🈵",
        "text": "full"
+      },
+      {
+       "img": "😍",
+       "text": "beautiful"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
