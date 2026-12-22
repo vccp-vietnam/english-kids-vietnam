@@ -17,7 +17,7 @@ export function Labs() {
         </div>
       </div>
       <p><a href="#/" style={{ color: 'var(--glow-ink)' }}>← Vào app</a></p>
-      <p style={{ color: 'var(--muted)', fontSize: '13px' }}>v{APP_VERSION}</p>
+      <p style={{ color: 'var(--muted)', fontSize: '14px' }}>v{APP_VERSION}</p>
     </main>
   );
 }

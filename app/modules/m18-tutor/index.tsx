@@ -37,7 +37,7 @@ export function AskMia(p: { pack: string }) {
             <h2 style={{ margin: '4px 0' }}>Ask Mía!</h2>
             <p>👨‍👩‍👧 <b>Em gọi bố mẹ ngồi cùng nhé!</b> Thầy Mía mở trên claude.ai, đã nạp sẵn đúng bài em đang học. Thầy ra 6 câu ôn đúng bài này (khoảng 5 phút), em bấm chọn hoặc nói, không trò chuyện tự do.</p>
             <a class="btn lime wide" href={tutorLink(p.pack)} target="_blank" rel="noopener" onClick={() => setOpen(false)}>Mở thầy Mía ➜</a>
-            <p class="muted" style={{ fontSize: '13px' }}>Lần đầu bố mẹ đăng nhập tài khoản Claude của mình. VietKids English không thu phí.</p>
+            <p class="muted" style={{ fontSize: '14px' }}>Lần đầu bố mẹ đăng nhập tài khoản Claude của mình. VietKids English không thu phí.</p>
             <button class="btn ghost wide" onClick={() => setOpen(false)}>Để sau</button>
           </div>
         </div>
