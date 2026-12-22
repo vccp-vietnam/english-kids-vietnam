@@ -1,26 +1,18 @@
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 23610.43it/s]
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 14961.01it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 40775.55it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 31842.73it/s]
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   warnings.warn(
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 Collecting en-core-web-sm==3.8.0
   Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 183.1 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 38.8 MB/s  0:00:00
 Installing collected packages: en-core-web-sm
 Successfully installed en-core-web-sm-3.8.0
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 [38;5;2m✔ Download and installation successful[0m
 You can now load the package via spacy.load('en_core_web_sm')
-3 | ok | hour | 1.65 |  | aʊ ɚ | Hour | cũ | [0.42, 'thay aʊ→ɑː@0'] | 25
-3 | ok | mosquito | -3.98 | thay oʊ→aʊ@6 | m ə s k iː d aʊ | Mosquito | Now listen... 0.80! af_heart | [-3.14, 'thay oʊ→aʊ@6'] | 209
-1 | doubt | chick | -4.52 | thay ɪ→ɛ@1 | tʃ ɛ k | Check | Okay. 0.76! af_heart | [-3.09, 'thay ɪ→ɛ@1'] | 420
-1 | doubt | tourist | -2.82 | thay ʊɹ→uː@1 | t uː ɹ ɪ s t | Tourist | Now listen... 1.06. af_heart,af_bella | [-5.19, 'thay ʊɹ→oʊ@1'] | 304
-3 | ok | network | 3.35 |  | n ɛ t w ɜː k | Network | cũ | [1.21, 'thay ɜː→oʊ@4'] | 15
-3 | ok | mittens | -2.22 | thay ɪ→ɛ@1 | m e ʔ ə n s | Mittens | Now listen... 0.92. af_heart | [-4.78, 'mất ʔ@2'] | 335
-3 | ok | button | -3.41 | thay ʌ→ɑː@1 | b a t ə n | button | Say this word: 0.96. af_heart | [-4.28, 'mất ʔ@2'] | 326
-3 | ok | magic | 1.92 |  | m æ dʒ ɪ k | Magic | cũ | [1.43, 'thay æ→ɛ@1'] | 15
-2 | doubt | wall | -0.99 | thay ɔː→aʊ@1 | w aː l | wall. | Okay. 0.76. af_heart | [-4.37, 'thay ɔː→æ@1'] | 431
-3 | ok | Veggies | -3.3 | thay ɪ→i@3 | v ɛ dʒ i s | Veggies | Now listen... 0.92. af_heart | [-2.3, 'thay ɪ→i@3'] | 426
-3 | ok | season | 4.41 |  | s iː z ə n | Season | cũ | [0.45, 'thay ə→ɛ@3'] | 15
+3 | ok | chick | -2.96 | thay ɪ→ɛ@1 | tʃ e k | chick | Say this word: 0.76. af_sarah | [-4.92, 'thay ɪ→ɛ@1'] | 357
+3 | ok | octopus | -1.22 | thay ə→ɪ@5 | a k t ɪ p ɪ s | Octopus | Okay. 0.74. af_heart,af_bella | [-1.59, 'thay ə→ɪ@5'] | 446
+3 | ok | bag | -0.22 | thay æ→ɛ@1 | b ɛ ɡ | BAG | Now listen... 0.75! af_heart | [1.07, 'thay æ→ɛ@1'] | 454
