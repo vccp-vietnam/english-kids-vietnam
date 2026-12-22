@@ -65,7 +65,8 @@ def f1_median(x):
 LEN = {'s': (0.5, 1.0), 't': (0.04, 0.2), 'p': (0.04, 0.2), 'a': (0.3, 0.9), 'i': (0.3, 0.9), 'n': (0.3, 0.9),
        'm': (0.3, 0.9), 'o': (0.3, 0.9), 'd': (0.06, 0.2), 'g': (0.06, 0.2), 'c': (0.03, 0.2), 'k': (0.03, 0.2),
        'f': (0.2, 1.0), 'h': (0.2, 0.9), 'b': (0.06, 0.2), 'e': (0.3, 0.9), 'u': (0.3, 0.9), 'r': (0.2, 0.9), 'l': (0.25, 0.9),
-       'z': (0.25, 0.9), 'v': (0.25, 0.9), 'w': (0.25, 0.9), 'y': (0.25, 0.9), 'j': (0.05, 0.25), 'x': (0.06, 0.25), 'q': (0.05, 0.3)}
+       'z': (0.25, 0.9), 'v': (0.25, 0.9), 'w': (0.25, 0.9), 'y': (0.25, 0.9), 'j': (0.05, 0.25), 'x': (0.06, 0.25), 'q': (0.05, 0.3),
+       'sh': (0.4, 1.0), 'th': (0.3, 1.0), 'ch': (0.05, 0.2), 'ng': (0.25, 0.9), 'ee': (0.25, 0.9), 'oo': (0.25, 0.9), 'ar': (0.25, 0.9), 'or': (0.25, 0.9)}
 
 
 def check(l, f):
@@ -85,7 +86,10 @@ def check(l, f):
     P = np.pad(P, (0, len(A) - len(P)), constant_values=0)
     voiced = (P > 0.6) & (A[:, 0] > 0.03)             # có giọng: tuần hoàn rõ
     noisy = (P < 0.5) & (A[:, 0] > 0.02) & (A[:, 2] > (0.15 if l == 'p' else 0.5))  # tiếng xì / bật hơi: không tuần hoàn
-    if l in 'zv':   # xì có giọng: vừa có đoạn tuần hoàn vừa có tiếng xì
+    if l in ('sh', 'th', 'ch'):
+        if (A[:, 2] > 0.35).mean() < 0.6: e.append(f'{l}: chỉ {(A[:, 2] > 0.35).mean():.0%} khung là tiếng xì (tần cao)')
+        if voiced.mean() > 0.15: e.append(f'{l}: có đoạn có giọng ({voiced.mean():.0%})')
+    elif l in 'zv':   # xì có giọng: vừa có đoạn tuần hoàn vừa có tiếng xì
         weak = ((P > 0.35) & (A[:, 0] > 0.03)).mean()
         if weak < 0.15: e.append(f'{l}: gần như không có giọng ({weak:.0%})')
         if (A[:, 2] > 0.3).mean() < 0.3: e.append(f'{l}: thiếu tiếng xì')
@@ -97,10 +101,10 @@ def check(l, f):
     else:
         body = A[int(len(A) * 0.1):int(len(A) * 0.9)]
         if (body[:, 1] < 0.15).mean() < 0.9: e.append(f'{l}: không phải âm có giọng đều')
-        if l in 'nm' and body[:, 2].mean() > 0.3: e.append(f'{l}: nhiều năng lượng cao ({body[:, 2].mean():.2f}), không giống âm mũi')
+        if l in ('n', 'm', 'ng') and body[:, 2].mean() > 0.3: e.append(f'{l}: nhiều năng lượng cao ({body[:, 2].mean():.2f}), không giống âm mũi')
         if l == 'a' and f1_median(x) < 800: e.append(f'a: F1 {f1_median(x):.0f} Hz < 800: nghe như /ɛ/, không phải /æ/')
         if l == 'o' and not 800 <= f1_median(x) <= 1500: e.append(f'o: F1 {f1_median(x):.0f} Hz ngoài 800–1500: không phải /ɑ/')
-        if l in 'aioeu':
+        if l in ('a', 'i', 'o', 'e', 'u', 'ee', 'oo'):
             cen = body[:, 3]
             drift = float(np.abs(np.polyfit(np.arange(len(cen)), cen, 1)[0]) * len(cen) / (cen.mean() + 1e-9))
             if drift > 0.25: e.append(f'{l}: âm sắc trượt {drift:.0%} (nguyên âm đôi), phải đứng yên')
@@ -118,6 +122,6 @@ def check_all(audio_dir, letters='satpin'):
 
 if __name__ == '__main__':
     d = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), '..', '..', 'content', 'phonics', 'ph-1', 'audio')
-    b = check_all(d, sys.argv[2] if len(sys.argv) > 2 else 'satpin')
+    b = check_all(d, (sys.argv[2].split(',') if ',' in sys.argv[2] else sys.argv[2]) if len(sys.argv) > 2 else 'satpin')
     print('\n'.join(b) or 'Đạt: 6 âm đơn')
     sys.exit(1 if b else 0)
