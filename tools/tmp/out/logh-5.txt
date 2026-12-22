@@ -1,0 +1,26 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 38916.89it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 21594.40it/s]
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 25.3 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+0 | doubt | chick | -4.01 | thay ɪ→ɛ@1 | tʃ e k | Check | Okay. 0.80. af_heart,af_bella | [-6.37, 'thay ɪ→ɛ@1'] | 356
+3 | ok | pumpkin | 1.46 |  | p ʌ m p k ɪ n | Pumpkin | Okay. 0.86. af_heart,af_bella | [0.39, 'thay ɪ→ə@5'] | 306
+3 | ok | daughter | 0.22 |  | d ɑː ɾ ɚ | Daughter | Say this word: 1.00. af_heart,af_bella | [-1.26, 'thay ɔː→aʊ@1'] | 428
+3 | ok | thief | 2.55 |  | θ iː f | Thief | Okay. 0.84. af_heart | [0.33, 'chen s@0'] | 25
+1 | doubt | Me | -0.53 | chen j@2 | m eː r | Mate. | cũ | [-2.7, 'thay iː→eɪ@1'] | 57
+3 | ok | need | 5.02 |  | n iː d | Need | Now listen... 0.84. af_heart | [3.96, 'thay iː→ɪ@1'] | 36
+3 | ok | architect | 2.5 |  | ɑːɹ k ɪ t ɛ k t | Architect | Here it is: 0.92. af_heart | [-0.54, 'mất ɹ@1'] | 421
+3 | ok | name | 3.13 |  | n eɪ m | Name | cũ | [2.17, 'thay eɪ→æ@1'] | 10
+1 | doubt | yo-yo | -5.35 | thay oʊ→aʊ@3 | j aʊ j aʊ | Yo-Yo | Now listen... 0.80. af_heart | [-3.36, 'thay oʊ→aʊ@3'] | 157
+3 | ok | color | 2.31 |  | k ʌ l ɚ | color | Now listen... 0.80. af_heart | [2.97, 'thay ʌ→ɑː@1'] | 21
+3 | ok | desks | 3.39 |  | d ɛ s k s | Desks | Now listen... 0.75. af_heart | [0.86, 'thay s→z@4'] | 33
