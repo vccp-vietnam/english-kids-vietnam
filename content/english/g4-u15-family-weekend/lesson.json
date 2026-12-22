@@ -930,6 +930,242 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Kate's weekend",
+     "img": "🎣",
+     "sentences": [
+      {
+       "text": "Hello, I'm Kate.",
+       "vi": "Xin chào, mình là Kate.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "My family has fun at the weekend.",
+       "vi": "Gia đình mình vui chơi vào cuối tuần.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "We go camping and sleep in a tent.",
+       "vi": "Cả nhà đi cắm trại và ngủ trong lều.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My father goes fishing.",
+       "vi": "Bố mình đi câu cá.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "My mother takes photos with her camera.",
+       "vi": "Mẹ mình chụp ảnh bằng máy ảnh.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "On Sunday evening, we watch a movie.",
+       "vi": "Tối Chủ nhật, cả nhà xem phim.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Kate.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My family has fun at the weekend.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "We go camping and sleep in a tent.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My father goes fishing.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mother takes photos with her camera.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "On Sunday evening, we watch a movie.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where do they sleep?",
+     "promptVi": "Họ ngủ ở đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Kate. My family has fun at the weekend. We go camping and sleep in a tent. My father goes fishing. My mother takes photos with her camera. On Sunday evening, we watch a movie.",
+     "choices": [
+      {
+       "text": "In a boat."
+      },
+      {
+       "text": "In a tent."
+      },
+      {
+       "text": "At the cinema."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What does Kate's father do?",
+     "promptVi": "Bố của Kate làm gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Kate. My family has fun at the weekend. We go camping and sleep in a tent. My father goes fishing. My mother takes photos with her camera. On Sunday evening, we watch a movie.",
+     "choices": [
+      {
+       "text": "He goes hiking."
+      },
+      {
+       "text": "He goes swimming."
+      },
+      {
+       "text": "He goes fishing."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "When do they watch a movie?",
+     "promptVi": "Họ xem phim khi nào?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Kate. My family has fun at the weekend. We go camping and sleep in a tent. My father goes fishing. My mother takes photos with her camera. On Sunday evening, we watch a movie.",
+     "choices": [
+      {
+       "text": "On Sunday evening."
+      },
+      {
+       "text": "On Saturday morning."
+      },
+      {
+       "text": "On Monday."
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-tent",
+     "type": "write",
+     "mode": "letters",
+     "word": "tent",
+     "vi": "cái lều",
+     "img": "⛺",
+     "audio": "audio/w-tent.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-ticket",
+     "type": "write",
+     "mode": "letters",
+     "word": "ticket",
+     "vi": "cái vé",
+     "img": "🎟️",
+     "audio": "audio/w-ticket.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-popcorn",
+     "type": "write",
+     "mode": "letters",
+     "word": "popcorn",
+     "vi": "bắp rang",
+     "img": "🍿",
+     "audio": "audio/w-popcorn.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-camera",
+     "type": "write",
+     "mode": "letters",
+     "word": "camera",
+     "vi": "máy ảnh",
+     "img": "📷",
+     "audio": "audio/w-camera.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-backpack",
+     "type": "write",
+     "mode": "type",
+     "word": "backpack",
+     "vi": "cái ba lô",
+     "img": "🎒",
+     "audio": "audio/w-backpack.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "weekend",
+     "vi": "cuối tuần",
+     "img": "🗓️",
+     "frame": "We go camping at the ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

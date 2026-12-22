@@ -844,6 +844,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Ha goes shopping",
+     "img": "🛍️",
+     "sentences": [
+      {
+       "text": "Hi, I'm Ha.",
+       "vi": "Chào, mình là Ha.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I'm at the shopping centre with my mom.",
+       "vi": "Mình ở trung tâm mua sắm với mẹ.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I need a skirt and some shoes.",
+       "vi": "Mình cần một chân váy và một đôi giày.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "The skirt is ninety thousand dong.",
+       "vi": "Chân váy giá chín mươi nghìn đồng.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "The shoes are on sale.",
+       "vi": "Đôi giày đang giảm giá.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My mom buys a hat.",
+       "vi": "Mẹ mình mua một cái mũ.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Ha.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm at the shopping centre with my mom.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I need a skirt and some shoes.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The skirt is ninety thousand dong.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The shoes are on sale.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mom buys a hat.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Who is Ha with?",
+     "promptVi": "Ha đi với ai?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Ha. I'm at the shopping centre with my mom. I need a skirt and some shoes. The skirt is ninety thousand dong. The shoes are on sale. My mom buys a hat.",
+     "choices": [
+      {
+       "text": "Her dad."
+      },
+      {
+       "text": "Her mom."
+      },
+      {
+       "text": "Her friend."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "How much is the skirt?",
+     "promptVi": "Chân váy giá bao nhiêu?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Ha. I'm at the shopping centre with my mom. I need a skirt and some shoes. The skirt is ninety thousand dong. The shoes are on sale. My mom buys a hat.",
+     "choices": [
+      {
+       "text": "Sixty thousand dong."
+      },
+      {
+       "text": "Eighty thousand dong."
+      },
+      {
+       "text": "Ninety thousand dong."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does Ha's mom buy?",
+     "promptVi": "Mẹ của Ha mua gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Ha. I'm at the shopping centre with my mom. I need a skirt and some shoes. The skirt is ninety thousand dong. The shoes are on sale. My mom buys a hat.",
+     "choices": [
+      {
+       "text": "A hat."
+      },
+      {
+       "text": "A bag."
+      },
+      {
+       "text": "A tie."
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-hat",
+     "type": "write",
+     "mode": "letters",
+     "word": "hat",
+     "vi": "cái mũ",
+     "img": "🧢",
+     "audio": "audio/w-hat.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-bag",
+     "type": "write",
+     "mode": "letters",
+     "word": "bag",
+     "vi": "cái túi",
+     "img": "👜",
+     "audio": "audio/w-bag.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-tie",
+     "type": "write",
+     "mode": "letters",
+     "word": "tie",
+     "vi": "cái cà vạt",
+     "img": "👔",
+     "audio": "audio/w-tie.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-ring",
+     "type": "write",
+     "mode": "letters",
+     "word": "ring",
+     "vi": "cái nhẫn",
+     "img": "💍",
+     "audio": "audio/w-ring.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-jacket",
+     "type": "write",
+     "mode": "type",
+     "word": "jacket",
+     "vi": "cái áo khoác",
+     "img": "🧥",
+     "audio": "audio/w-jacket.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-jeans",
+     "type": "write",
+     "mode": "type",
+     "word": "jeans",
+     "vi": "cái quần bò",
+     "img": "👖",
+     "audio": "audio/w-jeans.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-shorts",
+     "type": "write",
+     "mode": "type",
+     "word": "shorts",
+     "vi": "cái quần soóc",
+     "img": "🩳",
+     "audio": "audio/w-shorts.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "socks",
+     "vi": "đôi tất",
+     "img": "🧦",
+     "frame": "I wear ___ on my feet, inside my shoes.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "cashier",
+     "vi": "thu ngân",
+     "img": "🧑‍💼",
+     "frame": "The ___ takes my money.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

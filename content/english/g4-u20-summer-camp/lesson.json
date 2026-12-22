@@ -931,6 +931,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Emma at summer camp",
+     "img": "⛺",
+     "sentences": [
+      {
+       "text": "Hi, I'm Emma.",
+       "vi": "Chào, mình là Emma.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I'm at summer camp with my friends.",
+       "vi": "Mình ở trại hè cùng các bạn.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "It's evening now.",
+       "vi": "Bây giờ là buổi tối.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "We're sitting around the campfire.",
+       "vi": "Chúng mình đang ngồi quanh lửa trại.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "Ben is telling stories.",
+       "vi": "Ben đang kể chuyện.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "Linh is eating corn.",
+       "vi": "Linh đang ăn bắp.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Emma.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm at summer camp with my friends.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "It's evening now.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "We're sitting around the campfire.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Ben is telling stories.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Linh is eating corn.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where is Emma?",
+     "promptVi": "Emma ở đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Emma. I'm at summer camp with my friends. It's evening now. We're sitting around the campfire. Ben is telling stories. Linh is eating corn.",
+     "choices": [
+      {
+       "text": "At school."
+      },
+      {
+       "text": "At summer camp."
+      },
+      {
+       "text": "At the zoo."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What is Ben doing?",
+     "promptVi": "Ben đang làm gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Emma. I'm at summer camp with my friends. It's evening now. We're sitting around the campfire. Ben is telling stories. Linh is eating corn.",
+     "choices": [
+      {
+       "text": "He's telling stories."
+      },
+      {
+       "text": "He's eating corn."
+      },
+      {
+       "text": "He's dancing."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What is Linh eating?",
+     "promptVi": "Linh đang ăn gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Emma. I'm at summer camp with my friends. It's evening now. We're sitting around the campfire. Ben is telling stories. Linh is eating corn.",
+     "choices": [
+      {
+       "text": "A hot dog."
+      },
+      {
+       "text": "An apple."
+      },
+      {
+       "text": "Corn."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-tent",
+     "type": "write",
+     "mode": "letters",
+     "word": "tent",
+     "vi": "cái lều",
+     "img": "⛺",
+     "audio": "audio/w-tent.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-moon",
+     "type": "write",
+     "mode": "letters",
+     "word": "moon",
+     "vi": "mặt trăng",
+     "img": "🌙",
+     "audio": "audio/w-moon.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-stars",
+     "type": "write",
+     "mode": "letters",
+     "word": "stars",
+     "vi": "những ngôi sao",
+     "img": "🌟",
+     "audio": "audio/w-stars.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-apple",
+     "type": "write",
+     "mode": "letters",
+     "word": "apple",
+     "vi": "quả táo",
+     "img": "🍎",
+     "audio": "audio/w-apple.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-campfire",
+     "type": "write",
+     "mode": "type",
+     "word": "campfire",
+     "vi": "lửa trại",
+     "img": "🔥",
+     "audio": "audio/w-campfire.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-forest",
+     "type": "write",
+     "mode": "type",
+     "word": "forest",
+     "vi": "khu rừng",
+     "img": "🌲",
+     "audio": "audio/w-forest.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-canoe",
+     "type": "write",
+     "mode": "type",
+     "word": "canoe",
+     "vi": "xuồng",
+     "img": "🛶",
+     "audio": "audio/w-canoe.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "flashlight",
+     "vi": "đèn pin",
+     "img": "🔦",
+     "frame": "It's dark. I need my ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "butterfly",
+     "vi": "con bướm",
+     "img": "🦋",
+     "frame": "Look! A ___ is flying over the flower.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

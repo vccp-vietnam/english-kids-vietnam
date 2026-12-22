@@ -932,6 +932,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Nam's new friends",
+     "img": "🌏",
+     "sentences": [
+      {
+       "text": "Hello, I'm Nam.",
+       "vi": "Xin chào, mình là Nam.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I'm from Viet Nam.",
+       "vi": "Mình đến từ Việt Nam.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "This is my friend Ken.",
+       "vi": "Đây là bạn Ken của mình.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "He's from Japan.",
+       "vi": "Bạn ấy đến từ Nhật Bản.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "That girl is my classmate.",
+       "vi": "Bạn gái kia là bạn cùng lớp của mình.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "She's from Australia.",
+       "vi": "Bạn ấy đến từ nước Úc.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Nam.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm from Viet Nam.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "This is my friend Ken.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "He's from Japan.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "That girl is my classmate.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "She's from Australia.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where is Nam from?",
+     "promptVi": "Nam đến từ đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Nam. I'm from Viet Nam. This is my friend Ken. He's from Japan. That girl is my classmate. She's from Australia.",
+     "choices": [
+      {
+       "text": "Japan"
+      },
+      {
+       "text": "Viet Nam"
+      },
+      {
+       "text": "Australia"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who is from Japan?",
+     "promptVi": "Ai đến từ Nhật Bản?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Nam. I'm from Viet Nam. This is my friend Ken. He's from Japan. That girl is my classmate. She's from Australia.",
+     "choices": [
+      {
+       "text": "Nam"
+      },
+      {
+       "text": "The girl"
+      },
+      {
+       "text": "Ken"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Where is the girl from?",
+     "promptVi": "Bạn gái đến từ đâu?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Nam. I'm from Viet Nam. This is my friend Ken. He's from Japan. That girl is my classmate. She's from Australia.",
+     "choices": [
+      {
+       "text": "Australia"
+      },
+      {
+       "text": "America"
+      },
+      {
+       "text": "Malaysia"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-boy",
+     "type": "write",
+     "mode": "letters",
+     "word": "boy",
+     "vi": "bạn trai",
+     "img": "👦",
+     "audio": "audio/w-boy.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-girl",
+     "type": "write",
+     "mode": "letters",
+     "word": "girl",
+     "vi": "bạn gái",
+     "img": "👧",
+     "audio": "audio/w-girl.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-map",
+     "type": "write",
+     "mode": "letters",
+     "word": "map",
+     "vi": "bản đồ",
+     "img": "🗺️",
+     "audio": "audio/w-map.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-flag",
+     "type": "write",
+     "mode": "letters",
+     "word": "flag",
+     "vi": "lá cờ",
+     "img": "🚩",
+     "audio": "audio/w-flag.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-plane",
+     "type": "write",
+     "mode": "type",
+     "word": "plane",
+     "vi": "máy bay",
+     "img": "✈️",
+     "audio": "audio/w-plane.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-friend",
+     "type": "write",
+     "mode": "type",
+     "word": "friend",
+     "vi": "người bạn",
+     "img": "🧑‍🤝‍🧑",
+     "audio": "audio/w-friend.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-globe",
+     "type": "write",
+     "mode": "type",
+     "word": "globe",
+     "vi": "quả địa cầu",
+     "img": "🌐",
+     "audio": "audio/w-globe.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "classmate",
+     "vi": "bạn cùng lớp",
+     "img": "🧑‍🎓",
+     "frame": "He's my ___. We are in the same class.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "teacher",
+     "vi": "cô giáo",
+     "img": "🧑‍🏫",
+     "frame": "Miss Hoa is our ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

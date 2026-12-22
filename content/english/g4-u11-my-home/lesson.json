@@ -925,6 +925,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "An's home",
+     "img": "🏡",
+     "sentences": [
+      {
+       "text": "Hello, I'm An.",
+       "vi": "Xin chào, mình là An.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I live in a flat on a busy street.",
+       "vi": "Mình sống trong căn hộ trên một con phố đông đúc.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "Our flat is small but clean.",
+       "vi": "Căn hộ nhà mình nhỏ nhưng sạch sẽ.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "There is a TV in the living room.",
+       "vi": "Có một cái ti vi trong phòng khách.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "There is a lamp in my bedroom.",
+       "vi": "Có một cái đèn trong phòng ngủ của mình.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My grandparents live in a quiet village.",
+       "vi": "Ông bà mình sống ở một ngôi làng yên tĩnh.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm An.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I live in a flat on a busy street.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Our flat is small but clean.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "There is a TV in the living room.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "There is a lamp in my bedroom.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My grandparents live in a quiet village.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where does An live?",
+     "promptVi": "An sống ở đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm An. I live in a flat on a busy street. Our flat is small but clean. There is a TV in the living room. There is a lamp in my bedroom. My grandparents live in a quiet village.",
+     "choices": [
+      {
+       "text": "In a house in a village."
+      },
+      {
+       "text": "In a flat."
+      },
+      {
+       "text": "On an island."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Where is the lamp?",
+     "promptVi": "Cái đèn ở đâu?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm An. I live in a flat on a busy street. Our flat is small but clean. There is a TV in the living room. There is a lamp in my bedroom. My grandparents live in a quiet village.",
+     "choices": [
+      {
+       "text": "In the bedroom."
+      },
+      {
+       "text": "In the living room."
+      },
+      {
+       "text": "In the kitchen."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What is the village like?",
+     "promptVi": "Ngôi làng thế nào?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm An. I live in a flat on a busy street. Our flat is small but clean. There is a TV in the living room. There is a lamp in my bedroom. My grandparents live in a quiet village.",
+     "choices": [
+      {
+       "text": "It's busy."
+      },
+      {
+       "text": "It's noisy."
+      },
+      {
+       "text": "It's quiet."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-house",
+     "type": "write",
+     "mode": "letters",
+     "word": "house",
+     "vi": "ngôi nhà",
+     "img": "🏠",
+     "audio": "audio/w-house.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-lamp",
+     "type": "write",
+     "mode": "letters",
+     "word": "lamp",
+     "vi": "cái đèn",
+     "img": "💡",
+     "audio": "audio/w-lamp.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-chair",
+     "type": "write",
+     "mode": "letters",
+     "word": "chair",
+     "vi": "cái ghế",
+     "img": "🪑",
+     "audio": "audio/w-chair.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-door",
+     "type": "write",
+     "mode": "letters",
+     "word": "door",
+     "vi": "cửa ra vào",
+     "img": "🚪",
+     "audio": "audio/w-door.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-village",
+     "type": "write",
+     "mode": "type",
+     "word": "village",
+     "vi": "ngôi làng",
+     "img": "🏘️",
+     "audio": "audio/w-village.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-kitchen",
+     "type": "write",
+     "mode": "type",
+     "word": "kitchen",
+     "vi": "phòng bếp",
+     "img": "🍳",
+     "audio": "audio/w-kitchen.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-bedroom",
+     "type": "write",
+     "mode": "type",
+     "word": "bedroom",
+     "vi": "phòng ngủ",
+     "img": "🛏️",
+     "audio": "audio/w-bedroom.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "noisy",
+     "vi": "ồn ào",
+     "img": "📢",
+     "frame": "The street is very ___. I can hear many cars.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "bathroom",
+     "vi": "phòng tắm",
+     "img": "🛁",
+     "frame": "I wash my hands in the ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",
