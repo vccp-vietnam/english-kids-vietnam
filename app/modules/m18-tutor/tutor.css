@@ -1,4 +1,10 @@
 .ask-mia { position: fixed; right: max(10px, calc(50% - 300px)); bottom: calc(96px + env(safe-area-inset-bottom)); z-index: 25; width: 62px; height: 62px; border-radius: 50%; padding: 0; border: 3px solid var(--card); background: #d6ecf6; font-size: 14px; box-shadow: 0 3px 0 var(--shade); cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .ask-mia img { width: 50px; margin-top: -6px; border-radius: 50%; }
 .ask-mia span { font: 800 14px/1 var(--font-title); color: var(--glow-ink); margin-top: -6px; }
+/* Trong bài học: viên thuốc ở góc phải thanh đầu, cuộn cùng trang. Đọc truyện: nằm dưới cùng trang. */
+.play ~ .ask-mia, .unit-scr ~ .ask-mia { position: absolute; top: 12px; bottom: auto; right: max(12px, calc(50% - 268px)); width: 82px; height: 44px; border-radius: 22px; border-width: 2px; flex-direction: row; gap: 4px; }
+.play ~ .ask-mia img, .unit-scr ~ .ask-mia img { width: 34px; margin: 0; }
+.play ~ .ask-mia span, .unit-scr ~ .ask-mia span { margin: 0; }
+body.has-ask:not(.in-shop) .play:not(.reader) > .play-top { padding-right: 88px; min-height: 44px; }
+.play.reader ~ .ask-mia { position: static; margin: 4px auto 24px; }
 a.btn { display: block; text-align: center; text-decoration: none; box-sizing: border-box; }
