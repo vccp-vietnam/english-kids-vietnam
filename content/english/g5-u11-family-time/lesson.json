@@ -258,6 +258,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "washed the car",
+   "vi": "đã rửa ô tô",
+   "img": "🚗",
+   "audio": "audio/w-washed-the-car.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "made a salad",
+   "vi": "đã làm sa-lát",
+   "img": "🥗",
+   "audio": "audio/w-made-a-salad.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "played cards",
+   "vi": "đã chơi bài",
+   "img": "🃏",
+   "audio": "audio/w-played-cards.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "sang karaoke",
+   "vi": "đã hát ka-ra-ô-kê",
+   "img": "🎙️",
+   "audio": "audio/w-sang-karaoke.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "planted flowers",
+   "vi": "đã trồng hoa",
+   "img": "🌷",
+   "audio": "audio/w-planted-flowers.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -295,6 +340,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -543,6 +595,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚗"
+       },
+       "right": "washed the car",
+       "audio": "audio/w-washed-the-car.mp3"
+      },
+      {
+       "left": {
+        "img": "🥗"
+       },
+       "right": "made a salad",
+       "audio": "audio/w-made-a-salad.mp3"
+      },
+      {
+       "left": {
+        "img": "🃏"
+       },
+       "right": "played cards",
+       "audio": "audio/w-played-cards.mp3"
+      },
+      {
+       "left": {
+        "img": "🎙️"
+       },
+       "right": "sang karaoke",
+       "audio": "audio/w-sang-karaoke.mp3"
+      },
+      {
+       "left": {
+        "img": "🌷"
+       },
+       "right": "planted flowers",
+       "audio": "audio/w-planted-flowers.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-hw",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -550,10 +645,10 @@
      "audio": "audio/w-fixed-the-bike.mp3",
      "choices": [
       {
-       "img": "🎤"
+       "img": "🚗"
       },
       {
-       "img": "🐚"
+       "img": "🍊"
       },
       {
        "img": "🔧"
@@ -569,16 +664,16 @@
      "audio": "audio/w-squeezed-oranges.mp3",
      "choices": [
       {
-       "img": "🥟"
-      },
-      {
        "img": "🍊"
       },
       {
-       "img": "🍲"
+       "img": "⏳"
+      },
+      {
+       "img": "🤝"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-out",
@@ -588,16 +683,16 @@
      "audio": "audio/w-went-to-a-concert.mp3",
      "choices": [
       {
-       "img": "🎤"
-      },
-      {
-       "img": "🧺"
-      },
-      {
        "img": "🌿"
+      },
+      {
+       "img": "📷"
+      },
+      {
+       "img": "🎤"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-tm",
@@ -607,16 +702,16 @@
      "audio": "audio/w-last-night.mp3",
      "choices": [
       {
-       "img": "🍳"
-      },
-      {
-       "img": "🧹"
+       "img": "👵"
       },
       {
        "img": "🌙"
+      },
+      {
+       "img": "🤝"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-sgk",
@@ -626,13 +721,32 @@
      "audio": "audio/w-take-a-boat-trip-around-the-bay.mp3",
      "choices": [
       {
-       "img": "🐚"
+       "img": "🎙️"
       },
       {
-       "img": "🌆"
+       "img": "🗺️"
       },
       {
        "img": "🚤"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-planted-flowers.mp3",
+     "choices": [
+      {
+       "img": "🚤"
+      },
+      {
+       "img": "🍊"
+      },
+      {
+       "img": "🌷"
       }
      ],
      "answer": 2
@@ -752,16 +866,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🖌️"
+      },
+      {
        "img": "🍂"
       },
       {
        "img": "🌿"
-      },
-      {
-       "img": "🖌️"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -771,16 +885,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "🧹"
+      },
+      {
        "img": "🖌️"
       },
       {
        "img": "🔧"
-      },
-      {
-       "img": "🧹"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -790,16 +904,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🔧"
-      },
-      {
        "img": "🧹"
       },
       {
        "img": "🌿"
+      },
+      {
+       "img": "🔧"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -809,10 +923,10 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🖌️"
+       "img": "🌿"
       },
       {
-       "img": "🌿"
+       "img": "🖌️"
       },
       {
        "img": "🍂"
@@ -828,16 +942,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "🎤"
+      },
+      {
        "img": "💒"
       },
       {
        "img": "🎬"
-      },
-      {
-       "img": "🎤"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -975,15 +1089,15 @@
      "audio": "audio/p-meal.mp3",
      "choices": [
       {
-       "img": "🍲",
-       "text": "meal"
-      },
-      {
        "img": "👵",
        "text": "visited"
+      },
+      {
+       "img": "🍲",
+       "text": "meal"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -1092,6 +1206,22 @@
      "audio": "audio/s8.mp3",
      "say": "Did you collect seashells? Yes, we did.",
      "promptVi": "Hỏi và đáp: Bạn có nhặt vỏ sò không? Có"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🃏",
+     "audio": "audio/s9.mp3",
+     "say": "Did your family play cards?",
+     "promptVi": "Hỏi: Cả nhà bạn đã chơi bài à?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🎙️",
+     "audio": "audio/s10.mp3",
+     "say": "No. We sang karaoke together.",
+     "promptVi": "Trả lời: Không, cả nhà mình cùng hát ka-ra-ô-kê"
     },
     {
      "id": "so-1",

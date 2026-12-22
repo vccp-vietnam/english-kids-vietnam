@@ -267,6 +267,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "avocado",
+   "vi": "quả bơ",
+   "img": "🥑",
+   "audio": "audio/w-avocado.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "pear",
+   "vi": "quả lê",
+   "img": "🍐",
+   "audio": "audio/w-pear.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "kiwi",
+   "vi": "quả ki-uy",
+   "img": "🥝",
+   "audio": "audio/w-kiwi.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "nuts",
+   "vi": "các loại hạt",
+   "img": "🥜",
+   "audio": "audio/w-nuts.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "pineapple",
+   "vi": "quả dứa",
+   "img": "🍍",
+   "audio": "audio/w-pineapple.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -304,6 +349,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -558,6 +610,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🥑"
+       },
+       "right": "avocado",
+       "audio": "audio/w-avocado.mp3"
+      },
+      {
+       "left": {
+        "img": "🍐"
+       },
+       "right": "pear",
+       "audio": "audio/w-pear.mp3"
+      },
+      {
+       "left": {
+        "img": "🥝"
+       },
+       "right": "kiwi",
+       "audio": "audio/w-kiwi.mp3"
+      },
+      {
+       "left": {
+        "img": "🥜"
+       },
+       "right": "nuts",
+       "audio": "audio/w-nuts.mp3"
+      },
+      {
+       "left": {
+        "img": "🍍"
+       },
+       "right": "pineapple",
+       "audio": "audio/w-pineapple.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-eat",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -565,35 +660,35 @@
      "audio": "audio/w-oatmeal.mp3",
      "choices": [
       {
+       "img": "🥤"
+      },
+      {
        "img": "🥦"
       },
       {
        "img": "🥣"
-      },
-      {
-       "img": "🧃"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-hab",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-wash-my-hands.mp3",
+     "audio": "audio/w-take-a-walk.mp3",
      "choices": [
       {
-       "img": "🪥"
+       "img": "🚶"
       },
       {
-       "img": "🧼"
+       "img": "🥣"
       },
       {
-       "img": "3️⃣📅"
+       "img": "🥕"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-bad",
@@ -609,7 +704,7 @@
        "img": "⏭️"
       },
       {
-       "img": "2️⃣📅"
+       "img": "🍓"
       }
      ],
      "answer": 1
@@ -622,13 +717,13 @@
      "audio": "audio/w-sometimes.mp3",
      "choices": [
       {
-       "img": "3️⃣"
+       "img": "🥝"
       },
       {
        "img": "🌤️"
       },
       {
-       "img": "🛌"
+       "img": "🥑"
       }
      ],
      "answer": 1
@@ -638,19 +733,38 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-once-a-week.mp3",
+     "audio": "audio/w-play-sports.mp3",
      "choices": [
       {
-       "img": "🥛"
+       "img": "🛋️"
       },
       {
-       "img": "⏭️"
+       "img": "⚽"
       },
       {
-       "img": "1️⃣📅"
+       "img": "🍍"
       }
      ],
-     "answer": 2
+     "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-pineapple.mp3",
+     "choices": [
+      {
+       "img": "🍍"
+      },
+      {
+       "img": "🥗"
+      },
+      {
+       "img": "🥦"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -774,16 +888,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🥤"
+      },
+      {
        "img": "🍔"
       },
       {
        "img": "🥗"
-      },
-      {
-       "img": "🥤"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -793,16 +907,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "🥣"
+      },
+      {
        "img": "🥤"
       },
       {
        "img": "🥛"
-      },
-      {
-       "img": "🥣"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -812,13 +926,13 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🤸"
+       "img": "🛋️"
       },
       {
        "img": "🚶"
       },
       {
-       "img": "🛋️"
+       "img": "🤸"
       }
      ],
      "answer": 1
@@ -831,16 +945,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🧼"
+      },
+      {
        "img": "🪥"
       },
       {
        "img": "🥛"
-      },
-      {
-       "img": "🧼"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -850,16 +964,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🦉"
-      },
-      {
        "img": "🌄"
       },
       {
        "img": "🛌"
+      },
+      {
+       "img": "🦉"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -959,15 +1073,15 @@
      "audio": "audio/p-healthy.mp3",
      "choices": [
       {
-       "img": "🪥",
-       "text": "teeth"
-      },
-      {
        "img": "💪",
        "text": "healthy"
+      },
+      {
+       "img": "🪥",
+       "text": "teeth"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -977,15 +1091,15 @@
      "audio": "audio/p-help.mp3",
      "choices": [
       {
-       "img": "🧍",
-       "text": "thin"
-      },
-      {
        "img": "🤝",
        "text": "help"
+      },
+      {
+       "img": "🧍",
+       "text": "thin"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -995,15 +1109,15 @@
      "audio": "audio/p-thin.mp3",
      "choices": [
       {
-       "img": "💪",
-       "text": "healthy"
-      },
-      {
        "img": "🧍",
        "text": "thin"
+      },
+      {
+       "img": "💪",
+       "text": "healthy"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -1013,15 +1127,15 @@
      "audio": "audio/p-mouth.mp3",
      "choices": [
       {
-       "img": "🤝",
-       "text": "help"
-      },
-      {
        "img": "👄",
        "text": "mouth"
+      },
+      {
+       "img": "🤝",
+       "text": "help"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -1128,6 +1242,22 @@
      "audio": "audio/s10.mp3",
      "say": "Every day.",
      "promptVi": "Trả lời: Mỗi ngày"
+    },
+    {
+     "id": "sp-11",
+     "type": "speak",
+     "img": "🥜",
+     "audio": "audio/s11.mp3",
+     "say": "How often do you eat nuts?",
+     "promptVi": "Hỏi: Bạn có hay ăn các loại hạt không?"
+    },
+    {
+     "id": "sp-12",
+     "type": "speak",
+     "img": "🍐",
+     "audio": "audio/s12.mp3",
+     "say": "Every day. I like pears, too.",
+     "promptVi": "Trả lời: Ngày nào cũng ăn, mình cũng thích lê"
     },
     {
      "id": "so-1",

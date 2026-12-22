@@ -249,6 +249,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "sled",
+   "vi": "xe trượt tuyết",
+   "img": "🛷",
+   "audio": "audio/w-sled.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "maple leaf",
+   "vi": "lá phong",
+   "img": "🍁",
+   "audio": "audio/w-maple-leaf.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "sunflower",
+   "vi": "hoa hướng dương",
+   "img": "🌻",
+   "audio": "audio/w-sunflower.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "tulip",
+   "vi": "hoa tu-líp",
+   "img": "🌷",
+   "audio": "audio/w-tulip.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "mittens",
+   "vi": "găng tay liền ngón",
+   "img": "🧤",
+   "audio": "audio/w-mittens.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -286,6 +331,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -503,6 +555,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🛷"
+       },
+       "right": "sled",
+       "audio": "audio/w-sled.mp3"
+      },
+      {
+       "left": {
+        "img": "🍁"
+       },
+       "right": "maple leaf",
+       "audio": "audio/w-maple-leaf.mp3"
+      },
+      {
+       "left": {
+        "img": "🌻"
+       },
+       "right": "sunflower",
+       "audio": "audio/w-sunflower.mp3"
+      },
+      {
+       "left": {
+        "img": "🌷"
+       },
+       "right": "tulip",
+       "audio": "audio/w-tulip.mp3"
+      },
+      {
+       "left": {
+        "img": "🧤"
+       },
+       "right": "mittens",
+       "audio": "audio/w-mittens.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-ss",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -510,10 +605,10 @@
      "audio": "audio/w-season.mp3",
      "choices": [
       {
-       "img": "🌧️"
+       "img": "🌤️"
       },
       {
-       "img": "💧"
+       "img": "🛷"
       },
       {
        "img": "🗓️"
@@ -529,10 +624,10 @@
      "audio": "audio/w-snowy.mp3",
      "choices": [
       {
-       "img": "☕"
+       "img": "🌤️"
       },
       {
-       "img": "🔵👖"
+       "img": "⚡"
       },
       {
        "img": "🌨️"
@@ -548,13 +643,13 @@
      "audio": "audio/w-humid.mp3",
      "choices": [
       {
-       "img": "🧶"
+       "img": "💦"
       },
       {
        "img": "💧"
       },
       {
-       "img": "👚"
+       "img": "🌧️"
       }
      ],
      "answer": 1
@@ -564,19 +659,19 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-weather-forecast.mp3",
+     "audio": "audio/w-hot-chocolate.mp3",
      "choices": [
       {
-       "img": "🧥"
+       "img": "☕"
       },
       {
-       "img": "☀️"
+       "img": "🌤️"
       },
       {
-       "img": "📺"
+       "img": "💧"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-sgk",
@@ -586,13 +681,32 @@
      "audio": "audio/w-warm-blouse.mp3",
      "choices": [
       {
-       "img": "⛄"
-      },
-      {
        "img": "👚"
       },
       {
        "img": "🌫️"
+      },
+      {
+       "img": "⛈️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-mittens.mp3",
+     "choices": [
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "🧤"
+      },
+      {
+       "img": "☁️"
       }
      ],
      "answer": 1
@@ -719,16 +833,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🌨️"
+      },
+      {
        "img": "⛄"
       },
       {
        "img": "🥶"
-      },
-      {
-       "img": "🌨️"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -738,13 +852,13 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "💨"
+       "img": "🌧️"
       },
       {
        "img": "⚡"
       },
       {
-       "img": "🌧️"
+       "img": "💨"
       }
      ],
      "answer": 1
@@ -757,16 +871,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "☂️"
+       "img": "🧥"
       },
       {
-       "img": "🧥"
+       "img": "☂️"
       },
       {
        "img": "🧢"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -779,10 +893,10 @@
        "img": "🌫️"
       },
       {
-       "img": "💨"
+       "img": "☁️"
       },
       {
-       "img": "☁️"
+       "img": "💨"
       }
      ],
      "answer": 0
@@ -795,16 +909,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🍂"
+       "img": "☀️"
       },
       {
        "img": "🌸"
       },
       {
-       "img": "☀️"
+       "img": "🍂"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -899,15 +1013,15 @@
      "audio": "audio/p-cool.mp3",
      "choices": [
       {
-       "img": "🍃",
-       "text": "cool"
-      },
-      {
        "img": "👍",
        "text": "good"
+      },
+      {
+       "img": "🍃",
+       "text": "cool"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -917,15 +1031,15 @@
      "audio": "audio/p-june.mp3",
      "choices": [
       {
-       "img": "📖",
-       "text": "book"
-      },
-      {
        "img": "🌞",
        "text": "June"
+      },
+      {
+       "img": "📖",
+       "text": "book"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -1052,6 +1166,22 @@
      "audio": "audio/s8.mp3",
      "say": "I usually wear a jumper and jeans.",
      "promptVi": "Trả lời: Mình thường mặc áo len và quần bò"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "☀️",
+     "audio": "audio/s9.mp3",
+     "say": "What can you see in summer?",
+     "promptVi": "Hỏi: Mùa hè bạn thấy gì?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🌻",
+     "audio": "audio/s10.mp3",
+     "say": "I can see a big sunflower.",
+     "promptVi": "Trả lời: Mình thấy một bông hoa hướng dương to"
     },
     {
      "id": "so-1",

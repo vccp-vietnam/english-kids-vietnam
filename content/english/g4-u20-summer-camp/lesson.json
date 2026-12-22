@@ -258,6 +258,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "mushroom",
+   "vi": "cây nấm",
+   "img": "🍄",
+   "audio": "audio/w-mushroom.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "hedgehog",
+   "vi": "con nhím",
+   "img": "🦔",
+   "audio": "audio/w-hedgehog.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "river",
+   "vi": "dòng sông",
+   "img": "🏞️",
+   "audio": "audio/w-river.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "ladybird",
+   "vi": "con bọ rùa",
+   "img": "🐞",
+   "audio": "audio/w-ladybird.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "squirrel",
+   "vi": "con sóc",
+   "img": "🐿️",
+   "audio": "audio/w-squirrel.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -295,6 +340,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -533,6 +585,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍄"
+       },
+       "right": "mushroom",
+       "audio": "audio/w-mushroom.mp3"
+      },
+      {
+       "left": {
+        "img": "🦔"
+       },
+       "right": "hedgehog",
+       "audio": "audio/w-hedgehog.mp3"
+      },
+      {
+       "left": {
+        "img": "🏞️"
+       },
+       "right": "river",
+       "audio": "audio/w-river.mp3"
+      },
+      {
+       "left": {
+        "img": "🐞"
+       },
+       "right": "ladybird",
+       "audio": "audio/w-ladybird.mp3"
+      },
+      {
+       "left": {
+        "img": "🐿️"
+       },
+       "right": "squirrel",
+       "audio": "audio/w-squirrel.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-camp",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -540,35 +635,35 @@
      "audio": "audio/w-compass.mp3",
      "choices": [
       {
+       "img": "🥞"
+      },
+      {
        "img": "🧭"
       },
       {
        "img": "🎲"
-      },
-      {
-       "img": "🥞"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-fun",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-ride-a-horse.mp3",
+     "audio": "audio/w-make-crafts.mp3",
      "choices": [
       {
-       "img": "🏇"
+       "img": "🕺"
       },
       {
-       "img": "📷"
+       "img": "✂️"
       },
       {
-       "img": "🧭"
+       "img": "🏕️"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-nature",
@@ -578,16 +673,16 @@
      "audio": "audio/w-canoe.mp3",
      "choices": [
       {
+       "img": "🪵🔥"
+      },
+      {
+       "img": "🕺"
+      },
+      {
        "img": "🛶"
-      },
-      {
-       "img": "🌟"
-      },
-      {
-       "img": "🥪"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-food",
@@ -597,35 +692,54 @@
      "audio": "audio/w-pancake.mp3",
      "choices": [
       {
+       "img": "🏕️"
+      },
+      {
        "img": "🥞"
       },
       {
-       "img": "🦋"
-      },
-      {
-       "img": "🔦"
+       "img": "🌭"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-sgk",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-dance-around-the-campfire.mp3",
+     "audio": "audio/w-take-a-photo.mp3",
      "choices": [
-      {
-       "img": "🕺"
-      },
       {
        "img": "🛶"
       },
       {
-       "img": "🥪"
+       "img": "🧑‍🏫"
+      },
+      {
+       "img": "📷"
       }
      ],
-     "answer": 0
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-squirrel.mp3",
+     "choices": [
+      {
+       "img": "🃏"
+      },
+      {
+       "img": "🐿️"
+      },
+      {
+       "img": "🥞"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -752,10 +866,10 @@
        "img": "⛺"
       },
       {
-       "img": "🔥"
+       "img": "🌲"
       },
       {
-       "img": "🌲"
+       "img": "🔥"
       }
      ],
      "answer": 0
@@ -768,16 +882,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "🚴"
+      },
+      {
        "img": "🛶"
       },
       {
        "img": "🏇"
-      },
-      {
-       "img": "🚴"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -806,16 +920,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🐝"
-      },
-      {
        "img": "🐛"
       },
       {
        "img": "🦋"
+      },
+      {
+       "img": "🐝"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -828,13 +942,13 @@
        "img": "🍎"
       },
       {
-       "img": "🛶"
+       "img": "🌲"
       },
       {
-       "img": "🌲"
+       "img": "🛶"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -928,15 +1042,15 @@
      "audio": "audio/p-camp.mp3",
      "choices": [
       {
-       "img": "⛺",
-       "text": "tent"
-      },
-      {
        "img": "🏕️",
        "text": "camp"
+      },
+      {
+       "img": "⛺",
+       "text": "tent"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -964,15 +1078,15 @@
      "audio": "audio/p-tell.mp3",
      "choices": [
       {
-       "img": "🏕️",
-       "text": "camp"
-      },
-      {
        "img": "📖",
        "text": "tell"
+      },
+      {
+       "img": "🏕️",
+       "text": "camp"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -1065,6 +1179,22 @@
      "audio": "audio/s6.mp3",
      "say": "Look at the moon and the stars!",
      "promptVi": "Nói: Nhìn mặt trăng và các ngôi sao kìa!"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🏞️⛺",
+     "audio": "audio/s7.mp3",
+     "say": "Is there a river near the camp?",
+     "promptVi": "Hỏi: Gần trại có dòng sông không?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🐿️",
+     "audio": "audio/s8.mp3",
+     "say": "Yes. I can see a squirrel, too!",
+     "promptVi": "Trả lời: Có, mình còn thấy một con sóc nữa!"
     },
     {
      "id": "so-1",

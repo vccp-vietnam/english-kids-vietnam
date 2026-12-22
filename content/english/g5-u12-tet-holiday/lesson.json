@@ -276,6 +276,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "firecracker",
+   "vi": "pháo",
+   "img": "🧨",
+   "audio": "audio/w-firecracker.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "ao dai",
+   "vi": "áo dài",
+   "img": "👗",
+   "audio": "audio/w-ao-dai.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "boiled chicken",
+   "vi": "gà luộc",
+   "img": "🍗",
+   "audio": "audio/w-boiled-chicken.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "green bean cake",
+   "vi": "bánh đậu xanh",
+   "img": "🥮",
+   "audio": "audio/w-green-bean-cake.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "lantern",
+   "vi": "đèn lồng",
+   "img": "🏮",
+   "audio": "audio/w-lantern.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -313,6 +358,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -567,6 +619,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧨"
+       },
+       "right": "firecracker",
+       "audio": "audio/w-firecracker.mp3"
+      },
+      {
+       "left": {
+        "img": "👗"
+       },
+       "right": "ao dai",
+       "audio": "audio/w-ao-dai.mp3"
+      },
+      {
+       "left": {
+        "img": "🍗"
+       },
+       "right": "boiled chicken",
+       "audio": "audio/w-boiled-chicken.mp3"
+      },
+      {
+       "left": {
+        "img": "🥮"
+       },
+       "right": "green bean cake",
+       "audio": "audio/w-green-bean-cake.mp3"
+      },
+      {
+       "left": {
+        "img": "🏮"
+       },
+       "right": "lantern",
+       "audio": "audio/w-lantern.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-food",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -574,16 +669,16 @@
      "audio": "audio/w-melon-seeds.mp3",
      "choices": [
       {
-       "img": "🎆"
-      },
-      {
-       "img": "🌸"
-      },
-      {
        "img": "🌻"
+      },
+      {
+       "img": "🌠"
+      },
+      {
+       "img": "🐉"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-deco",
@@ -593,35 +688,35 @@
      "audio": "audio/w-red-couplets.mp3",
      "choices": [
       {
-       "img": "🌼"
+       "img": "🌯"
+      },
+      {
+       "img": "🎍"
       },
       {
        "img": "📜"
-      },
-      {
-       "img": "👘"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-act",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-dragon-dance.mp3",
+     "audio": "audio/w-make-a-wish.mp3",
      "choices": [
       {
-       "img": "🛒"
+       "img": "🌠"
       },
       {
-       "img": "🐉"
+       "img": "🥮"
       },
       {
-       "img": "🌸"
+       "img": "💰"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-time",
@@ -631,35 +726,54 @@
      "audio": "audio/w-at-midnight.mp3",
      "choices": [
       {
-       "img": "👨‍👩‍👧‍👦"
-      },
-      {
-       "img": "📜"
-      },
-      {
        "img": "🌃"
+      },
+      {
+       "img": "🍇"
+      },
+      {
+       "img": "🏮"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-sgk",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-flower-festival.mp3",
+     "audio": "audio/w-buy-roses.mp3",
      "choices": [
       {
-       "img": "🌼"
+       "img": "🌯"
       },
       {
        "img": "🌹"
       },
       {
-       "img": "💐"
+       "img": "🍬"
       }
      ],
-     "answer": 2
+     "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-lantern.mp3",
+     "choices": [
+      {
+       "img": "🎆"
+      },
+      {
+       "img": "🏮"
+      },
+      {
+       "img": "🏠"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -783,13 +897,13 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🍬"
+       "img": "🍚"
       },
       {
        "img": "🌻"
       },
       {
-       "img": "🍚"
+       "img": "🍬"
       }
      ],
      "answer": 1
@@ -805,13 +919,13 @@
        "img": "🍇"
       },
       {
-       "img": "🍊"
+       "img": "🌸"
       },
       {
-       "img": "🌸"
+       "img": "🍊"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -821,16 +935,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🐉"
+       "img": "🦁"
       },
       {
        "img": "🎆"
       },
       {
-       "img": "🦁"
+       "img": "🐉"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -840,16 +954,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🎆"
-      },
-      {
        "img": "🌠"
       },
       {
        "img": "🐉"
+      },
+      {
+       "img": "🎆"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -970,15 +1084,15 @@
      "audio": "audio/p-year.mp3",
      "choices": [
       {
-       "img": "🎊",
-       "text": "year"
-      },
-      {
        "img": "👂",
        "text": "ear"
+      },
+      {
+       "img": "🎊",
+       "text": "year"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -988,15 +1102,15 @@
      "audio": "audio/p-yellow.mp3",
      "choices": [
       {
-       "img": "💛",
-       "text": "yellow"
-      },
-      {
        "img": "💌",
        "text": "dear"
+      },
+      {
+       "img": "💛",
+       "text": "yellow"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -1006,15 +1120,15 @@
      "audio": "audio/p-dear.mp3",
      "choices": [
       {
-       "img": "💌",
-       "text": "dear"
-      },
-      {
        "img": "🎊",
        "text": "year"
+      },
+      {
+       "img": "💌",
+       "text": "dear"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -1024,15 +1138,15 @@
      "audio": "audio/p-here.mp3",
      "choices": [
       {
-       "img": "💛",
-       "text": "yellow"
-      },
-      {
        "img": "👇",
        "text": "here"
+      },
+      {
+       "img": "💛",
+       "text": "yellow"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -1139,6 +1253,22 @@
      "audio": "audio/s10.mp3",
      "say": "No, I won't.",
      "promptVi": "Trả lời: Không"
+    },
+    {
+     "id": "sp-11",
+     "type": "speak",
+     "img": "👗🧧",
+     "audio": "audio/s11.mp3",
+     "say": "Will you wear an ao dai at Tet?",
+     "promptVi": "Hỏi: Tết này bạn sẽ mặc áo dài chứ?"
+    },
+    {
+     "id": "sp-12",
+     "type": "speak",
+     "img": "🥮",
+     "audio": "audio/s12.mp3",
+     "say": "Yes, I will. And I will eat green bean cake.",
+     "promptVi": "Trả lời: Có chứ, mình cũng sẽ ăn bánh đậu xanh"
     },
     {
      "id": "so-1",

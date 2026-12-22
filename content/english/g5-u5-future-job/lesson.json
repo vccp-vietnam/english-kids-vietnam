@@ -249,6 +249,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "florist",
+   "vi": "người bán hoa",
+   "img": "💐",
+   "audio": "audio/w-florist.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "zookeeper",
+   "vi": "người chăm thú",
+   "img": "🦁",
+   "audio": "audio/w-zookeeper.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "librarian",
+   "vi": "thủ thư",
+   "img": "📚",
+   "audio": "audio/w-librarian.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "ballerina",
+   "vi": "diễn viên múa ba lê",
+   "img": "🩰",
+   "audio": "audio/w-ballerina.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "film director",
+   "vi": "đạo diễn phim",
+   "img": "🎬",
+   "audio": "audio/w-film-director.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -286,6 +331,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -495,6 +547,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "💐"
+       },
+       "right": "florist",
+       "audio": "audio/w-florist.mp3"
+      },
+      {
+       "left": {
+        "img": "🦁"
+       },
+       "right": "zookeeper",
+       "audio": "audio/w-zookeeper.mp3"
+      },
+      {
+       "left": {
+        "img": "📚"
+       },
+       "right": "librarian",
+       "audio": "audio/w-librarian.mp3"
+      },
+      {
+       "left": {
+        "img": "🩰"
+       },
+       "right": "ballerina",
+       "audio": "audio/w-ballerina.mp3"
+      },
+      {
+       "left": {
+        "img": "🎬"
+       },
+       "right": "film director",
+       "audio": "audio/w-film-director.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-help",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -502,35 +597,35 @@
      "audio": "audio/w-detective.mp3",
      "choices": [
       {
-       "img": "⚖️"
-      },
-      {
-       "img": "⚓"
+       "img": "🤝"
       },
       {
        "img": "🕵️"
+      },
+      {
+       "img": "🩰"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-art",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-dancer.mp3",
+     "audio": "audio/w-magician.mp3",
      "choices": [
       {
-       "img": "💃"
+       "img": "🎷"
       },
       {
-       "img": "🌼"
+       "img": "🎩"
       },
       {
-       "img": "🧯"
+       "img": "🤝"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-out",
@@ -540,35 +635,35 @@
      "audio": "audio/w-tour-guide.mp3",
      "choices": [
       {
-       "img": "🎩"
-      },
-      {
-       "img": "✍️"
-      },
-      {
        "img": "🚩"
+      },
+      {
+       "img": "🌼"
+      },
+      {
+       "img": "🧑‍🏫"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-why",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-invent-things.mp3",
+     "audio": "audio/w-help-people.mp3",
      "choices": [
       {
-       "img": "💡"
+       "img": "✈️"
       },
       {
-       "img": "🧑‍🚒"
+       "img": "📰"
       },
       {
-       "img": "🧑‍✈️"
+       "img": "🤝"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-sgk",
@@ -578,16 +673,35 @@
      "audio": "audio/w-report-the-news.mp3",
      "choices": [
       {
+       "img": "⚖️"
+      },
+      {
        "img": "📰"
       },
       {
-       "img": "✈️"
-      },
-      {
-       "img": "🌻"
+       "img": "🦁"
       }
      ],
-     "answer": 0
+     "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-film-director.mp3",
+     "choices": [
+      {
+       "img": "🕵️"
+      },
+      {
+       "img": "📐"
+      },
+      {
+       "img": "🎬"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -730,16 +844,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🧑‍💻"
+       "img": "🧑‍🚀"
       },
       {
-       "img": "🧑‍🚀"
+       "img": "🧑‍💻"
       },
       {
        "img": "⚖️"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -749,16 +863,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🕵️"
+       "img": "🎙️"
       },
       {
        "img": "🧑‍🚒"
       },
       {
-       "img": "🎙️"
+       "img": "🕵️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -771,13 +885,13 @@
        "img": "⚓"
       },
       {
-       "img": "🎼"
+       "img": "🚩"
       },
       {
-       "img": "🚩"
+       "img": "🎼"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -787,16 +901,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "⚓"
-      },
-      {
        "img": "🌻"
       },
       {
        "img": "✍️"
+      },
+      {
+       "img": "⚓"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -898,15 +1012,15 @@
      "audio": "audio/p-i-d-like.mp3",
      "choices": [
       {
-       "img": "🧑‍🎨",
-       "text": "artist"
-      },
-      {
        "img": "👍",
        "text": "I'd like"
+      },
+      {
+       "img": "🧑‍🎨",
+       "text": "artist"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -916,15 +1030,15 @@
      "audio": "audio/p-writer.mp3",
      "choices": [
       {
-       "img": "✍️",
-       "text": "writer"
-      },
-      {
        "img": "🏙️",
        "text": "city"
+      },
+      {
+       "img": "✍️",
+       "text": "writer"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -934,15 +1048,15 @@
      "audio": "audio/p-city.mp3",
      "choices": [
       {
-       "img": "👍",
-       "text": "I'd like"
-      },
-      {
        "img": "🏙️",
        "text": "city"
+      },
+      {
+       "img": "👍",
+       "text": "I'd like"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -952,15 +1066,15 @@
      "audio": "audio/p-fish.mp3",
      "choices": [
       {
-       "img": "🐟",
-       "text": "fish"
-      },
-      {
        "img": "✍️",
        "text": "writer"
+      },
+      {
+       "img": "🐟",
+       "text": "fish"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -1035,6 +1149,22 @@
      "audio": "audio/s6.mp3",
      "say": "I'd like to be a tour guide.",
      "promptVi": "Nói: Mình muốn làm hướng dẫn viên du lịch"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🦁",
+     "audio": "audio/s7.mp3",
+     "say": "Would you like to be a zookeeper?",
+     "promptVi": "Hỏi: Bạn muốn làm người chăm thú không?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🎬",
+     "audio": "audio/s8.mp3",
+     "say": "No. I'd like to be a film director.",
+     "promptVi": "Trả lời: Không, mình muốn làm đạo diễn phim"
     },
     {
      "id": "so-1",
