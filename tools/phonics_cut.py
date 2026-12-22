@@ -213,10 +213,10 @@ SRC = {
     'ch': ('cheese', 0.225, 0.310, 'burst', 0, 0),        # /tʃ/ đầu "cheese": đóng + bật + xì
     'th': ('three', 0.205, 0.285, 'noise', 0.50, 0.30),   # /θ/ đầu "three"
     'ng': ('king', 0.545, 0.640, 'tempo', 0.40, 0.26),    # /ŋ/ cuối "king": âm mũi sau
-    'ee': ('bee', 0.330, 0.435, 'tempo', 0.40, 0.28),     # /iː/ trong "bee"
+    'ee': ('bee', 0.325, 0.445, 'tempo', 0.50, 0.28),     # /iː/ trong "bee"
     'oo': ('food', 0.450, 0.555, 'tempo', 0.40, 0.28),    # /uː/ trong "food"
     'ar': ('car', 0.350, 0.500, 'tempo', 0.40, 0.28),     # /ɑr/ trong "car"
-    'or': ('fork', 0.310, 0.480, 'tempo', 0.40, 0.28),    # /ɔr/ trong "fork"
+    'or': ('fork', 0.310, 0.400, 'tempo', 0.40, 0.28),    # /ɔr/ trong "fork"
 }
 STAGE_LETTERS = {1: ['s', 'a', 't', 'p', 'i', 'n'], 2: list('mdgock'), 3: list('ebfhlru'), 4: list('zvwyjxq'), 5: ['sh', 'ch', 'th', 'ng', 'ee', 'oo', 'ar', 'or']}
 SRC_ORIGIN = {  # nguồn chặng 2: từ mẫu Kokoro đã có sẵn trong các gói khác (chép một lần vào ph-2/audio/src-*.mp3, không đổi)
@@ -266,7 +266,7 @@ def make(l, short=False, tune=None, initial=False):
     if kind == 'noise': x = stretch_noise(x, tgt)
     elif kind == 'voiced': x = stretch_voiced(x, tgt)
     elif kind == 'tempo': x = atempo(x, tgt)
-    if l == 'b': x = np.tanh(3 * x / float(np.abs(x).max())).astype(np.float32)  # nén: tiếng bật to hơn ngân giọng, không bị đỉnh nhọn ép nhỏ cả âm
+    if l in ('b', 'th'): x = np.tanh(3 * x / float(np.abs(x).max())).astype(np.float32)  # nén: tiếng bật to hơn ngân giọng, không bị đỉnh nhọn ép nhỏ cả âm
     if l == 'v':  # tiếng cọ môi–răng của giọng máy rất yếu: trộn thêm tiếng xì của /f/ (lọc ồn trầm) lên tiếng ngân
         fz = highpass(cut('fish', 0.200, 0.258), 600)
         x = x + 0.6 * level(stretch_noise(fz, len(x) / SR, seed=3), rms(x))[:len(x)]
@@ -274,7 +274,7 @@ def make(l, short=False, tune=None, initial=False):
         w = make('w', short=True)[:int(0.12 * SR)]
         k = lowpass(highpass(cut('queen', 0.255, 0.292), 1400), 4200)
         x = xfade(level(k, 0.13), level(w, 0.11), int(0.006 * SR))
-    x = level(x, LOUD[kind])
+    x = level(x, LOUD[kind] * (0.7 if l == 'th' else 1.0))  # /θ/ rất nhẹ: nâng cho bé nghe rõ
     return fade(x, 0.003 if kind in ('burst', 'vstop') else 0.015, 0.008 if kind == 'burst' else 0.02 if kind == 'vstop' else 0.04)
 
 
