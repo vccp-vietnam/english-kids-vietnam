@@ -1,0 +1,259 @@
+3413 từ, 244 cần chấm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 39768.88it/s]
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 81.7 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+ok | book | -3.03 | thay ʊ→ɑː@1 | b ɑ k | Book | Okay. 0.80
+ok | Snack | 0.43 |  | s n aː k | Snack | Okay. 0.80
+ok | parrot | -1.97 | thay æ→ɛ@1 | p ɛ ɹ ə t | parrot | cũ
+ok | mango | -0.9 | thay æ→ɛ@1 | m ɛ ŋ ɡ o | Mango | Say this word: 0.75
+ok | grandpa | 1.43 |  | ɡ ɹ æ n d p ɑː | Grandpa | cũ
+ok | sun | -0.76 | thay ʌ→ɑː@1 | s a n | Sun | Now listen... 0.83
+ok | sandwich | 1.99 |  | s æ n d w ɪ tʃ | Sandwich | cũ
+ok | nut | -2.34 | thay ʌ→ɑː@1 | n a t | Nut. | Now listen... 0.88
+ok | mouse | 2.09 |  | m aʊ s | Mouse | cũ
+ok | tiger | 4.53 |  | t aɪ ɡ ɚ | Tiger | cũ
+ok | flag | 1.24 |  | f l æ ɡ | Flag | Now listen... 0.80
+ok | bathtub | 1.03 |  | b æ θ t ʌ b | Bathtub | Now listen... 0.80
+ok | dinner | 3.69 |  | d ɪ n ɚ | DINNER | cũ
+ok | cat | 1.49 |  | k æ t | Cat | cũ
+ok | corn | 1.08 |  | k oːɹ n | Corn | cũ
+ok | pants | 1.49 |  | p æ n t s | Pants | Say this word: 0.80
+ok | donut | -2.67 | thay ʌ→ɑː@3 | d ɑ n a t | Donut | Now listen... 0.80
+ok | telescope | -0.39 | thay ᵻ→ɪ@3 | t ɛ l ɪ s k oʊ p | Telescope | Now listen... 0.80
+ok | Colors | 1.61 |  | k ʌ l ɚ z | Colors | cũ
+ok | rain | 2.26 |  | ɹ eɪ n | Rain | cũ
+ok | skateboard | 1.0 |  | s k eɪ t b ɔːɹ d | Skateboard | Now listen... 0.80
+ok | lock | 1.22 |  | l a k | LOCK | cũ
+ok | lemonade | 4.17 |  | l ɛ m ə n eɪ d | Lemonade | cũ
+ok | peanuts | 2.15 |  | p iː n ʌ t s | Peanuts | Look at this. 0.80
+ok | basketball | 0.7 |  | b æ s k ɪ t b ɑː l | Basketball | Okay. 0.80
+doubt | croissant | -5.72 | chen t@5 | k uː a s a n t | Croissant | Now listen... 0.88
+ok | grapes | 4.04 |  | ɡ ɹ eɪ p s | Grapes | cũ
+ok | diamond | 1.73 |  | d aɪ ə m ə n d | Diamond | cũ
+ok | fourteen | 1.48 |  | f ɔːɹ t iː n | 14 | cũ
+ok | mailbox | 3.24 |  | m eɪ l b ɑː k s | Mailbox | cũ
+ok | crown | 1.89 |  | k ɹ aʊ n | Crown | cũ
+ok | owl | 1.53 |  | aʊ l | OwL | Now listen... 0.80
+ok | puppy | -2.48 | thay p→b@2 | p a b i | puppy | Look at this. 0.80
+ok | whale | 1.92 |  | w eɪ l | whale | cũ
+ok | ship | 2.18 |  | ʃ ɪ p | ship | Now listen... 0.75
+ok | Nature | 1.38 |  | n eɪ tʃ ɚ | Nature | cũ
+ok | queen | 3.07 |  | k w iː n | Queen | Now listen... 0.75
+ok | jelly | 1.08 |  | dʒ ɛ l i | Jelly | Now listen... 0.88
+ok | badminton | 1.41 |  | b æ d m ɪ n t ə n | Badminton | Okay. 0.80
+ok | dumpling | 2.89 |  | d ʌ m p l ɪ ŋ | Dumpling | Now listen... 0.80
+ok | fine | 3.09 |  | f aɪ n | Fine. | cũ
+ok | chat | -0.99 | thay æ→ɑː@1 | tʃ a t | chat | Now listen... 0.80
+ok | beach | 1.91 |  | b iː tʃ | Beach | Now listen... 0.80
+ok | mask | 0.19 |  | m a s k | mask | Now listen... 0.80
+ok | small | 0.36 |  | s m ɑː l | Small | Okay. 0.80
+ok | dogs | 1.4 |  | d ɑː ɡ z | DOGS | cũ
+ok | cook | -3.05 | thay ʊ→ɑː@1 | k ɔ k | COOK | Okay. 0.75
+ok | painting | 2.79 |  | p eɪ n t ɪ ŋ | Painting | cũ
+ok | seven | 3.4 |  | s ɛ v ə n | 7. | Say this word: 0.80
+ok | this | 2.02 |  | ð ɪ s | This. | cũ
+ok | arm | 2.33 |  | ɑːɹ m | Arm | Now listen... 0.80
+ok | eyes | 3.46 |  | aɪ z | Eyes | cũ
+ok | playground | 1.81 |  | p l eɪ ɡ ɹ aʊ n d | Playground | Now listen... 0.80
+ok | good | 0.12 |  | ɡ uː d | Good. | Okay. 0.75
+ok | Malaysia | -1.75 | thay ə→ɑː@5 | m ɐ l eɪ ʒ a | Malaysia | Say this word: 0.80
+ok | sushi | 1.69 |  | s uː ʃ i | Sushi | cũ
+ok | Bangkok | -4.98 | thay æ→ɛ@1 | b ɛ n k a k | Bangkok | Say this word: 0.80
+ok | flat | 2.13 |  | f l æ t | Flat | cũ
+ok | builder | 3.2 |  | b ɪ l d ɚ | builder | cũ
+ok | works | 2.97 |  | w ɜː k s | Works | cũ
+ok | Dad | 0.59 |  | d aː d | DAD | Say this word: 0.80
+ok | soap | 1.82 |  | s oʊ p | Soap | cũ
+ok | fog | 3.61 |  | f ɑː ɡ | fog | cũ
+ok | raindrop | 3.29 |  | ɹ eɪ n d ɹ ɑː p | Raindrop | Now listen... 0.80
+ok | tourist | -2.94 | thay ʊɹ→uː@1 | t uː ɹ ɪ s t | Tourist | Now listen... 0.88
+ok | between | -0.69 | thay ᵻ→ɪ@1 | b ɪ t w iː n | BETWEEN | Here it is: 0.80
+ok | koala | -0.78 | thay ə→ɛ@4 | k o w a l a | Koala | Say this word: 0.80
+doubt | mosquito | -5.5 | thay oʊ→aʊ@6 | m ə s k iː d aʊ | Mosquito | Here it is: 0.80
+ok | yawn | -2.71 | thay ɔː→uː@1 | j ɑ n | Yawn | Here it is: 0.80
+ok | ladybird | -2.45 | thay ɪ→i@3 | l eɪ d i b ɜː d | Lady Bird | Look at this. 0.88
+ok | Art | 2.29 |  | ɑːɹ t | Art | Now listen... 0.80
+ok | May | 3.2 |  | m eɪ | May | Now listen... 0.80
+ok | birthday | 3.61 |  | b ɜː θ d eɪ | BIRTHDAY | cũ
+ok | printer | 2.52 |  | p ɹ ɪ n t ɚ | Printer | cũ
+ok | English | 2.15 |  | ɪ ŋ ɡ l ɪ ʃ | English | cũ
+ok | writer | 3.71 |  | ɹ aɪ ɾ ɚ | Writer | cũ
+ok | Tools | 1.54 |  | t uː l z | TOOLS | Look at this. 0.80
+ok | archery | 2.4 |  | ɑːɹ tʃ ɚ ɹ i | archery | Look at this. 0.80
+ok | funny | 3.24 |  | f ʌ n i | funny | Now listen... 0.80
+ok | active | 2.3 |  | æ k t ɪ v | Active | Now listen... 0.75
+ok | When | 2.82 |  | w ɛ n | When | Now listen... 0.80
+ok | yes | 1.3 |  | j a s | Yes | Now listen... 0.75
+ok | sometimes | 3.93 |  | s ʌ m t aɪ m z | sometimes. | cũ
+ok | injection | 2.86 |  | ɪ n dʒ ɛ k ʃ ə n | Injection | Now listen... 0.88
+ok | trousers | -4.41 | thay s→z@3 | t ɹ aʊ z ɚ z | Trousers | Now listen... 0.88
+ok | witch | 1.94 |  | w ɪ tʃ | Witch | Now listen... 0.80
+ok | pirate | 1.11 |  | p aɪ ɹ ə t | PIRATE | Say this word: 0.80
+ok | helmet | 2.9 |  | h ɛ l m ɪ t | helmet | Now listen... 0.80
+ok | temple | 1.64 |  | t ɛ m p əl | TEMPLE | Now listen... 0.80
+ok | forty | 1.8 |  | f ɔːɹ ɾ i | 40 | cũ
+ok | neighborhood | 0.75 |  | n eɪ b ɚ h ʊ d | Neighborhood | Now listen... 0.80
+ok | seaside | 4.07 |  | s iː s aɪ d | Seaside | cũ
+ok | Thai | 1.25 |  | t aɪ | TIE | cũ
+ok | German | 3.4 |  | dʒ ɜː m ə n | German | cũ
+ok | week | 1.19 |  | w iː k | Weak. | cũ
+ok | sailor | 2.7 |  | s eɪ l ɚ | Sailor | cũ
+ok | third | 3.13 |  | θ ɜː d | Third | cũ
+ok | speaker | 3.13 |  | s p iː k ɚ | SPEAKER | Now listen... 0.80
+ok | socket | 1.58 |  | s ɑː k ɪ t | SOCKET | Now listen... 0.80
+ok | took | 0.17 |  | t ɔ k | Took | Okay. 0.75
+ok | porter | 2.11 |  | p ɔːɹ ɾ ɚ | Porter | cũ
+ok | door | 0.69 |  | d ɔːɹ | DOOR | Say this word: 0.84
+ok | alley | 0.66 |  | aː l i | Allie | Look at this. 0.88
+ok | climb | 4.36 |  | k l aɪ m | Climb | cũ
+ok | duck | -3.42 | thay ʌ→ɑː@1 | d a k | Duck | Now listen... 0.74
+ok | hole | 0.59 |  | h oː l | Whole | Here it is: 0.76
+ok | Tet | 2.63 |  | t ɛ t | Tet | cũ
+ok | robber | 2.28 |  | ɹ ɑː b ɚ | Robber | cũ
+ok | thirsty | 1.54 |  | θ ɜː s t i | Thirsty | cũ
+ok | squire | 2.09 |  | s k w aɪ ɚ | Squire | cũ
+ok | present | 3.1 |  | p ɹ ɛ z ə n t | Present | cũ
+ok | ball | -1.02 | thay ɔː→aʊ@1 | b ɑː l | Bawl | Now listen... 0.78
+ok | clock | 2.95 |  | k l ɑː k | clock | Now listen... 0.76
+ok | street | 4.1 |  | s t ɹ iː t | Street | cũ
+ok | bear | 1.48 |  | b ɛ ɹ | bear | Say this word: 0.76
+ok | clean | 4.37 |  | k l iː n | Clean | cũ
+ok | help | 3.4 |  | h ɛ l p | Help | cũ
+ok | fall | 0.08 |  | f ɑː l | Fall | Say this word: 0.80
+doubt | look | -5.17 | thay ʊ→ɑː@1 | i l ɔ k ɛ | Look. | cũ
+ok | tower | 1.76 |  | t aʊ ɚ | Tower | Now listen... 0.76
+ok | eat | 3.15 |  | iː t | Eat | Now listen... 0.74
+ok | candy | 1.82 |  | k æ n d i | candy | cũ
+ok | giant | 2.26 |  | dʒ aɪ ə n t | giant | cũ
+ok | bath | 1.28 |  | b æ θ | Bath | Look at this. 0.74
+ok | wave | 3.5 |  | w eɪ v | WAVE | cũ
+ok | shirt | 2.9 |  | ʃ ɜː t | shirt | Now listen... 0.74
+ok | family | 0.42 |  | f æ m ᵻ l i | Family | Look at this. 0.74
+ok | piano | 1.15 |  | p i æ n o | piano | Look at this. 0.74
+ok | square | -0.48 | mất ɹ@4 | s k w ɛ | Square | cũ
+ok | whale | 2.09 |  | w eɪ l | whale | cũ
+ok | wait | 3.15 |  | w eɪ t | Wait. | cũ
+ok | snowy | 1.63 |  | s n oʊ i | Snowy | cũ
+ok | egg | 2.95 |  | ɛ ɡ | Egg | Now listen... 0.78
+ok | spot | 1.2 |  | s p ɑː t | Spot | Now listen... 0.80
+ok | snorkel | 0.35 |  | s n oːɹ k əl l | Snorkel | Now listen... 0.78
+ok | garden | 2.81 |  | ɡ ɑːɹ d ə n | GARDEN | cũ
+ok | erosion | 0.96 |  | ᵻ ɹ oʊ ʒ ə n | Erosion | Look at this. 0.86
+ok | rot | 3.62 |  | ɹ ɑː t | ROT | cũ
+ok | reuse | -3.61 | thay z→s@4 | ɹ iː j uː s | Reuse | Now listen... 0.94
+ok | umbrella | 2.39 |  | ʌ m b ɹ ɛ l ə | Umbrella | Now listen... 0.74
+ok | seedling | 3.54 |  | s iː d l ɪ ŋ | Seedling | cũ
+ok | coat | 1.79 |  | k oʊ t | coat | Now listen... 0.76
+ok | mountain | 2.12 |  | m aʊ n t ɪ n | Mountain | Now listen... 0.84
+ok | Cambodia | -1.24 | mất iː@6 | k ɛ m b oʊ r i ɐ | Cambodia | Here it is: 0.80
+ok | France | 1.41 |  | f ɹ æ n s | France | cũ
+ok | beak | 2.27 |  | b iː k | beak | Now listen... 0.80
+ok | gift | 2.97 |  | ɡ ɪ f t | gift | cũ
+ok | glow | 2.48 |  | ɡ l oʊ | Glow | Now listen... 0.86
+ok | archaeologist | 0.06 |  | ɑːɹ k i ɑː l ə dʒ ɪ s t | Archaeologist | cũ
+ok | kangaroo | -4.91 | thay ɐ→ɚ@4 | k æ ŋ ɡ ɚ ɹ uː | Kangaroo | Here it is: 0.78
+ok | read | 1.7 |  | ɹ iː d | Read | cũ
+ok | moon | 4.25 |  | m uː n | moon | Now listen... 0.84
+ok | Africa | 3.3 |  | æ f ɹ ɪ k ə | Africa | Now listen... 0.78
+ok | instructions | 1.57 |  | ɪ n s t ɹ ʌ k ʃ ə n z | Instructions | cũ
+ok | song | 1.63 |  | s ɑ ŋ | Song | Now listen... 0.74
+ok | play | 4.57 |  | p l eɪ | Play | Now listen... 0.84
+ok | mattress | 0.14 |  | m æ t ɹ ə s | Mattress | Look at this. 0.80
+ok | shell | -2.99 | thay ɛ→ɑː@1 | ʃ aː l | shell | Look at this. 0.78
+ok | ten | 3.47 |  | t ɛ n | 10 | cũ
+ok | full | 0.04 |  | f uː l | full | Okay. 0.76
+ok | grandma | 1.01 |  | ɡ ɹ æ n d m ɑː | Grandma | Now listen... 0.76
+ok | window | 0.38 |  | w ɪ n d oʊ | WINDOW | Now listen... 0.84
+ok | fur | 3.78 |  | f ɚ | fur | Now listen... 0.74
+ok | puppy | -2.2 | thay ʌ→ɑː@1 | p a b i | Puppy | Okay. 0.74
+ok | brain | 2.5 |  | b ɹ eɪ n | Brain | cũ
+ok | wings | 1.96 |  | w ɪ ŋ z | Wings | cũ
+ok | blue | 3.29 |  | b l uː | Blue | Now listen... 0.76
+ok | side | 1.41 |  | s aɪ d | Side | cũ
+ok | battery | 2.07 |  | b æ ɾ ɚ ɹ i | Battery | cũ
+ok | rice | 3.4 |  | ɹ aɪ s | Rice | cũ
+ok | float | 2.48 |  | f l oʊ t | float | cũ
+ok | internet | -1.21 | thay ɛ→æ@5 | ɪ n t ɚ n æ t | Internet | Now listen... 0.94
+ok | pull | -1.27 | thay ʊ→ɑː@1 | p oː l | Pull | Okay. 0.78
+ok | melt | 3.49 |  | m ɛ l t | melt | Now listen... 0.88
+ok | oxygen | 1.25 |  | ɑː k s ɪ dʒ ə n | Oxygen | Now listen... 0.86
+ok | wagon | 1.14 |  | w æ ɡ ə n | WAGON | Look at this. 0.76
+ok | spring | 2.87 |  | s p ɹ ɪ ŋ | Spring | cũ
+ok | pulley | 0.42 |  | p oː l i | Pulley | Okay. 0.80
+ok | spacesuit | 1.22 |  | s p eɪ s s uː d | spacesuit | cũ
+ok | bulge | -0.29 | thay ʌ→ɑː@1 | b ɑ l dʒ | Bulge | Okay. 0.84
+ok | wind | 1.89 |  | w ɪ n d | Wind | Now listen... 0.78
+ok | project | 3.46 |  | p ɹ ɑː dʒ ɛ k t | Project | cũ
+ok | jealous | 1.28 |  | dʒ ɛ l ə s | Jealous | Now listen... 0.80
+ok | medicine | 0.02 |  | m ɛ d ə s ə n | medicine | Here it is: 0.74
+ok | farmer | 2.53 |  | f ɑːɹ m ɚ | Farmer | cũ
+ok | south | 2.36 |  | s aʊ θ | South | cũ
+ok | mooncake | 2.38 |  | m uː n k eɪ k | Mooncake | cũ
+ok | address | 4.63 |  | ɐ d ɹ ɛ s | ADDRESS | Now listen... 0.78
+ok | capital | 1.41 |  | k æ p ɪ ɾ əl l | Capital | cũ
+ok | stone | 1.5 |  | s t oʊ n | Stone | Now listen... 0.78
+ok | jealous | 1.27 |  | dʒ ɛ l ə s | Jealous | cũ
+ok | slow | 2.85 |  | s l oʊ | slow | cũ
+ok | squid | 1.56 |  | s k w ɪ d | Squid | Okay. 0.86
+doubt | betel | -6.57 | thay ᵻ→iː@1 | b iː d ɔ | BEATLE | Now listen... 0.88
+ok | tiger | 4.32 |  | t aɪ ɡ ɚ | TIGER | cũ
+ok | claw | -0.6 | thay ɔː→aʊ@2 | k l ɑː | claw | Say this word: 0.84
+ok | cat | 1.17 |  | k æ t | Cat | cũ
+ok | midwife | 2.58 |  | m ɪ d w aɪ f | Midwife | cũ
+ok | statue | 1.79 |  | s t æ tʃ uː | Statue | cũ
+ok | rich | 2.18 |  | ɹ ɪ tʃ | Rich | Look at this. 0.76
+ok | eggshell | 3.4 |  | ɛ ɡ ʃ ɛ l | Egg shell | cũ
+ok | short | 1.04 |  | ʃ ɔːɹ t | Short | Here it is: 0.78
+ok | lazy | 2.88 |  | l eɪ z i | Lazy | cũ
+ok | lute | 3.58 |  | l uː t | LOOT | Now listen... 0.80
+ok | dry | 3.52 |  | d ɹ aɪ | Dry | Now listen... 0.76
+ok | daisy | 2.0 |  | d eɪ z i | Daisy | cũ
+ok | shield | 2.03 |  | ʃ iː l d | Shield | cũ
+ok | prepare | 0.66 |  | p ɹ ɪ p ɛɹ | PREPARE | Now listen... 0.84
+ok | experiment | 1.52 |  | ɛ k s p ɛ ɹ ɪ m ə n t | Experiment | cũ
+ok | fat | 1.14 |  | f æ t | fat | Now listen... 0.78
+ok | flashlight | 2.77 |  | f l æ ʃ l aɪ t | Flashlight | cũ
+ok | raindrop | 3.48 |  | ɹ eɪ n d ɹ ɑː p | Raindrop | Now listen... 0.76
+ok | sneeze | 3.47 |  | s n iː z | sneeze | cũ
+ok | count | 2.18 |  | k aʊ n t | count | Now listen... 0.78
+ok | safe | 3.51 |  | s eɪ f | safe | Now listen... 0.74
+ok | long | 1.7 |  | l ɑ ŋ | long | Now listen... 0.80
+ok | next | 3.73 |  | n ɛ k s t | Next | cũ
+ok | quadrilateral | -0.11 | thay ɪ→ə@5 | k w ɑː d ɹ ə l æ ɾ ɚ ɹ əl l | Quadrilateral | Now listen... 0.80
+ok | total | 1.01 |  | t oʊ r əl l | Total | cũ
+ok | half | 0.57 |  | h aː f | half | Look at this. 0.80
+ok | V | 2.26 |  | v iː | V | cũ
+ok | average | 3.42 |  | æ v ɚ ɹ ɪ dʒ | AVERAGE | cũ
+ok | parallel | -0.48 | thay æ→ɛ@1 | p ɛ ɹ ə l ɛ l | Parallel | Look at this. 0.88
+ok | vertex | 3.6 |  | v ɜː t ɛ k s | Vertex | cũ
+ok | ratio | -3.84 | thay ɪ→i@3 | ɹ eɪ ʃ i oʊ | ratio. | Look at this. 0.88
+ok | less | 4.51 |  | l ɛ s | less | Now listen... 0.80
+ok | pan | 0.0 |  | p æ n | Pan | Look at this. 0.88
+ok | map | 0.63 |  | m æ p | map | Look at this. 0.88
+ok | lion | 1.61 |  | l aɪ ə n | Lion | cũ
+ok | zebra | 2.04 |  | z iː b ɹ ɐ | Zebra | cũ
+ok | bee | 1.64 |  | b iː | B | Now listen... 0.80
+ok | mummy | 1.0 |  | m a m i | Mummy | Look at this. 0.88
+ok | One | 2.12 |  | w a n | 1 | cũ
+ok | Fun | -0.24 | mất ʌ@1 | f a n | FUN! | cũ
+ok | English | 2.07 |  | ɪ ŋ ɡ l ɪ ʃ | English | Now listen... 0.90
+ok | Whoosh | -3.36 | thay w→b@0 | b uː ʃ | Whoosh! | Now listen... 0.90
+ok | Carrots | -0.25 | thay ə→ɪ@3 | k æ ɹ ɪ t s | Carrots | Now listen... 0.90
+ok | Snowy | 1.54 |  | s n oʊ i | Snowy | cũ
+ok | Cool | -2.55 | mất l@2 | k uː | Cool. | Now listen... 0.98
+ok | Safe | 2.71 |  | s eɪ f | Safe. | cũ
+ok | French | 0.42 |  | f ɹ ɛ n tʃ | French | Now listen... 0.90
+ok | Strike | 3.52 |  | s t ɹ aɪ k | Strike! | cũ
+ok | Sure | -2.97 | mất ɹ@2 | ʃ uː | Sure. | cũ
+ok | Inside | 3.13 |  | ɪ n s aɪ d | Inside | cũ
