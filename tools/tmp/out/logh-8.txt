@@ -1,19 +1,0 @@
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 14996.08it/s]
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 12012.95it/s]
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  warnings.warn(
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-Collecting en-core-web-sm==3.8.0
-  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 226.9 MB/s  0:00:00
-Installing collected packages: en-core-web-sm
-Successfully installed en-core-web-sm-3.8.0
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-[38;5;2m✔ Download and installation successful[0m
-You can now load the package via spacy.load('en_core_web_sm')
-3 | ok | Sleep | 2.36 |  | s l iː p | Sleep. | Say this word: 0.90. am_puck | [1.76, 'thay iː→ɪ@2'] | 385
-3 | ok | Food | 3.89 |  | f uː d | food | Now listen... 0.80. am_puck | [1.73, 'thay uː→oʊ@1'] | 19
-1 | doubt | Hot | -0.34 | chen iː@0 | eː h ɑ d | Hot! | Look at this. 0.90. am_puck | [-0.4, 'mất ɑː@1'] | 491
-3 | ok | astronaut | -1.68 | thay ɔː→aʊ@6 | æ s t ɹ ə n ɑː d | Astronaut | Say this word: 0.98. af_bella | [-1.48, 'thay ɔː→aʊ@6'] | 609
