@@ -120,8 +120,14 @@ export function KinderLesson(props: { child: Child; packId: string; onExit: () =
   const [end, setEnd] = useState<{ stars: number } | null>(null);
   const results = useRef<ActivityResult[]>([]);
   const t0 = useRef(Date.now());
-  const starting = useRef(false);
-  useEffect(() => { getProgress(props.child.id, props.packId).then((p) => p && setDone(p.steps)); }, [props.packId]);
+  const want = useRef<number | null>(null); // bước sắp vào, trong lúc Pu đọc tên bước
+  const [ready, setReady] = useState(false);
+  const autoStart = useRef<(() => void) | null>(null);
+  const gone = useRef(false);
+  useEffect(() => () => { gone.current = true; }, []);
+  useEffect(() => { getProgress(props.child.id, props.packId).then((p) => { if (p) setDone(p.steps); setReady(true); }); }, [props.packId]);
+  // Vừa mở bài: tự vào bước đang dở, bé khỏi bấm ▶ thêm lần nữa. Thoát ra thì vẫn thấy danh sách bước.
+  useEffect(() => { if (d && ready) autoStart.current?.(); }, [d, ready]);
   if (err) return <div class="play"><Top title="Oops" onBack={props.onExit} /><p class="msg">Chưa tải được bài: {err}</p></div>;
   if (!d) return <div class="play"><p class="muted" style={{ textAlign: 'center' }}>Loading… 🐾</p></div>;
   const L = d.lesson;
@@ -169,12 +175,15 @@ export function KinderLesson(props: { child: Child; packId: string; onExit: () =
   const next = L.steps.findIndex((s) => done[s.kind] == null);
   // Pu đọc tên bước ("Let's listen!") rồi mới vào bước, để lời gọi không bị lời bài đầu tiên cắt ngang.
   const go = async (i: number) => {
-    if (starting.current) return;
-    starting.current = true;
+    const busy = want.current != null;
+    want.current = i; // bé bấm bước khác khi app đang tự vào: theo bước bé chọn
+    if (busy) return;
     await Promise.race([cue(props.packId, 'step-' + L.steps[i].kind), new Promise((r) => setTimeout(r, 1300))]); // tiếng lời gọi dứt ở ~1,1–1,45s, phần sau là im lặng
-    starting.current = false;
-    setStep(i);
+    const w = want.current;
+    want.current = null;
+    if (!gone.current) setStep(w);
   };
+  autoStart.current = next >= 0 ? () => void go(next) : null;
   return (
     <div class="play">
       <Top title={`${L.emoji} ${L.title}`} onBack={props.onExit} />
