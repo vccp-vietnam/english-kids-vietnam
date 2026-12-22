@@ -1308,6 +1308,117 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "may / might = có thể sẽ (chưa chắc). Sau đó là động từ nguyên mẫu.",
+     "title": "May, might",
+     "img": "🏝️",
+     "sentences": [
+      {
+       "text": "I may go to the seaside.",
+       "vi": "Có thể mình sẽ đi biển.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "We might visit a water park.",
+       "vi": "Có thể chúng mình sẽ đi công viên nước.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "It might rain.",
+       "vi": "Trời có thể mưa.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I ___ go camping, but I'm not sure.",
+     "choices": [
+      "am",
+      "might",
+      "did"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She may ___ her hometown.",
+     "choices": [
+      "visit",
+      "visits",
+      "visiting"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It might ___ sunny tomorrow.",
+     "choices": [
+      "is",
+      "being",
+      "be"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We may ___ sandcastles.",
+     "choices": [
+      "build",
+      "built",
+      "builds"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "might",
+      "visit",
+      "my",
+      "hometown."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "We",
+      "may",
+      "go",
+      "to",
+      "the",
+      "mountains."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

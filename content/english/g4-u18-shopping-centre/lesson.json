@@ -1243,6 +1243,116 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "too + tính từ = quá... (không dùng được).",
+     "title": "Too big, too small",
+     "img": "👕",
+     "sentences": [
+      {
+       "text": "This shirt is too big.",
+       "vi": "Áo này rộng quá.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "These shoes are too small.",
+       "vi": "Đôi giày này chật quá.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "The jacket is too long.",
+       "vi": "Áo khoác này dài quá.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "This T-shirt is ___ small for me.",
+     "choices": [
+      "to",
+      "too",
+      "two"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "These jeans ___ too long.",
+     "choices": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The dress is too ___.",
+     "choices": [
+      "bigger",
+      "biggest",
+      "big"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "How ___ are these shoes?",
+     "choices": [
+      "much",
+      "many",
+      "is"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "These",
+      "shoes",
+      "are",
+      "too",
+      "small."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "This",
+      "jacket",
+      "is",
+      "too",
+      "big."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

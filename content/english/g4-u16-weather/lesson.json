@@ -1254,6 +1254,116 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Đoán chuyện sắp tới: will + động từ nguyên mẫu. will not = won't.",
+     "title": "Will",
+     "img": "🌤️",
+     "sentences": [
+      {
+       "text": "It will be sunny tomorrow.",
+       "vi": "Ngày mai trời sẽ nắng.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "It won't rain today.",
+       "vi": "Hôm nay trời sẽ không mưa.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "I will wear a hat.",
+       "vi": "Mình sẽ đội mũ.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Tomorrow it ___ be rainy.",
+     "choices": [
+      "is",
+      "will",
+      "was"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It will ___ cold tonight.",
+     "choices": [
+      "be",
+      "is",
+      "being"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It's sunny. It ___ rain.",
+     "choices": [
+      "will be",
+      "is",
+      "won't"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I will ___ my umbrella.",
+     "choices": [
+      "take",
+      "takes",
+      "took"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "It",
+      "will",
+      "be",
+      "windy",
+      "tomorrow."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "will",
+      "wear",
+      "a",
+      "raincoat."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

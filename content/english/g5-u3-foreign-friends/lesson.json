@@ -1118,6 +1118,117 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "\"who\" (người mà) dùng để nói thêm về một người.",
+     "title": "Who",
+     "img": "🌏",
+     "sentences": [
+      {
+       "text": "I have a friend who is from Japan.",
+       "vi": "Mình có một người bạn đến từ Nhật.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "She is the girl who speaks English.",
+       "vi": "Bạn ấy là cô bé nói tiếng Anh.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "He is a boy who likes football.",
+       "vi": "Cậu ấy là cậu bé thích bóng đá.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I have a friend ___ is Korean.",
+     "choices": [
+      "what",
+      "who",
+      "where"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Tom is the boy ___ can speak Thai.",
+     "choices": [
+      "who",
+      "which",
+      "when"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She has a brother who ___ to draw.",
+     "choices": [
+      "like",
+      "liking",
+      "likes"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Who is the girl ___ is singing?",
+     "choices": [
+      "who",
+      "she",
+      "her"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "have",
+      "a",
+      "friend",
+      "who",
+      "likes",
+      "football."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Who",
+      "is",
+      "the",
+      "boy?"
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

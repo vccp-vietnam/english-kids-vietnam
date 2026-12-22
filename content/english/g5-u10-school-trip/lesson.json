@@ -1372,6 +1372,117 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Việc đã từng làm: have / has + động từ dạng đã làm. visit → visited, see → seen, be → been.",
+     "title": "Have visited",
+     "img": "🏛️",
+     "sentences": [
+      {
+       "text": "I have visited a museum.",
+       "vi": "Mình đã từng thăm bảo tàng.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "She has seen a dolphin.",
+       "vi": "Bạn ấy đã từng thấy cá heo.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "Have you been to a farm?",
+       "vi": "Bạn đã đến nông trại bao giờ chưa?",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I have ___ the aquarium.",
+     "choices": [
+      "visit",
+      "visited",
+      "visiting"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She ___ seen a big fish.",
+     "choices": [
+      "has",
+      "have",
+      "is"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Have you ever ___ to a pagoda?",
+     "choices": [
+      "be",
+      "was",
+      "been"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We ___ visited the science center.",
+     "choices": [
+      "have",
+      "has",
+      "are"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "have",
+      "visited",
+      "a",
+      "farm."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Have",
+      "you",
+      "been",
+      "to",
+      "the",
+      "aquarium?"
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",
