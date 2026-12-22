@@ -39,7 +39,7 @@ export function InstallScreen(p: { onDone: () => void; light?: boolean }) {
       {pf === 'desktop' && <DesktopSteps />}
       {(pf === 'prompt' || pf === 'desktop') && <p class="muted" style={{ fontSize: '14px' }}>Trên máy tính Windows: biểu tượng Pu hiện ở <b>màn hình Desktop</b> và <b>menu Start</b>. Muốn để ở thanh dưới cùng: bấm chuột phải vào biểu tượng → <b>Ghim vào thanh tác vụ</b>.</p>}
       {msg && <p class="ok">{msg}</p>}
-      <p class="muted" style={{ fontSize: '13px' }}>Lưu ý: dữ liệu học của con nằm trong <b>trình duyệt này</b>. Mở bằng trình duyệt khác (Chrome ↔ Safari, Zalo) sẽ như một máy mới, chưa có hồ sơ. Muốn mang sang: Sổ liên lạc → <b>Chuyển máy</b>.</p>
+      <p class="muted" style={{ fontSize: '14px' }}>Lưu ý: dữ liệu học của con nằm trong <b>trình duyệt này</b>. Mở bằng trình duyệt khác (Chrome ↔ Safari, Zalo) sẽ như một máy mới, chưa có hồ sơ. Muốn mang sang: Sổ liên lạc → <b>Chuyển máy</b>.</p>
       <button class="btn ghost wide" onClick={() => { if (pf !== 'installed') snooze(); p.onDone(); }}>{pf === 'installed' ? 'Tiếp tục ➜' : 'Để sau ➜'}</button>
     </div>
   );

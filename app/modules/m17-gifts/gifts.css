@@ -15,7 +15,7 @@
 .gf-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
 .gf-item { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px 4px; border-radius: 18px; border: 2px solid var(--glass-line); background: var(--card); color: var(--text); cursor: pointer; min-height: 110px; }
 .gf-item b { font: 800 14px var(--font-title); line-height: 1.1; text-align: center; }
-.gf-item small { font-weight: 800; font-size: 13px; }
+.gf-item small { font-weight: 800; font-size: 14px; }
 .gf-ic { font-size: 40px; line-height: 1.1; }
 .gf-item.lock { opacity: .55; filter: grayscale(.6); }
 .gf-item.own { border-color: var(--lime); box-shadow: 0 3px 0 var(--shade); }
@@ -39,4 +39,4 @@
 .gf-real { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 0; font-weight: 800; }
 .gf-log { display: flex; justify-content: space-between; padding: 3px 0; font-size: 15px; }
 .gf-log b { color: var(--glow-ink); }
-.gf-badge { position: absolute; right: -6px; bottom: -6px; min-width: 22px; padding: 1px 5px; border-radius: 99px; background: var(--card); border: 1.5px solid var(--glow); color: var(--glow-ink); font: 800 12px var(--font-title); }
+.gf-badge { position: absolute; right: -6px; bottom: -6px; min-width: 22px; padding: 1px 5px; border-radius: 99px; background: var(--card); border: 1.5px solid var(--glow); color: var(--glow-ink); font: 800 14px var(--font-title); }

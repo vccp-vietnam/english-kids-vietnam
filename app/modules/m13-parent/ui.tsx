@@ -231,7 +231,7 @@ function MoveTab() {
       {recv ? <ReceiveTransfer replaceWarning onDone={() => restartApp()} />
         : <section class="bk-card"><h3>📥 Nhận dữ liệu từ máy khác</h3><p>Máy này sẽ nhận dữ liệu của máy khác (thay dữ liệu hiện có).</p><button class="bk-btn ghost" onClick={() => setRecv(true)}>Nhận dữ liệu vào máy này</button></section>}
       <WipeDevice onDone={() => restartApp('#/')} />
-      <p class="bk-muted" style={{ fontSize: '13px' }}>Đồng bộ tự động qua đám mây sẽ có ở bản sau.</p>
+      <p class="bk-muted" style={{ fontSize: '14px' }}>Đồng bộ tự động qua đám mây sẽ có ở bản sau.</p>
     </>
   );
 }
