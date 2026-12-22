@@ -1,0 +1,26 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 23845.01it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 10122.75it/s]
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 202.1 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+3 | ok | grandpa | 1.76 |  | ɡ ɹ æ n d p ɑː | Grandpa | Now listen... 0.80. af_heart | [0.97, 'thay æ→ɛ@2'] | 30
+3 | ok | Drinks | 1.56 |  | d ɹ ɪ ŋ k s | Drinks | Now listen... 0.80. af_heart | [1.77, 'thay s→z@5'] | 20
+2 | doubt | hundred | 1.55 |  | h ʌ n d ɹ ɪ d | hundred | cũ | [0.94, 'thay ɪ→ə@5'] | 428
+1 | doubt | tulip | -3.91 | mất j@1 | t uː l ə p | Tulip | Okay. 0.92! af_heart | [-6.89, 'mất j@1'] | 252
+3 | ok | beautiful | 2.18 |  | b j uː ɾ ɪ f əl l | Beautiful. | Say this word: 0.75. af_heart | [-0.21, 'thay ə→ʊ@6'] | 80
+3 | ok | grapes | 4.1 |  | ɡ ɹ eɪ p s | Grapes | Now listen... 0.74. af_heart | [3.39, 'mất s@4'] | 21
+3 | ok | kimono | -4.55 | thay oʊ→aʊ@5 | k ʌ m aʊ n aʊ | Kimono | cũ | [-2.21, 'thay oʊ→aʊ@5'] | 422
+3 | ok | Oatmeal | -1.13 | thay ə→ɑː@4 | oː m i ɔ l | Oatmeal | Now listen... 1.02. am_michael,am_fenrir | [-3.23, 'mất ə@4'] | 224
+3 | ok | wall | -1.22 | thay ɔː→æ@1 | w aː l | wall. | Okay. 0.74! af_heart | [-4.78, 'thay ɔː→æ@1'] | 423
+3 | ok | plate | 4.62 |  | p l eɪ t | plate | Now listen... 0.84. af_heart | [3.41, 'thay eɪ→aɪ@2'] | 50
+3 | ok | grapes | 4.29 |  | ɡ ɹ eɪ p s | Grapes | Now listen... 0.78. af_heart | [3.14, 'thay s→z@4'] | 21
