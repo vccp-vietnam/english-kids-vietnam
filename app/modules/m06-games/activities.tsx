@@ -458,6 +458,10 @@ function ReadV({ a, ctx }: { a: Extract<Activity, { type: 'read' }>; ctx: Ctx })
 
 const norm = (s: string) => s.toLowerCase().replace(/[.!?,]+/g, '').replace(/\s+/g, ' ').trim();
 
+/** Từ cùng nghĩa: câu chỉ nhìn hình (không nghe đọc) thì viết từ nào cũng đúng. */
+const SAME = ['mother mom mum', 'father dad', 'grandmother grandma', 'grandfather grandpa', 'bike bicycle', 'plane airplane aeroplane', 'cook chef', 'present gift', 'rabbit bunny', 'sick ill',
+  'math maths', 'bookstore bookshop', 'jacket coat', 'flashlight torch', 'ox bull', 'above over', 'light lamp', 'hello hi'].map((x) => x.split(' '));
+
 function WriteV({ a, ctx }: { a: Extract<Activity, { type: 'write' }>; ctx: Ctx }) {
   const t = useTries(ctx);
   const word = a.word.toLowerCase();
@@ -481,7 +485,7 @@ function WriteV({ a, ctx }: { a: Extract<Activity, { type: 'write' }>; ctx: Ctx 
   const check = () => {
     const v = norm(text);
     if (ok || bad || !v) return;
-    const hit = (a.accept ?? [word]).find((x) => norm(x) === v || (!!a.frame && norm(a.frame.replace('___', x)) === v));
+    const hit = (a.accept ?? (a.audio ? [word] : [word, ...(SAME.find((g) => g.includes(word)) ?? [])])).find((x) => norm(x) === v || (!!a.frame && norm(a.frame.replace('___', x)) === v));
     if (hit) { setText(hit); finish(); } else miss();
   };
   const shown = a.mode === 'letters' ? built.map((x) => x.c).join('') : ok ? word : '';

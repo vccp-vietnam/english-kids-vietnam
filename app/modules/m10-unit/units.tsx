@@ -80,7 +80,7 @@ export function UnitList(p: { child: Child; grade: Grade; onOpen: (packId: strin
             {isOn('exam') && EXAMS.includes(`${g}-${revAt.indexOf(u.n) + 1}`) && (
               <button class="unit review open" onClick={() => { Audio.sfx('cham'); navigate(`/exam/${g}/${revAt.indexOf(u.n) + 1}`); }}>
                 <span class="cov">📝</span>
-                <span class="tx"><b>Kiểm tra 4 kỹ năng</b><small>Unit 1–{u.n} (bản thử)</small>{stars[`${g}-test${revAt.indexOf(u.n) + 1}`] ? <Stars n={stars[`${g}-test${revAt.indexOf(u.n) + 1}`]} /> : null}</span>
+                <span class="tx"><b>Kiểm tra 4 kỹ năng</b><small>Unit {(revAt[revAt.indexOf(u.n) - 1] ?? 0) + 1}–{u.n} (bản thử)</small>{stars[`${g}-test${revAt.indexOf(u.n) + 1}`] ? <Stars n={stars[`${g}-test${revAt.indexOf(u.n) + 1}`]} /> : null}</span>
               </button>
             )}
           </>
