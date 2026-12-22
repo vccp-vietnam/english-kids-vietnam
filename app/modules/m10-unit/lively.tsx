@@ -125,4 +125,4 @@ function MindPage(p: { title: string; emoji?: Media; audio?: Media; words: Word[
 
 /** Lượt bé nói thêm (mục 14): đọc theo từng dòng chant / từng từ. */
 export const sayAlong = (lines: string[], tag: string, max = 4, imgs: Media[] = []) =>
-  lines.slice(0, max).map((l, i) => ({ id: `say-${tag}-${i}`, type: 'speak' as const, say: l.replace(/[!?.,]+$/g, '').trim(), ...(imgs[i] ? { img: imgs[i] } : {}) }));
+  lines.slice(0, max).map((l, i) => ({ id: `say-${tag}-${i}`, type: 'speak' as const, prompt: 'Your turn!', promptVi: 'Con đọc to câu này.', say: l.replace(/[!?.,]+$/g, '').trim(), ...(imgs[i] ? { img: imgs[i] } : {}) }));
