@@ -64,7 +64,6 @@ export function platform(ua = navigator.userAgent): Platform {
   if (deferred) return 'prompt';
   return /Android/i.test(ua) ? 'android' : 'desktop';
 }
-export const canPrompt = () => !!deferred;
 export async function promptInstall(): Promise<boolean> {
   if (!deferred) return false;
   deferred.prompt();
