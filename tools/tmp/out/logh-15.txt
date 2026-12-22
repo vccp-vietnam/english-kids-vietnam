@@ -1,26 +1,18 @@
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 31066.20it/s]
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 17213.73it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 21216.21it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 17753.31it/s]
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   warnings.warn(
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 Collecting en-core-web-sm==3.8.0
   Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 165.3 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 262.1 MB/s  0:00:00
 Installing collected packages: en-core-web-sm
 Successfully installed en-core-web-sm-3.8.0
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 [38;5;2m✔ Download and installation successful[0m
 You can now load the package via spacy.load('en_core_web_sm')
-3 | ok | dress | 1.99 |  | d ɹ ɛ s | dress | Now listen... 0.86. af_heart | [4.14, 'thay ɛ→æ@2'] | 32
-3 | ok | Funny | -0.51 | thay ʌ→ɑː@1 | f ɑ n i | funny | Now listen... 0.90! am_michael | [0.57, 'thay ʌ→ɑː@1'] | 77
-3 | ok | helmet | 2.45 |  | h ɛ l m ɪ t | helmet | Now listen... 0.84. af_heart | [0.6, 'thay ɪ→ə@4'] | 21
-1 | doubt | tourist | -2.7 | thay ʊɹ→uː@1 | t uː ɹ ɪ s t | Tourist | Now listen... 1.00. af_heart,af_bella | [-5.32, 'thay ʊɹ→oʊ@1'] | 324
-3 | ok | net | 2.33 |  | n ɛ t | net | Now listen... 0.80. af_heart | [2.03, 'thay ɛ→æ@1'] | 36
-3 | ok | ball | -1.17 | thay ɔː→aʊ@1 | b ɑ l | Ball | Here it is: 0.75. af_heart | [-2.31, 'thay ɔː→ʌ@1'] | 437
-3 | ok | Whoosh | 0.48 |  | w uː ʃ | Whoosh | Now listen... 0.90. am_michael,am_fenrir | [1.15, 'thay uː→oʊ@1'] | 77
-3 | ok | hide-and-seek | -2.17 | thay æ→ə@3 | h aɪ d ə n s iː k | Hide and seek. | Look at this. 0.80. af_heart,af_bella | [-4.36, 'mất d@5'] | 364
-3 | ok | ball | -1.68 | thay ɔː→aʊ@1 | b ɑː l | Ball | Here it is: 0.74! af_heart | [-2.64, 'mất ɔː@1'] | 441
-3 | ok | Thailand | -1.64 | thay ə→æ@3 | t aɪ l æ n d | Thailand | Okay. 0.97! af_heart | [-4.54, 'thay ə→æ@3'] | 436
-3 | ok | chew | -1.79 | mất tʃ@0 | tɕh y5 | Choo | Now listen... 0.90! af_heart | [1.54, 'thay uː→ɪ@1'] | 431
+3 | ok | tummy | -1.53 | mất ʌ@1 | t a m i | Tummy | Look at this. 0.86. af_heart | [2.36, 'thay ʌ→ɑː@1'] | 606
+3 | ok | chess | -0.32 | mất ɛ@1 | tʃ a s | Chess | Now listen... 0.97. af_heart | [0.65, 'thay ɛ→æ@1'] | 620
+3 | ok | angry | 2.19 |  | æ ŋ ɡ ɹ i | Angry | Now listen... 0.78. af_heart | [1.02, 'thay i→ɪ@4'] | 20
