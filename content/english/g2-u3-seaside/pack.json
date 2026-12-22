@@ -319,10 +319,11 @@
   },
   {
    "file": "audio/ps-sun.mp3",
-   "text": "[s](/ss/).\n[s](/ss/).\nsun.",
+   "text": "sun.",
    "voice": "narrator",
    "speed": 0.72,
-   "pause": 0.45
+   "pause": 0.45,
+   "sound": "s"
   },
   {
    "file": "audio/s1.mp3",
@@ -464,10 +465,21 @@
   },
   {
    "file": "audio/chant.mp3",
-   "text": "[S](/ss/), [s](/ss/), sun and sea!\nShells on the sand for you and me!\n[S](/ss/), [s](/ss/), sail, sail away!\nAt the seaside, play all day!",
+   "text": "sun and sea!\nShells on the sand for you and me!\nsail, sail away!\nAt the seaside, play all day!",
    "voice": "narrator",
    "speed": 0.75,
-   "pause": 0.75
+   "pause": 0.75,
+   "sound": "s",
+   "soundLines": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ]
   },
   {
    "file": "audio/r1.mp3",

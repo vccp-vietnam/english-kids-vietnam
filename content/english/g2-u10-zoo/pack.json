@@ -349,10 +349,11 @@
   },
   {
    "file": "audio/ps-zero.mp3",
-   "text": "[z](/zz/).\n[z](/zz/).\nzero.",
+   "text": "zero.",
    "voice": "narrator",
    "speed": 0.72,
-   "pause": 0.45
+   "pause": 0.45,
+   "sound": "z"
   },
   {
    "file": "audio/s1.mp3",
@@ -494,10 +495,17 @@
   },
   {
    "file": "audio/chant.mp3",
-   "text": "[Z](/zz/), [z](/zz/), zebra at the zoo!\nBlack and white, hello to you!\nGiraffe so tall, zig, zag, zig!\nZero, zero, what a trip!",
+   "text": "zebra at the zoo!\nBlack and white, hello to you!\nGiraffe so tall, zig, zag, zig!\nZero, zero, what a trip!",
    "voice": "narrator",
    "speed": 0.75,
-   "pause": 0.75
+   "pause": 0.75,
+   "sound": "z",
+   "soundLines": [
+    [
+     0,
+     2
+    ]
+   ]
   },
   {
    "file": "audio/r1.mp3",

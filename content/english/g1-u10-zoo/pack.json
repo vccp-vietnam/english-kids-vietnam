@@ -325,10 +325,11 @@
   },
   {
    "file": "audio/ps-mouse.mp3",
-   "text": "[m](/mm/).\n[m](/mm/).\nmouse.",
+   "text": "mouse.",
    "voice": "narrator",
    "speed": 0.72,
-   "pause": 0.45
+   "pause": 0.45,
+   "sound": "m"
   },
   {
    "file": "audio/s1.mp3",
@@ -470,10 +471,25 @@
   },
   {
    "file": "audio/chant.mp3",
-   "text": "[M](/mm/), [m](/mm/), monkey in a tree!\n[M](/mm/), [m](/mm/), mango, one for me!\n[M](/mm/), [m](/mm/), mouse, small and grey!\nMom and me at the zoo today!",
+   "text": "monkey in a tree!\nmango, one for me!\nmouse, small and grey!\nMom and me at the zoo today!",
    "voice": "narrator",
    "speed": 0.72,
-   "pause": 0.8
+   "pause": 0.8,
+   "sound": "m",
+   "soundLines": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ]
   }
  ]
 }

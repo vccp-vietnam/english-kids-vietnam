@@ -331,10 +331,11 @@
   },
   {
    "file": "audio/ps-horse.mp3",
-   "text": "[h](/hə/).\n[h](/hə/).\nhorse.",
+   "text": "horse.",
    "voice": "narrator",
    "speed": 0.72,
-   "pause": 0.45
+   "pause": 0.45,
+   "sound": "h"
   },
   {
    "file": "audio/s1.mp3",
@@ -464,10 +465,17 @@
   },
   {
    "file": "audio/chant.mp3",
-   "text": "Touch your head, touch your head!\nTouch your hand, like I said!\nTouch your hair, here and there!\n[H](/hə/), [h](/hə/), horse, over there!",
+   "text": "Touch your head, touch your head!\nTouch your hand, like I said!\nTouch your hair, here and there!\nhorse, over there!",
    "voice": "narrator",
    "speed": 0.72,
-   "pause": 0.8
+   "pause": 0.8,
+   "sound": "h",
+   "soundLines": [
+    [
+     3,
+     2
+    ]
+   ]
   }
  ]
 }

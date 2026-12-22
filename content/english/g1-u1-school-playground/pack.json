@@ -301,10 +301,11 @@
   },
   {
    "file": "audio/ps-book.mp3",
-   "text": "[b](/bə/).\n[b](/bə/).\nbook.",
+   "text": "book.",
    "voice": "narrator",
    "speed": 0.72,
-   "pause": 0.45
+   "pause": 0.45,
+   "sound": "b"
   },
   {
    "file": "audio/s1.mp3",
@@ -446,10 +447,17 @@
   },
   {
    "file": "audio/chant.mp3",
-   "text": "Bounce, bounce, bounce the ball!\nRide my bike around the hall!\nRead my book, open and look!\n[B](/bə/), [b](/bə/), bag, ball, bike and book!",
+   "text": "Bounce, bounce, bounce the ball!\nRide my bike around the hall!\nRead my book, open and look!\nbag, ball, bike and book!",
    "voice": "narrator",
    "speed": 0.72,
-   "pause": 0.8
+   "pause": 0.8,
+   "sound": "b",
+   "soundLines": [
+    [
+     3,
+     2
+    ]
+   ]
   }
  ]
 }

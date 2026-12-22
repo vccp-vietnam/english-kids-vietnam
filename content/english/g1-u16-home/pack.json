@@ -337,10 +337,11 @@
   },
   {
    "file": "audio/ps-wash.mp3",
-   "text": "[w](/wə/).\n[w](/wə/).\nwash.",
+   "text": "wash.",
    "voice": "narrator",
    "speed": 0.72,
-   "pause": 0.45
+   "pause": 0.45,
+   "sound": "w"
   },
   {
    "file": "audio/s1.mp3",
@@ -506,10 +507,17 @@
   },
   {
    "file": "audio/chant.mp3",
-   "text": "[W](/wə/), [w](/wə/), water, splash!\nWash your hands, quick as a flash!\nWindow, window, open wide!\nSix, seven, eight, ten, come inside!",
+   "text": "water, splash!\nWash your hands, quick as a flash!\nWindow, window, open wide!\nSix, seven, eight, ten, come inside!",
    "voice": "narrator",
    "speed": 0.72,
-   "pause": 0.8
+   "pause": 0.8,
+   "sound": "w",
+   "soundLines": [
+    [
+     0,
+     2
+    ]
+   ]
   }
  ]
 }

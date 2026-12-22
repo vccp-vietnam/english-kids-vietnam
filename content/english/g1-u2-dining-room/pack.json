@@ -331,10 +331,11 @@
   },
   {
    "file": "audio/ps-cup.mp3",
-   "text": "[c](/kə/).\n[c](/kə/).\ncup.",
+   "text": "cup.",
    "voice": "narrator",
    "speed": 0.72,
-   "pause": 0.45
+   "pause": 0.45,
+   "sound": "c"
   },
   {
    "file": "audio/s1.mp3",
@@ -464,10 +465,29 @@
   },
   {
    "file": "audio/chant.mp3",
-   "text": "[C](/kə/), [c](/kə/), cat, sit on the mat!\n[C](/kə/), [c](/kə/), cake, look at that!\n[C](/kə/), [c](/kə/), cup, drink it up!\n[C](/kə/), [c](/kə/), car, drive it far!",
+   "text": "cat, sit on the mat!\ncake, look at that!\ncup, drink it up!\ncar, drive it far!",
    "voice": "narrator",
    "speed": 0.72,
-   "pause": 0.8
+   "pause": 0.8,
+   "sound": "c",
+   "soundLines": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ]
   }
  ]
 }
