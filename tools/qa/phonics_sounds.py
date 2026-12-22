@@ -64,7 +64,8 @@ def f1_median(x):
 # (độ dài tối thiểu, tối đa) giây của âm khi đọc riêng
 LEN = {'s': (0.5, 1.0), 't': (0.04, 0.2), 'p': (0.04, 0.2), 'a': (0.3, 0.9), 'i': (0.3, 0.9), 'n': (0.3, 0.9),
        'm': (0.3, 0.9), 'o': (0.3, 0.9), 'd': (0.06, 0.2), 'g': (0.06, 0.2), 'c': (0.03, 0.2), 'k': (0.03, 0.2),
-       'f': (0.2, 1.0), 'h': (0.2, 0.9), 'b': (0.06, 0.2), 'e': (0.3, 0.9), 'u': (0.3, 0.9), 'r': (0.2, 0.9), 'l': (0.25, 0.9)}
+       'f': (0.2, 1.0), 'h': (0.2, 0.9), 'b': (0.06, 0.2), 'e': (0.3, 0.9), 'u': (0.3, 0.9), 'r': (0.2, 0.9), 'l': (0.25, 0.9),
+       'z': (0.25, 0.9), 'v': (0.25, 0.9), 'w': (0.25, 0.9), 'y': (0.25, 0.9), 'j': (0.05, 0.25), 'x': (0.06, 0.25), 'q': (0.05, 0.3)}
 
 
 def check(l, f):
@@ -84,7 +85,13 @@ def check(l, f):
     P = np.pad(P, (0, len(A) - len(P)), constant_values=0)
     voiced = (P > 0.6) & (A[:, 0] > 0.03)             # có giọng: tuần hoàn rõ
     noisy = (P < 0.5) & (A[:, 0] > 0.02) & (A[:, 2] > (0.15 if l == 'p' else 0.5))  # tiếng xì / bật hơi: không tuần hoàn
-    if l in 'stpdgckfhb':
+    if l in 'zv':   # xì có giọng: vừa có đoạn tuần hoàn vừa có tiếng xì
+        weak = ((P > 0.35) & (A[:, 0] > 0.03)).mean()
+        if weak < 0.15: e.append(f'{l}: gần như không có giọng ({weak:.0%})')
+        if (A[:, 2] > 0.3).mean() < 0.3: e.append(f'{l}: thiếu tiếng xì')
+    elif l in 'jxq':  # bật/xì ngắn
+        if (A[:, 2] > 0.3).mean() < 0.3: e.append(f'{l}: thiếu tiếng bật/xì (tần cao)')
+    elif l in 'stpdgckfhb':
         if voiced[:max(1, len(A))].mean() > (0.9 if l in 'dgb' else 0.1): e.append(f'{l}: có đoạn có giọng ({voiced.mean():.0%} khung): máy thêm nguyên âm → nghe "ơ/ét"')
         if noisy.mean() < (0.15 if l in 'dgb' else 0.5 if l == 'h' else 0.7): e.append(f'{l}: chỉ {noisy.mean():.0%} khung là tiếng xì/bật hơi, phải ≥{0.15 if l in "dgb" else 0.5 if l == "h" else 0.7:.0%}')
     else:
@@ -104,7 +111,7 @@ def check(l, f):
 def check_all(audio_dir, letters='satpin'):
     bad = []
     for l in letters:
-        f = os.path.join(audio_dir, f's-{l}.mp3')
+        f = os.path.join(audio_dir, 's-qu.mp3' if l == 'q' else f's-{l}.mp3')
         bad += check(l, f) if os.path.exists(f) else [f'{l}: thiếu file']
     return bad
 

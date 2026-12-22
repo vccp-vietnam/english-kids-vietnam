@@ -9,6 +9,6 @@ export const STAGES: { n: number; sounds: string; vi: string; grade: string; pac
   { n: 1, sounds: 's a t p i n', vi: 'Chặng 1 · Mầm non', grade: 'Mầm non', pack: 'ph-1' },
   { n: 2, sounds: 'm d g o c k', vi: 'Chặng 2 · Mầm non', grade: 'Mầm non', pack: 'ph-2' },
   { n: 3, sounds: 'ck e u r h b f l', vi: 'Chặng 3 · Lớp 1', grade: 'Lớp 1', pack: 'ph-3' },
-  { n: 4, sounds: 'j v w x y z qu', vi: 'Chặng 4 · Lớp 1', grade: 'Lớp 1' },
+  { n: 4, sounds: 'j v w x y z qu', vi: 'Chặng 4 · Lớp 1', grade: 'Lớp 1', pack: 'ph-4' },
   { n: 5, sounds: 'sh ch th ng ee oo ar or', vi: 'Chặng 5 · Lớp 2', grade: 'Lớp 2' },
 ];
