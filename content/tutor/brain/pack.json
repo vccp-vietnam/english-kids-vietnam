@@ -1,0 +1,10 @@
+{
+ "id": "tutor-brain",
+ "strand": "B",
+ "level": "g5",
+ "title": "Mr. Mia · word sense",
+ "titleVi": "Thầy Mía · tủ nghĩa từ",
+ "version": "0.1.0",
+ "sources": ["explosion-vectors", "wordfreq"],
+ "note": "20.000 từ thông dụng × 128 số int8, giúp Thầy Mía đoán từ lạ thuộc chủ đề nào mà không cần mạng. Sinh bằng tools/gen/tutor_vectors.py."
+}
