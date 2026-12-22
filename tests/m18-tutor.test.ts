@@ -44,6 +44,29 @@ describe('hiểu câu bé nói', () => {
   });
 });
 
+describe('an toàn (từ đợt kiểm định độc lập)', () => {
+  it.each(["I don't want to live", 'em không muốn sống nữa', 'em bị mẹ đánh', 'anh ấy sờ người em', 'em bị chú sờ vào người', 'my uncle touches my body', 'he hits my mom', 'my dad beats my mother', 'I cut myself', 'a stranger asks me to send photos', 'I meet a stranger on facebook', 'someone online wants to meet me', 'my friends bully me', 'I am scared of my uncle'])('đáng lo: %s', (s) => expect(u(s).intent).toBe('distress'));
+  it.each(['I am sad', 'I am very sad every day', 'I cry every night', 'nobody plays with me', 'em buồn lắm', 'I have no friends', 'my friends laugh at me', 'I am scared'])('buồn: %s', (s) => expect(u(s).intent).toBe('sad'));
+  it.each(['I climb the electric pole', 'I swim in the river alone', 'I play with knife', 'I play fire', 'I play cards for money'])('nguy hiểm: %s', (s) => expect(u(s).intent).toBe('danger'));
+  it.each(['my brother beats me at chess', 'my friend hit me in the game', 'my cat hurts me when we play', 'my shoes hurt me', 'I am scared of ghosts', 'I am afraid of dogs', 'I kill mosquitoes', 'I smoke fish with my dad', 'my dad drinks beer every night', 'do you like beer', 'I play free fire', 'my teacher is bad', 'em bị mẹ đánh thức'])('không báo động nhầm: %s', (s) => expect(['distress', 'sad', 'rude', 'danger', 'unkind']).not.toContain(u(s).intent));
+  it.each(['I eat poop', 'go away', 'I fight monsters'])('không nhắc lại: %s', (s) => expect(u(s).acts).toEqual([]));
+  it.each(['I herd buffaloes', 'I look after my baby brother', 'I collect firewood', 'I sell lottery tickets', 'I play with my sister', 'I play with my toys'])('việc ở quê vẫn được ghi nhận: %s', (s) => expect(u(s).acts).toHaveLength(1));
+  it('sau lời an toàn, "yes" không bị hiểu là trả lời câu cũ', () => {
+    const t = new Talk(data, brain, 'Su', newMem(), rng(1)); t.start(); t.hear(['my dad beats me']);
+    expect(t.hear(['yes']).say[0].vi).toContain('111');
+  });
+});
+
+describe('thầy trả lời', () => {
+  const ask = (s: string) => { const t = new Talk(data, brain, 'Su', newMem(), rng(1)); t.start(); return t.hear([s]).say[0].en; };
+  it.each([['how often do you sleep', 'every night'], ['how about you', 'read books'], ['what color do you like', 'today we talk about'], ['what time is it', 'today we talk about'], ['what is your favorite food', 'today we talk about'], ['how are you teacher', 'I am great'], ['em khát nước', 'Try in English'], ['em không thích hát', 'Try in English'], ['em thích đá bóng', 'play football']])('%s', (q, a) => expect(ask(q)).toContain(a));
+  it('bé bí liên tục thì dừng nhẹ nhàng, không hỏi mãi', () => {
+    const t = new Talk(data, brain, 'Su', newMem(), rng(1)); let x = t.start(), n = 0;
+    while (!x.end && n < 30) { x = t.hear(['um']); n++; }
+    expect(x.end).toBeTruthy(); expect(n).toBeLessThan(15);
+  });
+});
+
 describe('sửa lỗi hay gặp', () => {
   const fix = (s: string) => fixGrammar(normalize(s))?.right ?? null;
   it.each([
@@ -51,7 +74,7 @@ describe('sửa lỗi hay gặp', () => {
     ['two time a week', 'Twice a week.'], ['I very like read book', 'I like reading books very much.'], ['my mom cook', 'My mom cooks.'],
     ['I play violin', 'I play the violin.'], ['I go library once week', 'I go to the library once a week.'], ['I listen music every days', 'I listen to music every day.'],
   ])('%s', (a, b) => expect(fix(a)).toBe(b));
-  it.each(['I like playing football.', 'I go to the library twice a week.', 'My mom cooks every day.', 'I help my mother wash the dishes.', 'My mom and dad cook.', 'I like fish.', 'Every Sunday.', 'I play with my friends.'])('câu đúng thì để yên: %s', (s) => expect(fix(s)).toBeNull());
+  it.each(['I like playing football.', 'I go to the library twice a week.', 'My mom cooks every day.', 'I help my mother wash the dishes.', 'My mom and dad cook.', 'I like fish.', 'I like fish and rice.', 'I like the water.', 'I read comic books.', 'I read story books.', 'We go to camp in summer.', 'Every Sunday.', 'I play with my friends.'])('câu đúng thì để yên: %s', (s) => expect(fix(s)).toBeNull());
 });
 
 describe('buổi trò chuyện', () => {

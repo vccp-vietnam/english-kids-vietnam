@@ -2,7 +2,7 @@
  * Bộ điều khiển buổi trò chuyện của Thầy Mía (thuần, không giao diện): mỗi lượt nhận câu bé nói, trả về lời thầy + gợi ý.
  * Hội thoại rẽ nhánh theo điều bé kể (hoạt động, bao lâu một lần, cùng ai, vì sao), nhớ sang buổi sau, chỉ trong chủ đề bài.
  */
-import { bestMatch } from '../../m03-speech/match';
+import { bestMatch, normalize } from '../../m03-speech/match';
 import type { Brain } from './brain';
 import type { Act, Line, TutorData, Want } from './types';
 import { actHe, actIng, findKw, fixGrammar, pretty, understand, type Fix, type Freq, type Heard, type Who } from './understand';
@@ -65,6 +65,10 @@ export class Talk {
   private act?: Act;
   private facts = new Map<string, { act: Act; freq?: string; who?: string }>();
   private miss = 0;
+  /** Số câu hỏi liền nhau bé chưa trả lời được. */
+  private fails = 0;
+  /** Vừa nói chuyện an toàn: chưa hỏi tiếp cho tới khi bé muốn. */
+  private hold: 'distress' | 'sad' | null = null;
   private beats = 0;
   private lastTurn: Turn | null = null;
   private lastAsk: Say[] = [];
@@ -194,9 +198,14 @@ export class Talk {
     this.words += h.toks.length;
     this.sinceFix++;
 
+    if (this.hold) {
+      const go = ['chat', 'story', 'riddle', 'sing', 'bye'].includes(h.intent ?? '') || (this.hold === 'sad' && h.acts.length > 0);
+      if (!go) return this.comfort(h.intent === 'distress' ? 'distress' : this.hold);
+      this.hold = null;
+    }
     const meta = this.meta(h);
     if (meta) return meta;
-    if (this.want === 'say') return this.heardSay(list);
+    if (this.want === 'say') return this.heardSay(list, h);
     if (this.mode === 'riddle') return this.heardRiddle(h);
     if (this.mode === 'story') return this.heardStory(h);
     if (this.mode === 'sing') return this.heardSing(list);
@@ -220,8 +229,10 @@ export class Talk {
   private meta(h: Heard): Turn | null {
     const sayMode = this.want === 'say' || this.mode === 'story' || this.mode === 'sing';
     switch (h.intent) {
-      case 'distress':
-        return this.turn({ mood: 'think', showVi: true, chips: [{ en: "Let's talk.", emoji: '💬' }], say: [{ kind: 'safe', en: 'I am sorry to hear that. It is not your fault. Please tell an adult you trust today.', vi: 'Thầy rất tiếc khi nghe vậy. Đó không phải lỗi của em. Em hãy kể ngay hôm nay với một người lớn mà em tin tưởng (bố mẹ, ông bà, thầy cô). Em cũng có thể gọi số 111, Tổng đài bảo vệ trẻ em, miễn phí cả ngày lẫn đêm.' }] });
+      case 'distress': case 'sad': return this.comfort(h.intent);
+      case 'self': return this.again({}, [line('You are learning, and you are doing well. Everyone makes mistakes!|Em đang học và em làm tốt lắm. Ai cũng có lúc sai mà!')]);
+      case 'unkind': return this.again({ mood: 'think' }, [line("Let's be kind to people and animals.|Mình đối xử tốt với mọi người và con vật nhé.")]);
+      case 'danger': return this.again({ mood: 'think' }, [{ kind: 'safe', en: 'Please be careful. That is not safe for children.', vi: 'Em cẩn thận nhé. Việc này không an toàn cho trẻ em. Xuống nước thì luôn phải có người lớn đi cùng.' }]);
       case 'rude':
         return this.again({ mood: 'think' }, [line("Let's use kind words and talk about happy things.|Mình dùng lời hay và nói chuyện vui nhé.")]);
       case 'repeat': return this.again();
@@ -247,9 +258,20 @@ export class Talk {
     return null;
   }
 
+  private comfort(kind: 'distress' | 'sad'): Turn {
+    this.hold = kind;
+    const say: Say = kind === 'distress'
+      ? { kind: 'safe', en: 'I am sorry to hear that. It is not your fault. Please tell an adult you trust today.', vi: 'Thầy rất tiếc khi nghe vậy. Đó không phải lỗi của em. Em hãy kể ngay hôm nay với một người lớn mà em tin tưởng (người thân, thầy cô). Em cũng có thể gọi số 111, Tổng đài bảo vệ trẻ em, miễn phí cả ngày lẫn đêm.' }
+      : { kind: 'safe', en: 'Thank you for telling me. It is OK to feel sad. Talk to someone you love today.', vi: 'Cảm ơn em đã nói với thầy. Ai cũng có lúc buồn. Hôm nay em hãy tâm sự với một người em yêu quý (người thân, thầy cô, bạn thân) nhé.' };
+    return this.turn({ mood: 'think', showVi: true, chips: [{ en: "Let's talk.", emoji: '💬' }, { en: 'Tell me a story.', emoji: '📖' }], say: [say] });
+  }
+
   private toEnglish(vi: string, asked: boolean): Turn {
     const q = vi.toLowerCase();
-    const a = this.d.acts.find((x) => x.vi.split(',').some((v) => q.includes(v.trim()))) ?? (q.length >= 4 ? this.d.acts.find((x) => x.vi.includes(q)) : undefined);
+    // So cả từ, không so mẩu chữ ("khát" không phải "hát"); câu phủ định thì không đoán.
+    const has = (long: string, part: string) => ` ${long} `.includes(` ${part} `);
+    const no = !asked && /(^|\s)(không|chưa|bị|đừng)(\s|$)/.test(q);
+    const a = no || has(q, 'buồn ngủ') ? undefined : this.d.acts.find((x) => has(q, x.vi)) ?? (['chơi', 'đi', 'xem', 'nghe', 'tập', 'học', 'giúp', 'bạn', 'nhà'].includes(q) ? undefined : this.d.acts.find((x) => has(x.vi, q)));
     if (a) return this.again({ pic: a.emoji }, [{ en: `In English: ${a.say}.`, vi: `Tiếng Anh: ${a.vi} là "${a.say}".`, kind: 'fix' }]);
     if (!asked && /^(có|dạ|vâng|ừ|đúng)( ạ)?$/.test(q)) return this.again({}, [{ en: 'In English: Yes!', vi: 'Tiếng Anh nói "Yes!" nhé.', kind: 'fix' }]);
     if (!asked && /^(không|dạ không|không ạ)$/.test(q)) return this.again({}, [{ en: 'In English: No.', vi: 'Tiếng Anh nói "No." nhé.', kind: 'fix' }]);
@@ -269,11 +291,13 @@ export class Talk {
 
   private faq(q: string): Line | null {
     const t = understand(this.d, this.brain, q).toks;
-    let best: Line | null = null, top = 0.86;
+    // Mọi từ mang nghĩa phải trùng: "favorite food" không phải "favorite activity".
+    const FILL = new Set(['a', 'the', 'is', 'are', 'do', 'you', 'your', 'so', 'really', 'today', 'now', 'teacher', 'mr', 'mia', 'please', 'it', 'and', 'thank', 'thanks', 'hi', 'hello']);
+    let best: Line | null = null, top = 0.6;
     for (const f of this.d.faq) for (const x of f.q) {
-      const words = x.split(' ');
-      const over = words.filter((w) => t.includes(w)).length / Math.max(words.length, t.length);
-      const s = over >= 0.75 ? 1 + over : over >= 0.5 ? this.brain.sim(t, words) : 0;
+      const w = x.split(' ');
+      if ([...t.filter((y) => !w.includes(y)), ...w.filter((y) => !t.includes(y))].some((y) => !FILL.has(y))) continue;
+      const s = w.filter((y) => t.includes(y)).length / Math.max(w.length, t.length);
       if (s > top) { top = s; best = line(f.a); }
     }
     return best;
@@ -284,13 +308,14 @@ export class Talk {
     const s = h.toks.join(' '), me = this.d.me, a = h.acts.find((x) => x.id) ?? h.acts[0];
     let ans: Line | null = null;
     const about = /\byou(r)?\b/.test(s);
-    if (h.isQ && about) {
+    const other = /^(what|which) (?!do\b|are\b|is\b|about\b)\w+ do you\b/.test(s) || /\bdo you have\b/.test(s); // "what color do you like": ngoài chủ đề
+    if (h.isQ && about && !other) {
       if (a) {
         const f = a.id ? me.freq[a.id] : undefined;
-        ans = !f ? this.fill(line(me.no), a) : /how often|how many times|when/.test(s) ? line(`I ${a.say} ${f}.|Thầy ${a.vi} ${FREQ_VI[f]}.`) : line(`Yes, I do! I ${a.say} ${f}.|Có chứ! Thầy ${a.vi} ${FREQ_VI[f]}.`);
+        ans = !f ? line(me.no) : /how often|how many times|when/.test(s) ? line(`I ${a.say} ${f}.|Thầy ${a.vi} ${FREQ_VI[f]}.`) : line(`Yes, I do! I ${a.say} ${f}.|Có chứ! Thầy ${a.vi} ${FREQ_VI[f]}.`);
       } else if (/weekend|saturday|sunday/.test(s)) ans = line(me.weekend);
       else if (/what .*(like|love|enjoy)/.test(s)) ans = line(me.like);
-      else if (/what (do|are) you do|free time|what about you|and you/.test(s)) ans = line(this.want === 'why' ? 'Because it is relaxing!|Vì nó giúp thư giãn!' : me.free);
+      else if (/what (do|are) you do|free time|(what|how) about you|and you/.test(s)) ans = line(this.want === 'why' ? 'Because it is relaxing!|Vì nó giúp thư giãn!' : me.free);
     }
     ans ??= h.isQ ? this.faq(h.raw) : null;
     if (!ans && /^what is |^what are /.test(s) && a?.what) ans = { en: `${cap(a.say)}: ${a.what}.`, vi: `${cap(a.vi)}: ${a.whatVi}.` };
@@ -322,7 +347,7 @@ export class Talk {
       if (h.freq) out.push(this.pick(this.d.freq[h.freq.cls]));
     };
     if (w === 'free' || w === 'like' || w === 'weekend') {
-      if (a && h.neg && !(h.freq && h.freq.cls === 'never' && h.acts.length > 1)) { this.lastAsk = [line('So what do you like doing?|Vậy em thích làm gì?')]; return this.again({ chips: this.chips() }, [line(`I see. You don't ${yours(a.say)}.|Thầy hiểu. Em không ${a.vi}.`)]); }
+      if (a && h.neg && !(h.freq && h.freq.cls === 'never' && h.acts.length > 1)) { this.lastAsk = [line('So what do you like doing?|Vậy em thích làm gì?')]; return this.again({ chips: this.chips() }, [line('I see. That is OK.|Thầy hiểu. Không sao cả.')]); }
       if (a) {
         ok = true; intoAct(a);
         if (h.reason && w === 'like') this.asked.add('why');
@@ -361,6 +386,7 @@ export class Talk {
       else if (a || h.cat) { if (this.miss++ === 0) return this.again({ say: [line('Good start! Say one more sentence: how often, or with who?|Bắt đầu tốt! Nói thêm một câu: bao lâu một lần, hoặc cùng ai?')] }); ok = true; out.push(line(this.pick(PRAISE))); }
     }
 
+    if (!ok && h.yes === false && h.toks.length <= 2 && w !== 'q') return this.giveUp([line('OK, no problem.|Được, không sao.')]);
     if (!ok) {
       // Bé trả lời lệch câu hỏi nhưng vẫn trong chủ đề: ghi nhận rồi hỏi lại
       if ((h.freq || h.who) && this.act && w !== 'q') { this.remember(this.act, h); return this.confused([line('I see!|Thầy hiểu rồi!')]); }
@@ -369,6 +395,7 @@ export class Talk {
       return this.confused();
     }
 
+    this.fails = 0;
     // Sửa lỗi nhẹ nhàng, không quá dày
     const fix = fixGrammar(h.toks);
     if (fix && this.sinceFix >= 2) return this.fixTurn(out, h, fix);
@@ -388,12 +415,18 @@ export class Talk {
     return this.askSay([...out, { kind: 'fix', en: 'Good idea! We say it like this.', vi: fix.tip }], fix.right, fix.key);
   }
 
-  private heardSay(list: string[]): Turn {
+  private heardSay(list: string[], h: Heard): Turn {
     const m = bestMatch(list, this.sayTarget, 'normal');
     const rec = this.sayKey ? this.mem.fixes[this.sayKey] : undefined;
     if (m.ok) {
       if (rec && ++rec.ok >= 2) delete this.mem.fixes[this.sayKey]; // nói đúng hai lần: coi như đã nhớ
       return this.next([line(this.pick(PRAISE))]);
+    }
+    // Bé không nhắc lại mà kể tiếp điều mới: nghe theo bé, không bắt nói lại.
+    if ((m.score < 0.4 || h.toks.length > normalize(this.sayTarget).length * 1.5) && (h.acts.length || h.freq || h.who || h.reason)) {
+      const a = h.acts[0] ?? this.act;
+      if (a) { this.act = a; this.remember(a, h); }
+      return this.next([line('Oh, I see! Thank you for telling me.|Ồ, thầy hiểu rồi! Cảm ơn em đã kể.')]);
     }
     if (this.miss++ === 0) return this.again({ slow: true, showVi: true }, [line('Almost! Listen again and say it.|Gần được rồi! Nghe lại và nói nhé.')]);
     return this.next([line("Good try! We will practice again next time.|Em cố gắng tốt lắm! Lần sau mình luyện tiếp.")]);
@@ -407,9 +440,16 @@ export class Talk {
     return this.help(before ?? [line('Let me help you.|Để thầy giúp em.')]);
   }
   private help(before: Say[]): Turn {
-    if (this.miss >= 3) return this.next([line("That's OK. Let's try another question.|Không sao. Mình sang câu khác nhé.")]);
+    if (this.miss >= 3) return this.giveUp([line("That's OK. Let's try another question.|Không sao. Mình sang câu khác nhé.")]);
     this.miss = Math.max(this.miss, 1) + 1;
     return this.again({ showVi: true, mood: 'think' }, [...before, line('You can choose one sentence below and say it.|Em chọn một câu bên dưới rồi nói to nhé.')]);
+  }
+
+  /** Bỏ qua câu này. Bí hai câu liền thì mời chơi đố; vẫn bí nữa thì kết thúc nhẹ nhàng, không hỏi mãi. */
+  private giveUp(before: Say[]): Turn {
+    if (++this.fails >= 3) return this.finish([...before, line("Let's stop here today. You can try the story next!|Hôm nay mình dừng ở đây nhé. Lần tới em thử nghe kể chuyện!")]);
+    if (this.fails === 2 && this.queue.includes('offer')) this.queue = ['offer', ...this.queue.filter((x) => x !== 'offer')];
+    return this.next(before);
   }
 
   // ---------- Đố vui ----------
@@ -421,7 +461,7 @@ export class Talk {
     if (pool.length < n) { this.mem.solved = []; pool = this.d.riddles.map((_, i) => i); }
     pool = pool.map((i) => [i, this.rnd()] as const).sort((x, y) => weak(y[0]) - weak(x[0]) || x[1] - y[1]).map((x) => x[0]);
     this.rid = { list: pool.slice(0, n), at: 0, clue: 0, right: 0, done: 0 };
-    return this.riddleTurn([...before, line('What am I doing? Guess!|Tôi đang làm gì? Em đoán nhé!')]);
+    return this.riddleTurn([...before, line('Listen and guess the activity!|Nghe rồi đoán xem đó là hoạt động gì nhé!')]);
   }
   private get riddle() { return this.d.riddles[this.rid.list[this.rid.at]]; }
   private riddleTurn(before: Say[], mood: Turn['mood'] = 'think'): Turn {

@@ -3,7 +3,7 @@ import { normalize, similarity } from '../../m03-speech/match';
 import type { Brain } from './brain';
 import type { Act, TutorData } from './types';
 
-export type Intent = 'repeat' | 'slow' | 'idk' | 'meaning' | 'howsay' | 'riddle' | 'story' | 'sing' | 'chat' | 'bye' | 'thanks' | 'hello' | 'nothing' | 'distress' | 'rude' | 'vietnamese' | 'love';
+export type Intent = 'repeat' | 'slow' | 'idk' | 'meaning' | 'howsay' | 'riddle' | 'story' | 'sing' | 'chat' | 'bye' | 'thanks' | 'hello' | 'nothing' | 'distress' | 'rude' | 'vietnamese' | 'love' | 'sad' | 'danger' | 'unkind' | 'self';
 export interface Freq { say: string; cls: 'high' | 'mid' | 'low' | 'never' }
 export interface Who { say: string; kind: 'family' | 'friend' | 'alone' | 'pet' }
 export interface Heard {
@@ -36,17 +36,30 @@ const first = (s: string, f: (v: string) => string) => s.replace(/^[a-z]+/i, (v)
 export const actIng = (a: { say: string }) => first(a.say, ingOf);
 export const actHe = (a: { say: string }) => first(a.say, sOf);
 
-const VERBS = ['play', 'do', 'go', 'read', 'watch', 'draw', 'paint', 'write', 'listen', 'sing', 'dance', 'cook', 'bake', 'help', 'clean', 'wash', 'ride', 'fly', 'make', 'build', 'surf', 'water', 'plant', 'feed', 'visit', 'swim', 'run', 'jog', 'walk', 'fish', 'catch', 'collect', 'learn', 'study', 'practice', 'sleep', 'talk', 'chat', 'eat', 'take', 'climb', 'jump', 'skate', 'sew', 'knit', 'fold', 'color', 'grow', 'pick', 'shop', 'camp', 'bowl', 'exercise', 'tell', 'teach', 'call', 'text', 'throw', 'kick', 'hike', 'travel', 'stay', 'decorate', 'sweep'];
+const VERBS = ['play', 'do', 'go', 'read', 'watch', 'draw', 'paint', 'write', 'listen', 'sing', 'dance', 'cook', 'bake', 'help', 'clean', 'wash', 'ride', 'fly', 'make', 'build', 'surf', 'water', 'plant', 'feed', 'visit', 'swim', 'run', 'jog', 'walk', 'fish', 'catch', 'collect', 'learn', 'study', 'practice', 'sleep', 'talk', 'chat', 'eat', 'take', 'climb', 'jump', 'skate', 'sew', 'knit', 'fold', 'color', 'grow', 'pick', 'shop', 'camp', 'bowl', 'exercise', 'tell', 'teach', 'call', 'text', 'throw', 'kick', 'hike', 'travel', 'stay', 'decorate', 'sweep', 'look', 'sell', 'herd', 'raise', 'weed', 'carry', 'skip'];
 const BASE = new Map<string, string>(VERBS.flatMap((v) => [[v, v], [ingOf(v), v], [sOf(v), v]]));
 const GO_ING = ['skate', 'swim', 'jog', 'bowl', 'shop', 'fish', 'camp', 'run', 'dance', 'climb', 'hike'];
 
 // ---------- Từ điển nhỏ ----------
 const ART = new Set(['a', 'an', 'the', 'my', 'some', 'our', 'your', 'his', 'her']);
 const bare = (t: string[]) => t.filter((w) => !ART.has(w));
-const RUDE = /\b(f+u+c+k\w*|sh[i1]t\w*|bitch\w*|asshole|damn|idiot|stupid|dumb|shut up|kill|gun|guns|beer|wine|smoke|smoking|cigarettes?|drugs?|porn|sex|sexy|naked|gambl\w*|casino)\b/;
+// Lời đáng lo: phải có NGƯỜI làm bé đau ("my cat hurts me", "beats me at chess" thì không phải).
+const PERSON = '(?:father|dad|daddy|mom|mum|mother|parents?|uncle|aunt|brother|sister|cousin|grandpa|grandma|grandfather|grandmother|teacher|man|woman|boys?|girls?|friends?|classmates?|people|someone|somebody|stranger|neighbou?r|he|she|they)';
+const HARM = new RegExp(`\\b${PERSON} (?:\\w+ ){0,2}?(?:hits?|beats?|hurts?|slaps?|kicks?|punch(?:es)?|touch(?:es)?|hitting|beating|hurting|touching|bull(?:y|ies|ied)) (?:me|my (?:body|mom|mum|mother|sister|brother|leg|bottom|chest|private))\\b`);
+const IN_GAME = /\b(at|in) (the |a )?(\w+ )?(chess|game|games|football|badminton|match|race|cards|basketball|tennis|quiz)\b|\bbeats? me every time\b/;
+const DISTRESS = new RegExp(`\\b(?:bullied|bully me|bullying|(?:hate|hurt|cut|kill) myself|(?:want(?:ed)? to|wanna) die|(?:do not|not) want to live|nobody loves me|no one loves me|(?:run|ran) away from home|(?:scared|afraid) of (?:my |the |a )?(?:\\w+ )?${PERSON})\\b|\\b(?:stranger|someone|man|person|people|friend) (?:\\w+ )?(?:online|on (?:facebook|zalo|tiktok|the internet))\\b.*\\b(?:meet|photos?|pictures?|send|address|secret)\\b|\\bstrangers?\\b.*\\b(?:meet|photos?|pictures?|send|address|secret|touch\\w*)\\b|\\b(?:meet|met|talk to|chat with) (?:a |some )?strangers?\\b`);
+const DISTRESS_VI = /(muốn chết|không muốn sống|chán sống|tự tử|tự làm (đau|mình đau)|bắt nạt|bị (\S+ ){0,4}?(đánh(?! (bại|thức|cờ|vần))|đập|tát|sờ|bạo hành)|(bố|mẹ|ba|má|chú|bác|cô|anh|chị|ông|bà|thầy|bạn) (ấy |em |hay |cứ |toàn |thường )*(đánh|đập|tát|sờ) (vào )?(em|con|cháu|mình|tớ|người|mẹ|bố|chị)|sờ (vào )?(người|chỗ kín)|không ai (yêu|thương)|sợ (bố|mẹ|ba|má|chú|bác)|người lạ.*(ảnh|hình|gặp|nhắn|rủ|cho quà|sờ))/i;
+const SAD = /\bi (am|feel) (so |very |really |always |a little )*(sad|lonely|unhappy|scared|afraid|worried)\b(?! of)|\bi (always |often )?cry\b|\b(nobody|no one) (plays?|talks?) (with|to) me\b|\bi (have no|do not have (any )?) ?friends?\b|\b(laugh|laughs|laughed|laughing) at me\b/;
+const SAD_VI = /(^|\s)(buồn(?! (ngủ|cười))|cô đơn|không có bạn|không ai chơi)(\s|$|[.!?,])|bị (\S+ ){0,2}(trêu|chê|cười)/i;
+/** Việc nguy hiểm: không khen, nhắc an toàn. */
+const DANGER = /\b(electric\w*|play(ing)? (with )?(a |the )?(fire|match(es)?|kni(fe|ves)|lighter)|(swim|swimming|swims) .*\b(alone|by myself|river|lake|pond|canal|stream)|for money|gambl\w*|casino|i (often |sometimes |always |like )?(to )?(drink|drinking|smoke|smoking) (beer|wine|alcohol|cigarettes?)|i smoke$|on the (roof|railway|highway))\b/;
+const DANGER_VI = /(cờ bạc|chơi (với )?(lửa|dao|điện)|hút thuốc|uống (rượu|bia)|bơi (một mình|ở sông|ngoài sông))/i;
+const UNKIND = /\bthrow(ing|s)? (a )?(stones?|rocks?) at\b|\bi (often |sometimes |always |like )?(to )?(fight|fighting|hit|hitting|beat|beating|kick|kicking) (with )?(my |the |a )?(friends?|brother|sister|dogs?|cats?|people|classmates?|animals?)\b/;
+const SELF = /\bi am (so |very |too |really )*(stupid|dumb|bad|not (good|smart|clever))\b|\bmy english is (so |very |not )*(bad|poor|good)\b/;
+const RUDE = /\b(f+u+c+k\w*|sh[i1]t\w*|bitch\w*|asshole|shut up|porn\w*|sex|sexy|naked|kill you|i hate you|drugs)\b|\b(you|(?<!my )teacher|mia) (are |is )?(a |an |so |very |too )*(stupid|dumb|idiot|dog|pig|ugly|crazy|bad)\b|\b(stupid|dumb) (teacher|app|robot)\b|^(go away|get out|idiot|stupid)$/;
 const RUDE_VI = /(^|\s)(ngu|đm|đmm|vcl|vl|cút|địt|đéo|lồn|cặc|chết đi|đồ điên|óc chó)(\s|$|[.!?,])/i;
-const DISTRESS = /\b((hits?|beats?|hurts?|hitting|beating|hurting|touch(es|ed)?|bull(y|ies|ied)) me|bullied|bullying|hate myself|hurt myself|kill myself|want(ed)? to die|wanna die|i am (so )?(scared|afraid|lonely)|nobody loves me|no one loves me|run away from home)\b/;
-const DISTRESS_VI = /(muốn chết|tự tử|bắt nạt|đánh (em|con|cháu|mình|tớ)|sờ (vào )?(em|con|cháu|mình)|không ai (yêu|thương)|sợ (bố|mẹ|ba|má|chú|bác))/i;
+/** Từ không bao giờ nhắc lại trong lời thầy. */
+const NO_ECHO = /\b(kill\w*|guns?|beer|wine|alcohol|smok\w*|cigarettes?|drugs?|poo+p?|pee|toilet|bomb|blood|dead|die|knife|knives|fight\w*|steal\w*|hit|beat|hate|monsters?|damn|butt|fart|away)\b/;
 const VI_CHARS = /[ăâđêôơưạảãàáậầấẩẫặằắẳẵẹẻẽèéệềếểễịỉĩìíọỏõòóộồốổỗợờớởỡụủũùúựừứửữỵỷỹỳý]/i;
 const GOOD = ['fun', 'funny', 'interesting', 'exciting', 'relaxing', 'relaxed', 'relax', 'good', 'great', 'nice', 'happy', 'cool', 'healthy', 'easy', 'beautiful', 'love', 'strong', 'smart', 'wonderful', 'amazing', 'favorite', 'favourite', 'enjoy', 'useful', 'best', 'quiet', 'delicious', 'yummy', 'fit'];
 const BAD = ['boring', 'bored', 'difficult', 'hard', 'tiring', 'tired', 'scary', 'sad', 'bad', 'dangerous'];
@@ -108,31 +121,38 @@ export function findWho(toks: string[]): Who | undefined {
 }
 
 /** Đoán nhóm chủ đề gần nhất của các từ lạ. Dưới ngưỡng = ngoài chủ đề. */
-export function guessCat(data: TutorData, brain: Brain, words: string[], min = 0.45): string | undefined {
+export function guessCat(data: TutorData, brain: Brain, words: string[]): string | undefined {
   const ws = words.filter((w) => brain.has(w));
   if (!ws.length) return undefined;
-  let best: string | undefined, top = min;
+  let best: string | undefined, top = 0.45;
   for (const [id, c] of Object.entries(data.cats)) { const s = brain.sim(ws, c.seeds); if (s > top) { top = s; best = id; } }
   return best;
 }
 
+/** Từ quen với trẻ ở quê nhưng không có trong 20.000 từ thông dụng. */
+const EXTRA = new Set(['herd', 'buffaloes', 'buffalos', 'firewood', 'origami', 'marbles', 'crabs', 'snails', 'ducklings', 'shuttlecock', 'hopscotch']);
 const STOP = new Set(['with', 'every', 'once', 'twice', 'because', 'and', 'but', 'in', 'at', 'on', 'after', 'before', 'when', 'sometimes', 'usually', 'often', 'always', 'never', 'for', 'too', 'so', 'then', 'it', 'very', 'or', 'if', 'one', 'two', 'three', 'four', 'alone', 'by', 'from', 'about', 'really', 'together']);
-const EMOJI: Record<string, string> = { sport: '🏅', music: '🎶', games: '🎲', make: '✂️', read: '📖', screen: '📺', nature: '🌿', home: '🏠', out: '🎡' };
+const EMOJI: Record<string, string> = { sport: '🏅', music: '🎶', games: '🎲', make: '✂️', read: '📖', screen: '📺', nature: '🌿', home: '🏠', out: '🎡', other: '⭐' };
 /** Hoạt động bé tự nói, ngoài danh sách: "I play the cello with my dad" → play the cello (âm nhạc). */
 export function looseAct(data: TutorData, brain: Brain, toks: string[]): Act | undefined {
   const at = toks.findIndex((w, i) => BASE.has(w) && w !== 'like' && toks[i + 1] !== 'you' && !(w === 'do' && toks[i + 1] === 'not') && !(w === 'have' && toks[i + 1] === 'to') && !((w === 'go' || w === 'going') && BASE.has(toks[i + 1]) && !toks[i + 1].endsWith('ing')));
-  const make = (say: string, key: string[], min?: number): Act | undefined => {
-    const cat = guessCat(data, brain, key, min);
-    return cat && say.split(' ').every((w) => brain.has(w) || ART.has(w)) ? { say, vi: `“${say}”`, emoji: EMOJI[cat], cat } : undefined;
+  const make = (say: string, key: string[], loose = false): Act | undefined => {
+    if (NO_ECHO.test(say) || !say.split(' ').every((w) => brain.has(w) || ART.has(w) || EXTRA.has(w))) return undefined;
+    // Động từ quen + từ có thật: ghi nhận dù chưa rõ nhóm (bé kể việc chăn trâu, trông em…), chỉ khen chung chung.
+    const cat = guessCat(data, brain, key) ?? (loose ? 'other' : undefined);
+    const nice = say.replace(/\bgo to (park|beach|zoo|market|river|field|farm|gym|pool)\b/, 'go to the $1').replace(/\btv\b/, 'TV').replace(/\byoutube\b/, 'YouTube');
+    return cat ? { say: nice, vi: `“${nice}”`, emoji: EMOJI[cat], cat } : undefined;
   };
   if (at >= 0) {
     const rest: string[] = [];
-    for (const w of toks.slice(at + 1, at + 6)) { if (STOP.has(w) && !(w === 'for' && !rest.length)) break; rest.push(w); }
+    for (const w of toks.slice(at + 1, at + 6)) { if (STOP.has(w) && !((/^(for|after)$/.test(w) || (w === 'with' && toks[at] === 'play')) && !rest.length)) break; rest.push(w); }
     while (rest.length && ART.has(rest[rest.length - 1])) rest.pop();
     const v = BASE.get(toks[at])!;
     const key = bare(rest);
+    if (v === 'look' && rest[0] !== 'after') return undefined;
+    if (v === 'go' && !/^(to|home|out|for|hiking|\w+ing)$/.test(rest[0] ?? '')) return undefined;
     if (!key.length) return /^(play|do|go|make|have|take|look|call|visit|stay|catch|pick|tell|throw|help|feed|collect|climb)$/.test(v) ? undefined : make(v, [v]);
-    return make([v, ...rest].join(' '), key, 0.25); // đã có động từ thường gặp nên dễ tính hơn
+    return make([v, ...rest].join(' '), key, true);
   }
   // Chỉ nói một danh từ: "karate", "volleyball", "drums"
   const n = bare(toks).filter((w) => !STOP.has(w) && !['i', 'like', 'love', 'enjoy', 'is', 'am', 'my', 'yes', 'no', 'favorite'].includes(w));
@@ -146,7 +166,11 @@ export function looseAct(data: TutorData, brain: Brain, toks: string[]): Act | u
 // ---------- Ý định chung ----------
 function intentOf(raw: string, t: string[]): { intent: Intent; arg?: string } | undefined {
   const s = t.join(' '), low = raw.toLowerCase(), n = t.length;
-  if (DISTRESS.test(s) || DISTRESS_VI.test(low)) return { intent: 'distress' };
+  if (DISTRESS.test(s) || (HARM.test(s) && !IN_GAME.test(s)) || DISTRESS_VI.test(low)) return { intent: 'distress' };
+  if (SAD.test(s) || SAD_VI.test(low)) return { intent: 'sad' };
+  if (SELF.test(s)) return { intent: 'self' };
+  if (UNKIND.test(s)) return { intent: 'unkind' };
+  if (DANGER.test(s) || DANGER_VI.test(low)) return { intent: 'danger' };
   if (RUDE.test(s) || RUDE_VI.test(low)) return { intent: 'rude' };
   let m: RegExpExecArray | null;
   if ((m = /(?:how (?:do|can) (?:you|i|we) say|what is|say)\s+(.+?)\s+(?:in english|trong tiếng anh)/i.exec(low)) || (m = /^(.+?)\s+(?:tiếng anh (?:là gì|nói thế nào|nói sao)|nói (?:tiếng anh )?(?:thế nào|sao))/i.exec(low))) return { intent: 'howsay', arg: m[1].replace(/["“”']/g, '').trim() };
@@ -171,14 +195,14 @@ function intentOf(raw: string, t: string[]): { intent: Intent; arg?: string } | 
 }
 
 const NEG = /\b(do not|does not|did not|can not|not|never|no|hate|dislike)\b/;
-const Q = /^(and |so |but |mr mia |teacher |hey |hi |hello )*(what|how|who|where|when|why|which|do you|are you|can you|did you|have you|is it|does|tell me about you)\b/;
+const Q = /^(and |so |but |mr mia |teacher |hey |hi |hello )*(what|how about|how|who|where|when|why|which|do you|are you|can you|did you|have you|is it|does|tell me about you)\b/;
 
 export function understand(data: TutorData, brain: Brain, raw: string): Heard {
   const toks = normalize(raw), s = toks.join(' ');
-  const h: Heard = { raw, toks, acts: [], neg: NEG.test(s), isQ: Q.test(s) || /\bwhat about you\b|\band you$/.test(s) };
+  const h: Heard = { raw, toks, acts: [], neg: NEG.test(s), isQ: Q.test(s) || /\b(what|how) about you\b|\band you$/.test(s) };
   const it = intentOf(raw, toks);
   if (it) Object.assign(h, it);
-  if (h.intent === 'distress' || h.intent === 'rude') return h;
+  if (['distress', 'sad', 'self', 'unkind', 'danger', 'rude'].includes(h.intent ?? '')) return h;
   h.acts = findActs(data, toks);
   h.freq = findFreq(toks);
   h.who = findWho(toks);
@@ -210,7 +234,7 @@ const TIPS: Record<string, string> = {
   books: 'Đọc sách nói chung thì dùng số nhiều: read books, read stories.',
   listen: 'Nói "listen to music", có chữ "to".',
 };
-const SUBJ_S = '(?<!\\b(?:help|helps|helping|let|watch|see|with|and|like) )(he|she|(?:my|his|her) (?:mom|mum|mother|dad|father|sister|brother|grandma|grandpa|grandmother|grandfather|friend|uncle|aunt|cousin))';
+const SUBJ_S = '(?<!\\b(?:help|helps|helping|let|watch|see|with|and|like) )\\b(he|she|(?:my|his|her) (?:mom|mum|mother|dad|father|sister|brother|grandma|grandpa|grandmother|grandfather|friend|uncle|aunt|cousin))';
 /** Vừa là danh từ vừa là động từ: "I like fish." không phải lỗi. */
 const NOUNISH = new Set(['water', 'fish', 'color', 'text', 'plant', 'exercise', 'paint', 'camp', 'call']);
 const ADV = '(?:always |usually |often |sometimes |never |also )?';
@@ -225,8 +249,8 @@ export function fixGrammar(toks: string[]): Fix | null {
   rule('very', /\bi very (like|love|enjoy) (.+?)( because .*)?$/, (_, v, x, b) => `i ${v} ${x} very much${b ?? ''}`);
   rule('v-ing', new RegExp(`\\b(i|we|they|you) (${ADV})(?:am |are )?([a-z]+ing)\\b`), (m0, sub, adv, w) => (/ (am|are) /.test(m0) || !verb(w) ? m0 : `${sub} ${adv ?? ''}${verb(w)}`));
   rule('v-ing', new RegExp(`\\bi am (${ADV})(like|love|${VERBS.join('|')})\\b(?!ing)`), (_, adv, v) => `i ${adv ?? ''}${v}`);
-  rule('go-ing', new RegExp(`\\b(go|goes|going) (?:to )?(${GO_ING.join('|')})\\b`), (_, g, v) => `${g} ${ingOf(v)}`);
-  rule('like-ing', new RegExp(`\\b(like|likes|love|loves|enjoy|enjoys) (${VERBS.join('|')})\\b`), (m0, l, v) => (NOUNISH.has(v) && s.endsWith(m0) ? m0 : `${l} ${ingOf(v)}`));
+  rule('go-ing', new RegExp(`\\b(go|goes|going) (?:to (?!camp|shop|fish))?(${GO_ING.join('|')})\\b`), (_, g, v) => `${g} ${ingOf(v)}`);
+  rule('like-ing', new RegExp(`\\b(like|likes|love|loves|enjoy|enjoys) (${VERBS.join('|')})\\b`), (m0, l, v) => (NOUNISH.has(v) && /^( (and|or|because|very|so)\b|$)/.test(s.slice(s.indexOf(m0) + m0.length)) ? m0 : `${l} ${ingOf(v)}`));
   rule('once', /\bone times?\b/, () => 'once');
   rule('once', /\btwo times?\b/, () => 'twice');
   rule('week', /\b(once|twice|times) (week|day|month|year)s?\b/, (_, a, b) => `${a} a ${b}`);
@@ -234,7 +258,7 @@ export function fixGrammar(toks: string[]): Fix | null {
   rule('the', /\b(play|plays|playing) (?:a )?(violin|piano|guitar|flute)\b/, (_, p, i) => `${p} the ${i}`);
   rule('the', /\b(go|goes|going) (?:to )?(cinema|library|mall|park|beach|zoo|supermarket)\b/, (_, g, x) => `${g} to the ${x}`);
   rule('listen', /\b(listen|listens|listening) (music|songs)\b/, (_, l, x) => `${l} to ${x}`);
-  rule('books', /\b(read|reads|reading) (?:a )?(book|comic|story)\b/, (m0, v, n) => (/ a /.test(m0) ? m0 : `${v} ${n === 'story' ? 'stories' : n + 's'}`));
+  rule('books', /\b(read|reads|reading) (?:a )?(book|comic|story)(?= (?:with|every|once|twice|at|in|on|and|very|because|before|after)\b|$)/, (m0, v, n) => (/ a /.test(m0) ? m0 : `${v} ${n === 'story' ? 'stories' : n + 's'}`));
   rule('s3', new RegExp(`${SUBJ_S} do not\\b`), (_, sub) => `${sub} does not`);
   rule('s3', new RegExp(`${SUBJ_S} (${ADV})(like|love|${VERBS.join('|')})\\b`), (_, sub, adv, v) => `${sub} ${adv ?? ''}${sOf(v)}`);
   return keys.length ? { key: keys[0], right: pretty(s), tip: TIPS[keys[0]] } : null;

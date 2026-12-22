@@ -126,11 +126,11 @@
    "cVi": "Nhật ký giống như một người bạn yên lặng.",
    "q": "Do you write in English?",
    "qVi": "Em có viết bằng tiếng Anh không?",
-   "yes": "Excellent! Your English is growing.",
+   "yes": "Excellent! Your English is getting better.",
    "no": "Try one English sentence tonight.",
    "what": "to write about your day in a small book",
    "whatVi": "viết về một ngày của em vào quyển sổ nhỏ",
-   "yesVi": "Xuất sắc! Tiếng Anh của em đang lớn lên.",
+   "yesVi": "Xuất sắc! Tiếng Anh của em ngày càng giỏi.",
    "noVi": "Tối nay thử viết một câu tiếng Anh nhé."
   },
   {
@@ -286,11 +286,11 @@
    "cVi": "Chạy bộ giúp tim khỏe.",
    "q": "Do you go jogging in the morning?",
    "qVi": "Em có chạy bộ vào buổi sáng không?",
-   "yes": "Early birds are strong birds!",
+   "yes": "Good! The morning air is fresh.",
    "no": "The evening is a good time, too.",
    "what": "to run slowly for exercise",
    "whatVi": "chạy chậm để tập thể dục",
-   "yesVi": "Dậy sớm thì khỏe mạnh!",
+   "yesVi": "Tốt! Không khí buổi sáng rất trong lành.",
    "noVi": "Buổi tối cũng rất tốt."
   },
   {
@@ -460,13 +460,15 @@
   },
   {
    "id": "skipping",
-   "say": "play skipping rope",
+   "say": "skip",
    "vi": "nhảy dây",
    "emoji": "🤾",
    "cat": "sport",
    "kw": [
-    "skip*",
+    "skip",
+    "skipping",
     "jump rope",
+    "skip rope",
     "rope"
    ],
    "c": "Jump, jump, jump!",
@@ -507,6 +509,7 @@
    "emoji": "🎮",
    "cat": "screen",
    "kw": [
+    "free fire",
     "computer game*",
     "video game*",
     "play game*",
@@ -998,6 +1001,11 @@
    ],
    "c": "Going out is exciting!",
    "cVi": "Đi ra ngoài thật thú vị!"
+  },
+  "other": {
+   "seeds": [],
+   "c": "Thank you for telling me!",
+   "cVi": "Cảm ơn em đã kể với thầy!"
   }
  },
  "ask": {
@@ -1084,7 +1092,7 @@
   "askme": [
    {
     "en": "Now you are the teacher! Ask me a question about my free time.",
-    "vi": "Giờ em làm thầy cô nhé! Hãy hỏi thầy một câu về lúc rảnh của thầy."
+    "vi": "Giờ em làm thầy giáo nhé! Hãy hỏi thầy một câu về lúc rảnh của thầy."
    },
    {
     "en": "Your turn! Ask me: How often do you...?",
@@ -1267,9 +1275,29 @@
    "cycling": "every day",
    "singing": "every day",
    "badminton": "once a week",
-   "studying": "every day"
+   "studying": "every day",
+   "sleeping": "every night",
+   "drawing": "once a week",
+   "pets": "every day",
+   "yoga": "every morning",
+   "models": "once a month",
+   "cartoons": "once a week",
+   "skating": "once a month",
+   "bowling": "once a month",
+   "mall": "once a month",
+   "basketball": "once a week",
+   "skipping": "every morning",
+   "games": "once a week",
+   "dancing": "once a week",
+   "piano": "once a week",
+   "guitar": "twice a week",
+   "housework": "every day",
+   "fishing": "once a month",
+   "kite": "every summer",
+   "camping": "every summer",
+   "friends": "every week"
   },
-  "no": "No, I never {say}. Can you teach me?|Không, thầy không bao giờ {vi}. Em dạy thầy nhé?"
+  "no": "Not often. I like reading more. Can you teach me?|Không thường xuyên. Thầy thích đọc sách hơn. Em dạy thầy nhé?"
  },
  "faq": [
   {
@@ -1420,16 +1448,16 @@
    "a": "diary",
    "clues": [
     {
-     "en": "I do this at night with a pen.",
-     "vi": "Tôi làm việc này buổi tối với cây bút."
+     "en": "I do this every night before bed.",
+     "vi": "Tối nào tôi cũng làm việc này trước khi ngủ."
     },
     {
      "en": "I write about my day.",
      "vi": "Tôi viết về một ngày của mình."
     },
     {
-     "en": "It is my secret book.",
-     "vi": "Đó là quyển sổ bí mật của tôi."
+     "en": "I keep my secrets in this small book.",
+     "vi": "Tôi giữ bí mật trong quyển sổ nhỏ này."
     }
    ]
   },
@@ -1441,12 +1469,12 @@
      "vi": "Tôi làm việc này trong vườn."
     },
     {
-     "en": "They are red, pink and yellow.",
-     "vi": "Chúng màu đỏ, hồng và vàng."
+     "en": "I see many colors: red, pink and yellow.",
+     "vi": "Tôi thấy nhiều màu: đỏ, hồng và vàng."
     },
     {
-     "en": "They are thirsty. I give them water.",
-     "vi": "Chúng khát. Tôi cho chúng uống nước."
+     "en": "The plants are thirsty. I give them water.",
+     "vi": "Cây đang khát. Tôi cho cây uống nước."
     }
    ]
   },
@@ -1454,12 +1482,12 @@
    "a": "puzzles",
    "clues": [
     {
-     "en": "There are many small pieces.",
-     "vi": "Có nhiều mảnh nhỏ."
+     "en": "I sit at a table for a long time.",
+     "vi": "Tôi ngồi bên bàn rất lâu."
     },
     {
-     "en": "I look and I think.",
-     "vi": "Tôi nhìn và suy nghĩ."
+     "en": "I look at many small pieces and I think.",
+     "vi": "Tôi nhìn nhiều mảnh nhỏ và suy nghĩ."
     },
     {
      "en": "I put them together. Now it is a picture!",
@@ -1488,16 +1516,16 @@
    "a": "violin",
    "clues": [
     {
-     "en": "It is made of wood.",
-     "vi": "Nó làm bằng gỗ."
+     "en": "I practice this every day.",
+     "vi": "Ngày nào tôi cũng tập."
     },
     {
-     "en": "I put it under my chin.",
-     "vi": "Tôi đặt nó dưới cằm."
+     "en": "I put something small and brown under my chin.",
+     "vi": "Tôi đặt một vật nhỏ màu nâu dưới cằm."
     },
     {
-     "en": "It has four strings and a bow. I play music.",
-     "vi": "Nó có bốn dây và cây vĩ. Tôi chơi nhạc."
+     "en": "I play music with four strings and a bow.",
+     "vi": "Tôi chơi nhạc bằng bốn dây đàn và cây vĩ."
     }
    ]
   },
@@ -1676,7 +1704,7 @@
       "vi": "Hai chị em mở chiếc hộp cũ. Có một trăm mảnh."
      },
      {
-      "en": "It is a picture of a garden. But one piece is not there!",
+      "en": "It is a picture of a garden. But one piece is missing!",
       "vi": "Đó là tranh một khu vườn. Nhưng thiếu một mảnh!"
      }
     ],
@@ -1716,7 +1744,7 @@
       "vi": "Thư viện yên lặng. Một bà cụ đang đọc sách."
      },
      {
-      "en": "She smiles. How often do you come here? she asks.",
+      "en": "She smiles and asks: “How often do you come here?”",
       "vi": "Bà mỉm cười và hỏi: Các cháu đến đây bao lâu một lần?"
      }
     ],
@@ -1800,7 +1828,7 @@
      }
     ],
     "q": {
-     "en": "What do they do? Water the flowers, or go home?",
+     "en": "What do they do? Water the flowers, or go inside?",
      "vi": "Hai chị em làm gì? Tưới hoa, hay vào nhà?"
     },
     "opts": [
@@ -1815,7 +1843,7 @@
       "to": "j"
      },
      {
-      "en": "They go home.",
+      "en": "They go inside.",
       "vi": "Hai chị em vào nhà.",
       "emoji": "🏠",
       "kw": [
@@ -1852,7 +1880,7 @@
        "kite*",
        "make*"
       ],
-      "to": "k"
+      "to": "m"
      },
      {
       "en": "They read more books.",
@@ -1871,7 +1899,7 @@
     "img": "👵🎻",
     "lines": [
      {
-      "en": "Good boy! says the old woman. I play the violin once a week.",
+      "en": "“Good boy!” says the old woman. “I play the violin once a week.”",
       "vi": "Ngoan lắm! bà cụ nói. Bà chơi vi-ô-lông một lần một tuần."
      },
      {
@@ -1913,7 +1941,7 @@
       "vi": "Rồi hai chị em tìm được mảnh cuối. Bức tranh thật đẹp!"
      },
      {
-      "en": "Mom looks at it. Can I play, too? she asks.",
+      "en": "Mom looks at it. “Can I play, too?” she asks.",
       "vi": "Mẹ ngắm tranh và hỏi: Mẹ chơi cùng được không?"
      }
     ],
@@ -1969,8 +1997,25 @@
      }
     ],
     "end": {
-     "en": "Nam says: This is the best free time. The end.",
+     "en": "Nam says: “This is the best free time!” The end.",
      "vi": "Nam nói: Đây là lúc rảnh vui nhất. Hết."
+    }
+   },
+   "m": {
+    "img": "🪁🌬️",
+    "lines": [
+     {
+      "en": "The kite is red and yellow. It goes up, up, up!",
+      "vi": "Con diều màu đỏ và vàng. Nó bay lên, lên mãi!"
+     },
+     {
+      "en": "The other children see it. They want to make kites, too.",
+      "vi": "Các bạn khác nhìn thấy. Các bạn cũng muốn làm diều."
+     }
+    ],
+    "end": {
+     "en": "Now they fly kites every Sunday. The end.",
+     "vi": "Từ đó Chủ nhật nào các bạn cũng thả diều. Hết."
     }
    },
    "l": {
@@ -1981,13 +2026,13 @@
       "vi": "Buổi tối, Nam mở quyển nhật ký."
      },
      {
-      "en": "He writes: Today is quiet, and I am happy.",
+      "en": "He writes: “Today is quiet, and I am happy.”",
       "vi": "Em viết: Hôm nay yên lặng, và mình vui."
      }
     ],
     "end": {
-     "en": "Now they go to the library twice a week. The end.",
-     "vi": "Từ đó hai chị em đi thư viện hai lần một tuần. Hết."
+     "en": "Now they love the library. They come back every week. The end.",
+     "vi": "Từ đó hai chị em rất thích thư viện. Tuần nào cũng đến. Hết."
     }
    }
   }
