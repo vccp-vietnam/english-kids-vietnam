@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 15575 file, 445 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 16227 file, 449 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -244,7 +244,6 @@
 | 0.60 | content/english/g2-u2-backyard/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g2-u4-countryside/audio/p-leaf.mp3 | leaf | belief |
 | 0.60 | content/english/g3-u11-my-family/audio/w-photo.mp3 | photo | phone |
-| 0.60 | content/english/g3-u13-my-house/audio/w-bee.mp3 | bee | bye bye |
 | 0.60 | content/english/g3-u4-our-bodies/audio/w-mouth.mp3 | mouth | mouse |
 | 0.60 | content/english/g3-u7-classroom-instructions/audio/w-write.mp3 | write | right |
 | 0.60 | content/english/g3-u9-colours/audio/w-leaf.mp3 | leaf | belief |
@@ -277,10 +276,12 @@
 | 0.61 | content/math/m-g1-pictograms/audio/w-fewest.mp3 | fewest | viewist |
 | 0.62 | content/library/vn-weigh-elephant/audio/q2.mp3 | what did mark | what did lu and tei ving mark |
 | 0.62 | content/english/g5-u11-family-time/audio/s1.mp3 | what did you do on sunday | what did your family do last weekend |
+| 0.62 | content/english/g3-u9-colours/audio/r1.mp3 | i'm nga | simon gah |
 | 0.62 | content/english/g4-u13-appearance/audio/s2.mp3 | she's slim and has curly hair | she's tall and slim |
 | 0.63 | content/library/vn-weigh-elephant/audio/title.mp3 | weighs an elephant | luang tae ving wei is an elephant |
 | 0.63 | content/english/g4-u6-school-facilities/audio/d2.mp3 | it's in the village this is our classroom | it's in the village |
 | 0.63 | content/english/g5-u15-our-health/audio/s3.mp3 | you should gargle with salt water | you should drink warm water |
+| 0.64 | content/english/g4-u12-jobs/audio/r1.mp3 | hi i'm chi | ties i'm kai |
 | 0.64 | content/english/g3-u17-our-toys/audio/d1.mp3 | wow look at your big toy box | look at my toys poo |
 | 0.64 | content/english/g1-u3-street-market/audio/d11.mp3 | fish and meat | fashion meet |
 | 0.64 | content/english/g4-u9-sports-day/audio/d2.mp3 | it's in november our team is ready | it's in november |
@@ -394,6 +395,8 @@
 | 0.69 | content/english/g1-u11-bus-stop/audio/m1o1.mp3 | a boy and a girl please | a boy and eight girls a blaze |
 | 0.70 | content/english/g3-u20-at-the-zoo/audio/s4.mp3 | it's eating | it's running |
 | 0.70 | content/english/g4-u13-appearance/audio/d1.mp3 | who's that girl in the photo | who's that girl |
+| 0.70 | content/english/g2-u11-playground/audio/r1.mp3 | hi i'm bi | ties i'm by |
+| 0.70 | content/english/g2-u9-grocery-store/audio/r1.mp3 | hi i'm vy | ties i'm vi |
 | 0.70 | content/library/vn-ly-ong-trong/audio/q1.mp3 | what could do | what could leongchong do |
 | 0.70 | content/library/jungle-book/audio/q1.mp3 | who saved baby from | who saved baby mowgli from sharecon |
 | 0.71 | content/english/g3-u11-my-family/audio/w-mother.mp3 | mother | your mother |
@@ -401,6 +404,7 @@
 | 0.71 | content/library/k-bubbles/audio/l05.mp3 | the dog jumps pop pop pop | the dog jumps and pop and pop and pop |
 | 0.71 | content/library/vn-tich-chu/audio/title.mp3 | and grandma | tic choo and grandma |
 | 0.71 | content/english/g3-u11-my-family/audio/w-uncle.mp3 | uncle | his uncle |
+| 0.71 | content/english/g3-u18-playing-doing/audio/r1.mp3 | i'm chi | i'm kai |
 | 0.71 | content/english/g3-u20-at-the-zoo/audio/s2.mp3 | it's a gorilla | it's a giraffe |
 | 0.71 | content/english/g4-u14-daily-activities/audio/s2.mp3 | i walk the dog | i make the bed |
 | 0.71 | content/english/g5-u15-our-health/audio/w-a-cold.mp3 | a cold | get cold |
