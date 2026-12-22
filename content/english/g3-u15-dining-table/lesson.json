@@ -914,6 +914,182 @@
      "audio": "audio/s6.mp3",
      "say": "Some cucumber, please.",
      "promptVi": "Nói: Cho mình ít dưa leo nhé"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What would you like to eat?",
+     "promptVi": "Bạn muốn ăn gì?",
+     "say": "I'd like some rice.",
+     "accept": [
+      "I'd like some fish.",
+      "I'd like some chicken.",
+      "I'd like some noodles.",
+      "I'd like some soup.",
+      "I'd like some bread."
+     ],
+     "frame": "I'd like some ___.",
+     "bank": [
+      "rice",
+      "fish",
+      "chicken",
+      "noodles",
+      "soup",
+      "bread"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What would you like to drink?",
+     "promptVi": "Bạn muốn uống gì?",
+     "say": "Some milk, please.",
+     "accept": [
+      "Some water, please.",
+      "Some juice, please.",
+      "Some tea, please.",
+      "Some coconut water, please."
+     ],
+     "frame": "Some ___, please.",
+     "bank": [
+      "milk",
+      "water",
+      "juice",
+      "tea",
+      "coconut water"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Thao and Kevin",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Kevin, would you like some noodles?",
+       "vi": "Kevin ơi, bạn ăn mì nhé?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "No, thank you, Thao. Some rice, please.",
+       "vi": "Không, cảm ơn Thao. Cho mình cơm nhé.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Here you are. And some fish?",
+       "vi": "Của bạn đây. Thêm cá nhé?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Yes, please. It's good, Thao!",
+       "vi": "Vâng. Ngon quá, Thao!",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "What would you like to drink, Kevin?",
+       "vi": "Kevin muốn uống gì?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Some juice, please.",
+       "vi": "Cho mình nước ép nhé.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What doesn't Kevin want?",
+     "promptVi": "Kevin không muốn ăn gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Rice"
+      },
+      {
+       "text": "Fish"
+      },
+      {
+       "text": "Noodles"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What does Kevin eat with rice?",
+     "promptVi": "Kevin ăn cơm với gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Fish"
+      },
+      {
+       "text": "Chicken"
+      },
+      {
+       "text": "Egg"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What would Kevin like to drink?",
+     "promptVi": "Kevin muốn uống gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Milk"
+      },
+      {
+       "text": "Juice"
+      },
+      {
+       "text": "Water"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1183,6 +1359,56 @@
      "frame": "Take a ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "rice",
+     "vi": "Mình muốn ăn một ít ...",
+     "frame": "I'd like some ___.",
+     "accept": [
+      "rice",
+      "fish",
+      "chicken",
+      "noodles",
+      "soup",
+      "bread"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "a spoon",
+     "vi": "Mình ăn bằng ...",
+     "frame": "I eat with ___.",
+     "accept": [
+      "a spoon",
+      "a fork",
+      "chopsticks"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "milk",
+     "vi": "Mình uống ...",
+     "frame": "I drink ___.",
+     "accept": [
+      "milk",
+      "water",
+      "juice",
+      "tea",
+      "coconut water"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

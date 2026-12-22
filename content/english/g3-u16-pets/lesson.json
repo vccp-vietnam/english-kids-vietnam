@@ -659,6 +659,59 @@
      "frame": "I have a ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "cats",
+     "vi": "Mình không có ... nào.",
+     "frame": "I don't have any ___.",
+     "accept": [
+      "cats",
+      "dogs",
+      "rabbits",
+      "parrots",
+      "goldfish",
+      "hamsters"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "cats",
+     "vi": "Mình thích ...",
+     "frame": "I like ___.",
+     "accept": [
+      "cats",
+      "dogs",
+      "rabbits",
+      "parrots",
+      "goldfish",
+      "hamsters"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "cat",
+     "vi": "Bạn mình có một con ...",
+     "frame": "My friend has a ___.",
+     "accept": [
+      "cat",
+      "dog",
+      "rabbit",
+      "parrot",
+      "hamster"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

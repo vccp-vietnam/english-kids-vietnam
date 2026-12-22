@@ -68,7 +68,7 @@ export async function weekReport(childId: string, end = ymd()): Promise<Week> {
 
 /** Kỹ năng: gom điểm các bước bài học theo Nghe / Nói / Đọc / Viết / Toán (0..1, null nếu chưa có). */
 export const SKILL_STEPS: Record<'listen' | 'speak' | 'read' | 'write', string[]> = {
-  listen: ['listen', 'vocab', 'warmup'],
+  listen: ['listen', 'listening', 'vocab', 'warmup'],
   speak: ['repeat', 'speak', 'patterns'],
   read: ['reading', 'phonics', 'game', 'play', 'move'],
   write: ['writing'],

@@ -71,16 +71,47 @@ def parse(path):
             continue
         if line.startswith('## '):
             n, title, vi, emoji, sl = [x.strip() for x in line[3:].split('|')]
-            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': [], 'L': [], 'Q': [], 'M': [], 'RQ': []}
+            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': [], 'L': [], 'Q': [], 'M': [], 'RQ': [], 'LQ': [], 'SW': [], 'SO': []}
             units.append(cur)
             continue
         k, _, v = line.partition(':')
         k, v = k.strip(), v.strip()
-        if k in ('D', 'F', 'S', 'G', 'L', 'Q', 'M', 'RQ'):
+        if k in ('D', 'F', 'S', 'G', 'L', 'Q', 'M', 'RQ', 'LQ', 'SW', 'SO'):
             cur[k].append(v)
         else:
             cur[k] = v
     return units
+
+
+def open_speaking(u, say):
+    """SO: câu hỏi | nghĩa | khung ___ | ý 1, ý 2, ... → bé tự trả lời (không đọc mẫu trước)."""
+    acts = []
+    for i, f in enumerate(u.get('SO', [])):
+        ask, vi, frame, opts = [x.strip() for x in f.split('|')]
+        opts = [x.strip() for x in opts.split(',')]
+        full = [frame.replace('___', o) for o in opts]
+        acts.append({'id': f'so-{i + 1}', 'type': 'speak', 'prompt': ask, 'promptVi': vi, 'say': full[0], 'accept': full[1:],
+                     'frame': frame, 'bank': opts, 'audio': say(ask, speed=0.8, name=f'o{i + 1}')})
+    return acts
+
+
+def listening(u, say):
+    """LD: tên bài | hình | w: câu = nghĩa | m: câu = nghĩa | ... (w giọng nữ, m giọng nam); LQ: như RQ."""
+    if not u.get('LD'):
+        return []
+    title, img, *lines = [x.strip() for x in u['LD'].split('|')]
+    S = []
+    for i, s in enumerate(lines):
+        who, _, rest = s.partition(':')
+        en, _, vi = [x.strip() for x in rest.partition('=')]
+        S.append({'text': en, 'vi': vi, 'audio': say(en, voice='sam' if who.strip() == 'w' else 'pu', speed=0.8, name=f'n{i + 1}')})
+    acts = [{'id': 'ld-1', 'type': 'read', 'hidden': True, 'prompt': 'Listen to the talk.', 'promptVi': 'Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.',
+             'title': title, 'img': img, 'sentences': S}]
+    for i, q in enumerate(u['LQ']):
+        ask, ask_vi, ch, ans = [x.strip() for x in q.split('|')]
+        acts.append({'id': f'lq-{i + 1}', 'type': 'choice', 'prompt': ask, 'promptVi': ask_vi, 'audio': say(ask, speed=0.8, name=f'lq{i + 1}'),
+                     'again': [s['audio'] for s in S], 'choices': [{'text': c.strip()} for c in ch.split('/')], 'answer': int(ans)})
+    return [{'kind': 'listening', 'icon': '🎧', 'title': 'Listening', 'vi': 'Nghe đoạn dài', 'activities': acts}]
 
 
 def reading_writing(u, say, words):
@@ -113,6 +144,12 @@ def reading_writing(u, say, words):
         frame, w = [x.strip() for x in f.split('>')]
         acts.append({'id': f'wf-{i + 1}', 'type': 'write', 'mode': 'type', 'word': w, 'vi': mean[w], 'img': pic[w], 'frame': frame,
                      'prompt': 'Look and write.', 'promptVi': 'Nhìn hình, viết từ còn thiếu.'})
+    # SW: câu khung ___ | nghĩa | ý 1, ý 2, ... → bé tự viết câu của mình bằng một trong các ý
+    for i, f in enumerate(u.get('SW', [])):
+        frame, vi, opts = [x.strip() for x in f.split('|')]
+        opts = [x.strip() for x in opts.split(',')]
+        acts.append({'id': f'ws-{i + 1}', 'type': 'write', 'mode': 'type', 'word': opts[0], 'vi': vi, 'frame': frame, 'accept': opts,
+                     'prompt': 'Write about you.', 'promptVi': 'Viết câu về chính con, chọn một ý bên dưới.'})
     if acts:
         steps.append({'kind': 'writing', 'icon': '✏️', 'title': 'Writing', 'vi': 'Tập viết', 'activities': acts})
     return steps
@@ -291,6 +328,7 @@ def build(g, u):
       game.append({'id': 'ma-2', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.', 'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in rest[:4]]})
       game.append(listen(3, names[rnd.randrange(len(names))], names))
 
+    speak += open_speaking(u, say)
     steps = [
         {'kind': 'warmup', 'icon': '🎵', 'title': 'Chant', 'vi': 'Khởi động: hát nói',
          'chant': {'audio': say('\n'.join(sound_line(x, snd) for x in chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g]), 'lines': chant, **({'imgs': [x.strip() for x in u['CI'].split('/')]} if u.get('CI') else {})}},
@@ -298,6 +336,7 @@ def build(g, u):
         {'kind': 'patterns', 'icon': '💬', 'title': 'Talk', 'vi': 'Mẫu câu', **({'scene': scene} if scene else {}), 'dialogue': dialog, 'activities': talk},
         {'kind': 'phonics', 'icon': '🔤', 'title': 'Sounds', 'vi': ptitle, 'note': pnote, 'activities': phon},
         {'kind': 'speak', 'icon': '🎤', 'title': 'Speak', 'vi': 'Thử thách nói', 'activities': speak},
+        *listening(u, say),
         *reading_writing(u, say, W),
         {'kind': 'game', 'icon': '🎲', 'title': 'Game', 'vi': 'Trò chơi ôn tập', 'activities': game},
     ]

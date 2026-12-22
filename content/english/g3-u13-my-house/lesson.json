@@ -827,6 +827,174 @@
      "audio": "audio/s6.mp3",
      "say": "I like my house!",
      "promptVi": "Nói: Mình thích nhà của mình!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What room do you like?",
+     "promptVi": "Bạn thích phòng nào?",
+     "say": "I like the living room.",
+     "accept": [
+      "I like the kitchen.",
+      "I like the bedroom.",
+      "I like the bathroom."
+     ],
+     "frame": "I like the ___.",
+     "bank": [
+      "living room",
+      "kitchen",
+      "bedroom",
+      "bathroom"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Where's your TV?",
+     "promptVi": "Ti vi nhà bạn ở đâu?",
+     "say": "It's in the living room.",
+     "accept": [
+      "It's in the bedroom.",
+      "It's in the kitchen."
+     ],
+     "frame": "It's in the ___.",
+     "bank": [
+      "living room",
+      "bedroom",
+      "kitchen"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Ngoc and Alex",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Alex, is this your house?",
+       "vi": "Alex ơi, đây là nhà bạn à?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Yes, Ngoc. This is the living room.",
+       "vi": "Ừ, Ngoc. Đây là phòng khách.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Where's the kitchen, Alex?",
+       "vi": "Alex ơi, bếp ở đâu?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "It's there. My dad is cooking.",
+       "vi": "Ở đằng kia. Bố mình đang nấu ăn.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I like your garden.",
+       "vi": "Mình thích khu vườn nhà bạn.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Thank you, Ngoc. It has a big tree.",
+       "vi": "Cảm ơn Ngoc. Vườn có cây to.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Which room are they in first?",
+     "promptVi": "Lúc đầu hai bạn ở phòng nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The bedroom"
+      },
+      {
+       "text": "The bathroom"
+      },
+      {
+       "text": "The living room"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Who is cooking?",
+     "promptVi": "Ai đang nấu ăn?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Alex's dad"
+      },
+      {
+       "text": "Alex's mom"
+      },
+      {
+       "text": "Ngoc"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is in the garden?",
+     "promptVi": "Trong vườn có gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A car"
+      },
+      {
+       "text": "A big tree"
+      },
+      {
+       "text": "A mailbox"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1096,6 +1264,57 @@
      "frame": "Where's my ___?",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "house",
+     "vi": "Đây là ... của mình.",
+     "frame": "This is my ___.",
+     "accept": [
+      "house",
+      "bedroom",
+      "living room",
+      "kitchen",
+      "bathroom"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "living room",
+     "vi": "Mình thích ...",
+     "frame": "I like the ___.",
+     "accept": [
+      "living room",
+      "kitchen",
+      "bedroom",
+      "bathroom",
+      "garden"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "garden",
+     "vi": "Nhà mình có một ...",
+     "frame": "My house has a ___.",
+     "accept": [
+      "garden",
+      "garage",
+      "doorbell",
+      "mailbox",
+      "telephone"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

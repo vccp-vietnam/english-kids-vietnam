@@ -831,6 +831,178 @@
      "audio": "audio/s6.mp3",
      "say": "My bedroom is nice.",
      "promptVi": "Nói: Phòng ngủ của mình đẹp"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What's in your room?",
+     "promptVi": "Phòng bạn có gì?",
+     "say": "There's a bed.",
+     "accept": [
+      "There's a desk.",
+      "There's a TV.",
+      "There's a clock.",
+      "There's a picture.",
+      "There's a calendar."
+     ],
+     "frame": "There's a ___.",
+     "bank": [
+      "bed",
+      "desk",
+      "TV",
+      "clock",
+      "picture",
+      "calendar"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "How many windows are there in your room?",
+     "promptVi": "Phòng bạn có mấy cửa sổ?",
+     "say": "There is one window.",
+     "accept": [
+      "There are two windows.",
+      "There are three windows."
+     ],
+     "frame": "There ___.",
+     "bank": [
+      "is one window",
+      "are two windows",
+      "are three windows"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Uyen and Eric",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Eric, is this your bedroom?",
+       "vi": "Eric ơi, đây là phòng ngủ của bạn à?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Yes, Uyen. There's a bed and a desk.",
+       "vi": "Ừ, Uyen. Có một cái giường và bàn học.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "There are two windows, Eric!",
+       "vi": "Eric ơi, có hai cửa sổ này!",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Yes. There's a lamp on the desk.",
+       "vi": "Ừ. Có một cái đèn trên bàn.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "Where are your shoes?",
+       "vi": "Giày của bạn đâu?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "They're by the door, Uyen.",
+       "vi": "Ở cạnh cửa, Uyen ạ.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "How many windows are there?",
+     "promptVi": "Có mấy cửa sổ?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "one"
+      },
+      {
+       "text": "two"
+      },
+      {
+       "text": "three"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What is on the desk?",
+     "promptVi": "Trên bàn có gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A lamp"
+      },
+      {
+       "text": "A clock"
+      },
+      {
+       "text": "A radio"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Where are Eric's shoes?",
+     "promptVi": "Giày của Eric ở đâu?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "On the bed"
+      },
+      {
+       "text": "On the shelf"
+      },
+      {
+       "text": "By the door"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1100,6 +1272,59 @@
      "frame": "There's a ___ on the desk.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "bed",
+     "vi": "Trong phòng mình có một ...",
+     "frame": "In my bedroom, there's a ___.",
+     "accept": [
+      "bed",
+      "desk",
+      "lamp",
+      "chair",
+      "clock",
+      "computer"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "chairs",
+     "vi": "Phòng mình có hai ...",
+     "frame": "There are two ___ in my bedroom.",
+     "accept": [
+      "chairs",
+      "windows",
+      "pictures",
+      "lamps",
+      "beds"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "book",
+     "vi": "... của mình ở trên bàn.",
+     "frame": "My ___ is on the desk.",
+     "accept": [
+      "book",
+      "lamp",
+      "clock",
+      "radio",
+      "cap",
+      "computer"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

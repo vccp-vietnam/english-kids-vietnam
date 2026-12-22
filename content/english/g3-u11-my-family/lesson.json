@@ -831,6 +831,178 @@
      "audio": "audio/s6.mp3",
      "say": "I love my family!",
      "promptVi": "Nói: Mình yêu gia đình mình!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Who's in your family?",
+     "promptVi": "Nhà bạn có ai?",
+     "say": "My father and mother and me.",
+     "accept": [
+      "My mother and sister and me.",
+      "My father and brother and me.",
+      "My grandmother and mother and me."
+     ],
+     "frame": "My ___ and me.",
+     "bank": [
+      "father and mother",
+      "mother and sister",
+      "father and brother",
+      "grandmother and mother"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Do you have a brother or a sister?",
+     "promptVi": "Bạn có anh chị em không?",
+     "say": "I have one brother.",
+     "accept": [
+      "I have one sister.",
+      "I have two brothers.",
+      "I have two sisters.",
+      "I have a cousin."
+     ],
+     "frame": "I have ___.",
+     "bank": [
+      "one brother",
+      "one sister",
+      "two brothers",
+      "two sisters",
+      "a cousin"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Nga and Ryan",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Ryan, who's this in the photo?",
+       "vi": "Ryan ơi, ai trong ảnh đây?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's my sister, Nga. She's six.",
+       "vi": "Em gái mình đó, Nga. Em sáu tuổi.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "And who's that?",
+       "vi": "Còn kia là ai?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "It's my uncle. He has a cake.",
+       "vi": "Chú mình. Chú có cái bánh.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "Ryan, is that your grandmother?",
+       "vi": "Ryan ơi, kia là bà bạn à?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Yes, Nga. We're at the park.",
+       "vi": "Ừ, Nga. Nhà mình ở công viên.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "How old is Ryan's sister?",
+     "promptVi": "Em gái Ryan mấy tuổi?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "five"
+      },
+      {
+       "text": "six"
+      },
+      {
+       "text": "ten"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Who has a cake?",
+     "promptVi": "Ai có bánh?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Ryan's uncle"
+      },
+      {
+       "text": "Ryan's aunt"
+      },
+      {
+       "text": "Ryan's father"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Where is the family?",
+     "promptVi": "Gia đình đang ở đâu?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "At the beach"
+      },
+      {
+       "text": "At school"
+      },
+      {
+       "text": "At the park"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1100,6 +1272,58 @@
      "frame": "Look at the red ___!",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "father",
+     "vi": "Đây là ... của mình.",
+     "frame": "This is my ___.",
+     "accept": [
+      "father",
+      "mother",
+      "brother",
+      "sister",
+      "grandfather",
+      "grandmother"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "family",
+     "vi": "Mình yêu ... của mình.",
+     "frame": "I love my ___.",
+     "accept": [
+      "family",
+      "mother",
+      "father",
+      "grandmother",
+      "grandfather"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "one brother",
+     "vi": "Mình có ...",
+     "frame": "I have ___.",
+     "accept": [
+      "one brother",
+      "one sister",
+      "two brothers",
+      "two sisters",
+      "a cousin"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

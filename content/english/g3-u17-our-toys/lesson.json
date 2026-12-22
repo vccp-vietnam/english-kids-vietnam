@@ -858,6 +858,184 @@
      "audio": "audio/s6.mp3",
      "say": "No, he doesn't. He has blocks.",
      "promptVi": "Trả lời: Không. Bạn ấy có khối xếp hình"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What toys do you have?",
+     "promptVi": "Bạn có đồ chơi gì?",
+     "say": "I have a doll.",
+     "accept": [
+      "I have a robot.",
+      "I have a teddy bear.",
+      "I have a car.",
+      "I have a kite.",
+      "I have a ball."
+     ],
+     "frame": "I have a ___.",
+     "bank": [
+      "doll",
+      "robot",
+      "teddy bear",
+      "car",
+      "kite",
+      "ball"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "How many cars do you have?",
+     "promptVi": "Bạn có mấy ô tô đồ chơi?",
+     "say": "I have no cars.",
+     "accept": [
+      "I have one car.",
+      "I have two cars.",
+      "I have three cars.",
+      "I have four cars.",
+      "I have five cars."
+     ],
+     "frame": "I have ___.",
+     "bank": [
+      "no cars",
+      "one car",
+      "two cars",
+      "three cars",
+      "four cars",
+      "five cars"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Ly and Mark",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Mark, do you have a robot?",
+       "vi": "Mark ơi, bạn có rô-bốt không?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Yes, I do, Ly. I have two robots.",
+       "vi": "Có, Ly. Mình có hai con rô-bốt.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Does your sister have a doll?",
+       "vi": "Em gái bạn có búp bê không?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "No, she doesn't. She has a unicorn.",
+       "vi": "Không. Em có ngựa một sừng.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I have a kite, Mark.",
+       "vi": "Mark ơi, mình có con diều.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Cool! Let's play, Ly!",
+       "vi": "Hay quá! Chơi thôi, Ly!",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "How many robots does Mark have?",
+     "promptVi": "Mark có mấy rô-bốt?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "one"
+      },
+      {
+       "text": "two"
+      },
+      {
+       "text": "three"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What does Mark's sister have?",
+     "promptVi": "Em gái Mark có gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A doll"
+      },
+      {
+       "text": "A teddy bear"
+      },
+      {
+       "text": "A unicorn"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Who has a kite?",
+     "promptVi": "Ai có con diều?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Ly"
+      },
+      {
+       "text": "Mark"
+      },
+      {
+       "text": "Mark's sister"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -1127,6 +1305,58 @@
      "frame": "He has a ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "doll",
+     "vi": "Mình có một ...",
+     "frame": "I have a ___.",
+     "accept": [
+      "doll",
+      "robot",
+      "teddy bear",
+      "car",
+      "kite",
+      "ball"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "cars",
+     "vi": "Mình có hai ...",
+     "frame": "I have two ___.",
+     "accept": [
+      "cars",
+      "dolls",
+      "balls",
+      "robots",
+      "kites"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "train",
+     "vi": "Bạn mình có một ...",
+     "frame": "My friend has a ___.",
+     "accept": [
+      "train",
+      "plane",
+      "scooter",
+      "skateboard",
+      "dinosaur"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
