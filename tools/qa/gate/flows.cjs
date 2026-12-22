@@ -64,6 +64,7 @@ async function runSteps(p, tag, needed, rec) {
       const go = p.locator('.btn.lime.wide:visible').first();
       if (!(await go.count()) || maxDone >= needed) break;
       if (r === 0) await L.audit(p, P, `${tag}-steps`);
+      rec.steps ??= await p.locator(stepsSel).allInnerTexts();
       const t0 = Date.now(); await go.click({ force: true }); rec.taps++; rec.firstTaps ??= rec.taps;
       await p.waitForFunction(() => !document.querySelector('button[class*=step]'), null, { timeout: 8000 }).catch(() => {});
       const lat = Date.now() - t0; rec.lat = Math.max(rec.lat || 0, lat);
@@ -89,6 +90,8 @@ async function role5(browser, url, vp) {
   const sheet = p.locator('.btn.lime:visible').first();
   if (await sheet.waitFor({ timeout: 4000 }).then(() => true).catch(() => false)) { await sheet.click({ force: true }); rec.taps++; await p.waitForTimeout(600); }
   const done = await runSteps(p, tag, 4, rec);
+  // Mầm non: bước "Chữ & âm" do app thêm lúc chạy (không nằm trong file bài) nên soát ngay trên màn chủ đề
+  L.viol(P, 'b-phonics-k', 'Mầm non: chủ đề có bước phonics "Chữ & âm"', 'nặng', (rec.steps || []).some((t) => /Letters|Chữ & âm/.test(t)) ? null : tag, `không thấy bước "Chữ & âm": ${(rec.steps || []).join(' | ').replace(/\s+/g, ' ')}`);
   const lim = rules.ui.maxTapsToLesson.k, tapsToStart = rec.firstTaps || rec.taps;
   L.viol(P, 'b-taps-k', `Bé 5 tuổi: từ bản đồ vào bài ≤ ${lim} lần bấm`, 'vừa', tapsToStart > lim || !rec.reached ? tag : null, `${tapsToStart} lần bấm (đảo → chủ đề → Play → ▶)${rec.reached ? '' : ', chưa vào được bài'}`);
   if (done < 4) L.viol(P, 'b-done-k', 'Bé 5 tuổi hoàn thành được 1 bài Mầm non', 'nặng', tag, `mới xong ${done}/4 phần (Nghe/Nói/Vận động/Chơi)`, await L.shot(p, tag + '-incomplete'));
