@@ -171,12 +171,49 @@ def trim_onset(results):
     return audio
 
 
+# Từ đơn: đứng một mình thì Kokoro "vào hơi" hỏng, chèn tiếng thừa đầu từ ("egg" → "zeg/leg", "under" → "thunder",
+# "bee" → "a-bee") và đôi khi cả cuối từ ("six" → "sexa"). Đọc sau một câu dẫn có nghỉ rồi cắt bỏ câu dẫn thì sạch.
+LEAD_INS = ['Now listen...', 'Look at this.', 'Say this word:', 'Okay.', 'Here it is:']
+
+
+def is_word(t):
+    return not t.get('pause') and not t.get('trim') and 'sound' not in t and len(t['text'].split()) == 1
+
+
+def read_word(pipe, text, voice, speed, lead=LEAD_INS[0]):
+    """Đọc '<câu dẫn> <từ>' rồi cắt lấy từ, từ sau quãng nghỉ dài nhất (chừa 30 ms). Không thấy quãng nghỉ → None."""
+    import numpy as np
+    res = list(pipe(f'{lead} {text}', voice=voice, speed=speed))
+    x = np.concatenate([np.asarray(r.audio, dtype=np.float32) for r in res])
+    h = SR // 200
+    e = np.array([np.sqrt((x[i:i + h] ** 2).mean()) for i in range(0, len(x) - h, h)])
+    on = np.where(e >= 0.012 * e.max())[0]
+    gaps = np.diff(on)
+    if len(gaps) and gaps.max() >= 13:
+        start = on[int(gaps.argmax()) + 1]
+    else:   # giọng nam hơi thở lấp quãng nghỉ: dùng mốc giờ của máy đọc, lấy chỗ nhỏ tiếng nhất ngay trước từ
+        toks = [k for k in (getattr(res[-1], 'tokens', None) or []) if re.search(r'\w', k.text) and getattr(k, 'start_ts', None) is not None]
+        if len(res) > 1 or len(toks) < 2:
+            return None
+        a, b = int((toks[-1].start_ts - 0.15) * 200), int((toks[-1].start_ts + 0.05) * 200)
+        if a < 0 or b >= len(e):
+            return None
+        start = a + int(e[a:b].argmin()) + 1
+        if e[start - 1] > 0.05 * e.max():
+            return None
+    x = x[max(0, start * h - int(0.03 * SR)):].copy()
+    n = int(0.01 * SR)
+    x[:n] *= np.linspace(0, 1, n, dtype=np.float32)
+    return x
+
+
 def fingerprint(t):
     v, sp = VOICES[t['voice']]
     key = [normalize(t['text'], t['voice']), v, t.get('speed', sp)] + ([t['pause']] if t.get('pause') else [])
     if t.get('trim'):
         key.append('cut1')
     if is_short(t):
+        # (từ đơn đổi sang đọc sau câu dẫn 22/12 nhưng cố ý giữ dấu cũ: bản đã soát trong tools/qa/words.json không bị đọc đè)
         key.append('trim2' if voiceless_start(t) else 'trim1')
     elif t.get('level') in LEVEL_SPEED and not t.get('pause'):
         sp2, parts, gap = plan(t)
@@ -225,7 +262,8 @@ def main(root='content'):
             chunks = [audio]
         else:
             if is_short(t):
-                chunks = [trim_onset(list(pipe(normalize(t['text'], t['voice']), voice=voice, speed=t.get('speed', sp))))]
+                x = read_word(pipe, normalize(t['text'], t['voice']), voice, t.get('speed', sp)) if is_word(t) else None
+                chunks = [x if x is not None else trim_onset(list(pipe(normalize(t['text'], t['voice']), voice=voice, speed=t.get('speed', sp))))]
             else:
                 sp2, texts, g = plan(t)
                 gap = np.zeros(int(SR * g), dtype=np.float32)

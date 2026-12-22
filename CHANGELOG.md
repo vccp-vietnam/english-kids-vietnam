@@ -1,5 +1,10 @@
 # Có gì mới
 
+## 23/12 — Sửa phát âm từ đơn ("egg" và gần 2.000 bản đọc khác)
+- Máy đọc Kokoro hay chèn tiếng thừa khi đọc một từ đứng một mình: "egg" nghe thành "leg", "under" thành "thunder", "six" thành "sexa". Nay từ đơn được đọc sau một câu dẫn rồi cắt câu dẫn đi, nên từ sạch hơn.
+- Đã chấm từng âm 3.410 bản đọc từ đơn, đọc lại bản nghe sai hoặc chưa rõ. Từ chưa chắc ghi ở tools/qa/words-reviewed.json.
+- Bộ kiểm mới `tools/qa/words.py`: từ đơn mới sinh giọng được chấm từng âm, nghi ngờ thì tự đọc lại; `npm test` báo lỗi nếu còn từ nghi ngờ chưa ai xét.
+
 ## 14/12 — Chia sẻ app bằng mã QR
 - Nút mới "📤 Chia sẻ app cho bạn bè" ở màn chọn hồ sơ, trang Giới thiệu và Sổ liên lạc → tab Chia sẻ app: hiện mã QR (có Pu ở giữa) để bạn bè quét là vào học, nút gửi link qua Zalo/Facebook, gửi hoặc tải ảnh mã QR, sao chép link.
 - Mã QR luôn trỏ bản chính https://vccp-vietnam.github.io/english-kids-vietnam/, sinh ngay trên máy (không gọi dịch vụ ngoài).

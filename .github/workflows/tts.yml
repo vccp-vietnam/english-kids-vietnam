@@ -35,9 +35,14 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
           pip install -q "torch==2.7.1" --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "kokoro>=0.9.4" soundfile numpy faster-whisper num2words
+          pip install -q "kokoro>=0.9.4" soundfile numpy faster-whisper num2words transformers phonemizer
       - name: Đọc các câu mới
         run: python tools/tts.py
+      - name: Soát từng âm của từ đơn mới, từ nghi ngờ thì đọc lại (tối đa 40 phút; lượt sau soát tiếp)
+        continue-on-error: true
+        env:
+          QA_MINUTES: '40'
+        run: timeout 45m python tools/qa/words.py fix
       - name: Lưu MP3 và đăng lại bản thử
         env:
           GH_TOKEN: ${{ github.token }}
