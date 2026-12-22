@@ -177,7 +177,7 @@
 .chant-strip i.on { opacity: 1; animation: pop2 .3s; }
 .chant-strip img { width: 28px; height: 28px; }
 /* Sơ đồ tư duy (mục 13) */
-.mm { position: relative; width: 100%; aspect-ratio: 4 / 5; max-height: 50vh; min-height: 330px; margin: 0 auto; }
+.mm { position: relative; width: 100%; aspect-ratio: 4 / 5; max-height: 62vh; min-height: 330px; margin: 0 auto; }
 .mm svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .mm line { stroke: rgba(125,249,255,.45); stroke-width: .9; vector-effect: non-scaling-stroke; stroke-linecap: round; transition: stroke .25s, stroke-width .25s; }
 .mm.focus line { stroke: rgba(255,255,255,.12); }
@@ -241,7 +241,7 @@ body.in-write .ask-mia { display: none; }
 .bank span { padding: 4px 10px; border-radius: 99px; background: rgba(255,214,107,.18); font-weight: 800; font-size: 15px; }
 
 /* Trò Tìm hình */
-.find-scene { width: 100%; max-height: 62vh; border-radius: 22px; display: block; touch-action: manipulation; }
+.find-scene { width: 100%; max-height: 50vh; border-radius: 22px; display: block; touch-action: manipulation; }
 .find-it { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .find-it.bad { animation: shake .4s; }
 .find-word { font: 800 24px var(--font-body); fill: #062033; stroke: #fff; stroke-width: 5px; paint-order: stroke; pointer-events: none; }
