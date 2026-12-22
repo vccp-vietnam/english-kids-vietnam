@@ -83,6 +83,7 @@ async function runSteps(p, tag, needed, rec) {
     if (ok) okCount++; else if (guard++ > 1) break;
   }
   if (await p.locator('button[class*=step]').count()) maxDone = Math.max(maxDone, await p.locator('button[class*=step].done').count());
+  rec.done = maxDone;
   return Math.max(maxDone, okCount);
 }
 
@@ -98,7 +99,8 @@ async function role5(browser, url, vp) {
   const sheet = p.locator('.btn.lime:visible').first();
   if (await sheet.waitFor({ timeout: 4000 }).then(() => true).catch(() => false)) { await sheet.click({ force: true }); rec.taps++; await p.waitForTimeout(600); }
   L.viol(P, 'b-warmup-k', 'Mầm non: vào bài lần đầu trong ngày có khởi động âm', 'nặng', await p.getByText('Sound warm-up').first().waitFor({ timeout: 4000 }).then(() => null, () => tag), 'không thấy "Sound warm-up"');
-  const done = await runSteps(p, tag, 4, rec);
+  await runSteps(p, tag, 4, rec);
+  const done = rec.done; // chỉ đếm bước đã có dấu ✓, không tính lượt khởi động âm
   // Mầm non: bước "Chữ & âm" do app thêm lúc chạy (không nằm trong file bài) nên soát ngay trên màn chủ đề
   L.viol(P, 'b-phonics-k', 'Mầm non: chủ đề có bước phonics "Chữ & âm"', 'nặng', (rec.steps || []).some((t) => /Letters|Chữ & âm/.test(t)) ? null : tag, `không thấy bước "Chữ & âm": ${(rec.steps || []).join(' | ').replace(/\s+/g, ' ')}`);
   const lim = rules.ui.maxTapsToLesson.k, tapsToStart = rec.firstTaps || rec.taps;

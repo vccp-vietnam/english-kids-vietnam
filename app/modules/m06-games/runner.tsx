@@ -59,6 +59,8 @@ export function Runner(p: RunnerProps) {
   if (end)
     return (
       <div class="play">
+        {/* ✕ ở màn khen: vẫn lưu kết quả như Continue rồi về danh sách bước */}
+        <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={() => p.onFinish({ results: results.current, ...end })}>✕</button></div>
         <div class="done-scr glass" style={{ borderRadius: '28px' }}>
           <img class="mascot" src={`${import.meta.env.BASE_URL}img/${ctx.guide}.svg`} alt="" />
           <h2 style={{ fontSize: '34px', color: 'var(--glow-ink)' }}>{end.stars === 3 ? 'Amazing!' : end.stars === 2 ? 'Great job!' : 'Good try!'}</h2>
