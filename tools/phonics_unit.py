@@ -22,7 +22,7 @@ BUILT = os.path.join(ROOT, 'content', 'phonics', 'unit-built.json')
 SOUND_MAP = {('b', 'bə'): 'b', ('c', 'kə'): 'c', ('a', 'æ'): 'a', ('d', 'də'): 'd', ('i', 'ɪ'): 'i', ('e', 'ɛ'): 'e', ('g', 'ɡə'): 'g',
              ('h', 'hə'): 'h', ('o', 'ɑ'): 'o', ('m', 'mm'): 'm', ('u', 'ʌ'): 'u', ('l', 'll'): 'l', ('n', 'nn'): 'n', ('t', 'tə'): 't',
              ('f', 'ff'): 'f', ('w', 'wə'): 'w', ('p', 'pə'): 'p', ('k', 'kə'): 'k', ('s', 'ss'): 's', ('r', 'ɹə'): 'r', ('qu', 'kwə'): 'qu', ('q', 'kwə'): 'qu',
-             ('x', 'ks'): 'x', ('j', 'ʤə'): 'j', ('v', 'vv'): 'v', ('y', 'jə'): 'y', ('z', 'zz'): 'z', ('sh', 'ʃʃ'): 'sh', ('ee', 'i'): 'ee', ('oo', 'u'): 'oo'}
+             ('x', 'ks'): 'x', ('j', 'ʤə'): 'j', ('v', 'vv'): 'v', ('y', 'jə'): 'y', ('z', 'zz'): 'z', ('sh', 'ʃʃ'): 'sh', ('ee', 'i'): 'ee', ('oo', 'u'): 'oo', ('i', 'I'): 'ai', ('a', 'A'): 'ei'}
 TOKEN = re.compile(r'\[(\w+)\]\(/([^/]+)/\)')
 
 
@@ -79,6 +79,17 @@ def segments(x, gap=0.45, thr=0.02):
     return out
 
 
+WORD_RMS = 0.112  # ≈ −19 dB: lời máy đọc đưa về mức chung; âm sạch đi theo ×0,9 (≈ −20 dB)
+
+
+def norm_speech(x, seg):
+    """Đưa phần có tiếng (không tính khe lặng) về WORD_RMS bằng hệ số khuếch đại; đỉnh vượt 0,95 thì nén mềm."""
+    v = np.concatenate([x[a:b] for a, b in seg])
+    g = WORD_RMS / max(C.rms(v), 1e-6)
+    y = x * g
+    return np.where(np.abs(y) > 0.95, np.tanh(y / 0.95) * 0.95, y).astype(np.float32)
+
+
 def sound_clip(name, ref_rms):
     x = C.load(os.path.join(BANK, f's-{name}.mp3'))
     return C.level(x, ref_rms * 0.9)
@@ -99,6 +110,7 @@ def build():
             if built.get(key) == md5(fn): continue
             x = C.load(fn)
             seg = segments(x, gap=0.5)
+            if seg: x = norm_speech(x, seg)
             gap0 = np.zeros(int(0.45 * SR), dtype=np.float32)
             if t['file'].split('/')[-1].startswith('ps-'):
                 if not seg: continue

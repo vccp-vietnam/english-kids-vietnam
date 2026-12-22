@@ -66,6 +66,15 @@ def trim_silence(keep=0.06):
             save(fade(x[a:b], 0.005, 0.02), os.path.join(AUD, f))
 
 
+def normalize_words(target=0.1):
+    """Từ mẫu và câu nhắc do máy đọc to hơn âm cắt 4–7 dB: đưa về cùng mức (rms cả file ≈ -20 dB) để nghe nối nhau không chênh. Làm lặp lại được."""
+    for f in sorted(os.listdir(AUD)):
+        if not f.endswith('.mp3') or not f.startswith(('w-', 'cue-')): continue
+        x = load(os.path.join(AUD, f))
+        if rms(x) > 0 and abs(20 * np.log10(target / rms(x))) > 0.5:
+            save(level(x, target), os.path.join(AUD, f))
+
+
 def fade(x, fin=0.004, fout=0.02):
     x = x.copy()
     a, b = int(fin * SR), int(fout * SR)
@@ -217,6 +226,9 @@ SRC = {
     'oo': ('food', 0.450, 0.555, 'tempo', 0.40, 0.28),    # /uː/ trong "food"
     'ar': ('car', 0.350, 0.500, 'tempo', 0.40, 0.28),     # /ɑr/ trong "car"
     'or': ('fork', 0.310, 0.400, 'tempo', 0.40, 0.28),    # /ɔr/ trong "fork"
+    # Âm dài (chữ i /aɪ/, chữ a /eɪ/) cho âm riêng của Unit lớp 2; chỉ để ghép vào ps-*/chant, không phải chữ của chặng
+    'ai': ('kite', 0.320, 0.500, 'tempo', 0.45, 0.30),
+    'ei': ('cake', 0.320, 0.500, 'tempo', 0.45, 0.30),
 }
 STAGE_LETTERS = {1: ['s', 'a', 't', 'p', 'i', 'n'], 2: list('mdgock'), 3: list('ebfhlru'), 4: list('zvwyjxq'), 5: ['sh', 'ch', 'th', 'ng', 'ee', 'oo', 'ar', 'or']}
 SRC_ORIGIN = {  # nguồn chặng 2: từ mẫu Kokoro đã có sẵn trong các gói khác (chép một lần vào ph-2/audio/src-*.mp3, không đổi)
@@ -226,7 +238,7 @@ SRC_ORIGIN = {  # nguồn chặng 2: từ mẫu Kokoro đã có sẵn trong các
     'egg': 'english/g1-u3-street-market/audio/p-egg.mp3', 'run': 'english/g1-u11-bus-stop/audio/w-run.mp3', 'leg': 'library/s-frog-life/audio/w-leg.mp3',
     'zoo': 'english/g2-u10-zoo/audio/p-zoo.mp3', 'van': 'english/g1-u16-home/audio/p-van.mp3', 'window': 'english/g1-u16-home/audio/p-window.mp3',
     'yes': 'english/g3-u3-our-friends/audio/w-yes.mp3', 'juice': 'english/g1-u1-school-playground/audio/w-juice.mp3',
-    'six': 'english/g1-u16-home/audio/w-six.mp3', 'queen': 'english/g2-u5-classroom/audio/p-queen.mp3',
+    'six': 'english/g1-u16-home/audio/w-six.mp3', 'queen': 'english/g2-u5-classroom/audio/p-queen.mp3', 'kite': 'english/g1-u1-school-playground/audio/w-kite.mp3', 'cake': 'english/g1-u12-lake/audio/w-cake.mp3',
     'ship': 'english/g2-u3-seaside/audio/p-ship.mp3', 'cheese': 'english/g2-u7-kitchen/audio/p-cheese.mp3', 'three': 'english/g1-u13-canteen/audio/w-three.mp3',
     'king': 'english/g5-u17-stories/audio/w-king.mp3', 'bee': 'english/g1-u7-garden/audio/w-bee.mp3', 'food': 'library/ant-grasshopper/audio/w-food.mp3',
     'car': 'english/g1-u11-bus-stop/audio/w-car.mp3', 'fork': 'english/g1-u13-canteen/audio/w-fork.mp3',
@@ -316,7 +328,7 @@ def blend(word):
 
 def ensure_stage_sources(letters):
     os.makedirs(AUD, exist_ok=True)
-    need = {SRC[l][0] for l in letters}
+    need = {SRC[l][0] for l in letters} | ({'kite', 'cake'} if 'sh' in letters else set())
     for w, rel in SRC_ORIGIN.items():
         if w not in need: continue
         dst = os.path.join(AUD, f'src-{w}.mp3')
@@ -342,6 +354,8 @@ def main(stage=1):
     for st in range(1, stage):  # bé chạm chữ trong từ ghép phải nghe được MỌI âm đã học: chép âm các chặng trước vào gói này
         for f in os.listdir(os.path.join(ROOT, f'ph-{st}', 'audio')):
             if f.startswith('s-') and not os.path.exists(os.path.join(AUD, f)): shutil.copy(os.path.join(ROOT, f'ph-{st}', 'audio', f), os.path.join(AUD, f))
+    if stage == 5:
+        for l in ('ai', 'ei'): save(make(l), os.path.join(AUD, f's-{l}.mp3'))  # âm dài riêng của Unit lớp 2 (không thuộc chữ của chặng)
     if stage == 3: shutil.copy(os.path.join(ROOT, 'ph-2', 'audio', 's-k.mp3'), os.path.join(AUD, 's-ck.mp3'))  # ck đọc /k/
     if stage == 4: shutil.move(os.path.join(AUD, 's-q.mp3'), os.path.join(AUD, 's-qu.mp3'))  # chữ qu đọc /kw/
     lesson_f = os.path.join(PACK, 'lesson.json')
@@ -352,6 +366,7 @@ def main(stage=1):
         b['t'] = t
     json.dump(lesson, open(lesson_f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     trim_silence()
+    normalize_words()
     cut_words = ['tas'] if stage == 1 else [(n[k], n.get('g' if k == 'w' else 'dg')) for n in lesson['nonsense'] for k in ('w', 'd')]  # kể cả đáp án nhiễu (bé bấm nghe)
     for w in cut_words:  # từ vô nghĩa đọc bằng đúng các âm đã đạt
         w, units = (w, None) if isinstance(w, str) else w
