@@ -171,6 +171,31 @@ def trim_onset(results):
     return audio
 
 
+# Từ đơn: đứng một mình thì Kokoro "vào hơi" hỏng, chèn tiếng thừa đầu từ ("egg" → "zeg/leg", "under" → "thunder",
+# "bee" → "a-bee") và đôi khi cả cuối từ ("six" → "sexa"). Đọc sau một câu dẫn có nghỉ rồi cắt bỏ câu dẫn thì sạch.
+LEAD_INS = ['Now listen...', 'Look at this.', 'Say this word:', 'Okay.', 'Here it is:']
+
+
+def is_word(t):
+    return not t.get('pause') and not t.get('trim') and 'sound' not in t and len(t['text'].split()) == 1
+
+
+def read_word(pipe, text, voice, speed, lead=LEAD_INS[0]):
+    """Đọc '<câu dẫn> <từ>' rồi cắt lấy từ, từ sau quãng nghỉ dài nhất (chừa 30 ms). Không thấy quãng nghỉ → None."""
+    import numpy as np
+    x = np.concatenate([np.asarray(r.audio, dtype=np.float32) for r in pipe(f'{lead} {text}', voice=voice, speed=speed)])
+    h = SR // 200
+    e = np.array([np.sqrt((x[i:i + h] ** 2).mean()) for i in range(0, len(x) - h, h)])
+    on = np.where(e >= 0.012 * e.max())[0]
+    gaps = np.diff(on)
+    if not len(gaps) or gaps.max() < 13:
+        return None
+    x = x[max(0, on[int(gaps.argmax()) + 1] * h - int(0.03 * SR)):].copy()
+    n = int(0.01 * SR)
+    x[:n] *= np.linspace(0, 1, n, dtype=np.float32)
+    return x
+
+
 def fingerprint(t):
     v, sp = VOICES[t['voice']]
     key = [normalize(t['text'], t['voice']), v, t.get('speed', sp)] + ([t['pause']] if t.get('pause') else [])
@@ -225,7 +250,8 @@ def main(root='content'):
             chunks = [audio]
         else:
             if is_short(t):
-                chunks = [trim_onset(list(pipe(normalize(t['text'], t['voice']), voice=voice, speed=t.get('speed', sp))))]
+                x = read_word(pipe, normalize(t['text'], t['voice']), voice, t.get('speed', sp)) if is_word(t) else None
+                chunks = [x if x is not None else trim_onset(list(pipe(normalize(t['text'], t['voice']), voice=voice, speed=t.get('speed', sp))))]
             else:
                 sp2, texts, g = plan(t)
                 gap = np.zeros(int(SR * g), dtype=np.float32)

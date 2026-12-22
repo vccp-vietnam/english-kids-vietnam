@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        job: ['audit 0/4', 'audit 1/4', 'audit 2/4', 'audit 3/4', 'cand']
+        job: ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13']
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -23,12 +23,10 @@ jobs:
           pip install -q "kokoro>=0.9.4" soundfile numpy scipy faster-whisper num2words transformers phonemizer
       - env: { JOB: '${{ matrix.job }}' }
         run: |
-          set -o pipefail
-          mkdir -p tools/tmp/out
-          if [ "$JOB" = cand ]; then python tools/tmp/cand.py egg,leaf,bee,key,six,size,soap,hen,wall,moon,hour,in,under,spot,bed,yellow,ears,eye,odd,earth,nut,cup,on,apple,cat,dog,mouth,iron 2>&1 | tee tools/tmp/out/log-cand.txt
-          else python tools/qa/words.py $JOB 2>&1 | tee "tools/tmp/out/log-${JOB:6:1}.txt"; cp /tmp/words-*.json tools/tmp/out/; fi
+          mkdir -p tools/tmp/out; set -o pipefail
+          python tools/qa/words.py fix $JOB/14 2>&1 | tee tools/tmp/out/log-$JOB.txt
       - if: always()
         run: |
           git config user.name "VietKids English TTS"; git config user.email "actions@users.noreply.github.com"
-          git add -f tools/tmp/out; git commit -qm "Kết quả soát từ (tạm)" || exit 0
-          for i in 1 2 3 4 5 6; do git fetch -q origin claude/project-thread-smppe6 && git rebase -q FETCH_HEAD && git push -q origin HEAD:claude/project-thread-smppe6 && break; sleep $((i*4)); done
+          git add -A content tools/qa; git add -f tools/tmp/out; git commit -qm "Kết quả soát từ (tạm)" || exit 0
+          for i in 1 2 3 4 5 6 7 8 9 10 11 12; do git fetch -q origin claude/project-thread-smppe6 && git rebase -q FETCH_HEAD && git push -q origin HEAD:claude/project-thread-smppe6 && break; sleep $((i*4)); done
