@@ -61,7 +61,7 @@ export function Runner(p: RunnerProps) {
       <div class="play">
         <div class="done-scr glass" style={{ borderRadius: '28px' }}>
           <img class="mascot" src={`${import.meta.env.BASE_URL}img/${ctx.guide}.svg`} alt="" />
-          <h2 style={{ fontSize: '34px', color: 'var(--glow)' }}>{end.stars === 3 ? 'Amazing!' : end.stars === 2 ? 'Great job!' : 'Good try!'}</h2>
+          <h2 style={{ fontSize: '34px', color: 'var(--glow-ink)' }}>{end.stars === 3 ? 'Amazing!' : end.stars === 2 ? 'Great job!' : 'Good try!'}</h2>
           <div class="stars">{[1, 2, 3].map((k) => <i class={k <= end.stars ? '' : 'off'} style={{ animationDelay: `${k * 0.2}s` }}>⭐</i>)}</div>
           <Reward childId={currentChildId()} stars={end.stars} />
           <button class="btn lime wide" onClick={() => p.onFinish({ results: results.current, ...end })}>Continue ➜</button>
@@ -77,7 +77,7 @@ export function Runner(p: RunnerProps) {
         <span class="muted" style={{ fontSize: '14px' }}>{i + 1}/{p.activities.length}</span>
       </div>
       {a && <ActivityView a={a} ctx={ctx} />}
-      {cheer && <div class="cheer"><div>{cheer.text}</div><MiniFireworks /></div>}
+      {cheer && <div class="cheer"><div class="cheer-bar"><img src={`${import.meta.env.BASE_URL}img/${ctx.guide}.svg`} alt="" />{cheer.text}</div><MiniFireworks /></div>}
     </div>
   );
 }

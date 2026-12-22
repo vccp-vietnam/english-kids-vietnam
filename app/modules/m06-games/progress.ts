@@ -30,7 +30,7 @@ export async function saveStep(childId: string, lessonId: string, strand: Progre
   const p = (await getProgress(childId, lessonId)) ?? { childId, lessonId, strand, stars: 0, bestScore: 0, tries: 0, steps: {}, missedWords: [], firstDoneAt: '', lastDoneAt: '' };
   const first = p.steps[step] == null;
   p.steps[step] = Math.max(p.steps[step] ?? 0, score);
-  await db.put('progress', { ...p, lastDoneAt: p.lastDoneAt || now });
+  await db.put('progress', { ...p, lastDoneAt: p.stars ? p.lastDoneAt : now });
   emit('step:done', { childId, lessonId, step, first });
 }
 

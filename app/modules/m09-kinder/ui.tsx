@@ -43,7 +43,7 @@ function Top(props: { title: string; onBack: () => void; right?: any }) {
   return (
     <div class="play-top">
       <button class="xbtn" aria-label="Quay lại" onClick={props.onBack}>←</button>
-      <h2 style={{ flex: 1, fontSize: '26px', color: 'var(--glow)' }}>{props.title}</h2>
+      <h2 style={{ flex: 1, fontSize: '26px', color: 'var(--glow-ink)' }}>{props.title}</h2>
       {props.right}
     </div>
   );
@@ -141,7 +141,7 @@ export function KinderLesson(props: { child: Child; packId: string; onExit: () =
       <div class="play">
         <div class="done-scr glass" style={{ borderRadius: '28px' }}>
           <img class="mascot" src={`${base}img/pu.svg`} alt="" />
-          <h2 style={{ fontSize: '34px', color: 'var(--glow)' }}>Super! {L.emoji}</h2>
+          <h2 style={{ fontSize: '34px', color: 'var(--glow-ink)' }}>Super! {L.emoji}</h2>
           <div class="stars">{[1, 2, 3].map((k) => <i class={k <= end.stars ? '' : 'off'} style={{ animationDelay: `${k * 0.2}s` }}>⭐</i>)}</div>
         </div>
         <div class="tip">

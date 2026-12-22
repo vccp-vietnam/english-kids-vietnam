@@ -81,7 +81,9 @@ for (const file of walk(ROOT).filter((f) => f.endsWith(`${sep}pack.json`))) {
   const { tts, ...pub } = meta;
   const manifest = { ...pub, path: rel, bytes, files, copyright: COPYRIGHT };
   writeFileSync(join(dir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
-  packs.push({ id: meta.id, path: rel, strand: meta.strand, level: meta.level, title: meta.title, titleVi: meta.titleVi, version: meta.version, bytes, files: files.length });
+  // Ảnh bìa hiện ở danh sách Unit: tranh màu nước của bài (t.webp nếu có, không thì tranh đầu tiên)
+  const cover = ['img/t.webp', 'img/p01.webp'].find((c) => files.some((f) => f.path === c));
+  packs.push({ id: meta.id, path: rel, strand: meta.strand, level: meta.level, title: meta.title, titleVi: meta.titleVi, version: meta.version, bytes, files: files.length, ...(cover ? { cover } : {}) });
 }
 const ids = packs.map((p) => p.id);
 for (const id of ids) if (ids.indexOf(id) !== ids.lastIndexOf(id)) errors.push(`Trùng mã gói ${id}`);

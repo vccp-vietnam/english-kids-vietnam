@@ -11,7 +11,7 @@ export function InstallScreen(p: { onDone: () => void; light?: boolean }) {
   const Step = (n: number, t: any) => <li><b>{n}</b><span>{t}</span></li>;
   return (
     <div class={`panel glass install ${p.light ? 'light' : ''}`}>
-      <img src={`${base}img/icon-192.png`} alt="" width={96} height={96} style={{ borderRadius: '22px', boxShadow: '0 0 30px rgba(125,249,255,.45)' }} />
+      <img src={`${base}img/icon-192.png`} alt="" width={96} height={96} style={{ borderRadius: '22px', boxShadow: '0 3px 0 var(--shade)' }} />
       <h1 class="title-kid" style={{ fontSize: '26px' }}>Thêm VietKids English ra màn hình chính</h1>
       <p>Lần sau con và bố mẹ chỉ cần chạm biểu tượng Pu để vào học, không phải mở trình duyệt gõ địa chỉ. Học được cả khi không có mạng.</p>
       {pf === 'installed' && <p class="ok">✅ VietKids English đã có trên màn hình chính.</p>}

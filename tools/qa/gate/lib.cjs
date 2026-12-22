@@ -137,6 +137,12 @@ async function toMap(p) {
   }
   return false;
 }
+/** Đóng lời chào đầu buổi và thẻ nhắc cài app (che bản đồ) như bé/bố mẹ bấm "Để sau". */
+async function closeGreet(p) {
+  await p.locator('.greet .link').click({ timeout: 2500 }).catch(() => {});
+  await p.locator('.install-nudge .ghost').click({ timeout: 1000 }).catch(() => {});
+  await p.waitForTimeout(300);
+}
 /** Một thao tác tự chơi: ưu tiên nút tiếp tục/đáp án. Trả về nhãn thao tác (hoặc null). */
 async function stepAct(p) {
   const pair = p.locator('.opt:not(.done):visible');
@@ -151,4 +157,4 @@ async function stepAct(p) {
   for (const s of sel) { const l = p.locator(s); const n = await l.count(); if (n) { const i = s.includes('opts') || s.includes('pool') ? Math.floor(Math.random() * n) : 0; await l.nth(i).click({ timeout: 800 }).catch(() => {}); return s; } }
   return null;
 }
-module.exports = { rules, ROOT, OUT, SHOTS, add, checks, viol, declare, flush, serve, build, shot, audit, attachErrors, setup, toMap, stepAct, pin };
+module.exports = { rules, ROOT, OUT, SHOTS, add, checks, viol, declare, flush, serve, build, shot, audit, attachErrors, setup, toMap, closeGreet, stepAct, pin };

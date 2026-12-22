@@ -66,7 +66,7 @@ export function DailyReview(p: { child: Child; onExit: () => void; day?: string 
       <div class="play">
         <div class="done-scr glass" style={{ borderRadius: '28px' }}>
           <div style={{ fontSize: '72px' }}>📒</div>
-          <h2 style={{ fontSize: '30px', color: 'var(--glow)' }}>{end.right === end.total ? 'Perfect!' : 'Well done!'}</h2>
+          <h2 style={{ fontSize: '30px', color: 'var(--glow-ink)' }}>{end.right === end.total ? 'Perfect!' : 'Well done!'}</h2>
           <p style={{ fontSize: '20px' }}>✅ {end.right} / {end.total} · ⬆️ {end.up}</p>
         </div>
         <button class="btn lime wide" onClick={p.onExit}>OK ➜</button>
@@ -112,7 +112,7 @@ export function VocabBook(p: { child: Child; onReview: () => void; onBack?: () =
     <div class="play">
       <div class="play-top">
         {p.onBack && <button class="xbtn" aria-label="Quay lại" onClick={p.onBack}>←</button>}
-        <h2 style={{ flex: 1, fontSize: '24px', color: 'var(--glow)' }}>📒 My words</h2>
+        <h2 style={{ flex: 1, fontSize: '24px', color: 'var(--glow-ink)' }}>📒 My words</h2>
         <span class="chip">🏆 {s.mastered}/{s.total}</span>
       </div>
       <div class="glass" style={{ padding: '16px', borderRadius: '24px', textAlign: 'center' }}>

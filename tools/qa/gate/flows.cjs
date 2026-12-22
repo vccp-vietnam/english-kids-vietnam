@@ -81,7 +81,7 @@ async function role5(browser, url, vp) {
   const tag = `k-${vp.w}`; const { ctx, p } = await newPage(browser, url, vp);
   await L.setup(p, url, { grade: 'Mầm non' });
   if (!(await L.toMap(p))) { await p.goto(url + '#/map'); await p.waitForTimeout(600); }
-  await L.audit(p, P, `${tag}-map`);
+  await L.closeGreet(p); await L.audit(p, P, `${tag}-map`);
   const rec = { taps: 0 };
   await p.locator('.hot').nth(0).click({ force: true }); rec.taps++; await p.waitForTimeout(500);
   await L.audit(p, P, `${tag}-kinder`);
@@ -101,7 +101,7 @@ async function role5(browser, url, vp) {
 async function role3(browser, url, vp, opts = {}) {
   const tag = `g3-${opts.nomic ? 'nomic-' : ''}${vp.w}`; const { ctx, p } = await newPage(browser, url, vp, opts.nomic);
   await L.setup(p, url, { grade: 'Lớp 3', mic: !opts.nomic });
-  await L.toMap(p); await L.audit(p, P, `${tag}-map`);
+  await L.toMap(p); await L.closeGreet(p); await L.audit(p, P, `${tag}-map`);
   const n = await p.locator('.hot').count();
   for (let i = 0; i < n; i++) {
     const before = p.url(); await p.locator('.hot').nth(i).click({ force: true, timeout: 5000 }).catch(() => {}); await p.waitForTimeout(450);

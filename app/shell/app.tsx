@@ -23,9 +23,10 @@ import { VocabBook, DailyReview, startVocab } from '../modules/m12-vocab';
 import { ParentBook, startLog, ReceiveTransfer, restartApp } from '../modules/m13-parent';
 import '../modules/m13-parent/book.css';
 import { startInsights } from '../modules/m16-insights';
-import { GiftRoom, GiftButton, startGifts } from '../modules/m17-gifts';
+import { GiftRoom, startGifts } from '../modules/m17-gifts';
 import { AskMia } from '../modules/m18-tutor';
 import { PhonicsCorner, PhonicsLesson, PhonicsGate } from '../modules/m19-phonics';
+import { HomeDock } from './home-dock';
 import { Labs } from './labs';
 import { About } from './about';
 import { SharePage } from './share';
@@ -148,11 +149,7 @@ function App(p: { info: CoreInfo }) {
       return needChild((c) => (
         <div class="map-scr">
           <WorldMap child={c} onIsland={(d) => go(d.route)} onSwitch={() => go('/who')} />
-          <div class="dock">
-            <button class="btn star round" aria-label="Sổ từ vựng" onClick={() => go('/words')}>📒</button>
-            <button class="btn lime round" aria-label="Chữ cái và âm" onClick={() => go('/phonics')}>🔤</button>
-            <GiftButton child={c} onOpen={() => go('/gifts')} />
-          </div>
+          <HomeDock child={c} onGo={go} />
           <InstallNudge floating onGuide={() => go('/install')} />
           <Hello child={c} onGo={go} />
         </div>

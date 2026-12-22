@@ -59,7 +59,7 @@ export function GiftRoom(p: { child: Child; onBack: () => void }) {
     <div class="play gf">
       <div class="play-top">
         <button class="xbtn" aria-label="Quay lại" onClick={p.onBack}>←</button>
-        <h2 style={{ flex: 1, fontSize: '24px', color: 'var(--glow)', margin: 0 }}>🎁 Gift shop</h2>
+        <h2 style={{ flex: 1, fontSize: '24px', color: 'var(--glow-ink)', margin: 0 }}>🎁 Gift shop</h2>
         <span class="gf-gems" aria-label="Ngọc chăm chỉ">💎 {s.gems}</span>
       </div>
       <DiligenceMeter s={s} />
@@ -196,12 +196,3 @@ function HowToEarn() {
   );
 }
 
-/** Nút 🎁 trên bản đồ, kèm số ngọc. */
-export function GiftButton(p: { child: Child; onOpen: () => void }) {
-  const s = useGifts(p.child.id);
-  return (
-    <button class="btn star round gf-dock" aria-label="Tủ quà" onClick={() => { sfx('cham'); p.onOpen(); }}>
-      🎁{s && s.gems > 0 && <span class="gf-badge">{s.gems > 999 ? '999+' : s.gems}</span>}
-    </button>
-  );
-}

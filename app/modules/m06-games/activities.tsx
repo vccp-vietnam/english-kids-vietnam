@@ -334,7 +334,7 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
         <div class="sentence">{a.frame ?? a.say}</div>
         {a.bank && <p class="bank">{a.bank.map((w) => <span>{w}</span>)}</p>}
         {res && !res.reason && !a.frame && (
-          <p style={{ fontSize: '22px' }}>{res.words.map((w) => <span style={{ color: w.ok ? 'var(--lime)' : 'var(--pink)', marginRight: '6px' }}>{w.word}</span>)}</p>
+          <p style={{ fontSize: '22px' }}>{res.words.map((w) => <span style={{ color: w.ok ? 'var(--lime-ink)' : 'var(--pink-ink)', marginRight: '6px' }}>{w.word}</span>)}</p>
         )}
         {res?.reason && <p class="muted">{Speech.REASON_VI[res.reason]}</p>}
       </div>
@@ -391,7 +391,7 @@ function NumberV({ a, ctx }: { a: Extract<Activity, { type: 'number' }>; ctx: Ct
     <>
       <Ask a={a} ctx={ctx} />
       {a.img && <div class="fig"><Pic m={a.img} ctx={ctx} size={110} /></div>}
-      <div class="numshow" style={bad ? { color: 'var(--pink)', animation: 'shake .4s' } : undefined}>{v || '?'}</div>
+      <div class="numshow" style={bad ? { color: 'var(--pink-ink)', animation: 'shake .4s' } : undefined}>{v || '?'}</div>
       {t.hint && <p class="muted" style={{ textAlign: 'center' }}>💡 {a.answer}</p>}
       <div class="keypad">
         {['1', '2', '3', '4', '5', '6', '7', '8', '9', '⌫', '0', '✓'].map((k) => (

@@ -13,7 +13,7 @@ export function Island({ color, w = 180 }: { color: number; w?: number }) {
     <svg viewBox="-10 -30 200 130" width={w} aria-hidden="true">
       <defs>
         <radialGradient id={id} cx="40%" cy="35%" r="70%"><stop offset="0" stop-color={c1} /><stop offset="1" stop-color={c2} /></radialGradient>
-        <linearGradient id={id + 'c'} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3D5A6E" /><stop offset="1" stop-color="#0C1428" /></linearGradient>
+        <linearGradient id={id + 'c'} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c79a68" /><stop offset="1" stop-color="#8a5f3a" /></linearGradient>
         <radialGradient id={id + 'g'}><stop offset="0" stop-color={c1} stop-opacity=".55" /><stop offset="1" stop-color={c1} stop-opacity="0" /></radialGradient>
       </defs>
       <ellipse cx="90" cy="70" rx="80" ry="22" fill={`url(#${id}g)`} />
@@ -140,7 +140,7 @@ export function Placement(props: { child: Pr.Child; onDone: (level: Pr.Grade) =>
   return (
     <div class="panel glass">
       <h1 class="title-kid">Well done! 🌟</h1>
-      <p>Con sẽ bắt đầu ở <b style={{ color: 'var(--star)' }}>{Pr.GRADE_VI[level]}</b> · {Pr.GRADE_LAND[level]}.</p>
+      <p>Con sẽ bắt đầu ở <b style={{ color: 'var(--star-ink)' }}>{Pr.GRADE_VI[level]}</b> · {Pr.GRADE_LAND[level]}.</p>
       {level !== g && <p class="note">Con học lại mức {Pr.GRADE_VI[level]} cho chắc trước. Bố mẹ đổi được mức trong Sổ liên lạc bất cứ lúc nào.</p>}
       <button class="btn lime wide" onClick={() => props.onDone(level)}>Start! ➜</button>
     </div>
