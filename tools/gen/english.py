@@ -156,19 +156,33 @@ def reading_writing(u, say, words):
 
 
 def add_to_kept(pid, u):
-    """Gói soạn tay (keep:): chỉ chèn thêm bước Đọc hiểu và Tập viết trước Game, giữ nguyên phần còn lại."""
+    """Gói soạn tay (keep:): chỉ chèn thêm Nghe đoạn dài, Đọc hiểu, Tập viết, nói mở và từ bổ sung (W), giữ nguyên phần còn lại."""
     d = os.path.join(ROOT, 'content', 'english', pid)
     read = lambda f: json.load(open(os.path.join(d, f), encoding='utf-8'))
     lesson, pack = read('lesson.json'), read('pack.json')
-    tts = [t for t in pack['tts'] if not re.match(r'audio/[rq]\d+\.mp3$', t['file'])]
+    tts = [t for t in pack['tts'] if not re.match(r'audio/([rqno]|lq)\d+\.mp3$', t['file'])]
 
     def say(text, voice='narrator', speed=0.85, name=None):
         f = 'audio/' + name + '.mp3'
         tts.append({'file': f, 'text': text, 'voice': voice, 'speed': speed})
         return f
-    steps = [s for s in lesson['steps'] if s['kind'] not in ('reading', 'writing')]
+    steps = [s for s in lesson['steps'] if s['kind'] not in ('listening', 'reading', 'writing')]
+    extra = [[x.strip() for x in i.split('=')] for i in u.get('W', '').split(';') if i.strip()]
+    if extra:  # từ bổ sung theo sách: thêm vào danh sách từ và một bài nối
+        names = [e[0] for e in extra]
+        lesson['words'] = [w for w in lesson['words'] if w['word'] not in names]
+        first = lesson['words'][0]
+        tts = [t for t in tts if t['file'] not in {'audio/w-' + slug(n) + '.mp3' for n in names}]
+        new = [{'word': w, 'vi': vi, 'img': e, 'audio': say(w, speed=0.8, name='w-' + slug(w)), 'tags': ['sgk']} for w, vi, e, *_ in extra]
+        lesson['words'] += new
+        vocab = next(s for s in steps if s['kind'] == 'vocab')
+        vocab['activities'] = [a for a in vocab['activities'] if a['id'] != 'ma-sgk1'] + [
+            {'id': 'ma-sgk1', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
+             'pairs': [{'left': {'img': w['img']}, 'right': w['word'], 'audio': w['audio']} for w in (new + [first])[:4]]}]
+    speak = next(s for s in steps if s['kind'] == 'speak')
+    speak['activities'] = [a for a in speak['activities'] if not a['id'].startswith('so-')] + open_speaking(u, say)
     at = next(i for i, s in enumerate(steps) if s['kind'] == 'game')
-    steps[at:at] = reading_writing(u, say, lesson['words'])
+    steps[at:at] = listening(u, say) + reading_writing(u, say, lesson['words'])
     lesson['steps'], pack['tts'] = steps, tts
     for f, x in (('pack.json', pack), ('lesson.json', lesson)):
         json.dump(x, open(os.path.join(d, f), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -381,7 +395,7 @@ def main():
             pack = None
             if u['slug'].startswith('keep:'):
                 pack = u['slug'][5:]
-                if u.get('RD') or u.get('WL'):
+                if any(u.get(k) for k in ('RD', 'WL', 'LD', 'SO', 'W')):
                     add_to_kept(pack, u)
             elif u['slug'] != '-' and 'W' in u:
                 pack, n = build(g, u)
