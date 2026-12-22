@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { STAGES } from '../app/modules/m19-phonics/data';
 
-const ALL: Record<string, string> = { 'ph-1': 'satpin', 'ph-2': 'mdgock', 'ph-3': 'ckeurhbfl', 'ph-4': 'jvwxyzqu' };
+const ALL: Record<string, string> = { 'ph-1': 'satpin', 'ph-2': 'mdgock', 'ph-3': 'ckeurhbfl', 'ph-4': 'jvwxyzqu', 'ph-5': 'shchthngeeooaror' };
 for (const [pid, order] of Object.entries(ALL)) suite(pid, order);
 
 function suite(pid: string, order: string) {
@@ -23,7 +23,7 @@ describe('M19 Phonics ' + pid, () => {
       expect(existsSync(join(dir, `audio/s-${l.l}.mp3`))).toBe(true);
       for (const c of before) expect(existsSync(join(dir, `audio/s-${c}.mp3`))).toBe(true); // chạm chữ cũ trong từ ghép phải có tiếng
       expect(l.strokes.length).toBeGreaterThan(0);
-      expect(l.l === 'ck' ? l.word.endsWith('ck') : l.l === 'x' ? l.word.endsWith('x') : l.word.startsWith(l.l)).toBe(true);
+      expect(l.l.length > 1 || l.l === 'x' ? l.word.includes(l.l) : l.word.startsWith(l.l)).toBe(true);
     }
     if (pid === 'ph-1') expect(lesson.letters.find((l: { l: string }) => l.l === 'i').word).not.toBe('insect');
   });
@@ -31,10 +31,10 @@ describe('M19 Phonics ' + pid, () => {
     const learned = new Set([...before, ...lesson.letters.map((l: { l: string }) => l.l)]);
     const emojis = new Set<string>();
     for (const b of lesson.blends) {
-      expect([...b.w].every((c: string) => learned.has(c))).toBe(true);
+      expect((b.g ?? [...b.w]).every((c: string) => learned.has(c))).toBe(true);
       expect(files.has(`audio/w-${b.w}.mp3`)).toBe(true);
       expect(existsSync(join(dir, `audio/b-${b.w}.mp3`))).toBe(true);
-      expect(b.t.length).toBe(b.w.length);
+      expect(b.t.length).toBe((b.g ?? [...b.w]).length);
       expect(emojis.has(b.emoji)).toBe(false); // hai từ cùng hình thì bé không chọn được
       emojis.add(b.emoji);
     }
@@ -43,7 +43,7 @@ describe('M19 Phonics ' + pid, () => {
     const learned = new Set([...before, ...lesson.letters.map((l: { l: string }) => l.l)]);
     const ban = new Set('sap sip sit sat nip nit tip tin tan pin pan pat pit nap map mop mat man dog dig dad did cat cap cot cop pot pig pod god gap got kid kit kin dip dim din mad mid mom pop pod nod nog cod cog tog'.split(' '));
     for (const n of lesson.nonsense) {
-      for (const w of [n.w, n.d]) { expect([...w].every((c: string) => learned.has(c))).toBe(true); expect(ban.has(w)).toBe(false); expect(lesson.blends.some((b: { w: string }) => b.w === w)).toBe(false); }
+      for (const [w, u] of [[n.w, n.g], [n.d, n.dg]] as [string, string[] | undefined][]) { expect((u ?? [...w]).every((c: string) => learned.has(c))).toBe(true); expect(ban.has(w)).toBe(false); expect(lesson.blends.some((b: { w: string }) => b.w === w)).toBe(false); }
       expect(n.w).not.toBe(n.d);
       const t = pack.tts.find((x: { file: string }) => x.file === `audio/w-${n.w}.mp3`);
       if (t) expect(t.text).toContain(`[${n.w}](/`); // từ ghép bằng phonics_cut.py (tas) không có dòng đọc máy
@@ -66,7 +66,7 @@ print('BAD',bad)`, join(dir, 'audio')], { encoding: 'utf8' });
   it('có 5 chặng, chặng 1–2 có gói', () => { expect(STAGES.length).toBe(5); expect(STAGES[0].pack).toBe('ph-1'); expect(STAGES[1].pack).toBe('ph-2'); });
   const ff = spawnSync('ffmpeg', ['-version']);
   (ff.status === 0 && np.status === 0 ? it : it.skip)('đo âm đơn: phụ âm không dính nguyên âm, nguyên âm không trượt, không lặng thừa', () => {
-    const r = spawnSync('python3', ['-I', join(process.cwd(), 'tools/qa/phonics_sounds.py'), join(dir, 'audio'), order.replace('ck', '').replace('qu', 'q')], { encoding: 'utf8' });
+    const r = spawnSync('python3', ['-I', join(process.cwd(), 'tools/qa/phonics_sounds.py'), join(dir, 'audio'), pid === 'ph-5' ? 'sh,ch,th,ng,ee,oo,ar,or' : order.replace('ck', '').replace('qu', 'q')], { encoding: 'utf8' });
     expect(r.stdout).toContain('Đạt');
     expect(r.status).toBe(0);
   });

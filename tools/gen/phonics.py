@@ -102,6 +102,33 @@ BLENDS4 = [
     dict(w='box', emoji='📦', vi='cái hộp', real=True), dict(w='fox', emoji='🦊', vi='con cáo', real=True),
 ]
 NONSENSE4 = [dict(w='zub', d='zup'), dict(w='vem', d='vep'), dict(w='wix', d='wib'), dict(w='yeb', d='yem'), dict(w='jub', d='jup')]
+LETTERS5 = [
+    dict(l='sh', word='sheep', emoji='🐑', vi='con cừu', hint='Hai chữ s h đi cùng nhau, đọc "sh" như suỵt (cho em bé ngủ): shhh.',
+         strokes=['M52 30 C44 18 20 20 20 34 C20 50 52 46 52 62 C52 78 24 80 18 68', 'M64 14 L64 82', 'M64 52 C68 30 92 30 92 54 L92 82']),
+    dict(l='ch', word='chair', emoji='🪑', vi='cái ghế', hint='Hai chữ c h đi cùng nhau, đọc "ch" như tiếng tàu hỏa: ch ch ch.',
+         strokes=['M48 40 C38 28 14 34 14 54 C14 74 38 80 48 68', 'M64 14 L64 82', 'M64 52 C68 30 92 30 92 54 L92 82']),
+    dict(l='th', word='thumb', emoji='👍', vi='ngón cái', hint='Đặt đầu lưỡi giữa hai hàm răng và thổi nhẹ: th (không rung giọng).',
+         strokes=['M40 14 L40 76 C40 86 52 86 58 80', 'M24 36 L58 36', 'M72 14 L72 82', 'M72 52 C76 30 98 30 98 54 L98 82']),
+    dict(l='ng', word='ring', emoji='💍', vi='cái nhẫn', hint='Hai chữ n g đi cùng nhau, đọc một âm mũi ở cuối từ: ng (không đọc "ơn-gờ").',
+         strokes=['M20 30 L20 80', 'M20 52 C24 30 52 28 52 52 L52 80', 'M84 46 C84 30 62 32 62 54 C62 76 84 76 84 58', 'M84 36 L84 80 C84 94 68 96 60 88']),
+    dict(l='ee', word='bee', emoji='🐝', vi='con ong', hint='Hai chữ e e đi cùng nhau, đọc "i" dài: iii (như "bi").',
+         strokes=['M14 56 L44 56 C44 30 14 30 14 56 C14 82 38 84 44 70', 'M56 56 L86 56 C86 30 56 30 56 56 C56 82 80 84 86 70']),
+    dict(l='oo', word='moon', emoji='🌙', vi='mặt trăng', hint='Hai chữ o o đi cùng nhau, môi tròn, đọc "u" dài: uuu.',
+         strokes=['M30 34 C6 34 6 80 30 80 C54 80 54 34 30 34', 'M72 34 C48 34 48 80 72 80 C96 80 96 34 72 34']),
+    dict(l='ar', word='car', emoji='🚗', vi='xe hơi', hint='Hai chữ a r đi cùng nhau, đọc "a" dài như bác sĩ bảo "a": aaa (ar).',
+         strokes=['M40 54 C40 34 12 34 12 56 C12 78 40 78 40 58', 'M40 34 L40 80', 'M64 30 L64 80', 'M64 52 C68 30 90 28 94 36']),
+    dict(l='or', word='fork', emoji='🍴', vi='cái nĩa', hint='Hai chữ o r đi cùng nhau, tròn môi, đọc "o" dài: or.',
+         strokes=['M30 34 C6 34 6 80 30 80 C54 80 54 34 30 34', 'M64 30 L64 80', 'M64 52 C68 30 90 28 94 36']),
+]
+BLENDS5 = [
+    dict(w='ship', g=['sh', 'i', 'p'], emoji='🚢', vi='con tàu', real=True), dict(w='bath', g=['b', 'a', 'th'], emoji='🛁', vi='bồn tắm', real=True),
+    dict(w='chip', g=['ch', 'i', 'p'], emoji='🍟', vi='khoai chiên', real=True), dict(w='tree', g=['t', 'r', 'ee'], emoji='🌳', vi='cái cây', real=True),
+    dict(w='moon', g=['m', 'oo', 'n'], emoji='🌙', vi='mặt trăng', real=True), dict(w='car', g=['c', 'ar'], emoji='🚗', vi='xe hơi', real=True),
+    dict(w='fork', g=['f', 'or', 'k'], emoji='🍴', vi='cái nĩa', real=True), dict(w='ring', g=['r', 'i', 'ng'], emoji='💍', vi='cái nhẫn', real=True),
+]
+NONSENSE5 = [dict(w='shub', g=['sh', 'u', 'b'], d='shup', dg=['sh', 'u', 'p']), dict(w='cheb', g=['ch', 'e', 'b'], d='chep', dg=['ch', 'e', 'p']),
+             dict(w='thom', g=['th', 'o', 'm'], d='thop', dg=['th', 'o', 'p']), dict(w='leep', g=['l', 'ee', 'p'], d='leeb', dg=['l', 'ee', 'b']),
+             dict(w='narp', g=['n', 'ar', 'p'], d='narb', dg=['n', 'ar', 'b'])]
 # Từ vô nghĩa chặng 2: đọc bằng cách ghép âm đã đạt (tools/phonics_cut.py), không dùng máy đọc
 NONSENSE2 = [dict(w='mip', d='pim'), dict(w='gom', d='gop'), dict(w='cag', d='com'), dict(w='dop', d='nop'), dict(w='nok', d='pok')]
 
@@ -109,6 +136,7 @@ NONSENSE2 = [dict(w='mip', d='pim'), dict(w='gom', d='gop'), dict(w='cag', d='co
 def main(stage):
     if stage == 1: letters, blends, nonsense, cut_words, source_words, extra = LETTERS, BLENDS, NONSENSE, CUT_WORDS, SOURCE_WORDS + ['pan'], []
     elif stage == 2: letters, blends, nonsense, cut_words, source_words = LETTERS2, BLENDS2, NONSENSE2, [n['w'] for n in NONSENSE2] + [n['d'] for n in NONSENSE2], []
+    elif stage == 5: letters, blends, nonsense, cut_words, source_words = LETTERS5, BLENDS5, NONSENSE5, [n['w'] for n in NONSENSE5] + [n['d'] for n in NONSENSE5], []
     elif stage == 4: letters, blends, nonsense, cut_words, source_words = LETTERS4, BLENDS4, NONSENSE4, [n['w'] for n in NONSENSE4] + [n['d'] for n in NONSENSE4], []
     else: letters, blends, nonsense, cut_words, source_words = LETTERS3, BLENDS3, NONSENSE3, [n['w'] for n in NONSENSE3] + [n['d'] for n in NONSENSE3], []
     out = os.path.join(ROOT, f'ph-{stage}')
@@ -124,7 +152,7 @@ def main(stage):
     seen, uniq = set(), []
     for t in tts:
         if t['file'] not in seen: seen.add(t['file']); uniq.append(t)
-    sounds = {1: 's a t p i n', 2: 'm d g o c k', 3: 'ck e u r h b f l', 4: 'j v w x y z qu'}[stage]
+    sounds = {1: 's a t p i n', 2: 'm d g o c k', 3: 'ck e u r h b f l', 4: 'j v w x y z qu', 5: 'sh ch th ng ee oo ar or'}[stage]
     pack = dict(id=f'ph-{stage}', strand='B', level='k', title=f'Phonics · Stage {stage}', titleVi=f'Chữ & âm · Chặng {stage} ({sounds})', version='0.1.0',
                 sources=['vk-self-001', 'kokoro-82m'],
                 note='Phonics tổng hợp kiểu Anh, giọng Mỹ máy Kokoro. Âm dạy trước, tên chữ sau. Lời, từ, bài tự soạn.', tts=uniq)
@@ -139,4 +167,4 @@ def main(stage):
 
 
 import sys
-for st in ([int(sys.argv[1])] if len(sys.argv) > 1 else [1, 2, 3, 4]): main(st)
+for st in ([int(sys.argv[1])] if len(sys.argv) > 1 else [1, 2, 3, 4, 5]): main(st)
