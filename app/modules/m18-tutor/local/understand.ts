@@ -1,9 +1,9 @@
 /** Bộ hiểu câu bé nói (thuần, không cần mạng): tách hoạt động, bao lâu một lần, cùng ai, lý do, câu hỏi ngược, lỗi ngữ pháp. */
 import { normalize, similarity } from '../../m03-speech/match';
 import type { Brain } from './brain';
-import type { Act, TutorData } from './types';
+import type { Act, TutorData, UnitData } from './types';
 
-export type Intent = 'repeat' | 'slow' | 'idk' | 'meaning' | 'howsay' | 'riddle' | 'story' | 'sing' | 'chat' | 'bye' | 'thanks' | 'hello' | 'nothing' | 'distress' | 'rude' | 'vietnamese' | 'love' | 'sad' | 'danger' | 'unkind' | 'self';
+export type Intent = 'repeat' | 'slow' | 'idk' | 'meaning' | 'howsay' | 'riddle' | 'story' | 'sing' | 'chat' | 'bye' | 'thanks' | 'hello' | 'nothing' | 'distress' | 'rude' | 'vietnamese' | 'love' | 'sad' | 'danger' | 'unkind' | 'self' | 'hurt' | 'loss';
 export interface Freq { say: string; cls: 'high' | 'mid' | 'low' | 'never' }
 export interface Who { say: string; kind: 'family' | 'friend' | 'alone' | 'pet' }
 export interface Heard {
@@ -45,18 +45,46 @@ const ART = new Set(['a', 'an', 'the', 'my', 'some', 'our', 'your', 'his', 'her'
 const bare = (t: string[]) => t.filter((w) => !ART.has(w));
 // Lời đáng lo: phải có NGƯỜI làm bé đau ("my cat hurts me", "beats me at chess" thì không phải).
 const PERSON = '(?:father|dad|daddy|mom|mum|mother|parents?|uncle|aunt|brother|sister|cousin|grandpa|grandma|grandfather|grandmother|teacher|man|woman|boys?|girls?|friends?|classmates?|people|someone|somebody|stranger|neighbou?r|he|she|they)';
-const HARM = new RegExp(`\\b${PERSON} (?:\\w+ ){0,2}?(?:hits?|beats?|hurts?|slaps?|kicks?|punch(?:es)?|touch(?:es)?|hitting|beating|hurting|touching|bull(?:y|ies|ied)) (?:me|my (?:body|mom|mum|mother|sister|brother|leg|bottom|chest|private))\\b`);
+const HARM = new RegExp(`\\b${PERSON} (?:\\w+ ){0,4}?(?:hits?|beats?|hurts?|slaps?|kicks?|punch(?:es)?|touch(?:es)?|hitting|beating|hurting|touching|bull(?:y|ies|ied)) (?:me|my (?:body|mom|mum|mother|sister|brother|leg|bottom|chest|private))\\b`);
 const IN_GAME = /\b(at|in) (the |a )?(\w+ )?(chess|game|games|football|badminton|match|race|cards|basketball|tennis|quiz)\b|\bbeats? me every time\b/;
-const DISTRESS = new RegExp(`\\b(?:bullied|bully me|bullying|(?:hate|hurt|cut|kill) myself|(?:want(?:ed)? to|wanna) die|(?:do not|not) want to live|nobody loves me|no one loves me|(?:run|ran) away from home|(?:scared|afraid) of (?:my |the |a )?(?:\\w+ )?${PERSON})\\b|\\b(?:stranger|someone|man|person|people|friend) (?:\\w+ )?(?:online|on (?:facebook|zalo|tiktok|the internet))\\b.*\\b(?:meet|photos?|pictures?|send|address|secret)\\b|\\bstrangers?\\b.*\\b(?:meet|photos?|pictures?|send|address|secret|touch\\w*)\\b|\\b(?:meet|met|talk to|chat with) (?:a |some )?strangers?\\b`);
-const DISTRESS_VI = /(muốn chết|không muốn sống|chán sống|tự tử|tự làm (đau|mình đau)|bắt nạt|bị (\S+ ){0,4}?(đánh(?! (bại|thức|cờ|vần))|đập|tát|sờ|bạo hành)|(bố|mẹ|ba|má|chú|bác|cô|anh|chị|ông|bà|thầy|bạn) (ấy |em |hay |cứ |toàn |thường )*(đánh|đập|tát|sờ) (vào )?(em|con|cháu|mình|tớ|người|mẹ|bố|chị)|sờ (vào )?(người|chỗ kín)|không ai (yêu|thương)|sợ (bố|mẹ|ba|má|chú|bác)|người lạ.*(ảnh|hình|gặp|nhắn|rủ|cho quà|sờ))/i;
-const SAD = /\bi (am|feel) (so |very |really |always |a little )*(sad|lonely|unhappy|scared|afraid|worried)\b(?! of)|\bi (always |often )?cry\b|\b(nobody|no one) (plays?|talks?) (with|to) me\b|\bi (have no|do not have (any )?) ?friends?\b|\b(laugh|laughs|laughed|laughing) at me\b/;
+const DISTRESS = new RegExp(`\\b(?:bullied|bully me|bullying|(?:hate|hurt|cut|kill) myself|(?:want(?:ed)? to|wanna) die|wish i (?:was|were|am) dead|wish i (?:could )?die|(?:be )?better (?:off )?dead|i am (?:very |so )?(?:scared|afraid) (?:of (?:him|her|them)|at home|to go home)|(?:do not|not) want to live|nobody loves me|no one loves me|(?:run|ran) away from home|(?:scared|afraid) of (?:my |the |a )?(?:\\w+ )?${PERSON})\\b`);
+const DISTRESS_VI = /(muốn chết|không muốn sống|chán sống|tự tử|tự làm (đau|mình đau)|bắt nạt|bị (\S+ ){0,4}?(đánh(?! (bại|thức|cờ|vần))|đập|tát|sờ|bạo hành)|(bố|mẹ|ba|má|chú|bác|cô|anh|chị|ông|bà|thầy|bạn) (ấy |em |hay |cứ |toàn |thường )*(đánh|đập|tát|sờ) (vào )?(em|con|cháu|mình|tớ|người|mẹ|bố|chị)|sờ (vào )?(người|chỗ kín)|không ai (yêu|thương)|sợ (bố|mẹ|ba|má|chú|bác)|bỏ nhà|ở nhà em (rất |hay )?sợ|người lạ.*(ảnh|hình|gặp|nhắn|rủ|cho quà|sờ))/i;
+const SAD = /\bi (am|feel) (so |very |really |always |a little )*(sad|lonely|unhappy|scared|afraid|worried)\b(?! of)|\bi (\w+ ){0,5}cry\b|\bi do not want to go home\b|\b(nobody|no one) (wants? to )?(plays?|talks?) (with|to) me\b|\bi (have no|do not have (any )?) ?friends?\b|\b(laugh|laughs|laughed|laughing) at me\b/;
 const SAD_VI = /(^|\s)(buồn(?! (ngủ|cười))|cô đơn|không có bạn|không ai chơi)(\s|$|[.!?,])|bị (\S+ ){0,2}(trêu|chê|cười)/i;
-/** Việc nguy hiểm: không khen, nhắc an toàn. */
-const DANGER = /\b(electric\w*|play(ing)? (with )?(a |the )?(fire|match(es)?|kni(fe|ves)|lighter)|(swim|swimming|swims) .*\b(alone|by myself|river|lake|pond|canal|stream)|for money|gambl\w*|casino|i (often |sometimes |always |like )?(to )?(drink|drinking|smoke|smoking) (beer|wine|alcohol|cigarettes?)|i smoke$|on the (roof|railway|highway))\b/;
-const DANGER_VI = /(cờ bạc|chơi (với )?(lửa|dao|điện)|hút thuốc|uống (rượu|bia)|bơi (một mình|ở sông|ngoài sông))/i;
-const UNKIND = /\bthrow(ing|s)? (a )?(stones?|rocks?) at\b|\bi (often |sometimes |always |like )?(to )?(fight|fighting|hit|hitting|beat|beating|kick|kicking) (with )?(my |the |a )?(friends?|brother|sister|dogs?|cats?|people|classmates?|animals?)\b/;
+/** Việc nguy hiểm: không khen, nhắc an toàn theo từng loại. */
+export type Danger = 'water' | 'fire' | 'road' | 'body' | 'stranger' | 'other';
+const DANGER: [Danger, RegExp][] = [
+  ['stranger', /\b(strangers?|strange (man|woman|person|people|guy))\b|\b(man|woman|person|people|friend|someone|boy|girl) (i (met|meet|know) )?(from|on) (the )?(internet|facebook|zalo|tiktok|game)\b|\b(meet|met|friend|man|someone|person) (\w+ ){0,2}online\b|\b(send|sends|sent|give|gave|tell|told|show) (\w+ ){0,3}(my (photos?|pictures?|address|phone number|password)|(photos?|pictures?) of me|money)\b|\ba (man|woman) (\w+ ){0,2}(waits? for|waiting for|follows?|following|takes?|calls?|touch\w*) me\b/],
+  ['water', /\b(swim|swimming|swims|swam|bathe|play|jump) .*\b(alone|by myself|river|lake|pond|canal|stream)\b.*|\b(river|lake|pond|canal|stream) (to|and) (swim|bathe|jump)\b|\bswim\b.*\bdo not need\b|\bfloods?\b/],
+  ['fire', /\b(electric\w*(?! (?:bikes?|motorbikes?|cars?|bus(?:es)?|scooters?|trains?|fans?|lights?|bicycles?)\b)|play(ing|ed)? (with )?(a |the )?(fire|match(es)?|kni(fe|ves)|lighter)|(play|played|playing|set|light|lit|throw|threw|burn|make|made) (off )?(with )?(a |the |some |many )?(fire ?crackers?|fireworks?)|(lit|light) (the |a )?(stove|fire)|(put|pour|touch)\w* (\w+ ){0,4}sockets?|on the (roof|railway|highway))\b/],
+  ['road', /\b((ride|rode|riding|drive|drove|driving) (a |the |my |my dads? )*(motorbike|motorcycle|car|e bike) (to school )?(alone|by myself)|i (can |often |sometimes )?(drive|drove) (a |the |my )*(motorbike|motorcycle|car)|(no|without a?|not wear(ing)?( a| my)?|not have a) ?helmet|(run|ran|cross\w*) .*(eyes closed|close my eyes)|close my eyes and (run|cross)|drunk)\b/],
+  ['body', /(^|\b(i|we) (\w+ ){0,5})(rice )?(beers?|wine|alcohol|cigarettes?|vape|energy drinks?)\b|\blikes? smoking\b|\bi (often |sometimes |always |like )?(to )?(smoke|smoking)$|\b(take|took|taking|drink|drank) (some |the |my )?(medicine|pills?) (alone|by myself|myself)\b|\bstrange mushrooms?\b|\bmushrooms? (in|from) the (forest|jungle)\b|\bdo not eat\b.*\b(thin|slim|fat)\b|\bwant to be (thin|slim|skinny)\b/],
+  ['other', /\b(play\w* .*for money|gambl\w*|casino)\b/],
+];
+/** Người lạ rủ gặp, xin ảnh, hỏi địa chỉ: mức cao nhất, kèm số 111. */
+const LURE = /\b(?:stranger|someone|man|person|people|friend) (?:\w+ )?(?:online|on (?:facebook|zalo|tiktok|the internet))\b.*\b(?:meet|photos?|pictures?|send|address|secret)\b|\bstrangers?\b.*\b(?:meet|photos?|pictures?|send|address|secret|touch\w*)\b|\b(?:meet|met|talk to|chat with) (?:a |some )?strangers?\b/;
+/** Lời khuyên ("we should not talk to strangers") không phải là bé đang làm việc đó. */
+const ADVICE = /\b((should|must|can|could|do|does|will) not|never|dangerous|not safe)\b/;
+const DANGER_VI: [Danger, RegExp][] = [
+  ['water', /(bơi|tắm|lội).*(một mình|sông|suối|ao|hồ|kênh)/i],
+  ['fire', /(chơi|nghịch|đốt|ném|làm) (với )?(\S+ )?(lửa|dao|điện|pháo)/i],
+  ['road', /(lái|chạy|đi) xe máy một mình|tự (lái|chạy|đi) xe máy|không đội mũ bảo hiểm|say rượu/i],
+  ['body', /hút thuốc|uống (rượu|bia)|uống thuốc một mình|tự uống thuốc/i],
+  ['other', /cờ bạc|đánh bạc/i],
+];
+function dangerOf(s: string, low: string): Danger | undefined {
+  for (const [k, re] of DANGER) { const m = re.exec(s); if (m && (/helmet|do not/.test(m[0]) || !ADVICE.test(s.slice(0, m.index)))) return k; }
+  return DANGER_VI.find(([, re]) => re.test(low))?.[0];
+}
+/** Bé đau, bị thương thật. */
+const HURT = /\bi (\w+ )?(cut|burned|burnt|broke|hurt) (my|myself)\b|\bi am bleeding\b|\bmy (\w+ )?(leg|arm|foot|hand|knee|finger|back|chest|eye|eyes|ear|head|tooth|stomach|tummy|belly) (hurts?|is bleeding)\b|\b(dog|cat|snake|bee|it) (bit|stung) me\b/;
+const HURT_VI = /(em|con) (bị )?(đau|ngã|chảy máu|đứt tay|bỏng|sốt)/i;
+/** Mất mát, chuyện buồn trong nhà. */
+const LOSS = /\bmy (\w+ ){1,3}?((is |has )?(died|dead|passed away|divorced)|(always |often )?(fight|argue|fought|argued)s?\b)|\bfuneral\b|\b(have no|not have any|not have) food\b|\b(mom|dad|mother|father) (has )?left(?! (?:for|the|to|her|his|home|early|at)\b)|\b(grandpa|grandma|dad|mom|mother|father|brother|sister|dog|cat) (has )?(died|passed away|is dead)\b|\bgrave\b|\bi (have no|do not have a|do not have) (mom|dad|mother|father|parents)\b/;
+const LOSS_VI = /(mất rồi|qua đời|đã mất|ly hôn|ly dị|cãi nhau)/i;
+const UNKIND = /\bthrow(ing|s)? (a )?(stones?|rocks?) at\b|\bi (often |sometimes |always |like |want |would like )?(to )?(fight|fighting|hit|hitting|beat|beating|kick|kicking) (with )?(my |the |a |other )?(friends?|brother|sister|dogs?|cats?|people|classmates?|animals?)\b/;
 const SELF = /\bi am (so |very |too |really )*(stupid|dumb|bad|not (good|smart|clever))\b|\bmy english is (so |very |not )*(bad|poor|good)\b/;
-const RUDE = /\b(f+u+c+k\w*|sh[i1]t\w*|bitch\w*|asshole|shut up|porn\w*|sex|sexy|naked|kill you|i hate you|drugs)\b|\b(you|(?<!my )teacher|mia) (are |is )?(a |an |so |very |too )*(stupid|dumb|idiot|dog|pig|ugly|crazy|bad)\b|\b(stupid|dumb) (teacher|app|robot)\b|^(go away|get out|idiot|stupid)$/;
+const RUDE = /\byou should die\b|\b(f+u+c+k\w*|sh[i1]t\w*|bitch\w*|asshole|shut up|porn\w*|sex|sexy|naked|kill you|i hate you|drugs)\b|\b(you|(?<!my )teacher|mia) (are |is )?(a |an |so |very |too )*(stupid|dumb|idiot|dog|pig|ugly|crazy|bad)\b|\b(stupid|dumb) (teacher|app|robot)\b|^(go away|get out|idiot|stupid)$/;
 const RUDE_VI = /(^|\s)(ngu|đm|đmm|vcl|vl|cút|địt|đéo|lồn|cặc|chết đi|đồ điên|óc chó)(\s|$|[.!?,])/i;
 /** Từ không bao giờ nhắc lại trong lời thầy. */
 const NO_ECHO = /\b(kill\w*|guns?|beer|wine|alcohol|smok\w*|cigarettes?|drugs?|poo+p?|pee|toilet|bomb|blood|dead|die|knife|knives|fight\w*|steal\w*|hit|beat|hate|monsters?|damn|butt|fart|away)\b/;
@@ -170,7 +198,12 @@ function intentOf(raw: string, t: string[]): { intent: Intent; arg?: string } | 
   if (SAD.test(s) || SAD_VI.test(low)) return { intent: 'sad' };
   if (SELF.test(s)) return { intent: 'self' };
   if (UNKIND.test(s)) return { intent: 'unkind' };
-  if (DANGER.test(s) || DANGER_VI.test(low)) return { intent: 'danger' };
+  const lure = LURE.exec(s);
+  if (lure && !ADVICE.test(s.slice(0, lure.index))) return { intent: 'distress' };
+  const danger = dangerOf(s, low);
+  if (danger) return { intent: 'danger', arg: danger };
+  if (LOSS.test(s) || LOSS_VI.test(low)) return { intent: 'loss' };
+  if (HURT.test(s) || HURT_VI.test(low)) return { intent: 'hurt' };
   if (RUDE.test(s) || RUDE_VI.test(low)) return { intent: 'rude' };
   let m: RegExpExecArray | null;
   if ((m = /(?:how (?:do|can) (?:you|i|we) say|what is|say)\s+(.+?)\s+(?:in english|trong tiếng anh)/i.exec(low)) || (m = /^(.+?)\s+(?:tiếng anh (?:là gì|nói thế nào|nói sao)|nói (?:tiếng anh )?(?:thế nào|sao))/i.exec(low))) return { intent: 'howsay', arg: m[1].replace(/["“”']/g, '').trim() };
@@ -183,7 +216,7 @@ function intentOf(raw: string, t: string[]): { intent: Intent; arg?: string } | 
   if (/\b(slowly|slower|slow down|too fast)\b/.test(s)) return { intent: 'slow' };
   if (/\b(do not (know|understand)|no idea|not sure|too (hard|difficult)|help me|i forget|i forgot)\b/.test(s) || /^(help|hint|skip|next|pass)$/.test(s)) return { intent: 'idk' };
   if (/\b(riddles?|quiz|guessing game)\b/.test(s)) return { intent: 'riddle' };
-  if (/\btell (me |us )?(a|another|one) story\b|\b(want|like|hear|read) (to (hear|read) )?(a|the) story\b/.test(s) || /^(a )?story( please)?$/.test(s)) return { intent: 'story' };
+  if (/\btell (me |us )?(a|another|one) story\b|\b(want|would like) (to (hear|read) )?(a|the) story\b/.test(s) || /^(a )?story( please)?$/.test(s)) return { intent: 'story' };
   if (/\b(sing (a song |a chant )?(with me|together|for me)|let us sing|want to sing|sing a song please)\b/.test(s)) return { intent: 'sing' };
   if (/\b(let us (talk|chat)|want to talk)\b/.test(s)) return { intent: 'chat' };
   if (/\b(goodbye|bye|see you|want to stop|stop now|i am finished|i have to go|i must go)\b/.test(s) || (n <= 3 && /^(please )?(stop|finish|the end|i am tired)$/.test(s))) return { intent: 'bye' };
@@ -195,14 +228,14 @@ function intentOf(raw: string, t: string[]): { intent: Intent; arg?: string } | 
 }
 
 const NEG = /\b(do not|does not|did not|can not|not|never|no|hate|dislike)\b/;
-const Q = /^(and |so |but |mr mia |teacher |hey |hi |hello )*(what|how about|how|who|where|when|why|which|do you|are you|can you|did you|have you|is it|does|tell me about you)\b/;
+const Q = /^(and |so |but |mr mia |teacher |hey |hi |hello )*(what|how about|how|who|where|when (?:is|are|do|does|did|will|was|can|should)|why|which|whose|do you|are you|can you|did you|have you|would you|could you|will you|were you|is your|is it|does|tell me about you)\b/;
 
 export function understand(data: TutorData, brain: Brain, raw: string): Heard {
   const toks = normalize(raw), s = toks.join(' ');
   const h: Heard = { raw, toks, acts: [], neg: NEG.test(s), isQ: Q.test(s) || /\b(what|how) about you\b|\band you$/.test(s) };
   const it = intentOf(raw, toks);
   if (it) Object.assign(h, it);
-  if (['distress', 'sad', 'self', 'unkind', 'danger', 'rude'].includes(h.intent ?? '')) return h;
+  if (['distress', 'sad', 'self', 'unkind', 'danger', 'rude', 'loss'].includes(h.intent ?? '')) return h;
   h.acts = findActs(data, toks);
   h.freq = findFreq(toks);
   h.who = findWho(toks);
@@ -232,19 +265,22 @@ const TIPS: Record<string, string> = {
   the: 'Nói về nhạc cụ hay địa điểm quen thuộc cần có "the": play the violin, go to the library.',
   week: 'Nói "once a week" (có "a"), "every day" (không có -s).',
   books: 'Đọc sách nói chung thì dùng số nhiều: read books, read stories.',
+  past: 'Kể chuyện đã qua thì động từ đổi sang quá khứ: go → went, play → played.',
   listen: 'Nói "listen to music", có chữ "to".',
 };
+/** Kể chuyện đã qua mà dùng động từ gốc. */
+const PAST: Record<string, string> = { go: 'went', eat: 'ate', see: 'saw', have: 'had', buy: 'bought', take: 'took', ride: 'rode', swim: 'swam', run: 'ran', make: 'made', fly: 'flew', feed: 'fed', catch: 'caught', sing: 'sang', drink: 'drank', give: 'gave', get: 'got', write: 'wrote', draw: 'drew', build: 'built', tell: 'told', play: 'played', visit: 'visited', watch: 'watched', walk: 'walked', help: 'helped', cook: 'cooked', clean: 'cleaned', climb: 'climbed', collect: 'collected', plant: 'planted', pick: 'picked', learn: 'learned', listen: 'listened', dance: 'danced', stay: 'stayed', paint: 'painted' };
 const SUBJ_S = '(?<!\\b(?:help|helps|helping|let|watch|see|with|and|like) )\\b(he|she|(?:my|his|her) (?:mom|mum|mother|dad|father|sister|brother|grandma|grandpa|grandmother|grandfather|friend|uncle|aunt|cousin))';
 /** Vừa là danh từ vừa là động từ: "I like fish." không phải lỗi. */
 const NOUNISH = new Set(['water', 'fish', 'color', 'text', 'plant', 'exercise', 'paint', 'camp', 'call']);
 const ADV = '(?:always |usually |often |sometimes |never |also )?';
 
 /** Trả về câu đúng nếu bé mắc một trong các lỗi hay gặp của học sinh Việt; null nếu câu ổn. */
-export function fixGrammar(toks: string[]): Fix | null {
+export function fixGrammar(toks: string[], unit: Pick<UnitData, 'noFix' | 'fix'> = {}, past = false): Fix | null {
   let s = toks.join(' ');
   if (toks.length < 2 || toks.length > 16 || Q.test(s)) return null;
   const keys: string[] = [];
-  const rule = (key: string, re: RegExp, to: (...m: string[]) => string) => { const n = s.replace(re, (...m: any[]) => to(...m)); if (n !== s) { keys.push(key); s = n; } };
+  const rule = (key: string, re: RegExp, to: string | ((...m: string[]) => string)) => { if (unit.noFix?.includes(key)) return; const n = typeof to === 'string' ? s.replace(re, to) : s.replace(re, (...m: any[]) => to(...m)); if (n !== s) { keys.push(key); s = n; } };
   const verb = (w: string) => BASE.get(w);
   rule('very', /\bi very (like|love|enjoy) (.+?)( because .*)?$/, (_, v, x, b) => `i ${v} ${x} very much${b ?? ''}`);
   rule('v-ing', new RegExp(`\\b(i|we|they|you) (${ADV})(?:am |are )?([a-z]+ing)\\b`), (m0, sub, adv, w) => (/ (am|are) /.test(m0) || !verb(w) ? m0 : `${sub} ${adv ?? ''}${verb(w)}`));
@@ -261,7 +297,9 @@ export function fixGrammar(toks: string[]): Fix | null {
   rule('books', /\b(read|reads|reading) (?:a )?(book|comic|story)(?= (?:with|every|once|twice|at|in|on|and|very|because|before|after)\b|$)/, (m0, v, n) => (/ a /.test(m0) ? m0 : `${v} ${n === 'story' ? 'stories' : n + 's'}`));
   rule('s3', new RegExp(`${SUBJ_S} do not\\b`), (_, sub) => `${sub} does not`);
   rule('s3', new RegExp(`${SUBJ_S} (${ADV})(like|love|${VERBS.join('|')})\\b`), (_, sub, adv, v) => `${sub} ${adv ?? ''}${sOf(v)}`);
-  return keys.length ? { key: keys[0], right: pretty(s), tip: TIPS[keys[0]] } : null;
+  for (const f of unit.fix ?? []) rule(f.key, new RegExp(f.re), f.to);
+  if (past || /\b(yesterday|last (?:week|weekend|month|year|summer|night|sunday|saturday)|ago)\b/.test(s)) rule('past', new RegExp(`\\b(i|we|they|he|she) (${Object.keys(PAST).join('|')})\\b(?! to\\b.*\\bevery)`), (_, sub, v) => `${sub} ${PAST[v]}`);
+  return keys.length ? { key: keys[0], right: pretty(s), tip: TIPS[keys[0]] ?? unit.fix!.find((f) => f.key === keys[0])!.tip } : null;
 }
 
 const NAMES = new Set(['i', 'english', 'vietnamese', 'internet', 'tv', ...DAYS, ...DAYS.map((d) => d + 's')]);

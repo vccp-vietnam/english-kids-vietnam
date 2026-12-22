@@ -7,7 +7,8 @@
  */
 import { useEffect, useState } from 'preact/hooks';
 import { isOn, on } from '../../core';
-import { LOCAL_UNITS, LocalMia } from './local/ui';
+import { LocalMia } from './local/ui';
+import { LOCAL_UNITS } from './local/units';
 import './tutor.css';
 
 export const TUTOR_URL = 'https://claude.ai/artifact/GezxgckQDRNo8CCyxFkuBL';

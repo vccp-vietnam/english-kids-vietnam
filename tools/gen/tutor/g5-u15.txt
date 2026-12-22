@@ -1,0 +1,201 @@
+# Unit 15: sức khỏe. Biên dịch: python3 tools/gen/tutor_unit.py g5-u15
+topic: our health | sức khỏe
+riddle: Listen and guess: what's the matter with me?|Nghe rồi đoán xem thầy bị làm sao nhé!
+chip: I have {a}.
+
+[fix]
+have-a ~ \bi have (headache|toothache|earache|stomach ache|sore throat|fever|cold|runny nose|cough) ~ i have a $1 ~ Nói bị bệnh cần có "a": I have a headache.
+should-to ~ \b(you|i|he|she) (should|should not) to ~ $1 $2 ~ Sau "should" là động từ gốc, không có "to": You should rest.
+
+[words]
+headache|a headache|đau đầu|🤕|ill|headache*;head hurts|A headache is no fun. Rest and tell an adult.|Đau đầu thật khó chịu. Em nhớ nghỉ và báo người lớn.|Do you drink water every day?|Ngày nào em cũng uống nước chứ?|Good! Water is good for your head.|Tốt! Nước tốt cho đầu óc.|Keep a cup of water near you.|Em để một cốc nước bên cạnh nhé.|a pain in your head|bị đau ở đầu
+toothache|a toothache|đau răng|🦷|ill|toothache*;tooth hurts|A toothache hurts. Tell your mom or dad.|Đau răng khó chịu lắm. Em báo bố mẹ nhé.|Do you brush your teeth every night?|Tối nào em cũng đánh răng chứ?|Great! Your teeth say thank you.|Tuyệt! Răng cảm ơn em đấy.|Start tonight. Two minutes is enough.|Tối nay bắt đầu nhé. Hai phút là đủ.|a pain in your tooth|bị đau ở răng
+earache|an earache|đau tai|👂|ill|earache*;ear hurts|For an earache, tell an adult. Do not touch inside.|Đau tai thì báo người lớn. Đừng chọc vào trong.|||||||a pain in your ear|bị đau ở tai
+stomachache|a stomach ache|đau bụng|🤢|ill|stomach ache*;stomachache*;tummy*|With a stomach ache, tell an adult right away.|Đau bụng thì em báo người lớn ngay nhé.|Do you wash your hands before you eat?|Trước khi ăn em có rửa tay không?|Excellent! Clean hands help your tummy.|Giỏi lắm! Tay sạch giúp bụng khỏe.|Try it at your next meal. It is easy!|Bữa tới em thử nhé. Dễ lắm!|a pain in your tummy|bị đau ở bụng
+eyes|sore eyes|đau mắt|👁️|ill|sore eye*;eyes hurt|Do not rub sore eyes. Tell an adult.|Đau mắt thì đừng dụi. Em báo người lớn nhé.|Do you read with a good light?|Em có đọc sách ở chỗ đủ sáng không?|Smart! Your eyes like good light.|Khôn lắm! Mắt thích đủ ánh sáng.|Sit near a window. It helps your eyes.|Em ngồi gần cửa sổ nhé. Tốt cho mắt.|eyes that hurt and may be red|mắt bị đau, có thể đỏ
+throat|a sore throat|đau họng|😷|ill|sore throat*;throat hurts|Warm water is nice for a sore throat.|Nước ấm dễ chịu cho cổ họng đau.|||||||a pain in your throat|bị đau ở cổ họng
+fever|a fever|sốt|🤒|ill|fever*|A fever needs care. Tell an adult right away.|Bị sốt cần được chăm sóc. Em báo người lớn ngay.|Do you rest when you feel hot and weak?|Khi nóng và mệt em có nghỉ không?|Good. Rest helps your body.|Tốt. Nghỉ ngơi giúp cơ thể.|Please rest next time, and tell an adult.|Lần sau em nghỉ và báo người lớn nhé.|when your body is too hot|khi người bị nóng quá
+cold|a cold|cảm lạnh|🥶|ill|cold|A cold makes you sneeze. Achoo!|Bị cảm làm ta hắt hơi. Hắt xì!|Do you cover your mouth when you sneeze?|Khi hắt hơi em có che miệng không?|Very polite! Your friends stay safe.|Lịch sự quá! Bạn bè không bị lây.|Use your elbow next time. Easy!|Lần sau che bằng khuỷu tay nhé. Dễ mà!|a small sickness that makes you sneeze|bệnh nhẹ làm em hắt hơi
+nose|a runny nose|sổ mũi|🤧|ill|runny nose*|A runny nose needs a clean tissue.|Sổ mũi thì cần khăn giấy sạch.|||||||when water comes out of your nose|khi nước mũi chảy ra
+ankle|a sprained ankle|bong gân cổ chân|🦶|ill|sprained ankle*;ankle*|Do not walk on a sprained ankle. Call an adult.|Bong gân thì đừng cố đi. Em gọi người lớn nhé.|||||||when you turn your foot and hurt it|khi trẹo chân và bị đau
+cough|a cough|ho|😫|ill|cough*|Cover your mouth when you have a cough.|Khi bị ho em nhớ che miệng nhé.|||||||the loud sound when air comes out of your throat|tiếng bật ra từ cổ họng
+cut|a cut|vết đứt tay|🩸|ill|cut|Wash a small cut and tell an adult.|Vết đứt nhỏ thì rửa sạch và báo người lớn.|||||||a small opening in your skin|một chỗ da bị rách nhỏ
+seedoctor|see a doctor|đi khám bác sĩ|🧑‍⚕️|do|doctor*;nurse*|Doctors help us get well.|Bác sĩ giúp ta khỏi bệnh.|Are you brave when you see a doctor?|Đi khám bác sĩ em có dũng cảm không?|Super brave! Well done.|Dũng cảm quá! Giỏi lắm.|It is OK. Hold your mom or dad's hand.|Không sao. Em nắm tay bố mẹ nhé.|to visit a person who helps sick people|đến gặp người chữa bệnh
+medicine|take medicine|uống thuốc|💊|do|medicine*|Take medicine only from a parent or doctor.|Chỉ uống thuốc do bố mẹ hoặc bác sĩ đưa nhé.|||||||to eat or drink something that helps you get well|uống thứ giúp em khỏi bệnh
+water|drink warm water|uống nước ấm|🍵|do|warm water|Warm water feels nice and gentle.|Nước ấm uống vào thật dễ chịu.|Do you like warm water?|Em có thích nước ấm không?|Good! Small sips are best.|Tốt! Em uống từng ngụm nhỏ nhé.|That is OK. Cool clean water is good, too.|Không sao. Nước sạch mát cũng tốt.|to drink water that is a little hot|uống nước hơi nóng
+rest|rest in bed|nằm nghỉ trên giường|🛏️|do|rest in bed;stay in bed|Rest helps your body get strong again.|Nghỉ ngơi giúp cơ thể khỏe lại.|Do you go to bed early?|Em có đi ngủ sớm không?|Great! Sleep is good for you.|Tuyệt! Ngủ tốt cho em.|Try ten minutes earlier tonight.|Tối nay ngủ sớm hơn mười phút nhé.|to lie in your bed and relax|nằm trên giường cho đỡ mệt
+gargle|gargle with salt water|súc miệng nước muối|🧂|do|gargle*|Gargle, then spit it out. Do not drink it.|Súc miệng rồi nhổ ra. Đừng nuốt nhé.|||||||to wash your throat with water|dùng nước rửa cổ họng
+bandage|put on a bandage|dán băng|🩹|do|bandage*|A clean bandage keeps a small cut safe.|Băng sạch giữ cho vết đứt nhỏ an toàn.|||||||to cover a cut with a clean strip|che vết thương bằng miếng băng sạch
+dentist|go to the dentist|đi khám răng|🪥|do|dentist*|The dentist takes care of our teeth.|Nha sĩ chăm sóc răng cho chúng ta.|Do you like your big smile?|Em có thích nụ cười tươi của mình không?|Me too! Keep your teeth clean.|Thầy cũng thích! Giữ răng sạch nhé.|A smile is always nice. Try one now!|Nụ cười lúc nào cũng đẹp. Cười thử nào!|to visit a doctor for your teeth|đến gặp bác sĩ chữa răng
+haverest|have a rest|nghỉ ngơi|😌|do|have a rest;take a rest|A short rest can help a lot.|Nghỉ một lát cũng giúp nhiều lắm.|||||||to stop and relax for a while|dừng lại thư giãn một lúc
+candy|eat candy|ăn kẹo|🍬|no|candy*;sweets|Too much candy is bad for your teeth.|Ăn nhiều kẹo không tốt cho răng.|Do you like fruit?|Em có thích trái cây không?|Yummy! Fruit is a sweet, good snack.|Ngon! Trái cây là món ngọt lành.|Try a banana one day. It is sweet!|Hôm nào thử quả chuối nhé. Ngọt đấy!|to eat small sweet things|ăn đồ ngọt nhỏ
+rain|go out in the rain|ra ngoài dưới mưa|🌧️|no|rain;out in the rain|Stay dry when it rains.|Trời mưa thì giữ người khô nhé.|||||||to walk outside when it is raining|đi ra ngoài khi trời mưa
+run|run around|chạy nhảy|🏃|no|run around;running around|Running is fun when you feel well.|Khi khỏe thì chạy nhảy rất vui.|||||||to run here and there|chạy chỗ này chỗ kia
+soccer|play soccer|chơi bóng đá|⚽|no|soccer;football|Soccer is great for strong legs.|Bóng đá giúp đôi chân khỏe.|||||||to kick a ball in a team game|đá bóng theo đội
+school|go to school|đi học|🏫|no|school|School is a place to learn and play.|Trường là nơi học và chơi.|||||||to go and learn with your class|đến lớp học cùng các bạn
+
+[beats]
+@matter
+q: Let's play! You are sick today. What's the matter?|Mình đóng vai nhé! Hôm nay em bị ốm. Em bị làm sao?
+q: Pretend you don't feel well. What's the matter?|Giả vờ em thấy không khỏe. Em bị làm sao?
+hint: I have ___.
+cat: ill
+say: I have {a}.
+open: i have;i am;my
+any: Thank you for telling me. If it is real, tell an adult.|Cảm ơn em đã nói. Nếu bị thật, em nhớ báo người lớn.
+@nam
+q: Nam has a toothache. What should he do?|Bạn Nam bị đau răng. Bạn ấy nên làm gì?
+q: Help Nam! His tooth hurts. What should he do?|Giúp Nam nào! Bạn ấy đau răng. Bạn ấy nên làm gì?
+hint: He should ___.
+cat: do
+say: He should {a}.
+open: he should
+any: Thank you for helping Nam.|Cảm ơn em đã giúp Nam.
+@namnot
+q: Lan has a sore throat. What shouldn't she do?|Bạn Lan bị đau họng. Bạn ấy không nên làm gì?
+q: Poor Lan has a sore throat. What is not good for her?|Tội Lan, bạn ấy đau họng. Việc gì không tốt cho bạn ấy?
+hint: She shouldn't ___.
+- She shouldn't eat ice cream.|Bạn ấy không nên ăn kem.|🍦|ice cream|Right! Very cold food can bother her throat.|Đúng! Đồ quá lạnh làm họng khó chịu.
+- She shouldn't go out in the rain.|Bạn ấy không nên ra ngoài dưới mưa.|🌧️|rain|Yes! She should stay warm and dry.|Đúng rồi! Bạn ấy nên giữ ấm và khô.
+- She shouldn't shout.|Bạn ấy không nên hét to.|📢|shout*;sing*;talk*|Good idea! Her throat needs a rest.|Ý hay! Cổ họng cần được nghỉ.
+open: she should not;he should not
+any: Thank you for taking care of Lan.|Cảm ơn em đã quan tâm Lan.
+@doctor
+q: Now you are the doctor. I have a headache! What should I do?|Giờ em làm bác sĩ. Thầy bị đau đầu! Thầy nên làm gì?
+q: Doctor, doctor! My head hurts. What should I do?|Bác sĩ ơi! Đầu thầy đau quá. Thầy nên làm gì?
+hint: You should ___.
+cat: do
+say: You should {a}.
+open: you should
+any: Thank you, doctor. I will ask a real doctor, too.|Cảm ơn bác sĩ. Thầy sẽ hỏi cả bác sĩ thật nữa.
+@feel
+q: How do you feel today?|Hôm nay em thấy thế nào?
+hint: I am ___.
+- I am fine.|Em khỏe.|😄|fine;good;great;happy;ok|I am happy to hear that!|Thầy vui khi nghe vậy!
+- I am a little tired.|Em hơi mệt.|🥱|tired;sleepy|Take a little rest after our lesson.|Học xong em nghỉ một lát nhé.
+- I am sick.|Em bị ốm.|🤒|sick;ill;not well;not very well|Oh, I hope you get well soon.|Ôi, thầy mong em mau khỏe.|told
+open: i am;i feel
+any: Thank you for telling me how you feel.|Cảm ơn em đã cho thầy biết.
+@told sub
+q: Did you tell an adult you are sick?|Em đã báo người lớn là em ốm chưa?
+- Yes, I did.|Em báo rồi ạ.|👍|yes;mom;dad;teacher|Good job! Adults can take care of you.|Giỏi lắm! Người lớn sẽ chăm sóc em.
+- No, not yet.|Em chưa báo ạ.|🙋|no;not yet|Please tell one now. You can do it.|Em đi báo ngay nhé. Em làm được mà.
+any: Please tell an adult when you feel sick.|Khi thấy ốm em nhớ báo người lớn nhé.
+@when
+q: What do you do when you are sick?|Khi bị ốm em làm gì?
+hint: I ___.
+- I rest in bed.|Em nằm nghỉ trên giường.|🛏️|rest*;bed;sleep*|Good. Rest is a great helper.|Tốt. Nghỉ ngơi giúp ích lắm.
+- I drink warm water.|Em uống nước ấm.|🍵|water;drink*|Nice! Drink a little again and again.|Hay đấy! Em uống từng chút nhé.
+- I tell my mom or dad.|Em nói với bố mẹ.|👪|tell*;mom;dad;grandma;grandpa|Very smart. They can help you.|Khôn lắm. Người thân sẽ giúp em.
+open: i
+any: Thank you. I hope you are well today.|Cảm ơn em. Mong hôm nay em khỏe.
+@wash
+q: When do you wash your hands?|Em rửa tay khi nào?
+hint: I wash my hands ___.
+- Before I eat.|Trước khi ăn.|🍚|before;eat*;meal*|Great! Clean hands, happy tummy.|Tuyệt! Tay sạch, bụng vui.
+- After the toilet.|Sau khi đi vệ sinh.|🚽|toilet;bathroom|Yes! Always use soap, if you can.|Đúng! Có xà phòng thì dùng nhé.
+- After I play.|Sau khi em chơi.|🤸|play*;outside|Good! Play, then wash the dirt away.|Tốt! Chơi xong rửa sạch bụi bẩn.
+open: i wash;before;after
+any: Clean hands help us stay healthy.|Tay sạch giúp ta khỏe mạnh.
+@healthy
+q: What should you do to be healthy?|Em nên làm gì để khỏe mạnh?
+hint: I should ___.
+- I should exercise every day.|Em nên tập thể dục mỗi ngày.|🤸|exercise*;sport*;run*;walk*|Yes! Move and have fun.|Đúng! Vận động thật vui.
+- I should eat vegetables.|Em nên ăn rau.|🥬|vegetable*;fruit*;eat*|Good! Green food is good food.|Tốt! Rau xanh rất có ích.
+- I should sleep early.|Em nên ngủ sớm.|😴|sleep*;bed;early|Right. Sleep helps you grow.|Đúng. Ngủ giúp em lớn lên.
+- I should brush my teeth.|Em nên đánh răng.|🪥|brush*;teeth;tooth|Shiny teeth! Well done.|Răng sáng bóng! Giỏi lắm.
+open: i should;you should;we should
+any: Good plan! Small steps every day.|Kế hoạch hay! Mỗi ngày một bước nhỏ.
+@tell
+q: Last one. You are sick. Say two sentences: what's the matter, and what you should do.|Câu cuối. Em đóng vai bị ốm. Nói hai câu: em bị gì, và nên làm gì.
+hint: I have ___. I should ___.
+cat: ill
+say: I have {a}. I should see a doctor.
+open: i have;i am;i should
+any: Well done! You can talk about your health now.|Giỏi lắm! Giờ em nói được về sức khỏe rồi.
+
+[faq]
+are you sick;do you have a cold|No, I am fine, thank you. I am ready to teach!|Không, thầy khỏe, cảm ơn em. Thầy sẵn sàng dạy đây!|Are you sick?
+how do you feel;how do you feel today|I feel great when we learn together.|Thầy thấy rất vui khi mình học cùng nhau.|How do you feel today?
+what should i do to be healthy;how can i be healthy|Sleep well, eat vegetables, and wash your hands.|Ngủ đủ, ăn rau và rửa tay nhé.|How can I be healthy?
+what do you do when you are sick;what should i do when i am sick|Rest, drink water, and tell an adult.|Nghỉ ngơi, uống nước và báo người lớn.|What should I do when I am sick?
+what does matter mean;what does what is the matter mean|We ask it when someone looks sick or sad.|Ta hỏi câu đó khi ai đó trông ốm hoặc buồn.
+can i take medicine by myself|No. Only take medicine from a parent or doctor.|Không. Chỉ uống thuốc do bố mẹ hoặc bác sĩ đưa.
+do you like candy|I like fruit better. It is sweet, too.|Thầy thích trái cây hơn. Nó cũng ngọt mà.|Do you like candy?
+
+[riddles]
+eyes|I do not want to look at bright light.=Thầy không muốn nhìn đèn sáng.|I must not rub them.=Thầy không được dụi.|They are red and they see for me.=Chúng đỏ lên và chúng giúp thầy nhìn.
+ankle|I cannot run today.=Hôm nay thầy không chạy được.|I fell and turned my foot.=Thầy ngã và trẹo chân.|The place between my foot and leg is big and hurts.=Chỗ nối bàn chân và cẳng chân bị sưng đau.
+earache|I do not like loud sounds today.=Hôm nay thầy sợ tiếng to.|I hold one side of my head.=Thầy ôm một bên đầu.|The part I listen with hurts.=Chỗ thầy dùng để nghe bị đau.
+stomachache|I do not want my dinner.=Thầy không muốn ăn tối.|Maybe I ate something bad.=Có lẽ thầy ăn phải đồ hỏng.|My tummy hurts.=Bụng thầy đau.
+fever|I need care and rest.=Thầy cần được chăm và nghỉ.|An adult checks me with a thermometer.=Người lớn đo cho thầy bằng nhiệt kế.|My body is very hot.=Người thầy nóng ran.
+nose|I need many tissues.=Thầy cần nhiều khăn giấy.|Something drips and drips.=Có thứ cứ nhỏ giọt.|Water comes out of the part I smell with.=Nước chảy ra từ chỗ thầy dùng để ngửi.
+throat|My voice sounds funny today.=Hôm nay giọng thầy lạ lắm.|It is hard to eat and talk.=Ăn và nói đều khó.|It hurts inside my neck when I drink.=Khi uống, bên trong cổ thầy đau.
+cough|I cover my mouth.=Thầy che miệng.|It is noisy at night.=Ban đêm nó rất ồn.|My throat goes: huh, huh, huh!=Cổ họng thầy cứ: khụ, khụ, khụ!
+headache|I want a quiet room.=Thầy muốn một phòng yên tĩnh.|I cannot think well.=Thầy khó suy nghĩ.|My head hurts.=Đầu thầy đau.
+cut|I need clean water.=Thầy cần nước sạch.|I see a little red on my finger.=Thầy thấy chút màu đỏ ở ngón tay.|A sharp edge of paper opened my skin.=Mép giấy sắc làm rách da thầy.
+toothache|I cannot bite an apple.=Thầy không cắn táo được.|A dentist can help me.=Nha sĩ giúp được thầy.|The pain is in my mouth, in something white.=Chỗ đau ở trong miệng, ở một thứ màu trắng.
+cold|I may catch this from a sick friend.=Thầy có thể bị lây từ bạn đang ốm.|I say “Achoo!” again and again.=Thầy cứ “Hắt xì!” mãi.|I sneeze, I feel chilly, and my nose is stuffy.=Thầy hắt hơi, ớn lạnh và nghẹt mũi.
+
+[song]
+Bạn bị làm sao? Bạn bị làm sao?
+Tôi bị đau đầu, ôi trời ơi!
+Bạn nên nghỉ ngơi, bạn nên đi khám bác sĩ!
+Mau khỏe nhé, rồi bạn sẽ vui!
+
+[story]
+The Teddy Bear Hospital|Bệnh viện Gấu bông
+@a 🏫🧸
+Today the class has a teddy bear hospital.|Hôm nay lớp mở bệnh viện gấu bông.
+Vy brings Bo, an old brown bear. Bo does not look well.|Vy mang theo Bo, chú gấu nâu cũ. Trông Bo không khỏe.
+? Does Bo have a toothache or a sprained ankle?|Bo bị đau răng hay bong gân cổ chân?
+> Bo has a toothache.|Bo bị đau răng.|🦷|toothache*;tooth|b
+> Bo has a sprained ankle.|Bo bị bong gân cổ chân.|🦶|ankle*|c
+@b 🧸🦷
+Vy looks in Bo's mouth. Bo says, “My tooth hurts!”|Vy nhìn vào miệng Bo. Bo nói: Răng tớ đau!
+Khang is the dentist today. He has a small mirror.|Hôm nay Khang làm nha sĩ. Bạn có chiếc gương nhỏ.
+? Should Khang ask about candy or about brushing?|Khang nên hỏi về kẹo hay về đánh răng?
+> He asks about candy.|Bạn hỏi về kẹo.|🍬|candy*|d
+> He asks about brushing.|Bạn hỏi về đánh răng.|🪥|brush*|e
+@c 🧸🦶
+Bo cannot walk. His foot is big and soft.|Bo không đi được. Chân chú sưng to và mềm.
+Linh is the doctor today. She has a box of bandages.|Hôm nay Linh làm bác sĩ. Bạn có một hộp băng.
+? Should Linh use a bandage or make a little bed?|Linh nên dùng băng hay làm chiếc giường nhỏ?
+> She uses a bandage.|Bạn dùng băng.|🩹|bandage*|f
+> She makes a little bed.|Bạn làm chiếc giường nhỏ.|🛏️|bed|g
+@d 🍬😮
+“I ate ten candies,” says Bo in a small voice.|Bo lí nhí: Tớ đã ăn mười cái kẹo.
+Khang says, “You shouldn't eat so much candy.”|Khang nói: Cậu không nên ăn nhiều kẹo thế.
+? Do they give Bo an apple or warm water?|Các bạn cho Bo quả táo hay nước ấm?
+> They give Bo an apple.|Các bạn cho Bo quả táo.|🍎|apple*|h
+> They give Bo warm water.|Các bạn cho Bo nước ấm.|🍵|water|i
+@e 🪥✨
+“I forgot to brush my teeth,” says Bo.|Bo nói: Tớ quên đánh răng.
+Vy shows Bo how to brush, up and down.|Vy chỉ cho Bo cách chải răng, lên rồi xuống.
+! Now Bo brushes every night, and Vy does too. The end.|Giờ tối nào Bo cũng đánh răng, Vy cũng vậy. Hết.
+@f 🩹🧸
+Linh puts a blue bandage on Bo's foot.|Linh quấn băng xanh vào chân Bo.
+Bo wants to play. Linh says, “Not today!”|Bo muốn chơi. Linh nói: Hôm nay chưa được!
+? Does Bo listen to a story or draw a picture?|Bo nghe kể chuyện hay vẽ tranh?
+> He listens to a story.|Bo nghe kể chuyện.|📖|story;listen*|j
+> He draws a picture.|Bo vẽ tranh.|🖍️|draw*;picture*|k
+@g 🛏️🧸
+Linh makes a bed with a box and a towel.|Linh làm giường bằng chiếc hộp và cái khăn.
+Bo rests in bed all morning. Vy sings softly.|Bo nằm nghỉ cả buổi sáng. Vy hát khe khẽ.
+! At noon, Bo can stand up again. The end.|Đến trưa, Bo đứng dậy được rồi. Hết.
+@h 🍎😄
+Bo smells the apple. It is sweet and red.|Bo ngửi quả táo. Táo đỏ và thơm ngọt.
+“Fruit is yummy, too!” says Bo.|Bo nói: Trái cây cũng ngon!
+! Khang gives Bo a star for being brave. The end.|Khang tặng Bo một ngôi sao vì dũng cảm. Hết.
+@i 🍵🧸
+Bo holds the little cup and takes a small sip.|Bo cầm chiếc cốc nhỏ và uống một ngụm.
+The warm water makes his mouth clean and happy.|Nước ấm làm miệng chú sạch và dễ chịu.
+! “Thank you, doctors!” says Bo. The end.|Bo nói: Cảm ơn các bác sĩ! Hết.
+@j 📖👂
+Vy reads a story about a slow little turtle.|Vy đọc truyện về một chú rùa con chậm chạp.
+Bo listens and rests his foot on a pillow.|Bo vừa nghe vừa gác chân lên gối.
+! Soon Bo falls asleep with a smile. The end.|Một lát sau Bo ngủ thiếp đi, miệng mỉm cười. Hết.
+@k 🖍️🖼️
+Bo draws Linh with a big red heart.|Bo vẽ Linh với một trái tim đỏ to.
+Linh puts the picture on the hospital wall.|Linh dán bức tranh lên tường bệnh viện.
+! It is the nicest thank you ever. The end.|Đó là lời cảm ơn đáng yêu nhất. Hết.

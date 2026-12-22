@@ -1,0 +1,215 @@
+# Unit 18: phương tiện đi lại. Biên dịch: python3 tools/gen/tutor_unit.py g5-u18
+topic: transport | phương tiện đi lại
+riddle: Listen and guess: how do we travel?|Nghe rồi đoán xem đó là gì nhé!
+chip: It is {a}.
+
+[fix]
+by-a ~ \bby (?:a|the|my) (bus|taxi|motorbike|bike|bicycle|train|plane|boat|car|ferry|subway|cyclo) ~ by $1 ~ Nói đi bằng phương tiện gì thì không có "a": by bus, by train.
+on-foot ~ \bby (?:foot|walk|walking|feet) ~ on foot ~ Đi bộ là "on foot", không nói "by foot".
+
+[words]
+bus|a bus|xe buýt|🚌|veh|bus;buses|A bus carries many people together.|Xe buýt chở được nhiều người cùng lúc.|Do you give your seat to old people?|Em có nhường ghế cho người già không?|So kind! They will smile at you.|Tốt bụng quá! Họ sẽ cười với em.|Try it next time. It feels nice.|Lần sau em thử nhé. Vui lắm.|a long car for many people|xe dài chở nhiều người
+taxi|a taxi|xe taxi|🚕|veh|taxi;taxis|A taxi takes you right to the door.|Taxi đưa bạn đến tận cửa.|||||||a car with a driver that you pay|xe có tài xế, đi thì trả tiền
+motorbike|a motorbike|xe máy|🏍️|veh|motorbike*;motor bike|On a motorbike, always wear a helmet.|Đi xe máy luôn nhớ đội mũ bảo hiểm.|Do you sit still on a motorbike?|Ngồi xe máy em có ngồi yên không?|Very good! That keeps you safe.|Giỏi lắm! Thế mới an toàn.|Sit still and hold on next time.|Lần sau ngồi yên và bám chắc nhé.|a bike with a motor; adults drive it|xe hai bánh có máy, người lớn lái
+cyclo|a cyclo|xe xích lô|🛺|veh|cyclo;cyclos;xich lo|A cyclo goes slowly, so you can look around.|Xích lô đi chậm nên ta ngắm cảnh được.|||||||a three-wheel bike that carries people|xe ba bánh đạp chở người
+bicycle|a bicycle|xe đạp|🚲|veh|bicycle*;bike;bikes|Riding a bicycle is good exercise.|Đạp xe là vận động rất tốt.|Can you ride a bicycle?|Em có biết đi xe đạp không?|Great! Wear a helmet and ride carefully.|Tuyệt! Đội mũ và đi cẩn thận nhé.|You can learn with an adult.|Em có thể tập cùng người lớn.|a bike with two wheels that you pedal|xe hai bánh đạp bằng chân
+electricbike|an e-bike|xe đạp điện|🔋|veh|e bike;ebike;e bikes|An e-bike is very quiet. Look out!|Xe đạp điện rất êm. Chú ý nhé!|||||||a bike with a battery|xe đạp chạy bằng pin
+train|a train|tàu hỏa|🚆|veh|train;trains|A train runs on two long rails.|Tàu hỏa chạy trên hai đường ray dài.|Have you ever seen a train?|Em đã thấy tàu hỏa bao giờ chưa?|Great! Choo, choo!|Hay quá! Xình xịch, tu tu!|You can see one in a picture.|Em có thể xem tàu trong tranh.|many cars that run on rails|nhiều toa chạy trên đường ray
+subway|a subway|tàu điện ngầm|🚇|veh|subway*;metro|A subway train often runs under the ground.|Tàu điện ngầm thường chạy dưới đất.|||||||a train under a city|tàu chạy dưới lòng thành phố
+tram|a tram|tàu điện|🚋|veh|tram;trams|A tram runs on rails in city streets.|Tàu điện chạy trên ray giữa phố.|||||||an electric car on rails in a city|xe điện chạy trên ray trong phố
+plane|a plane|máy bay|✈️|veh|plane;planes;airplane*|A plane flies high above the clouds.|Máy bay bay cao trên mây.|Do you wave at planes?|Thấy máy bay em có vẫy tay không?|Me too! Bye-bye, plane!|Thầy cũng thế! Tạm biệt máy bay!|Look up next time. It is fun.|Lần sau em ngước nhìn nhé. Vui lắm.|a machine with wings that flies|máy có cánh biết bay
+boat|a boat|chiếc thuyền|⛵|veh|boat;boats|In a boat, wear a life jacket.|Đi thuyền nhớ mặc áo phao.|Do you like the water?|Em có thích sông nước không?|Nice! Stay with an adult near water.|Hay! Gần nước phải có người lớn.|That is OK. Land is nice, too.|Không sao. Trên bờ cũng vui.|a small thing that carries people on water|phương tiện nhỏ chở người trên nước
+ferry|a ferry|phà|⛴️|veh|ferry;ferries|A ferry takes people across the river.|Phà chở người qua sông.|||||||a big boat that goes across water|thuyền lớn chở khách qua sông
+cablecar|a cable car|cáp treo|🚠|veh|cable car*|A cable car hangs high in the air.|Cáp treo lơ lửng trên cao.|Do you like high places?|Em có thích chỗ cao không?|Wow! You can see so far.|Ồ! Em sẽ nhìn được rất xa.|That is OK. Many people feel that way.|Không sao. Nhiều người cũng thế.|a small room that moves on a high wire|cabin chạy trên dây cáp cao
+station|a station|nhà ga|🚉|trip|station*|People wait for trains at a station.|Mọi người đợi tàu ở nhà ga.|||||||a place where trains or buses stop|nơi tàu hoặc xe dừng đón khách
+helmet|a helmet|mũ bảo hiểm|⛑️|trip|helmet*|A helmet protects your head.|Mũ bảo hiểm bảo vệ đầu em.|Do you fasten the strap of your helmet?|Em có cài quai mũ bảo hiểm không?|Excellent! That is very important.|Giỏi quá! Việc đó rất quan trọng.|Please fasten it every time.|Lần nào em cũng cài quai nhé.|a hard hat that keeps your head safe|mũ cứng giữ an toàn cho đầu
+crosswalk|a crosswalk|vạch qua đường|🚸|trip|crosswalk*;zebra crossing|Look both ways at a crosswalk.|Đến vạch qua đường nhớ nhìn hai bên.|||||||white lines where people cross the road|vạch trắng cho người đi bộ qua đường
+journey|a journey|chuyến đi|🧳|trip|journey*;trip|A journey can be short or long.|Chuyến đi có thể ngắn hoặc dài.|||||||going from one place to another|đi từ nơi này đến nơi khác
+jam|a traffic jam|tắc đường|🚗|trip|traffic jam*|In a traffic jam, cars hardly move.|Khi tắc đường, xe gần như đứng yên.|||||||too many cars, so they cannot move|xe quá đông nên không đi được
+onfoot|on foot|đi bộ|🚶|how|on foot;walk*|Going on foot is good for your legs.|Đi bộ tốt cho đôi chân.|Do you like walking?|Em có thích đi bộ không?|Great! You see many things.|Tuyệt! Em thấy được nhiều điều.|A short walk can be fun.|Đi một đoạn ngắn cũng vui.|walking, not riding|đi bằng chân, không đi xe
+fast|fast|nhanh|💨|how|fast;faster;fastest;quick|Fast is fun, but safe is better.|Nhanh thì thích, nhưng an toàn hơn.|||||||moving with great speed|đi với tốc độ cao
+slow|slow|chậm|🐌|how|slow;slowest|Slow and careful is a good way.|Chậm mà cẩn thận là tốt.|||||||not fast|không nhanh
+safe|safe|an toàn|🛡️|how|safe;safely|Safe travel keeps everyone happy.|Đi an toàn thì ai cũng vui.|||||||not in danger|không gặp nguy hiểm
+dangerous|dangerous|nguy hiểm|⚠️|how|dangerous|Playing on the road is dangerous.|Chơi ngoài đường rất nguy hiểm.|||||||that can hurt you|có thể làm em bị thương
+dragonbridge|the Dragon Bridge|cầu Rồng|🐉|place|dragon bridge|The Dragon Bridge is in Da Nang.|Cầu Rồng ở Đà Nẵng.|||||||a famous bridge shaped like a dragon|cây cầu nổi tiếng hình con rồng
+operahouse|Ha Noi Opera House|Nhà hát Lớn Hà Nội|🎭|place|opera house|Ha Noi Opera House is old and beautiful.|Nhà hát Lớn Hà Nội cổ kính và đẹp.|||||||a big theatre in Ha Noi|nhà hát lớn ở Hà Nội
+hcmmuseum|Ho Chi Minh City Museum|Bảo tàng Thành phố Hồ Chí Minh|🏛️|place|museum*|You can learn about the city's past there.|Ở đó em biết về quá khứ của thành phố.|||||||a museum about Ho Chi Minh City|bảo tàng về Thành phố Hồ Chí Minh
+ngomon|Ngo Mon Square|quảng trường Ngọ Môn|🏯|place|ngo mon*|Ngo Mon Square is in Hue.|Quảng trường Ngọ Môn ở Huế.|||||||a big square in front of an old gate in Hue|quảng trường trước cổng thành cổ ở Huế
+
+[beats]
+@school
+q: How do you get to school?|Em đến trường bằng cách nào?
+q: Think about your way to school. How do you go?|Nghĩ về đường đến trường. Em đi thế nào?
+hint: By ___. / On foot.
+- On foot.|Em đi bộ.|🚶|on foot;walk*|Nice! You can see many things on the way.|Hay quá! Dọc đường em thấy nhiều thứ.
+- By bicycle.|Em đi xe đạp.|🚲|bicycle*;bike|Good exercise! Ride carefully.|Vận động tốt đấy! Đi cẩn thận nhé.|helmet
+- By motorbike.|Em đi xe máy.|🏍️|motorbike*;motor bike|OK! Hold on and sit still.|Được! Em bám chắc và ngồi yên nhé.|helmet
+- By bus.|Em đi xe buýt.|🚌|bus|Great! Maybe you sit with friends.|Tuyệt! Có khi em ngồi cùng bạn.
+open: i go;by;i get there
+any: Thank you! Be careful on the road.|Cảm ơn em! Đi đường cẩn thận nhé.
+@helmet sub
+q: Do you wear a helmet?|Em có đội mũ bảo hiểm không?
+- Yes, I do.|Có ạ.|⛑️|yes;always;every day|Super! Smart riders protect their heads.|Siêu quá! Người khôn biết bảo vệ đầu.
+- Not always.|Không phải lúc nào ạ.|🙂|no;not always;sometimes|Please wear it every time. It is important.|Lần nào em cũng đội nhé. Quan trọng lắm.
+any: A helmet every time. That is the rule.|Lần nào cũng đội mũ nhé.
+@who
+q: Who takes you to school?|Ai đưa em đến trường?
+hint: ___ takes me.
+- My mom or dad takes me.|Mẹ hoặc bố đưa em đi.|👪|mom;dad;mother;father;parents|That is a nice time to chat.|Đó là lúc trò chuyện thật vui.
+- My grandma or grandpa takes me.|Bà hoặc ông đưa em đi.|👵|grandma;grandpa;grandmother;grandfather|Say thank you to them!|Em nhớ cảm ơn ông bà nhé!
+- I go with my friends.|Em đi cùng các bạn.|🧒|friend*;sister;brother|Good! Walk or ride together carefully.|Tốt! Cùng nhau đi cẩn thận nhé.
+- I go by myself.|Em tự đi.|🚶|myself;alone|You are big now. Look both ways.|Em lớn rồi. Nhớ nhìn hai bên.
+open: my;i go;he;she
+any: Thank you for telling me.|Cảm ơn em đã kể.
+@fav
+q: What is your favorite vehicle?|Em thích phương tiện nào nhất?
+q: Bus, train, plane or boat: what do you like best?|Xe buýt, tàu, máy bay hay thuyền: em thích nhất cái nào?
+hint: My favorite vehicle is ___.
+cat: veh
+say: My favorite vehicle is {a}.
+you: Your favorite vehicle is {a}.|em thích nhất là {a}.
+open: my favorite vehicle is;i like;it is
+any: Thank you! That is a fun way to travel.|Cảm ơn em! Đi kiểu đó cũng thú vị.
+@fast
+q: Which is faster, a plane or a train?|Máy bay hay tàu hỏa nhanh hơn?
+hint: A ___ is faster.
+- A plane is faster.|Máy bay nhanh hơn.|✈️|plane*;airplane*|Right! A plane is very fast.|Đúng rồi! Máy bay rất nhanh.
+- A train is faster.|Tàu hỏa nhanh hơn.|🚆|train|Trains are fast, but a plane is faster.|Tàu nhanh, nhưng máy bay còn nhanh hơn.
+open: i think
+any: A plane is faster than a train.|Máy bay nhanh hơn tàu hỏa.
+@how
+q: How can I get to Ha Noi from Da Nang?|Từ Đà Nẵng đi Hà Nội thì đi bằng gì?
+hint: You can get there by ___.
+- You can get there by plane.|Thầy đi máy bay được.|✈️|plane*;airplane*|By plane! I can look at the clouds.|Đi máy bay! Thầy được ngắm mây.
+- You can get there by train.|Thầy đi tàu hỏa được.|🚆|train|By train! I can look out the window.|Đi tàu! Thầy được ngắm cảnh qua cửa sổ.
+- You can get there by bus.|Thầy đi xe khách được.|🚌|bus|By bus! It is a long ride.|Đi xe khách! Đường dài đấy.
+open: you can;by
+any: Thank you for helping me travel.|Cảm ơn em đã chỉ đường cho thầy.
+@past past
+q: Think of a place you went to. How did you go there?|Nghĩ về một nơi em đã đến. Em đi bằng gì?
+hint: I went by ___.
+- I went by motorbike.|Em đã đi xe máy.|🏍️|motorbike*;motor bike|A motorbike trip! I hope you wore a helmet.|Đi xe máy à! Mong em đã đội mũ.
+- I went by bus.|Em đã đi xe buýt.|🚌|bus|A bus ride! Did you look out?|Đi xe buýt! Em có ngắm cảnh không?
+- I went by boat.|Em đã đi thuyền.|⛵|boat|On the water! How nice.|Đi trên nước! Thích thật.
+- I went on foot.|Em đã đi bộ.|🚶|on foot;walk*|A nice walk. Your legs are strong!|Đi bộ hay đấy. Chân em khỏe lắm!
+open: i went
+any: Thank you. Every trip is a story.|Cảm ơn em. Chuyến đi nào cũng là một câu chuyện.
+@visit
+q: Where do you want to visit?|Em muốn đến thăm nơi nào?
+hint: I want to visit ___.
+cat: place
+say: I want to visit {a}.
+you: You want to visit {a}.|em muốn thăm {a}.
+open: i want to visit;i would like to visit
+any: That sounds like a nice place.|Nghe như một nơi rất hay.
+@jam
+q: Oh no, a traffic jam! What do you do?|Ôi, tắc đường rồi! Em làm gì?
+hint: I ___.
+- I wait and stay calm.|Em đợi và bình tĩnh.|😌|wait*;calm|Very good. Waiting is safe.|Giỏi lắm. Chờ đợi là an toàn.
+- I sing a little song.|Em hát khe khẽ một bài.|🎶|sing*;song*|What a happy way to wait!|Đợi thế này vui quá!
+- I look at the cars.|Em ngắm xe cộ.|👀|look*;watch*;count*|Count the red ones! It is a game.|Đếm xe màu đỏ nhé! Vui lắm.
+open: i
+any: Stay calm and stay with your adult.|Em bình tĩnh và ở cạnh người lớn nhé.
+@cross
+q: How do you cross the road safely?|Em qua đường thế nào cho an toàn?
+hint: I ___.
+- I use the crosswalk.|Em đi trên vạch qua đường.|🚸|crosswalk*;zebra|Yes! That is the right place.|Đúng rồi! Đó là chỗ nên đi.
+- I look left and right.|Em nhìn trái và phải.|👀|look*;left;right|Great! Look, listen, then walk.|Tuyệt! Nhìn, nghe, rồi mới đi.
+- I hold an adult's hand.|Em nắm tay người lớn.|🤝|hold*;hand;adult|Very safe. Good choice!|Rất an toàn. Em chọn đúng!
+open: i
+any: Cross slowly and never run.|Qua đường từ từ, đừng chạy nhé.
+@tell
+q: Now tell me about your favorite vehicle. Say two sentences.|Giờ kể về phương tiện em thích. Em nói hai câu nhé.
+hint: My favorite vehicle is ___. I want to ___.
+cat: veh
+say: My favorite vehicle is {a}. I want to try it.
+you: Your favorite vehicle is {a}.|em thích nhất là {a}.
+open: my favorite;i like;i want
+any: Well done! Now you can talk about travel.|Giỏi lắm! Giờ em nói được về đi lại rồi.
+
+[faq]
+how do you get to school;how do you go to school|I do not go to school. I live in this app!|Thầy không đi đến trường. Thầy ở ngay trong app này!|How do you get to school?
+what is your favorite vehicle;what vehicle do you like|I like trains. I can look out the window.|Thầy thích tàu hỏa. Được ngắm cảnh qua cửa sổ.|What is your favorite vehicle?
+where do you want to visit;where would you like to visit|I want to visit Hue in my stories.|Thầy muốn đến thăm Huế trong các câu chuyện.|Where do you want to visit?
+why do we wear a helmet;why should i wear a helmet|It protects your head if you fall.|Mũ bảo vệ đầu nếu em bị ngã.|Why should I wear a helmet?
+can i ride a motorbike|Not yet. Only adults drive motorbikes.|Chưa được. Chỉ người lớn mới được lái xe máy.
+what does by foot mean;how do you say di bo|We say on foot, not by foot.|Ta nói on foot, không nói by foot.
+do you like planes;can you fly a plane|I like planes, but I cannot fly one.|Thầy thích máy bay, nhưng thầy không lái được.|Do you like planes?
+
+[riddles]
+bus|I am long and I have many seats.=Tôi dài và có nhiều ghế.|I stop at many stops.=Tôi dừng ở nhiều trạm.|I take many students on the road.=Tôi chở nhiều học sinh trên đường.
+taxi|I have four wheels.=Tôi có bốn bánh.|You can call me by phone.=Em có thể gọi tôi bằng điện thoại.|I am a small car with a driver, and you pay me.=Tôi là ô tô nhỏ có tài xế, đi phải trả tiền.
+motorbike|I have two wheels.=Tôi có hai bánh.|I drink petrol.=Tôi uống xăng.|Only an adult can drive me on the road.=Chỉ người lớn được lái tôi trên đường.
+bicycle|I have two wheels and a little bell.=Tôi có hai bánh và chiếc chuông nhỏ.|I do not need petrol.=Tôi không cần xăng.|You move me with your feet on two pedals.=Em đạp hai bàn đạp để tôi chạy.
+cyclo|I have three wheels.=Tôi có ba bánh.|A driver sits behind you and pedals.=Người lái ngồi phía sau em và đạp.|Visitors ride me slowly in old streets.=Du khách ngồi tôi đi chậm trên phố cổ.
+train|I am very long.=Tôi rất dài.|I say “choo choo”.=Tôi kêu “xình xịch”.|I run on rails from city to city.=Tôi chạy trên ray từ thành phố này sang thành phố khác.
+subway|I am a kind of train.=Tôi là một loại tàu.|You go down the stairs to find me.=Em đi xuống cầu thang để gặp tôi.|I run in tunnels under the city.=Tôi chạy trong đường hầm dưới thành phố.
+plane|I have two wings.=Tôi có hai cánh.|I need a very long road to start.=Tôi cần đường băng thật dài.|I fly above the clouds.=Tôi bay trên những đám mây.
+ferry|I live on the river.=Tôi sống trên sông.|I go back and forth all day.=Cả ngày tôi đi qua đi lại.|I carry people and motorbikes to the other side.=Tôi chở người và xe máy sang bờ bên kia.
+cablecar|I am like a little room.=Tôi như một căn phòng nhỏ.|I go up to the mountain.=Tôi đi lên núi.|I hang from a long wire in the sky.=Tôi treo trên sợi dây dài giữa trời.
+helmet|I am round and hard.=Tôi tròn và cứng.|I have a strap under your chin.=Tôi có quai dưới cằm em.|You wear me on your head on a motorbike.=Em đội tôi lên đầu khi ngồi xe máy.
+crosswalk|I am on the road.=Tôi nằm trên đường.|I have white lines.=Tôi có những vạch trắng.|People walk on me to get to the other side.=Người đi bộ bước trên tôi để sang đường.
+station|I am a big place with many people.=Tôi là nơi rộng, đông người.|You buy tickets here.=Em mua vé ở đây.|Trains stop here to let people get on.=Tàu dừng ở đây đón khách.
+
+[song]
+Bạn đến trường bằng gì? Bằng xe buýt, xe buýt!
+Bạn ra Hà Nội bằng gì? Bằng tàu hỏa, chẳng lo!
+Cả máy bay, thuyền và taxi nữa!
+Đi bộ, đi bộ, còn bạn thì sao?
+
+[story]
+A Box for the Island School|Hộp quà cho trường ngoài đảo
+@a 📦🏫
+Minh packs a box of books for an island school.|Minh đóng một hộp sách gửi trường ngoài đảo.
+His dad says, “The box has a long journey!”|Bố bạn nói: Hộp này sẽ đi đường xa đấy!
+? Does the box go by cyclo or by motorbike first?|Đầu tiên hộp đi bằng xích lô hay xe máy?
+> It goes by cyclo.|Hộp đi bằng xích lô.|🛺|cyclo|b
+> It goes by motorbike.|Hộp đi bằng xe máy.|🏍️|motorbike;motor bike|c
+@b 🛺📦
+Mr. Binh pedals his cyclo slowly to the station.|Bác Bình đạp xích lô chầm chậm ra ga.
+The box sits on the seat like a happy king.|Hộp nằm trên ghế như một ông vua vui vẻ.
+? Does the box take the train or the bus next?|Tiếp theo hộp đi tàu hỏa hay xe buýt?
+> It takes the train.|Hộp đi tàu hỏa.|🚆|train|d
+> It takes the bus.|Hộp đi xe buýt.|🚌|bus|e
+@c 🏍️📦
+Aunt Hoa puts on her helmet and ties the box.|Cô Hoa đội mũ bảo hiểm và buộc chặt chiếc hộp.
+On the road, there is a big traffic jam.|Trên đường, xe cộ tắc dài.
+? Does Aunt Hoa wait or take a small road?|Cô Hoa chờ hay đi đường nhỏ?
+> She waits.|Cô chờ.|⏳|wait*|f
+> She takes a small road.|Cô đi đường nhỏ.|🛣️|small road;road|g
+@d 🚆📚
+The train runs past green rice fields to the sea.|Tàu chạy qua cánh đồng lúa xanh ra biển.
+At the pier, two boats are waiting.|Ở bến, có hai chiếc thuyền đang đợi.
+? Does the box go on the ferry or the fishing boat?|Hộp đi phà hay đi thuyền đánh cá?
+> It goes on the ferry.|Hộp đi phà.|⛴️|ferry|h
+> It goes on the fishing boat.|Hộp đi thuyền đánh cá.|🛥️|fishing;boat|i
+@e 🚌📦
+The bus driver keeps the box next to his seat.|Bác lái xe đặt hộp ngay cạnh chỗ ngồi.
+Then a plane takes it over the blue water.|Rồi máy bay chở hộp qua vùng biển xanh.
+! The island children cheer and open the box. The end.|Trẻ em trên đảo reo lên và mở hộp. Hết.
+@f ⏳🚗
+Aunt Hoa waits and sings. The cars start to move.|Cô Hoa vừa chờ vừa hát. Xe bắt đầu chạy.
+They arrive at the pier just in time.|Cô tới bến vừa kịp giờ.
+? Does she ask a sailor or a fisherman for help?|Cô nhờ anh thủy thủ hay bác ngư dân?
+> She asks a sailor.|Cô nhờ anh thủy thủ.|⚓|sailor|j
+> She asks a fisherman.|Cô nhờ bác ngư dân.|🎣|fisherman|k
+@g 🛣️🌾
+The small road goes past farms and a white crosswalk.|Con đường nhỏ đi qua nông trại và vạch qua đường trắng.
+Aunt Hoa stops, and some ducks cross first.|Cô Hoa dừng lại cho đàn vịt qua trước.
+! A ferry takes the box to the island. The end.|Chuyến phà đưa hộp ra đảo. Hết.
+@h ⛴️🌊
+The ferry is slow, but it is safe.|Phà đi chậm nhưng an toàn.
+A girl on the island, Na, gets the first book.|Bạn Na trên đảo nhận quyển sách đầu tiên.
+! Na writes to Minh: “Thank you, my friend!” The end.|Na viết cho Minh: Cảm ơn bạn nhé! Hết.
+@i 🛥️🐬
+The fishing boat bumps on the waves. Dolphins jump!|Thuyền cá nhấp nhô trên sóng. Cá heo nhảy lên!
+The box stays dry under a big blue cover.|Chiếc hộp vẫn khô dưới tấm bạt xanh lớn.
+! The dolphins lead the books to school. The end.|Đàn cá heo dẫn đường cho sách đến trường. Hết.
+@j ⚓📦
+The sailor carries the box onto his ship.|Anh thủy thủ bê hộp lên tàu.
+“Books are the best cargo,” he says.|Anh nói: Sách là món hàng quý nhất.
+! The island school has a new little library. The end.|Trường trên đảo có thư viện nhỏ mới. Hết.
+@k 🎣🏝️
+The fisherman puts the box next to his nets.|Bác ngư dân đặt hộp cạnh mấy tấm lưới.
+The children on the island run to say hello.|Trẻ em trên đảo chạy ra chào.
+! They read the books together under a tree. The end.|Các bạn cùng đọc sách dưới gốc cây. Hết.
