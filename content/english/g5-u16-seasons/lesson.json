@@ -937,6 +937,198 @@
      "audio": "audio/s6.mp3",
      "say": "I read books at home.",
      "promptVi": "Trả lời: Mình đọc sách ở nhà"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What's the weather like today?",
+     "promptVi": "Hôm nay thời tiết thế nào?",
+     "say": "It's sunny.",
+     "accept": [
+      "It's rainy.",
+      "It's cloudy.",
+      "It's windy.",
+      "It's cold.",
+      "It's warm."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "sunny",
+      "rainy",
+      "cloudy",
+      "windy",
+      "cold",
+      "warm"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What do you do on rainy days?",
+     "promptVi": "Ngày mưa bạn làm gì?",
+     "say": "I read books.",
+     "accept": [
+      "I watch cartoons.",
+      "I draw pictures.",
+      "I do puzzles.",
+      "I drink hot chocolate."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "read books",
+      "watch cartoons",
+      "draw pictures",
+      "do puzzles",
+      "drink hot chocolate"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Thao and Vinh",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Vinh, what's the weather like today?",
+       "vi": "Vinh ơi, hôm nay thời tiết thế nào?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's cold and foggy, Thao.",
+       "vi": "Trời lạnh và có sương mù, Thảo ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What's your favorite season?",
+       "vi": "Bạn thích mùa nào nhất?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "It's autumn because it's cool.",
+       "vi": "Mùa thu, vì trời mát mẻ.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I like summer. It's hot and sunny.",
+       "vi": "Mình thích mùa hè. Trời nóng và nắng.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "What do you do in summer?",
+       "vi": "Mùa hè bạn làm gì?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "I go swimming. And you, Vinh?",
+       "vi": "Mình đi bơi. Còn bạn, Vinh?",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "I fly a kite on windy days.",
+       "vi": "Mình thả diều vào những ngày gió.",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What's the weather like today?",
+     "promptVi": "Hôm nay trời thế nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Hot and sunny."
+      },
+      {
+       "text": "Cold and foggy."
+      },
+      {
+       "text": "Cool and rainy."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What is Vinh's favorite season?",
+     "promptVi": "Vinh thích mùa nào nhất?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Autumn."
+      },
+      {
+       "text": "Summer."
+      },
+      {
+       "text": "Spring."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What does Thao do in summer?",
+     "promptVi": "Mùa hè Thảo làm gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Flies a kite."
+      },
+      {
+       "text": "Plants flowers."
+      },
+      {
+       "text": "Goes swimming."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1206,6 +1398,56 @@
      "frame": "It's ___ today. Take your umbrella.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "spring",
+     "vi": "Mùa mình thích nhất là ...",
+     "frame": "My favorite season is ___.",
+     "accept": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "sunny",
+     "vi": "Hôm nay trời ...",
+     "frame": "Today it's ___.",
+     "accept": [
+      "sunny",
+      "rainy",
+      "cloudy",
+      "windy",
+      "hot",
+      "cool"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "go swimming",
+     "vi": "Mùa hè, mình ...",
+     "frame": "In summer, I ___.",
+     "accept": [
+      "go swimming",
+      "fly a kite",
+      "eat ice cream",
+      "go to the beach"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

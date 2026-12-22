@@ -859,6 +859,198 @@
      "audio": "audio/s6.mp3",
      "say": "Painting! And swimming is my sport.",
      "promptVi": "Nói: Vẽ tranh! Còn bơi là môn thể thao của mình"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What are you like?",
+     "promptVi": "Bạn là người thế nào?",
+     "say": "I'm friendly.",
+     "accept": [
+      "I'm clever.",
+      "I'm active.",
+      "I'm polite.",
+      "I'm creative.",
+      "I'm funny."
+     ],
+     "frame": "I'm ___.",
+     "bank": [
+      "friendly",
+      "clever",
+      "active",
+      "polite",
+      "creative",
+      "funny"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What's your favorite subject?",
+     "promptVi": "Môn học yêu thích của bạn là gì?",
+     "say": "My favorite subject is Math.",
+     "accept": [
+      "My favorite subject is English.",
+      "My favorite subject is Art.",
+      "My favorite subject is Music.",
+      "My favorite subject is Science."
+     ],
+     "frame": "My favorite subject is ___.",
+     "bank": [
+      "Math",
+      "English",
+      "Art",
+      "Music",
+      "Science"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Mai and Tom",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hi, Tom! Can you tell me about yourself?",
+       "vi": "Chào Tom! Bạn kể về bản thân được không?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Sure, Mai. I'm in class 5D.",
+       "vi": "Được chứ Mai. Mình học lớp 5D.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What are you like?",
+       "vi": "Bạn là người thế nào?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "I'm active but a little shy.",
+       "vi": "Mình năng động nhưng hơi nhút nhát.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "What's your favorite subject?",
+       "vi": "Môn học yêu thích của bạn là gì?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "It's Art. I'm creative.",
+       "vi": "Đó là Mỹ thuật. Mình sáng tạo.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "My favorite sport is badminton.",
+       "vi": "Môn thể thao yêu thích của mình là cầu lông.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Cool! You're very friendly, Mai.",
+       "vi": "Hay quá! Bạn rất thân thiện, Mai ạ.",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What class is Tom in?",
+     "promptVi": "Tom học lớp nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "5A"
+      },
+      {
+       "text": "5D"
+      },
+      {
+       "text": "5B"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What is Tom's favorite subject?",
+     "promptVi": "Môn học yêu thích của Tom là gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Art"
+      },
+      {
+       "text": "Math"
+      },
+      {
+       "text": "Music"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is Mai's favorite sport?",
+     "promptVi": "Môn thể thao yêu thích của Mai là gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Swimming"
+      },
+      {
+       "text": "Soccer"
+      },
+      {
+       "text": "Badminton"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1128,6 +1320,57 @@
      "frame": "Swimming is my favorite ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "friendly",
+     "vi": "Mình ... (tính cách)",
+     "frame": "I'm ___.",
+     "accept": [
+      "friendly",
+      "kind",
+      "active",
+      "helpful",
+      "funny",
+      "shy"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "blue",
+     "vi": "Màu yêu thích của mình là ...",
+     "frame": "My favorite color is ___.",
+     "accept": [
+      "blue",
+      "pink",
+      "red",
+      "green",
+      "yellow"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "swimming",
+     "vi": "Môn thể thao yêu thích của mình là ...",
+     "frame": "My favorite sport is ___.",
+     "accept": [
+      "swimming",
+      "soccer",
+      "badminton",
+      "table tennis"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

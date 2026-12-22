@@ -935,6 +935,194 @@
      "audio": "audio/s6.mp3",
      "say": "Happy New Year! Good health to you!",
      "promptVi": "Chúc: Chúc mừng năm mới! Chúc bạn nhiều sức khỏe!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What do you do at Tet?",
+     "promptVi": "Ngày Tết bạn làm gì?",
+     "say": "I get lucky money.",
+     "accept": [
+      "I wear new clothes.",
+      "I watch fireworks.",
+      "I visit my relatives.",
+      "I make a wish."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "get lucky money",
+      "wear new clothes",
+      "watch fireworks",
+      "visit my relatives",
+      "make a wish"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What will you do this Tet?",
+     "promptVi": "Tết này bạn sẽ làm gì?",
+     "say": "I'll make banh chung.",
+     "accept": [
+      "I'll watch fireworks.",
+      "I'll visit my relatives.",
+      "I'll decorate the house."
+     ],
+     "frame": "I'll ___.",
+     "bank": [
+      "make banh chung",
+      "watch fireworks",
+      "visit my relatives",
+      "decorate the house"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Lan and Huy",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Huy, what will you do this Tet?",
+       "vi": "Huy ơi, Tết này bạn sẽ làm gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I'll visit my relatives, Lan.",
+       "vi": "Mình sẽ đi thăm họ hàng, Lan ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Will you make banh chung?",
+       "vi": "Bạn sẽ gói bánh chưng chứ?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Yes, I will. I'll help my grandma.",
+       "vi": "Có. Mình sẽ giúp bà.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I'll decorate our house with apricot blossoms.",
+       "vi": "Mình sẽ trang trí nhà bằng hoa mai.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Do you watch fireworks at midnight?",
+       "vi": "Bạn có xem pháo hoa lúc nửa đêm không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Yes, I do. Then I make a wish.",
+       "vi": "Có. Sau đó mình ước một điều.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "I love dragon dances at Tet!",
+       "vi": "Mình thích xem múa rồng ngày Tết!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What will Huy do this Tet?",
+     "promptVi": "Tết này Huy sẽ làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Visit his relatives."
+      },
+      {
+       "text": "Watch fireworks."
+      },
+      {
+       "text": "Buy new clothes."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What will Lan decorate the house with?",
+     "promptVi": "Lan sẽ trang trí nhà bằng gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Peach blossoms."
+      },
+      {
+       "text": "A kumquat tree."
+      },
+      {
+       "text": "Apricot blossoms."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What does Huy love at Tet?",
+     "promptVi": "Huy thích gì ngày Tết?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Lucky money."
+      },
+      {
+       "text": "Dragon dances."
+      },
+      {
+       "text": "Candied fruit."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1149,6 +1337,56 @@
      "frame": "We ___ our house before Tet.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "banh chung",
+     "vi": "Ngày Tết, mình ăn ...",
+     "frame": "At Tet, I eat ___.",
+     "accept": [
+      "banh chung",
+      "sticky rice",
+      "pickled onions",
+      "candied fruit",
+      "melon seeds"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "decorate the house",
+     "vi": "Ngày Tết, mình ...",
+     "frame": "At Tet, I ___.",
+     "accept": [
+      "decorate the house",
+      "get lucky money",
+      "wear new clothes",
+      "watch fireworks",
+      "make a wish"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "visit my relatives",
+     "vi": "Tết này, mình sẽ ...",
+     "frame": "This Tet, I'll ___.",
+     "accept": [
+      "visit my relatives",
+      "make banh chung",
+      "watch a dragon dance",
+      "decorate the house"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

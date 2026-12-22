@@ -957,6 +957,192 @@
      "audio": "audio/s6.mp3",
      "say": "The air conditioner is on the wall.",
      "promptVi": "Nói: Máy điều hòa ở trên tường"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Where's your pencil case?",
+     "promptVi": "Hộp bút của bạn ở đâu?",
+     "say": "It's on the desk.",
+     "accept": [
+      "It's under the desk.",
+      "It's in my bag.",
+      "It's next to my book."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "on the desk",
+      "under the desk",
+      "in my bag",
+      "next to my book"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What is on your classroom wall?",
+     "promptVi": "Trên tường lớp bạn có gì?",
+     "say": "There is a poster on the wall.",
+     "accept": [
+      "There is a map on the wall.",
+      "There is a bulletin board on the wall.",
+      "There is a picture on the wall."
+     ],
+     "frame": "There is ___ on the wall.",
+     "bank": [
+      "a poster",
+      "a map",
+      "a bulletin board",
+      "a picture"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Nhi and Khoa",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Khoa, where's my binder?",
+       "vi": "Khoa ơi, bìa kẹp hồ sơ của mình đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's under your stool, Nhi.",
+       "vi": "Nó ở dưới ghế đẩu của bạn, Nhi ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Thank you! Where are the watercolors?",
+       "vi": "Cảm ơn! Màu nước ở đâu?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "They're next to the sink.",
+       "vi": "Ở cạnh bồn rửa.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "And where's the speaker?",
+       "vi": "Còn cái loa đâu?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "It's above the bulletin board.",
+       "vi": "Nó ở phía trên bảng tin.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "I can't find the tablet.",
+       "vi": "Mình không tìm thấy máy tính bảng.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "It's inside the laptop bag.",
+       "vi": "Nó ở trong túi đựng máy tính.",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where is Nhi's binder?",
+     "promptVi": "Bìa kẹp của Nhi ở đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "On the stool."
+      },
+      {
+       "text": "Under the stool."
+      },
+      {
+       "text": "Next to the sink."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Where are the watercolors?",
+     "promptVi": "Màu nước ở đâu?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Next to the sink."
+      },
+      {
+       "text": "Inside the bag."
+      },
+      {
+       "text": "Under the laptop."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Where is the speaker?",
+     "promptVi": "Cái loa ở đâu?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "On the left."
+      },
+      {
+       "text": "Under the board."
+      },
+      {
+       "text": "Above the bulletin board."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1226,6 +1412,55 @@
      "frame": "I can hear music from the ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "a projector",
+     "vi": "Trong lớp mình có ...",
+     "frame": "In my classroom, there is ___.",
+     "accept": [
+      "a projector",
+      "a fish tank",
+      "a bulletin board",
+      "an air conditioner",
+      "a recycling bin"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "on",
+     "vi": "Cặp của mình ở ... bàn",
+     "frame": "My school bag is ___ my desk.",
+     "accept": [
+      "on",
+      "under",
+      "next to",
+      "on top of"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "binder",
+     "vi": "Trong cặp mình có ...",
+     "frame": "I have a ___ in my school bag.",
+     "accept": [
+      "binder",
+      "highlighter",
+      "tablet",
+      "laptop"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

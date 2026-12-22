@@ -941,6 +941,194 @@
      "audio": "audio/s6.mp3",
      "say": "That's the end!",
      "promptVi": "Kết: Hết truyện rồi!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What do you think of the fox?",
+     "promptVi": "Bạn nghĩ gì về con cáo?",
+     "say": "I think it is clever.",
+     "accept": [
+      "I think it is greedy.",
+      "I think it is silly.",
+      "I think it is brave.",
+      "I think it is lazy."
+     ],
+     "frame": "I think it is ___.",
+     "bank": [
+      "clever",
+      "greedy",
+      "silly",
+      "brave",
+      "lazy"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What story do you like?",
+     "promptVi": "Bạn thích truyện nào?",
+     "say": "I like the story about a fox and a crow.",
+     "accept": [
+      "I like the story about a hare and a tortoise.",
+      "I like the story about a brave prince.",
+      "I like the story about a kind fairy."
+     ],
+     "frame": "I like the story about ___.",
+     "bank": [
+      "a fox and a crow",
+      "a hare and a tortoise",
+      "a brave prince",
+      "a kind fairy"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Giang and Khang",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Khang, what are you reading?",
+       "vi": "Khang ơi, bạn đang đọc gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "A story about a woodcutter and a fairy, Giang.",
+       "vi": "Truyện về bác tiều phu và cô tiên, Giang ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Who is the main character?",
+       "vi": "Nhân vật chính là ai?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "It's the woodcutter.",
+       "vi": "Đó là bác tiều phu.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "What do you think of him?",
+       "vi": "Bạn nghĩ gì về bác ấy?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "I think he is honest and hard-working.",
+       "vi": "Mình nghĩ bác ấy trung thực và chăm chỉ.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "My story has a brave princess.",
+       "vi": "Truyện của mình có một công chúa dũng cảm.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "That sounds great, Giang!",
+       "vi": "Nghe hay đấy, Giang!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Who is the main character in Khang's story?",
+     "promptVi": "Nhân vật chính trong truyện của Khang là ai?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A fairy."
+      },
+      {
+       "text": "A woodcutter."
+      },
+      {
+       "text": "A prince."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What does Khang think of him?",
+     "promptVi": "Khang nghĩ gì về bác ấy?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "He is honest."
+      },
+      {
+       "text": "He is lazy."
+      },
+      {
+       "text": "He is greedy."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Who is in Giang's story?",
+     "promptVi": "Truyện của Giang có ai?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A silly fox."
+      },
+      {
+       "text": "A wicked witch."
+      },
+      {
+       "text": "A brave princess."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1210,6 +1398,58 @@
      "frame": "The ___ cuts wood in the forest.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "princes",
+     "vi": "Mình thích truyện về ...",
+     "frame": "I like stories about ___.",
+     "accept": [
+      "princes",
+      "princesses",
+      "fairies",
+      "dragons",
+      "witches",
+      "foxes"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "clever",
+     "vi": "Mình nghĩ bạn rùa ...",
+     "frame": "I think the tortoise is ___.",
+     "accept": [
+      "clever",
+      "hard-working",
+      "brave",
+      "honest"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "fox",
+     "vi": "Nhân vật mình thích nhất là ...",
+     "frame": "My favorite character is the ___.",
+     "accept": [
+      "fox",
+      "hare",
+      "tortoise",
+      "prince",
+      "princess",
+      "fairy"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

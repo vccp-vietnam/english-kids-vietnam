@@ -932,6 +932,194 @@
      "audio": "audio/s6.mp3",
      "say": "It was long, but it was fun!",
      "promptVi": "Trả lời: Dài nhưng vui!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "How do you get to school?",
+     "promptVi": "Bạn đến trường bằng gì?",
+     "say": "I go to school by bus.",
+     "accept": [
+      "I go to school by motorbike.",
+      "I go to school by electric bike.",
+      "I go to school on foot."
+     ],
+     "frame": "I go to school ___.",
+     "bank": [
+      "by bus",
+      "by motorbike",
+      "by electric bike",
+      "on foot"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "How did you go to your hometown?",
+     "promptVi": "Bạn về quê bằng gì?",
+     "say": "I went by bus.",
+     "accept": [
+      "I went by car.",
+      "I went by train.",
+      "I went by plane.",
+      "I went by motorbike."
+     ],
+     "frame": "I went ___.",
+     "bank": [
+      "by bus",
+      "by car",
+      "by train",
+      "by plane",
+      "by motorbike"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Huong and Tuan",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Tuan, how do you get to school?",
+       "vi": "Tuấn ơi, bạn đến trường bằng gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "By bus, Huong. It's safe.",
+       "vi": "Bằng xe buýt, Hương ạ. Rất an toàn.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "I go to school on foot.",
+       "vi": "Mình đi bộ đến trường.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "How did you go to Hue last summer?",
+       "vi": "Hè trước bạn đến Huế bằng gì?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I went by train.",
+       "vi": "Mình đi bằng tàu hỏa.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Was it fast?",
+       "vi": "Có nhanh không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "No, it was slow but fun. What about you, Tuan?",
+       "vi": "Không, chậm nhưng vui. Còn bạn, Tuấn?",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "I went to the island by ferry.",
+       "vi": "Mình ra đảo bằng phà.",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "How does Tuan get to school?",
+     "promptVi": "Tuấn đến trường bằng gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "By bus."
+      },
+      {
+       "text": "On foot."
+      },
+      {
+       "text": "By motorbike."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "How did Huong go to Hue?",
+     "promptVi": "Hương đến Huế bằng gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "By plane."
+      },
+      {
+       "text": "By boat."
+      },
+      {
+       "text": "By train."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "How did Tuan go to the island?",
+     "promptVi": "Tuấn ra đảo bằng gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "By cable car."
+      },
+      {
+       "text": "By ferry."
+      },
+      {
+       "text": "By plane."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1201,6 +1389,55 @@
      "frame": "Don't play on the road. It's ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "bus",
+     "vi": "Mình đến trường bằng ...",
+     "frame": "I go to school by ___.",
+     "accept": [
+      "bus",
+      "motorbike",
+      "electric bike",
+      "taxi"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "train",
+     "vi": "Mình muốn đi du lịch bằng ...",
+     "frame": "I'd like to travel by ___.",
+     "accept": [
+      "train",
+      "plane",
+      "boat",
+      "ferry",
+      "cable car",
+      "subway"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "fast",
+     "vi": "Mình thấy máy bay ...",
+     "frame": "I think planes are ___.",
+     "accept": [
+      "fast",
+      "safe",
+      "dangerous"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
