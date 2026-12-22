@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 18680 file, 464 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 18696 file, 465 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -277,6 +277,7 @@
 | 0.60 | content/library/vn-cuoi/audio/w-leaf.mp3 | leaf | belief |
 | 0.60 | content/library/vn-plough/audio/w-plough.mp3 | plough | plow |
 | 0.60 | content/library/wh-leaves/audio/w-leaf.mp3 | leaf | belief |
+| 0.60 | content/phonics/ph-5/audio/w-bee.mp3 | bee | bye bye |
 | 0.60 | content/preschool/k-body/audio/w-mouth.mp3 | mouth | mouse |
 | 0.60 | content/english/g5-u13-special-days/audio/s1.mp3 | when is your birthday | when is children's day |
 | 0.61 | content/english/g2-u12-cafe/audio/w-menu.mp3 | menu | amend you |
