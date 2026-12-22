@@ -321,6 +321,60 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "whale",
+   "vi": "cá voi",
+   "img": "🐋",
+   "audio": "audio/w-whale.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "bat",
+   "vi": "con dơi",
+   "img": "🦇",
+   "audio": "audio/w-bat.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "owl",
+   "vi": "con cú",
+   "img": "🦉",
+   "audio": "audio/w-owl.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "bee",
+   "vi": "con ong",
+   "img": "🐝",
+   "audio": "audio/w-bee.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "snail",
+   "vi": "con ốc sên",
+   "img": "🐌",
+   "audio": "audio/w-snail.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "deer",
+   "vi": "con hươu",
+   "img": "🦌",
+   "audio": "audio/w-deer.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -358,6 +412,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -670,6 +731,64 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐋"
+       },
+       "right": "whale",
+       "audio": "audio/w-whale.mp3"
+      },
+      {
+       "left": {
+        "img": "🦇"
+       },
+       "right": "bat",
+       "audio": "audio/w-bat.mp3"
+      },
+      {
+       "left": {
+        "img": "🦉"
+       },
+       "right": "owl",
+       "audio": "audio/w-owl.mp3"
+      },
+      {
+       "left": {
+        "img": "🐝"
+       },
+       "right": "bee",
+       "audio": "audio/w-bee.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐌"
+       },
+       "right": "snail",
+       "audio": "audio/w-snail.mp3"
+      },
+      {
+       "left": {
+        "img": "🦌"
+       },
+       "right": "deer",
+       "audio": "audio/w-deer.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-land",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -677,13 +796,13 @@
      "audio": "audio/w-hamster.mp3",
      "choices": [
       {
-       "img": "🦧"
+       "img": "🐛"
       },
       {
        "img": "🐹"
       },
       {
-       "img": "🐡"
+       "img": "🦐"
       }
      ],
      "answer": 1
@@ -696,16 +815,16 @@
      "audio": "audio/w-lizard.mp3",
      "choices": [
       {
+       "img": "🦡"
+      },
+      {
+       "img": "📢"
+      },
+      {
        "img": "🦎"
-      },
-      {
-       "img": "🦗"
-      },
-      {
-       "img": "🦞"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-sea",
@@ -715,16 +834,16 @@
      "audio": "audio/w-pufferfish.mp3",
      "choices": [
       {
+       "img": "😄"
+      },
+      {
        "img": "🐡"
       },
       {
-       "img": "🐦"
-      },
-      {
-       "img": "📢"
+       "img": "🦂"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-tiny",
@@ -734,35 +853,54 @@
      "audio": "audio/w-mosquito.mp3",
      "choices": [
       {
-       "img": "🦂"
-      },
-      {
        "img": "🦟"
       },
       {
-       "img": "💃"
+       "img": "🐦"
+      },
+      {
+       "img": "🦦"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-sgk",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-quickly.mp3",
+     "audio": "audio/w-dance.mp3",
      "choices": [
       {
-       "img": "🦦"
+       "img": "🦎"
       },
       {
-       "img": "🦞"
+       "img": "💃"
       },
       {
-       "img": "⚡"
+       "img": "🐦"
       }
      ],
-     "answer": 2
+     "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-snail.mp3",
+     "choices": [
+      {
+       "img": "🐌"
+      },
+      {
+       "img": "🐆"
+      },
+      {
+       "img": "🔊"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -886,16 +1024,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🐆"
+       "img": "🦊"
       },
       {
-       "img": "🦊"
+       "img": "🐆"
       },
       {
        "img": "🦙"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -905,16 +1043,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🦦"
+       "img": "🐹"
       },
       {
        "img": "🦡"
       },
       {
-       "img": "🐹"
+       "img": "🦦"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -924,16 +1062,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🦎"
+       "img": "🦅"
       },
       {
        "img": "🦗"
       },
       {
-       "img": "🦅"
+       "img": "🦎"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -943,16 +1081,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🦑"
-      },
-      {
        "img": "🦞"
       },
       {
        "img": "🐡"
+      },
+      {
+       "img": "🦑"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -962,16 +1100,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🐛"
+       "img": "🕷️"
       },
       {
-       "img": "🕷️"
+       "img": "🐛"
       },
       {
        "img": "🦂"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -1068,15 +1206,15 @@
      "audio": "audio/p-foxes.mp3",
      "choices": [
       {
-       "img": "🦙🦙",
-       "text": "llamas"
-      },
-      {
        "img": "🦊🦊",
        "text": "foxes"
+      },
+      {
+       "img": "🦙🦙",
+       "text": "llamas"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -1086,15 +1224,15 @@
      "audio": "audio/p-boxes.mp3",
      "choices": [
       {
-       "img": "🦦🦦",
-       "text": "otters"
-      },
-      {
        "img": "📦📦",
        "text": "boxes"
+      },
+      {
+       "img": "🦦🦦",
+       "text": "otters"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -1122,15 +1260,15 @@
      "audio": "audio/p-eagles.mp3",
      "choices": [
       {
-       "img": "🦅🦅",
-       "text": "eagles"
-      },
-      {
        "img": "📦📦",
        "text": "boxes"
+      },
+      {
+       "img": "🦅🦅",
+       "text": "eagles"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -1221,6 +1359,22 @@
      "audio": "audio/s8.mp3",
      "say": "The lions roar loudly.",
      "promptVi": "Nói: Sư tử gầm rất to"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "❓",
+     "audio": "audio/s9.mp3",
+     "say": "What are these animals?",
+     "promptVi": "Hỏi: Đây là những con gì?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🦉🦇",
+     "audio": "audio/s10.mp3",
+     "say": "They're owls and bats.",
+     "promptVi": "Trả lời: Chúng là cú và dơi"
     },
     {
      "id": "so-1",

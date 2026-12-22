@@ -258,6 +258,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "go to the funfair",
+   "vi": "đi hội chợ vui chơi",
+   "img": "🎡",
+   "audio": "audio/w-go-to-the-funfair.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "go to the museum",
+   "vi": "đi bảo tàng",
+   "img": "🏛️",
+   "audio": "audio/w-go-to-the-museum.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "go cycling",
+   "vi": "đi đạp xe",
+   "img": "🚴",
+   "audio": "audio/w-go-cycling.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "visit a farm",
+   "vi": "thăm nông trại",
+   "img": "🚜",
+   "audio": "audio/w-visit-a-farm.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "ride a carousel",
+   "vi": "chơi đu quay ngựa gỗ",
+   "img": "🎠",
+   "audio": "audio/w-ride-a-carousel.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -295,6 +340,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -541,6 +593,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎡"
+       },
+       "right": "go to the funfair",
+       "audio": "audio/w-go-to-the-funfair.mp3"
+      },
+      {
+       "left": {
+        "img": "🏛️"
+       },
+       "right": "go to the museum",
+       "audio": "audio/w-go-to-the-museum.mp3"
+      },
+      {
+       "left": {
+        "img": "🚴"
+       },
+       "right": "go cycling",
+       "audio": "audio/w-go-cycling.mp3"
+      },
+      {
+       "left": {
+        "img": "🚜"
+       },
+       "right": "visit a farm",
+       "audio": "audio/w-visit-a-farm.mp3"
+      },
+      {
+       "left": {
+        "img": "🎠"
+       },
+       "right": "ride a carousel",
+       "audio": "audio/w-ride-a-carousel.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-trips",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -548,10 +643,10 @@
      "audio": "audio/w-go-to-the-park.mp3",
      "choices": [
       {
-       "img": "📷"
+       "img": "🏛️"
       },
       {
-       "img": "🏕️"
+       "img": "📽️"
       },
       {
        "img": "🌳"
@@ -567,35 +662,35 @@
      "audio": "audio/w-go-boating.mp3",
      "choices": [
       {
+       "img": "🌳"
+      },
+      {
        "img": "🚣"
       },
       {
-       "img": "🍳"
-      },
-      {
-       "img": "📷"
+       "img": "🏟️"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-family",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-visit-grandma.mp3",
+     "audio": "audio/w-watch-a-movie.mp3",
      "choices": [
       {
-       "img": "🏬"
+       "img": "📽️"
       },
       {
-       "img": "🧺"
+       "img": "🎲"
       },
       {
-       "img": "👵"
+       "img": "🚣"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-bring",
@@ -605,32 +700,51 @@
      "audio": "audio/w-camera.mp3",
      "choices": [
       {
+       "img": "🎒"
+      },
+      {
+       "img": "🛍️"
+      },
+      {
        "img": "📷"
-      },
-      {
-       "img": "🍪"
-      },
-      {
-       "img": "🍳"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-sgk",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-play-tennis.mp3",
+     "audio": "audio/w-do-yoga.mp3",
      "choices": [
       {
-       "img": "🎾"
-      },
-      {
-       "img": "🏕️"
-      },
-      {
        "img": "🛍️"
+      },
+      {
+       "img": "🧘"
+      },
+      {
+       "img": "🎠"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-ride-a-carousel.mp3",
+     "choices": [
+      {
+       "img": "🎠"
+      },
+      {
+       "img": "⛺"
+      },
+      {
+       "img": "🦁"
       }
      ],
      "answer": 0
@@ -760,13 +874,13 @@
        "img": "🎬"
       },
       {
-       "img": "🦁"
+       "img": "🌳"
       },
       {
-       "img": "🌳"
+       "img": "🦁"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -776,16 +890,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🍿"
+       "img": "🍟"
       },
       {
-       "img": "🍟"
+       "img": "🍿"
       },
       {
        "img": "🌽"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -795,16 +909,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🎒"
-      },
-      {
        "img": "🧳"
       },
       {
        "img": "👜"
+      },
+      {
+       "img": "🎒"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -836,10 +950,10 @@
        "img": "🎲"
       },
       {
-       "img": "🎣"
+       "img": "🍿"
       },
       {
-       "img": "🍿"
+       "img": "🎣"
       }
      ],
      "answer": 0
@@ -980,15 +1094,15 @@
      "audio": "audio/p-pin.mp3",
      "choices": [
       {
-       "img": "📌",
-       "text": "pin"
-      },
-      {
        "img": "🎣",
        "text": "fishing"
+      },
+      {
+       "img": "📌",
+       "text": "pin"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -1097,6 +1211,22 @@
      "audio": "audio/s8.mp3",
      "say": "He goes to the sports centre.",
      "promptVi": "Trả lời: Bạn ấy đến trung tâm thể thao"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🎡",
+     "audio": "audio/s9.mp3",
+     "say": "Do you go to the funfair at the weekend?",
+     "promptVi": "Hỏi: Cuối tuần cậu có đi hội chợ vui chơi không?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🚜",
+     "audio": "audio/s10.mp3",
+     "say": "No. We visit a farm.",
+     "promptVi": "Trả lời: Không, nhà mình đi thăm nông trại"
     },
     {
      "id": "so-1",

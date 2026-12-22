@@ -231,6 +231,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "church",
+   "vi": "nhà thờ",
+   "img": "⛪",
+   "audio": "audio/w-church.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "cafe",
+   "vi": "quán cà phê",
+   "img": "☕",
+   "audio": "audio/w-cafe.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "statue",
+   "vi": "bức tượng",
+   "img": "🗿",
+   "audio": "audio/w-statue.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "police car",
+   "vi": "xe cảnh sát",
+   "img": "🚓",
+   "audio": "audio/w-police-car.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "market",
+   "vi": "chợ",
+   "img": "🏪",
+   "audio": "audio/w-market.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -268,6 +313,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -478,6 +530,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⛪"
+       },
+       "right": "church",
+       "audio": "audio/w-church.mp3"
+      },
+      {
+       "left": {
+        "img": "☕"
+       },
+       "right": "cafe",
+       "audio": "audio/w-cafe.mp3"
+      },
+      {
+       "left": {
+        "img": "🗿"
+       },
+       "right": "statue",
+       "audio": "audio/w-statue.mp3"
+      },
+      {
+       "left": {
+        "img": "🚓"
+       },
+       "right": "police car",
+       "audio": "audio/w-police-car.mp3"
+      },
+      {
+       "left": {
+        "img": "🏪"
+       },
+       "right": "market",
+       "audio": "audio/w-market.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-shops",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -485,35 +580,35 @@
      "audio": "audio/w-toy-store.mp3",
      "choices": [
       {
-       "img": "🧸"
-      },
-      {
        "img": "🏦"
       },
       {
-       "img": "🛑"
+       "img": "🏛️"
+      },
+      {
+       "img": "🧸"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-places",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-bank.mp3",
+     "audio": "audio/w-post-office.mp3",
      "choices": [
       {
-       "img": "🚕"
+       "img": "🌳"
       },
       {
-       "img": "⛲"
+       "img": "📮"
       },
       {
-       "img": "🏦"
+       "img": "🏪"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-street",
@@ -523,16 +618,16 @@
      "audio": "audio/w-fountain.mp3",
      "choices": [
       {
-       "img": "⬆️"
-      },
-      {
-       "img": "🌳"
-      },
-      {
        "img": "⛲"
+      },
+      {
+       "img": "🚏"
+      },
+      {
+       "img": "🏦"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-getting",
@@ -542,16 +637,16 @@
      "audio": "audio/w-taxi.mp3",
      "choices": [
       {
-       "img": "🎬"
-      },
-      {
        "img": "🚕"
       },
       {
-       "img": "🥐"
+       "img": "🗿"
+      },
+      {
+       "img": "🚓"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-sgk",
@@ -561,16 +656,35 @@
      "audio": "audio/w-turn-round.mp3",
      "choices": [
       {
-       "img": "📖"
+       "img": "🧸"
+      },
+      {
+       "img": "🚓"
       },
       {
        "img": "🔄"
-      },
-      {
-       "img": "📍"
       }
      ],
-     "answer": 1
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-market.mp3",
+     "choices": [
+      {
+       "img": "🗿"
+      },
+      {
+       "img": "📖"
+      },
+      {
+       "img": "🏪"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -697,10 +811,10 @@
        "img": "➡️"
       },
       {
-       "img": "⬆️"
+       "img": "⬅️"
       },
       {
-       "img": "⬅️"
+       "img": "⬆️"
       }
      ],
      "answer": 0
@@ -713,16 +827,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "⛲"
-      },
-      {
        "img": "🌉"
       },
       {
        "img": "🌳"
+      },
+      {
+       "img": "⛲"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -732,16 +846,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🚌"
-      },
-      {
        "img": "🚓"
       },
       {
        "img": "🚕"
+      },
+      {
+       "img": "🚌"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -751,16 +865,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🚦"
-      },
-      {
        "img": "🚏"
       },
       {
        "img": "🚸"
+      },
+      {
+       "img": "🚦"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -892,15 +1006,15 @@
      "audio": "audio/p-cinema.mp3",
      "choices": [
       {
-       "img": "🎬",
-       "text": "cinema"
-      },
-      {
        "img": "🍬",
        "text": "sweet"
+      },
+      {
+       "img": "🎬",
+       "text": "cinema"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -928,15 +1042,15 @@
      "audio": "audio/p-sea.mp3",
      "choices": [
       {
-       "img": "🎬",
-       "text": "cinema"
-      },
-      {
        "img": "🌊",
        "text": "sea"
+      },
+      {
+       "img": "🎬",
+       "text": "cinema"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -1027,6 +1141,22 @@
      "audio": "audio/s8.mp3",
      "say": "It says 'Stop'.",
      "promptVi": "Trả lời: Biển ghi 'Dừng lại'"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "☕",
+     "audio": "audio/s9.mp3",
+     "say": "Where is the cafe?",
+     "promptVi": "Hỏi: Quán cà phê ở đâu?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "⛪",
+     "audio": "audio/s10.mp3",
+     "say": "It's next to the church.",
+     "promptVi": "Trả lời: Ở cạnh nhà thờ"
     },
     {
      "id": "so-1",

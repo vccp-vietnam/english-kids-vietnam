@@ -258,6 +258,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "wedding",
+   "vi": "đám cưới",
+   "img": "💒",
+   "audio": "audio/w-wedding.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "graduation",
+   "vi": "lễ tốt nghiệp",
+   "img": "🎓",
+   "audio": "audio/w-graduation.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "Easter",
+   "vi": "lễ Phục sinh",
+   "img": "🐣",
+   "audio": "audio/w-easter.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "Mother's Day",
+   "vi": "Ngày của Mẹ",
+   "img": "👩‍👧",
+   "audio": "audio/w-mother-s-day.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "lion dance",
+   "vi": "múa lân",
+   "img": "🦁",
+   "audio": "audio/w-lion-dance.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -295,6 +340,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -521,6 +573,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "💒"
+       },
+       "right": "wedding",
+       "audio": "audio/w-wedding.mp3"
+      },
+      {
+       "left": {
+        "img": "🎓"
+       },
+       "right": "graduation",
+       "audio": "audio/w-graduation.mp3"
+      },
+      {
+       "left": {
+        "img": "🐣"
+       },
+       "right": "Easter",
+       "audio": "audio/w-easter.mp3"
+      },
+      {
+       "left": {
+        "img": "👩‍👧"
+       },
+       "right": "Mother's Day",
+       "audio": "audio/w-mother-s-day.mp3"
+      },
+      {
+       "left": {
+        "img": "🦁"
+       },
+       "right": "lion dance",
+       "audio": "audio/w-lion-dance.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-vn",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -528,13 +623,13 @@
      "audio": "audio/w-mid-autumn-festival.mp3",
      "choices": [
       {
-       "img": "🎂"
+       "img": "🦁"
       },
       {
        "img": "🌕"
       },
       {
-       "img": "🧃"
+       "img": "🥳"
       }
      ],
      "answer": 1
@@ -547,10 +642,10 @@
      "audio": "audio/w-birthday.mp3",
      "choices": [
       {
-       "img": "🎊"
+       "img": "🎃"
       },
       {
-       "img": "🌕"
+       "img": "🥳"
       },
       {
        "img": "🎂"
@@ -563,10 +658,10 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-dress-up.mp3",
+     "audio": "audio/w-have-a-party.mp3",
      "choices": [
       {
-       "img": "🎭"
+       "img": "🦁"
       },
       {
        "img": "🥳"
@@ -575,7 +670,7 @@
        "img": "🌕"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-date",
@@ -585,16 +680,16 @@
      "audio": "audio/w-the-twenty-fifth-of-december.mp3",
      "choices": [
       {
+       "img": "🐣"
+      },
+      {
        "img": "🗓️"
       },
       {
-       "img": "🍕"
-      },
-      {
-       "img": "🎊"
+       "img": "🎁"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-sgk",
@@ -604,16 +699,35 @@
      "audio": "audio/w-sports-day.mp3",
      "choices": [
       {
-       "img": "8️⃣"
+       "img": "🥳"
+      },
+      {
+       "img": "🎁"
       },
       {
        "img": "🏅"
-      },
-      {
-       "img": "🎄"
       }
      ],
-     "answer": 1
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-lion-dance.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🏫"
+      },
+      {
+       "img": "👩"
+      },
+      {
+       "img": "🦁"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -737,16 +851,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🦃"
+      },
+      {
        "img": "🎃"
       },
       {
        "img": "🎄"
-      },
-      {
-       "img": "🦃"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -775,16 +889,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🎃"
+       "img": "🎄"
       },
       {
        "img": "🎂"
       },
       {
-       "img": "🎄"
+       "img": "🎃"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -794,16 +908,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🎄"
+      },
+      {
        "img": "🎂"
       },
       {
        "img": "🎊"
-      },
-      {
-       "img": "🎄"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -939,15 +1053,15 @@
      "audio": "audio/p-first.mp3",
      "choices": [
       {
-       "img": "🎉",
-       "text": "party"
-      },
-      {
        "img": "1️⃣",
        "text": "first"
+      },
+      {
+       "img": "🎉",
+       "text": "party"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -1106,6 +1220,22 @@
      "audio": "audio/s12.mp3",
      "say": "We'll have milk tea.",
      "promptVi": "Trả lời: Bọn mình sẽ uống trà sữa"
+    },
+    {
+     "id": "sp-13",
+     "type": "speak",
+     "img": "👩‍👧",
+     "audio": "audio/s13.mp3",
+     "say": "What will you do on Mother's Day?",
+     "promptVi": "Hỏi: Ngày của Mẹ bạn sẽ làm gì?"
+    },
+    {
+     "id": "sp-14",
+     "type": "speak",
+     "img": "💌",
+     "audio": "audio/s14.mp3",
+     "say": "I will make a card for my mom.",
+     "promptVi": "Trả lời: Mình sẽ làm thiệp tặng mẹ"
     },
     {
      "id": "so-1",
