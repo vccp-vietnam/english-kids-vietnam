@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { STAGES } from '../app/modules/m19-phonics/data';
@@ -72,3 +73,22 @@ print('BAD',bad)`, join(dir, 'audio')], { encoding: 'utf8' });
   });
 });
 }
+
+describe('M19 Âm riêng của Unit lớp 1–2', () => {
+  it('lời máy đọc không còn ký hiệu âm lẻ sai ("bə", "mm"); mọi dòng có trường sound đã ghép âm sạch (md5 khớp)', () => {
+    const built = JSON.parse(readFileSync(join(process.cwd(), 'content/phonics/unit-built.json'), 'utf8'));
+    const base = join(process.cwd(), 'content/english');
+    let n = 0;
+    for (const d of readdirSync(base).filter((x) => /^g[12]-/.test(x))) {
+      const pk = JSON.parse(readFileSync(join(base, d, 'pack.json'), 'utf8'));
+      for (const t of pk.tts as { file: string; text: string; sound?: string }[]) {
+        if (/\]\(\/(bə|mm|ll|ss|ff|vv|zz|ʃʃ|tə|də|ɡə|pə|kə|hə|wə|nn|ʤə|ɹə|kwə|ks|jə)\//.test(t.text)) throw new Error(`${d}/${t.file} còn ký hiệu âm lẻ`);
+        if (!t.sound) continue;
+        n++;
+        const f = join(base, d, t.file);
+        expect(createHash('md5').update(readFileSync(f)).digest('hex'), `${d}/${t.file} chưa ghép âm`).toBe(built[`content/english/${d}/${t.file}`]);
+      }
+    }
+    expect(n).toBeGreaterThan(40);
+  });
+});
