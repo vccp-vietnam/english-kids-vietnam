@@ -231,6 +231,24 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "zoo",
+   "vi": "vườn thú",
+   "img": "🦁",
+   "audio": "audio/w-zoo.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "bay",
+   "vi": "vịnh",
+   "img": "⛵🌊",
+   "audio": "audio/w-bay.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -460,6 +478,20 @@
        },
        "right": "last",
        "audio": "audio/w-last.mp3"
+      },
+      {
+       "left": {
+        "img": "🦁"
+       },
+       "right": "zoo",
+       "audio": "audio/w-zoo.mp3"
+      },
+      {
+       "left": {
+        "img": "⛵🌊"
+       },
+       "right": "bay",
+       "audio": "audio/w-bay.mp3"
       }
      ]
     },
@@ -471,10 +503,10 @@
      "audio": "audio/w-island.mp3",
      "choices": [
       {
-       "img": "🦐"
+       "img": "☀️"
       },
       {
-       "img": "🌾"
+       "img": "📆"
       },
       {
        "img": "🏝️"
@@ -487,13 +519,13 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-took-photos.mp3",
+     "audio": "audio/w-built-a-sandcastle.mp3",
      "choices": [
       {
-       "img": "⛰️"
+       "img": "📷"
       },
       {
-       "img": "📷"
+       "img": "🏰"
       },
       {
        "img": "🍦"
@@ -512,7 +544,7 @@
        "img": "🍉"
       },
       {
-       "img": "🩱"
+       "img": "🕶️"
       },
       {
        "img": "🦐"
@@ -525,19 +557,19 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-yesterday.mp3",
+     "audio": "audio/w-bay.mp3",
      "choices": [
       {
-       "img": "🩱"
+       "img": "🍉"
       },
       {
-       "img": "⛰️"
+       "img": "⛵🌊"
       },
       {
-       "img": "📆"
+       "img": "🕶️"
       }
      ],
-     "answer": 2
+     "answer": 1
     }
    ]
   },
@@ -661,16 +693,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🏝️"
-      },
-      {
        "img": "🏕️"
       },
       {
        "img": "🏙️"
+      },
+      {
+       "img": "🏝️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -683,13 +715,13 @@
        "img": "🦀"
       },
       {
-       "img": "🍣"
+       "img": "🦐"
       },
       {
-       "img": "🦐"
+       "img": "🍣"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -699,16 +731,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "⛺"
+       "img": "🏰"
       },
       {
-       "img": "🏰"
+       "img": "⛺"
       },
       {
        "img": "🏯"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -718,16 +750,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🕶️"
-      },
-      {
        "img": "👓"
       },
       {
        "img": "🧢"
+      },
+      {
+       "img": "🕶️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -737,16 +769,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🧼"
-      },
-      {
        "img": "🧃"
       },
       {
        "img": "🧴"
+      },
+      {
+       "img": "🧼"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -845,15 +877,15 @@
      "audio": "audio/p-visited.mp3",
      "choices": [
       {
-       "img": "👵",
-       "text": "visited"
-      },
-      {
        "img": "⚽",
        "text": "played"
+      },
+      {
+       "img": "👵",
+       "text": "visited"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -881,15 +913,15 @@
      "audio": "audio/p-stayed.mp3",
      "choices": [
       {
-       "img": "👵",
-       "text": "visited"
-      },
-      {
        "img": "🏠",
        "text": "stayed"
+      },
+      {
+       "img": "👵",
+       "text": "visited"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",

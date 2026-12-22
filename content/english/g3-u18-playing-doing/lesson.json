@@ -195,6 +195,15 @@
    "tags": [
     "play"
    ]
+  },
+  {
+   "word": "playing basketball",
+   "vi": "chơi bóng rổ",
+   "img": "🏀",
+   "audio": "audio/w-playing-basketball.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -218,6 +227,13 @@
    "vi": "Giờ chơi",
    "img": "🎈",
    "audio": "audio/k-play-time.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -369,32 +385,32 @@
      "audio": "audio/w-playing-the-piano.mp3",
      "choices": [
       {
-       "img": "✉️"
+       "img": "🎹"
       },
       {
-       "img": "🎹"
+       "img": "✉️"
       },
       {
        "img": "📖"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-help",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-making-the-bed.mp3",
+     "audio": "audio/w-taking-a-shower.mp3",
      "choices": [
       {
        "img": "🎧"
       },
       {
-       "img": "🛏️"
+       "img": "🚿"
       },
       {
-       "img": "🎮"
+       "img": "🛏️"
       }
      ],
      "answer": 1
@@ -404,16 +420,35 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-taking-photos.mp3",
+     "audio": "audio/w-writing-a-letter.mp3",
      "choices": [
       {
-       "img": "📝"
-      },
-      {
-       "img": "🚿"
+       "img": "📱"
       },
       {
        "img": "📷"
+      },
+      {
+       "img": "✉️"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-playing-basketball.mp3",
+     "choices": [
+      {
+       "img": "📺"
+      },
+      {
+       "img": "💃"
+      },
+      {
+       "img": "🏀"
       }
      ],
      "answer": 2
@@ -540,16 +575,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "👧🛏️"
-      },
-      {
        "img": "👧🧹"
       },
       {
        "img": "👦🍽️"
+      },
+      {
+       "img": "👧🛏️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -578,16 +613,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "👦📺"
+      },
+      {
        "img": "🧒🎧"
       },
       {
        "img": "🧒🎮"
-      },
-      {
-       "img": "👦📺"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -600,10 +635,10 @@
        "img": "👧🐶"
       },
       {
-       "img": "👦⚽"
+       "img": "👦🐈"
       },
       {
-       "img": "👦🐈"
+       "img": "👦⚽"
       }
      ],
      "answer": 0
@@ -616,16 +651,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "👦📺"
+       "img": "👧📱"
       },
       {
        "img": "👧✉️"
       },
       {
-       "img": "👧📱"
+       "img": "👦📺"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -722,15 +757,15 @@
      "audio": "audio/p-book.mp3",
      "choices": [
       {
-       "img": "🎵",
-       "text": "music"
-      },
-      {
        "img": "📖",
        "text": "book"
+      },
+      {
+       "img": "🎵",
+       "text": "music"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -740,15 +775,15 @@
      "audio": "audio/p-cook.mp3",
      "choices": [
       {
-       "img": "🏫",
-       "text": "school"
-      },
-      {
        "img": "🍳",
        "text": "cook"
+      },
+      {
+       "img": "🏫",
+       "text": "school"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",

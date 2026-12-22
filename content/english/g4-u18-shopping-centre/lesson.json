@@ -240,6 +240,33 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "food shop",
+   "vi": "cửa hàng thực phẩm",
+   "img": "🥖",
+   "audio": "audio/w-food-shop.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "pet shop",
+   "vi": "cửa hàng thú cưng",
+   "img": "🐾",
+   "audio": "audio/w-pet-shop.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "school bag",
+   "vi": "cặp sách",
+   "img": "🎒",
+   "audio": "audio/w-school-bag.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -476,6 +503,35 @@
        },
        "right": "thousand",
        "audio": "audio/w-thousand.mp3"
+      },
+      {
+       "left": {
+        "img": "🥖"
+       },
+       "right": "food shop",
+       "audio": "audio/w-food-shop.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk3",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐾"
+       },
+       "right": "pet shop",
+       "audio": "audio/w-pet-shop.mp3"
+      },
+      {
+       "left": {
+        "img": "🎒"
+       },
+       "right": "school bag",
+       "audio": "audio/w-school-bag.mp3"
       }
      ]
     },
@@ -487,16 +543,16 @@
      "audio": "audio/w-shorts.mp3",
      "choices": [
       {
+       "img": "👗"
+      },
+      {
        "img": "🩳"
       },
       {
        "img": "👖"
-      },
-      {
-       "img": "👜"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-wear",
@@ -506,51 +562,51 @@
      "audio": "audio/w-ring.mp3",
      "choices": [
       {
+       "img": "🧑‍💼"
+      },
+      {
+       "img": "💲"
+      },
+      {
        "img": "💍"
-      },
-      {
-       "img": "🔢"
-      },
-      {
-       "img": "🧥"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-counter",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-size.mp3",
+     "audio": "audio/w-sale.mp3",
      "choices": [
       {
-       "img": "🧢"
+       "img": "👛"
       },
       {
-       "img": "📏"
+       "img": "👖"
       },
       {
-       "img": "👟"
+       "img": "💲"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-sgk",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-thousand.mp3",
+     "audio": "audio/w-pet-shop.mp3",
      "choices": [
       {
-       "img": "🔢"
+       "img": "🐾"
       },
       {
-       "img": "🤏"
+       "img": "🧢"
       },
       {
-       "img": "💵"
+       "img": "🧑‍💼"
       }
      ],
      "answer": 0
@@ -677,16 +733,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "👖"
-      },
-      {
        "img": "🩳"
       },
       {
        "img": "👗"
+      },
+      {
+       "img": "👖"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -715,16 +771,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "🧾"
+      },
+      {
        "img": "🏷️"
       },
       {
        "img": "💵"
-      },
-      {
-       "img": "🧾"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -737,10 +793,10 @@
        "img": "💍"
       },
       {
-       "img": "👛"
+       "img": "💵"
       },
       {
-       "img": "💵"
+       "img": "👛"
       }
      ],
      "answer": 0
@@ -858,15 +914,15 @@
      "audio": "audio/p-jacket.mp3",
      "choices": [
       {
-       "img": "🧥",
-       "text": "jacket"
-      },
-      {
        "img": "👟",
        "text": "shoes"
+      },
+      {
+       "img": "🧥",
+       "text": "jacket"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -894,15 +950,15 @@
      "audio": "audio/p-sheep.mp3",
      "choices": [
       {
-       "img": "🧥",
-       "text": "jacket"
-      },
-      {
        "img": "🐑",
        "text": "sheep"
+      },
+      {
+       "img": "🧥",
+       "text": "jacket"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",

@@ -303,6 +303,24 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "peacock",
+   "vi": "con công",
+   "img": "🦚",
+   "audio": "audio/w-peacock.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "bird",
+   "vi": "con chim",
+   "img": "🐦",
+   "audio": "audio/w-bird.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -630,6 +648,28 @@
      ]
     },
     {
+     "id": "ma-sgk4",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🦚"
+       },
+       "right": "peacock",
+       "audio": "audio/w-peacock.mp3"
+      },
+      {
+       "left": {
+        "img": "🐦"
+       },
+       "right": "bird",
+       "audio": "audio/w-bird.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-land",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -637,13 +677,13 @@
      "audio": "audio/w-hamster.mp3",
      "choices": [
       {
-       "img": "🐡"
+       "img": "🦧"
       },
       {
        "img": "🐹"
       },
       {
-       "img": "🦨"
+       "img": "🐡"
       }
      ],
      "answer": 1
@@ -656,16 +696,16 @@
      "audio": "audio/w-lizard.mp3",
      "choices": [
       {
-       "img": "🦨"
-      },
-      {
-       "img": "🐡"
-      },
-      {
        "img": "🦎"
+      },
+      {
+       "img": "🦗"
+      },
+      {
+       "img": "🦞"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-sea",
@@ -678,10 +718,10 @@
        "img": "🐡"
       },
       {
-       "img": "🦊"
+       "img": "🐦"
       },
       {
-       "img": "🦦"
+       "img": "📢"
       }
      ],
      "answer": 0
@@ -694,13 +734,13 @@
      "audio": "audio/w-mosquito.mp3",
      "choices": [
       {
-       "img": "😄"
+       "img": "🦂"
       },
       {
        "img": "🦟"
       },
       {
-       "img": "🕷️"
+       "img": "💃"
       }
      ],
      "answer": 1
@@ -713,16 +753,16 @@
      "audio": "audio/w-quickly.mp3",
      "choices": [
       {
-       "img": "💃"
+       "img": "🦦"
+      },
+      {
+       "img": "🦞"
       },
       {
        "img": "⚡"
-      },
-      {
-       "img": "✨"
       }
      ],
-     "answer": 1
+     "answer": 2
     }
    ]
   },
@@ -849,10 +889,10 @@
        "img": "🐆"
       },
       {
-       "img": "🦙"
+       "img": "🦊"
       },
       {
-       "img": "🦊"
+       "img": "🦙"
       }
      ],
      "answer": 0
@@ -865,16 +905,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🐹"
+       "img": "🦦"
       },
       {
        "img": "🦡"
       },
       {
-       "img": "🦦"
+       "img": "🐹"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -884,10 +924,10 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🦗"
+       "img": "🦎"
       },
       {
-       "img": "🦎"
+       "img": "🦗"
       },
       {
        "img": "🦅"
@@ -925,13 +965,13 @@
        "img": "🐛"
       },
       {
-       "img": "🦂"
+       "img": "🕷️"
       },
       {
-       "img": "🕷️"
+       "img": "🦂"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -1028,15 +1068,15 @@
      "audio": "audio/p-foxes.mp3",
      "choices": [
       {
-       "img": "🦊🦊",
-       "text": "foxes"
-      },
-      {
        "img": "🦙🦙",
        "text": "llamas"
+      },
+      {
+       "img": "🦊🦊",
+       "text": "foxes"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -1064,15 +1104,15 @@
      "audio": "audio/p-otters.mp3",
      "choices": [
       {
-       "img": "🦊🦊",
-       "text": "foxes"
-      },
-      {
        "img": "🦦🦦",
        "text": "otters"
+      },
+      {
+       "img": "🦊🦊",
+       "text": "foxes"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",

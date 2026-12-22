@@ -129,10 +129,15 @@ async function setup(p, url, { grade, name = 'Su', tap, mic = true } = {}) {
   await p.locator('.grades button', { hasText: grade }).first().click();
   await p.getByText('Tạo hồ sơ').click(); await p.waitForTimeout(500);
 }
+/** Lời chào đầu buổi che bản đồ: bé bấm "Later · Để sau" rồi mới chạm đảo. */
+async function closeHello(p) {
+  const later = p.getByRole('button', { name: 'Later · Để sau' });
+  if (await later.waitFor({ timeout: 3000 }).then(() => true, () => false)) await later.click({ timeout: 3000 });
+}
 /** Làm hết bài xếp lớp tới khi thấy bản đồ. */
 async function toMap(p) {
   for (let i = 0; i < 60; i++) {
-    if (await p.locator('.hot').count()) return true;
+    if (await p.locator('.hot').count()) { await closeHello(p); return true; }
     await stepAct(p); await p.waitForTimeout(250);
   }
   return false;
@@ -151,4 +156,4 @@ async function stepAct(p) {
   for (const s of sel) { const l = p.locator(s); const n = await l.count(); if (n) { const i = s.includes('opts') || s.includes('pool') ? Math.floor(Math.random() * n) : 0; await l.nth(i).click({ timeout: 800 }).catch(() => {}); return s; } }
   return null;
 }
-module.exports = { rules, ROOT, OUT, SHOTS, add, checks, viol, declare, flush, serve, build, shot, audit, attachErrors, setup, toMap, stepAct, pin };
+module.exports = { rules, ROOT, OUT, SHOTS, add, checks, viol, declare, flush, serve, build, shot, audit, attachErrors, setup, toMap, closeHello, stepAct, pin };

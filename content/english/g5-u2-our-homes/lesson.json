@@ -186,6 +186,51 @@
    "tags": [
     "near"
    ]
+  },
+  {
+   "word": "flat",
+   "vi": "căn hộ",
+   "img": "🛋️",
+   "audio": "audio/w-flat.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "twenty-three",
+   "vi": "hai mươi ba",
+   "img": "2️⃣3️⃣",
+   "audio": "audio/w-twenty-three.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "thirty-eight",
+   "vi": "ba mươi tám",
+   "img": "3️⃣8️⃣",
+   "audio": "audio/w-thirty-eight.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "ninety-three",
+   "vi": "chín mươi ba",
+   "img": "9️⃣3️⃣",
+   "audio": "audio/w-ninety-three.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "one hundred and sixteen",
+   "vi": "một trăm mười sáu",
+   "img": "1️⃣1️⃣6️⃣",
+   "audio": "audio/w-one-hundred-and-sixteen.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -209,6 +254,13 @@
    "vi": "Gần nhà em",
    "img": "🏪",
    "audio": "audio/k-near-my-home.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -353,6 +405,49 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🛋️"
+       },
+       "right": "flat",
+       "audio": "audio/w-flat.mp3"
+      },
+      {
+       "left": {
+        "img": "2️⃣3️⃣"
+       },
+       "right": "twenty-three",
+       "audio": "audio/w-twenty-three.mp3"
+      },
+      {
+       "left": {
+        "img": "3️⃣8️⃣"
+       },
+       "right": "thirty-eight",
+       "audio": "audio/w-thirty-eight.mp3"
+      },
+      {
+       "left": {
+        "img": "9️⃣3️⃣"
+       },
+       "right": "ninety-three",
+       "audio": "audio/w-ninety-three.mp3"
+      },
+      {
+       "left": {
+        "img": "1️⃣1️⃣6️⃣"
+       },
+       "right": "one hundred and sixteen",
+       "audio": "audio/w-one-hundred-and-sixteen.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-build",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -360,35 +455,35 @@
      "audio": "audio/w-hotel.mp3",
      "choices": [
       {
-       "img": "🏨"
+       "img": "📮"
       },
       {
        "img": "🏘️"
       },
       {
-       "img": "💈"
+       "img": "🏨"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-where",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-neighborhood.mp3",
+     "audio": "audio/w-neighbor.mp3",
      "choices": [
       {
-       "img": "🏡"
+       "img": "👋"
       },
       {
-       "img": "🏙️"
+       "img": "🔢"
       },
       {
-       "img": "🌇"
+       "img": "🏪"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-near",
@@ -398,13 +493,32 @@
      "audio": "audio/w-gas-station.mp3",
      "choices": [
       {
-       "img": "🚒"
+       "img": "🏘️"
+      },
+      {
+       "img": "🛣️"
       },
       {
        "img": "⛽"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-one-hundred-and-sixteen.mp3",
+     "choices": [
+      {
+       "img": "🔢"
       },
       {
-       "img": "🍦"
+       "img": "1️⃣1️⃣6️⃣"
+      },
+      {
+       "img": "3️⃣8️⃣"
       }
      ],
      "answer": 1
@@ -524,16 +638,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🏡"
+       "img": "🏙️"
       },
       {
-       "img": "🏙️"
+       "img": "🏡"
       },
       {
        "img": "🏠"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -543,16 +657,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🚓"
+       "img": "⛽"
       },
       {
        "img": "🍦"
       },
       {
-       "img": "⛽"
+       "img": "🚓"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -562,16 +676,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "🏊"
+      },
+      {
        "img": "🚒"
       },
       {
        "img": "🏪"
-      },
-      {
-       "img": "🏊"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -581,16 +695,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "⛽"
-      },
-      {
        "img": "🏪"
       },
       {
        "img": "🏨"
+      },
+      {
+       "img": "⛽"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -600,16 +714,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "3️⃣"
-      },
-      {
        "img": "9️⃣"
       },
       {
        "img": "🔟"
+      },
+      {
+       "img": "3️⃣"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -709,15 +823,15 @@
      "audio": "audio/p-tower.mp3",
      "choices": [
       {
-       "img": "👜",
-       "text": "bag"
-      },
-      {
        "img": "🏙️",
        "text": "tower"
+      },
+      {
+       "img": "👜",
+       "text": "bag"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -727,15 +841,15 @@
      "audio": "audio/p-house.mp3",
      "choices": [
       {
-       "img": "📮",
-       "text": "address"
-      },
-      {
        "img": "🏠",
        "text": "house"
+      },
+      {
+       "img": "📮",
+       "text": "address"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",

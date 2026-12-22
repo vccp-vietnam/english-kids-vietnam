@@ -3,9 +3,9 @@
 .book header { display: flex; align-items: center; gap: 10px; padding: 14px 16px 6px; }
 .book h2 { font: 800 22px var(--font-title); color: var(--bk-ink); }
 .book h3 { font: 800 17px var(--font-title); color: var(--bk-ink); margin: 0 0 8px; }
-.bk-x { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--bk-line); background: #fff; font-size: 16px; cursor: pointer; color: var(--bk-ink); }
+.bk-x { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--bk-line); background: #fff; font-size: 16px; cursor: pointer; color: var(--bk-ink); }
 .bk-tabs { display: flex; gap: 4px; padding: 6px 12px; overflow-x: auto; border-bottom: 1px solid var(--bk-line); position: sticky; top: 0; background: #fbf8f2; z-index: 2; }
-.bk-tabs button { position: relative; flex: none; padding: 8px 12px; border: 0; border-radius: 10px; background: transparent; font: 700 14px var(--font-body); color: var(--bk-sub); cursor: pointer; }
+.bk-tabs button { position: relative; flex: none; min-height: 44px; padding: 8px 12px; border: 0; border-radius: 10px; background: transparent; font: 700 14px var(--font-body); color: var(--bk-sub); cursor: pointer; }
 .bk-tabs button.on { background: #e3f3f4; color: var(--bk-accent); }
 .bk-tabs .dot { position: absolute; top: 6px; right: 4px; width: 7px; height: 7px; border-radius: 50%; background: #e8590c; }
 .book main { padding: 12px; display: flex; flex-direction: column; gap: 12px; }
