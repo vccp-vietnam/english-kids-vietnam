@@ -1198,6 +1198,117 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "always = luôn luôn, usually = thường, sometimes = thỉnh thoảng, never = không bao giờ. Đặt trước động từ.",
+     "title": "Always, sometimes, never",
+     "img": "🕕",
+     "sentences": [
+      {
+       "text": "I always brush my teeth.",
+       "vi": "Mình luôn luôn đánh răng.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "I sometimes get up late.",
+       "vi": "Thỉnh thoảng mình dậy muộn.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "I never go to school late.",
+       "vi": "Mình không bao giờ đi học muộn.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Every day, I ___ have breakfast. (luôn luôn)",
+     "choices": [
+      "never",
+      "always",
+      "sometimes"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I ___ go to bed late. (không bao giờ)",
+     "choices": [
+      "never",
+      "always",
+      "usually"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We ___ play football. (thỉnh thoảng)",
+     "choices": [
+      "always",
+      "never",
+      "sometimes"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She ___ gets up at six. (thường)",
+     "choices": [
+      "usually",
+      "usual",
+      "use"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "always",
+      "get",
+      "up",
+      "early."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "never",
+      "go",
+      "to",
+      "school",
+      "late."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

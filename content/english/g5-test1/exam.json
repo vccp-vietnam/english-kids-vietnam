@@ -1,0 +1,345 @@
+{
+ "id": "g5-test1",
+ "grade": "g5",
+ "k": 1,
+ "units": "1–5",
+ "parts": [
+  {
+   "key": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "t-l1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🛖"
+      },
+      {
+       "img": "🏢"
+      },
+      {
+       "img": "⛺"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🧩"
+      },
+      {
+       "img": "📺"
+      },
+      {
+       "img": "🧘"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-l3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🚒"
+      },
+      {
+       "img": "🧑‍🍳"
+      },
+      {
+       "img": "🧑‍🔬"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-l4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🇯🇵"
+      },
+      {
+       "img": "🇲🇾"
+      },
+      {
+       "img": "🇹🇭"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "📔"
+      },
+      {
+       "img": "🎮"
+      },
+      {
+       "img": "🚲"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc",
+   "activities": [
+    {
+     "id": "t-r1",
+     "type": "choice",
+     "prompt": "What class is Linh in?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r1.mp3",
+     "passage": "I'm Linh. I'm in class 5B. I live at 12 Green Street. My friend Ben is Australian. He is very friendly. In our free time, we build models. I'd like to be an architect because I want to design houses.",
+     "choices": [
+      {
+       "text": "5A"
+      },
+      {
+       "text": "5B"
+      },
+      {
+       "text": "5C"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r2",
+     "type": "choice",
+     "prompt": "What nationality is Ben?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r2.mp3",
+     "passage": "I'm Linh. I'm in class 5B. I live at 12 Green Street. My friend Ben is Australian. He is very friendly. In our free time, we build models. I'd like to be an architect because I want to design houses.",
+     "choices": [
+      {
+       "text": "Australian"
+      },
+      {
+       "text": "American"
+      },
+      {
+       "text": "Japanese"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-r3",
+     "type": "choice",
+     "prompt": "What is Ben like?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r3.mp3",
+     "passage": "I'm Linh. I'm in class 5B. I live at 12 Green Street. My friend Ben is Australian. He is very friendly. In our free time, we build models. I'd like to be an architect because I want to design houses.",
+     "choices": [
+      {
+       "text": "shy"
+      },
+      {
+       "text": "noisy"
+      },
+      {
+       "text": "friendly"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r4",
+     "type": "choice",
+     "prompt": "What do they do in their free time?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r4.mp3",
+     "passage": "I'm Linh. I'm in class 5B. I live at 12 Green Street. My friend Ben is Australian. He is very friendly. In our free time, we build models. I'd like to be an architect because I want to design houses.",
+     "choices": [
+      {
+       "text": "do yoga"
+      },
+      {
+       "text": "build models"
+      },
+      {
+       "text": "watch cartoons"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r5",
+     "type": "choice",
+     "prompt": "Why would Linh like to be an architect?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r5.mp3",
+     "passage": "I'm Linh. I'm in class 5B. I live at 12 Green Street. My friend Ben is Australian. He is very friendly. In our free time, we build models. I'd like to be an architect because I want to design houses.",
+     "choices": [
+      {
+       "text": "to design houses"
+      },
+      {
+       "text": "to help sick people"
+      },
+      {
+       "text": "to fly planes"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Viết",
+   "activities": [
+    {
+     "id": "t-w1",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ.",
+     "word": "house",
+     "img": "🏠",
+     "vi": "ngôi nhà"
+    },
+    {
+     "id": "t-w2",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "bigger",
+     "frame": "A villa is ___ than a flat.",
+     "img": "📏",
+     "vi": "to hơn"
+    },
+    {
+     "id": "t-w3",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới.",
+     "word": "do puzzles",
+     "frame": "In my free time, I ___.",
+     "accept": [
+      "do puzzles",
+      "do yoga",
+      "read books",
+      "watch cartoons"
+     ]
+    },
+    {
+     "id": "t-w4",
+     "type": "write",
+     "mode": "letters",
+     "prompt": "Spell the word.",
+     "promptVi": "Ghép chữ thành từ.",
+     "word": "doctor",
+     "img": "🧑‍⚕️",
+     "vi": "bác sĩ"
+    },
+    {
+     "id": "t-w5",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "Japanese",
+     "frame": "She's from Japan. She's ___.",
+     "img": "🇯🇵",
+     "vi": "người Nhật"
+    }
+   ]
+  },
+  {
+   "key": "speak",
+   "icon": "🎤",
+   "title": "Speaking",
+   "vi": "Nói",
+   "activities": [
+    {
+     "id": "t-s1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "What would you like to be in the future?"
+    },
+    {
+     "id": "t-s2",
+     "type": "speak",
+     "prompt": "What do you like doing in your free time?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s2.mp3",
+     "say": "I like reading books.",
+     "accept": [
+      "I like doing puzzles.",
+      "I like playing football.",
+      "I like drawing pictures."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "reading books",
+      "doing puzzles",
+      "playing football",
+      "drawing pictures"
+     ]
+    },
+    {
+     "id": "t-s3",
+     "type": "speak",
+     "prompt": "What would you like to be?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s3.mp3",
+     "say": "I'd like to be a teacher.",
+     "accept": [
+      "I'd like to be a doctor.",
+      "I'd like to be a scientist.",
+      "I'd like to be a firefighter."
+     ],
+     "frame": "I'd like to be a ___.",
+     "bank": [
+      "teacher",
+      "doctor",
+      "scientist",
+      "firefighter"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1312,6 +1312,115 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Thêm \"ly\" để tả làm việc gì như thế nào: slow → slowly, quick → quickly. happy → happily.",
+     "title": "Quickly, slowly",
+     "img": "🐢",
+     "sentences": [
+      {
+       "text": "The tortoise walks slowly.",
+       "vi": "Rùa đi chậm chạp.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "The hare runs quickly.",
+       "vi": "Thỏ chạy nhanh.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "The princess sings happily.",
+       "vi": "Công chúa hát vui vẻ.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The tortoise moves ___.",
+     "choices": [
+      "slow",
+      "slowly",
+      "slower than"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The fox talks ___. (khéo)",
+     "choices": [
+      "cleverly",
+      "clever",
+      "cleverness"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The crow sang ___. (to)",
+     "choices": [
+      "loudness",
+      "louder",
+      "loudly"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The girl smiles ___.",
+     "choices": [
+      "happily",
+      "happy",
+      "happiness"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "hare",
+      "runs",
+      "very",
+      "quickly."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "tortoise",
+      "walks",
+      "slowly."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

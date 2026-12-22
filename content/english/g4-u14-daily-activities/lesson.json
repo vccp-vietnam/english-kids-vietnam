@@ -1211,6 +1211,116 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "must = phải làm. mustn't = không được làm. Sau đó là động từ nguyên mẫu.",
+     "title": "Must, mustn't",
+     "img": "✋",
+     "sentences": [
+      {
+       "text": "You must wash your hands.",
+       "vi": "Con phải rửa tay.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "You mustn't play with fire.",
+       "vi": "Con không được nghịch lửa.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "I must do my homework.",
+       "vi": "Mình phải làm bài tập.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "You ___ play with knives.",
+     "choices": [
+      "must",
+      "mustn't",
+      "are"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We ___ brush our teeth every day.",
+     "choices": [
+      "must",
+      "mustn't",
+      "is"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She must ___ her room.",
+     "choices": [
+      "cleans",
+      "cleaning",
+      "clean"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "You ___ cross the road at a red light.",
+     "choices": [
+      "mustn't",
+      "must",
+      "can"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "You",
+      "must",
+      "wash",
+      "your",
+      "hands."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "You",
+      "mustn't",
+      "play",
+      "with",
+      "fire."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

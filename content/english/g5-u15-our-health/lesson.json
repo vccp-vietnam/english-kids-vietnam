@@ -1186,6 +1186,117 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Khuyên nhủ: should = nên, shouldn't = không nên. Sau đó là động từ nguyên mẫu.",
+     "title": "Should",
+     "img": "🤒",
+     "sentences": [
+      {
+       "text": "You should see a doctor.",
+       "vi": "Bạn nên đi khám bác sĩ.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "You should drink warm water.",
+       "vi": "Bạn nên uống nước ấm.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "You shouldn't eat ice cream.",
+       "vi": "Bạn không nên ăn kem.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I have a toothache. You ___ eat candy.",
+     "choices": [
+      "should",
+      "shouldn't",
+      "are"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "You are tired. You ___ rest.",
+     "choices": [
+      "should",
+      "shouldn't",
+      "aren't"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She should ___ to bed early.",
+     "choices": [
+      "goes",
+      "going",
+      "go"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "What ___ I do?",
+     "choices": [
+      "should",
+      "am",
+      "does"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "You",
+      "should",
+      "drink",
+      "warm",
+      "water."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "You",
+      "shouldn't",
+      "watch",
+      "too",
+      "much",
+      "TV."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

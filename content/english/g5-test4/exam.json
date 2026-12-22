@@ -1,0 +1,345 @@
+{
+ "id": "g5-test4",
+ "grade": "g5",
+ "k": 4,
+ "units": "16–20",
+ "parts": [
+  {
+   "key": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "t-l1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "⛄"
+      },
+      {
+       "img": "🌞"
+      },
+      {
+       "img": "🍂"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🐇"
+      },
+      {
+       "img": "🐢"
+      },
+      {
+       "img": "🦊"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-l3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🚌"
+      },
+      {
+       "img": "🚆"
+      },
+      {
+       "img": "🛶"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-l4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🏙️"
+      },
+      {
+       "img": "⛵"
+      },
+      {
+       "img": "🌾"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🏰"
+      },
+      {
+       "img": "⛺"
+      },
+      {
+       "img": "🎢"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc",
+   "activities": [
+    {
+     "id": "t-r1",
+     "type": "choice",
+     "prompt": "Where will the child go this summer?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r1.mp3",
+     "passage": "This summer, I will go to the seaside with my family. We will go by train. The weather will be sunny. I will swim and read a story about a tortoise and a hare. I think the tortoise is hard-working.",
+     "choices": [
+      {
+       "text": "to the mountains"
+      },
+      {
+       "text": "to the hometown"
+      },
+      {
+       "text": "to the seaside"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r2",
+     "type": "choice",
+     "prompt": "How will they get there?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r2.mp3",
+     "passage": "This summer, I will go to the seaside with my family. We will go by train. The weather will be sunny. I will swim and read a story about a tortoise and a hare. I think the tortoise is hard-working.",
+     "choices": [
+      {
+       "text": "by train"
+      },
+      {
+       "text": "by bus"
+      },
+      {
+       "text": "by plane"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-r3",
+     "type": "choice",
+     "prompt": "What will the weather be like?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r3.mp3",
+     "passage": "This summer, I will go to the seaside with my family. We will go by train. The weather will be sunny. I will swim and read a story about a tortoise and a hare. I think the tortoise is hard-working.",
+     "choices": [
+      {
+       "text": "rainy"
+      },
+      {
+       "text": "sunny"
+      },
+      {
+       "text": "cold"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r4",
+     "type": "choice",
+     "prompt": "Who is in the story?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r4.mp3",
+     "passage": "This summer, I will go to the seaside with my family. We will go by train. The weather will be sunny. I will swim and read a story about a tortoise and a hare. I think the tortoise is hard-working.",
+     "choices": [
+      {
+       "text": "a fox and a crow"
+      },
+      {
+       "text": "a prince and a princess"
+      },
+      {
+       "text": "a tortoise and a hare"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r5",
+     "type": "choice",
+     "prompt": "What does the child think of the tortoise?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r5.mp3",
+     "passage": "This summer, I will go to the seaside with my family. We will go by train. The weather will be sunny. I will swim and read a story about a tortoise and a hare. I think the tortoise is hard-working.",
+     "choices": [
+      {
+       "text": "it is hard-working"
+      },
+      {
+       "text": "it is lazy"
+      },
+      {
+       "text": "it is greedy"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Viết",
+   "activities": [
+    {
+     "id": "t-w1",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ.",
+     "word": "train",
+     "img": "🚆",
+     "vi": "tàu hỏa"
+    },
+    {
+     "id": "t-w2",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "winter",
+     "frame": "In ___, it's cold.",
+     "img": "⛄",
+     "vi": "mùa đông"
+    },
+    {
+     "id": "t-w3",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới.",
+     "word": "go swimming",
+     "frame": "This summer, I will ___.",
+     "accept": [
+      "go swimming",
+      "visit my hometown",
+      "build sandcastles",
+      "read stories"
+     ]
+    },
+    {
+     "id": "t-w4",
+     "type": "write",
+     "mode": "letters",
+     "prompt": "Spell the word.",
+     "promptVi": "Ghép chữ thành từ.",
+     "word": "spring",
+     "img": "🌸",
+     "vi": "mùa xuân"
+    },
+    {
+     "id": "t-w5",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "on",
+     "frame": "I go to school ___ foot.",
+     "img": "🚶",
+     "vi": "đi bộ"
+    }
+   ]
+  },
+  {
+   "key": "speak",
+   "icon": "🎤",
+   "title": "Speaking",
+   "vi": "Nói",
+   "activities": [
+    {
+     "id": "t-s1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Where will you go this summer?"
+    },
+    {
+     "id": "t-s2",
+     "type": "speak",
+     "prompt": "How do you get to school?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s2.mp3",
+     "say": "By bike.",
+     "accept": [
+      "By bus.",
+      "By motorbike.",
+      "By boat."
+     ],
+     "frame": "By ___.",
+     "bank": [
+      "bike",
+      "bus",
+      "motorbike",
+      "boat"
+     ]
+    },
+    {
+     "id": "t-s3",
+     "type": "speak",
+     "prompt": "Which place would you like to visit?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s3.mp3",
+     "say": "I'd like to visit Hue.",
+     "accept": [
+      "I'd like to visit Hoi An.",
+      "I'd like to visit Sa Pa.",
+      "I'd like to visit Ha Long Bay."
+     ],
+     "frame": "I'd like to visit ___.",
+     "bank": [
+      "Hue",
+      "Hoi An",
+      "Sa Pa",
+      "Ha Long Bay"
+     ]
+    }
+   ]
+  }
+ ]
+}

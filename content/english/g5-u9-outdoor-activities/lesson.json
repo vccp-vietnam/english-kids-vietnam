@@ -1329,6 +1329,115 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Việc đã qua: thêm \"ed\" (play → played). Một số từ đổi hẳn: ride → rode, run → ran. Câu hỏi: Did + động từ nguyên mẫu.",
+     "title": "Quá khứ",
+     "img": "🏸",
+     "sentences": [
+      {
+       "text": "I played badminton yesterday.",
+       "vi": "Hôm qua mình chơi cầu lông.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "She rode a bike.",
+       "vi": "Bạn ấy đã đạp xe.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "Did you play tennis?",
+       "vi": "Bạn có chơi quần vợt không?",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Yesterday, I ___ soccer.",
+     "choices": [
+      "play",
+      "played",
+      "playing"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "He ___ a race last Sunday.",
+     "choices": [
+      "ran",
+      "run",
+      "runs"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Did you ___ a bike?",
+     "choices": [
+      "rode",
+      "riding",
+      "ride"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I didn't ___ tennis.",
+     "choices": [
+      "play",
+      "played",
+      "plays"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "played",
+      "soccer",
+      "yesterday."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Did",
+      "you",
+      "ride",
+      "a",
+      "bike?"
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

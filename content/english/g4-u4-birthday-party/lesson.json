@@ -1179,6 +1179,116 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "\"Would you like...?\" là lời mời lịch sự. Trả lời: Yes, please. / No, thank you. I'd like = I would like (mình muốn).",
+     "title": "Would like",
+     "img": "🎂",
+     "sentences": [
+      {
+       "text": "Would you like some cake?",
+       "vi": "Bạn dùng chút bánh nhé?",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "I'd like some juice.",
+       "vi": "Mình muốn một ít nước ép.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "Would you like to dance?",
+       "vi": "Bạn muốn nhảy không?",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ you like some chips?",
+     "choices": [
+      "Would",
+      "Are",
+      "Is"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I'd ___ some water.",
+     "choices": [
+      "likes",
+      "like",
+      "liking"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Would you like some milk? Yes, ___.",
+     "choices": [
+      "thanks you",
+      "please",
+      "I would not"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I ___ like a pizza.",
+     "choices": [
+      "am",
+      "is",
+      "would"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Would",
+      "you",
+      "like",
+      "some",
+      "cake?"
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "would",
+      "like",
+      "some",
+      "juice."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

@@ -1,0 +1,345 @@
+{
+ "id": "g2-test1",
+ "grade": "g2",
+ "k": 1,
+ "units": "1–4",
+ "parts": [
+  {
+   "key": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "t-l1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🍰"
+      },
+      {
+       "img": "🍦"
+      },
+      {
+       "img": "🍬"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🪁"
+      },
+      {
+       "img": "⚽"
+      },
+      {
+       "img": "🚲"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-l3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🐟"
+      },
+      {
+       "img": "🐚"
+      },
+      {
+       "img": "🦀"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-l4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🌧️"
+      },
+      {
+       "img": "🌈"
+      },
+      {
+       "img": "⛰️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🎂"
+      },
+      {
+       "img": "🛏️"
+      },
+      {
+       "img": "📚"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc",
+   "activities": [
+    {
+     "id": "t-r1",
+     "type": "choice",
+     "prompt": "What does the child like?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r1.mp3",
+     "passage": "It's my birthday. I like cake and candy. Ben is flying a kite in the yard. I can see a tree and a puppy.",
+     "choices": [
+      {
+       "text": "cake and candy"
+      },
+      {
+       "text": "rice and fish"
+      },
+      {
+       "text": "bread and milk"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-r2",
+     "type": "choice",
+     "prompt": "Who is flying a kite?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r2.mp3",
+     "passage": "It's my birthday. I like cake and candy. Ben is flying a kite in the yard. I can see a tree and a puppy.",
+     "choices": [
+      {
+       "text": "Mum"
+      },
+      {
+       "text": "Ben"
+      },
+      {
+       "text": "Dad"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r3",
+     "type": "choice",
+     "prompt": "Where is Ben?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r3.mp3",
+     "passage": "It's my birthday. I like cake and candy. Ben is flying a kite in the yard. I can see a tree and a puppy.",
+     "choices": [
+      {
+       "text": "at the beach"
+      },
+      {
+       "text": "in the kitchen"
+      },
+      {
+       "text": "in the yard"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r4",
+     "type": "choice",
+     "prompt": "What can the child see?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r4.mp3",
+     "passage": "It's my birthday. I like cake and candy. Ben is flying a kite in the yard. I can see a tree and a puppy.",
+     "choices": [
+      {
+       "text": "a tree and a puppy"
+      },
+      {
+       "text": "a crab and a shell"
+      },
+      {
+       "text": "a river and a road"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-r5",
+     "type": "choice",
+     "prompt": "It's the child's ___.",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r5.mp3",
+     "passage": "It's my birthday. I like cake and candy. Ben is flying a kite in the yard. I can see a tree and a puppy.",
+     "choices": [
+      {
+       "text": "school day"
+      },
+      {
+       "text": "birthday"
+      },
+      {
+       "text": "holiday at sea"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "key": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Viết",
+   "activities": [
+    {
+     "id": "t-w1",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ.",
+     "word": "sun",
+     "img": "☀️",
+     "vi": "mặt trời"
+    },
+    {
+     "id": "t-w2",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "cake",
+     "frame": "I like ___.",
+     "img": "🍰",
+     "vi": "bánh ngọt"
+    },
+    {
+     "id": "t-w3",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới.",
+     "word": "cake",
+     "frame": "I like ___.",
+     "accept": [
+      "cake",
+      "candy",
+      "cookies",
+      "ice cream"
+     ]
+    },
+    {
+     "id": "t-w4",
+     "type": "write",
+     "mode": "letters",
+     "prompt": "Spell the word.",
+     "promptVi": "Ghép chữ thành từ.",
+     "word": "tree",
+     "img": "🌳",
+     "vi": "cái cây"
+    },
+    {
+     "id": "t-w5",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "fish",
+     "frame": "Look at the ___!",
+     "img": "🐟",
+     "vi": "con cá"
+    }
+   ]
+  },
+  {
+   "key": "speak",
+   "icon": "🎤",
+   "title": "Speaking",
+   "vi": "Nói",
+   "activities": [
+    {
+     "id": "t-s1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Let's look at the sea."
+    },
+    {
+     "id": "t-s2",
+     "type": "speak",
+     "prompt": "What food do you like?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s2.mp3",
+     "say": "I like cake.",
+     "accept": [
+      "I like candy.",
+      "I like popcorn.",
+      "I like pizza."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "cake",
+      "candy",
+      "popcorn",
+      "pizza"
+     ]
+    },
+    {
+     "id": "t-s3",
+     "type": "speak",
+     "prompt": "What can you see in the countryside?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s3.mp3",
+     "say": "I can see a river.",
+     "accept": [
+      "I can see a rainbow.",
+      "I can see a mountain.",
+      "I can see a road."
+     ],
+     "frame": "I can see a ___.",
+     "bank": [
+      "river",
+      "rainbow",
+      "mountain",
+      "road"
+     ]
+    }
+   ]
+  }
+ ]
+}

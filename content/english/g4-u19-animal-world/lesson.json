@@ -1425,6 +1425,117 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Nhất trong nhiều con: the + tính từ + \"est\". fast → the fastest, big → the biggest, tall → the tallest.",
+     "title": "The fastest",
+     "img": "🐆",
+     "sentences": [
+      {
+       "text": "The cheetah is the fastest.",
+       "vi": "Báo săn nhanh nhất.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "The giraffe is the tallest animal.",
+       "vi": "Hươu cao cổ là con vật cao nhất.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "The blue whale is the biggest.",
+       "vi": "Cá voi xanh to nhất.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The giraffe is the ___ animal.",
+     "choices": [
+      "tall",
+      "tallest",
+      "taller"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The cheetah is ___ fastest.",
+     "choices": [
+      "the",
+      "a",
+      "than"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "An elephant is ___ than a fox.",
+     "choices": [
+      "big",
+      "biggest",
+      "bigger"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "This hamster is the ___ of all. (nhỏ nhất)",
+     "choices": [
+      "smallest",
+      "smaller",
+      "small"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "cheetah",
+      "is",
+      "the",
+      "fastest",
+      "animal."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "giraffe",
+      "is",
+      "very",
+      "tall."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",
