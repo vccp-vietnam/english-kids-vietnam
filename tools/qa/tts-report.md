@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 18661 file, 463 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 18680 file, 464 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -457,6 +457,7 @@
 | 0.73 | content/math/m-g2-divide-2-5/audio/w-each.mp3 | each | we each |
 | 0.73 | content/math/m-g2-regrouping/audio/w-carry.mp3 | carry | carrie |
 | 0.73 | content/math/m-g5-ratio/audio/w-ratio.mp3 | ratio | eratia |
+| 0.73 | content/phonics/ph-4/audio/w-yellow.mp3 | yellow | hello |
 | 0.73 | content/preschool/k-colours/audio/w-yellow.mp3 | yellow | hello |
 | 0.74 | content/english/g4-u20-summer-camp/audio/w-counselor.mp3 | counselor | councillor |
 | 0.74 | content/library/red-hen/audio/l15.mp3 | me me me | mi mei meis |
