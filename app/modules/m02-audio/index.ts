@@ -201,11 +201,12 @@ export function clipProgress(): { t: number; d: number } {
   return c && isFinite(c.duration) ? { t: c.currentTime, d: c.duration } : { t: 0, d: 0 };
 }
 
-export function playClip(src: string): Promise<void> {
+export function playClip(src: string, rate = 1): Promise<void> {
   clipEl ??= new Audio();
   const c = clipEl;
   c.pause();
   c.src = src;
+  c.playbackRate = rate;
   const ducked = el && !el.paused;
   if (ducked) el!.volume = volume * 0.25;
   clipDone?.();

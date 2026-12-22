@@ -22,7 +22,7 @@ const content = (): Plugin => ({
     });
   },
   closeBundle() {
-    cpSync(join(root, 'content'), join(root, 'dist', 'content'), { recursive: true, filter: (s) => !s.endsWith('pack.json') });
+    cpSync(join(root, 'content'), join(root, 'dist', 'content'), { recursive: true, filter: (s) => !s.endsWith('pack.json') && !/content.tutor.[^\\/]+.v$/.test(s) });
   },
 });
 
