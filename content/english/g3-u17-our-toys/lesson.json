@@ -1451,6 +1451,134 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "robot",
+       "img": "🤖",
+       "audio": "audio/w-robot.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the robot!",
+        "audio": "audio/find-the-robot.mp3"
+       }
+      },
+      {
+       "word": "dinosaur",
+       "img": "🦖",
+       "audio": "audio/w-dinosaur.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the dinosaur!",
+        "audio": "audio/find-the-dinosaur.mp3"
+       }
+      },
+      {
+       "word": "unicorn",
+       "img": "🦄",
+       "audio": "audio/w-unicorn.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the unicorn!",
+        "audio": "audio/find-the-unicorn.mp3"
+       }
+      },
+      {
+       "word": "clown",
+       "img": "🤡",
+       "audio": "audio/w-clown.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the clown!",
+        "audio": "audio/find-the-clown.mp3"
+       }
+      },
+      {
+       "word": "car",
+       "img": "🚗",
+       "audio": "audio/w-car.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the car!",
+        "audio": "audio/find-the-car.mp3"
+       }
+      },
+      {
+       "word": "train",
+       "img": "🚆",
+       "audio": "audio/w-train.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the train!",
+        "audio": "audio/find-the-train.mp3"
+       }
+      },
+      {
+       "word": "plane",
+       "img": "✈️",
+       "audio": "audio/w-plane.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the plane!",
+        "audio": "audio/find-the-plane.mp3"
+       }
+      },
+      {
+       "word": "ball",
+       "img": "⚽",
+       "audio": "audio/w-ball.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the ball!",
+        "audio": "audio/find-the-ball.mp3"
+       }
+      },
+      {
+       "word": "trumpet",
+       "img": "🎺",
+       "audio": "audio/w-trumpet.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the trumpet!",
+        "audio": "audio/find-the-trumpet.mp3"
+       }
+      },
+      {
+       "word": "dice",
+       "img": "🎲",
+       "audio": "audio/w-dice.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the dice!",
+        "audio": "audio/find-the-dice.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Wrap the present!",

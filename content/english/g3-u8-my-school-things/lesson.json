@@ -1369,6 +1369,134 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "pen",
+       "img": "🖊️",
+       "audio": "audio/w-pen.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the pen!",
+        "audio": "audio/find-the-pen.mp3"
+       }
+      },
+      {
+       "word": "pencil",
+       "img": "✏️",
+       "audio": "audio/w-pencil.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the pencil!",
+        "audio": "audio/find-the-pencil.mp3"
+       }
+      },
+      {
+       "word": "ruler",
+       "img": "📏",
+       "audio": "audio/w-ruler.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the ruler!",
+        "audio": "audio/find-the-ruler.mp3"
+       }
+      },
+      {
+       "word": "scissors",
+       "img": "✂️",
+       "audio": "audio/w-scissors.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the scissors!",
+        "audio": "audio/find-the-scissors.mp3"
+       }
+      },
+      {
+       "word": "book",
+       "img": "📘",
+       "audio": "audio/w-book.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the book!",
+        "audio": "audio/find-the-book.mp3"
+       }
+      },
+      {
+       "word": "folder",
+       "img": "📁",
+       "audio": "audio/w-folder.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the folder!",
+        "audio": "audio/find-the-folder.mp3"
+       }
+      },
+      {
+       "word": "school bag",
+       "img": "🎒",
+       "audio": "audio/w-school-bag.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the school bag!",
+        "audio": "audio/find-the-school-bag.mp3"
+       }
+      },
+      {
+       "word": "lunch box",
+       "img": "🍱",
+       "audio": "audio/w-lunch-box.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the lunch box!",
+        "audio": "audio/find-the-lunch-box.mp3"
+       }
+      },
+      {
+       "word": "umbrella",
+       "img": "☂️",
+       "audio": "audio/w-umbrella.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the umbrella!",
+        "audio": "audio/find-the-umbrella.mp3"
+       }
+      },
+      {
+       "word": "headphones",
+       "img": "🎧",
+       "audio": "audio/w-headphones.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the headphones!",
+        "audio": "audio/find-the-headphones.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Lost and found!",

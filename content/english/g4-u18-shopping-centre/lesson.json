@@ -1818,6 +1818,134 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "tie",
+       "img": "👔",
+       "audio": "audio/w-tie.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the tie!",
+        "audio": "audio/find-the-tie.mp3"
+       }
+      },
+      {
+       "word": "jacket",
+       "img": "🧥",
+       "audio": "audio/w-jacket.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the jacket!",
+        "audio": "audio/find-the-jacket.mp3"
+       }
+      },
+      {
+       "word": "jeans",
+       "img": "👖",
+       "audio": "audio/w-jeans.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the jeans!",
+        "audio": "audio/find-the-jeans.mp3"
+       }
+      },
+      {
+       "word": "shorts",
+       "img": "🩳",
+       "audio": "audio/w-shorts.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the shorts!",
+        "audio": "audio/find-the-shorts.mp3"
+       }
+      },
+      {
+       "word": "skirt",
+       "img": "👗",
+       "audio": "audio/w-skirt.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the skirt!",
+        "audio": "audio/find-the-skirt.mp3"
+       }
+      },
+      {
+       "word": "socks",
+       "img": "🧦",
+       "audio": "audio/w-socks.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the socks!",
+        "audio": "audio/find-the-socks.mp3"
+       }
+      },
+      {
+       "word": "ring",
+       "img": "💍",
+       "audio": "audio/w-ring.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the ring!",
+        "audio": "audio/find-the-ring.mp3"
+       }
+      },
+      {
+       "word": "necklace",
+       "img": "📿",
+       "audio": "audio/w-necklace.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the necklace!",
+        "audio": "audio/find-the-necklace.mp3"
+       }
+      },
+      {
+       "word": "purse",
+       "img": "👛",
+       "audio": "audio/w-purse.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the purse!",
+        "audio": "audio/find-the-purse.mp3"
+       }
+      },
+      {
+       "word": "hat",
+       "img": "🧢",
+       "audio": "audio/w-hat.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the hat!",
+        "audio": "audio/find-the-hat.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Window display! Put the cards in the shop.",

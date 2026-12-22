@@ -1025,6 +1025,134 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "bread",
+       "img": "🍞",
+       "audio": "audio/w-bread.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the bread!",
+        "audio": "audio/find-the-bread.mp3"
+       }
+      },
+      {
+       "word": "cheese",
+       "img": "🧀",
+       "audio": "audio/w-cheese.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the cheese!",
+        "audio": "audio/find-the-cheese.mp3"
+       }
+      },
+      {
+       "word": "butter",
+       "img": "🧈",
+       "audio": "audio/w-butter.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the butter!",
+        "audio": "audio/find-the-butter.mp3"
+       }
+      },
+      {
+       "word": "strawberry",
+       "img": "🍓",
+       "audio": "audio/w-strawberry.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the strawberry!",
+        "audio": "audio/find-the-strawberry.mp3"
+       }
+      },
+      {
+       "word": "lemon",
+       "img": "🍋",
+       "audio": "audio/w-lemon.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the lemon!",
+        "audio": "audio/find-the-lemon.mp3"
+       }
+      },
+      {
+       "word": "pineapple",
+       "img": "🍍",
+       "audio": "audio/w-pineapple.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the pineapple!",
+        "audio": "audio/find-the-pineapple.mp3"
+       }
+      },
+      {
+       "word": "banana",
+       "img": "🍌",
+       "audio": "audio/w-banana.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the banana!",
+        "audio": "audio/find-the-banana.mp3"
+       }
+      },
+      {
+       "word": "spoon",
+       "img": "🥄",
+       "audio": "audio/w-spoon.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the spoon!",
+        "audio": "audio/find-the-spoon.mp3"
+       }
+      },
+      {
+       "word": "noodles",
+       "img": "🍜",
+       "audio": "audio/w-noodles.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the noodles!",
+        "audio": "audio/find-the-noodles.mp3"
+       }
+      },
+      {
+       "word": "fork",
+       "img": "🍴",
+       "audio": "audio/w-fork.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the fork!",
+        "audio": "audio/find-the-fork.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Breakfast time!",

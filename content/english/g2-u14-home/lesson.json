@@ -1179,6 +1179,134 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "sofa",
+       "img": "🛋️",
+       "audio": "audio/w-sofa.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the sofa!",
+        "audio": "audio/find-the-sofa.mp3"
+       }
+      },
+      {
+       "word": "picture",
+       "img": "🖼️",
+       "audio": "audio/w-picture.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the picture!",
+        "audio": "audio/find-the-picture.mp3"
+       }
+      },
+      {
+       "word": "plant",
+       "img": "🪴",
+       "audio": "audio/w-plant.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the plant!",
+        "audio": "audio/find-the-plant.mp3"
+       }
+      },
+      {
+       "word": "broom",
+       "img": "🧹",
+       "audio": "audio/w-broom.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the broom!",
+        "audio": "audio/find-the-broom.mp3"
+       }
+      },
+      {
+       "word": "soap",
+       "img": "🧼",
+       "audio": "audio/w-soap.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the soap!",
+        "audio": "audio/find-the-soap.mp3"
+       }
+      },
+      {
+       "word": "toothbrush",
+       "img": "🪥",
+       "audio": "audio/w-toothbrush.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the toothbrush!",
+        "audio": "audio/find-the-toothbrush.mp3"
+       }
+      },
+      {
+       "word": "knife",
+       "img": "🔪",
+       "audio": "audio/w-knife.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the knife!",
+        "audio": "audio/find-the-knife.mp3"
+       }
+      },
+      {
+       "word": "toy",
+       "img": "🧸",
+       "audio": "audio/w-toy.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the toy!",
+        "audio": "audio/find-the-toy.mp3"
+       }
+      },
+      {
+       "word": "mailbox",
+       "img": "📬",
+       "audio": "audio/w-mailbox.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the mailbox!",
+        "audio": "audio/find-the-mailbox.mp3"
+       }
+      },
+      {
+       "word": "alarm clock",
+       "img": "⏰",
+       "audio": "audio/w-alarm-clock.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the alarm clock!",
+        "audio": "audio/find-the-alarm-clock.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Tidy up!",

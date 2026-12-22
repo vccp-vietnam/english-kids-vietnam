@@ -28,6 +28,8 @@ import json, os, random, re, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SPEC = os.path.join(os.path.dirname(__file__), 'english')
 GRADES = ['g1', 'g2', 'g3', 'g4', 'g5']
+# Tên nước: hỏi "Find Japan!", không có "the"
+NO_THE = {'Viet Nam', 'Japan', 'Thailand', 'China', 'Korea', 'America', 'Australia', 'Canada', 'France', 'Italy'}
 # Chỗ đặt vật trong từng cảnh Tìm hình (khung 360×430), khớp với hình nền ở app/modules/m06-games/find.tsx
 _SHELVES = [(60, 82), (180, 82), (300, 82), (60, 192), (180, 192), (300, 192), (60, 310), (180, 310), (300, 310), (180, 390)]
 FIND_SLOTS = {
@@ -182,12 +184,33 @@ def reading_writing(u, say, words):
     return steps
 
 
+def find_game(u, pid, words, say):
+    """FD: trò Tìm hình. "con@x,y,cỡ; ..." (cảnh vườn thú, đặt tay) hoặc "cảnh; từ từ ..." (7 từ trở lên, xếp vào chỗ sẵn của cảnh; từ ghép nối bằng _)."""
+    by = {w['word']: w for w in words}
+    fd = u['FD']
+    if '@' in fd:
+        scene, places = 'zoo', [(w, [int(v) for v in pos.split(',')]) for w, pos in (i.strip().split('@') for i in fd.split(';'))]
+    else:
+        scene, names = [x.strip() for x in fd.split(';', 1)]
+        ws = names.split()
+        if not 7 <= len(ws) <= len(FIND_SLOTS[scene]):
+            raise SystemExit(f'{pid}: FD cảnh {scene} cần 7–{len(FIND_SLOTS[scene])} từ')
+        places = [(w.replace('_', ' '), [x, y, 62]) for w, (x, y) in zip(ws, FIND_SLOTS[scene])]
+    items = []
+    for w, (x, y, size) in places:
+        text = f'Find {w}!' if w in NO_THE else f'Find the {w}!'
+        src = by[w]
+        items.append({'word': w, 'img': src['img'], 'audio': src['audio'], 'x': x, 'y': y, 'size': size,
+                      'ask': {'text': text, 'audio': say(text, name=slug(text))}})
+    return {'id': 'find-1', 'type': 'find', 'scene': scene, 'rounds': 5, 'items': items}
+
+
 def add_to_kept(pid, u):
     """Gói soạn tay (keep:): chỉ chèn thêm Nghe đoạn dài, Đọc hiểu, Tập viết, nói mở và từ bổ sung (W), giữ nguyên phần còn lại."""
     d = os.path.join(ROOT, 'content', 'english', pid)
     read = lambda f: json.load(open(os.path.join(d, f), encoding='utf-8'))
     lesson, pack = read('lesson.json'), read('pack.json')
-    tts = [t for t in pack['tts'] if not re.match(r'audio/([rqno]|lq)\d+\.mp3$', t['file'])]
+    tts = [t for t in pack['tts'] if not re.match(r'audio/(([rqno]|lq)\d+|find-.*)\.mp3$', t['file'])]
 
     def say(text, voice='narrator', speed=0.85, name=None):
         f = 'audio/' + name + '.mp3'
@@ -210,6 +233,9 @@ def add_to_kept(pid, u):
     speak['activities'] = [a for a in speak['activities'] if not a['id'].startswith('so-')] + open_speaking(u, say)
     at = next(i for i, s in enumerate(steps) if s['kind'] == 'game')
     steps[at:at] = listening(u, say) + reading_writing(u, say, lesson['words'])
+    if u.get('FD'):
+        game = next(s for s in steps if s['kind'] == 'game')
+        game['activities'] = [find_game(u, pid, lesson['words'], say)] + [a for a in game['activities'] if a['id'] != 'find-1']
     lesson['steps'], pack['tts'] = steps, tts
     for f, x in (('pack.json', pack), ('lesson.json', lesson)):
         json.dump(x, open(os.path.join(d, f), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -389,23 +415,8 @@ def build(g, u):
       game.append(listen(3, names[rnd.randrange(len(names))], names))
 
     speak += open_speaking(u, say)
-    # FD: trò Tìm hình. Hai cách viết: "con@x,y,cỡ; ..." (cảnh vườn thú, đặt tay) hoặc "cảnh; từ từ ..." (xếp vào chỗ sẵn của cảnh, từ ghép nối bằng _)
     if u.get('FD'):
-        fd = u['FD']
-        if '@' in fd:
-            scene, places = 'zoo', [(w, [int(v) for v in pos.split(',')]) for w, pos in (i.strip().split('@') for i in fd.split(';'))]
-        else:
-            scene, names_fd = [x.strip() for x in fd.split(';', 1)]
-            ws = names_fd.split()
-            if len(ws) != len(FIND_SLOTS[scene]):
-                raise SystemExit(f'{pid}: FD cần đúng {len(FIND_SLOTS[scene])} từ')
-            places = [(w.replace('_', ' '), [x, y, 62]) for w, (x, y) in zip(ws, FIND_SLOTS[scene])]
-        items = []
-        for w, (x, y, size) in places:
-            text = f'Find the {w}!'
-            src = BYWORD[w]
-            items.append({'word': w, 'img': src['img'], 'audio': src['audio'], 'x': x, 'y': y, 'size': size, 'ask': {'text': text, 'audio': say(text)}})
-        game.insert(0, {'id': 'find-1', 'type': 'find', 'scene': scene, 'rounds': 5, 'items': items})
+        game.insert(0, find_game(u, pid, W, say))
     steps = [
         {'kind': 'warmup', 'icon': '🎵', 'title': 'Chant', 'vi': 'Khởi động: hát nói',
          'chant': {'audio': say('\n'.join(sound_line(x, snd) for x in chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g]), 'lines': chant, **({'imgs': [x.strip() for x in u['CI'].split('/')]} if u.get('CI') else {})}},
@@ -441,7 +452,7 @@ def main():
             pack = None
             if u['slug'].startswith('keep:'):
                 pack = u['slug'][5:]
-                if any(u.get(k) for k in ('RD', 'WL', 'LD', 'SO', 'W')):
+                if any(u.get(k) for k in ('RD', 'WL', 'LD', 'SO', 'W', 'FD')):
                     add_to_kept(pack, u)
             elif u['slug'] != '-' and 'W' in u:
                 pack, n = build(g, u)

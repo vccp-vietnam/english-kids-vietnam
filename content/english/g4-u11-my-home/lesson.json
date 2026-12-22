@@ -1736,6 +1736,110 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "door",
+       "img": "🚪",
+       "audio": "audio/w-door.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the door!",
+        "audio": "audio/find-the-door.mp3"
+       }
+      },
+      {
+       "word": "chair",
+       "img": "🪑",
+       "audio": "audio/w-chair.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the chair!",
+        "audio": "audio/find-the-chair.mp3"
+       }
+      },
+      {
+       "word": "TV",
+       "img": "📺",
+       "audio": "audio/w-tv.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the TV!",
+        "audio": "audio/find-the-tv.mp3"
+       }
+      },
+      {
+       "word": "bathtub",
+       "img": "🛀",
+       "audio": "audio/w-bathtub.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the bathtub!",
+        "audio": "audio/find-the-bathtub.mp3"
+       }
+      },
+      {
+       "word": "telephone",
+       "img": "☎️",
+       "audio": "audio/w-telephone.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the telephone!",
+        "audio": "audio/find-the-telephone.mp3"
+       }
+      },
+      {
+       "word": "teaspoon",
+       "img": "🥄",
+       "audio": "audio/w-teaspoon.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the teaspoon!",
+        "audio": "audio/find-the-teaspoon.mp3"
+       }
+      },
+      {
+       "word": "broom",
+       "img": "🧹",
+       "audio": "audio/w-broom.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the broom!",
+        "audio": "audio/find-the-broom.mp3"
+       }
+      },
+      {
+       "word": "toilet paper",
+       "img": "🧻",
+       "audio": "audio/w-toilet-paper.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the toilet paper!",
+        "audio": "audio/find-the-toilet-paper.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Home brochure! Pick the cards.",

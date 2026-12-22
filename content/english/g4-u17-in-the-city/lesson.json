@@ -1781,6 +1781,110 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "street",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "bus stop",
+       "img": "🚏",
+       "audio": "audio/w-bus-stop.mp3",
+       "x": 300,
+       "y": 55,
+       "size": 62,
+       "ask": {
+        "text": "Find the bus stop!",
+        "audio": "audio/find-the-bus-stop.mp3"
+       }
+      },
+      {
+       "word": "traffic light",
+       "img": "🚦",
+       "audio": "audio/w-traffic-light.mp3",
+       "x": 60,
+       "y": 168,
+       "size": 62,
+       "ask": {
+        "text": "Find the traffic light!",
+        "audio": "audio/find-the-traffic-light.mp3"
+       }
+      },
+      {
+       "word": "police car",
+       "img": "🚓",
+       "audio": "audio/w-police-car.mp3",
+       "x": 180,
+       "y": 164,
+       "size": 62,
+       "ask": {
+        "text": "Find the police car!",
+        "audio": "audio/find-the-police-car.mp3"
+       }
+      },
+      {
+       "word": "taxi",
+       "img": "🚕",
+       "audio": "audio/w-taxi.mp3",
+       "x": 300,
+       "y": 168,
+       "size": 62,
+       "ask": {
+        "text": "Find the taxi!",
+        "audio": "audio/find-the-taxi.mp3"
+       }
+      },
+      {
+       "word": "fountain",
+       "img": "⛲",
+       "audio": "audio/w-fountain.mp3",
+       "x": 75,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the fountain!",
+        "audio": "audio/find-the-fountain.mp3"
+       }
+      },
+      {
+       "word": "church",
+       "img": "⛪",
+       "audio": "audio/w-church.mp3",
+       "x": 200,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the church!",
+        "audio": "audio/find-the-church.mp3"
+       }
+      },
+      {
+       "word": "bank",
+       "img": "🏦",
+       "audio": "audio/w-bank.mp3",
+       "x": 312,
+       "y": 282,
+       "size": 62,
+       "ask": {
+        "text": "Find the bank!",
+        "audio": "audio/find-the-bank.mp3"
+       }
+      },
+      {
+       "word": "statue",
+       "img": "🗿",
+       "audio": "audio/w-statue.mp3",
+       "x": 60,
+       "y": 380,
+       "size": 62,
+       "ask": {
+        "text": "Find the statue!",
+        "audio": "audio/find-the-statue.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "City guidebook! Add the cards to the book.",
