@@ -933,6 +933,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Tom can do it",
+     "img": "🚲",
+     "sentences": [
+      {
+       "text": "Hello, my name is Tom.",
+       "vi": "Xin chào, tên mình là Tom.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I can ride a bike.",
+       "vi": "Mình biết đi xe đạp.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I can swim, but I can't skate.",
+       "vi": "Mình biết bơi, nhưng không biết trượt băng.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My sister can sing and dance.",
+       "vi": "Chị mình biết hát và nhảy.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "She can't cook.",
+       "vi": "Chị ấy không biết nấu ăn.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "We can fly a kite.",
+       "vi": "Chúng mình biết thả diều.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, my name is Tom.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I can ride a bike.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I can swim, but I can't skate.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My sister can sing and dance.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "She can't cook.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "We can fly a kite.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What can't Tom do?",
+     "promptVi": "Tom không làm được gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, my name is Tom. I can ride a bike. I can swim, but I can't skate. My sister can sing and dance. She can't cook. We can fly a kite.",
+     "choices": [
+      {
+       "text": "Swim."
+      },
+      {
+       "text": "Skate."
+      },
+      {
+       "text": "Ride a bike."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who can sing and dance?",
+     "promptVi": "Ai biết hát và nhảy?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, my name is Tom. I can ride a bike. I can swim, but I can't skate. My sister can sing and dance. She can't cook. We can fly a kite.",
+     "choices": [
+      {
+       "text": "Tom's sister."
+      },
+      {
+       "text": "Tom."
+      },
+      {
+       "text": "Tom's mom."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Can Tom's sister cook?",
+     "promptVi": "Chị của Tom biết nấu ăn không?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, my name is Tom. I can ride a bike. I can swim, but I can't skate. My sister can sing and dance. She can't cook. We can fly a kite.",
+     "choices": [
+      {
+       "text": "Yes, she can."
+      },
+      {
+       "text": "Yes, he can."
+      },
+      {
+       "text": "No, she can't."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-swim",
+     "type": "write",
+     "mode": "letters",
+     "word": "swim",
+     "vi": "bơi",
+     "img": "🏊",
+     "audio": "audio/w-swim.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-sing",
+     "type": "write",
+     "mode": "letters",
+     "word": "sing",
+     "vi": "hát",
+     "img": "🎤",
+     "audio": "audio/w-sing.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-dance",
+     "type": "write",
+     "mode": "letters",
+     "word": "dance",
+     "vi": "nhảy múa",
+     "img": "💃",
+     "audio": "audio/w-dance.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-skate",
+     "type": "write",
+     "mode": "letters",
+     "word": "skate",
+     "vi": "trượt băng",
+     "img": "⛸️",
+     "audio": "audio/w-skate.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-cook",
+     "type": "write",
+     "mode": "type",
+     "word": "cook",
+     "vi": "nấu ăn",
+     "img": "🍳",
+     "audio": "audio/w-cook.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-climb",
+     "type": "write",
+     "mode": "type",
+     "word": "climb",
+     "vi": "leo trèo",
+     "img": "🧗",
+     "audio": "audio/w-climb.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-draw",
+     "type": "write",
+     "mode": "type",
+     "word": "draw",
+     "vi": "vẽ",
+     "img": "✏️",
+     "audio": "audio/w-draw.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "paint",
+     "vi": "tô màu",
+     "img": "🎨",
+     "frame": "I can ___ with my brush: red, blue, green.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "run",
+     "vi": "chạy",
+     "img": "🏃",
+     "frame": "I can ___ very fast on my two legs.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

@@ -857,6 +857,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Ben at the sea",
+     "img": "🏖️",
+     "sentences": [
+      {
+       "text": "Hi, I'm Ben.",
+       "vi": "Chào bạn, mình là Ben.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I can see the sea.",
+       "vi": "Mình nhìn thấy biển.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I can see a crab.",
+       "vi": "Mình nhìn thấy con cua.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "Let's play on the sand!",
+       "vi": "Cùng chơi trên cát nào!",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Ben.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I can see the sea.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I can see a crab.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Let's play on the sand!",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What is the boy's name?",
+     "promptVi": "Bạn trai tên là gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Ben. I can see the sea. I can see a crab. Let's play on the sand!",
+     "choices": [
+      {
+       "text": "Ben"
+      },
+      {
+       "text": "Tom"
+      },
+      {
+       "text": "Nam"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What animal can Ben see?",
+     "promptVi": "Ben thấy con vật gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Ben. I can see the sea. I can see a crab. Let's play on the sand!",
+     "choices": [
+      {
+       "text": "a fish"
+      },
+      {
+       "text": "a crab"
+      },
+      {
+       "text": "a whale"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Where can we play?",
+     "promptVi": "Chúng ta chơi ở đâu?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Ben. I can see the sea. I can see a crab. Let's play on the sand!",
+     "choices": [
+      {
+       "text": "in the sea"
+      },
+      {
+       "text": "on a ship"
+      },
+      {
+       "text": "on the sand"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-sand",
+     "type": "write",
+     "mode": "letters",
+     "word": "sand",
+     "vi": "cát",
+     "img": "🏖️",
+     "audio": "audio/w-sand.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-shell",
+     "type": "write",
+     "mode": "letters",
+     "word": "shell",
+     "vi": "vỏ sò",
+     "img": "🐚",
+     "audio": "audio/w-shell.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-crab",
+     "type": "write",
+     "mode": "letters",
+     "word": "crab",
+     "vi": "con cua",
+     "img": "🦀",
+     "audio": "audio/w-crab.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-sea",
+     "type": "write",
+     "mode": "type",
+     "word": "sea",
+     "vi": "biển",
+     "img": "🌊",
+     "audio": "audio/w-sea.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-sun",
+     "type": "write",
+     "mode": "type",
+     "word": "sun",
+     "vi": "mặt trời",
+     "img": "☀️",
+     "audio": "audio/w-sun.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "ship",
+     "vi": "con tàu",
+     "img": "🚢",
+     "frame": "I can see a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

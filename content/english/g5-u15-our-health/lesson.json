@@ -928,6 +928,231 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Phong is sick",
+     "img": "🤒",
+     "sentences": [
+      {
+       "text": "Phong isn't going to school today.",
+       "vi": "Hôm nay Phong không đi học.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "He has a fever and a sore throat.",
+       "vi": "Bạn ấy bị sốt và đau họng.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "His mom takes him to the doctor.",
+       "vi": "Mẹ đưa bạn ấy đi bác sĩ.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "The doctor says, \"You should take medicine.\"",
+       "vi": "Bác sĩ nói: \"Cháu nên uống thuốc.\"",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "\"You should drink warm water and rest in bed.\"",
+       "vi": "\"Cháu nên uống nước ấm và nằm nghỉ trên giường.\"",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "\"You shouldn't go out in the rain.\"",
+       "vi": "\"Cháu không nên ra ngoài dưới mưa.\"",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Phong isn't going to school today.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "He has a fever and a sore throat.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "His mom takes him to the doctor.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The doctor says, \"You should take medicine.\"",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "\"You should drink warm water and rest in bed.\"",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "\"You shouldn't go out in the rain.\"",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What's the matter with Phong?",
+     "promptVi": "Phong bị làm sao?",
+     "audio": "audio/q1.mp3",
+     "passage": "Phong isn't going to school today. He has a fever and a sore throat. His mom takes him to the doctor. The doctor says, \"You should take medicine.\" \"You should drink warm water and rest in bed.\" \"You shouldn't go out in the rain.\"",
+     "choices": [
+      {
+       "text": "He has a toothache."
+      },
+      {
+       "text": "He has a fever and a sore throat."
+      },
+      {
+       "text": "He has a sprained ankle."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What should he drink?",
+     "promptVi": "Bạn ấy nên uống gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Phong isn't going to school today. He has a fever and a sore throat. His mom takes him to the doctor. The doctor says, \"You should take medicine.\" \"You should drink warm water and rest in bed.\" \"You shouldn't go out in the rain.\"",
+     "choices": [
+      {
+       "text": "Warm water."
+      },
+      {
+       "text": "Sugary drinks."
+      },
+      {
+       "text": "Salt water."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What shouldn't he do?",
+     "promptVi": "Bạn ấy không nên làm gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Phong isn't going to school today. He has a fever and a sore throat. His mom takes him to the doctor. The doctor says, \"You should take medicine.\" \"You should drink warm water and rest in bed.\" \"You shouldn't go out in the rain.\"",
+     "choices": [
+      {
+       "text": "Take medicine."
+      },
+      {
+       "text": "Rest in bed."
+      },
+      {
+       "text": "Go out in the rain."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-fever",
+     "type": "write",
+     "mode": "letters",
+     "word": "fever",
+     "vi": "sốt",
+     "img": "🤒",
+     "audio": "audio/w-fever.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-doctor",
+     "type": "write",
+     "mode": "letters",
+     "word": "doctor",
+     "vi": "bác sĩ",
+     "img": "🧑‍⚕️",
+     "audio": "audio/w-doctor.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-earache",
+     "type": "write",
+     "mode": "letters",
+     "word": "earache",
+     "vi": "đau tai",
+     "img": "👂",
+     "audio": "audio/w-earache.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-headache",
+     "type": "write",
+     "mode": "type",
+     "word": "headache",
+     "vi": "đau đầu",
+     "img": "🤕",
+     "audio": "audio/w-headache.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "toothache",
+     "vi": "đau răng",
+     "img": "🦷",
+     "frame": "I ate too much candy. Now I have a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

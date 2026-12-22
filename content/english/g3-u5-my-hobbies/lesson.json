@@ -939,6 +939,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Linh's hobbies",
+     "img": "🎨",
+     "sentences": [
+      {
+       "text": "Hello, I'm Linh.",
+       "vi": "Xin chào, mình là Linh.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "My hobby is painting.",
+       "vi": "Sở thích của mình là tô màu.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I like singing, too.",
+       "vi": "Mình cũng thích hát.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My dad likes fishing.",
+       "vi": "Bố mình thích câu cá.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "My mom likes cooking.",
+       "vi": "Mẹ mình thích nấu ăn.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My brother likes the drum.",
+       "vi": "Anh trai mình thích đánh trống.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Linh.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My hobby is painting.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I like singing, too.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My dad likes fishing.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mom likes cooking.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My brother likes the drum.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What is Linh's hobby?",
+     "promptVi": "Sở thích của Linh là gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Linh. My hobby is painting. I like singing, too. My dad likes fishing. My mom likes cooking. My brother likes the drum.",
+     "choices": [
+      {
+       "text": "Painting"
+      },
+      {
+       "text": "Swimming"
+      },
+      {
+       "text": "Skating"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who likes fishing?",
+     "promptVi": "Ai thích câu cá?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Linh. My hobby is painting. I like singing, too. My dad likes fishing. My mom likes cooking. My brother likes the drum.",
+     "choices": [
+      {
+       "text": "Linh's mom"
+      },
+      {
+       "text": "Linh's brother"
+      },
+      {
+       "text": "Linh's dad"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does Linh's mom like?",
+     "promptVi": "Mẹ Linh thích gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Linh. My hobby is painting. I like singing, too. My dad likes fishing. My mom likes cooking. My brother likes the drum.",
+     "choices": [
+      {
+       "text": "Fishing"
+      },
+      {
+       "text": "Cooking"
+      },
+      {
+       "text": "Dancing"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-piano",
+     "type": "write",
+     "mode": "letters",
+     "word": "piano",
+     "vi": "đàn piano",
+     "img": "🎹",
+     "audio": "audio/w-piano.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-drum",
+     "type": "write",
+     "mode": "letters",
+     "word": "drum",
+     "vi": "cái trống",
+     "img": "🥁",
+     "audio": "audio/w-drum.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-chess",
+     "type": "write",
+     "mode": "letters",
+     "word": "chess",
+     "vi": "cờ vua",
+     "img": "♟️",
+     "audio": "audio/w-chess.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-guitar",
+     "type": "write",
+     "mode": "type",
+     "word": "guitar",
+     "vi": "đàn ghi-ta",
+     "img": "🎸",
+     "audio": "audio/w-guitar.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-singing",
+     "type": "write",
+     "mode": "type",
+     "word": "singing",
+     "vi": "hát",
+     "img": "🎤",
+     "audio": "audio/w-singing.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-dancing",
+     "type": "write",
+     "mode": "type",
+     "word": "dancing",
+     "vi": "nhảy múa",
+     "img": "💃",
+     "audio": "audio/w-dancing.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "violin",
+     "vi": "đàn vi-ô-lông",
+     "img": "🎻",
+     "frame": "I like the ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "swimming",
+     "vi": "bơi",
+     "img": "🏊",
+     "frame": "My hobby is ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "cooking",
+     "vi": "nấu ăn",
+     "img": "🍳",
+     "frame": "Mom's hobby is ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

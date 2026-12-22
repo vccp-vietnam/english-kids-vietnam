@@ -848,6 +848,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Kim's clothes",
+     "img": "👗",
+     "sentences": [
+      {
+       "text": "Hi, I'm Kim.",
+       "vi": "Chào bạn, mình là Kim.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I like this dress.",
+       "vi": "Mình thích cái váy này.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "These socks are nice.",
+       "vi": "Đôi tất này đẹp đấy.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I like this crown too.",
+       "vi": "Mình cũng thích vương miện này.",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Kim.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I like this dress.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "These socks are nice.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I like this crown too.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What clothes does Kim like?",
+     "promptVi": "Kim thích quần áo nào?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Kim. I like this dress. These socks are nice. I like this crown too.",
+     "choices": [
+      {
+       "text": "the dress"
+      },
+      {
+       "text": "the coat"
+      },
+      {
+       "text": "the jeans"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What things are nice?",
+     "promptVi": "Những món gì đẹp?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Kim. I like this dress. These socks are nice. I like this crown too.",
+     "choices": [
+      {
+       "text": "the shoes"
+      },
+      {
+       "text": "the gloves"
+      },
+      {
+       "text": "the socks"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What else does Kim like?",
+     "promptVi": "Kim còn thích gì nữa?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Kim. I like this dress. These socks are nice. I like this crown too.",
+     "choices": [
+      {
+       "text": "the ring"
+      },
+      {
+       "text": "the crown"
+      },
+      {
+       "text": "the watch"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-dress",
+     "type": "write",
+     "mode": "letters",
+     "word": "dress",
+     "vi": "cái váy",
+     "img": "👗",
+     "audio": "audio/w-dress.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-shirt",
+     "type": "write",
+     "mode": "letters",
+     "word": "shirt",
+     "vi": "cái áo sơ mi",
+     "img": "👔",
+     "audio": "audio/w-shirt.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-shoes",
+     "type": "write",
+     "mode": "letters",
+     "word": "shoes",
+     "vi": "đôi giày",
+     "img": "👟",
+     "audio": "audio/w-shoes.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-coat",
+     "type": "write",
+     "mode": "type",
+     "word": "coat",
+     "vi": "áo khoác dày",
+     "img": "🧥",
+     "audio": "audio/w-coat.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-ring",
+     "type": "write",
+     "mode": "type",
+     "word": "ring",
+     "vi": "cái nhẫn",
+     "img": "💍",
+     "audio": "audio/w-ring.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "jeans",
+     "vi": "quần bò",
+     "img": "👖",
+     "frame": "These ___ are nice. 👖",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

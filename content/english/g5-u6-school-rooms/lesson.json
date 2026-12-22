@@ -954,6 +954,253 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Tom's school",
+     "img": "🏫",
+     "sentences": [
+      {
+       "text": "I'm Tom. This is my school.",
+       "vi": "Mình là Tom. Đây là trường của mình.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "My classroom is on the first floor.",
+       "vi": "Lớp học của mình ở tầng một.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "The science lab is on the second floor.",
+       "vi": "Phòng thí nghiệm ở tầng hai.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "The nurse's office is next to the dining hall.",
+       "vi": "Phòng y tế ở cạnh nhà ăn.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "The staff room is opposite my classroom.",
+       "vi": "Phòng giáo viên đối diện lớp mình.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "To get to the assembly hall, go straight and turn left.",
+       "vi": "Để đến hội trường, hãy đi thẳng rồi rẽ trái.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Tom. This is my school.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My classroom is on the first floor.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The science lab is on the second floor.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The nurse's office is next to the dining hall.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The staff room is opposite my classroom.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "To get to the assembly hall, go straight and turn left.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where is the science lab?",
+     "promptVi": "Phòng thí nghiệm ở đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Tom. This is my school. My classroom is on the first floor. The science lab is on the second floor. The nurse's office is next to the dining hall. The staff room is opposite my classroom. To get to the assembly hall, go straight and turn left.",
+     "choices": [
+      {
+       "text": "On the first floor."
+      },
+      {
+       "text": "On the second floor."
+      },
+      {
+       "text": "On the third floor."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What is next to the dining hall?",
+     "promptVi": "Cái gì ở cạnh nhà ăn?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Tom. This is my school. My classroom is on the first floor. The science lab is on the second floor. The nurse's office is next to the dining hall. The staff room is opposite my classroom. To get to the assembly hall, go straight and turn left.",
+     "choices": [
+      {
+       "text": "The staff room."
+      },
+      {
+       "text": "The assembly hall."
+      },
+      {
+       "text": "The nurse's office."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "How do you get to the assembly hall?",
+     "promptVi": "Đi đến hội trường thế nào?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Tom. This is my school. My classroom is on the first floor. The science lab is on the second floor. The nurse's office is next to the dining hall. The staff room is opposite my classroom. To get to the assembly hall, go straight and turn left.",
+     "choices": [
+      {
+       "text": "Go straight and turn left."
+      },
+      {
+       "text": "Go straight and turn right."
+      },
+      {
+       "text": "Go downstairs and turn left."
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-near",
+     "type": "write",
+     "mode": "letters",
+     "word": "near",
+     "vi": "gần",
+     "img": "🧲",
+     "audio": "audio/w-near.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-behind",
+     "type": "write",
+     "mode": "letters",
+     "word": "behind",
+     "vi": "ở phía sau",
+     "img": "🔙",
+     "audio": "audio/w-behind.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-upstairs",
+     "type": "write",
+     "mode": "letters",
+     "word": "upstairs",
+     "vi": "lên tầng trên",
+     "img": "🔼",
+     "audio": "audio/w-upstairs.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-corridor",
+     "type": "write",
+     "mode": "type",
+     "word": "corridor",
+     "vi": "hành lang",
+     "img": "🚪",
+     "audio": "audio/w-corridor.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-opposite",
+     "type": "write",
+     "mode": "type",
+     "word": "opposite",
+     "vi": "đối diện",
+     "img": "🆚",
+     "audio": "audio/w-opposite.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-downstairs",
+     "type": "write",
+     "mode": "type",
+     "word": "downstairs",
+     "vi": "xuống tầng dưới",
+     "img": "🔽",
+     "audio": "audio/w-downstairs.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "between",
+     "vi": "ở giữa",
+     "img": "↔️",
+     "frame": "My desk is ___ Nam's desk and Mai's desk.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

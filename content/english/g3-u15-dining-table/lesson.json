@@ -918,6 +918,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Phong's dinner",
+     "img": "🍚",
+     "sentences": [
+      {
+       "text": "I'm Phong.",
+       "vi": "Mình là Phong.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I'd like some rice and chicken.",
+       "vi": "Mình muốn ăn cơm và thịt gà.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "My sister would like some noodles.",
+       "vi": "Em gái mình muốn ăn mì.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I eat with a spoon.",
+       "vi": "Mình ăn bằng thìa.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "My sister eats with chopsticks.",
+       "vi": "Em gái mình ăn bằng đũa.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "I'd like some water, please.",
+       "vi": "Cho mình nước lọc nhé.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Phong.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'd like some rice and chicken.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My sister would like some noodles.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I eat with a spoon.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My sister eats with chopsticks.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'd like some water, please.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What would Phong like to eat?",
+     "promptVi": "Phong muốn ăn gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Phong. I'd like some rice and chicken. My sister would like some noodles. I eat with a spoon. My sister eats with chopsticks. I'd like some water, please.",
+     "choices": [
+      {
+       "text": "Rice and fish"
+      },
+      {
+       "text": "Bread and cheese"
+      },
+      {
+       "text": "Rice and chicken"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who eats with chopsticks?",
+     "promptVi": "Ai ăn bằng đũa?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Phong. I'd like some rice and chicken. My sister would like some noodles. I eat with a spoon. My sister eats with chopsticks. I'd like some water, please.",
+     "choices": [
+      {
+       "text": "Phong's sister"
+      },
+      {
+       "text": "Phong"
+      },
+      {
+       "text": "Phong's dad"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What would Phong like to drink?",
+     "promptVi": "Phong muốn uống gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Phong. I'd like some rice and chicken. My sister would like some noodles. I eat with a spoon. My sister eats with chopsticks. I'd like some water, please.",
+     "choices": [
+      {
+       "text": "Milk"
+      },
+      {
+       "text": "Water"
+      },
+      {
+       "text": "Juice"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-rice",
+     "type": "write",
+     "mode": "letters",
+     "word": "rice",
+     "vi": "cơm",
+     "img": "🍚",
+     "audio": "audio/w-rice.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-fish",
+     "type": "write",
+     "mode": "letters",
+     "word": "fish",
+     "vi": "con cá",
+     "img": "🐟",
+     "audio": "audio/w-fish.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-egg",
+     "type": "write",
+     "mode": "letters",
+     "word": "egg",
+     "vi": "quả trứng",
+     "img": "🥚",
+     "audio": "audio/w-egg.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-milk",
+     "type": "write",
+     "mode": "type",
+     "word": "milk",
+     "vi": "sữa",
+     "img": "🥛",
+     "audio": "audio/w-milk.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-soup",
+     "type": "write",
+     "mode": "type",
+     "word": "soup",
+     "vi": "súp",
+     "img": "🍲",
+     "audio": "audio/w-soup.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-water",
+     "type": "write",
+     "mode": "type",
+     "word": "water",
+     "vi": "nước",
+     "img": "💧",
+     "audio": "audio/w-water.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "bread",
+     "vi": "bánh mì",
+     "img": "🍞",
+     "frame": "I'd like some ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "juice",
+     "vi": "nước ép",
+     "img": "🧃",
+     "frame": "Would you like some ___?",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "spoon",
+     "vi": "cái thìa",
+     "img": "🥄",
+     "frame": "Take a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

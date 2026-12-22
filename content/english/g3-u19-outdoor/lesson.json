@@ -859,6 +859,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Tony at the park",
+     "img": "🏞️",
+     "sentences": [
+      {
+       "text": "I'm Tony.",
+       "vi": "Mình là Tony.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I'm at the park today.",
+       "vi": "Hôm nay mình ở công viên.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "My dad is running.",
+       "vi": "Bố mình đang chạy.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My mom is picking flowers.",
+       "vi": "Mẹ mình đang hái hoa.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "My sister is flying a kite.",
+       "vi": "Em gái mình đang thả diều.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "I'm playing frisbee with my friend.",
+       "vi": "Mình đang chơi ném đĩa với bạn.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Tony.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm at the park today.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My dad is running.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mom is picking flowers.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My sister is flying a kite.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm playing frisbee with my friend.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What is Tony's dad doing?",
+     "promptVi": "Bố Tony đang làm gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Tony. I'm at the park today. My dad is running. My mom is picking flowers. My sister is flying a kite. I'm playing frisbee with my friend.",
+     "choices": [
+      {
+       "text": "Running"
+      },
+      {
+       "text": "Fishing"
+      },
+      {
+       "text": "Walking"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who is flying a kite?",
+     "promptVi": "Ai đang thả diều?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Tony. I'm at the park today. My dad is running. My mom is picking flowers. My sister is flying a kite. I'm playing frisbee with my friend.",
+     "choices": [
+      {
+       "text": "Tony's mom"
+      },
+      {
+       "text": "Tony's sister"
+      },
+      {
+       "text": "Tony"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What is Tony doing?",
+     "promptVi": "Tony đang làm gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Tony. I'm at the park today. My dad is running. My mom is picking flowers. My sister is flying a kite. I'm playing frisbee with my friend.",
+     "choices": [
+      {
+       "text": "Riding a horse"
+      },
+      {
+       "text": "Watching birds"
+      },
+      {
+       "text": "Playing frisbee"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-cycling",
+     "type": "write",
+     "mode": "letters",
+     "word": "cycling",
+     "vi": "đạp xe",
+     "img": "🚴",
+     "audio": "audio/w-cycling.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-running",
+     "type": "write",
+     "mode": "letters",
+     "word": "running",
+     "vi": "chạy",
+     "img": "🏃",
+     "audio": "audio/w-running.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-fishing",
+     "type": "write",
+     "mode": "letters",
+     "word": "fishing",
+     "vi": "câu cá",
+     "img": "🎣",
+     "audio": "audio/w-fishing.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-walking",
+     "type": "write",
+     "mode": "type",
+     "word": "walking",
+     "vi": "đi bộ",
+     "img": "🚶",
+     "audio": "audio/w-walking.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-swimming",
+     "type": "write",
+     "mode": "type",
+     "word": "swimming",
+     "vi": "bơi",
+     "img": "🏊",
+     "audio": "audio/w-swimming.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-camping",
+     "type": "write",
+     "mode": "type",
+     "word": "camping",
+     "vi": "cắm trại",
+     "img": "⛺",
+     "audio": "audio/w-camping.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "skating",
+     "vi": "trượt băng",
+     "img": "⛸️",
+     "frame": "He's ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "sailing",
+     "vi": "đi thuyền buồm",
+     "img": "⛵",
+     "frame": "She's ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "hiking",
+     "vi": "đi bộ đường dài",
+     "img": "🥾",
+     "frame": "They're ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

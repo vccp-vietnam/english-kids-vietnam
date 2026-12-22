@@ -866,6 +866,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Quan's home",
+     "img": "🏠",
+     "sentences": [
+      {
+       "text": "Hi, I'm Quan.",
+       "vi": "Chào bạn, mình là Quan.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "This is my home.",
+       "vi": "Đây là nhà của mình.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "Mom is in the kitchen.",
+       "vi": "Mẹ ở trong bếp.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "Dad is on the sofa.",
+       "vi": "Bố ở trên ghế sô-pha.",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Quan.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "This is my home.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Mom is in the kitchen.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Dad is on the sofa.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Whose home is it?",
+     "promptVi": "Đây là nhà của ai?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Quan. This is my home. Mom is in the kitchen. Dad is on the sofa.",
+     "choices": [
+      {
+       "text": "Nam's"
+      },
+      {
+       "text": "Quan's"
+      },
+      {
+       "text": "Ben's"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Where is Mom?",
+     "promptVi": "Mẹ ở đâu?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Quan. This is my home. Mom is in the kitchen. Dad is on the sofa.",
+     "choices": [
+      {
+       "text": "in the bedroom"
+      },
+      {
+       "text": "in the garage"
+      },
+      {
+       "text": "in the kitchen"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Where is Dad?",
+     "promptVi": "Bố ở đâu?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Quan. This is my home. Mom is in the kitchen. Dad is on the sofa.",
+     "choices": [
+      {
+       "text": "on the sofa"
+      },
+      {
+       "text": "in the bathroom"
+      },
+      {
+       "text": "on the bench"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-kitchen",
+     "type": "write",
+     "mode": "letters",
+     "word": "kitchen",
+     "vi": "phòng bếp",
+     "img": "🍳",
+     "audio": "audio/w-kitchen.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-sofa",
+     "type": "write",
+     "mode": "letters",
+     "word": "sofa",
+     "vi": "ghế sô-pha",
+     "img": "🛋️",
+     "audio": "audio/w-sofa.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-picture",
+     "type": "write",
+     "mode": "letters",
+     "word": "picture",
+     "vi": "bức tranh",
+     "img": "🖼️",
+     "audio": "audio/w-picture.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-toy",
+     "type": "write",
+     "mode": "type",
+     "word": "toy",
+     "vi": "đồ chơi",
+     "img": "🧸",
+     "audio": "audio/w-toy.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-soap",
+     "type": "write",
+     "mode": "type",
+     "word": "soap",
+     "vi": "xà phòng",
+     "img": "🧼",
+     "audio": "audio/w-soap.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "light",
+     "vi": "bóng đèn",
+     "img": "💡",
+     "frame": "Turn off the ___, please.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

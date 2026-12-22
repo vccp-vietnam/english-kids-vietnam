@@ -875,6 +875,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "An's village",
+     "img": "🏘️",
+     "sentences": [
+      {
+       "text": "Hi, I'm An.",
+       "vi": "Chào bạn, mình là An.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "This is my village.",
+       "vi": "Đây là làng của mình.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I see a bridge.",
+       "vi": "Mình thấy một cây cầu.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "They're playing volleyball.",
+       "vi": "Họ đang chơi bóng chuyền.",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm An.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "This is my village.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I see a bridge.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "They're playing volleyball.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Whose village is it?",
+     "promptVi": "Làng của ai?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm An. This is my village. I see a bridge. They're playing volleyball.",
+     "choices": [
+      {
+       "text": "An's"
+      },
+      {
+       "text": "Ben's"
+      },
+      {
+       "text": "Tom's"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What does An see?",
+     "promptVi": "An nhìn thấy gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm An. This is my village. I see a bridge. They're playing volleyball.",
+     "choices": [
+      {
+       "text": "a taxi"
+      },
+      {
+       "text": "a bridge"
+      },
+      {
+       "text": "a vase"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What are they playing?",
+     "promptVi": "Họ đang chơi gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm An. This is my village. I see a bridge. They're playing volleyball.",
+     "choices": [
+      {
+       "text": "chess"
+      },
+      {
+       "text": "badminton"
+      },
+      {
+       "text": "volleyball"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-bridge",
+     "type": "write",
+     "mode": "letters",
+     "word": "bridge",
+     "vi": "cây cầu",
+     "img": "🌉",
+     "audio": "audio/w-bridge.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-market",
+     "type": "write",
+     "mode": "letters",
+     "word": "market",
+     "vi": "cái chợ",
+     "img": "🏪",
+     "audio": "audio/w-market.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-truck",
+     "type": "write",
+     "mode": "letters",
+     "word": "truck",
+     "vi": "xe tải",
+     "img": "🚚",
+     "audio": "audio/w-truck.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-van",
+     "type": "write",
+     "mode": "type",
+     "word": "van",
+     "vi": "xe tải nhỏ",
+     "img": "🚐",
+     "audio": "audio/w-van.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-bus",
+     "type": "write",
+     "mode": "type",
+     "word": "bus",
+     "vi": "xe buýt",
+     "img": "🚌",
+     "audio": "audio/w-bus.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "chess",
+     "vi": "cờ vua",
+     "img": "♟️",
+     "frame": "They're playing ___. ♟️",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

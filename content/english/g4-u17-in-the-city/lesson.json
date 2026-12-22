@@ -932,6 +932,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Jack in the city",
+     "img": "🏙️",
+     "sentences": [
+      {
+       "text": "Hello, I'm Jack.",
+       "vi": "Xin chào, mình là Jack.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I want to buy some bread.",
+       "vi": "Mình muốn mua bánh mì.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "The bakery is next to the bank.",
+       "vi": "Tiệm bánh ở cạnh ngân hàng.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "The bookstore is opposite the park.",
+       "vi": "Hiệu sách ở đối diện công viên.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "Go straight and turn left.",
+       "vi": "Đi thẳng rồi rẽ trái.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "The museum is near the bridge.",
+       "vi": "Bảo tàng ở gần cây cầu.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Jack.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I want to buy some bread.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The bakery is next to the bank.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The bookstore is opposite the park.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Go straight and turn left.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The museum is near the bridge.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What does Jack want to buy?",
+     "promptVi": "Jack muốn mua gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Jack. I want to buy some bread. The bakery is next to the bank. The bookstore is opposite the park. Go straight and turn left. The museum is near the bridge.",
+     "choices": [
+      {
+       "text": "Some bread."
+      },
+      {
+       "text": "Some flowers."
+      },
+      {
+       "text": "A book."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Where is the bakery?",
+     "promptVi": "Tiệm bánh ở đâu?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Jack. I want to buy some bread. The bakery is next to the bank. The bookstore is opposite the park. Go straight and turn left. The museum is near the bridge.",
+     "choices": [
+      {
+       "text": "Opposite the park."
+      },
+      {
+       "text": "Near the bridge."
+      },
+      {
+       "text": "Next to the bank."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What is opposite the park?",
+     "promptVi": "Cái gì ở đối diện công viên?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Jack. I want to buy some bread. The bakery is next to the bank. The bookstore is opposite the park. Go straight and turn left. The museum is near the bridge.",
+     "choices": [
+      {
+       "text": "The museum."
+      },
+      {
+       "text": "The bookstore."
+      },
+      {
+       "text": "The bakery."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-bank",
+     "type": "write",
+     "mode": "letters",
+     "word": "bank",
+     "vi": "ngân hàng",
+     "img": "🏦",
+     "audio": "audio/w-bank.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-park",
+     "type": "write",
+     "mode": "letters",
+     "word": "park",
+     "vi": "công viên",
+     "img": "🌳",
+     "audio": "audio/w-park.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-zoo",
+     "type": "write",
+     "mode": "letters",
+     "word": "zoo",
+     "vi": "vườn thú",
+     "img": "🦁",
+     "audio": "audio/w-zoo.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-taxi",
+     "type": "write",
+     "mode": "letters",
+     "word": "taxi",
+     "vi": "xe taxi",
+     "img": "🚕",
+     "audio": "audio/w-taxi.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-bakery",
+     "type": "write",
+     "mode": "type",
+     "word": "bakery",
+     "vi": "tiệm bánh",
+     "img": "🥐",
+     "audio": "audio/w-bakery.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-bridge",
+     "type": "write",
+     "mode": "type",
+     "word": "bridge",
+     "vi": "cây cầu",
+     "img": "🌉",
+     "audio": "audio/w-bridge.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-museum",
+     "type": "write",
+     "mode": "type",
+     "word": "museum",
+     "vi": "bảo tàng",
+     "img": "🏛️",
+     "audio": "audio/w-museum.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "pharmacy",
+     "vi": "hiệu thuốc",
+     "img": "💊",
+     "frame": "I buy medicine at the ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "bookstore",
+     "vi": "hiệu sách",
+     "img": "📖",
+     "frame": "I can buy many books at the ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

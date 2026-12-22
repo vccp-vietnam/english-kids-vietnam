@@ -850,6 +850,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Nam's home",
+     "img": "🏢",
+     "sentences": [
+      {
+       "text": "Hi, I'm Nam. I live in an apartment.",
+       "vi": "Chào, mình là Nam. Mình sống trong một căn hộ.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "My address is 12 Tran Phu Street.",
+       "vi": "Địa chỉ của mình là số 12 phố Trần Phú.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "My apartment is on the third floor.",
+       "vi": "Căn hộ của mình ở tầng ba.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "There is a convenience store near my building.",
+       "vi": "Có một cửa hàng tiện lợi gần tòa nhà của mình.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "There is a swimming pool, too.",
+       "vi": "Cũng có một bể bơi nữa.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My neighbor is very friendly.",
+       "vi": "Hàng xóm của mình rất thân thiện.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Nam. I live in an apartment.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My address is 12 Tran Phu Street.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My apartment is on the third floor.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "There is a convenience store near my building.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "There is a swimming pool, too.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My neighbor is very friendly.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where does Nam live?",
+     "promptVi": "Nam sống ở đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Nam. I live in an apartment. My address is 12 Tran Phu Street. My apartment is on the third floor. There is a convenience store near my building. There is a swimming pool, too. My neighbor is very friendly.",
+     "choices": [
+      {
+       "text": "In a villa."
+      },
+      {
+       "text": "In a hotel."
+      },
+      {
+       "text": "In an apartment."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Which floor is his apartment on?",
+     "promptVi": "Căn hộ của bạn ấy ở tầng mấy?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Nam. I live in an apartment. My address is 12 Tran Phu Street. My apartment is on the third floor. There is a convenience store near my building. There is a swimming pool, too. My neighbor is very friendly.",
+     "choices": [
+      {
+       "text": "The third floor."
+      },
+      {
+       "text": "The second floor."
+      },
+      {
+       "text": "The tenth floor."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What is near his building?",
+     "promptVi": "Gần tòa nhà của bạn ấy có gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Nam. I live in an apartment. My address is 12 Tran Phu Street. My apartment is on the third floor. There is a convenience store near my building. There is a swimming pool, too. My neighbor is very friendly.",
+     "choices": [
+      {
+       "text": "A fire station."
+      },
+      {
+       "text": "A convenience store."
+      },
+      {
+       "text": "A gas station."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-house",
+     "type": "write",
+     "mode": "letters",
+     "word": "house",
+     "vi": "ngôi nhà",
+     "img": "🏠",
+     "audio": "audio/w-house.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-villa",
+     "type": "write",
+     "mode": "letters",
+     "word": "villa",
+     "vi": "biệt thự",
+     "img": "🏡",
+     "audio": "audio/w-villa.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-floor",
+     "type": "write",
+     "mode": "letters",
+     "word": "floor",
+     "vi": "tầng",
+     "img": "🔢",
+     "audio": "audio/w-floor.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-town",
+     "type": "write",
+     "mode": "letters",
+     "word": "town",
+     "vi": "thị trấn",
+     "img": "🏘️",
+     "audio": "audio/w-town.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-hotel",
+     "type": "write",
+     "mode": "type",
+     "word": "hotel",
+     "vi": "khách sạn",
+     "img": "🏨",
+     "audio": "audio/w-hotel.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-tower",
+     "type": "write",
+     "mode": "type",
+     "word": "tower",
+     "vi": "tòa nhà cao tầng",
+     "img": "🏙️",
+     "audio": "audio/w-tower.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-street",
+     "type": "write",
+     "mode": "type",
+     "word": "street",
+     "vi": "con phố",
+     "img": "🛣️",
+     "audio": "audio/w-street.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "address",
+     "vi": "địa chỉ nhà",
+     "img": "📮",
+     "frame": "What's your ___? It's 8 Le Loi Street.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "neighbor",
+     "vi": "hàng xóm",
+     "img": "👋",
+     "frame": "My ___ lives next to my house.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

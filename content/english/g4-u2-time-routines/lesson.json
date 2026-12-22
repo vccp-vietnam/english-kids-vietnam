@@ -920,6 +920,198 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Lan's day",
+     "img": "⏰",
+     "sentences": [
+      {
+       "text": "Hi, I'm Lan.",
+       "vi": "Chào, mình là Lan.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I get up at six o'clock.",
+       "vi": "Mình thức dậy lúc sáu giờ.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I have breakfast at half past six.",
+       "vi": "Mình ăn sáng lúc sáu giờ rưỡi.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I go to school at seven o'clock.",
+       "vi": "Mình đi học lúc bảy giờ.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "In the afternoon, I play football.",
+       "vi": "Buổi chiều, mình chơi bóng đá.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "I go to bed at nine o'clock.",
+       "vi": "Mình đi ngủ lúc chín giờ.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Lan.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I get up at six o'clock.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have breakfast at half past six.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I go to school at seven o'clock.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In the afternoon, I play football.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I go to bed at nine o'clock.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What time does Lan get up?",
+     "promptVi": "Lan thức dậy lúc mấy giờ?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Lan. I get up at six o'clock. I have breakfast at half past six. I go to school at seven o'clock. In the afternoon, I play football. I go to bed at nine o'clock.",
+     "choices": [
+      {
+       "text": "At six o'clock."
+      },
+      {
+       "text": "At seven o'clock."
+      },
+      {
+       "text": "At nine o'clock."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What does Lan do in the afternoon?",
+     "promptVi": "Buổi chiều Lan làm gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Lan. I get up at six o'clock. I have breakfast at half past six. I go to school at seven o'clock. In the afternoon, I play football. I go to bed at nine o'clock.",
+     "choices": [
+      {
+       "text": "She watches TV."
+      },
+      {
+       "text": "She plays football."
+      },
+      {
+       "text": "She takes a bath."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "When does Lan go to bed?",
+     "promptVi": "Lan đi ngủ khi nào?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Lan. I get up at six o'clock. I have breakfast at half past six. I go to school at seven o'clock. In the afternoon, I play football. I go to bed at nine o'clock.",
+     "choices": [
+      {
+       "text": "At six o'clock."
+      },
+      {
+       "text": "At half past six."
+      },
+      {
+       "text": "At nine o'clock."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-clock",
+     "type": "write",
+     "mode": "letters",
+     "word": "clock",
+     "vi": "đồng hồ treo tường",
+     "img": "🕰️",
+     "audio": "audio/w-clock.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-watch",
+     "type": "write",
+     "mode": "letters",
+     "word": "watch",
+     "vi": "đồng hồ đeo tay",
+     "img": "⌚",
+     "audio": "audio/w-watch.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

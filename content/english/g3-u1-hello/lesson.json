@@ -922,6 +922,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Lan's morning",
+     "img": "🌅",
+     "sentences": [
+      {
+       "text": "Hello, I'm Lan.",
+       "vi": "Xin chào, mình là Lan.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Good morning, Mom and Dad!",
+       "vi": "Con chào buổi sáng bố mẹ!",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "Grandma is fine.",
+       "vi": "Bà khỏe.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "Grandpa is tired.",
+       "vi": "Ông mệt.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "The baby is happy.",
+       "vi": "Em bé vui.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "Goodbye, Mom!",
+       "vi": "Con chào mẹ ạ!",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Lan.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Good morning, Mom and Dad!",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Grandma is fine.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Grandpa is tired.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The baby is happy.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Goodbye, Mom!",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Who is tired?",
+     "promptVi": "Ai bị mệt?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Lan. Good morning, Mom and Dad! Grandma is fine. Grandpa is tired. The baby is happy. Goodbye, Mom!",
+     "choices": [
+      {
+       "text": "Grandma"
+      },
+      {
+       "text": "Grandpa"
+      },
+      {
+       "text": "The baby"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "How is the baby?",
+     "promptVi": "Em bé thế nào?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Lan. Good morning, Mom and Dad! Grandma is fine. Grandpa is tired. The baby is happy. Goodbye, Mom!",
+     "choices": [
+      {
+       "text": "happy"
+      },
+      {
+       "text": "sad"
+      },
+      {
+       "text": "sick"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "How is Grandma?",
+     "promptVi": "Bà thế nào?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Lan. Good morning, Mom and Dad! Grandma is fine. Grandpa is tired. The baby is happy. Goodbye, Mom!",
+     "choices": [
+      {
+       "text": "tired"
+      },
+      {
+       "text": "sick"
+      },
+      {
+       "text": "fine"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-mom",
+     "type": "write",
+     "mode": "letters",
+     "word": "mom",
+     "vi": "mẹ",
+     "img": "👩",
+     "audio": "audio/w-mom.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-dad",
+     "type": "write",
+     "mode": "letters",
+     "word": "dad",
+     "vi": "bố",
+     "img": "👨",
+     "audio": "audio/w-dad.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-sad",
+     "type": "write",
+     "mode": "letters",
+     "word": "sad",
+     "vi": "buồn",
+     "img": "😢",
+     "audio": "audio/w-sad.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-hello",
+     "type": "write",
+     "mode": "type",
+     "word": "hello",
+     "vi": "xin chào",
+     "img": "👋",
+     "audio": "audio/w-hello.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-baby",
+     "type": "write",
+     "mode": "type",
+     "word": "baby",
+     "vi": "em bé",
+     "img": "👶",
+     "audio": "audio/w-baby.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-happy",
+     "type": "write",
+     "mode": "type",
+     "word": "happy",
+     "vi": "vui",
+     "img": "😄",
+     "audio": "audio/w-happy.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "tired",
+     "vi": "mệt",
+     "img": "😴",
+     "frame": "I'm ___. Good night!",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "sick",
+     "vi": "ốm",
+     "img": "🤒",
+     "frame": "The baby is ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "grandma",
+     "vi": "bà",
+     "img": "👵",
+     "frame": "I love my ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

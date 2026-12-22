@@ -852,6 +852,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Ben's school",
+     "img": "🏫",
+     "sentences": [
+      {
+       "text": "Hi, I'm Ben.",
+       "vi": "Chào bạn, mình là Ben.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "This is my school.",
+       "vi": "Đây là trường của mình.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "Our classroom has a clock and a map.",
+       "vi": "Lớp mình có đồng hồ và bản đồ.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "Let's go to the library.",
+       "vi": "Cùng đến thư viện nào.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "It has a globe and a computer.",
+       "vi": "Ở đó có quả địa cầu và máy tính.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "The playground has a big tree.",
+       "vi": "Sân chơi có một cái cây to.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Ben.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "This is my school.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Our classroom has a clock and a map.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Let's go to the library.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "It has a globe and a computer.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The playground has a big tree.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What is in Ben's classroom?",
+     "promptVi": "Trong lớp của Ben có gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Ben. This is my school. Our classroom has a clock and a map. Let's go to the library. It has a globe and a computer. The playground has a big tree.",
+     "choices": [
+      {
+       "text": "A globe and a bell"
+      },
+      {
+       "text": "A clock and a map"
+      },
+      {
+       "text": "A tree and a flag"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Where is the globe?",
+     "promptVi": "Quả địa cầu ở đâu?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Ben. This is my school. Our classroom has a clock and a map. Let's go to the library. It has a globe and a computer. The playground has a big tree.",
+     "choices": [
+      {
+       "text": "In the library"
+      },
+      {
+       "text": "In the gym"
+      },
+      {
+       "text": "In the cafeteria"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Where is the big tree?",
+     "promptVi": "Cái cây to ở đâu?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Ben. This is my school. Our classroom has a clock and a map. Let's go to the library. It has a globe and a computer. The playground has a big tree.",
+     "choices": [
+      {
+       "text": "In the classroom"
+      },
+      {
+       "text": "In the library"
+      },
+      {
+       "text": "On the playground"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-library",
+     "type": "write",
+     "mode": "letters",
+     "word": "library",
+     "vi": "thư viện",
+     "img": "📚",
+     "audio": "audio/w-library.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-school",
+     "type": "write",
+     "mode": "letters",
+     "word": "school",
+     "vi": "trường học",
+     "img": "🏫",
+     "audio": "audio/w-school.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-flag",
+     "type": "write",
+     "mode": "letters",
+     "word": "flag",
+     "vi": "lá cờ",
+     "img": "🚩",
+     "audio": "audio/w-flag.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-tree",
+     "type": "write",
+     "mode": "type",
+     "word": "tree",
+     "vi": "cái cây",
+     "img": "🌳",
+     "audio": "audio/w-tree.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-clock",
+     "type": "write",
+     "mode": "type",
+     "word": "clock",
+     "vi": "đồng hồ",
+     "img": "⏰",
+     "audio": "audio/w-clock.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-map",
+     "type": "write",
+     "mode": "type",
+     "word": "map",
+     "vi": "bản đồ",
+     "img": "🗺️",
+     "audio": "audio/w-map.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "globe",
+     "vi": "quả địa cầu",
+     "img": "🌍",
+     "frame": "This is a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "bell",
+     "vi": "cái chuông",
+     "img": "🔔",
+     "frame": "Listen! The ___ is ringing.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "computer",
+     "vi": "máy tính",
+     "img": "💻",
+     "frame": "I like the ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

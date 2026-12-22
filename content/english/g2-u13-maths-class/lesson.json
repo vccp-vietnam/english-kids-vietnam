@@ -841,6 +841,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Huy counts",
+     "img": "🔢",
+     "sentences": [
+      {
+       "text": "Hi, I'm Huy.",
+       "vi": "Chào bạn, mình là Huy.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Let's count the stars!",
+       "vi": "Cùng đếm sao nào!",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I see twelve stars.",
+       "vi": "Mình thấy mười hai ngôi sao.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I see fifteen squares.",
+       "vi": "Mình thấy mười lăm hình vuông.",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Huy.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Let's count the stars!",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I see twelve stars.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I see fifteen squares.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What can we count?",
+     "promptVi": "Chúng ta đếm gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Huy. Let's count the stars! I see twelve stars. I see fifteen squares.",
+     "choices": [
+      {
+       "text": "the stars"
+      },
+      {
+       "text": "the cubes"
+      },
+      {
+       "text": "the hearts"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "How many stars are there?",
+     "promptVi": "Có mấy ngôi sao?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Huy. Let's count the stars! I see twelve stars. I see fifteen squares.",
+     "choices": [
+      {
+       "text": "eleven"
+      },
+      {
+       "text": "twelve"
+      },
+      {
+       "text": "twenty"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "How many squares are there?",
+     "promptVi": "Có mấy hình vuông?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Huy. Let's count the stars! I see twelve stars. I see fifteen squares.",
+     "choices": [
+      {
+       "text": "thirteen"
+      },
+      {
+       "text": "sixteen"
+      },
+      {
+       "text": "fifteen"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-eleven",
+     "type": "write",
+     "mode": "letters",
+     "word": "eleven",
+     "vi": "mười một",
+     "img": "1️⃣1️⃣",
+     "audio": "audio/w-eleven.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-twelve",
+     "type": "write",
+     "mode": "letters",
+     "word": "twelve",
+     "vi": "mười hai",
+     "img": "1️⃣2️⃣",
+     "audio": "audio/w-twelve.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-circle",
+     "type": "write",
+     "mode": "letters",
+     "word": "circle",
+     "vi": "hình tròn",
+     "img": "⭕",
+     "audio": "audio/w-circle.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-cube",
+     "type": "write",
+     "mode": "type",
+     "word": "cube",
+     "vi": "khối lập phương",
+     "img": "📦",
+     "audio": "audio/w-cube.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-plus",
+     "type": "write",
+     "mode": "type",
+     "word": "plus",
+     "vi": "cộng",
+     "img": "➕",
+     "audio": "audio/w-plus.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "nineteen",
+     "vi": "mười chín",
+     "img": "1️⃣9️⃣",
+     "frame": "Twenty minus one is ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

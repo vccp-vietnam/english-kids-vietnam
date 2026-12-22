@@ -848,6 +848,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Duc's camp",
+     "img": "⛺",
+     "sentences": [
+      {
+       "text": "Hi, I'm Duc.",
+       "vi": "Chào bạn, mình là Duc.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "My flashlight is in the tent.",
+       "vi": "Đèn pin của mình ở trong lều.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "Look at the moon!",
+       "vi": "Nhìn mặt trăng kìa!",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I see an owl.",
+       "vi": "Mình thấy một con cú mèo.",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Duc.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My flashlight is in the tent.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Look at the moon!",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I see an owl.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where is the flashlight?",
+     "promptVi": "Đèn pin ở đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Duc. My flashlight is in the tent. Look at the moon! I see an owl.",
+     "choices": [
+      {
+       "text": "in the bag"
+      },
+      {
+       "text": "in the tent"
+      },
+      {
+       "text": "in the box"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What is in the sky?",
+     "promptVi": "Trên trời có gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Duc. My flashlight is in the tent. Look at the moon! I see an owl.",
+     "choices": [
+      {
+       "text": "a kite"
+      },
+      {
+       "text": "a rainbow"
+      },
+      {
+       "text": "the moon"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What animal does Duc see?",
+     "promptVi": "Duc thấy con vật gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Duc. My flashlight is in the tent. Look at the moon! I see an owl.",
+     "choices": [
+      {
+       "text": "an owl"
+      },
+      {
+       "text": "a bat"
+      },
+      {
+       "text": "a deer"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-tent",
+     "type": "write",
+     "mode": "letters",
+     "word": "tent",
+     "vi": "cái lều",
+     "img": "⛺",
+     "audio": "audio/w-tent.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-moon",
+     "type": "write",
+     "mode": "letters",
+     "word": "moon",
+     "vi": "mặt trăng",
+     "img": "🌙",
+     "audio": "audio/w-moon.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-campfire",
+     "type": "write",
+     "mode": "letters",
+     "word": "campfire",
+     "vi": "lửa trại",
+     "img": "🔥",
+     "audio": "audio/w-campfire.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-owl",
+     "type": "write",
+     "mode": "type",
+     "word": "owl",
+     "vi": "con cú mèo",
+     "img": "🦉",
+     "audio": "audio/w-owl.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-bat",
+     "type": "write",
+     "mode": "type",
+     "word": "bat",
+     "vi": "con dơi",
+     "img": "🦇",
+     "audio": "audio/w-bat.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "sky",
+     "vi": "bầu trời",
+     "img": "🌌",
+     "frame": "Look up at the ___! 🌌",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

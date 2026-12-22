@@ -961,6 +961,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Mai's classroom",
+     "img": "🗺️",
+     "sentences": [
+      {
+       "text": "I'm Mai. This is my classroom.",
+       "vi": "Mình là Mai. Đây là lớp học của mình.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "There is a projector above the board.",
+       "vi": "Có một máy chiếu ở phía trên bảng.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "The fish tank is next to the window.",
+       "vi": "Bể cá ở bên cạnh cửa sổ.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "The recycling bin is under the sink.",
+       "vi": "Thùng rác tái chế ở dưới bồn rửa.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "My binder is inside my bag.",
+       "vi": "Bìa còng của mình ở trong cặp.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "The posters are on the wall.",
+       "vi": "Các tấm áp phích ở trên tường.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Mai. This is my classroom.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "There is a projector above the board.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The fish tank is next to the window.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The recycling bin is under the sink.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My binder is inside my bag.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The posters are on the wall.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where is the projector?",
+     "promptVi": "Máy chiếu ở đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Mai. This is my classroom. There is a projector above the board. The fish tank is next to the window. The recycling bin is under the sink. My binder is inside my bag. The posters are on the wall.",
+     "choices": [
+      {
+       "text": "Under the board."
+      },
+      {
+       "text": "Above the board."
+      },
+      {
+       "text": "Next to the door."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Where is the fish tank?",
+     "promptVi": "Bể cá ở đâu?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Mai. This is my classroom. There is a projector above the board. The fish tank is next to the window. The recycling bin is under the sink. My binder is inside my bag. The posters are on the wall.",
+     "choices": [
+      {
+       "text": "Next to the window."
+      },
+      {
+       "text": "Under the sink."
+      },
+      {
+       "text": "On the wall."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What is inside Mai's bag?",
+     "promptVi": "Trong cặp của Mai có gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Mai. This is my classroom. There is a projector above the board. The fish tank is next to the window. The recycling bin is under the sink. My binder is inside my bag. The posters are on the wall.",
+     "choices": [
+      {
+       "text": "Her tablet."
+      },
+      {
+       "text": "Her stool."
+      },
+      {
+       "text": "Her binder."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-wall",
+     "type": "write",
+     "mode": "letters",
+     "word": "wall",
+     "vi": "bức tường",
+     "img": "🧱",
+     "audio": "audio/w-wall.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-sink",
+     "type": "write",
+     "mode": "letters",
+     "word": "sink",
+     "vi": "bồn rửa",
+     "img": "🚰",
+     "audio": "audio/w-sink.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-stool",
+     "type": "write",
+     "mode": "letters",
+     "word": "stool",
+     "vi": "ghế đẩu",
+     "img": "🪑",
+     "audio": "audio/w-stool.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-under",
+     "type": "write",
+     "mode": "letters",
+     "word": "under",
+     "vi": "ở dưới",
+     "img": "⬇️",
+     "audio": "audio/w-under.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-poster",
+     "type": "write",
+     "mode": "type",
+     "word": "poster",
+     "vi": "áp phích",
+     "img": "🪧",
+     "audio": "audio/w-poster.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-laptop",
+     "type": "write",
+     "mode": "type",
+     "word": "laptop",
+     "vi": "máy tính xách tay",
+     "img": "💻",
+     "audio": "audio/w-laptop.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-inside",
+     "type": "write",
+     "mode": "type",
+     "word": "inside",
+     "vi": "ở bên trong",
+     "img": "📥",
+     "audio": "audio/w-inside.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "above",
+     "vi": "ở phía trên",
+     "img": "⬆️",
+     "frame": "The ceiling light is ___ my head.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "speaker",
+     "vi": "cái loa",
+     "img": "🔊",
+     "frame": "I can hear music from the ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

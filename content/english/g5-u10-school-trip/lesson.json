@@ -953,6 +953,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Anna's school trip",
+     "img": "🚌",
+     "sentences": [
+      {
+       "text": "I'm Anna. Last Friday, we had a school trip.",
+       "vi": "Mình là Anna. Thứ Sáu tuần trước, trường mình đi dã ngoại.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "In the morning, we went to a farm.",
+       "vi": "Buổi sáng, chúng mình đến một trang trại.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I milked a cow and collected eggs.",
+       "vi": "Mình vắt sữa bò và nhặt trứng.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "It was amazing.",
+       "vi": "Thật là tuyệt vời.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "In the afternoon, we went to the aquarium.",
+       "vi": "Buổi chiều, chúng mình đến thủy cung.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "We saw sharks. They were scary!",
+       "vi": "Chúng mình thấy cá mập. Chúng thật đáng sợ!",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Anna. Last Friday, we had a school trip.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In the morning, we went to a farm.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I milked a cow and collected eggs.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "It was amazing.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In the afternoon, we went to the aquarium.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "We saw sharks. They were scary!",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where did Anna go in the morning?",
+     "promptVi": "Buổi sáng Anna đã đi đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Anna. Last Friday, we had a school trip. In the morning, we went to a farm. I milked a cow and collected eggs. It was amazing. In the afternoon, we went to the aquarium. We saw sharks. They were scary!",
+     "choices": [
+      {
+       "text": "To a pagoda."
+      },
+      {
+       "text": "To a factory."
+      },
+      {
+       "text": "To a farm."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What did she collect?",
+     "promptVi": "Bạn ấy đã nhặt gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Anna. Last Friday, we had a school trip. In the morning, we went to a farm. I milked a cow and collected eggs. It was amazing. In the afternoon, we went to the aquarium. We saw sharks. They were scary!",
+     "choices": [
+      {
+       "text": "Eggs."
+      },
+      {
+       "text": "Leaves."
+      },
+      {
+       "text": "Honey."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What did she see at the aquarium?",
+     "promptVi": "Bạn ấy thấy gì ở thủy cung?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Anna. Last Friday, we had a school trip. In the morning, we went to a farm. I milked a cow and collected eggs. It was amazing. In the afternoon, we went to the aquarium. We saw sharks. They were scary!",
+     "choices": [
+      {
+       "text": "Dinosaur bones."
+      },
+      {
+       "text": "Sharks."
+      },
+      {
+       "text": "Lanterns."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-farm",
+     "type": "write",
+     "mode": "letters",
+     "word": "farm",
+     "vi": "trang trại",
+     "img": "🧑‍🌾",
+     "audio": "audio/w-farm.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-scary",
+     "type": "write",
+     "mode": "letters",
+     "word": "scary",
+     "vi": "đáng sợ",
+     "img": "😱",
+     "audio": "audio/w-scary.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-noisy",
+     "type": "write",
+     "mode": "letters",
+     "word": "noisy",
+     "vi": "ồn ào",
+     "img": "🔊",
+     "audio": "audio/w-noisy.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-pagoda",
+     "type": "write",
+     "mode": "letters",
+     "word": "pagoda",
+     "vi": "chùa",
+     "img": "🛕",
+     "audio": "audio/w-pagoda.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-factory",
+     "type": "write",
+     "mode": "type",
+     "word": "factory",
+     "vi": "nhà máy",
+     "img": "🏭",
+     "audio": "audio/w-factory.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-amazing",
+     "type": "write",
+     "mode": "type",
+     "word": "amazing",
+     "vi": "tuyệt vời",
+     "img": "✨",
+     "audio": "audio/w-amazing.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-tiring",
+     "type": "write",
+     "mode": "type",
+     "word": "tiring",
+     "vi": "mệt",
+     "img": "😫",
+     "audio": "audio/w-tiring.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "aquarium",
+     "vi": "thủy cung",
+     "img": "🐠",
+     "frame": "We saw many fish at the ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "delicious",
+     "vi": "ngon",
+     "img": "😋",
+     "frame": "The honey was ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

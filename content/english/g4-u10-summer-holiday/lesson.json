@@ -847,6 +847,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Mai's summer holiday",
+     "img": "🏖️",
+     "sentences": [
+      {
+       "text": "Hi, I'm Mai.",
+       "vi": "Chào, mình là Mai.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Last summer, I was at the beach.",
+       "vi": "Hè năm ngoái, mình ở bãi biển.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I swam in the sea.",
+       "vi": "Mình đã bơi ở biển.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I built a sandcastle with my brother.",
+       "vi": "Mình đã xây lâu đài cát với em trai.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "We ate seafood.",
+       "vi": "Cả nhà đã ăn hải sản.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "Dad took photos of the island.",
+       "vi": "Bố đã chụp ảnh hòn đảo.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Mai.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Last summer, I was at the beach.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I swam in the sea.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I built a sandcastle with my brother.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "We ate seafood.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Dad took photos of the island.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where was Mai last summer?",
+     "promptVi": "Hè năm ngoái Mai ở đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Mai. Last summer, I was at the beach. I swam in the sea. I built a sandcastle with my brother. We ate seafood. Dad took photos of the island.",
+     "choices": [
+      {
+       "text": "At the beach."
+      },
+      {
+       "text": "In the countryside."
+      },
+      {
+       "text": "At a campsite."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What did Mai build?",
+     "promptVi": "Mai đã xây gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Mai. Last summer, I was at the beach. I swam in the sea. I built a sandcastle with my brother. We ate seafood. Dad took photos of the island.",
+     "choices": [
+      {
+       "text": "A house."
+      },
+      {
+       "text": "A tent."
+      },
+      {
+       "text": "A sandcastle."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Who took photos?",
+     "promptVi": "Ai đã chụp ảnh?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Mai. Last summer, I was at the beach. I swam in the sea. I built a sandcastle with my brother. We ate seafood. Dad took photos of the island.",
+     "choices": [
+      {
+       "text": "Mai."
+      },
+      {
+       "text": "Mai's dad."
+      },
+      {
+       "text": "Mai's brother."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-beach",
+     "type": "write",
+     "mode": "letters",
+     "word": "beach",
+     "vi": "bãi biển",
+     "img": "🏖️",
+     "audio": "audio/w-beach.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-lake",
+     "type": "write",
+     "mode": "letters",
+     "word": "lake",
+     "vi": "cái hồ",
+     "img": "🏞️",
+     "audio": "audio/w-lake.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-island",
+     "type": "write",
+     "mode": "letters",
+     "word": "island",
+     "vi": "hòn đảo",
+     "img": "🏝️",
+     "audio": "audio/w-island.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-city",
+     "type": "write",
+     "mode": "letters",
+     "word": "city",
+     "vi": "thành phố",
+     "img": "🏙️",
+     "audio": "audio/w-city.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-mountain",
+     "type": "write",
+     "mode": "type",
+     "word": "mountain",
+     "vi": "ngọn núi",
+     "img": "⛰️",
+     "audio": "audio/w-mountain.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-swimsuit",
+     "type": "write",
+     "mode": "type",
+     "word": "swimsuit",
+     "vi": "đồ bơi",
+     "img": "🩱",
+     "audio": "audio/w-swimsuit.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-sunscreen",
+     "type": "write",
+     "mode": "type",
+     "word": "sunscreen",
+     "vi": "kem chống nắng",
+     "img": "🧴",
+     "audio": "audio/w-sunscreen.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "swam",
+     "vi": "đã bơi",
+     "img": "🏊",
+     "frame": "Yesterday I ___ in the pool.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "visited",
+     "vi": "đã thăm",
+     "img": "👵",
+     "frame": "Last week we ___ our grandparents.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

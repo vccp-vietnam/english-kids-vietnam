@@ -916,6 +916,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Chi's family jobs",
+     "img": "👷",
+     "sentences": [
+      {
+       "text": "Hi, I'm Chi.",
+       "vi": "Chào, mình là Chi.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "My father is a farmer.",
+       "vi": "Bố mình là nông dân.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "He works on a farm.",
+       "vi": "Bố làm ở trang trại.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My mother is a nurse.",
+       "vi": "Mẹ mình là y tá.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "She works at a hospital.",
+       "vi": "Mẹ làm ở bệnh viện.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My uncle is a pilot.",
+       "vi": "Chú mình là phi công.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Chi.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My father is a farmer.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "He works on a farm.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mother is a nurse.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "She works at a hospital.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My uncle is a pilot.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What does Chi's father do?",
+     "promptVi": "Bố của Chi làm nghề gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Chi. My father is a farmer. He works on a farm. My mother is a nurse. She works at a hospital. My uncle is a pilot.",
+     "choices": [
+      {
+       "text": "He's a farmer."
+      },
+      {
+       "text": "He's a pilot."
+      },
+      {
+       "text": "He's a chef."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Where does Chi's mother work?",
+     "promptVi": "Mẹ của Chi làm ở đâu?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Chi. My father is a farmer. He works on a farm. My mother is a nurse. She works at a hospital. My uncle is a pilot.",
+     "choices": [
+      {
+       "text": "On a farm."
+      },
+      {
+       "text": "At an airport."
+      },
+      {
+       "text": "At a hospital."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Who is a pilot?",
+     "promptVi": "Ai là phi công?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Chi. My father is a farmer. He works on a farm. My mother is a nurse. She works at a hospital. My uncle is a pilot.",
+     "choices": [
+      {
+       "text": "Chi's father."
+      },
+      {
+       "text": "Chi's uncle."
+      },
+      {
+       "text": "Chi's mother."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-nurse",
+     "type": "write",
+     "mode": "letters",
+     "word": "nurse",
+     "vi": "cô y tá",
+     "img": "👩‍⚕️",
+     "audio": "audio/w-nurse.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-farmer",
+     "type": "write",
+     "mode": "letters",
+     "word": "farmer",
+     "vi": "bác nông dân",
+     "img": "🧑‍🌾",
+     "audio": "audio/w-farmer.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-chef",
+     "type": "write",
+     "mode": "letters",
+     "word": "chef",
+     "vi": "đầu bếp",
+     "img": "🧑‍🍳",
+     "audio": "audio/w-chef.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-pilot",
+     "type": "write",
+     "mode": "letters",
+     "word": "pilot",
+     "vi": "phi công",
+     "img": "🧑‍✈️",
+     "audio": "audio/w-pilot.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-dentist",
+     "type": "write",
+     "mode": "type",
+     "word": "dentist",
+     "vi": "nha sĩ",
+     "img": "🦷",
+     "audio": "audio/w-dentist.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-builder",
+     "type": "write",
+     "mode": "type",
+     "word": "builder",
+     "vi": "thợ xây",
+     "img": "👷",
+     "audio": "audio/w-builder.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-baker",
+     "type": "write",
+     "mode": "type",
+     "word": "baker",
+     "vi": "thợ làm bánh mì",
+     "img": "🍞",
+     "audio": "audio/w-baker.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "vet",
+     "vi": "bác sĩ thú y",
+     "img": "🐶",
+     "frame": "A ___ helps sick cats and dogs.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "office",
+     "vi": "văn phòng",
+     "img": "🏢",
+     "frame": "My aunt works in an ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",
