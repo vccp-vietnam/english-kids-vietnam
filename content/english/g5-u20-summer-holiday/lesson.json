@@ -948,6 +948,253 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Vy's summer plan",
+     "img": "🏖️",
+     "sentences": [
+      {
+       "text": "I'm Vy. Summer vacation is next week.",
+       "vi": "Mình là Vy. Tuần sau là kỳ nghỉ hè.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I'll go to the seaside with my family.",
+       "vi": "Mình sẽ đi biển cùng gia đình.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I'll learn to swim and build sandcastles.",
+       "vi": "Mình sẽ học bơi và xây lâu đài cát.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I'll watch the sunrise, too.",
+       "vi": "Mình cũng sẽ ngắm bình minh.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "I'll put my swim goggles in my suitcase.",
+       "vi": "Mình sẽ cho kính bơi vào va li.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "Next month, I'll visit my hometown.",
+       "vi": "Tháng sau, mình sẽ về thăm quê.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Vy. Summer vacation is next week.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'll go to the seaside with my family.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'll learn to swim and build sandcastles.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'll watch the sunrise, too.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'll put my swim goggles in my suitcase.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Next month, I'll visit my hometown.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where will Vy go with her family?",
+     "promptVi": "Vy sẽ đi đâu cùng gia đình?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Vy. Summer vacation is next week. I'll go to the seaside with my family. I'll learn to swim and build sandcastles. I'll watch the sunrise, too. I'll put my swim goggles in my suitcase. Next month, I'll visit my hometown.",
+     "choices": [
+      {
+       "text": "To the seaside."
+      },
+      {
+       "text": "To the mountains."
+      },
+      {
+       "text": "To a theme park."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What will she learn to do?",
+     "promptVi": "Bạn ấy sẽ học làm gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Vy. Summer vacation is next week. I'll go to the seaside with my family. I'll learn to swim and build sandcastles. I'll watch the sunrise, too. I'll put my swim goggles in my suitcase. Next month, I'll visit my hometown.",
+     "choices": [
+      {
+       "text": "To cook."
+      },
+      {
+       "text": "To swim."
+      },
+      {
+       "text": "To skate."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "When will she visit her hometown?",
+     "promptVi": "Khi nào bạn ấy về quê?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Vy. Summer vacation is next week. I'll go to the seaside with my family. I'll learn to swim and build sandcastles. I'll watch the sunrise, too. I'll put my swim goggles in my suitcase. Next month, I'll visit my hometown.",
+     "choices": [
+      {
+       "text": "Tomorrow."
+      },
+      {
+       "text": "Next week."
+      },
+      {
+       "text": "Next month."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-seaside",
+     "type": "write",
+     "mode": "letters",
+     "word": "seaside",
+     "vi": "bờ biển",
+     "img": "🌊",
+     "audio": "audio/w-seaside.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-will",
+     "type": "write",
+     "mode": "letters",
+     "word": "will",
+     "vi": "sẽ",
+     "img": "➡️",
+     "audio": "audio/w-will.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-suitcase",
+     "type": "write",
+     "mode": "letters",
+     "word": "suitcase",
+     "vi": "va li",
+     "img": "🧳",
+     "audio": "audio/w-suitcase.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-tomorrow",
+     "type": "write",
+     "mode": "type",
+     "word": "tomorrow",
+     "vi": "ngày mai",
+     "img": "⏭️",
+     "audio": "audio/w-tomorrow.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-hometown",
+     "type": "write",
+     "mode": "type",
+     "word": "hometown",
+     "vi": "quê hương",
+     "img": "🏡",
+     "audio": "audio/w-hometown.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-mountains",
+     "type": "write",
+     "mode": "type",
+     "word": "mountains",
+     "vi": "núi",
+     "img": "⛰️",
+     "audio": "audio/w-mountains.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "binoculars",
+     "vi": "ống nhòm",
+     "img": "🔭",
+     "frame": "I can see birds far away with my ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

@@ -848,6 +848,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Hoa's pen pals",
+     "img": "✉️",
+     "sentences": [
+      {
+       "text": "I'm Hoa. I'm Vietnamese.",
+       "vi": "Mình là Hoa. Mình là người Việt Nam.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I have two pen pals.",
+       "vi": "Mình có hai người bạn qua thư.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "Yuki is Japanese. She's friendly and kind.",
+       "vi": "Yuki là người Nhật. Bạn ấy thân thiện và tốt bụng.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "Peter is British. He's very funny.",
+       "vi": "Peter là người Anh. Bạn ấy rất hài hước.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "Yuki sends me postcards.",
+       "vi": "Yuki gửi bưu thiếp cho mình.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "Peter and I have a video call every week.",
+       "vi": "Mình và Peter gọi video mỗi tuần.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Hoa. I'm Vietnamese.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have two pen pals.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Yuki is Japanese. She's friendly and kind.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Peter is British. He's very funny.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Yuki sends me postcards.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Peter and I have a video call every week.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What nationality is Yuki?",
+     "promptVi": "Yuki là người nước nào?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Hoa. I'm Vietnamese. I have two pen pals. Yuki is Japanese. She's friendly and kind. Peter is British. He's very funny. Yuki sends me postcards. Peter and I have a video call every week.",
+     "choices": [
+      {
+       "text": "Japanese"
+      },
+      {
+       "text": "Korean"
+      },
+      {
+       "text": "Chinese"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What's Peter like?",
+     "promptVi": "Peter là người thế nào?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Hoa. I'm Vietnamese. I have two pen pals. Yuki is Japanese. She's friendly and kind. Peter is British. He's very funny. Yuki sends me postcards. Peter and I have a video call every week.",
+     "choices": [
+      {
+       "text": "He's shy."
+      },
+      {
+       "text": "He's very funny."
+      },
+      {
+       "text": "He's polite."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does Yuki send to Hoa?",
+     "promptVi": "Yuki gửi gì cho Hoa?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Hoa. I'm Vietnamese. I have two pen pals. Yuki is Japanese. She's friendly and kind. Peter is British. He's very funny. Yuki sends me postcards. Peter and I have a video call every week.",
+     "choices": [
+      {
+       "text": "Souvenirs"
+      },
+      {
+       "text": "Emails"
+      },
+      {
+       "text": "Postcards"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-thai",
+     "type": "write",
+     "mode": "letters",
+     "word": "Thai",
+     "vi": "người Thái",
+     "img": "🇹🇭",
+     "audio": "audio/w-thai.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-email",
+     "type": "write",
+     "mode": "letters",
+     "word": "email",
+     "vi": "thư điện tử",
+     "img": "📧",
+     "audio": "audio/w-email.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-french",
+     "type": "write",
+     "mode": "letters",
+     "word": "French",
+     "vi": "người Pháp",
+     "img": "🇫🇷",
+     "audio": "audio/w-french.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-korean",
+     "type": "write",
+     "mode": "letters",
+     "word": "Korean",
+     "vi": "người Hàn Quốc",
+     "img": "🇰🇷",
+     "audio": "audio/w-korean.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-chinese",
+     "type": "write",
+     "mode": "type",
+     "word": "Chinese",
+     "vi": "người Trung Quốc",
+     "img": "🇨🇳",
+     "audio": "audio/w-chinese.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-american",
+     "type": "write",
+     "mode": "type",
+     "word": "American",
+     "vi": "người Mỹ",
+     "img": "🇺🇸",
+     "audio": "audio/w-american.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-british",
+     "type": "write",
+     "mode": "type",
+     "word": "British",
+     "vi": "người Anh",
+     "img": "🇬🇧",
+     "audio": "audio/w-british.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "Japanese",
+     "vi": "người Nhật",
+     "img": "🇯🇵",
+     "frame": "My pen pal is from Japan. She's ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "language",
+     "vi": "ngôn ngữ",
+     "img": "🗣️",
+     "frame": "I can speak one foreign ___: English.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

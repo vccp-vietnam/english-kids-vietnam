@@ -51,15 +51,17 @@ export function Ask({ a, ctx, children }: { a: Activity; ctx: Ctx; children?: Co
   const [vi, setVi] = useState(false);
   useEffect(() => { if (a.audio && a.type !== 'listen' && !(a.type === 'speak' && a.silent)) say(ctx, a.audio); }, [a.id]);
   const base = import.meta.env.BASE_URL;
+  // Đọc hiểu / tự đọc to: lớp nhỏ cũng phải thấy chữ lời đề, không thay bằng "Listen!"
+  const show = ctx.showText || (a.type === 'choice' && !!a.passage) || (a.type === 'speak' && !!a.silent);
   return (
     <div class="ask glass">
       <img class="guide" src={`${base}img/${ctx.guide === 'pu' ? 'pu' : 'sam'}.svg`} alt="" />
       <div class="txt" onClick={() => setVi((v) => !v)}>
-        {(ctx.showText || !a.audio) && a.prompt}
-        {!ctx.showText && a.audio && a.prompt && !children && <span>👂 Listen!</span>}
+        {(show || !a.audio) && a.prompt}
+        {!show && a.audio && a.prompt && !children && <span>👂 Listen!</span>}
         {children}
         {/* Bé chưa đọc được (Mầm non, lớp 1–2) mà lời đề không có tiếng: hiện luôn nghĩa tiếng Việt để bố mẹ đọc giúp. */}
-        {a.promptVi && (vi || !a.prompt || (!ctx.showText && !a.audio)) && <span class="vi">{a.promptVi}</span>}
+        {a.promptVi && (vi || !a.prompt || (!show && !a.audio)) && <span class="vi">{a.promptVi}</span>}
       </div>
       {a.audio && <button class="btn spk" aria-label="Nghe lại" onClick={() => say(ctx, a.audio)}>🔊</button>}
     </div>

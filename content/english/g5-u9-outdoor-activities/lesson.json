@@ -930,6 +930,187 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Minh's last weekend",
+     "img": "🏕️",
+     "sentences": [
+      {
+       "text": "Hi, I'm Minh.",
+       "vi": "Chào, mình là Minh.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Last weekend, I went camping with my family.",
+       "vi": "Cuối tuần trước, mình đi cắm trại cùng gia đình.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "In the morning, we went hiking.",
+       "vi": "Buổi sáng, chúng mình đi bộ đường dài.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "Then we had a picnic.",
+       "vi": "Sau đó chúng mình ăn uống dã ngoại.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "I flew a kite and collected leaves.",
+       "vi": "Mình thả diều và nhặt lá.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "Yesterday, I rode a bike in the park.",
+       "vi": "Hôm qua, mình đạp xe trong công viên.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Minh.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Last weekend, I went camping with my family.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In the morning, we went hiking.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Then we had a picnic.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I flew a kite and collected leaves.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Yesterday, I rode a bike in the park.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where did Minh go last weekend?",
+     "promptVi": "Cuối tuần trước Minh đã đi đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Minh. Last weekend, I went camping with my family. In the morning, we went hiking. Then we had a picnic. I flew a kite and collected leaves. Yesterday, I rode a bike in the park.",
+     "choices": [
+      {
+       "text": "To the beach."
+      },
+      {
+       "text": "Camping."
+      },
+      {
+       "text": "Sailing."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What did he do with the kite?",
+     "promptVi": "Bạn ấy đã làm gì với con diều?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Minh. Last weekend, I went camping with my family. In the morning, we went hiking. Then we had a picnic. I flew a kite and collected leaves. Yesterday, I rode a bike in the park.",
+     "choices": [
+      {
+       "text": "He flew it."
+      },
+      {
+       "text": "He made it."
+      },
+      {
+       "text": "He painted it."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What did he do yesterday?",
+     "promptVi": "Hôm qua bạn ấy đã làm gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Minh. Last weekend, I went camping with my family. In the morning, we went hiking. Then we had a picnic. I flew a kite and collected leaves. Yesterday, I rode a bike in the park.",
+     "choices": [
+      {
+       "text": "He played tennis."
+      },
+      {
+       "text": "He fed the ducks."
+      },
+      {
+       "text": "He rode a bike."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-yesterday",
+     "type": "write",
+     "mode": "letters",
+     "word": "yesterday",
+     "vi": "hôm qua",
+     "img": "📆",
+     "audio": "audio/w-yesterday.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

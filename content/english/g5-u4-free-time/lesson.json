@@ -856,6 +856,198 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Ben's free time",
+     "img": "🎮",
+     "sentences": [
+      {
+       "text": "Hi, I'm Ben. I have free time after school.",
+       "vi": "Chào, mình là Ben. Mình có thời gian rảnh sau giờ học.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I often build models at home.",
+       "vi": "Mình thường lắp ráp mô hình ở nhà.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I go skating twice a week.",
+       "vi": "Mình đi trượt băng hai lần một tuần.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "On Sundays, I go to the cinema.",
+       "vi": "Vào Chủ nhật, mình đi xem phim.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "I water the flowers every night.",
+       "vi": "Mình tưới hoa mỗi tối.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "I never surf the Internet at night.",
+       "vi": "Mình không bao giờ lướt mạng vào buổi tối.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Ben. I have free time after school.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I often build models at home.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I go skating twice a week.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "On Sundays, I go to the cinema.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I water the flowers every night.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I never surf the Internet at night.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What does Ben often do at home?",
+     "promptVi": "Ben thường làm gì ở nhà?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Ben. I have free time after school. I often build models at home. I go skating twice a week. On Sundays, I go to the cinema. I water the flowers every night. I never surf the Internet at night.",
+     "choices": [
+      {
+       "text": "He does puzzles."
+      },
+      {
+       "text": "He does yoga."
+      },
+      {
+       "text": "He builds models."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "How often does he go skating?",
+     "promptVi": "Bạn ấy đi trượt băng bao lâu một lần?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Ben. I have free time after school. I often build models at home. I go skating twice a week. On Sundays, I go to the cinema. I water the flowers every night. I never surf the Internet at night.",
+     "choices": [
+      {
+       "text": "Twice a week."
+      },
+      {
+       "text": "Once a week."
+      },
+      {
+       "text": "Three times a week."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "When does he go to the cinema?",
+     "promptVi": "Bạn ấy đi xem phim khi nào?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Ben. I have free time after school. I often build models at home. I go skating twice a week. On Sundays, I go to the cinema. I water the flowers every night. I never surf the Internet at night.",
+     "choices": [
+      {
+       "text": "On Mondays."
+      },
+      {
+       "text": "On Sundays."
+      },
+      {
+       "text": "Every night."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-often",
+     "type": "write",
+     "mode": "letters",
+     "word": "often",
+     "vi": "thường xuyên",
+     "img": "🔁",
+     "audio": "audio/w-often.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-never",
+     "type": "write",
+     "mode": "letters",
+     "word": "never",
+     "vi": "không bao giờ",
+     "img": "🚫",
+     "audio": "audio/w-never.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

@@ -939,6 +939,220 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Chi's Tet",
+     "img": "🧧",
+     "sentences": [
+      {
+       "text": "My name is Chi. I love Tet.",
+       "vi": "Tên mình là Chi. Mình yêu Tết.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Every year, we decorate our house with peach blossoms.",
+       "vi": "Mỗi năm, nhà mình trang trí bằng hoa đào.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "My mom makes banh chung and candied fruit.",
+       "vi": "Mẹ mình làm bánh chưng và mứt.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I get lucky money and new clothes.",
+       "vi": "Mình được nhận tiền lì xì và quần áo mới.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "This Tet, I'll visit my relatives.",
+       "vi": "Tết này, mình sẽ đi thăm họ hàng.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "I'll watch fireworks at midnight.",
+       "vi": "Mình sẽ xem pháo hoa lúc nửa đêm.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My name is Chi. I love Tet.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Every year, we decorate our house with peach blossoms.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mom makes banh chung and candied fruit.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I get lucky money and new clothes.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "This Tet, I'll visit my relatives.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'll watch fireworks at midnight.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What flowers are in Chi's house at Tet?",
+     "promptVi": "Tết nhà Chi có hoa gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "My name is Chi. I love Tet. Every year, we decorate our house with peach blossoms. My mom makes banh chung and candied fruit. I get lucky money and new clothes. This Tet, I'll visit my relatives. I'll watch fireworks at midnight.",
+     "choices": [
+      {
+       "text": "Apricot blossoms."
+      },
+      {
+       "text": "Peach blossoms."
+      },
+      {
+       "text": "Roses."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What does her mom make?",
+     "promptVi": "Mẹ bạn ấy làm món gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "My name is Chi. I love Tet. Every year, we decorate our house with peach blossoms. My mom makes banh chung and candied fruit. I get lucky money and new clothes. This Tet, I'll visit my relatives. I'll watch fireworks at midnight.",
+     "choices": [
+      {
+       "text": "Sticky rice and pickled onions."
+      },
+      {
+       "text": "Melon seeds and cakes."
+      },
+      {
+       "text": "Banh chung and candied fruit."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "When will Chi watch fireworks?",
+     "promptVi": "Chi sẽ xem pháo hoa khi nào?",
+     "audio": "audio/q3.mp3",
+     "passage": "My name is Chi. I love Tet. Every year, we decorate our house with peach blossoms. My mom makes banh chung and candied fruit. I get lucky money and new clothes. This Tet, I'll visit my relatives. I'll watch fireworks at midnight.",
+     "choices": [
+      {
+       "text": "At midnight."
+      },
+      {
+       "text": "In the morning."
+      },
+      {
+       "text": "In the afternoon."
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-tet",
+     "type": "write",
+     "mode": "letters",
+     "word": "Tet",
+     "vi": "Tết",
+     "img": "🧧",
+     "audio": "audio/w-tet.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-fireworks",
+     "type": "write",
+     "mode": "letters",
+     "word": "fireworks",
+     "vi": "pháo hoa",
+     "img": "🎆",
+     "audio": "audio/w-fireworks.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-relatives",
+     "type": "write",
+     "mode": "letters",
+     "word": "relatives",
+     "vi": "họ hàng",
+     "img": "👨‍👩‍👧‍👦",
+     "audio": "audio/w-relatives.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "decorate",
+     "vi": "trang trí",
+     "img": "🎍",
+     "frame": "We ___ our house before Tet.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

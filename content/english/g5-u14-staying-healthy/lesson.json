@@ -928,6 +928,220 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Khoa stays healthy",
+     "img": "🥦",
+     "sentences": [
+      {
+       "text": "I'm Khoa. I want to be healthy.",
+       "vi": "Mình là Khoa. Mình muốn khỏe mạnh.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I do morning exercise every day.",
+       "vi": "Mình tập thể dục buổi sáng mỗi ngày.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I eat vegetables and fresh fruit.",
+       "vi": "Mình ăn rau củ và trái cây tươi.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I brush my teeth twice a day.",
+       "vi": "Mình đánh răng hai lần một ngày.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "I never stay up late.",
+       "vi": "Mình không bao giờ thức khuya.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "I sometimes eat fast food.",
+       "vi": "Mình thỉnh thoảng ăn đồ ăn nhanh.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Khoa. I want to be healthy.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I do morning exercise every day.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I eat vegetables and fresh fruit.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I brush my teeth twice a day.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I never stay up late.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I sometimes eat fast food.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "How often does Khoa do morning exercise?",
+     "promptVi": "Khoa tập thể dục buổi sáng bao lâu một lần?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Khoa. I want to be healthy. I do morning exercise every day. I eat vegetables and fresh fruit. I brush my teeth twice a day. I never stay up late. I sometimes eat fast food.",
+     "choices": [
+      {
+       "text": "Once a week."
+      },
+      {
+       "text": "Every day."
+      },
+      {
+       "text": "Sometimes."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "How often does he brush his teeth?",
+     "promptVi": "Bạn ấy đánh răng bao nhiêu lần?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Khoa. I want to be healthy. I do morning exercise every day. I eat vegetables and fresh fruit. I brush my teeth twice a day. I never stay up late. I sometimes eat fast food.",
+     "choices": [
+      {
+       "text": "Twice a day."
+      },
+      {
+       "text": "Once a day."
+      },
+      {
+       "text": "Three times a day."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does he sometimes eat?",
+     "promptVi": "Thỉnh thoảng bạn ấy ăn gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Khoa. I want to be healthy. I do morning exercise every day. I eat vegetables and fresh fruit. I brush my teeth twice a day. I never stay up late. I sometimes eat fast food.",
+     "choices": [
+      {
+       "text": "Salad."
+      },
+      {
+       "text": "Oatmeal."
+      },
+      {
+       "text": "Fast food."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-salad",
+     "type": "write",
+     "mode": "letters",
+     "word": "salad",
+     "vi": "salad",
+     "img": "🥗",
+     "audio": "audio/w-salad.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-oatmeal",
+     "type": "write",
+     "mode": "letters",
+     "word": "oatmeal",
+     "vi": "bột yến mạch",
+     "img": "🥣",
+     "audio": "audio/w-oatmeal.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-vegetables",
+     "type": "write",
+     "mode": "letters",
+     "word": "vegetables",
+     "vi": "rau củ",
+     "img": "🥕",
+     "audio": "audio/w-vegetables.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "sometimes",
+     "vi": "thỉnh thoảng",
+     "img": "🌤️",
+     "frame": "I ___ drink juice, but not every day.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

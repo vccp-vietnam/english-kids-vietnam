@@ -945,6 +945,209 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Jack's special days",
+     "img": "🎉",
+     "sentences": [
+      {
+       "text": "Hi, I'm Jack. I love special days.",
+       "vi": "Chào, mình là Jack. Mình thích những ngày đặc biệt.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Teachers' Day is on the twentieth of November.",
+       "vi": "Ngày Nhà giáo là ngày hai mươi tháng Mười một.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I'll make a card for my teacher.",
+       "vi": "Mình sẽ làm thiệp tặng cô giáo.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My birthday is on the eighth of March.",
+       "vi": "Sinh nhật của mình là ngày tám tháng Ba.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "I'll have a party and open presents.",
+       "vi": "Mình sẽ tổ chức tiệc và mở quà.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "At Christmas, I'll sing songs with my friends.",
+       "vi": "Vào Giáng sinh, mình sẽ hát cùng bạn bè.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Jack. I love special days.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Teachers' Day is on the twentieth of November.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'll make a card for my teacher.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My birthday is on the eighth of March.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'll have a party and open presents.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "At Christmas, I'll sing songs with my friends.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "When is Teachers' Day?",
+     "promptVi": "Ngày Nhà giáo là ngày nào?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Jack. I love special days. Teachers' Day is on the twentieth of November. I'll make a card for my teacher. My birthday is on the eighth of March. I'll have a party and open presents. At Christmas, I'll sing songs with my friends.",
+     "choices": [
+      {
+       "text": "On the twentieth of November."
+      },
+      {
+       "text": "On the second of September."
+      },
+      {
+       "text": "On the first of June."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "When is Jack's birthday?",
+     "promptVi": "Sinh nhật của Jack là ngày nào?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Jack. I love special days. Teachers' Day is on the twentieth of November. I'll make a card for my teacher. My birthday is on the eighth of March. I'll have a party and open presents. At Christmas, I'll sing songs with my friends.",
+     "choices": [
+      {
+       "text": "On the first of June."
+      },
+      {
+       "text": "On the eighth of March."
+      },
+      {
+       "text": "On the twenty-fifth of December."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What will he do for his teacher?",
+     "promptVi": "Bạn ấy sẽ làm gì cho cô giáo?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Jack. I love special days. Teachers' Day is on the twentieth of November. I'll make a card for my teacher. My birthday is on the eighth of March. I'll have a party and open presents. At Christmas, I'll sing songs with my friends.",
+     "choices": [
+      {
+       "text": "Give flowers."
+      },
+      {
+       "text": "Sing songs."
+      },
+      {
+       "text": "Make a card."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-birthday",
+     "type": "write",
+     "mode": "letters",
+     "word": "birthday",
+     "vi": "sinh nhật",
+     "img": "🎂",
+     "audio": "audio/w-birthday.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-christmas",
+     "type": "write",
+     "mode": "letters",
+     "word": "Christmas",
+     "vi": "Giáng sinh",
+     "img": "🎄",
+     "audio": "audio/w-christmas.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-halloween",
+     "type": "write",
+     "mode": "letters",
+     "word": "Halloween",
+     "vi": "lễ Halloween",
+     "img": "🎃",
+     "audio": "audio/w-halloween.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

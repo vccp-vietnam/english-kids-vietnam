@@ -941,6 +941,264 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "David in Viet Nam",
+     "img": "🏯",
+     "sentences": [
+      {
+       "text": "I'm David. I'm a tourist in Viet Nam.",
+       "vi": "Mình là David. Mình là khách du lịch ở Việt Nam.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "First, I went to Ha Noi. It was crowded.",
+       "vi": "Đầu tiên, mình đến Hà Nội. Ở đó đông đúc.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "Then I went to Ha Long Bay. It was beautiful.",
+       "vi": "Sau đó mình đến Vịnh Hạ Long. Ở đó đẹp lắm.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "Hoi An is ancient and colorful.",
+       "vi": "Phố cổ Hội An cổ kính và nhiều màu sắc.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "The local food there is delicious.",
+       "vi": "Món ăn địa phương ở đó rất ngon.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "Next, I'd like to visit Sa Pa.",
+       "vi": "Tiếp theo, mình muốn đến Sa Pa.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm David. I'm a tourist in Viet Nam.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "First, I went to Ha Noi. It was crowded.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Then I went to Ha Long Bay. It was beautiful.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hoi An is ancient and colorful.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The local food there is delicious.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Next, I'd like to visit Sa Pa.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What was Ha Noi like?",
+     "promptVi": "Hà Nội thế nào?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm David. I'm a tourist in Viet Nam. First, I went to Ha Noi. It was crowded. Then I went to Ha Long Bay. It was beautiful. Hoi An is ancient and colorful. The local food there is delicious. Next, I'd like to visit Sa Pa.",
+     "choices": [
+      {
+       "text": "It was peaceful."
+      },
+      {
+       "text": "It was crowded."
+      },
+      {
+       "text": "It was quiet."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What is Hoi An like?",
+     "promptVi": "Hội An thế nào?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm David. I'm a tourist in Viet Nam. First, I went to Ha Noi. It was crowded. Then I went to Ha Long Bay. It was beautiful. Hoi An is ancient and colorful. The local food there is delicious. Next, I'd like to visit Sa Pa.",
+     "choices": [
+      {
+       "text": "Ancient and colorful."
+      },
+      {
+       "text": "New and noisy."
+      },
+      {
+       "text": "Big and crowded."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Which place would David like to visit?",
+     "promptVi": "David muốn đến nơi nào?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm David. I'm a tourist in Viet Nam. First, I went to Ha Noi. It was crowded. Then I went to Ha Long Bay. It was beautiful. Hoi An is ancient and colorful. The local food there is delicious. Next, I'd like to visit Sa Pa.",
+     "choices": [
+      {
+       "text": "Hue."
+      },
+      {
+       "text": "Phong Nha Cave."
+      },
+      {
+       "text": "Sa Pa."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-bridge",
+     "type": "write",
+     "mode": "letters",
+     "word": "bridge",
+     "vi": "cây cầu",
+     "img": "🌉",
+     "audio": "audio/w-bridge.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-temple",
+     "type": "write",
+     "mode": "letters",
+     "word": "temple",
+     "vi": "đền, miếu",
+     "img": "⛩️",
+     "audio": "audio/w-temple.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-famous",
+     "type": "write",
+     "mode": "letters",
+     "word": "famous",
+     "vi": "nổi tiếng",
+     "img": "🌟",
+     "audio": "audio/w-famous.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-ancient",
+     "type": "write",
+     "mode": "type",
+     "word": "ancient",
+     "vi": "cổ xưa",
+     "img": "🏛️",
+     "audio": "audio/w-ancient.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-crowded",
+     "type": "write",
+     "mode": "type",
+     "word": "crowded",
+     "vi": "đông đúc",
+     "img": "👥",
+     "audio": "audio/w-crowded.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-peaceful",
+     "type": "write",
+     "mode": "type",
+     "word": "peaceful",
+     "vi": "yên bình",
+     "img": "🕊️",
+     "audio": "audio/w-peaceful.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "colorful",
+     "vi": "nhiều màu sắc",
+     "img": "🌈",
+     "frame": "The flowers are red and yellow. They're ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "tourist",
+     "vi": "khách du lịch",
+     "img": "🧳",
+     "frame": "A ___ visits many places and takes photos.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

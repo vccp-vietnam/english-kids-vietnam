@@ -923,6 +923,198 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Duc's family weekend",
+     "img": "👨‍👩‍👧‍👦",
+     "sentences": [
+      {
+       "text": "I'm Duc. My family was busy last weekend.",
+       "vi": "Mình là Đức. Cuối tuần trước gia đình mình rất bận.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "On Saturday, we cleaned the house together.",
+       "vi": "Thứ Bảy, cả nhà cùng nhau dọn nhà.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "My dad mowed the lawn.",
+       "vi": "Bố mình cắt cỏ.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My mom made dumplings.",
+       "vi": "Mẹ mình làm bánh xếp.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "On Sunday, we visited my grandparents.",
+       "vi": "Chủ nhật, cả nhà đi thăm ông bà.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "In the evening, we watched a movie.",
+       "vi": "Buổi tối, cả nhà xem phim.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Duc. My family was busy last weekend.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "On Saturday, we cleaned the house together.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My dad mowed the lawn.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mom made dumplings.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "On Sunday, we visited my grandparents.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In the evening, we watched a movie.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What did Duc's dad do?",
+     "promptVi": "Bố của Đức đã làm gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Duc. My family was busy last weekend. On Saturday, we cleaned the house together. My dad mowed the lawn. My mom made dumplings. On Sunday, we visited my grandparents. In the evening, we watched a movie.",
+     "choices": [
+      {
+       "text": "He mowed the lawn."
+      },
+      {
+       "text": "He painted the fence."
+      },
+      {
+       "text": "He fixed the bike."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who made dumplings?",
+     "promptVi": "Ai đã làm bánh xếp?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Duc. My family was busy last weekend. On Saturday, we cleaned the house together. My dad mowed the lawn. My mom made dumplings. On Sunday, we visited my grandparents. In the evening, we watched a movie.",
+     "choices": [
+      {
+       "text": "Duc's dad."
+      },
+      {
+       "text": "Duc's mom."
+      },
+      {
+       "text": "Duc's grandparents."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What did they do on Sunday?",
+     "promptVi": "Chủ nhật họ đã làm gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Duc. My family was busy last weekend. On Saturday, we cleaned the house together. My dad mowed the lawn. My mom made dumplings. On Sunday, we visited my grandparents. In the evening, we watched a movie.",
+     "choices": [
+      {
+       "text": "They went to a wedding."
+      },
+      {
+       "text": "They went to the market."
+      },
+      {
+       "text": "They visited the grandparents."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-cooked",
+     "type": "write",
+     "mode": "letters",
+     "word": "cooked",
+     "vi": "đã nấu ăn",
+     "img": "🍳",
+     "audio": "audio/w-cooked.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-together",
+     "type": "write",
+     "mode": "letters",
+     "word": "together",
+     "vi": "cùng nhau",
+     "img": "🤝",
+     "audio": "audio/w-together.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

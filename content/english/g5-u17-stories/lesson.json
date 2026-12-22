@@ -945,6 +945,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Bao's favorite story",
+     "img": "📖",
+     "sentences": [
+      {
+       "text": "I'm Bao. I like reading stories.",
+       "vi": "Mình là Bảo. Mình thích đọc truyện.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "My favorite story is about a hare and a tortoise.",
+       "vi": "Truyện mình thích nhất kể về thỏ và rùa.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "Once upon a time, they had a race.",
+       "vi": "Ngày xửa ngày xưa, chúng chạy đua với nhau.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "The hare was fast, but he was lazy.",
+       "vi": "Thỏ chạy nhanh, nhưng lại lười biếng.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "The tortoise was slow, but he was hard-working.",
+       "vi": "Rùa chậm chạp, nhưng chăm chỉ.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "In the end, the tortoise won the race.",
+       "vi": "Cuối cùng, rùa đã thắng cuộc đua.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Bao. I like reading stories.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My favorite story is about a hare and a tortoise.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Once upon a time, they had a race.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The hare was fast, but he was lazy.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The tortoise was slow, but he was hard-working.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In the end, the tortoise won the race.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Who had a race?",
+     "promptVi": "Ai đã chạy đua?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Bao. I like reading stories. My favorite story is about a hare and a tortoise. Once upon a time, they had a race. The hare was fast, but he was lazy. The tortoise was slow, but he was hard-working. In the end, the tortoise won the race.",
+     "choices": [
+      {
+       "text": "A fox and a crow."
+      },
+      {
+       "text": "A hare and a tortoise."
+      },
+      {
+       "text": "A prince and a dragon."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What was the hare like?",
+     "promptVi": "Thỏ là con vật thế nào?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Bao. I like reading stories. My favorite story is about a hare and a tortoise. Once upon a time, they had a race. The hare was fast, but he was lazy. The tortoise was slow, but he was hard-working. In the end, the tortoise won the race.",
+     "choices": [
+      {
+       "text": "Fast but lazy."
+      },
+      {
+       "text": "Slow but brave."
+      },
+      {
+       "text": "Honest and hard-working."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Who won the race?",
+     "promptVi": "Ai đã thắng cuộc đua?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Bao. I like reading stories. My favorite story is about a hare and a tortoise. Once upon a time, they had a race. The hare was fast, but he was lazy. The tortoise was slow, but he was hard-working. In the end, the tortoise won the race.",
+     "choices": [
+      {
+       "text": "The hare."
+      },
+      {
+       "text": "The fox."
+      },
+      {
+       "text": "The tortoise."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-fox",
+     "type": "write",
+     "mode": "letters",
+     "word": "fox",
+     "vi": "con cáo",
+     "img": "🦊",
+     "audio": "audio/w-fox.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-crow",
+     "type": "write",
+     "mode": "letters",
+     "word": "crow",
+     "vi": "con quạ",
+     "img": "🐦",
+     "audio": "audio/w-crow.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-witch",
+     "type": "write",
+     "mode": "letters",
+     "word": "witch",
+     "vi": "phù thủy",
+     "img": "🧙‍♀️",
+     "audio": "audio/w-witch.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-brave",
+     "type": "write",
+     "mode": "letters",
+     "word": "brave",
+     "vi": "dũng cảm",
+     "img": "🦸",
+     "audio": "audio/w-brave.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-prince",
+     "type": "write",
+     "mode": "type",
+     "word": "prince",
+     "vi": "hoàng tử",
+     "img": "🤴",
+     "audio": "audio/w-prince.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-dragon",
+     "type": "write",
+     "mode": "type",
+     "word": "dragon",
+     "vi": "con rồng",
+     "img": "🐉",
+     "audio": "audio/w-dragon.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-greedy",
+     "type": "write",
+     "mode": "type",
+     "word": "greedy",
+     "vi": "tham lam",
+     "img": "🤑",
+     "audio": "audio/w-greedy.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "princess",
+     "vi": "công chúa",
+     "img": "👸",
+     "frame": "A king's daughter is a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "woodcutter",
+     "vi": "bác tiều phu",
+     "img": "🪓",
+     "frame": "The ___ cuts wood in the forest.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",
