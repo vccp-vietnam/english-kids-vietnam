@@ -1208,6 +1208,116 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Chuyện đã qua: am/is → was, are → were, go → went.",
+     "title": "Was, were, went",
+     "img": "🏖️",
+     "sentences": [
+      {
+       "text": "I was at the beach.",
+       "vi": "Mình đã ở bãi biển.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "They were in the city.",
+       "vi": "Họ đã ở thành phố.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "We went to the island.",
+       "vi": "Chúng mình đã đi ra đảo.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I ___ in the countryside last summer.",
+     "choices": [
+      "am",
+      "was",
+      "were"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We ___ at the campsite yesterday.",
+     "choices": [
+      "were",
+      "was",
+      "are"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Last week, she ___ to the beach.",
+     "choices": [
+      "go",
+      "goes",
+      "went"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ you at home last night?",
+     "choices": [
+      "Were",
+      "Was",
+      "Are"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "We",
+      "went",
+      "to",
+      "the",
+      "beach."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Where",
+      "were",
+      "you",
+      "last",
+      "summer?"
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",
@@ -1670,6 +1780,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "lake",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "shell",
+       "img": "🐚",
+       "audio": "audio/w-shell.mp3",
+       "x": 70,
+       "y": 60,
+       "size": 62,
+       "ask": {
+        "text": "Find the shell!",
+        "audio": "audio/find-the-shell.mp3"
+       }
+      },
+      {
+       "word": "crab",
+       "img": "🦀",
+       "audio": "audio/w-crab.mp3",
+       "x": 280,
+       "y": 68,
+       "size": 62,
+       "ask": {
+        "text": "Find the crab!",
+        "audio": "audio/find-the-crab.mp3"
+       }
+      },
+      {
+       "word": "coconut",
+       "img": "🥥",
+       "audio": "audio/w-coconut.mp3",
+       "x": 60,
+       "y": 170,
+       "size": 62,
+       "ask": {
+        "text": "Find the coconut!",
+        "audio": "audio/find-the-coconut.mp3"
+       }
+      },
+      {
+       "word": "watermelon",
+       "img": "🍉",
+       "audio": "audio/w-watermelon.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the watermelon!",
+        "audio": "audio/find-the-watermelon.mp3"
+       }
+      },
+      {
+       "word": "ice cream",
+       "img": "🍦",
+       "audio": "audio/w-ice-cream.mp3",
+       "x": 300,
+       "y": 170,
+       "size": 62,
+       "ask": {
+        "text": "Find the ice cream!",
+        "audio": "audio/find-the-ice-cream.mp3"
+       }
+      },
+      {
+       "word": "sunglasses",
+       "img": "🕶️",
+       "audio": "audio/w-sunglasses.mp3",
+       "x": 75,
+       "y": 282,
+       "size": 62,
+       "ask": {
+        "text": "Find the sunglasses!",
+        "audio": "audio/find-the-sunglasses.mp3"
+       }
+      },
+      {
+       "word": "palm tree",
+       "img": "🌴",
+       "audio": "audio/w-palm-tree.mp3",
+       "x": 195,
+       "y": 300,
+       "size": 62,
+       "ask": {
+        "text": "Find the palm tree!",
+        "audio": "audio/find-the-palm-tree.mp3"
+       }
+      },
+      {
+       "word": "beach umbrella",
+       "img": "⛱️",
+       "audio": "audio/w-beach-umbrella.mp3",
+       "x": 300,
+       "y": 278,
+       "size": 62,
+       "ask": {
+        "text": "Find the beach umbrella!",
+        "audio": "audio/find-the-beach-umbrella.mp3"
+       }
+      },
+      {
+       "word": "swimsuit",
+       "img": "🩱",
+       "audio": "audio/w-swimsuit.mp3",
+       "x": 100,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the swimsuit!",
+        "audio": "audio/find-the-swimsuit.mp3"
+       }
+      },
+      {
+       "word": "sunscreen",
+       "img": "🧴",
+       "audio": "audio/w-sunscreen.mp3",
+       "x": 260,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the sunscreen!",
+        "audio": "audio/find-the-sunscreen.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

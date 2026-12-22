@@ -1182,6 +1182,118 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "\"Why?\" là hỏi tại sao. Trả lời bằng \"Because...\" (bởi vì).",
+     "title": "Because",
+     "img": "❓",
+     "sentences": [
+      {
+       "text": "Why do you like Music?",
+       "vi": "Sao bạn thích môn Nhạc?",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "Because I like singing.",
+       "vi": "Vì mình thích hát.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "I like Science because it's fun.",
+       "vi": "Mình thích Khoa học vì nó vui.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ do you like Art?",
+     "choices": [
+      "What",
+      "Why",
+      "Where"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I like English ___ it's fun.",
+     "choices": [
+      "because",
+      "but",
+      "or"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I like PE ___ I like running.",
+     "choices": [
+      "but",
+      "why",
+      "because"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Why do you like Math? ___ I like numbers.",
+     "choices": [
+      "Because",
+      "Why",
+      "So"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "like",
+      "Music",
+      "because",
+      "I",
+      "like",
+      "singing."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Why",
+      "do",
+      "you",
+      "like",
+      "English?"
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

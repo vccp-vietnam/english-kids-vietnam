@@ -1163,6 +1163,116 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "So sánh từ ba thứ trở lên: the + tính từ + \"est\". big → the biggest, tall → the tallest, small → the smallest.",
+     "title": "The biggest",
+     "img": "🏠",
+     "sentences": [
+      {
+       "text": "My room is the smallest room.",
+       "vi": "Phòng mình là phòng nhỏ nhất.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "This tower is the tallest.",
+       "vi": "Tòa tháp này cao nhất.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "That is the biggest house.",
+       "vi": "Kia là ngôi nhà to nhất.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "This is the ___ flat of all.",
+     "choices": [
+      "small",
+      "smallest",
+      "smaller"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "That tower is ___ tallest.",
+     "choices": [
+      "the",
+      "a",
+      "than"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "My house is the ___ of the three.",
+     "choices": [
+      "big",
+      "bigger",
+      "biggest"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It is the ___ road in my village. (dài nhất)",
+     "choices": [
+      "longest",
+      "longer",
+      "long"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "This",
+      "is",
+      "the",
+      "biggest",
+      "house."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "That",
+      "tower",
+      "is",
+      "the",
+      "tallest."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",
@@ -1625,6 +1735,110 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "door",
+       "img": "🚪",
+       "audio": "audio/w-door.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the door!",
+        "audio": "audio/find-the-door.mp3"
+       }
+      },
+      {
+       "word": "chair",
+       "img": "🪑",
+       "audio": "audio/w-chair.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the chair!",
+        "audio": "audio/find-the-chair.mp3"
+       }
+      },
+      {
+       "word": "TV",
+       "img": "📺",
+       "audio": "audio/w-tv.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the TV!",
+        "audio": "audio/find-the-tv.mp3"
+       }
+      },
+      {
+       "word": "bathtub",
+       "img": "🛀",
+       "audio": "audio/w-bathtub.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the bathtub!",
+        "audio": "audio/find-the-bathtub.mp3"
+       }
+      },
+      {
+       "word": "telephone",
+       "img": "☎️",
+       "audio": "audio/w-telephone.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the telephone!",
+        "audio": "audio/find-the-telephone.mp3"
+       }
+      },
+      {
+       "word": "teaspoon",
+       "img": "🥄",
+       "audio": "audio/w-teaspoon.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the teaspoon!",
+        "audio": "audio/find-the-teaspoon.mp3"
+       }
+      },
+      {
+       "word": "broom",
+       "img": "🧹",
+       "audio": "audio/w-broom.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the broom!",
+        "audio": "audio/find-the-broom.mp3"
+       }
+      },
+      {
+       "word": "toilet paper",
+       "img": "🧻",
+       "audio": "audio/w-toilet-paper.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the toilet paper!",
+        "audio": "audio/find-the-toilet-paper.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

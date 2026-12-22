@@ -14,7 +14,7 @@ import '../../ui/kit.css';
 import '../../ui/play.css';
 
 /** Đề đã soạn (lớp-cụm). Mẫu: mới có lớp 3, Unit 1–5. */
-export const EXAMS = ['g3-1'];
+export const EXAMS = ['g2-1', 'g2-2', 'g2-3', 'g2-4', 'g3-1', 'g3-2', 'g3-3', 'g3-4', 'g4-1', 'g4-2', 'g4-3', 'g4-4', 'g5-1', 'g5-2', 'g5-3', 'g5-4'];
 export const examId = (g: Grade, k: number) => `${g}-test${k}`;
 
 interface Part { key: string; icon: string; title: string; vi: string; activities: Activity[] }

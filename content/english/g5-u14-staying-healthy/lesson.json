@@ -1304,6 +1304,116 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "must = phải, mustn't = không được. Sau đó là động từ nguyên mẫu.",
+     "title": "Must for health",
+     "img": "🥗",
+     "sentences": [
+      {
+       "text": "You must eat vegetables.",
+       "vi": "Con phải ăn rau.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "You mustn't stay up late.",
+       "vi": "Con không được thức khuya.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "We must drink clean water.",
+       "vi": "Chúng ta phải uống nước sạch.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "You ___ eat too much candy.",
+     "choices": [
+      "must",
+      "mustn't",
+      "are"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We must ___ our hands before eating.",
+     "choices": [
+      "wash",
+      "washes",
+      "washing"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "To stay healthy, you ___ do exercise.",
+     "choices": [
+      "mustn't",
+      "are",
+      "must"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "You ___ drink dirty water.",
+     "choices": [
+      "mustn't",
+      "must",
+      "will"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "You",
+      "must",
+      "eat",
+      "fresh",
+      "fruit."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "You",
+      "mustn't",
+      "stay",
+      "up",
+      "late."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",
@@ -1718,6 +1828,98 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "salad",
+       "img": "🥗",
+       "audio": "audio/w-salad.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the salad!",
+        "audio": "audio/find-the-salad.mp3"
+       }
+      },
+      {
+       "word": "avocado",
+       "img": "🥑",
+       "audio": "audio/w-avocado.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the avocado!",
+        "audio": "audio/find-the-avocado.mp3"
+       }
+      },
+      {
+       "word": "pear",
+       "img": "🍐",
+       "audio": "audio/w-pear.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the pear!",
+        "audio": "audio/find-the-pear.mp3"
+       }
+      },
+      {
+       "word": "kiwi",
+       "img": "🥝",
+       "audio": "audio/w-kiwi.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the kiwi!",
+        "audio": "audio/find-the-kiwi.mp3"
+       }
+      },
+      {
+       "word": "nuts",
+       "img": "🥜",
+       "audio": "audio/w-nuts.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the nuts!",
+        "audio": "audio/find-the-nuts.mp3"
+       }
+      },
+      {
+       "word": "pineapple",
+       "img": "🍍",
+       "audio": "audio/w-pineapple.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the pineapple!",
+        "audio": "audio/find-the-pineapple.mp3"
+       }
+      },
+      {
+       "word": "oatmeal",
+       "img": "🥣",
+       "audio": "audio/w-oatmeal.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the oatmeal!",
+        "audio": "audio/find-the-oatmeal.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

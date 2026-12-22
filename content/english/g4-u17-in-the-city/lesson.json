@@ -1203,6 +1203,119 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "next to = bên cạnh, opposite = đối diện, between = ở giữa hai nơi.",
+     "title": "Next to, opposite, between",
+     "img": "🏪",
+     "sentences": [
+      {
+       "text": "The bakery is next to the bank.",
+       "vi": "Tiệm bánh ở cạnh ngân hàng.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "The school is opposite the park.",
+       "vi": "Trường học đối diện công viên.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "The shop is between the cinema and the café.",
+       "vi": "Cửa hàng nằm giữa rạp phim và quán cà phê.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The pharmacy is ___ the bank and the bakery.",
+     "choices": [
+      "next",
+      "between",
+      "opposite"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The bookstore is next ___ the school.",
+     "choices": [
+      "to",
+      "of",
+      "at"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The park is ___ the two streets.",
+     "choices": [
+      "next",
+      "opposite",
+      "between"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The toy store is ___ to my house.",
+     "choices": [
+      "next",
+      "between",
+      "opposite"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "bakery",
+      "is",
+      "next",
+      "to",
+      "the",
+      "bookstore."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "park",
+      "is",
+      "opposite",
+      "my",
+      "school."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",
@@ -1667,6 +1780,110 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "street",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "bus stop",
+       "img": "🚏",
+       "audio": "audio/w-bus-stop.mp3",
+       "x": 300,
+       "y": 55,
+       "size": 62,
+       "ask": {
+        "text": "Find the bus stop!",
+        "audio": "audio/find-the-bus-stop.mp3"
+       }
+      },
+      {
+       "word": "traffic light",
+       "img": "🚦",
+       "audio": "audio/w-traffic-light.mp3",
+       "x": 60,
+       "y": 168,
+       "size": 62,
+       "ask": {
+        "text": "Find the traffic light!",
+        "audio": "audio/find-the-traffic-light.mp3"
+       }
+      },
+      {
+       "word": "police car",
+       "img": "🚓",
+       "audio": "audio/w-police-car.mp3",
+       "x": 180,
+       "y": 164,
+       "size": 62,
+       "ask": {
+        "text": "Find the police car!",
+        "audio": "audio/find-the-police-car.mp3"
+       }
+      },
+      {
+       "word": "taxi",
+       "img": "🚕",
+       "audio": "audio/w-taxi.mp3",
+       "x": 300,
+       "y": 168,
+       "size": 62,
+       "ask": {
+        "text": "Find the taxi!",
+        "audio": "audio/find-the-taxi.mp3"
+       }
+      },
+      {
+       "word": "fountain",
+       "img": "⛲",
+       "audio": "audio/w-fountain.mp3",
+       "x": 75,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the fountain!",
+        "audio": "audio/find-the-fountain.mp3"
+       }
+      },
+      {
+       "word": "church",
+       "img": "⛪",
+       "audio": "audio/w-church.mp3",
+       "x": 200,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the church!",
+        "audio": "audio/find-the-church.mp3"
+       }
+      },
+      {
+       "word": "bank",
+       "img": "🏦",
+       "audio": "audio/w-bank.mp3",
+       "x": 312,
+       "y": 282,
+       "size": 62,
+       "ask": {
+        "text": "Find the bank!",
+        "audio": "audio/find-the-bank.mp3"
+       }
+      },
+      {
+       "word": "statue",
+       "img": "🗿",
+       "audio": "audio/w-statue.mp3",
+       "x": 60,
+       "y": 380,
+       "size": 62,
+       "ask": {
+        "text": "Find the statue!",
+        "audio": "audio/find-the-statue.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

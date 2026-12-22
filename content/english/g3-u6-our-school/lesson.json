@@ -1356,6 +1356,134 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "flag",
+       "img": "🚩",
+       "audio": "audio/w-flag.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the flag!",
+        "audio": "audio/find-the-flag.mp3"
+       }
+      },
+      {
+       "word": "tree",
+       "img": "🌳",
+       "audio": "audio/w-tree.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the tree!",
+        "audio": "audio/find-the-tree.mp3"
+       }
+      },
+      {
+       "word": "school bus",
+       "img": "🚌",
+       "audio": "audio/w-school-bus.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the school bus!",
+        "audio": "audio/find-the-school-bus.mp3"
+       }
+      },
+      {
+       "word": "clock",
+       "img": "⏰",
+       "audio": "audio/w-clock.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the clock!",
+        "audio": "audio/find-the-clock.mp3"
+       }
+      },
+      {
+       "word": "map",
+       "img": "🗺️",
+       "audio": "audio/w-map.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the map!",
+        "audio": "audio/find-the-map.mp3"
+       }
+      },
+      {
+       "word": "computer",
+       "img": "💻",
+       "audio": "audio/w-computer.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the computer!",
+        "audio": "audio/find-the-computer.mp3"
+       }
+      },
+      {
+       "word": "globe",
+       "img": "🌍",
+       "audio": "audio/w-globe.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the globe!",
+        "audio": "audio/find-the-globe.mp3"
+       }
+      },
+      {
+       "word": "bell",
+       "img": "🔔",
+       "audio": "audio/w-bell.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the bell!",
+        "audio": "audio/find-the-bell.mp3"
+       }
+      },
+      {
+       "word": "trash can",
+       "img": "🗑️",
+       "audio": "audio/w-trash-can.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the trash can!",
+        "audio": "audio/find-the-trash-can.mp3"
+       }
+      },
+      {
+       "word": "calendar",
+       "img": "📅",
+       "audio": "audio/w-calendar.mp3",
+       "x": 255,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the calendar!",
+        "audio": "audio/find-the-calendar.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Make a school poster!",

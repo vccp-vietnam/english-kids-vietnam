@@ -1194,6 +1194,115 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Nói sở thích: like + động từ thêm \"ing\". \"but\" nối hai ý trái nhau.",
+     "title": "Like + V-ing",
+     "img": "🎨",
+     "sentences": [
+      {
+       "text": "I like drawing.",
+       "vi": "Mình thích vẽ.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "She likes reading books.",
+       "vi": "Bạn ấy thích đọc sách.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "I like singing, but I don't like dancing.",
+       "vi": "Mình thích hát nhưng không thích nhảy.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I like ___ football.",
+     "choices": [
+      "play",
+      "playing",
+      "plays"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She ___ drawing.",
+     "choices": [
+      "likes",
+      "like",
+      "liking"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I like swimming, ___ I don't like running.",
+     "choices": [
+      "because",
+      "so",
+      "but"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "He doesn't ___ singing.",
+     "choices": [
+      "like",
+      "likes",
+      "liking"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "like",
+      "reading",
+      "books."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "do",
+      "you",
+      "like",
+      "doing?"
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

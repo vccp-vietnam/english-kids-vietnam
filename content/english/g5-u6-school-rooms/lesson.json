@@ -1180,6 +1180,115 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Câu chỉ đường bắt đầu bằng động từ: Go, Turn, Walk. past = đi qua.",
+     "title": "Chỉ đường",
+     "img": "🧭",
+     "sentences": [
+      {
+       "text": "Go along the corridor.",
+       "vi": "Đi dọc hành lang.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "Turn left at the library.",
+       "vi": "Rẽ trái ở thư viện.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "Walk past the science lab.",
+       "vi": "Đi qua phòng thí nghiệm.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ along the corridor.",
+     "choices": [
+      "Going",
+      "Go",
+      "Goes"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ right at the stairs.",
+     "choices": [
+      "Turn",
+      "Turns",
+      "Turning"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Walk ___ the staff room. (đi qua)",
+     "choices": [
+      "to",
+      "passing",
+      "past"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The library is ___ the second floor.",
+     "choices": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Go",
+      "along",
+      "the",
+      "corridor."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Turn",
+      "left",
+      "at",
+      "the",
+      "library."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

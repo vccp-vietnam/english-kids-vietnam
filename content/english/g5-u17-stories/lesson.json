@@ -1312,6 +1312,115 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Thêm \"ly\" để tả làm việc gì như thế nào: slow → slowly, quick → quickly. happy → happily.",
+     "title": "Quickly, slowly",
+     "img": "🐢",
+     "sentences": [
+      {
+       "text": "The tortoise walks slowly.",
+       "vi": "Rùa đi chậm chạp.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "The hare runs quickly.",
+       "vi": "Thỏ chạy nhanh.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "The princess sings happily.",
+       "vi": "Công chúa hát vui vẻ.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The tortoise moves ___.",
+     "choices": [
+      "slow",
+      "slowly",
+      "slower than"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The fox talks ___. (khéo)",
+     "choices": [
+      "cleverly",
+      "clever",
+      "cleverness"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The crow sang ___. (to)",
+     "choices": [
+      "loudness",
+      "louder",
+      "loudly"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The girl smiles ___.",
+     "choices": [
+      "happily",
+      "happy",
+      "happiness"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "hare",
+      "runs",
+      "very",
+      "quickly."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "tortoise",
+      "walks",
+      "slowly."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",
@@ -1784,6 +1893,122 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "fox",
+       "img": "🦊",
+       "audio": "audio/w-fox.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the fox!",
+        "audio": "audio/find-the-fox.mp3"
+       }
+      },
+      {
+       "word": "hare",
+       "img": "🐇",
+       "audio": "audio/w-hare.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the hare!",
+        "audio": "audio/find-the-hare.mp3"
+       }
+      },
+      {
+       "word": "tortoise",
+       "img": "🐢",
+       "audio": "audio/w-tortoise.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the tortoise!",
+        "audio": "audio/find-the-tortoise.mp3"
+       }
+      },
+      {
+       "word": "grasshopper",
+       "img": "🦗",
+       "audio": "audio/w-grasshopper.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the grasshopper!",
+        "audio": "audio/find-the-grasshopper.mp3"
+       }
+      },
+      {
+       "word": "dragon",
+       "img": "🐉",
+       "audio": "audio/w-dragon.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the dragon!",
+        "audio": "audio/find-the-dragon.mp3"
+       }
+      },
+      {
+       "word": "ant",
+       "img": "🐜",
+       "audio": "audio/w-ant.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the ant!",
+        "audio": "audio/find-the-ant.mp3"
+       }
+      },
+      {
+       "word": "princess",
+       "img": "👸",
+       "audio": "audio/w-princess.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the princess!",
+        "audio": "audio/find-the-princess.mp3"
+       }
+      },
+      {
+       "word": "witch",
+       "img": "🧙‍♀️",
+       "audio": "audio/w-witch.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the witch!",
+        "audio": "audio/find-the-witch.mp3"
+       }
+      },
+      {
+       "word": "fairy",
+       "img": "🧚",
+       "audio": "audio/w-fairy.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the fairy!",
+        "audio": "audio/find-the-fairy.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

@@ -1,0 +1,345 @@
+{
+ "id": "g2-test3",
+ "grade": "g2",
+ "k": 3,
+ "units": "9–12",
+ "parts": [
+  {
+   "key": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "t-l1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🐴"
+      },
+      {
+       "img": "🦓"
+      },
+      {
+       "img": "🦒"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🥚"
+      },
+      {
+       "img": "🥜"
+      },
+      {
+       "img": "🧂"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-l3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🍵"
+      },
+      {
+       "img": "☕"
+      },
+      {
+       "img": "🥛"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-l4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "⚽"
+      },
+      {
+       "img": "🪀"
+      },
+      {
+       "img": "🪁"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🐘"
+      },
+      {
+       "img": "🐻"
+      },
+      {
+       "img": "🐒"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc",
+   "activities": [
+    {
+     "id": "t-r1",
+     "type": "choice",
+     "prompt": "Where is Minh first?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r1.mp3",
+     "passage": "Minh is at the zoo. He likes the monkey. The monkey is small. The elephant is big. Then Minh is at the café. He would like some milk and a cake.",
+     "choices": [
+      {
+       "text": "at the zoo"
+      },
+      {
+       "text": "at school"
+      },
+      {
+       "text": "at home"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-r2",
+     "type": "choice",
+     "prompt": "What animal does Minh like?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r2.mp3",
+     "passage": "Minh is at the zoo. He likes the monkey. The monkey is small. The elephant is big. Then Minh is at the café. He would like some milk and a cake.",
+     "choices": [
+      {
+       "text": "the bear"
+      },
+      {
+       "text": "the monkey"
+      },
+      {
+       "text": "the zebra"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r3",
+     "type": "choice",
+     "prompt": "The elephant is ___.",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r3.mp3",
+     "passage": "Minh is at the zoo. He likes the monkey. The monkey is small. The elephant is big. Then Minh is at the café. He would like some milk and a cake.",
+     "choices": [
+      {
+       "text": "small"
+      },
+      {
+       "text": "yellow"
+      },
+      {
+       "text": "big"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r4",
+     "type": "choice",
+     "prompt": "Where is Minh then?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r4.mp3",
+     "passage": "Minh is at the zoo. He likes the monkey. The monkey is small. The elephant is big. Then Minh is at the café. He would like some milk and a cake.",
+     "choices": [
+      {
+       "text": "in the shop"
+      },
+      {
+       "text": "at the café"
+      },
+      {
+       "text": "in the playground"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r5",
+     "type": "choice",
+     "prompt": "What would Minh like?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r5.mp3",
+     "passage": "Minh is at the zoo. He likes the monkey. The monkey is small. The elephant is big. Then Minh is at the café. He would like some milk and a cake.",
+     "choices": [
+      {
+       "text": "milk and a cake"
+      },
+      {
+       "text": "tea and bread"
+      },
+      {
+       "text": "eggs and rice"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Viết",
+   "activities": [
+    {
+     "id": "t-w1",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ.",
+     "word": "egg",
+     "img": "🥚",
+     "vi": "quả trứng"
+    },
+    {
+     "id": "t-w2",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "bear",
+     "frame": "Look at the ___.",
+     "img": "🐻",
+     "vi": "con gấu"
+    },
+    {
+     "id": "t-w3",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới.",
+     "word": "milk",
+     "frame": "I'd like some ___.",
+     "accept": [
+      "milk",
+      "tea",
+      "juice",
+      "water"
+     ]
+    },
+    {
+     "id": "t-w4",
+     "type": "write",
+     "mode": "letters",
+     "prompt": "Spell the word.",
+     "promptVi": "Ghép chữ thành từ.",
+     "word": "kite",
+     "img": "🪁",
+     "vi": "cái diều"
+    },
+    {
+     "id": "t-w5",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "toy",
+     "frame": "I like this ___.",
+     "img": "🧸",
+     "vi": "đồ chơi"
+    }
+   ]
+  },
+  {
+   "key": "speak",
+   "icon": "🎤",
+   "title": "Speaking",
+   "vi": "Nói",
+   "activities": [
+    {
+     "id": "t-s1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I want some yogurt."
+    },
+    {
+     "id": "t-s2",
+     "type": "speak",
+     "prompt": "What animal do you like at the zoo?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s2.mp3",
+     "say": "I like the monkey.",
+     "accept": [
+      "I like the elephant.",
+      "I like the giraffe.",
+      "I like the panda."
+     ],
+     "frame": "I like the ___.",
+     "bank": [
+      "monkey",
+      "elephant",
+      "giraffe",
+      "panda"
+     ]
+    },
+    {
+     "id": "t-s3",
+     "type": "speak",
+     "prompt": "What would you like to drink?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s3.mp3",
+     "say": "I'd like some milk.",
+     "accept": [
+      "I'd like some juice.",
+      "I'd like some tea.",
+      "I'd like some water."
+     ],
+     "frame": "I'd like some ___.",
+     "bank": [
+      "milk",
+      "juice",
+      "tea",
+      "water"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1476,6 +1476,134 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "piano",
+       "img": "🎹",
+       "audio": "audio/w-piano.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the piano!",
+        "audio": "audio/find-the-piano.mp3"
+       }
+      },
+      {
+       "word": "guitar",
+       "img": "🎸",
+       "audio": "audio/w-guitar.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the guitar!",
+        "audio": "audio/find-the-guitar.mp3"
+       }
+      },
+      {
+       "word": "drum",
+       "img": "🥁",
+       "audio": "audio/w-drum.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the drum!",
+        "audio": "audio/find-the-drum.mp3"
+       }
+      },
+      {
+       "word": "violin",
+       "img": "🎻",
+       "audio": "audio/w-violin.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the violin!",
+        "audio": "audio/find-the-violin.mp3"
+       }
+      },
+      {
+       "word": "paintbrush",
+       "img": "🖌️",
+       "audio": "audio/w-paintbrush.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the paintbrush!",
+        "audio": "audio/find-the-paintbrush.mp3"
+       }
+      },
+      {
+       "word": "scissors",
+       "img": "✂️",
+       "audio": "audio/w-scissors.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the scissors!",
+        "audio": "audio/find-the-scissors.mp3"
+       }
+      },
+      {
+       "word": "camera",
+       "img": "📷",
+       "audio": "audio/w-camera.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the camera!",
+        "audio": "audio/find-the-camera.mp3"
+       }
+      },
+      {
+       "word": "crayon",
+       "img": "🖍️",
+       "audio": "audio/w-crayon.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the crayon!",
+        "audio": "audio/find-the-crayon.mp3"
+       }
+      },
+      {
+       "word": "picture",
+       "img": "🖼️",
+       "audio": "audio/w-picture.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the picture!",
+        "audio": "audio/find-the-picture.mp3"
+       }
+      },
+      {
+       "word": "chess",
+       "img": "♟️",
+       "audio": "audio/w-chess.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the chess!",
+        "audio": "audio/find-the-chess.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Hobby club!",

@@ -1240,6 +1240,121 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Với tính từ dài: more + tính từ + than. Ví dụ: more expensive (đắt hơn).",
+     "title": "More comfortable",
+     "img": "🚆",
+     "sentences": [
+      {
+       "text": "A train is more comfortable than a motorbike.",
+       "vi": "Tàu hỏa thoải mái hơn xe máy.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "A plane is more expensive than a bus.",
+       "vi": "Máy bay đắt hơn xe buýt.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "A bike is slower than a car.",
+       "vi": "Xe đạp chậm hơn ô tô.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "A taxi is ___ expensive than a bus.",
+     "choices": [
+      "most",
+      "more",
+      "much"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "A plane is ___ than a train.",
+     "choices": [
+      "faster",
+      "more fast",
+      "fastest"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "A train is more comfortable ___ a cyclo.",
+     "choices": [
+      "that",
+      "then",
+      "than"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "A bike is ___ than a motorbike.",
+     "choices": [
+      "slower",
+      "more slow",
+      "slowest"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "A",
+      "plane",
+      "is",
+      "faster",
+      "than",
+      "a",
+      "train."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "A",
+      "taxi",
+      "is",
+      "more",
+      "expensive",
+      "than",
+      "a",
+      "bus."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",
@@ -1709,6 +1824,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "street",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "plane",
+       "img": "✈️",
+       "audio": "audio/w-plane.mp3",
+       "x": 300,
+       "y": 55,
+       "size": 62,
+       "ask": {
+        "text": "Find the plane!",
+        "audio": "audio/find-the-plane.mp3"
+       }
+      },
+      {
+       "word": "taxi",
+       "img": "🚕",
+       "audio": "audio/w-taxi.mp3",
+       "x": 60,
+       "y": 168,
+       "size": 62,
+       "ask": {
+        "text": "Find the taxi!",
+        "audio": "audio/find-the-taxi.mp3"
+       }
+      },
+      {
+       "word": "motorbike",
+       "img": "🏍️",
+       "audio": "audio/w-motorbike.mp3",
+       "x": 180,
+       "y": 164,
+       "size": 62,
+       "ask": {
+        "text": "Find the motorbike!",
+        "audio": "audio/find-the-motorbike.mp3"
+       }
+      },
+      {
+       "word": "helmet",
+       "img": "⛑️",
+       "audio": "audio/w-helmet.mp3",
+       "x": 300,
+       "y": 168,
+       "size": 62,
+       "ask": {
+        "text": "Find the helmet!",
+        "audio": "audio/find-the-helmet.mp3"
+       }
+      },
+      {
+       "word": "bus",
+       "img": "🚌",
+       "audio": "audio/w-bus.mp3",
+       "x": 75,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the bus!",
+        "audio": "audio/find-the-bus.mp3"
+       }
+      },
+      {
+       "word": "lorry",
+       "img": "🚚",
+       "audio": "audio/w-lorry.mp3",
+       "x": 200,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the lorry!",
+        "audio": "audio/find-the-lorry.mp3"
+       }
+      },
+      {
+       "word": "tram",
+       "img": "🚋",
+       "audio": "audio/w-tram.mp3",
+       "x": 312,
+       "y": 282,
+       "size": 62,
+       "ask": {
+        "text": "Find the tram!",
+        "audio": "audio/find-the-tram.mp3"
+       }
+      },
+      {
+       "word": "cable car",
+       "img": "🚠",
+       "audio": "audio/w-cable-car.mp3",
+       "x": 60,
+       "y": 380,
+       "size": 62,
+       "ask": {
+        "text": "Find the cable car!",
+        "audio": "audio/find-the-cable-car.mp3"
+       }
+      },
+      {
+       "word": "boat",
+       "img": "⛵",
+       "audio": "audio/w-boat.mp3",
+       "x": 180,
+       "y": 384,
+       "size": 62,
+       "ask": {
+        "text": "Find the boat!",
+        "audio": "audio/find-the-boat.mp3"
+       }
+      },
+      {
+       "word": "train",
+       "img": "🚆",
+       "audio": "audio/w-train.mp3",
+       "x": 300,
+       "y": 380,
+       "size": 62,
+       "ask": {
+        "text": "Find the train!",
+        "audio": "audio/find-the-train.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

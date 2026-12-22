@@ -1254,6 +1254,116 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Đoán chuyện sắp tới: will + động từ nguyên mẫu. will not = won't.",
+     "title": "Will",
+     "img": "🌤️",
+     "sentences": [
+      {
+       "text": "It will be sunny tomorrow.",
+       "vi": "Ngày mai trời sẽ nắng.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "It won't rain today.",
+       "vi": "Hôm nay trời sẽ không mưa.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "I will wear a hat.",
+       "vi": "Mình sẽ đội mũ.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Tomorrow it ___ be rainy.",
+     "choices": [
+      "is",
+      "will",
+      "was"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It will ___ cold tonight.",
+     "choices": [
+      "be",
+      "is",
+      "being"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It's sunny. It ___ rain.",
+     "choices": [
+      "will be",
+      "is",
+      "won't"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I will ___ my umbrella.",
+     "choices": [
+      "take",
+      "takes",
+      "took"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "It",
+      "will",
+      "be",
+      "windy",
+      "tomorrow."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "will",
+      "wear",
+      "a",
+      "raincoat."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",
@@ -1717,6 +1827,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "rainbow",
+       "img": "🌈",
+       "audio": "audio/w-rainbow.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the rainbow!",
+        "audio": "audio/find-the-rainbow.mp3"
+       }
+      },
+      {
+       "word": "snowman",
+       "img": "⛄",
+       "audio": "audio/w-snowman.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the snowman!",
+        "audio": "audio/find-the-snowman.mp3"
+       }
+      },
+      {
+       "word": "snowflake",
+       "img": "❄️",
+       "audio": "audio/w-snowflake.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the snowflake!",
+        "audio": "audio/find-the-snowflake.mp3"
+       }
+      },
+      {
+       "word": "lightning",
+       "img": "⚡",
+       "audio": "audio/w-lightning.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the lightning!",
+        "audio": "audio/find-the-lightning.mp3"
+       }
+      },
+      {
+       "word": "thermometer",
+       "img": "🌡️",
+       "audio": "audio/w-thermometer.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the thermometer!",
+        "audio": "audio/find-the-thermometer.mp3"
+       }
+      },
+      {
+       "word": "umbrella",
+       "img": "☂️",
+       "audio": "audio/w-umbrella.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the umbrella!",
+        "audio": "audio/find-the-umbrella.mp3"
+       }
+      },
+      {
+       "word": "boots",
+       "img": "👢",
+       "audio": "audio/w-boots.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the boots!",
+        "audio": "audio/find-the-boots.mp3"
+       }
+      },
+      {
+       "word": "scarf",
+       "img": "🧣",
+       "audio": "audio/w-scarf.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the scarf!",
+        "audio": "audio/find-the-scarf.mp3"
+       }
+      },
+      {
+       "word": "gloves",
+       "img": "🧤",
+       "audio": "audio/w-gloves.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the gloves!",
+        "audio": "audio/find-the-gloves.mp3"
+       }
+      },
+      {
+       "word": "tornado",
+       "img": "🌪️",
+       "audio": "audio/w-tornado.mp3",
+       "x": 255,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the tornado!",
+        "audio": "audio/find-the-tornado.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

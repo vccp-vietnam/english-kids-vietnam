@@ -1232,6 +1232,119 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "\"When...\" = khi..., nối hai việc hay xảy ra cùng nhau.",
+     "title": "When",
+     "img": "🧥",
+     "sentences": [
+      {
+       "text": "When it's cold, I wear a coat.",
+       "vi": "Khi trời lạnh, mình mặc áo ấm.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "I swim when it's hot.",
+       "vi": "Mình đi bơi khi trời nóng.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "When it rains, I stay at home.",
+       "vi": "Khi trời mưa, mình ở nhà.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ it rains, I take an umbrella.",
+     "choices": [
+      "Who",
+      "When",
+      "So"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I wear a T-shirt when it's ___.",
+     "choices": [
+      "hot",
+      "cold",
+      "snowy"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "When it is cold, she ___ a sweater.",
+     "choices": [
+      "wear",
+      "wearing",
+      "wears"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We fly kites when it's ___.",
+     "choices": [
+      "windy",
+      "rainy",
+      "stormy"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "wear",
+      "a",
+      "coat",
+      "when",
+      "it's",
+      "cold."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "When",
+      "it",
+      "rains",
+      "I",
+      "stay",
+      "inside."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",
@@ -1702,6 +1815,98 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "snowman",
+       "img": "⛄",
+       "audio": "audio/w-snowman.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the snowman!",
+        "audio": "audio/find-the-snowman.mp3"
+       }
+      },
+      {
+       "word": "lightning",
+       "img": "⚡",
+       "audio": "audio/w-lightning.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the lightning!",
+        "audio": "audio/find-the-lightning.mp3"
+       }
+      },
+      {
+       "word": "sled",
+       "img": "🛷",
+       "audio": "audio/w-sled.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the sled!",
+        "audio": "audio/find-the-sled.mp3"
+       }
+      },
+      {
+       "word": "maple leaf",
+       "img": "🍁",
+       "audio": "audio/w-maple-leaf.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the maple leaf!",
+        "audio": "audio/find-the-maple-leaf.mp3"
+       }
+      },
+      {
+       "word": "sunflower",
+       "img": "🌻",
+       "audio": "audio/w-sunflower.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the sunflower!",
+        "audio": "audio/find-the-sunflower.mp3"
+       }
+      },
+      {
+       "word": "tulip",
+       "img": "🌷",
+       "audio": "audio/w-tulip.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the tulip!",
+        "audio": "audio/find-the-tulip.mp3"
+       }
+      },
+      {
+       "word": "mittens",
+       "img": "🧤",
+       "audio": "audio/w-mittens.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the mittens!",
+        "audio": "audio/find-the-mittens.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

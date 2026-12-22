@@ -1035,6 +1035,117 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "before = trước khi, after = sau khi.",
+     "title": "Before and after",
+     "img": "📖",
+     "sentences": [
+      {
+       "text": "We have Math before English.",
+       "vi": "Chúng mình học Toán trước tiếng Anh.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "We have Music after Art.",
+       "vi": "Chúng mình học Nhạc sau Mĩ thuật.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "I wash my hands before lunch.",
+       "vi": "Mình rửa tay trước bữa trưa.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I brush my teeth ___ I eat breakfast. (sau khi)",
+     "choices": [
+      "before",
+      "after",
+      "because"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Wash your hands ___ lunch. (trước)",
+     "choices": [
+      "before",
+      "after",
+      "but"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Monday comes ___ Tuesday.",
+     "choices": [
+      "after",
+      "and",
+      "before"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Friday comes ___ Thursday.",
+     "choices": [
+      "after",
+      "before",
+      "but"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "We",
+      "have",
+      "Art",
+      "after",
+      "Math."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "wash",
+      "my",
+      "hands",
+      "before",
+      "lunch."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

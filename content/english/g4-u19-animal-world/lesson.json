@@ -1425,6 +1425,117 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Nhất trong nhiều con: the + tính từ + \"est\". fast → the fastest, big → the biggest, tall → the tallest.",
+     "title": "The fastest",
+     "img": "🐆",
+     "sentences": [
+      {
+       "text": "The cheetah is the fastest.",
+       "vi": "Báo săn nhanh nhất.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "The giraffe is the tallest animal.",
+       "vi": "Hươu cao cổ là con vật cao nhất.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "The blue whale is the biggest.",
+       "vi": "Cá voi xanh to nhất.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The giraffe is the ___ animal.",
+     "choices": [
+      "tall",
+      "tallest",
+      "taller"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The cheetah is ___ fastest.",
+     "choices": [
+      "the",
+      "a",
+      "than"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "An elephant is ___ than a fox.",
+     "choices": [
+      "big",
+      "biggest",
+      "bigger"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "This hamster is the ___ of all. (nhỏ nhất)",
+     "choices": [
+      "smallest",
+      "smaller",
+      "small"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "cheetah",
+      "is",
+      "the",
+      "fastest",
+      "animal."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "giraffe",
+      "is",
+      "very",
+      "tall."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",
@@ -1889,6 +2000,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "cheetah",
+       "img": "🐆",
+       "audio": "audio/w-cheetah.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the cheetah!",
+        "audio": "audio/find-the-cheetah.mp3"
+       }
+      },
+      {
+       "word": "koala",
+       "img": "🐨",
+       "audio": "audio/w-koala.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the koala!",
+        "audio": "audio/find-the-koala.mp3"
+       }
+      },
+      {
+       "word": "sloth",
+       "img": "🦥",
+       "audio": "audio/w-sloth.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the sloth!",
+        "audio": "audio/find-the-sloth.mp3"
+       }
+      },
+      {
+       "word": "eagle",
+       "img": "🦅",
+       "audio": "audio/w-eagle.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the eagle!",
+        "audio": "audio/find-the-eagle.mp3"
+       }
+      },
+      {
+       "word": "lizard",
+       "img": "🦎",
+       "audio": "audio/w-lizard.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the lizard!",
+        "audio": "audio/find-the-lizard.mp3"
+       }
+      },
+      {
+       "word": "spider",
+       "img": "🕷️",
+       "audio": "audio/w-spider.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the spider!",
+        "audio": "audio/find-the-spider.mp3"
+       }
+      },
+      {
+       "word": "scorpion",
+       "img": "🦂",
+       "audio": "audio/w-scorpion.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the scorpion!",
+        "audio": "audio/find-the-scorpion.mp3"
+       }
+      },
+      {
+       "word": "caterpillar",
+       "img": "🐛",
+       "audio": "audio/w-caterpillar.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the caterpillar!",
+        "audio": "audio/find-the-caterpillar.mp3"
+       }
+      },
+      {
+       "word": "fox",
+       "img": "🦊",
+       "audio": "audio/w-fox.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the fox!",
+        "audio": "audio/find-the-fox.mp3"
+       }
+      },
+      {
+       "word": "otter",
+       "img": "🦦",
+       "audio": "audio/w-otter.mp3",
+       "x": 255,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the otter!",
+        "audio": "audio/find-the-otter.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

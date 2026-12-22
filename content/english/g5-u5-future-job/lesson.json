@@ -1215,6 +1215,120 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "want to / would like to + động từ nguyên mẫu. \"because\" để nêu lý do.",
+     "title": "Want to be",
+     "img": "🧑‍🚀",
+     "sentences": [
+      {
+       "text": "I want to be a doctor.",
+       "vi": "Mình muốn làm bác sĩ.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "I'd like to help people.",
+       "vi": "Mình muốn giúp mọi người.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "He wants to fly planes.",
+       "vi": "Bạn ấy muốn lái máy bay.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I want ___ a teacher.",
+     "choices": [
+      "be",
+      "to be",
+      "being"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She wants to ___ animals.",
+     "choices": [
+      "help",
+      "helps",
+      "helping"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "He ___ to be a pilot.",
+     "choices": [
+      "want",
+      "wanting",
+      "wants"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I'd like to be a writer ___ I like stories.",
+     "choices": [
+      "because",
+      "but",
+      "who"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "want",
+      "to",
+      "be",
+      "a",
+      "scientist."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Why",
+      "would",
+      "you",
+      "like",
+      "to",
+      "be",
+      "a",
+      "doctor?"
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",
@@ -1688,6 +1802,98 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "firefighter",
+       "img": "🧑‍🚒",
+       "audio": "audio/w-firefighter.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the firefighter!",
+        "audio": "audio/find-the-firefighter.mp3"
+       }
+      },
+      {
+       "word": "scientist",
+       "img": "🧑‍🔬",
+       "audio": "audio/w-scientist.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the scientist!",
+        "audio": "audio/find-the-scientist.mp3"
+       }
+      },
+      {
+       "word": "detective",
+       "img": "🕵️",
+       "audio": "audio/w-detective.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the detective!",
+        "audio": "audio/find-the-detective.mp3"
+       }
+      },
+      {
+       "word": "programmer",
+       "img": "🧑‍💻",
+       "audio": "audio/w-programmer.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the programmer!",
+        "audio": "audio/find-the-programmer.mp3"
+       }
+      },
+      {
+       "word": "artist",
+       "img": "🧑‍🎨",
+       "audio": "audio/w-artist.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the artist!",
+        "audio": "audio/find-the-artist.mp3"
+       }
+      },
+      {
+       "word": "pilot",
+       "img": "🧑‍✈️",
+       "audio": "audio/w-pilot.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the pilot!",
+        "audio": "audio/find-the-pilot.mp3"
+       }
+      },
+      {
+       "word": "dancer",
+       "img": "💃",
+       "audio": "audio/w-dancer.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the dancer!",
+        "audio": "audio/find-the-dancer.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",
