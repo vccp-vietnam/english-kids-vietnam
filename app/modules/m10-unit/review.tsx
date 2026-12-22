@@ -40,14 +40,18 @@ export function absolutize<T>(x: T, url: (m: string) => string): T {
 
 /** Chọn hoạt động ôn: mỗi Unit lấy từ các bước vocab/phonics/patterns/game (bỏ nói và thẻ lật), tối đa `max` câu. */
 export function pickReview(perUnit: { unit: number; steps: { kind: string; activities?: Activity[] }[] }[], max = 12, rnd = Math.random): Activity[] {
+  // Rương ôn luôn có đúng một lượt "Tìm hình" (của một Unit bất kỳ trong cụm), nếu cụm có.
+  const finds = perUnit.flatMap((u) => u.steps.flatMap((s) => (s.activities ?? []).filter((a) => a.type === 'find').map((a) => ({ ...a, id: `u${u.unit}-${a.id}` }) as Activity)));
+  const find = shuffle(finds, rnd)[0];
+  if (find) max--;
   const KINDS = ['game', 'phonics', 'patterns', 'vocab'];
   const pools = perUnit.map((u) =>
-    shuffle(u.steps.filter((s) => KINDS.includes(s.kind)).flatMap((s) => (s.activities ?? []).filter((a) => a.type !== 'speak' && a.type !== 'flashcard').map((a) => ({ ...a, id: `u${u.unit}-${a.id}` }) as Activity)), rnd),
+    shuffle(u.steps.filter((s) => KINDS.includes(s.kind)).flatMap((s) => (s.activities ?? []).filter((a) => a.type !== 'speak' && a.type !== 'flashcard' && a.type !== 'find').map((a) => ({ ...a, id: `u${u.unit}-${a.id}` }) as Activity)), rnd),
   );
   const out: Activity[] = [];
   // Lấy lần lượt từng Unit cho đều.
   for (let r = 0; out.length < max && pools.some((p) => p.length > r); r++) for (const p of pools) if (p[r] && out.length < max) out.push(p[r]);
-  return shuffle(out, rnd);
+  return shuffle(find ? [...out, find] : out, rnd);
 }
 
 export function ReviewPlayer(p: { child: Child; grade: Grade; k: number; onExit: () => void }) {
