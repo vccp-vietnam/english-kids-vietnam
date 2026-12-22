@@ -63,7 +63,7 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
             <li>Nội dung (truyện, tranh, bài học, âm thanh) theo giấy phép <b>CC BY-NC-SA 4.0</b>: được chia sẻ cho việc học nếu ghi rõ nguồn, không dùng để kinh doanh.</li>
             <li>Mã nguồn theo giấy phép <b>PolyForm Noncommercial 1.0.0</b>: chỉ dùng phi thương mại.</li>
             <li>Bản gốc miễn phí duy nhất: <span class="prog">{ORIGINAL}</span>. Ai thu tiền để dùng app này là bản sao trái phép.</li>
-            <li>Giọng đọc Kokoro (Apache 2.0), phông Baloo 2 và Nunito (SIL OFL 1.1), thư viện Preact, idb, jsQR, qrcode-generator: dùng đúng giấy phép của tác giả.</li>
+            <li>Giọng đọc Kokoro (Apache 2.0), phông Baloo 2, Nunito và Noto Color Emoji (SIL OFL 1.1), thư viện Preact, idb, jsQR, qrcode-generator: dùng đúng giấy phép của tác giả.</li>
           </ul>
         </section>
 
