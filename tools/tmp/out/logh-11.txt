@@ -1,0 +1,26 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 24286.58it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 18085.70it/s]
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 68.0 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+3 | ok | Shy | 1.71 |  | ʃ aː | Shy | Now listen... 0.90. am_michael,am_fenrir | [-0.61, 'thay aɪ→ɑː@1'] | 85
+3 | ok | Singapore | -2.95 | mất ɡ@3 | s ɪ ŋ ɐ p oːɹ | Singapore | Look at this. 0.92. af_heart | [-2.24, 'mất ɡ@3'] | 390
+3 | ok | curious | -4.08 | thay iə→ə@4 | k uː ɹ i ə s | Curious | Say this word: 0.84. af_heart,af_bella | [-4.99, 'mất ɹ@3'] | 241
+3 | ok | ball | -1.16 | thay ɔː→aʊ@1 | b ɑː l | Ball | Here it is: 0.80. af_heart | [-2.26, 'thay ɔː→ʌ@1'] | 428
+3 | ok | Pinocchio | -3.25 | thay ɪ→i@5 | p e n aː k i aʊ | Pinocchio | cũ | [-3.91, 'thay ɪ→i@5'] | 439
+3 | ok | grandmother | 2.11 |  | ɡ ɹ æ n d m ʌ ð ɚ | Grandmother | Now listen... 0.80. af_heart | [1.21, 'mất ɚ@8'] | 21
+3 | ok | opposite | 1.28 |  | ɑː p ə z ɪ t | Opposite | Okay. 0.80! af_heart | [1.76, 'thay ɑː→aʊ@0'] | 82
+3 | ok | shape | 2.32 |  | ʃ eɪ p | Shape | cũ | [2.65, 'thay eɪ→aɪ@1'] | 15
+3 | ok | wolf | -1.03 | thay ʊ→ʌ@1 | w oː l f | WOLF | Look at this. 0.78! af_heart | [1.86, 'thay ʊ→ʌ@1'] | 428
+3 | ok | kitten | -3.1 | thay ɪ→ɛ@1 | k ɛ t ə n | Kitten | Look at this. 0.87. af_heart,af_bella | [-4.85, 'thay ɪ→ɛ@1'] | 362
+3 | ok | grandpa | 1.94 |  | ɡ ɹ æ n d p ɑː | Grandpa | Now listen... 0.74. af_heart | [0.87, 'thay æ→ɛ@2'] | 21
