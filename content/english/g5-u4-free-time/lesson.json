@@ -186,6 +186,51 @@
    "tags": [
     "often"
    ]
+  },
+  {
+   "word": "go for a walk",
+   "vi": "đi dạo",
+   "img": "🚶",
+   "audio": "audio/w-go-for-a-walk.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "play the violin",
+   "vi": "chơi đàn vi-ô-lông",
+   "img": "🎻",
+   "audio": "audio/w-play-the-violin.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "always",
+   "vi": "luôn luôn",
+   "img": "💯",
+   "audio": "audio/w-always.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "usually",
+   "vi": "thường thường",
+   "img": "📅",
+   "audio": "audio/w-usually.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "sometimes",
+   "vi": "thỉnh thoảng",
+   "img": "🌤️",
+   "audio": "audio/w-sometimes.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -209,11 +254,19 @@
    "vi": "Bao lâu một lần?",
    "img": "🔁",
    "audio": "audio/k-how-often.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "What do you do in your free time? – I ___.",
-  "How often do you ___? – Once / Twice a week."
+  "How often do you ___? – Once / Twice a week.",
+  "What do you like doing in your free time? – I like ___ing."
  ],
  "review": "Hỏi con \"How often do you read books?\" và cùng đặt lịch đọc sách hằng tuần.",
  "steps": [
@@ -353,6 +406,49 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚶"
+       },
+       "right": "go for a walk",
+       "audio": "audio/w-go-for-a-walk.mp3"
+      },
+      {
+       "left": {
+        "img": "🎻"
+       },
+       "right": "play the violin",
+       "audio": "audio/w-play-the-violin.mp3"
+      },
+      {
+       "left": {
+        "img": "💯"
+       },
+       "right": "always",
+       "audio": "audio/w-always.mp3"
+      },
+      {
+       "left": {
+        "img": "📅"
+       },
+       "right": "usually",
+       "audio": "audio/w-usually.mp3"
+      },
+      {
+       "left": {
+        "img": "🌤️"
+       },
+       "right": "sometimes",
+       "audio": "audio/w-sometimes.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-home",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -360,16 +456,16 @@
      "audio": "audio/w-watch-cartoons.mp3",
      "choices": [
       {
+       "img": "3️⃣"
+      },
+      {
        "img": "📺"
       },
       {
-       "img": "🌙"
-      },
-      {
-       "img": "🔁"
+       "img": "💯"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-out",
@@ -382,10 +478,10 @@
        "img": "🏃"
       },
       {
-       "img": "2️⃣"
+       "img": "🎬"
       },
       {
-       "img": "🎳"
+       "img": "🚫"
       }
      ],
      "answer": 0
@@ -398,16 +494,35 @@
      "audio": "audio/w-never.mp3",
      "choices": [
       {
-       "img": "📔"
-      },
-      {
        "img": "🚫"
       },
       {
-       "img": "🌙"
+       "img": "🎳"
+      },
+      {
+       "img": "📚"
       }
      ],
-     "answer": 1
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-sometimes.mp3",
+     "choices": [
+      {
+       "img": "⛸️"
+      },
+      {
+       "img": "🧩"
+      },
+      {
+       "img": "🌤️"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -531,16 +646,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "📚"
+       "img": "⛸️"
       },
       {
-       "img": "⛸️"
+       "img": "📚"
       },
       {
        "img": "🎳"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -550,10 +665,10 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🎬"
+       "img": "🧩"
       },
       {
-       "img": "🧩"
+       "img": "🎬"
       },
       {
        "img": "🏃"
@@ -569,16 +684,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🎲"
-      },
-      {
        "img": "📔"
       },
       {
        "img": "📺"
+      },
+      {
+       "img": "🎲"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -591,13 +706,13 @@
        "img": "🌷"
       },
       {
-       "img": "🌐"
+       "img": "🧘"
       },
       {
-       "img": "🧘"
+       "img": "🌐"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -607,16 +722,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🛍️"
-      },
-      {
        "img": "📚"
       },
       {
        "img": "⛸️"
+      },
+      {
+       "img": "🛍️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -733,15 +848,15 @@
      "audio": "audio/p-twice.mp3",
      "choices": [
       {
-       "img": "2️⃣",
-       "text": "twice"
-      },
-      {
        "img": "🧳",
        "text": "visit"
+      },
+      {
+       "img": "2️⃣",
+       "text": "twice"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -751,15 +866,15 @@
      "audio": "audio/p-visit.mp3",
      "choices": [
       {
-       "img": "📅",
-       "text": "week"
-      },
-      {
        "img": "🧳",
        "text": "visit"
+      },
+      {
+       "img": "📅",
+       "text": "week"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -769,15 +884,15 @@
      "audio": "audio/p-van.mp3",
      "choices": [
       {
-       "img": "🚐",
-       "text": "van"
-      },
-      {
        "img": "2️⃣",
        "text": "twice"
+      },
+      {
+       "img": "🚐",
+       "text": "van"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -852,6 +967,22 @@
      "audio": "audio/s6.mp3",
      "say": "I often surf the Internet.",
      "promptVi": "Nói: Mình thường lướt mạng"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🕹️",
+     "audio": "audio/s7.mp3",
+     "say": "What do you like doing in your free time?",
+     "promptVi": "Hỏi: Lúc rảnh bạn thích làm gì?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🧩",
+     "audio": "audio/s8.mp3",
+     "say": "I like doing puzzles.",
+     "promptVi": "Trả lời: Mình thích chơi xếp hình"
     },
     {
      "id": "so-1",

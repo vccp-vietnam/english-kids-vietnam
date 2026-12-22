@@ -231,6 +231,15 @@
    "tags": [
     "other"
    ]
+  },
+  {
+   "word": "worker",
+   "vi": "công nhân",
+   "img": "👷",
+   "audio": "audio/w-worker.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -261,6 +270,13 @@
    "vi": "Đồ nghề khác",
    "img": "🧰",
    "audio": "audio/k-other-tools.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -467,7 +483,7 @@
      "audio": "audio/w-ambulance.mp3",
      "choices": [
       {
-       "img": "🚦"
+       "img": "👷"
       },
       {
        "img": "🧑‍🏫"
@@ -512,6 +528,25 @@
       },
       {
        "img": "🧑‍🎤"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-worker.mp3",
+     "choices": [
+      {
+       "img": "🧺"
+      },
+      {
+       "img": "👷"
+      },
+      {
+       "img": "🍳"
       }
      ],
      "answer": 1
@@ -641,10 +676,10 @@
        "img": "🚌"
       },
       {
-       "img": "🚕"
+       "img": "🚚"
       },
       {
-       "img": "🚚"
+       "img": "🚕"
       }
      ],
      "answer": 0
@@ -676,10 +711,10 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🗺️"
+       "img": "⚽"
       },
       {
-       "img": "⚽"
+       "img": "🗺️"
       },
       {
        "img": "🌍"
@@ -695,16 +730,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "😷"
+      },
+      {
        "img": "🩹"
       },
       {
        "img": "💊"
-      },
-      {
-       "img": "😷"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -714,16 +749,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "🌽"
+      },
+      {
        "img": "🌾"
       },
       {
        "img": "🧺"
-      },
-      {
-       "img": "🌽"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -836,15 +871,15 @@
      "audio": "audio/p-farmer.mp3",
      "choices": [
       {
-       "img": "🧑‍🌾",
-       "text": "farmer"
-      },
-      {
        "img": "🚪",
        "text": "door"
+      },
+      {
+       "img": "🧑‍🌾",
+       "text": "farmer"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -872,15 +907,15 @@
      "audio": "audio/p-four.mp3",
      "choices": [
       {
-       "img": "4️⃣",
-       "text": "four"
-      },
-      {
        "img": "🧑‍🌾",
        "text": "farmer"
+      },
+      {
+       "img": "4️⃣",
+       "text": "four"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",

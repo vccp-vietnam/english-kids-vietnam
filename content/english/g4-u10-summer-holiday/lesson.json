@@ -177,6 +177,60 @@
    "tags": [
     "fun"
    ]
+  },
+  {
+   "word": "Bangkok",
+   "vi": "Băng Cốc",
+   "img": "🛺",
+   "audio": "audio/w-bangkok.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "London",
+   "vi": "Luân Đôn",
+   "img": "💂",
+   "audio": "audio/w-london.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Sydney",
+   "vi": "Xít-ni",
+   "img": "🦘",
+   "audio": "audio/w-sydney.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Tokyo",
+   "vi": "Tô-ki-ô",
+   "img": "🗼",
+   "audio": "audio/w-tokyo.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "yesterday",
+   "vi": "hôm qua",
+   "img": "📆",
+   "audio": "audio/w-yesterday.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "last",
+   "vi": "trước, vừa qua",
+   "img": "⏮️",
+   "audio": "audio/w-last.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -200,11 +254,19 @@
    "vi": "Đồ mùa hè",
    "img": "🌞",
    "audio": "audio/k-summer-fun.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Where were you last summer? – I was ___.",
-  "What did you do there? – I ___."
+  "What did you do there? – I ___.",
+  "Were you ___ last weekend? – Yes, I was. / No, I wasn't."
  ],
  "review": "Xem ảnh kỳ nghỉ cũ, hỏi \"Where were you? What did you do there?\" và để con kể bằng thì quá khứ.",
  "steps": [
@@ -344,6 +406,64 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🛺"
+       },
+       "right": "Bangkok",
+       "audio": "audio/w-bangkok.mp3"
+      },
+      {
+       "left": {
+        "img": "💂"
+       },
+       "right": "London",
+       "audio": "audio/w-london.mp3"
+      },
+      {
+       "left": {
+        "img": "🦘"
+       },
+       "right": "Sydney",
+       "audio": "audio/w-sydney.mp3"
+      },
+      {
+       "left": {
+        "img": "🗼"
+       },
+       "right": "Tokyo",
+       "audio": "audio/w-tokyo.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "📆"
+       },
+       "right": "yesterday",
+       "audio": "audio/w-yesterday.mp3"
+      },
+      {
+       "left": {
+        "img": "⏮️"
+       },
+       "right": "last",
+       "audio": "audio/w-last.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-places",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -351,16 +471,16 @@
      "audio": "audio/w-island.mp3",
      "choices": [
       {
+       "img": "🦐"
+      },
+      {
+       "img": "🌾"
+      },
+      {
        "img": "🏝️"
-      },
-      {
-       "img": "🏞️"
-      },
-      {
-       "img": "☀️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-did",
@@ -370,13 +490,13 @@
      "audio": "audio/w-took-photos.mp3",
      "choices": [
       {
-       "img": "🦐"
+       "img": "⛰️"
       },
       {
        "img": "📷"
       },
       {
-       "img": "🧴"
+       "img": "🍦"
       }
      ],
      "answer": 1
@@ -386,19 +506,38 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-ice-cream.mp3",
+     "audio": "audio/w-watermelon.mp3",
      "choices": [
       {
-       "img": "👵"
+       "img": "🍉"
       },
       {
-       "img": "🍦"
+       "img": "🩱"
       },
       {
-       "img": "☀️"
+       "img": "🦐"
       }
      ],
-     "answer": 1
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-yesterday.mp3",
+     "choices": [
+      {
+       "img": "🩱"
+      },
+      {
+       "img": "⛰️"
+      },
+      {
+       "img": "📆"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -522,16 +661,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🏕️"
+       "img": "🏝️"
       },
       {
-       "img": "🏝️"
+       "img": "🏕️"
       },
       {
        "img": "🏙️"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -560,16 +699,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🏯"
-      },
-      {
        "img": "⛺"
       },
       {
        "img": "🏰"
+      },
+      {
+       "img": "🏯"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -582,10 +721,10 @@
        "img": "🕶️"
       },
       {
-       "img": "🧢"
+       "img": "👓"
       },
       {
-       "img": "👓"
+       "img": "🧢"
       }
      ],
      "answer": 0
@@ -598,16 +737,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🧴"
+       "img": "🧼"
       },
       {
        "img": "🧃"
       },
       {
-       "img": "🧼"
+       "img": "🧴"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -742,15 +881,15 @@
      "audio": "audio/p-stayed.mp3",
      "choices": [
       {
-       "img": "🏠",
-       "text": "stayed"
-      },
-      {
        "img": "👵",
        "text": "visited"
+      },
+      {
+       "img": "🏠",
+       "text": "stayed"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -843,6 +982,22 @@
      "audio": "audio/s6.mp3",
      "say": "It was a great summer!",
      "promptVi": "Nói: Đó là một mùa hè tuyệt vời"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🏖️",
+     "audio": "audio/s7.mp3",
+     "say": "Were you on the beach last weekend?",
+     "promptVi": "Hỏi: Cuối tuần trước bạn ở bãi biển à?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🏙️",
+     "audio": "audio/s8.mp3",
+     "say": "No, I wasn't. I was in the city.",
+     "promptVi": "Trả lời: Không. Mình ở thành phố"
     },
     {
      "id": "so-1",

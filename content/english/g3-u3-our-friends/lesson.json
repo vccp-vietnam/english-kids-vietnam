@@ -240,6 +240,24 @@
    "tags": [
     "wear"
    ]
+  },
+  {
+   "word": "Mr",
+   "vi": "ông, thầy (trước tên)",
+   "img": "🤵",
+   "audio": "audio/w-mr.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Ms",
+   "vi": "cô (trước tên)",
+   "img": "👩‍💼",
+   "audio": "audio/w-ms.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -270,11 +288,19 @@
    "vi": "Cùng chơi",
    "img": "🪁",
    "audio": "audio/k-play-together.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Who's this? – It's ___.",
-  "Is this ___? – Yes, it is. / No, it isn't."
+  "Is this ___? – Yes, it is. / No, it isn't.",
+  "This is ___. / That's ___."
  ],
  "review": "Xem ảnh lớp của con, chỉ từng bạn hỏi \"Who's this?\" để con trả lời \"It's my friend …\". Hỏi tiếp \"Is this your hat?\" để con đáp \"Yes, it is\" hoặc \"No, it isn't\".",
  "steps": [
@@ -450,6 +476,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🤵"
+       },
+       "right": "Mr",
+       "audio": "audio/w-mr.mp3"
+      },
+      {
+       "left": {
+        "img": "👩‍💼"
+       },
+       "right": "Ms",
+       "audio": "audio/w-ms.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-use",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -457,16 +505,16 @@
      "audio": "audio/w-no.mp3",
      "choices": [
       {
+       "img": "🧣"
+      },
+      {
        "img": "🙅"
       },
       {
-       "img": "👧"
-      },
-      {
-       "img": "👓"
+       "img": "🤵"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-people",
@@ -476,54 +524,73 @@
      "audio": "audio/w-classmate.mp3",
      "choices": [
       {
-       "img": "🙅"
-      },
-      {
        "img": "🧑‍🎓"
       },
       {
-       "img": "🪁"
+       "img": "👕"
+      },
+      {
+       "img": "👒"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-wear",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-gloves.mp3",
+     "audio": "audio/w-pants.mp3",
      "choices": [
       {
-       "img": "👧"
+       "img": "👖"
       },
       {
-       "img": "🧤"
+       "img": "👫"
       },
       {
-       "img": "👓"
+       "img": "🧑‍🏫"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-play",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-teddy-bear.mp3",
+     "audio": "audio/w-puzzle.mp3",
      "choices": [
       {
-       "img": "🧸"
+       "img": "👒"
       },
+      {
+       "img": "👕"
+      },
+      {
+       "img": "🧩"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-ms.mp3",
+     "choices": [
       {
        "img": "🪁"
       },
       {
-       "img": "👫"
+       "img": "👍"
+      },
+      {
+       "img": "👩‍💼"
       }
      ],
-     "answer": 0
+     "answer": 2
     }
    ]
   },
@@ -647,16 +714,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🎎"
+      },
+      {
        "img": "🤖"
       },
       {
        "img": "🧩"
-      },
-      {
-       "img": "🎎"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -666,16 +733,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "👓"
+       "img": "👒"
       },
       {
        "img": "🧣"
       },
       {
-       "img": "👒"
+       "img": "👓"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -688,13 +755,13 @@
        "img": "🧸"
       },
       {
-       "img": "⚽"
+       "img": "🪁"
       },
       {
-       "img": "🪁"
+       "img": "⚽"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -704,16 +771,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🧥"
+       "img": "👗"
       },
       {
        "img": "👕"
       },
       {
-       "img": "👗"
+       "img": "🧥"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -723,16 +790,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "👦"
+      },
+      {
        "img": "🧑‍🏫"
       },
       {
        "img": "🧑‍🎓"
-      },
-      {
-       "img": "👦"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -830,15 +897,15 @@
      "audio": "audio/p-this.mp3",
      "choices": [
       {
-       "img": "🐶",
-       "text": "dog"
-      },
-      {
        "img": "👇",
        "text": "this"
+      },
+      {
+       "img": "🐶",
+       "text": "dog"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -866,15 +933,15 @@
      "audio": "audio/p-dad.mp3",
      "choices": [
       {
-       "img": "👨",
-       "text": "dad"
-      },
-      {
        "img": "👇",
        "text": "this"
+      },
+      {
+       "img": "👨",
+       "text": "dad"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -884,15 +951,15 @@
      "audio": "audio/p-doll.mp3",
      "choices": [
       {
-       "img": "🎎",
-       "text": "doll"
-      },
-      {
        "img": "👉",
        "text": "that"
+      },
+      {
+       "img": "🎎",
+       "text": "doll"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -967,6 +1034,22 @@
      "audio": "audio/s6.mp3",
      "say": "Is this your doll?",
      "promptVi": "Hỏi: Đây là búp bê của bạn à?"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "👇🤵",
+     "audio": "audio/s7.mp3",
+     "say": "This is Mr Long.",
+     "promptVi": "Giới thiệu: Đây là thầy Long"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "👉👩‍💼",
+     "audio": "audio/s8.mp3",
+     "say": "That's Ms Hoa.",
+     "promptVi": "Giới thiệu: Kia là cô Hoa"
     },
     {
      "id": "so-1",

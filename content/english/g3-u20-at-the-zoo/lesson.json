@@ -195,6 +195,42 @@
    "tags": [
     "birds"
    ]
+  },
+  {
+   "word": "horse",
+   "vi": "con ngựa",
+   "img": "🐴",
+   "audio": "audio/w-horse.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "swinging",
+   "vi": "đu người",
+   "img": "🤸",
+   "audio": "audio/w-swinging.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "climbing",
+   "vi": "leo trèo",
+   "img": "🧗",
+   "audio": "audio/w-climbing.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "counting",
+   "vi": "đếm",
+   "img": "🔢",
+   "audio": "audio/w-counting.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -218,11 +254,19 @@
    "vi": "Chim và bò sát",
    "img": "🦜",
    "audio": "audio/k-birds-and-more.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "What's that? – It's a ___.",
-  "What's the ___ doing? – It's ___."
+  "What's the ___ doing? – It's ___.",
+  "What can you see? – I can see ___."
  ],
  "review": "Xem tranh hoặc video con vật, hỏi \"What's that? What's it doing?\". Cùng con vẽ bản đồ vườn thú nhỏ và dán hình con vật.",
  "steps": [
@@ -362,6 +406,42 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐴"
+       },
+       "right": "horse",
+       "audio": "audio/w-horse.mp3"
+      },
+      {
+       "left": {
+        "img": "🤸"
+       },
+       "right": "swinging",
+       "audio": "audio/w-swinging.mp3"
+      },
+      {
+       "left": {
+        "img": "🧗"
+       },
+       "right": "climbing",
+       "audio": "audio/w-climbing.mp3"
+      },
+      {
+       "left": {
+        "img": "🔢"
+       },
+       "right": "counting",
+       "audio": "audio/w-counting.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-big",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -372,10 +452,10 @@
        "img": "🦓"
       },
       {
-       "img": "🦩"
+       "img": "🦒"
       },
       {
-       "img": "🐘"
+       "img": "🐢"
       }
      ],
      "answer": 0
@@ -385,19 +465,19 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-monkey.mp3",
+     "audio": "audio/w-panda.mp3",
      "choices": [
       {
-       "img": "🦒"
+       "img": "🐼"
       },
       {
-       "img": "🐒"
+       "img": "🔢"
       },
       {
-       "img": "🐧"
+       "img": "🐘"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-birds",
@@ -407,13 +487,32 @@
      "audio": "audio/w-crocodile.mp3",
      "choices": [
       {
-       "img": "🐒"
+       "img": "🐢"
+      },
+      {
+       "img": "🐧"
       },
       {
        "img": "🐊"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-counting.mp3",
+     "choices": [
+      {
+       "img": "🐘"
       },
       {
-       "img": "🦚"
+       "img": "🔢"
+      },
+      {
+       "img": "🐺"
       }
      ],
      "answer": 1
@@ -540,13 +639,13 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🐻"
+       "img": "🦍"
       },
       {
        "img": "🐼"
       },
       {
-       "img": "🦍"
+       "img": "🐻"
       }
      ],
      "answer": 1
@@ -578,16 +677,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🦜"
+       "img": "🦚"
       },
       {
-       "img": "🦚"
+       "img": "🦜"
       },
       {
        "img": "🐦"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -597,16 +696,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🐊"
+      },
+      {
        "img": "🐢"
       },
       {
        "img": "🐍"
-      },
-      {
-       "img": "🐊"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -719,15 +818,15 @@
      "audio": "audio/p-monkey.mp3",
      "choices": [
       {
-       "img": "🐒",
-       "text": "monkey"
-      },
-      {
        "img": "🐱",
        "text": "cat"
+      },
+      {
+       "img": "🐒",
+       "text": "monkey"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -737,15 +836,15 @@
      "audio": "audio/p-duck.mp3",
      "choices": [
       {
-       "img": "🦆",
-       "text": "duck"
-      },
-      {
        "img": "👒",
        "text": "hat"
+      },
+      {
+       "img": "🦆",
+       "text": "duck"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -773,15 +872,15 @@
      "audio": "audio/p-bat.mp3",
      "choices": [
       {
-       "img": "🦆",
-       "text": "duck"
-      },
-      {
        "img": "🦇",
        "text": "bat"
+      },
+      {
+       "img": "🦆",
+       "text": "duck"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -856,6 +955,22 @@
      "audio": "audio/s6.mp3",
      "say": "I like the wolf and the bear.",
      "promptVi": "Nói: Mình thích con chó sói và con gấu"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "👀",
+     "audio": "audio/s7.mp3",
+     "say": "What can you see?",
+     "promptVi": "Hỏi: Bạn nhìn thấy gì?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🐴",
+     "audio": "audio/s8.mp3",
+     "say": "I can see a horse.",
+     "promptVi": "Trả lời: Mình nhìn thấy một con ngựa"
     },
     {
      "id": "so-1",

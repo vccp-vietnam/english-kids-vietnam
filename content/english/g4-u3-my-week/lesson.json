@@ -177,6 +177,33 @@
    "tags": [
     "weekend"
    ]
+  },
+  {
+   "word": "listen to music",
+   "vi": "nghe nhạc",
+   "img": "🎧",
+   "audio": "audio/w-listen-to-music.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "study at school",
+   "vi": "học ở trường",
+   "img": "🏫",
+   "audio": "audio/w-study-at-school.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "do housework",
+   "vi": "làm việc nhà",
+   "img": "🧺",
+   "audio": "audio/w-do-housework.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -200,6 +227,13 @@
    "vi": "Cuối tuần vui",
    "img": "🎡",
    "audio": "audio/k-weekend-fun.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -344,6 +378,35 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎧"
+       },
+       "right": "listen to music",
+       "audio": "audio/w-listen-to-music.mp3"
+      },
+      {
+       "left": {
+        "img": "🏫"
+       },
+       "right": "study at school",
+       "audio": "audio/w-study-at-school.mp3"
+      },
+      {
+       "left": {
+        "img": "🧺"
+       },
+       "right": "do housework",
+       "audio": "audio/w-do-housework.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-days",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -351,13 +414,13 @@
      "audio": "audio/w-friday.mp3",
      "choices": [
       {
-       "img": "👵"
+       "img": "🧹"
       },
       {
        "img": "5️⃣"
       },
       {
-       "img": "3️⃣"
+       "img": "🎧"
       }
      ],
      "answer": 1
@@ -373,10 +436,10 @@
        "img": "🤸"
       },
       {
-       "img": "🛒"
+       "img": "🎵"
       },
       {
-       "img": "🎨"
+       "img": "🔢"
       }
      ],
      "answer": 0
@@ -389,16 +452,35 @@
      "audio": "audio/w-play-badminton.mp3",
      "choices": [
       {
-       "img": "👵"
+       "img": "🔤"
       },
       {
-       "img": "5️⃣"
+       "img": "🔬"
       },
       {
        "img": "🏸"
       }
      ],
      "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-do-housework.mp3",
+     "choices": [
+      {
+       "img": "🛋️"
+      },
+      {
+       "img": "🧺"
+      },
+      {
+       "img": "🧹"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -515,13 +597,13 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🔤"
+       "img": "🔬"
       },
       {
        "img": "🔢"
       },
       {
-       "img": "🔬"
+       "img": "🔤"
       }
      ],
      "answer": 1
@@ -534,16 +616,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🎵"
+       "img": "🎨"
       },
       {
-       "img": "🎨"
+       "img": "🎵"
       },
       {
        "img": "🤸"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -553,16 +635,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "5️⃣"
-      },
-      {
        "img": "4️⃣"
       },
       {
        "img": "6️⃣"
+      },
+      {
+       "img": "5️⃣"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -575,13 +657,13 @@
        "img": "🎸"
       },
       {
-       "img": "🎵"
+       "img": "🎹"
       },
       {
-       "img": "🎹"
+       "img": "🎵"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -591,16 +673,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🧹"
+       "img": "🛒"
       },
       {
-       "img": "🛒"
+       "img": "🧹"
       },
       {
        "img": "🏸"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -713,15 +795,15 @@
      "audio": "audio/p-friday.mp3",
      "choices": [
       {
-       "img": "🗓️",
-       "text": "Fridays"
-      },
-      {
        "img": "5️⃣",
        "text": "Friday"
+      },
+      {
+       "img": "🗓️",
+       "text": "Fridays"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",

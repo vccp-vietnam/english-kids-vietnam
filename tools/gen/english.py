@@ -220,7 +220,8 @@ def build(g, u):
             if gr['id'] == 'sgk':
                 chunks = [gw[i:i + 4] for i in range(0, len(gw), 4)]
                 if len(chunks) > 1 and len(chunks[-1]) < 2:
-                    chunks[-2] += chunks.pop()
+                    last = chunks.pop()
+                    chunks[-1] += last
             for ci, ch in enumerate(chunks):
                 if len(ch) > 1:
                     vocab.append({'id': f'ma-{gr["id"]}' + (str(ci + 1) if ci else ''), 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',

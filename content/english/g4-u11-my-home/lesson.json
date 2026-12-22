@@ -195,6 +195,24 @@
    "tags": [
     "things"
    ]
+  },
+  {
+   "word": "big",
+   "vi": "to, lớn",
+   "img": "🐘",
+   "audio": "audio/w-big.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "live",
+   "vi": "sống ở",
+   "img": "🏡",
+   "audio": "audio/w-live.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -225,6 +243,13 @@
    "vi": "Đồ trong phòng",
    "img": "🛋️",
    "audio": "audio/k-in-the-rooms.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -405,6 +430,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐘"
+       },
+       "right": "big",
+       "audio": "audio/w-big.mp3"
+      },
+      {
+       "left": {
+        "img": "🏡"
+       },
+       "right": "live",
+       "audio": "audio/w-live.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-places",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -418,7 +465,7 @@
        "img": "🏘️"
       },
       {
-       "img": "🍳"
+       "img": "🛁"
       }
      ],
      "answer": 1
@@ -431,16 +478,16 @@
      "audio": "audio/w-clean.mp3",
      "choices": [
       {
+       "img": "🧼"
+      },
+      {
        "img": "🤫"
       },
       {
-       "img": "🏢"
-      },
-      {
-       "img": "🧼"
+       "img": "🛏️"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-rooms",
@@ -453,10 +500,10 @@
        "img": "🍽️"
       },
       {
-       "img": "🍳"
+       "img": "🏡"
       },
       {
-       "img": "🧼"
+       "img": "🛏️"
       }
      ],
      "answer": 0
@@ -469,16 +516,35 @@
      "audio": "audio/w-bookcase.mp3",
      "choices": [
       {
-       "img": "🏠"
-      },
-      {
-       "img": "💡"
+       "img": "🚪"
       },
       {
        "img": "📚"
+      },
+      {
+       "img": "🏙️"
       }
      ],
-     "answer": 2
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-live.mp3",
+     "choices": [
+      {
+       "img": "🏡"
+      },
+      {
+       "img": "🤫"
+      },
+      {
+       "img": "🌸"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -605,13 +671,13 @@
        "img": "🏙️"
       },
       {
-       "img": "🏘️"
+       "img": "🏠"
       },
       {
-       "img": "🏠"
+       "img": "🏘️"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -643,10 +709,10 @@
        "img": "🛁"
       },
       {
-       "img": "🍳"
+       "img": "🛏️"
       },
       {
-       "img": "🛏️"
+       "img": "🍳"
       }
      ],
      "answer": 0
@@ -659,16 +725,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🌳"
+      },
+      {
        "img": "🏙️"
       },
       {
        "img": "🏠"
-      },
-      {
-       "img": "🌳"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -678,10 +744,10 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🚪"
+       "img": "🛋️"
       },
       {
-       "img": "🛋️"
+       "img": "🚪"
       },
       {
        "img": "🪑"
@@ -784,15 +850,15 @@
      "audio": "audio/p-book.mp3",
      "choices": [
       {
-       "img": "📖",
-       "text": "book"
-      },
-      {
        "img": "🛋️",
        "text": "room"
+      },
+      {
+       "img": "📖",
+       "text": "book"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -802,15 +868,15 @@
      "audio": "audio/p-cook.mp3",
      "choices": [
       {
-       "img": "🧑‍🍳",
-       "text": "cook"
-      },
-      {
        "img": "🌙",
        "text": "moon"
+      },
+      {
+       "img": "🧑‍🍳",
+       "text": "cook"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -820,15 +886,15 @@
      "audio": "audio/p-moon.mp3",
      "choices": [
       {
-       "img": "🌙",
-       "text": "moon"
-      },
-      {
        "img": "📖",
        "text": "book"
+      },
+      {
+       "img": "🌙",
+       "text": "moon"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -838,15 +904,15 @@
      "audio": "audio/p-school.mp3",
      "choices": [
       {
-       "img": "🏫",
-       "text": "school"
-      },
-      {
        "img": "🧑‍🍳",
        "text": "cook"
+      },
+      {
+       "img": "🏫",
+       "text": "school"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",

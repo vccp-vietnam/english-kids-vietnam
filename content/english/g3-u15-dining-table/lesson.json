@@ -195,6 +195,24 @@
    "tags": [
     "table"
    ]
+  },
+  {
+   "word": "bean",
+   "vi": "hạt đậu",
+   "img": "🫘",
+   "audio": "audio/w-bean.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "meat",
+   "vi": "thịt",
+   "img": "🥩",
+   "audio": "audio/w-meat.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -225,11 +243,19 @@
    "vi": "Bát đĩa",
    "img": "🍽️",
    "audio": "audio/k-tableware.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Would you like some ___? – Yes, please. / No, thank you.",
-  "What would you like to eat / drink?"
+  "What would you like to eat / drink?",
+  "I'd like some ___."
  ],
  "review": "Trong bữa ăn, mời con \"Would you like some fish?\" để con đáp \"Yes, please / No, thank you\". Cùng gọi tên bát, đĩa, đũa, thìa trên bàn.",
  "steps": [
@@ -405,6 +431,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🫘"
+       },
+       "right": "bean",
+       "audio": "audio/w-bean.mp3"
+      },
+      {
+       "left": {
+        "img": "🥩"
+       },
+       "right": "meat",
+       "audio": "audio/w-meat.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-food",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -415,7 +463,7 @@
        "img": "🍜"
       },
       {
-       "img": "🍽️"
+       "img": "🍴"
       },
       {
        "img": "🧃"
@@ -431,13 +479,13 @@
      "audio": "audio/w-cucumber.mp3",
      "choices": [
       {
-       "img": "🥔"
+       "img": "🥛"
       },
       {
        "img": "🥒"
       },
       {
-       "img": "💧"
+       "img": "🍵"
       }
      ],
      "answer": 1
@@ -453,7 +501,7 @@
        "img": "🥚"
       },
       {
-       "img": "🥒"
+       "img": "🥢"
       },
       {
        "img": "🥥"
@@ -469,13 +517,32 @@
      "audio": "audio/w-spoon.mp3",
      "choices": [
       {
-       "img": "🧀"
+       "img": "🍲"
+      },
+      {
+       "img": "🥄"
+      },
+      {
+       "img": "🍗"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-meat.mp3",
+     "choices": [
+      {
+       "img": "🥒"
       },
       {
        "img": "🍲"
       },
       {
-       "img": "🥄"
+       "img": "🥩"
       }
      ],
      "answer": 2
@@ -595,16 +662,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🍲"
+       "img": "🍜"
       },
       {
-       "img": "🍜"
+       "img": "🍲"
       },
       {
        "img": "🍚"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -633,16 +700,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🥔"
+       "img": "🍅"
       },
       {
-       "img": "🍅"
+       "img": "🥔"
       },
       {
        "img": "🥒"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -652,16 +719,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🥥"
-      },
-      {
        "img": "💧"
       },
       {
        "img": "🥛"
+      },
+      {
+       "img": "🥥"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -671,16 +738,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🥣"
+       "img": "🍽️"
       },
       {
-       "img": "🍽️"
+       "img": "🥣"
       },
       {
        "img": "🍴"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -777,15 +844,15 @@
      "audio": "audio/p-chicken.mp3",
      "choices": [
       {
-       "img": "🧃",
-       "text": "juice"
-      },
-      {
        "img": "🍗",
        "text": "chicken"
+      },
+      {
+       "img": "🧃",
+       "text": "juice"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -831,15 +898,15 @@
      "audio": "audio/p-jelly.mp3",
      "choices": [
       {
-       "img": "🍮",
-       "text": "jelly"
-      },
-      {
        "img": "🧀",
        "text": "cheese"
+      },
+      {
+       "img": "🍮",
+       "text": "jelly"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -914,6 +981,22 @@
      "audio": "audio/s6.mp3",
      "say": "Some cucumber, please.",
      "promptVi": "Nói: Cho mình ít dưa leo nhé"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🫘",
+     "audio": "audio/s7.mp3",
+     "say": "I'd like some beans.",
+     "promptVi": "Nói: Cho mình ít đậu nhé"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🥩",
+     "audio": "audio/s8.mp3",
+     "say": "I'd like some meat.",
+     "promptVi": "Nói: Cho mình ít thịt nhé"
     },
     {
      "id": "so-1",

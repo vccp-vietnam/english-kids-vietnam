@@ -213,6 +213,96 @@
    "tags": [
     "visit"
    ]
+  },
+  {
+   "word": "exciting",
+   "vi": "thú vị, sôi động",
+   "img": "🤩",
+   "audio": "audio/w-exciting.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "fantastic",
+   "vi": "tuyệt vời",
+   "img": "👏",
+   "audio": "audio/w-fantastic.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "pagoda",
+   "vi": "ngôi chùa",
+   "img": "🛕",
+   "audio": "audio/w-pagoda.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "park",
+   "vi": "công viên",
+   "img": "🌳",
+   "audio": "audio/w-park.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "theatre",
+   "vi": "nhà hát",
+   "img": "🎭",
+   "audio": "audio/w-theatre.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "city",
+   "vi": "thành phố",
+   "img": "🌆",
+   "audio": "audio/w-city.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "village",
+   "vi": "ngôi làng",
+   "img": "🛖",
+   "audio": "audio/w-village.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "town",
+   "vi": "thị trấn",
+   "img": "🏘️",
+   "audio": "audio/w-town.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "museum",
+   "vi": "bảo tàng",
+   "img": "🖼️",
+   "audio": "audio/w-museum.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "old town",
+   "vi": "phố cổ",
+   "img": "🏮",
+   "audio": "audio/w-old-town.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -243,11 +333,20 @@
    "vi": "Du khách",
    "img": "🧳",
    "audio": "audio/k-visitors.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "What's ___ like? – It's ___.",
-  "Which place would you like to visit? – I'd like to visit ___."
+  "Which place would you like to visit? – I'd like to visit ___.",
+  "What do you think of ___? – I think it's ___.",
+  "How far is it from ___ to ___? – It's ___ kilometres."
  ],
  "review": "Xem ảnh danh lam thắng cảnh cùng con, hỏi \"Which place would you like to visit?\" và \"What's it like?\".",
  "steps": [
@@ -423,6 +522,100 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🤩"
+       },
+       "right": "exciting",
+       "audio": "audio/w-exciting.mp3"
+      },
+      {
+       "left": {
+        "img": "👏"
+       },
+       "right": "fantastic",
+       "audio": "audio/w-fantastic.mp3"
+      },
+      {
+       "left": {
+        "img": "🛕"
+       },
+       "right": "pagoda",
+       "audio": "audio/w-pagoda.mp3"
+      },
+      {
+       "left": {
+        "img": "🌳"
+       },
+       "right": "park",
+       "audio": "audio/w-park.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎭"
+       },
+       "right": "theatre",
+       "audio": "audio/w-theatre.mp3"
+      },
+      {
+       "left": {
+        "img": "🌆"
+       },
+       "right": "city",
+       "audio": "audio/w-city.mp3"
+      },
+      {
+       "left": {
+        "img": "🛖"
+       },
+       "right": "village",
+       "audio": "audio/w-village.mp3"
+      },
+      {
+       "left": {
+        "img": "🏘️"
+       },
+       "right": "town",
+       "audio": "audio/w-town.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk3",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🖼️"
+       },
+       "right": "museum",
+       "audio": "audio/w-museum.mp3"
+      },
+      {
+       "left": {
+        "img": "🏮"
+       },
+       "right": "old town",
+       "audio": "audio/w-old-town.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-place",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -430,16 +623,16 @@
      "audio": "audio/w-mekong-delta.mp3",
      "choices": [
       {
+       "img": "🏯"
+      },
+      {
+       "img": "👥"
+      },
+      {
        "img": "🛶"
-      },
-      {
-       "img": "🏛️"
-      },
-      {
-       "img": "🏮"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-sight",
@@ -449,16 +642,16 @@
      "audio": "audio/w-rice-terraces.mp3",
      "choices": [
       {
-       "img": "🧳"
-      },
-      {
-       "img": "🏔️"
+       "img": "👥"
       },
       {
        "img": "🌾"
+      },
+      {
+       "img": "⛩️"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-desc",
@@ -468,16 +661,16 @@
      "audio": "audio/w-colorful.mp3",
      "choices": [
       {
-       "img": "⛩️"
+       "img": "🏘️"
+      },
+      {
+       "img": "🛕"
       },
       {
        "img": "🌈"
-      },
-      {
-       "img": "🔭"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-visit",
@@ -490,13 +683,32 @@
        "img": "🎁"
       },
       {
-       "img": "🦇"
+       "img": "🏮"
       },
       {
-       "img": "😍"
+       "img": "⛩️"
       }
      ],
      "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-old-town.mp3",
+     "choices": [
+      {
+       "img": "🏙️"
+      },
+      {
+       "img": "🌈"
+      },
+      {
+       "img": "🏮"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -620,16 +832,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🏞️"
+       "img": "⛲"
       },
       {
-       "img": "⛲"
+       "img": "🏞️"
       },
       {
        "img": "🌊"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -639,16 +851,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "⛪"
+      },
+      {
        "img": "🏯"
       },
       {
        "img": "🏰"
-      },
-      {
-       "img": "⛪"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -661,13 +873,13 @@
        "img": "🛒"
       },
       {
-       "img": "🎁"
+       "img": "🍜"
       },
       {
-       "img": "🍜"
+       "img": "🎁"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -677,16 +889,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🧳"
+       "img": "👜"
       },
       {
-       "img": "👜"
+       "img": "🧳"
       },
       {
        "img": "🎒"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -696,16 +908,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "🍕"
+      },
+      {
        "img": "🍜"
       },
       {
        "img": "🍔"
-      },
-      {
-       "img": "🍕"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -937,6 +1149,22 @@
      "audio": "audio/s6.mp3",
      "say": "Sure! It's a famous place.",
      "promptVi": "Trả lời: Được chứ! Đó là nơi nổi tiếng"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🏮❓",
+     "audio": "audio/s7.mp3",
+     "say": "What do you think of Hoi An?",
+     "promptVi": "Hỏi: Bạn thấy Hội An thế nào?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "😍",
+     "audio": "audio/s8.mp3",
+     "say": "I think it's beautiful.",
+     "promptVi": "Trả lời: Mình thấy Hội An đẹp"
     },
     {
      "id": "so-1",

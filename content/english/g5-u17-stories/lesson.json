@@ -213,6 +213,69 @@
    "tags": [
     "prt"
    ]
+  },
+  {
+   "word": "ant",
+   "vi": "con kiến",
+   "img": "🐜",
+   "audio": "audio/w-ant.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Snow White",
+   "vi": "nàng Bạch Tuyết",
+   "img": "👸🍎",
+   "audio": "audio/w-snow-white.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "dwarfs",
+   "vi": "các chú lùn",
+   "img": "⛏️",
+   "audio": "audio/w-dwarfs.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "cook well",
+   "vi": "nấu ăn ngon",
+   "img": "🍳",
+   "audio": "audio/w-cook-well.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "run fast",
+   "vi": "chạy nhanh",
+   "img": "🏃",
+   "audio": "audio/w-run-fast.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "sing beautifully",
+   "vi": "hát hay",
+   "img": "🎤",
+   "audio": "audio/w-sing-beautifully.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "work hard",
+   "vi": "làm việc chăm chỉ",
+   "img": "⚒️",
+   "audio": "audio/w-work-hard.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -243,11 +306,19 @@
    "vi": "Phần truyện",
    "img": "📖",
    "audio": "audio/k-story-parts.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "What do you think of ___? – I think he / she is ___.",
-  "Who is the main character? – It's ___."
+  "Who is the main character? – It's ___.",
+  "How did he / she ___? – He / She ___ ___."
  ],
  "review": "Đọc một truyện ngụ ngôn cùng con, rồi hỏi \"What do you think of the …?\" và \"What's the moral?\".",
  "steps": [
@@ -423,6 +494,71 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐜"
+       },
+       "right": "ant",
+       "audio": "audio/w-ant.mp3"
+      },
+      {
+       "left": {
+        "img": "👸🍎"
+       },
+       "right": "Snow White",
+       "audio": "audio/w-snow-white.mp3"
+      },
+      {
+       "left": {
+        "img": "⛏️"
+       },
+       "right": "dwarfs",
+       "audio": "audio/w-dwarfs.mp3"
+      },
+      {
+       "left": {
+        "img": "🍳"
+       },
+       "right": "cook well",
+       "audio": "audio/w-cook-well.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏃"
+       },
+       "right": "run fast",
+       "audio": "audio/w-run-fast.mp3"
+      },
+      {
+       "left": {
+        "img": "🎤"
+       },
+       "right": "sing beautifully",
+       "audio": "audio/w-sing-beautifully.mp3"
+      },
+      {
+       "left": {
+        "img": "⚒️"
+       },
+       "right": "work hard",
+       "audio": "audio/w-work-hard.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-fab",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -433,10 +569,10 @@
        "img": "🦗"
       },
       {
-       "img": "🐢"
+       "img": "🦸"
       },
       {
-       "img": "😴"
+       "img": "🐢"
       }
      ],
      "answer": 0
@@ -449,35 +585,35 @@
      "audio": "audio/w-dragon.mp3",
      "choices": [
       {
-       "img": "💪"
-      },
-      {
-       "img": "⏳"
+       "img": "🌟"
       },
       {
        "img": "🐉"
+      },
+      {
+       "img": "🧠"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-trt",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-greedy.mp3",
+     "audio": "audio/w-honest.mp3",
      "choices": [
       {
-       "img": "🦊"
+       "img": "🧠"
       },
       {
-       "img": "🤑"
+       "img": "🐢"
       },
       {
-       "img": "⏳"
+       "img": "😇"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-prt",
@@ -487,16 +623,35 @@
      "audio": "audio/w-the-end.mp3",
      "choices": [
       {
-       "img": "🦸"
-      },
-      {
-       "img": "🤑"
+       "img": "💪"
       },
       {
        "img": "🔚"
+      },
+      {
+       "img": "🦸"
       }
      ],
-     "answer": 2
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-sing-beautifully.mp3",
+     "choices": [
+      {
+       "img": "🏁"
+      },
+      {
+       "img": "🎤"
+      },
+      {
+       "img": "🤪"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -620,16 +775,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🪓"
-      },
-      {
        "img": "⛏️"
       },
       {
        "img": "🔨"
+      },
+      {
+       "img": "🪓"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -642,13 +797,13 @@
        "img": "🐜"
       },
       {
-       "img": "🦗"
+       "img": "🐞"
       },
       {
-       "img": "🐞"
+       "img": "🦗"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -661,13 +816,13 @@
        "img": "🐊"
       },
       {
-       "img": "🦎"
+       "img": "🐉"
       },
       {
-       "img": "🐉"
+       "img": "🦎"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -677,16 +832,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🤴"
-      },
-      {
        "img": "🧚"
       },
       {
        "img": "👸"
+      },
+      {
+       "img": "🤴"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -696,10 +851,10 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🐿️"
+       "img": "🐢"
       },
       {
-       "img": "🐢"
+       "img": "🐿️"
       },
       {
        "img": "🐇"
@@ -840,15 +995,15 @@
      "audio": "audio/p-frog.mp3",
      "choices": [
       {
-       "img": "🐸",
-       "text": "frog"
-      },
-      {
        "img": "🐢",
        "text": "tortoise"
+      },
+      {
+       "img": "🐸",
+       "text": "frog"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -941,6 +1096,22 @@
      "audio": "audio/s6.mp3",
      "say": "That's the end!",
      "promptVi": "Kết: Hết truyện rồi!"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🍎🎤",
+     "audio": "audio/s7.mp3",
+     "say": "How did Snow White sing?",
+     "promptVi": "Hỏi: Bạch Tuyết hát thế nào?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🎶",
+     "audio": "audio/s8.mp3",
+     "say": "She sang beautifully.",
+     "promptVi": "Trả lời: Nàng hát rất hay"
     },
     {
      "id": "so-1",

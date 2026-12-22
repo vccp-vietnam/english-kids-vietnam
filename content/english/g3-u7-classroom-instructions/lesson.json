@@ -186,6 +186,15 @@
    "tags": [
     "rules"
    ]
+  },
+  {
+   "word": "speak",
+   "vi": "nói",
+   "img": "🗣️",
+   "audio": "audio/w-speak.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -209,6 +218,13 @@
    "vi": "Nền nếp lớp học",
    "img": "🤫",
    "audio": "audio/k-class-rules.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -379,13 +395,13 @@
      "audio": "audio/w-look-at-the-board.mp3",
      "choices": [
       {
-       "img": "✍️"
+       "img": "🤫"
       },
       {
        "img": "👀"
       },
       {
-       "img": "🤫"
+       "img": "👂"
       }
      ],
      "answer": 1
@@ -398,13 +414,32 @@
      "audio": "audio/w-clean-the-board.mp3",
      "choices": [
       {
-       "img": "📖"
-      },
-      {
-       "img": "📃"
-      },
-      {
        "img": "🧽"
+      },
+      {
+       "img": "🚪"
+      },
+      {
+       "img": "👀"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-speak.mp3",
+     "choices": [
+      {
+       "img": "📕"
+      },
+      {
+       "img": "🖌️"
+      },
+      {
+       "img": "🗣️"
       }
      ],
      "answer": 2
@@ -569,16 +604,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🚶"
-      },
-      {
        "img": "🚪"
       },
       {
        "img": "👋"
+      },
+      {
+       "img": "🚶"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -588,16 +623,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "📃"
+       "img": "✍️"
       },
       {
        "img": "🖌️"
       },
       {
-       "img": "✍️"
+       "img": "📃"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -711,15 +746,15 @@
      "audio": "audio/p-come.mp3",
      "choices": [
       {
-       "img": "👋",
-       "text": "come"
-      },
-      {
        "img": "🚶",
        "text": "go"
+      },
+      {
+       "img": "👋",
+       "text": "come"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -729,15 +764,15 @@
      "audio": "audio/p-close.mp3",
      "choices": [
       {
-       "img": "👍",
-       "text": "good"
-      },
-      {
        "img": "📕",
        "text": "close"
+      },
+      {
+       "img": "👍",
+       "text": "good"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -747,15 +782,15 @@
      "audio": "audio/p-good.mp3",
      "choices": [
       {
-       "img": "👍",
-       "text": "good"
-      },
-      {
        "img": "👋",
        "text": "come"
+      },
+      {
+       "img": "👍",
+       "text": "good"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -765,15 +800,15 @@
      "audio": "audio/p-girl.mp3",
      "choices": [
       {
-       "img": "📕",
-       "text": "close"
-      },
-      {
        "img": "👧",
        "text": "girl"
+      },
+      {
+       "img": "📕",
+       "text": "close"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",

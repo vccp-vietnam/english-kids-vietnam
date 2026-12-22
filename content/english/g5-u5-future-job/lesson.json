@@ -222,6 +222,24 @@
    "tags": [
     "why"
    ]
+  },
+  {
+   "word": "teach children",
+   "vi": "dạy trẻ em",
+   "img": "🧑‍🏫",
+   "audio": "audio/w-teach-children.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "write stories",
+   "vi": "viết truyện",
+   "img": "📖",
+   "audio": "audio/w-write-stories.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -252,6 +270,13 @@
    "vi": "Lý do của em",
    "img": "💭",
    "audio": "audio/k-my-reasons.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -432,6 +457,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧑‍🏫"
+       },
+       "right": "teach children",
+       "audio": "audio/w-teach-children.mp3"
+      },
+      {
+       "left": {
+        "img": "📖"
+       },
+       "right": "write stories",
+       "audio": "audio/w-write-stories.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-help",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -439,13 +486,13 @@
      "audio": "audio/w-detective.mp3",
      "choices": [
       {
-       "img": "🎷"
+       "img": "🧑‍🏫"
       },
       {
        "img": "🕵️"
       },
       {
-       "img": "😄"
+       "img": "🎙️"
       }
      ],
      "answer": 1
@@ -455,16 +502,16 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-designer.mp3",
+     "audio": "audio/w-magician.mp3",
      "choices": [
       {
-       "img": "📐"
+       "img": "🎩"
       },
       {
-       "img": "🧑‍💻"
+       "img": "🌻"
       },
       {
-       "img": "🧑‍🔬"
+       "img": "🌼"
       }
      ],
      "answer": 0
@@ -480,32 +527,51 @@
        "img": "🏛️"
       },
       {
-       "img": "🚩"
+       "img": "🧑‍💻"
       },
       {
-       "img": "⚓"
+       "img": "🚩"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-why",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-help-people.mp3",
+     "audio": "audio/w-invent-things.mp3",
      "choices": [
       {
-       "img": "⚓"
+       "img": "💡"
       },
       {
-       "img": "🤝"
+       "img": "📖"
       },
       {
-       "img": "😄"
+       "img": "✍️"
       }
      ],
-     "answer": 1
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-write-stories.mp3",
+     "choices": [
+      {
+       "img": "🌼"
+      },
+      {
+       "img": "✈️"
+      },
+      {
+       "img": "📖"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -629,16 +695,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🧑‍🎨"
-      },
-      {
        "img": "🧑‍🔬"
       },
       {
        "img": "🏅"
+      },
+      {
+       "img": "🧑‍🎨"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -648,16 +714,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "⚖️"
-      },
-      {
        "img": "🧑‍💻"
       },
       {
        "img": "🧑‍🚀"
+      },
+      {
+       "img": "⚖️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -667,16 +733,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🎙️"
+       "img": "🕵️"
       },
       {
-       "img": "🕵️"
+       "img": "🎙️"
       },
       {
        "img": "🧑‍🚒"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -686,16 +752,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🚩"
+       "img": "🎼"
       },
       {
        "img": "⚓"
       },
       {
-       "img": "🎼"
+       "img": "🚩"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -708,13 +774,13 @@
        "img": "🌻"
       },
       {
-       "img": "✍️"
+       "img": "⚓"
       },
       {
-       "img": "⚓"
+       "img": "✍️"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -834,15 +900,15 @@
      "audio": "audio/p-writer.mp3",
      "choices": [
       {
-       "img": "🏙️",
-       "text": "city"
-      },
-      {
        "img": "✍️",
        "text": "writer"
+      },
+      {
+       "img": "🏙️",
+       "text": "city"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -852,15 +918,15 @@
      "audio": "audio/p-city.mp3",
      "choices": [
       {
-       "img": "🏙️",
-       "text": "city"
-      },
-      {
        "img": "👍",
        "text": "I'd like"
+      },
+      {
+       "img": "🏙️",
+       "text": "city"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",

@@ -195,6 +195,69 @@
    "tags": [
     "tm"
    ]
+  },
+  {
+   "word": "buy souvenirs",
+   "vi": "mua quà lưu niệm",
+   "img": "🎁",
+   "audio": "audio/w-buy-souvenirs.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "collect seashells",
+   "vi": "nhặt vỏ sò",
+   "img": "🐚",
+   "audio": "audio/w-collect-seashells.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "eat seafood",
+   "vi": "ăn hải sản",
+   "img": "🦐",
+   "audio": "audio/w-eat-seafood.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "take photos",
+   "vi": "chụp ảnh",
+   "img": "📷",
+   "audio": "audio/w-take-photos.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "walk on the beach",
+   "vi": "đi dạo trên bãi biển",
+   "img": "🏖️",
+   "audio": "audio/w-walk-on-the-beach.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "see some interesting places",
+   "vi": "ngắm những nơi thú vị",
+   "img": "🗺️",
+   "audio": "audio/w-see-some-interesting-places.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "take a boat trip around the bay",
+   "vi": "đi thuyền quanh vịnh",
+   "img": "🚤",
+   "audio": "audio/w-take-a-boat-trip-around-the-bay.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -225,11 +288,21 @@
    "vi": "Khi nào",
    "img": "⏰",
    "audio": "audio/k-when.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "What did your family do last weekend? – We ___.",
-  "What did you do with your ___? – I ___."
+  "What did you do with your ___? – I ___.",
+  "Where did ___ go? – They went to ___.",
+  "Did you ___? – Yes, we did. / No, we didn't.",
+  "When did you ___? – We ___ ___."
  ],
  "review": "Cuối tuần hỏi con \"What did our family do today?\" để con kể lại.",
  "steps": [
@@ -405,6 +478,71 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎁"
+       },
+       "right": "buy souvenirs",
+       "audio": "audio/w-buy-souvenirs.mp3"
+      },
+      {
+       "left": {
+        "img": "🐚"
+       },
+       "right": "collect seashells",
+       "audio": "audio/w-collect-seashells.mp3"
+      },
+      {
+       "left": {
+        "img": "🦐"
+       },
+       "right": "eat seafood",
+       "audio": "audio/w-eat-seafood.mp3"
+      },
+      {
+       "left": {
+        "img": "📷"
+       },
+       "right": "take photos",
+       "audio": "audio/w-take-photos.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏖️"
+       },
+       "right": "walk on the beach",
+       "audio": "audio/w-walk-on-the-beach.mp3"
+      },
+      {
+       "left": {
+        "img": "🗺️"
+       },
+       "right": "see some interesting places",
+       "audio": "audio/w-see-some-interesting-places.mp3"
+      },
+      {
+       "left": {
+        "img": "🚤"
+       },
+       "right": "take a boat trip around the bay",
+       "audio": "audio/w-take-a-boat-trip-around-the-bay.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-hw",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -412,16 +550,16 @@
      "audio": "audio/w-fixed-the-bike.mp3",
      "choices": [
       {
+       "img": "🎤"
+      },
+      {
+       "img": "🐚"
+      },
+      {
        "img": "🔧"
-      },
-      {
-       "img": "🌆"
-      },
-      {
-       "img": "🎬"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-kit",
@@ -431,16 +569,16 @@
      "audio": "audio/w-squeezed-oranges.mp3",
      "choices": [
       {
-       "img": "🍂"
-      },
-      {
-       "img": "🎤"
+       "img": "🥟"
       },
       {
        "img": "🍊"
+      },
+      {
+       "img": "🍲"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-out",
@@ -450,32 +588,51 @@
      "audio": "audio/w-went-to-a-concert.mp3",
      "choices": [
       {
-       "img": "💒"
-      },
-      {
        "img": "🎤"
       },
       {
-       "img": "🌆"
+       "img": "🧺"
+      },
+      {
+       "img": "🌿"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-tm",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-all-day.mp3",
+     "audio": "audio/w-last-night.mp3",
      "choices": [
       {
        "img": "🍳"
       },
       {
-       "img": "🌙"
+       "img": "🧹"
       },
       {
-       "img": "⏳"
+       "img": "🌙"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-take-a-boat-trip-around-the-bay.mp3",
+     "choices": [
+      {
+       "img": "🐚"
+      },
+      {
+       "img": "🌆"
+      },
+      {
+       "img": "🚤"
       }
      ],
      "answer": 2
@@ -595,16 +752,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🍂"
+      },
+      {
        "img": "🌿"
       },
       {
        "img": "🖌️"
-      },
-      {
-       "img": "🍂"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -614,16 +771,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "🖌️"
+      },
+      {
        "img": "🔧"
       },
       {
        "img": "🧹"
-      },
-      {
-       "img": "🖌️"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -633,16 +790,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🌿"
-      },
-      {
        "img": "🔧"
       },
       {
        "img": "🧹"
+      },
+      {
+       "img": "🌿"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -818,15 +975,15 @@
      "audio": "audio/p-meal.mp3",
      "choices": [
       {
-       "img": "👵",
-       "text": "visited"
-      },
-      {
        "img": "🍲",
        "text": "meal"
+      },
+      {
+       "img": "👵",
+       "text": "visited"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -919,6 +1076,22 @@
      "audio": "audio/s6.mp3",
      "say": "We painted the fence and raked leaves.",
      "promptVi": "Trả lời: Bọn mình sơn hàng rào và cào lá"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "👨‍👩‍👧❓",
+     "audio": "audio/s7.mp3",
+     "say": "Where did your family go?",
+     "promptVi": "Hỏi: Gia đình bạn đã đi đâu?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🐚",
+     "audio": "audio/s8.mp3",
+     "say": "Did you collect seashells? Yes, we did.",
+     "promptVi": "Hỏi và đáp: Bạn có nhặt vỏ sò không? Có"
     },
     {
      "id": "so-1",

@@ -231,6 +231,24 @@
    "tags": [
     "moves"
    ]
+  },
+  {
+   "word": "touch",
+   "vi": "chạm vào",
+   "img": "🫳",
+   "audio": "audio/w-touch.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "open",
+   "vi": "mở ra",
+   "img": "📂",
+   "audio": "audio/w-open.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -261,11 +279,19 @@
    "vi": "Cử động",
    "img": "👏",
    "audio": "audio/k-body-moves.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "What's this? – It's a ___. / It's an ___.",
-  "Touch your ___!"
+  "Touch your ___!",
+  "Open your ___!"
  ],
  "review": "Chơi \"Simon says\" ở nhà: bố mẹ nói \"Touch your nose!\", con làm theo, rồi đổi vai. Khi tắm, chỉ từng bộ phận và hỏi \"What's this?\".",
  "steps": [
@@ -441,6 +467,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🫳"
+       },
+       "right": "touch",
+       "audio": "audio/w-touch.mp3"
+      },
+      {
+       "left": {
+        "img": "📂"
+       },
+       "right": "open",
+       "audio": "audio/w-open.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-face",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -454,7 +502,7 @@
        "img": "🙂"
       },
       {
-       "img": "🪥"
+       "img": "💇"
       }
      ],
      "answer": 1
@@ -467,13 +515,13 @@
      "audio": "audio/w-arm.mp3",
      "choices": [
       {
-       "img": "😀"
+       "img": "👉"
       },
       {
        "img": "💪"
       },
       {
-       "img": "🧼"
+       "img": "🤝"
       }
      ],
      "answer": 1
@@ -489,10 +537,10 @@
        "img": "🧴"
       },
       {
-       "img": "🤗"
+       "img": "💇"
       },
       {
-       "img": "✋"
+       "img": "👉"
       }
      ],
      "answer": 0
@@ -505,16 +553,35 @@
      "audio": "audio/w-smile.mp3",
      "choices": [
       {
-       "img": "🤗"
+       "img": "👂"
       },
       {
        "img": "😀"
       },
       {
-       "img": "👏"
+       "img": "🚿"
       }
      ],
      "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-open.mp3",
+     "choices": [
+      {
+       "img": "🧴"
+      },
+      {
+       "img": "🦷"
+      },
+      {
+       "img": "📂"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -638,16 +705,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🪥"
-      },
-      {
        "img": "🧴"
       },
       {
        "img": "🧼"
+      },
+      {
+       "img": "🪥"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -657,10 +724,10 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🚿"
+       "img": "🧼"
       },
       {
-       "img": "🧼"
+       "img": "🚿"
       },
       {
        "img": "🛁"
@@ -676,10 +743,10 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🦶"
+       "img": "💪"
       },
       {
-       "img": "💪"
+       "img": "🦶"
       },
       {
        "img": "🦵"
@@ -695,16 +762,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🤝"
+      },
+      {
        "img": "🤗"
       },
       {
        "img": "👏"
-      },
-      {
-       "img": "🤝"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -815,15 +882,15 @@
      "audio": "audio/p-ear.mp3",
      "choices": [
       {
-       "img": "👂👂",
-       "text": "ears"
-      },
-      {
        "img": "👂",
        "text": "ear"
+      },
+      {
+       "img": "👂👂",
+       "text": "ears"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -833,15 +900,15 @@
      "audio": "audio/p-eye.mp3",
      "choices": [
       {
-       "img": "👁️",
-       "text": "eye"
-      },
-      {
        "img": "👀",
        "text": "eyes"
+      },
+      {
+       "img": "👁️",
+       "text": "eye"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -851,15 +918,15 @@
      "audio": "audio/p-eyes.mp3",
      "choices": [
       {
-       "img": "👀",
-       "text": "eyes"
-      },
-      {
        "img": "👂",
        "text": "ear"
+      },
+      {
+       "img": "👀",
+       "text": "eyes"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -869,15 +936,15 @@
      "audio": "audio/p-hands.mp3",
      "choices": [
       {
-       "img": "👁️",
-       "text": "eye"
-      },
-      {
        "img": "🙌",
        "text": "hands"
+      },
+      {
+       "img": "👁️",
+       "text": "eye"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -952,6 +1019,22 @@
      "audio": "audio/s6.mp3",
      "say": "My nose, ears and eyes!",
      "promptVi": "Nói: Mũi, tai và mắt của mình!"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "👀",
+     "audio": "audio/s7.mp3",
+     "say": "Open your eyes!",
+     "promptVi": "Ra lệnh: Mở mắt ra"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "👄",
+     "audio": "audio/s8.mp3",
+     "say": "Open your mouth!",
+     "promptVi": "Ra lệnh: Há miệng ra"
     },
     {
      "id": "so-1",

@@ -204,6 +204,60 @@
    "tags": [
     "food"
    ]
+  },
+  {
+   "word": "build a campfire",
+   "vi": "nhóm lửa trại",
+   "img": "🔥",
+   "audio": "audio/w-build-a-campfire.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "play card games",
+   "vi": "chơi bài",
+   "img": "🃏",
+   "audio": "audio/w-play-card-games.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "play tug of war",
+   "vi": "chơi kéo co",
+   "img": "🪢",
+   "audio": "audio/w-play-tug-of-war.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "put up a tent",
+   "vi": "dựng lều",
+   "img": "⛺",
+   "audio": "audio/w-put-up-a-tent.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "take a photo",
+   "vi": "chụp ảnh",
+   "img": "📷",
+   "audio": "audio/w-take-a-photo.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "dance around the campfire",
+   "vi": "nhảy quanh lửa trại",
+   "img": "🕺",
+   "audio": "audio/w-dance-around-the-campfire.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -234,6 +288,13 @@
    "vi": "Đồ ăn",
    "img": "🌭",
    "audio": "audio/k-camp-food.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -414,6 +475,64 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🔥"
+       },
+       "right": "build a campfire",
+       "audio": "audio/w-build-a-campfire.mp3"
+      },
+      {
+       "left": {
+        "img": "🃏"
+       },
+       "right": "play card games",
+       "audio": "audio/w-play-card-games.mp3"
+      },
+      {
+       "left": {
+        "img": "🪢"
+       },
+       "right": "play tug of war",
+       "audio": "audio/w-play-tug-of-war.mp3"
+      },
+      {
+       "left": {
+        "img": "⛺"
+       },
+       "right": "put up a tent",
+       "audio": "audio/w-put-up-a-tent.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "📷"
+       },
+       "right": "take a photo",
+       "audio": "audio/w-take-a-photo.mp3"
+      },
+      {
+       "left": {
+        "img": "🕺"
+       },
+       "right": "dance around the campfire",
+       "audio": "audio/w-dance-around-the-campfire.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-camp",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -424,10 +543,10 @@
        "img": "🧭"
       },
       {
-       "img": "🧑‍🏫"
+       "img": "🎲"
       },
       {
-       "img": "🍎"
+       "img": "🥞"
       }
      ],
      "answer": 0
@@ -437,16 +556,16 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-make-crafts.mp3",
+     "audio": "audio/w-ride-a-horse.mp3",
      "choices": [
       {
-       "img": "✂️"
+       "img": "🏇"
       },
       {
-       "img": "💃"
+       "img": "📷"
       },
       {
-       "img": "🌭"
+       "img": "🧭"
       }
      ],
      "answer": 0
@@ -459,16 +578,16 @@
      "audio": "audio/w-canoe.mp3",
      "choices": [
       {
-       "img": "📖"
-      },
-      {
-       "img": "🎤"
-      },
-      {
        "img": "🛶"
+      },
+      {
+       "img": "🌟"
+      },
+      {
+       "img": "🥪"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-food",
@@ -478,16 +597,35 @@
      "audio": "audio/w-pancake.mp3",
      "choices": [
       {
-       "img": "🌟"
-      },
-      {
        "img": "🥞"
       },
       {
-       "img": "🍎"
+       "img": "🦋"
+      },
+      {
+       "img": "🔦"
       }
      ],
-     "answer": 1
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-dance-around-the-campfire.mp3",
+     "choices": [
+      {
+       "img": "🕺"
+      },
+      {
+       "img": "🛶"
+      },
+      {
+       "img": "🥪"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -611,16 +749,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🌲"
-      },
-      {
        "img": "⛺"
       },
       {
        "img": "🔥"
+      },
+      {
+       "img": "🌲"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -630,13 +768,13 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🚴"
+       "img": "🛶"
       },
       {
        "img": "🏇"
       },
       {
-       "img": "🛶"
+       "img": "🚴"
       }
      ],
      "answer": 1
@@ -668,16 +806,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🦋"
+       "img": "🐝"
       },
       {
        "img": "🐛"
       },
       {
-       "img": "🐝"
+       "img": "🦋"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -687,16 +825,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🛶"
+       "img": "🍎"
       },
       {
-       "img": "🍎"
+       "img": "🛶"
       },
       {
        "img": "🌲"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -790,15 +928,15 @@
      "audio": "audio/p-camp.mp3",
      "choices": [
       {
-       "img": "🏕️",
-       "text": "camp"
-      },
-      {
        "img": "⛺",
        "text": "tent"
+      },
+      {
+       "img": "🏕️",
+       "text": "camp"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -808,15 +946,15 @@
      "audio": "audio/p-dance.mp3",
      "choices": [
       {
-       "img": "📖",
-       "text": "tell"
-      },
-      {
        "img": "💃",
        "text": "dance"
+      },
+      {
+       "img": "📖",
+       "text": "tell"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -826,15 +964,15 @@
      "audio": "audio/p-tell.mp3",
      "choices": [
       {
-       "img": "📖",
-       "text": "tell"
-      },
-      {
        "img": "🏕️",
        "text": "camp"
+      },
+      {
+       "img": "📖",
+       "text": "tell"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -844,15 +982,15 @@
      "audio": "audio/p-red.mp3",
      "choices": [
       {
-       "img": "🔴",
-       "text": "red"
-      },
-      {
        "img": "💃",
        "text": "dance"
+      },
+      {
+       "img": "🔴",
+       "text": "red"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",

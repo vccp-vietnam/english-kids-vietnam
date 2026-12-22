@@ -195,6 +195,78 @@
    "tags": [
     "how"
    ]
+  },
+  {
+   "word": "do yoga",
+   "vi": "tập yoga",
+   "img": "🧘",
+   "audio": "audio/w-do-yoga.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "drink fresh juice",
+   "vi": "uống nước ép tươi",
+   "img": "🧃",
+   "audio": "audio/w-drink-fresh-juice.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "eat healthy food",
+   "vi": "ăn đồ lành mạnh",
+   "img": "🍱",
+   "audio": "audio/w-eat-healthy-food.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "eat vegetables",
+   "vi": "ăn rau",
+   "img": "🥬",
+   "audio": "audio/w-eat-vegetables.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "play sports",
+   "vi": "chơi thể thao",
+   "img": "⚽",
+   "audio": "audio/w-play-sports.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "once a week",
+   "vi": "một lần một tuần",
+   "img": "1️⃣📅",
+   "audio": "audio/w-once-a-week.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "twice a week",
+   "vi": "hai lần một tuần",
+   "img": "2️⃣📅",
+   "audio": "audio/w-twice-a-week.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "three times a week",
+   "vi": "ba lần một tuần",
+   "img": "3️⃣📅",
+   "audio": "audio/w-three-times-a-week.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -225,6 +297,13 @@
    "vi": "Thường xuyên",
    "img": "🔁",
    "audio": "audio/k-how-often.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -405,6 +484,78 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧘"
+       },
+       "right": "do yoga",
+       "audio": "audio/w-do-yoga.mp3"
+      },
+      {
+       "left": {
+        "img": "🧃"
+       },
+       "right": "drink fresh juice",
+       "audio": "audio/w-drink-fresh-juice.mp3"
+      },
+      {
+       "left": {
+        "img": "🍱"
+       },
+       "right": "eat healthy food",
+       "audio": "audio/w-eat-healthy-food.mp3"
+      },
+      {
+       "left": {
+        "img": "🥬"
+       },
+       "right": "eat vegetables",
+       "audio": "audio/w-eat-vegetables.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⚽"
+       },
+       "right": "play sports",
+       "audio": "audio/w-play-sports.mp3"
+      },
+      {
+       "left": {
+        "img": "1️⃣📅"
+       },
+       "right": "once a week",
+       "audio": "audio/w-once-a-week.mp3"
+      },
+      {
+       "left": {
+        "img": "2️⃣📅"
+       },
+       "right": "twice a week",
+       "audio": "audio/w-twice-a-week.mp3"
+      },
+      {
+       "left": {
+        "img": "3️⃣📅"
+       },
+       "right": "three times a week",
+       "audio": "audio/w-three-times-a-week.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-eat",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -412,35 +563,35 @@
      "audio": "audio/w-oatmeal.mp3",
      "choices": [
       {
-       "img": "3️⃣"
-      },
-      {
-       "img": "🚶"
+       "img": "🥦"
       },
       {
        "img": "🥣"
+      },
+      {
+       "img": "🧃"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-hab",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-take-a-walk.mp3",
+     "audio": "audio/w-wash-my-hands.mp3",
      "choices": [
       {
-       "img": "🥤"
+       "img": "🪥"
       },
       {
-       "img": "🥛"
+       "img": "🧼"
       },
       {
-       "img": "🚶"
+       "img": "3️⃣📅"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-bad",
@@ -450,16 +601,16 @@
      "audio": "audio/w-skip-breakfast.mp3",
      "choices": [
       {
+       "img": "🌤️"
+      },
+      {
        "img": "⏭️"
       },
       {
-       "img": "🥣"
-      },
-      {
-       "img": "🥤"
+       "img": "2️⃣📅"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-how",
@@ -469,13 +620,32 @@
      "audio": "audio/w-sometimes.mp3",
      "choices": [
       {
-       "img": "🍔"
-      },
-      {
-       "img": "2️⃣"
+       "img": "3️⃣"
       },
       {
        "img": "🌤️"
+      },
+      {
+       "img": "🛌"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-once-a-week.mp3",
+     "choices": [
+      {
+       "img": "🥛"
+      },
+      {
+       "img": "⏭️"
+      },
+      {
+       "img": "1️⃣📅"
       }
      ],
      "answer": 2
@@ -605,10 +775,10 @@
        "img": "🍔"
       },
       {
-       "img": "🥤"
+       "img": "🥗"
       },
       {
-       "img": "🥗"
+       "img": "🥤"
       }
      ],
      "answer": 0
@@ -621,16 +791,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🥛"
+       "img": "🥤"
       },
       {
-       "img": "🥤"
+       "img": "🥛"
       },
       {
        "img": "🥣"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -643,13 +813,13 @@
        "img": "🤸"
       },
       {
-       "img": "🛋️"
+       "img": "🚶"
       },
       {
-       "img": "🚶"
+       "img": "🛋️"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -659,16 +829,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🧼"
+       "img": "🪥"
       },
       {
        "img": "🥛"
       },
       {
-       "img": "🪥"
+       "img": "🧼"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -678,16 +848,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🌄"
+       "img": "🦉"
       },
       {
-       "img": "🦉"
+       "img": "🌄"
       },
       {
        "img": "🛌"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -823,15 +993,15 @@
      "audio": "audio/p-thin.mp3",
      "choices": [
       {
-       "img": "🧍",
-       "text": "thin"
-      },
-      {
        "img": "💪",
        "text": "healthy"
+      },
+      {
+       "img": "🧍",
+       "text": "thin"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",

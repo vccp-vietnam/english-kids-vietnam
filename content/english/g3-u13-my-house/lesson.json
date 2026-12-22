@@ -168,6 +168,24 @@
    "tags": [
     "things"
    ]
+  },
+  {
+   "word": "lamp",
+   "vi": "cái đèn",
+   "img": "💡",
+   "audio": "audio/w-lamp.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "table",
+   "vi": "cái bàn",
+   "img": "🪑🍽️",
+   "audio": "audio/w-table.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -191,11 +209,19 @@
    "vi": "Quanh nhà",
    "img": "🔑",
    "audio": "audio/k-around-the-house.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "This is my ___.",
-  "Where's the ___? – It's here / there."
+  "Where's the ___? – It's here / there.",
+  "Where are the ___? – They're ___."
  ],
  "review": "Dẫn con đi một vòng nhà, hỏi \"Where's the kitchen?\" để con chỉ và nói \"It's here/there\". Ra vườn tìm tree, grass, flower.",
  "steps": [
@@ -335,6 +361,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "💡"
+       },
+       "right": "lamp",
+       "audio": "audio/w-lamp.mp3"
+      },
+      {
+       "left": {
+        "img": "🪑🍽️"
+       },
+       "right": "table",
+       "audio": "audio/w-table.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-rooms",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -342,16 +390,16 @@
      "audio": "audio/w-garage.mp3",
      "choices": [
       {
+       "img": "🛁"
+      },
+      {
        "img": "🚗"
       },
       {
        "img": "🍳"
-      },
-      {
-       "img": "🛁"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-garden",
@@ -361,13 +409,13 @@
      "audio": "audio/w-chair.mp3",
      "choices": [
       {
-       "img": "🚽"
+       "img": "🪟"
       },
       {
        "img": "🪑"
       },
       {
-       "img": "🛁"
+       "img": "🔑"
       }
      ],
      "answer": 1
@@ -380,16 +428,35 @@
      "audio": "audio/w-doorbell.mp3",
      "choices": [
       {
-       "img": "🚪"
+       "img": "🚗"
       },
       {
-       "img": "🚗"
+       "img": "☎️"
       },
       {
        "img": "🛎️"
       }
      ],
      "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-table.mp3",
+     "choices": [
+      {
+       "img": "🪟"
+      },
+      {
+       "img": "🪑🍽️"
+      },
+      {
+       "img": "🌳"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -513,16 +580,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "📬"
-      },
-      {
        "img": "🛎️"
       },
       {
        "img": "☎️"
+      },
+      {
+       "img": "📬"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -532,16 +599,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "📬"
-      },
-      {
        "img": "☎️"
       },
       {
        "img": "🛎️"
+      },
+      {
+       "img": "📬"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -551,16 +618,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🛁"
+       "img": "🚽"
       },
       {
-       "img": "🚽"
+       "img": "🛁"
       },
       {
        "img": "🚿"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -589,16 +656,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "📦"
+      },
+      {
        "img": "📬"
       },
       {
        "img": "🔑"
-      },
-      {
-       "img": "📦"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -690,15 +757,15 @@
      "audio": "audio/p-here.mp3",
      "choices": [
       {
-       "img": "👇",
-       "text": "here"
-      },
-      {
        "img": "👉",
        "text": "there"
+      },
+      {
+       "img": "👇",
+       "text": "here"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -726,15 +793,15 @@
      "audio": "audio/p-the.mp3",
      "choices": [
       {
-       "img": "👇",
-       "text": "here"
-      },
-      {
        "img": "🔤",
        "text": "the"
+      },
+      {
+       "img": "👇",
+       "text": "here"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -744,15 +811,15 @@
      "audio": "audio/p-this.mp3",
      "choices": [
       {
-       "img": "🏠",
-       "text": "house"
-      },
-      {
        "img": "☝️",
        "text": "this"
+      },
+      {
+       "img": "🏠",
+       "text": "house"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -827,6 +894,22 @@
      "audio": "audio/s6.mp3",
      "say": "I like my house!",
      "promptVi": "Nói: Mình thích nhà của mình!"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🪑🪑",
+     "audio": "audio/s7.mp3",
+     "say": "Where are the chairs?",
+     "promptVi": "Hỏi: Những cái ghế ở đâu?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🍳",
+     "audio": "audio/s8.mp3",
+     "say": "They're in the kitchen.",
+     "promptVi": "Trả lời: Chúng ở trong bếp"
     },
     {
      "id": "so-1",

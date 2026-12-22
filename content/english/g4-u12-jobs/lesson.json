@@ -186,6 +186,24 @@
    "tags": [
     "places"
    ]
+  },
+  {
+   "word": "factory",
+   "vi": "nhà máy",
+   "img": "🏭",
+   "audio": "audio/w-factory.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "nursing home",
+   "vi": "viện dưỡng lão",
+   "img": "🧓",
+   "audio": "audio/w-nursing-home.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -216,6 +234,13 @@
    "vi": "Nơi làm việc",
    "img": "🏢",
    "audio": "audio/k-workplaces.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -396,6 +421,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏭"
+       },
+       "right": "factory",
+       "audio": "audio/w-factory.mp3"
+      },
+      {
+       "left": {
+        "img": "🧓"
+       },
+       "right": "nursing home",
+       "audio": "audio/w-nursing-home.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-helpers",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -403,16 +450,16 @@
      "audio": "audio/w-vet.mp3",
      "choices": [
       {
-       "img": "🦷"
+       "img": "🐶"
+      },
+      {
+       "img": "🧑‍🔧"
       },
       {
        "img": "🧑‍💼"
-      },
-      {
-       "img": "🐶"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-make",
@@ -425,10 +472,10 @@
        "img": "👷"
       },
       {
-       "img": "📷"
+       "img": "🧑‍🌾"
       },
       {
-       "img": "🎭"
+       "img": "🚌"
       }
      ],
      "answer": 0
@@ -441,16 +488,16 @@
      "audio": "audio/w-photographer.mp3",
      "choices": [
       {
+       "img": "🛫"
+      },
+      {
        "img": "📷"
       },
       {
        "img": "🧑‍🌾"
-      },
-      {
-       "img": "🛫"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-places",
@@ -460,16 +507,35 @@
      "audio": "audio/w-airport.mp3",
      "choices": [
       {
-       "img": "🛫"
-      },
-      {
-       "img": "🍞"
-      },
-      {
        "img": "👩‍⚕️"
+      },
+      {
+       "img": "📷"
+      },
+      {
+       "img": "🛫"
       }
      ],
-     "answer": 0
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-nursing-home.mp3",
+     "choices": [
+      {
+       "img": "🏢"
+      },
+      {
+       "img": "🧓"
+      },
+      {
+       "img": "🍽️"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -593,16 +659,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🧑‍🔧"
+      },
+      {
        "img": "🧑‍🌾"
       },
       {
        "img": "🧑‍🍳"
-      },
-      {
-       "img": "🧑‍🔧"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -634,13 +700,13 @@
        "img": "🧑‍🌾"
       },
       {
-       "img": "🧑‍🔧"
+       "img": "👷"
       },
       {
-       "img": "👷"
+       "img": "🧑‍🔧"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -650,16 +716,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🚒"
+      },
+      {
        "img": "🚑"
       },
       {
        "img": "🚌"
-      },
-      {
-       "img": "🚒"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -669,16 +735,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🥕"
-      },
-      {
        "img": "🍞"
       },
       {
        "img": "🍕"
+      },
+      {
+       "img": "🥕"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -775,15 +841,15 @@
      "audio": "audio/p-works.mp3",
      "choices": [
       {
-       "img": "💼",
-       "text": "works"
-      },
-      {
        "img": "❓",
        "text": "does"
+      },
+      {
+       "img": "💼",
+       "text": "works"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -829,15 +895,15 @@
      "audio": "audio/p-lives.mp3",
      "choices": [
       {
-       "img": "🤝",
-       "text": "helps"
-      },
-      {
        "img": "🏠",
        "text": "lives"
+      },
+      {
+       "img": "🤝",
+       "text": "helps"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
