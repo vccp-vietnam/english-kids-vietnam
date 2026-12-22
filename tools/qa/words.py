@@ -126,6 +126,8 @@ def jobs(root='content'):
         for t in meta.get('tts', []):
             t = dict(t, level=meta.get('level'))
             f = os.path.join(d, t['file'])
+            if re.search(r'(.)\1\1|^brr', t['text'].lower()):   # tiếng động "Zzz", "Brr": không có chuẩn để chấm (và làm Whisper lặp mãi)
+                continue
             if is_word(t) and '/src-' not in f and os.path.exists(f):
                 k = fingerprint(t) + ('p' if '/phonics/' in f else '')
                 out.setdefault(k, (t, []))[1].append(f)
