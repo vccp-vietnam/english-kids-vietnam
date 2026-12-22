@@ -48,43 +48,43 @@
  "pages": [
   {
    "scene": "kitchen",
-   "art": "@lucky 🍬 🍰 🍭",
+   "art": "👦🏼 🍬 🍰 🍭",
    "lines": [
     {
      "who": "narrator",
-     "en": "Lucky eats sweets. Yum, yum!",
-     "vi": "Lucky ăn kẹo. Ngon, ngon!",
+     "en": "Ben eats sweets. Yum, yum!",
+     "vi": "Ben ăn kẹo. Ngon, ngon!",
      "audio": "audio/l01.mp3"
     }
    ]
   },
   {
    "scene": "night",
-   "art": "@lucky+ ~😫",
+   "art": "👦🏼+ ~😫",
    "lines": [
     {
      "who": "narrator",
      "en": "At night, his tooth hurts. Ouch!",
-     "vi": "Buổi tối, Lucky đau răng. Ui da!",
+     "vi": "Buổi tối, Ben đau răng. Ui da!",
      "audio": "audio/l02.mp3"
     }
    ]
   },
   {
    "scene": "bath",
-   "art": "@pu ~🦷 @lucky",
+   "art": "👧 ~🦷 👦🏼",
    "lines": [
     {
-     "who": "pu",
-     "en": "Brush your teeth, Lucky!",
-     "vi": "Đánh răng đi Lucky!",
+     "who": "sam",
+     "en": "Brush your teeth, Ben!",
+     "vi": "Đánh răng đi Ben!",
      "audio": "audio/l03.mp3"
     }
    ]
   },
   {
    "scene": "bath",
-   "art": "@lucky 🪥+ 🧴",
+   "art": "👦🏼 🪥+ 🧴",
    "lines": [
     {
      "who": "narrator",
@@ -96,7 +96,7 @@
   },
   {
    "scene": "bath",
-   "art": "@lucky ~💦 🚰-",
+   "art": "👦🏼 ~💦 🚰-",
    "lines": [
     {
      "who": "narrator",
@@ -108,10 +108,10 @@
   },
   {
    "scene": "bath",
-   "art": "@lucky+ ~✨ @pu ~👍",
+   "art": "👦🏼+ ~✨ 👧 ~👍",
    "lines": [
     {
-     "who": "sam",
+     "who": "pu",
      "en": "Look! My teeth are clean!",
      "vi": "Nhìn này! Răng tớ sạch rồi!",
      "audio": "audio/l06.mp3"
@@ -123,9 +123,9 @@
   {
    "id": "h-brush-q1",
    "type": "choice",
-   "prompt": "What does Lucky eat?",
-   "promptVi": "Lucky ăn gì?",
-   "img": "🐲",
+   "prompt": "What does Ben eat?",
+   "promptVi": "Ben ăn gì?",
+   "img": "👦🏼",
    "audio": "audio/q1.mp3",
    "choices": [
     {
@@ -143,8 +143,8 @@
   {
    "id": "h-brush-q2",
    "type": "choice",
-   "prompt": "What does Lucky need?",
-   "promptVi": "Lucky cần gì?",
+   "prompt": "What does Ben need?",
+   "promptVi": "Ben cần gì?",
    "img": "🦷",
    "audio": "audio/q2.mp3",
    "choices": [
@@ -164,7 +164,7 @@
    "id": "h-brush-q3",
    "type": "choice",
    "prompt": "How are his teeth at the end?",
-   "promptVi": "Cuối truyện răng Lucky thế nào?",
+   "promptVi": "Cuối truyện răng Ben thế nào?",
    "img": "🦷",
    "audio": "audio/q3.mp3",
    "choices": [
