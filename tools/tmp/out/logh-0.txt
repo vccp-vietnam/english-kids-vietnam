@@ -1,24 +1,19 @@
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 22751.68it/s]
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 15731.65it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 24219.11it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 15149.37it/s]
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   warnings.warn(
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 Collecting en-core-web-sm==3.8.0
   Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 143.3 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 189.9 MB/s  0:00:00
 Installing collected packages: en-core-web-sm
 Successfully installed en-core-web-sm-3.8.0
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 [38;5;2m✔ Download and installation successful[0m
 You can now load the package via spacy.load('en_core_web_sm')
-3 | ok | law | -0.75 | mất ɔː@1 | l ɑ | law | Here it is: 0.96. af_heart | [-2.91, 'mất ɔː@1'] | 441
-3 | ok | look | -0.99 | thay ʊ→ʌ@1 | l o k | Look. | Okay. 0.90. af_heart,af_bella | [1.51, 'thay ʊ→ə@1'] | 263
-1 | doubt | Sleep | -2.39 | chen ə@4 | s l iː p ɐ | SLEEP | cũ | [-2.05, 'chen ə@4'] | 428
-1 | doubt | Warm | -4.47 | thay w→ə@0 | d ə ɑːɹ m | warm | Say this word: 0.90. am_michael | [-3.61, 'thay ɔːɹ→l@1'] | 145
-3 | ok | chess | -0.05 | mất ɛ@1 | tʃ a s | Chess | Now listen... 0.92! af_heart | [0.37, 'thay ɛ→æ@1'] | 424
-3 | ok | mix | 3.32 |  | m ɪ k s | Mix | Say this word: 0.88. af_heart,af_bella | [-3.54, 'thay ɪ→ɛ@1'] | 421
-3 | ok | rainbow | 1.19 |  | ɹ eɪ n b oʊ | Rainbow | Now listen... 0.74. af_heart | [-2.52, 'thay oʊ→aʊ@4'] | 425
-0 | doubt | Hot | -1.42 | chen iː@0 | iː h ɑ t | Hot. | cũ | [-1.8, 'chen iː@0'] | 343
-3 | ok | eagle | -3.26 | thay ə→ɑː@2 | iː ɡ ɔ | Eagle | Now listen... 1.02. af_heart | [0.71, 'thay ə→ɑː@2'] | 427
+3 | ok | law | -0.75 | mất ɔː@1 | l ɑ | law | cũ | [-2.91, 'mất ɔː@1'] | 613
+3 | ok | dream | 2.0 |  | d ɹ iː m | Dream | Now listen... 0.80. af_heart | [2.43, 'mất ɹ@1'] | 20
+3 | ok | rainbow | 1.04 |  | ɹ eɪ n b oʊ | Rainbow | Look at this. 0.74. af_nicole | [0.67, 'thay oʊ→aʊ@4'] | 600
+3 | ok | flock | 3.34 |  | f l ɑː k | Flock | Now listen... 0.86. af_heart | [2.17, 'thay ɑː→aʊ@2'] | 19
