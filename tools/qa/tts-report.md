@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 17013 file, 451 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 17351 file, 455 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -209,6 +209,7 @@
 | 0.57 | content/english/g2-u6-farm/audio/w-hen.mp3 | hen | hand |
 | 0.57 | content/english/g2-u6-farm/audio/w-six.mp3 | six | sexa |
 | 0.57 | content/english/g3-u13-my-house/audio/w-key.mp3 | key | okay |
+| 0.57 | content/english/g3-u15-dining-table/audio/w-bean.mp3 | bean | a b n |
 | 0.57 | content/english/g3-u19-outdoor/audio/p-key.mp3 | key | okay |
 | 0.57 | content/english/g3-u2-our-names/audio/w-six.mp3 | six | sexa |
 | 0.57 | content/english/g4-u4-birthday-party/audio/p-six.mp3 | six | sexa |
@@ -278,6 +279,7 @@
 | 0.62 | content/library/vn-weigh-elephant/audio/q2.mp3 | what did mark | what did lu and tei ving mark |
 | 0.62 | content/english/g5-u11-family-time/audio/s1.mp3 | what did you do on sunday | what did your family do last weekend |
 | 0.62 | content/english/g3-u9-colours/audio/r1.mp3 | i'm nga | simon gah |
+| 0.62 | content/english/g4-u10-summer-holiday/audio/w-bangkok.mp3 | bangkok | bang talk |
 | 0.62 | content/english/g4-u13-appearance/audio/s2.mp3 | she's slim and has curly hair | she's tall and slim |
 | 0.63 | content/library/vn-weigh-elephant/audio/title.mp3 | weighs an elephant | luang tae ving wei is an elephant |
 | 0.63 | content/english/g4-u6-school-facilities/audio/d2.mp3 | it's in the village this is our classroom | it's in the village |
@@ -320,6 +322,7 @@
 | 0.67 | content/english/g3-u1-hello/audio/p-hi.mp3 | hi | thai |
 | 0.67 | content/english/g3-u1-hello/audio/w-ok.mp3 | ok | okay |
 | 0.67 | content/english/g3-u14-my-bedroom/audio/w-bed.mp3 | bed | bad |
+| 0.67 | content/english/g3-u14-my-bedroom/audio/w-new.mp3 | new | now |
 | 0.67 | content/english/g3-u15-dining-table/audio/w-egg.mp3 | egg | leg |
 | 0.67 | content/english/g3-u2-our-names/audio/p-mum.mp3 | mum | mom |
 | 0.67 | content/english/g3-u4-our-bodies/audio/p-eye.mp3 | eye | bye |
@@ -410,6 +413,7 @@
 | 0.71 | content/english/g3-u20-at-the-zoo/audio/s2.mp3 | it's a gorilla | it's a giraffe |
 | 0.71 | content/english/g4-u14-daily-activities/audio/s2.mp3 | i walk the dog | i make the bed |
 | 0.71 | content/english/g5-u15-our-health/audio/w-a-cold.mp3 | a cold | get cold |
+| 0.71 | content/english/g5-u20-summer-holiday/audio/w-phu-quoc-island.mp3 | phu quoc island | fuquak island |
 | 0.71 | content/library/so-vietnam/audio/title.mp3 | my country | my country vietnam |
 | 0.71 | content/math/m-g2-metres-money/audio/q-fi-1.mp3 | one m | one meter |
 | 0.71 | content/math/m-g5-cubes-cuboids/audio/d3.mp3 | and a cuboid | and a cube by it |
