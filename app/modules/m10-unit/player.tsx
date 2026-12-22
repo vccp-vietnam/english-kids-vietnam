@@ -6,6 +6,7 @@ import * as Audio from '../m02-audio';
 import { chantLineAt } from './player-util';
 import { ChantPics, MindMapView, Img, chantImages, sayAlong } from './lively';
 import { PhonicsStep } from '../m19-phonics';
+import { isOn } from '../../core/flags';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
 import { Runner, finishLesson, saveStep, getProgress, summarize, type ActivityResult, type Media } from '../m06-games';
 import type { Child } from '../m07-profiles';
@@ -26,6 +27,8 @@ export async function loadLesson(packId: string): Promise<{ pack: PackInfo; less
   // Lớp 1–2: bước âm của Unit thành bước "Chữ & âm" dùng bộ phonics chung (xem StepRun)
   if (lesson.strand === 'B' && (lesson.grade === 'g1' || lesson.grade === 'g2'))
     lesson.steps = lesson.steps.map((x) => (x.kind === 'phonics' ? { ...x, title: 'Letters & Sounds', vi: 'Chữ & âm', note: `${x.note ?? ''} Sau đó ôn các âm bé đã học (âm hay sai quay lại thường xuyên).`.trim() } : x));
+  // Trò Tìm hình đang thử: tắt cờ thì bỏ khỏi bài.
+  if (!isOn('step8')) lesson.steps = lesson.steps.map((x) => (x.activities?.some((a) => a.type === 'find') ? { ...x, activities: x.activities.filter((a) => a.type !== 'find') } : x));
   return { pack, lesson };
 }
 

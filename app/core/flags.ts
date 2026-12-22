@@ -21,6 +21,7 @@ export const FLAGS = {
   backgroundAudio: { on: true, label: 'Phát nền khi tắt màn hình' },
   donate: { on: false, label: 'Ủng hộ & Cửa hàng (tạm hoãn)' },
   library: { on: true, label: 'Thư viện truyện' },
+  step8: { on: false, betaOn: true, label: 'Mẫu thử: Tìm hình (lớp 1 Unit 10) và bé đọc lại truyện Sư tử và chuột' },
 } satisfies Record<string, FlagDef>;
 
 export type FlagName = keyof typeof FLAGS;

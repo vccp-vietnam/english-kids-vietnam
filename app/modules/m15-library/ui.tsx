@@ -4,6 +4,7 @@ import * as Audio from '../m02-audio';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
 import { Runner, finishLesson, listProgress, getProgress, type ActivityResult } from '../m06-games';
 import { emit } from '../../core';
+import { isOn } from '../../core/flags';
 import type { Child, Grade } from '../m07-profiles';
 import { addWords } from '../m12-vocab';
 import { STORIES } from './stories.gen';
@@ -245,7 +246,7 @@ export function StoryReader(props: { child: Child; storyId: string; onExit: () =
       {pg && (
         <div class="pg glass">
           <div class="pic"><SceneView scene={pg.scene} art={pg.art} active={playing} /></div>
-          {READ_ALOUD.includes(st.id) && (reading === page
+          {isOn('step8') && READ_ALOUD.includes(st.id) && (reading === page
             ? <ReadAloud key={page} lines={pg.lines.map((l) => l.en)} level={levelOf(st.level)} hear={hearLine} onClose={() => { Audio.stopClip(); turn(page + 1); }} />
             : <button class="btn pink ra-go" onClick={() => { Audio.pause(); Audio.sfx('cham'); follow.current = false; setReading(page); }}>🎤 My turn to read</button>)}
           <div class={`lines ${text && reading !== page ? '' : 'hide'}`}>
