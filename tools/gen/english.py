@@ -8,7 +8,13 @@ Lời, hội thoại, chant, bài tập đều tự soạn (không chép sách);
   W: word=nghĩa=emoji; ...          từ vựng (6–8 từ)
   P: mẫu câu 1 | mẫu câu 2
   C: dòng chant / dòng chant / ...
-  D: pu|sam: câu = nghĩa            hội thoại (nhiều dòng D)
+  D: pu|sam: câu = nghĩa [= hình]    hội thoại (nhiều dòng D, hình minh họa tùy chọn)
+  T: câu dẫn tình huống = nghĩa = hình   (tùy chọn) mở đầu hội thoại
+  K: id=Name=Tên Việt=emoji; ...         (tùy chọn) nhóm từ; W có trường thứ 4 = id nhóm → sơ đồ tư duy theo nhóm
+  CI: hình dòng 1 / hình dòng 2 / ...    (tùy chọn) hình cho từng dòng chant
+  MP: lời đề | nghĩa | emoji người nói | emoji giỏ   (tùy chọn) khung cảnh trò Đi chợ, vd "Pack your bag! | Soạn cặp nào! | 👩‍🏫 | 🎒"
+  M: hàng trên quầy (phẩy) | câu đơn = món+món ; câu đơn = món   (nhiều dòng M = nhiều quầy; mỗi món phải là một từ trong W)
+  Q: lời đề | ngăn 1 / ngăn 2 | hình:ngăn, ...   (chỉ bài có T) trò chơi phân loại
   O: câu xếp 1 | câu xếp 2          (tùy chọn; lớp 1–2 nên dùng L thay vì O/F vì trẻ chưa đọc)
   L: câu nghe | hình đúng | hình sai / hình sai                   (nghe câu chọn hình, nhiều dòng L)
   F: hình | câu có ___ | lựa chọn / lựa chọn | số thứ tự đáp án   (nhiều dòng F)
@@ -65,12 +71,12 @@ def parse(path):
             continue
         if line.startswith('## '):
             n, title, vi, emoji, sl = [x.strip() for x in line[3:].split('|')]
-            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': [], 'L': []}
+            cur = {'n': int(n), 'title': title, 'vi': vi, 'emoji': emoji, 'slug': sl, 'D': [], 'F': [], 'S': [], 'G': [], 'L': [], 'Q': [], 'M': []}
             units.append(cur)
             continue
         k, _, v = line.partition(':')
         k, v = k.strip(), v.strip()
-        if k in ('D', 'F', 'S', 'G', 'L'):
+        if k in ('D', 'F', 'S', 'G', 'L', 'Q', 'M'):
             cur[k].append(v)
         else:
             cur[k] = v
@@ -94,8 +100,14 @@ def build(g, u):
 
     W = []
     for item in u['W'].split(';'):
-        w, vi, e = [x.strip() for x in item.split('=')]
-        W.append({'word': w, 'vi': vi, 'img': e, 'audio': say(w, speed=0.8, name='w-' + slug(w)), 'tags': []})
+        parts = [x.strip() for x in item.split('=')]
+        w, vi, e = parts[:3]
+        W.append({'word': w, 'vi': vi, 'img': e, 'audio': say(w, speed=0.8, name='w-' + slug(w)), 'tags': [parts[3]] if len(parts) > 3 else []})
+    GROUPS = []
+    for item in u.get('K', '').split(';'):  # K: id=Name=Tên Việt=emoji; ... (nhóm từ theo chủ đề nhỏ)
+        if item.strip():
+            gid, gn, gvi, ge = [x.strip() for x in item.split('=')]
+            GROUPS.append({'id': gid, 'name': gn, 'vi': gvi, 'img': ge, 'audio': say(gn, speed=0.8, name='k-' + slug(gn))})
     E = {w['word']: w['img'] for w in W}
     A = {w['word']: w['audio'] for w in W}
 
@@ -108,18 +120,40 @@ def build(g, u):
                 'audio': 'audio/w-' + slug(w) + '.mp3', 'choices': [{'img': E[o]} for o in opts], 'answer': opts.index(w)}
 
     names = [w['word'] for w in W]
-    vocab = [{'id': 'fc-' + slug(w['word']), 'type': 'flashcard', 'word': w['word'], 'vi': w['vi'], 'img': w['img'], 'audio': w['audio']} for w in W]
-    vocab.append({'id': 'ma-1', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
-                  'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in names[:4]]})
-    vocab += [listen(1, names[4 % len(names)], names), listen(2, names[5 % len(names)], names)]
+    if GROUPS:  # nhiều từ theo nhóm: sơ đồ tư duy là phần giới thiệu, sau đó mỗi nhóm một bài nối + một bài nghe (không thẻ từ lặp lại)
+        vocab = []
+        for gi, gr in enumerate(GROUPS):
+            gw = [w['word'] for w in W if gr['id'] in w['tags']]
+            vocab.append({'id': f'ma-{gr["id"]}', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
+                          'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in gw[:4]]})
+        for gr in GROUPS:
+            gw = [w['word'] for w in W if gr['id'] in w['tags']]
+            vocab.append(listen(gr['id'], gw[4 + rnd.randrange(len(gw) - 4)] if len(gw) > 4 else gw[-1], names))
+    else:
+      vocab = [{'id': 'fc-' + slug(w['word']), 'type': 'flashcard', 'word': w['word'], 'vi': w['vi'], 'img': w['img'], 'audio': w['audio']} for w in W]
+    if not GROUPS:
+        vocab.append({'id': 'ma-1', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
+                      'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in names[:4]]})
+        if len(names) > 8:  # nhiều từ: thêm một bài nối và hai bài nghe
+            vocab.append({'id': 'ma-1b', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.',
+                          'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in names[4:8]]})
+        if len(names) > 8:
+            vocab += [listen(1, names[8], names), listen(2, names[len(names) - 1], names)]
+        else:
+            vocab += [listen(1, names[4 % len(names)], names), listen(2, names[5 % len(names)], names)]
 
     chant = [x.strip() for x in u['C'].split('/')]
     dialog = []
     for i, d in enumerate(u['D']):
         who, _, rest = d.partition(':')
         en, _, vi = rest.partition('=')
+        vi, _, img = vi.partition('=')  # tùy chọn: = hình minh họa câu thoại
         who, en = who.strip(), en.strip()
-        dialog.append({'who': who, 'text': en, 'vi': vi.strip(), 'audio': say(en, voice=who, name=f'd{i + 1}')})
+        dialog.append({'who': who, 'text': en, 'vi': vi.strip(), **({'img': img.strip()} if img.strip() else {}), 'audio': say(en, voice=who, name=f'd{i + 1}')})
+    scene = None
+    if u.get('T'):  # T: câu dẫn tình huống = nghĩa = hình
+        t_en, t_vi, t_img = [x.strip() for x in u['T'].split('=')]
+        scene = {'text': t_en, 'vi': t_vi, 'img': t_img, 'audio': say(t_en, voice='narrator', speed=0.8, name='scene')}
     talk = []
     for i, l in enumerate(u['L']):
         sent, right, wrong = [x.strip() for x in l.split('|')]
@@ -145,7 +179,8 @@ def build(g, u):
     k = 0
     for gi, key in enumerate(keys):
         other = keys[(gi + 1) % len(keys)]
-        for wi, (w, e) in enumerate(groups[key][:2]):
+        pick = groups[key][1:3] if (u.get('T') and gi and len(groups[key]) >= 3) else groups[key][:2]
+        for wi, (w, e) in enumerate(pick):
             k += 1
             o = groups[other][wi % len(groups[other])]
             opts = [(w, e), o]
@@ -168,7 +203,28 @@ def build(g, u):
         speak.append({'id': f'sp-{i + 1}', 'type': 'speak', 'img': img, 'audio': say(en, voice='narrator', name=f's{i + 1}'), 'say': en, 'promptVi': vi})
 
     game = []
-    for i, q in enumerate(u['G']):
+    for i, m in enumerate(u['M']):  # M: hàng trên quầy, cách nhau dấu phẩy | câu đơn = món+món ; câu đơn = món (trò đi chợ)
+        stall_s, _, orders_s = m.partition('|')
+        stall = [x.strip() for x in stall_s.split(',') if x.strip()]
+        orders = []
+        for j, od in enumerate(orders_s.split(';')):
+            sent, _, want = od.partition('=')
+            orders.append({'say': sent.strip(), 'audio': say(sent.strip(), voice='pu' if (i + j) % 2 == 0 else 'sam', name=f'm{i + 1}o{j + 1}'), 'want': [x.strip() for x in want.split('+')]})
+        mp = [x.strip() for x in u.get('MP', "Let's go shopping! | Nghe đơn hàng, chạm đúng hàng bỏ vào giỏ. | 🧑‍🌾 | 🧺").split('|')]
+        game.append({'id': f'sh-{i + 1}', 'type': 'shop', 'prompt': mp[0], 'promptVi': mp[1], 'seller': mp[2], 'basket': mp[3],
+                     'stall': [{'word': w, 'img': E[w], 'audio': A[w]} for w in stall], 'orders': orders})
+    for i, q in enumerate(u['Q'] if (u.get('T') and not u['M']) else []):  # Q: lời đề | ngăn 1 / ngăn 2 | hình:ngăn, ... (phân loại)
+        qq, bins, its = [x.strip() for x in q.split('|')]
+        game.append({'id': f'so-{i + 1}', 'type': 'sort', 'prompt': qq, 'promptVi': 'Chạm hình rồi chạm đúng ngăn.', 'audio': say(qq, voice='pu' if i % 2 == 0 else 'sam', name=f'q{i + 1}'),
+                     'bins': [b.strip() for b in bins.split('/')], 'items': [{'img': x.split(':')[0].strip(), 'bin': int(x.split(':')[1])} for x in its.split(',')]})
+    for i, q in enumerate([] if u['M'] else u['G']):
+        qq0, img0, ch0, ans0 = [x.strip() for x in q.split('|')]
+        if u.get('T') and not any(re.search(r'[A-Za-z]', c) for c in ch0.split('/')):  # bài dày: lựa chọn toàn hình → nghe câu rồi chọn hình
+            qq, img, ch, ans = qq0, img0, ch0, ans0
+            opts = [c.strip() for c in ch.split('/')]
+            game.append({'id': f'ga-{i + 1}', 'type': 'listen', 'prompt': 'Listen and choose.', 'promptVi': 'Nghe câu rồi chọn hình đúng.',
+                         'audio': say(qq, voice='pu' if i % 2 == 0 else 'sam', name=f'g{i + 1}'), 'choices': [{'img': o} for o in opts], 'answer': int(ans)})
+            continue
         qq, img, ch, ans = [x.strip() for x in q.split('|')]
         a = {'id': f'ga-{i + 1}', 'type': 'choice', 'prompt': qq, 'promptVi': 'Nghe, nhìn hình rồi chọn.',
              'audio': say(qq, voice='pu' if i % 2 == 0 else 'sam', name=f'g{i + 1}'), 'img': img,
@@ -176,21 +232,22 @@ def build(g, u):
         if not img:
             del a['img']
         game.append(a)
-    rest = names[4:] + names[:max(0, 4 - len(names[4:]))]
-    game.append({'id': 'ma-2', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.', 'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in rest[:4]]})
-    game.append(listen(3, names[rnd.randrange(len(names))], names))
+    rest = names[8:] + names[:max(0, 4 - len(names[8:]))] if len(names) > 8 else names[4:] + names[:max(0, 4 - len(names[4:]))]
+    if not u.get('T'):  # bài dày (có tình huống) bỏ nối + nghe lặp lại ở cuối, trò chơi chỉ dùng câu hỏi mới
+      game.append({'id': 'ma-2', 'type': 'match', 'prompt': 'Match.', 'promptVi': 'Nối hình với từ.', 'pairs': [{'left': {'img': E[w]}, 'right': w, 'audio': A[w]} for w in rest[:4]]})
+      game.append(listen(3, names[rnd.randrange(len(names))], names))
 
     steps = [
         {'kind': 'warmup', 'icon': '🎵', 'title': 'Chant', 'vi': 'Khởi động: hát nói',
-         'chant': {'audio': say('\n'.join(sound_line(x, snd) for x in chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g]), 'lines': chant}},
+         'chant': {'audio': say('\n'.join(sound_line(x, snd) for x in chant), speed=CHANT_SPEED[g], name='chant', pause=CHANT_PAUSE[g]), 'lines': chant, **({'imgs': [x.strip() for x in u['CI'].split('/')]} if u.get('CI') else {})}},
         {'kind': 'vocab', 'icon': '🃏', 'title': 'Words', 'vi': 'Từ vựng', 'activities': vocab},
-        {'kind': 'patterns', 'icon': '💬', 'title': 'Talk', 'vi': 'Mẫu câu', 'dialogue': dialog, 'activities': talk},
+        {'kind': 'patterns', 'icon': '💬', 'title': 'Talk', 'vi': 'Mẫu câu', **({'scene': scene} if scene else {}), 'dialogue': dialog, 'activities': talk},
         {'kind': 'phonics', 'icon': '🔤', 'title': 'Sounds', 'vi': ptitle, 'note': pnote, 'activities': phon},
         {'kind': 'speak', 'icon': '🎤', 'title': 'Speak', 'vi': 'Thử thách nói', 'activities': speak},
         {'kind': 'game', 'icon': '🎲', 'title': 'Game', 'vi': 'Trò chơi ôn tập', 'activities': game},
     ]
     lesson = {'id': f"{g}-u{u['n']}", 'strand': 'B', 'grade': g, 'unit': u['n'], 'title': u['title'], 'titleVi': u['vi'], 'emoji': u['emoji'],
-              'words': W, 'patterns': [x.strip() for x in u['P'].split('|')], 'review': u['R'], 'steps': steps}
+              'words': W, **({'groups': GROUPS} if GROUPS else {}), 'patterns': [x.strip() for x in u['P'].split('|')], 'review': u['R'], 'steps': steps}
     gnum = g[1]
     pack = {'id': pid, 'strand': 'B', 'level': g, 'title': f"Unit {u['n']} · {u['title']}", 'titleVi': f"Lớp {gnum} · Unit {u['n']} · {u['vi']}",
             'version': '0.1.0', 'sources': ['vk-self-001', 'kokoro-82m'], 'note': NOTE.format(g=gnum), 'tts': tts}

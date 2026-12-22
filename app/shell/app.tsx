@@ -1,4 +1,5 @@
 /** M14 · Ghép: app hoàn chỉnh. Thiết lập → chọn hồ sơ → bản đồ → các mảng học; Sổ liên lạc sau cổng PIN. */
+import { Hello } from '../modules/m19-cheer/greeting';
 import '../security/guard';
 import { render } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
@@ -24,6 +25,7 @@ import '../modules/m13-parent/book.css';
 import { startInsights } from '../modules/m16-insights';
 import { GiftRoom, GiftButton, startGifts } from '../modules/m17-gifts';
 import { AskMia } from '../modules/m18-tutor';
+import { PhonicsCorner, PhonicsLesson, PhonicsGate } from '../modules/m19-phonics';
 import { Labs } from './labs';
 import { About } from './about';
 import { SharePage } from './share';
@@ -34,7 +36,7 @@ import { OpenInBrowser, InAppBanner, IconTip } from './open-browser';
 import { usedToday, addUsed, grantExtra, overLimit } from './time';
 
 const base = import.meta.env.BASE_URL;
-const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/review/:grade/:k', '/math', '/library', '/library/:id', '/words', '/words/review', '/gifts', '/parent', '/labs', '/about', '/install', '/receive', '/share'];
+const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/phonics', '/phonics/:pack/:what', '/english/:grade', '/lesson/:pack', '/review/:grade/:k', '/math', '/library', '/library/:id', '/words', '/words/review', '/gifts', '/parent', '/labs', '/about', '/install', '/receive', '/share'];
 ROUTES.forEach((r) => addRoute(r, null, 'm14'));
 
 /** Cổng PIN mở 5 phút cho mỗi lần vào Sổ liên lạc. */
@@ -148,19 +150,25 @@ function App(p: { info: CoreInfo }) {
           <WorldMap child={c} onIsland={(d) => go(d.route)} onSwitch={() => go('/who')} />
           <div class="dock">
             <button class="btn star round" aria-label="Sổ từ vựng" onClick={() => go('/words')}>📒</button>
+            <button class="btn lime round" aria-label="Chữ cái và âm" onClick={() => go('/phonics')}>🔤</button>
             <GiftButton child={c} onOpen={() => go('/gifts')} />
           </div>
           <InstallNudge floating onGuide={() => go('/install')} />
+          <Hello child={c} onGo={go} />
         </div>
       ));
+    case '/phonics':
+      return needChild((c) => <PhonicsCorner child={c} onBack={() => go('/map')} onOpen={(pack, what) => go(`/phonics/${pack}/${what}`)} />);
+    case '/phonics/:pack/:what':
+      return needChild((c) => <PhonicsLesson child={c} packId={prm.pack} what={prm.what} onExit={() => back('/phonics')} />);
     case '/kinder':
       return needChild((c) => <KinderVillage child={c} onBack={() => go('/map')} onOpen={(pack, mode) => go(`/kinder/${pack}/${mode}`)} />);
     case '/kinder/:pack/:mode':
-      return needChild((c) => (prm.mode === 'listen' ? <KinderListen child={c} packId={prm.pack} onExit={() => back('/kinder')} /> : <><KinderLesson child={c} packId={prm.pack} onExit={() => back('/kinder')} /><AskMia pack={prm.pack} /></>));
+      return needChild((c) => (prm.mode === 'listen' ? <KinderListen child={c} packId={prm.pack} onExit={() => back('/kinder')} /> : <PhonicsGate child={c} onBack={() => back('/kinder')}><KinderLesson child={c} packId={prm.pack} onExit={() => back('/kinder')} /><AskMia pack={prm.pack} /></PhonicsGate>));
     case '/english/:grade':
       return needChild((c) => <UnitList child={c} grade={prm.grade as any} onBack={() => go('/map')} onOpen={(pack) => go(`/lesson/${pack}`)} />);
     case '/lesson/:pack':
-      return needChild((c) => <><LessonPlayer child={c} packId={prm.pack} onExit={() => back('/map')} /><AskMia pack={prm.pack} /></>);
+      return needChild((c) => (/^g[12]-/.test(prm.pack) ? <PhonicsGate child={c} onBack={() => back('/map')}><LessonPlayer child={c} packId={prm.pack} onExit={() => back('/map')} /><AskMia pack={prm.pack} /></PhonicsGate> : <><LessonPlayer child={c} packId={prm.pack} onExit={() => back('/map')} /><AskMia pack={prm.pack} /></>));
     case '/review/:grade/:k':
       return needChild((c) => <ReviewPlayer child={c} grade={prm.grade as any} k={+prm.k} onExit={() => back(`/english/${prm.grade}`)} />);
     case '/math':

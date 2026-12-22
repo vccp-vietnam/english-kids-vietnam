@@ -252,6 +252,7 @@ export function registerSfx(map: Record<string, string>) {
   }
 }
 export function setSfxEnabled(v: boolean) { sfxOn = v; }
+export const sfxEnabled = () => sfxOn;
 /** Phát tiếng động; chạm nhanh nhiều lần vẫn kêu đủ. */
 export function sfx(name: string) {
   if (!sfxOn || !sfxSrc[name]) return;

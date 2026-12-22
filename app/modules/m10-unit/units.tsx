@@ -26,8 +26,6 @@ export function UnitList(p: { child: Child; grade: Grade; onOpen: (packId: strin
   const mine = p.child.grade ?? p.child.level;
   const [g, setG0] = useState<Grade>(p.grade);
   useEffect(() => setG0(p.grade), [p.grade]);
-  // Đổi tab thì đổi luôn địa chỉ (#/english/g4), để vào bài rồi quay lại vẫn đúng lớp đang xem.
-  const setG = (x: Grade) => { setG0(x); navigate(`/english/${x}`, true); };
   const list = unitsOf(g);
   // Lớp 1–2 (16 Unit): Review sau Unit 4/8/12/16; lớp 3–5 (20 Unit): sau Unit 5/10/15/20.
   const revAt = list.length === 16 ? [4, 8, 12, 16] : REVIEW_AFTER;
@@ -36,13 +34,6 @@ export function UnitList(p: { child: Child; grade: Grade; onOpen: (packId: strin
       <div class="play-top">
         <button class="xbtn" aria-label="Quay lại" onClick={p.onBack}>←</button>
         <h2 style={{ flex: 1, fontSize: '24px', color: 'var(--glow)' }}>📘 {GRADE_EN[g]} · Units</h2>
-      </div>
-      <div class="rtabs" style={{ gridTemplateColumns: 'repeat(5, minmax(0, 1fr))' }}>
-        {TABS.map((x) => (
-          <button class={`${x === g ? 'on' : ''} ${x === mine ? 'mine' : ''}`} style={{ '--rc': 'var(--glow)' } as any} onClick={() => { Audio.sfx('cham'); setG(x); }}>
-            <span>{x === mine ? '⭐' : '📘'}</span><small>{GRADE_EN[x]}</small>
-          </button>
-        ))}
       </div>
       <p class="muted" style={{ textAlign: 'center', margin: 0 }}>Choose a unit! · Chọn bài con đang học trên lớp{g !== mine && mine !== 'k' ? (TABS.indexOf(g) > TABS.indexOf(mine) ? ' · Lớp trên: học vượt, có thể hơi khó' : ' · Lớp dưới: ôn lại bài cũ') : ''}</p>
       <div class="units">

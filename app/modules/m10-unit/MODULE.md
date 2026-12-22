@@ -25,7 +25,7 @@ Một bước có thể có phần mở đầu `chant` / `dialogue` / `story` (�
 
 ## Cách thử trên điện thoại
 1. Ô 1 → Unit 16 → làm lần lượt 6 bước. Bước Talk: nghe hết hội thoại, chọn Pu hoặc Lucky rồi nói lời của vai đó.
-2. Ô 2 bật micro → bước Speak dùng micro (Chrome Android / Safari iPhone); tắt → nút "I said it!".
+2. Ô 2 bật micro → bước Speak dùng micro (Chrome Android / Safari iPhone); tắt → nút 🎤 vẫn hiện (bé nói, không chấm).
 3. Xong → Phiếu kết quả; có nút "Em ôn bài này cùng thầy Mía" (M18).
 
 ## Nội dung đầy đủ (13/12)

@@ -8,53 +8,214 @@
  "emoji": "👷",
  "words": [
   {
-   "word": "actor",
-   "vi": "diễn viên",
-   "img": "🎭",
-   "audio": "audio/w-actor.mp3",
-   "tags": []
-  },
-  {
-   "word": "farmer",
-   "vi": "nông dân",
-   "img": "🧑‍🌾",
-   "audio": "audio/w-farmer.mp3",
-   "tags": []
-  },
-  {
    "word": "nurse",
-   "vi": "y tá",
+   "vi": "cô y tá",
    "img": "👩‍⚕️",
    "audio": "audio/w-nurse.mp3",
-   "tags": []
-  },
-  {
-   "word": "office worker",
-   "vi": "nhân viên văn phòng",
-   "img": "🧑‍💼",
-   "audio": "audio/w-office-worker.mp3",
-   "tags": []
+   "tags": [
+    "helpers"
+   ]
   },
   {
    "word": "police officer",
    "vi": "cảnh sát",
    "img": "👮",
    "audio": "audio/w-police-officer.mp3",
-   "tags": []
+   "tags": [
+    "helpers"
+   ]
   },
   {
    "word": "firefighter",
    "vi": "lính cứu hỏa",
    "img": "🧑‍🚒",
    "audio": "audio/w-firefighter.mp3",
-   "tags": []
+   "tags": [
+    "helpers"
+   ]
+  },
+  {
+   "word": "dentist",
+   "vi": "nha sĩ",
+   "img": "🦷",
+   "audio": "audio/w-dentist.mp3",
+   "tags": [
+    "helpers"
+   ]
+  },
+  {
+   "word": "vet",
+   "vi": "bác sĩ thú y",
+   "img": "🐶",
+   "audio": "audio/w-vet.mp3",
+   "tags": [
+    "helpers"
+   ]
+  },
+  {
+   "word": "farmer",
+   "vi": "bác nông dân",
+   "img": "🧑‍🌾",
+   "audio": "audio/w-farmer.mp3",
+   "tags": [
+    "make"
+   ]
+  },
+  {
+   "word": "chef",
+   "vi": "đầu bếp",
+   "img": "🧑‍🍳",
+   "audio": "audio/w-chef.mp3",
+   "tags": [
+    "make"
+   ]
+  },
+  {
+   "word": "baker",
+   "vi": "thợ làm bánh mì",
+   "img": "🍞",
+   "audio": "audio/w-baker.mp3",
+   "tags": [
+    "make"
+   ]
+  },
+  {
+   "word": "mechanic",
+   "vi": "thợ máy",
+   "img": "🧑‍🔧",
+   "audio": "audio/w-mechanic.mp3",
+   "tags": [
+    "make"
+   ]
+  },
+  {
+   "word": "builder",
+   "vi": "thợ xây",
+   "img": "👷",
+   "audio": "audio/w-builder.mp3",
+   "tags": [
+    "make"
+   ]
+  },
+  {
+   "word": "actor",
+   "vi": "diễn viên",
+   "img": "🎭",
+   "audio": "audio/w-actor.mp3",
+   "tags": [
+    "other"
+   ]
+  },
+  {
+   "word": "office worker",
+   "vi": "nhân viên văn phòng",
+   "img": "🧑‍💼",
+   "audio": "audio/w-office-worker.mp3",
+   "tags": [
+    "other"
+   ]
   },
   {
    "word": "pilot",
    "vi": "phi công",
    "img": "🧑‍✈️",
    "audio": "audio/w-pilot.mp3",
-   "tags": []
+   "tags": [
+    "other"
+   ]
+  },
+  {
+   "word": "bus driver",
+   "vi": "tài xế xe buýt",
+   "img": "🚌",
+   "audio": "audio/w-bus-driver.mp3",
+   "tags": [
+    "other"
+   ]
+  },
+  {
+   "word": "photographer",
+   "vi": "thợ chụp ảnh",
+   "img": "📷",
+   "audio": "audio/w-photographer.mp3",
+   "tags": [
+    "other"
+   ]
+  },
+  {
+   "word": "hospital",
+   "vi": "bệnh viện",
+   "img": "🏥",
+   "audio": "audio/w-hospital.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "farm",
+   "vi": "trang trại",
+   "img": "🌾",
+   "audio": "audio/w-farm.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "office",
+   "vi": "văn phòng",
+   "img": "🏢",
+   "audio": "audio/w-office.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "restaurant",
+   "vi": "nhà hàng",
+   "img": "🍽️",
+   "audio": "audio/w-restaurant.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "airport",
+   "vi": "sân bay",
+   "img": "🛫",
+   "audio": "audio/w-airport.mp3",
+   "tags": [
+    "places"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "helpers",
+   "name": "Helpers",
+   "vi": "Giúp mọi người",
+   "img": "🚑",
+   "audio": "audio/k-helpers.mp3"
+  },
+  {
+   "id": "make",
+   "name": "Make and fix",
+   "vi": "Làm và sửa",
+   "img": "🛠️",
+   "audio": "audio/k-make-and-fix.mp3"
+  },
+  {
+   "id": "other",
+   "name": "More jobs",
+   "vi": "Nghề khác",
+   "img": "💼",
+   "audio": "audio/k-more-jobs.mp3"
+  },
+  {
+   "id": "places",
+   "name": "Workplaces",
+   "vi": "Nơi làm việc",
+   "img": "🏢",
+   "audio": "audio/k-workplaces.mp3"
   }
  ],
  "patterns": [
@@ -75,6 +236,12 @@
      "He's a pilot, flying high!",
      "What does she do? What does she do?",
      "She's a nurse, so kind, oh my!"
+    ],
+    "imgs": [
+     "🧑‍✈️",
+     "🛫",
+     "👩‍⚕️",
+     "🏥"
     ]
    }
   },
@@ -85,63 +252,79 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-actor",
-     "type": "flashcard",
-     "word": "actor",
-     "vi": "diễn viên",
-     "img": "🎭",
-     "audio": "audio/w-actor.mp3"
+     "id": "ma-helpers",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👩‍⚕️"
+       },
+       "right": "nurse",
+       "audio": "audio/w-nurse.mp3"
+      },
+      {
+       "left": {
+        "img": "👮"
+       },
+       "right": "police officer",
+       "audio": "audio/w-police-officer.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🚒"
+       },
+       "right": "firefighter",
+       "audio": "audio/w-firefighter.mp3"
+      },
+      {
+       "left": {
+        "img": "🦷"
+       },
+       "right": "dentist",
+       "audio": "audio/w-dentist.mp3"
+      }
+     ]
     },
     {
-     "id": "fc-farmer",
-     "type": "flashcard",
-     "word": "farmer",
-     "vi": "nông dân",
-     "img": "🧑‍🌾",
-     "audio": "audio/w-farmer.mp3"
+     "id": "ma-make",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧑‍🌾"
+       },
+       "right": "farmer",
+       "audio": "audio/w-farmer.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🍳"
+       },
+       "right": "chef",
+       "audio": "audio/w-chef.mp3"
+      },
+      {
+       "left": {
+        "img": "🍞"
+       },
+       "right": "baker",
+       "audio": "audio/w-baker.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🔧"
+       },
+       "right": "mechanic",
+       "audio": "audio/w-mechanic.mp3"
+      }
+     ]
     },
     {
-     "id": "fc-nurse",
-     "type": "flashcard",
-     "word": "nurse",
-     "vi": "y tá",
-     "img": "👩‍⚕️",
-     "audio": "audio/w-nurse.mp3"
-    },
-    {
-     "id": "fc-office-worker",
-     "type": "flashcard",
-     "word": "office worker",
-     "vi": "nhân viên văn phòng",
-     "img": "🧑‍💼",
-     "audio": "audio/w-office-worker.mp3"
-    },
-    {
-     "id": "fc-police-officer",
-     "type": "flashcard",
-     "word": "police officer",
-     "vi": "cảnh sát",
-     "img": "👮",
-     "audio": "audio/w-police-officer.mp3"
-    },
-    {
-     "id": "fc-firefighter",
-     "type": "flashcard",
-     "word": "firefighter",
-     "vi": "lính cứu hỏa",
-     "img": "🧑‍🚒",
-     "audio": "audio/w-firefighter.mp3"
-    },
-    {
-     "id": "fc-pilot",
-     "type": "flashcard",
-     "word": "pilot",
-     "vi": "phi công",
-     "img": "🧑‍✈️",
-     "audio": "audio/w-pilot.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-other",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -155,64 +338,138 @@
       },
       {
        "left": {
-        "img": "🧑‍🌾"
-       },
-       "right": "farmer",
-       "audio": "audio/w-farmer.mp3"
-      },
-      {
-       "left": {
-        "img": "👩‍⚕️"
-       },
-       "right": "nurse",
-       "audio": "audio/w-nurse.mp3"
-      },
-      {
-       "left": {
         "img": "🧑‍💼"
        },
        "right": "office worker",
        "audio": "audio/w-office-worker.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍✈️"
+       },
+       "right": "pilot",
+       "audio": "audio/w-pilot.mp3"
+      },
+      {
+       "left": {
+        "img": "🚌"
+       },
+       "right": "bus driver",
+       "audio": "audio/w-bus-driver.mp3"
       }
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-places",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏥"
+       },
+       "right": "hospital",
+       "audio": "audio/w-hospital.mp3"
+      },
+      {
+       "left": {
+        "img": "🌾"
+       },
+       "right": "farm",
+       "audio": "audio/w-farm.mp3"
+      },
+      {
+       "left": {
+        "img": "🏢"
+       },
+       "right": "office",
+       "audio": "audio/w-office.mp3"
+      },
+      {
+       "left": {
+        "img": "🍽️"
+       },
+       "right": "restaurant",
+       "audio": "audio/w-restaurant.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-helpers",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-police-officer.mp3",
+     "audio": "audio/w-vet.mp3",
      "choices": [
       {
-       "img": "👮"
+       "img": "🦷"
+      },
+      {
+       "img": "🧑‍💼"
+      },
+      {
+       "img": "🐶"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-make",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-builder.mp3",
+     "choices": [
+      {
+       "img": "👷"
+      },
+      {
+       "img": "📷"
       },
       {
        "img": "🎭"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-other",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-photographer.mp3",
+     "choices": [
+      {
+       "img": "📷"
+      },
+      {
+       "img": "🧑‍🌾"
+      },
+      {
+       "img": "🛫"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-places",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-airport.mp3",
+     "choices": [
+      {
+       "img": "🛫"
+      },
+      {
+       "img": "🍞"
       },
       {
        "img": "👩‍⚕️"
       }
      ],
      "answer": 0
-    },
-    {
-     "id": "li-2",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-firefighter.mp3",
-     "choices": [
-      {
-       "img": "🧑‍✈️"
-      },
-      {
-       "img": "🧑‍🚒"
-      },
-      {
-       "img": "🧑‍💼"
-      }
-     ],
-     "answer": 1
     }
    ]
   },
@@ -221,45 +478,208 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky meet visitors on Career Day at school.",
+    "vi": "Pu và Lucky gặp các khách mời trong Ngày hội nghề nghiệp ở trường.",
+    "img": "🏫👷",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "pu",
-     "text": "What does your mother do, Lucky?",
-     "vi": "Mẹ Lucky làm nghề gì?",
+     "text": "Look! A firefighter and a police officer!",
+     "vi": "Nhìn kìa! Một lính cứu hỏa và một cảnh sát!",
+     "img": "🧑‍🚒👮",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "sam",
-     "text": "She's a nurse.",
-     "vi": "Mẹ mình là y tá.",
+     "text": "Wow! They visit our school today.",
+     "vi": "Ồ! Hôm nay các chú đến thăm trường mình.",
+     "img": "🏫",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "pu",
-     "text": "Where does she work?",
-     "vi": "Mẹ bạn làm việc ở đâu?",
+     "text": "What does your mother do, Lucky?",
+     "vi": "Lucky ơi, mẹ bạn làm nghề gì?",
+     "img": "👩",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "sam",
-     "text": "She works at a hospital.",
-     "vi": "Mẹ mình làm ở bệnh viện.",
+     "text": "She's a nurse. She works at a hospital.",
+     "vi": "Mẹ mình là y tá. Mẹ làm ở bệnh viện.",
+     "img": "👩‍⚕️🏥",
      "audio": "audio/d4.mp3"
     },
     {
      "who": "sam",
      "text": "What does your father do?",
      "vi": "Bố bạn làm nghề gì?",
+     "img": "👨",
      "audio": "audio/d5.mp3"
     },
     {
      "who": "pu",
      "text": "He's a farmer. He works on a farm.",
      "vi": "Bố mình là nông dân. Bố làm ở trang trại.",
+     "img": "🧑‍🌾🌾",
      "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "My uncle is a chef in a restaurant.",
+     "vi": "Chú mình là đầu bếp ở một nhà hàng.",
+     "img": "🧑‍🍳🍽️",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "My aunt is a pilot at the airport.",
+     "vi": "Dì mình là phi công ở sân bay.",
+     "img": "🧑‍✈️🛫",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Is your brother an actor?",
+     "vi": "Anh bạn là diễn viên à?",
+     "img": "🎭",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "No, he's an office worker. He works in an office.",
+     "vi": "Không, anh mình là nhân viên văn phòng. Anh làm ở văn phòng.",
+     "img": "🧑‍💼🏢",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Our dentist is very kind.",
+     "vi": "Nha sĩ của nhà mình rất tốt bụng.",
+     "img": "🦷",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Our vet helps sick dogs.",
+     "vi": "Bác sĩ thú y giúp những chú chó bị ốm.",
+     "img": "🐶",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "The bus driver and the baker live on my street.",
+     "vi": "Bác tài xế xe buýt và bác thợ bánh mì sống ở phố mình.",
+     "img": "🚌🍞",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "My cousin is a builder.",
+     "vi": "Anh họ mình là thợ xây.",
+     "img": "👷",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🌾"
+      },
+      {
+       "img": "🧑‍🍳"
+      },
+      {
+       "img": "🧑‍🔧"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🏢"
+      },
+      {
+       "img": "🏥"
+      },
+      {
+       "img": "🛫"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🌾"
+      },
+      {
+       "img": "🧑‍🔧"
+      },
+      {
+       "img": "👷"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🚑"
+      },
+      {
+       "img": "🚌"
+      },
+      {
+       "img": "🚒"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🥕"
+      },
+      {
+       "img": "🍞"
+      },
+      {
+       "img": "🍕"
+      }
+     ],
+     "answer": 1
+    },
     {
      "id": "or-1",
      "type": "order",
@@ -269,7 +689,7 @@
       "What",
       "does",
       "your",
-      "father",
+      "neighbor",
       "do?"
      ]
     },
@@ -279,11 +699,24 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "She",
+      "He",
       "works",
       "in",
-      "an",
-      "office."
+      "a",
+      "restaurant."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "My",
+      "aunt",
+      "is",
+      "a",
+      "photographer."
      ]
     },
     {
@@ -292,10 +725,10 @@
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
      "img": "🧑‍🚒",
-     "sentence": "He's a ___.",
+     "sentence": "A ___ puts out fires.",
      "choices": [
       "firefighter",
-      "farmer"
+      "pilot"
      ],
      "answer": 0
     },
@@ -305,10 +738,23 @@
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
      "img": "🏥",
-     "sentence": "She works ___ a hospital.",
+     "sentence": "The nurse works at the ___.",
      "choices": [
-      "at",
-      "on"
+      "hospital",
+      "farm"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "📷",
+     "sentence": "My uncle is a ___.",
+     "choices": [
+      "photographer",
+      "builder"
      ],
      "answer": 0
     }
@@ -347,48 +793,48 @@
      "audio": "audio/p-helps.mp3",
      "choices": [
       {
-       "img": "⚽",
-       "text": "plays"
-      },
-      {
        "img": "🤝",
        "text": "helps"
+      },
+      {
+       "img": "⚽",
+       "text": "plays"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-does.mp3",
+     "audio": "audio/p-plays.mp3",
      "choices": [
+      {
+       "img": "⚽",
+       "text": "plays"
+      },
       {
        "img": "💼",
        "text": "works"
-      },
-      {
-       "img": "❓",
-       "text": "does"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-plays.mp3",
+     "audio": "audio/p-lives.mp3",
      "choices": [
       {
        "img": "🤝",
        "text": "helps"
       },
       {
-       "img": "⚽",
-       "text": "plays"
+       "img": "🏠",
+       "text": "lives"
       }
      ],
      "answer": 1
@@ -424,32 +870,48 @@
      "type": "speak",
      "img": "👨",
      "audio": "audio/s1.mp3",
-     "say": "What does your father do?",
-     "promptVi": "Hỏi: Bố bạn làm nghề gì?"
+     "say": "What does your uncle do?",
+     "promptVi": "Hỏi: Chú của bạn làm nghề gì?"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "👮",
+     "img": "🧑‍🔧",
      "audio": "audio/s2.mp3",
-     "say": "He's a police officer.",
-     "promptVi": "Trả lời: Bố mình là cảnh sát"
+     "say": "He's a mechanic.",
+     "promptVi": "Trả lời: Chú ấy là thợ máy"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🏢",
+     "img": "👩‍⚕️",
      "audio": "audio/s3.mp3",
-     "say": "Where does she work?",
-     "promptVi": "Hỏi: Cô ấy làm ở đâu?"
+     "say": "Where does a nurse work?",
+     "promptVi": "Hỏi: Y tá làm việc ở đâu?"
     },
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "🧑‍💼",
+     "img": "🏥",
      "audio": "audio/s4.mp3",
-     "say": "She works in an office.",
-     "promptVi": "Trả lời: Cô ấy làm ở văn phòng"
+     "say": "She works at the hospital near my house.",
+     "promptVi": "Trả lời: Cô ấy làm ở bệnh viện gần nhà mình"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "👮",
+     "audio": "audio/s5.mp3",
+     "say": "My Dad is a police officer.",
+     "promptVi": "Nói: Bố mình là cảnh sát"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🐶",
+     "audio": "audio/s6.mp3",
+     "say": "I want to be a vet.",
+     "promptVi": "Nói: Mình muốn trở thành bác sĩ thú y"
     }
    ]
   },
@@ -460,93 +922,168 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "Where does a farmer work?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "🧑‍🌾",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Career fair! Put the cards at the booths.",
+     "promptVi": "Hội chợ nghề nghiệp! Đặt thẻ vào các gian hàng nào.",
+     "seller": "🧑‍🏫",
+     "basket": "🎪",
+     "stall": [
       {
-       "text": "On a farm."
+       "word": "nurse",
+       "img": "👩‍⚕️",
+       "audio": "audio/w-nurse.mp3"
       },
       {
-       "text": "In a hospital."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "What does she do?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "👩‍✈️",
-     "choices": [
-      {
-       "text": "She's a pilot."
-      },
-      {
-       "text": "She's an actor."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "👮"
-       },
-       "right": "police officer",
+       "word": "police officer",
+       "img": "👮",
        "audio": "audio/w-police-officer.mp3"
       },
       {
-       "left": {
-        "img": "🧑‍🚒"
-       },
-       "right": "firefighter",
+       "word": "firefighter",
+       "img": "🧑‍🚒",
        "audio": "audio/w-firefighter.mp3"
       },
       {
-       "left": {
-        "img": "🧑‍✈️"
-       },
-       "right": "pilot",
-       "audio": "audio/w-pilot.mp3"
+       "word": "dentist",
+       "img": "🦷",
+       "audio": "audio/w-dentist.mp3"
       },
       {
-       "left": {
-        "img": "🎭"
-       },
-       "right": "actor",
-       "audio": "audio/w-actor.mp3"
+       "word": "vet",
+       "img": "🐶",
+       "audio": "audio/w-vet.mp3"
+      },
+      {
+       "word": "farmer",
+       "img": "🧑‍🌾",
+       "audio": "audio/w-farmer.mp3"
+      },
+      {
+       "word": "chef",
+       "img": "🧑‍🍳",
+       "audio": "audio/w-chef.mp3"
+      },
+      {
+       "word": "baker",
+       "img": "🍞",
+       "audio": "audio/w-baker.mp3"
+      },
+      {
+       "word": "mechanic",
+       "img": "🧑‍🔧",
+       "audio": "audio/w-mechanic.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "A firefighter and a police officer keep us safe.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "firefighter",
+        "police officer"
+       ]
+      },
+      {
+       "say": "The mechanic fixes the farmer's truck.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "mechanic",
+        "farmer"
+       ]
+      },
+      {
+       "say": "A nurse, vet and dentist help us.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "nurse",
+        "vet",
+        "dentist"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-office-worker.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Career fair! Put the cards at the booths.",
+     "promptVi": "Hội chợ nghề nghiệp! Đặt thẻ vào các gian hàng nào.",
+     "seller": "🧑‍🏫",
+     "basket": "🎪",
+     "stall": [
       {
-       "img": "🧑‍🚒"
+       "word": "builder",
+       "img": "👷",
+       "audio": "audio/w-builder.mp3"
       },
       {
-       "img": "🧑‍💼"
+       "word": "actor",
+       "img": "🎭",
+       "audio": "audio/w-actor.mp3"
       },
       {
-       "img": "👩‍⚕️"
+       "word": "office worker",
+       "img": "🧑‍💼",
+       "audio": "audio/w-office-worker.mp3"
+      },
+      {
+       "word": "pilot",
+       "img": "🧑‍✈️",
+       "audio": "audio/w-pilot.mp3"
+      },
+      {
+       "word": "bus driver",
+       "img": "🚌",
+       "audio": "audio/w-bus-driver.mp3"
+      },
+      {
+       "word": "photographer",
+       "img": "📷",
+       "audio": "audio/w-photographer.mp3"
+      },
+      {
+       "word": "hospital",
+       "img": "🏥",
+       "audio": "audio/w-hospital.mp3"
+      },
+      {
+       "word": "restaurant",
+       "img": "🍽️",
+       "audio": "audio/w-restaurant.mp3"
+      },
+      {
+       "word": "airport",
+       "img": "🛫",
+       "audio": "audio/w-airport.mp3"
       }
      ],
-     "answer": 1
+     "orders": [
+      {
+       "say": "The pilot works at the airport.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "pilot",
+        "airport"
+       ]
+      },
+      {
+       "say": "The photographer takes pictures of the actor.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "photographer",
+        "actor"
+       ]
+      },
+      {
+       "say": "A bus driver takes office workers to the hospital.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "bus driver",
+        "office worker",
+        "hospital"
+       ]
+      }
+     ]
     }
    ]
   }

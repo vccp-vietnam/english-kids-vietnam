@@ -1,6 +1,11 @@
 /** Trình chạy bài 7 bước (M10): bảng bước, từng bước (hát nói, hội thoại + nhập vai, đoạn đề, hoạt động M6), phiếu kết quả. */
+import { Reward } from '../m19-cheer/fx';
+import { currentChildId } from '../m07-profiles';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import * as Audio from '../m02-audio';
+import { chantLineAt } from './player-util';
+import { ChantPics, MindMapView, Img, chantImages, sayAlong } from './lively';
+import { PhonicsStep } from '../m19-phonics';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
 import { Runner, finishLesson, saveStep, getProgress, summarize, type ActivityResult, type Media } from '../m06-games';
 import type { Child } from '../m07-profiles';
@@ -17,23 +22,20 @@ export const AI_TUTOR_URL = TUTOR_URL;
 export async function loadLesson(packId: string): Promise<{ pack: PackInfo; lesson: Lesson7 }> {
   const pack = (await listPacks()).find((p) => p.id === packId);
   if (!pack) throw new Error('Chưa có gói ' + packId);
-  return { pack, lesson: await readJson<Lesson7>(pack, 'lesson.json') };
+  const lesson = await readJson<Lesson7>(pack, 'lesson.json');
+  // Lớp 1–2: bước âm của Unit thành bước "Chữ & âm" dùng bộ phonics chung (xem StepRun)
+  if (lesson.strand === 'B' && (lesson.grade === 'g1' || lesson.grade === 'g2'))
+    lesson.steps = lesson.steps.map((x) => (x.kind === 'phonics' ? { ...x, title: 'Letters & Sounds', vi: 'Chữ & âm', note: `${x.note ?? ''} Sau đó ôn các âm bé đã học (âm hay sai quay lại thường xuyên).`.trim() } : x));
+  return { pack, lesson };
 }
 
-/** Dòng đang đọc: chia thời lượng clip theo độ dài từng dòng (mỗi dòng còn có quãng nghỉ cố định). */
-export function chantLineAt(lines: string[], t: number, d: number): number {
-  if (!d) return -1;
-  const w = lines.map((l) => l.length + 12);
-  const total = w.reduce((a, b) => a + b, 0);
-  let acc = 0;
-  for (let i = 0; i < w.length; i++) { acc += w[i]; if (t / d <= acc / total) return i; }
-  return lines.length - 1;
-}
+export { chantLineAt };
 
-function ChantView(p: { chant: NonNullable<Step['chant']>; resolve: (m: Media) => string; onDone: () => void; onExit: () => void }) {
+function ChantView(p: { chant: NonNullable<Step['chant']>; words?: Lesson7['words']; resolve: (m: Media) => string; onDone: () => void; onExit: () => void }) {
   const [on, setOn] = useState(false);
   const [cur, setCur] = useState(-1);
-  const play = async () => { setOn(true); try { await Audio.playClip(p.resolve(p.chant.audio)); } catch {} setOn(false); setCur(-1); };
+  const run = useRef(0);
+  const play = async () => { const id = ++run.current; setOn(true); try { await Audio.playClip(p.resolve(p.chant.audio)); } catch {} if (run.current === id) { setOn(false); setCur(-1); } };
   useEffect(() => { play(); }, []);
   useEffect(() => {
     if (!on) return;
@@ -42,32 +44,38 @@ function ChantView(p: { chant: NonNullable<Step['chant']>; resolve: (m: Media) =
   }, [on]);
   return (
     <div class="play">
-      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">Đọc theo từng dòng nhé!</span></div>
+      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">Nghe, rồi đọc theo từng dòng nhé!</span></div>
       <div class="glass" style={{ padding: '20px', borderRadius: '28px', textAlign: 'center' }}>
-        <div style={{ fontSize: '64px' }} class={on ? 'mv-waddle' : ''}>🎵</div>
+        <ChantPics lines={p.chant.lines} imgs={chantImages(p.chant, p.words)} cur={cur} resolve={p.resolve} />
         {p.chant.lines.map((l, i) => <p class={`chant-line${i === cur ? ' now' : ''}`}>{l}</p>)}
       </div>
       <div class="row" style={{ justifyContent: 'center' }}>
         <button class="btn" onClick={play}>🔁 Again</button>
-        <button class="btn lime" onClick={() => { Audio.sfx('sao'); p.onDone(); }}>Next ➜</button>
+        <button class="btn lime" onClick={() => { run.current++; Audio.stopClip(); Audio.sfx('sao'); p.onDone(); }}>Next ➜</button>
       </div>
     </div>
   );
 }
 
-function DialogueView(p: { lines: Line[]; resolve: (m: Media) => string; onRole: (r: 'pu' | 'sam') => void; onExit: () => void }) {
+function DialogueView(p: { lines: Line[]; scene?: Step['scene']; resolve: (m: Media) => string; onRole: (r: 'pu' | 'sam') => void; onExit: () => void }) {
   const [n, setN] = useState(1);
   const box = useRef<HTMLDivElement>(null);
   const hear = (l: Line) => l.audio && Audio.playClip(p.resolve(l.audio)).catch(() => {});
-  useEffect(() => { hear(p.lines[n - 1]); box.current?.lastElementChild?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, [n]);
+  useEffect(() => { if (p.scene?.audio && n === 1) Audio.playClip(p.resolve(p.scene.audio)).then(() => { hear(p.lines[0]); }).catch(() => { hear(p.lines[0]); }); else hear(p.lines[n - 1]); box.current?.lastElementChild?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, [n]);
   return (
     <div class="play">
       <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">Chạm câu để nghe lại · nghĩa tiếng Việt ở dưới</span></div>
+      {p.scene && (
+        <div class="scene" onClick={() => p.scene!.audio && Audio.playClip(p.resolve(p.scene!.audio)).catch(() => {})}>
+          {p.scene.img && <span class="scene-i"><Img m={p.scene.img} resolve={p.resolve} /></span>}
+          <div><b>{p.scene.text}</b>{p.scene.vi && <small>{p.scene.vi}</small>}</div>
+        </div>
+      )}
       <div class="chat" ref={box}>
         {p.lines.slice(0, n).map((l) => (
           <div class={`bub ${l.who}`} onClick={() => hear(l)}>
             <img src={`${base}img/${l.who}.svg`} alt={l.who === 'pu' ? 'Pu' : 'Lucky'} />
-            <div><b>{l.text}</b>{l.vi && <small>{l.vi}</small>}</div>
+            <div>{l.img && <span class="bub-i"><Img m={l.img} resolve={p.resolve} /></span>}<b>{l.text}</b>{l.vi && <small>{l.vi}</small>}</div>
           </div>
         ))}
       </div>
@@ -107,17 +115,33 @@ function StoryView(p: { story: NonNullable<Step['story']>; resolve: (m: Media) =
   );
 }
 
+/** Bước "Chữ & âm" lớp 1–2: phần 1 âm riêng của Unit theo sách (Runner), phần 2 ôn phonics theo chặng của bé (hộp nhớ). */
+function UnitSounds(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Media) => string; onFinish: (r: ActivityResult[], score: number) => void; onExit: () => void }) {
+  const [part, setPart] = useState<'unit' | 'review'>(p.step.activities?.length ? 'unit' : 'review');
+  const got = useRef<{ r: ActivityResult[]; score: number } | null>(null);
+  if (part === 'unit')
+    return (
+      <Runner activities={p.step.activities!} level={levelOf(p.lesson.grade)} showText={showTextOf(p.lesson.grade)} resolve={p.resolve} title={p.step.vi} guide="pu" onExit={p.onExit}
+        onFinish={(r) => { got.current = { r: r.results, score: r.score }; setPart('review'); }} />
+    );
+  return <PhonicsStep child={p.child} onExit={p.onExit} onFinish={(r, score) => { const g = got.current; p.onFinish([...(g?.r ?? []), ...r], g ? (g.score + (r.length ? score : g.score)) / 2 : score); }} />;
+}
+
 /** Chạy một bước: phần mở đầu (chant / hội thoại / đề) rồi các hoạt động. */
 function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Media) => string; onFinish: (r: ActivityResult[], score: number) => void; onExit: () => void }) {
   useEffect(() => () => Audio.stopClip(), []); // rời bước/màn hình: ngắt tiếng đang đọc
   const s = p.step;
-  const [stage, setStage] = useState<'intro' | 'acts'>(s.chant || s.dialogue || s.story ? 'intro' : 'acts');
+  // Lớp 1–2: bước "Chữ & âm" dùng bộ phonics chung (âm sạch, ôn theo hộp nhớ), không dùng bài âm riêng của Unit
+  if (s.kind === 'phonics' && p.lesson.strand === 'B' && (p.lesson.grade === 'g1' || p.lesson.grade === 'g2')) return <UnitSounds {...p} />;
+  const isMind = s.kind === 'vocab' && (p.lesson.words?.length ?? 0) >= 3;
+  const [stage, setStage] = useState<'intro' | 'acts'>(s.chant || s.dialogue || s.story || isMind ? 'intro' : 'acts');
   const [extra, setExtra] = useState<any[]>([]);
   const acts = [...extra, ...(s.activities ?? [])];
   const finish = (r: ActivityResult[], score: number) => p.onFinish(r, score);
   if (stage === 'intro') {
-    if (s.chant) return <ChantView chant={s.chant} resolve={p.resolve} onExit={p.onExit} onDone={() => (acts.length ? setStage('acts') : finish([], 1))} />;
-    if (s.dialogue) return <DialogueView lines={s.dialogue} resolve={p.resolve} onExit={p.onExit} onRole={(r) => { setExtra(rolePlay(s.dialogue!, r)); setStage('acts'); }} />;
+    if (s.chant) return <ChantView chant={s.chant} words={p.lesson.words} resolve={p.resolve} onExit={p.onExit} onDone={() => { const sa = sayAlong(s.chant!.lines, 'c', 3, chantImages(s.chant!, p.lesson.words)); if (!acts.length && sa.length) setExtra(sa); acts.length || sa.length ? setStage('acts') : finish([], 1); }} />;
+    if (s.dialogue) return <DialogueView lines={s.dialogue} scene={s.scene} resolve={p.resolve} onExit={p.onExit} onRole={(r) => { setExtra(rolePlay(s.dialogue!, r)); setStage('acts'); }} />;
+    if (isMind && !s.chant && !s.dialogue && !s.story) return <MindMapView lesson={p.lesson} resolve={p.resolve} onExit={p.onExit} onDone={() => setStage('acts')} />;
     if (s.story) return <StoryView story={s.story} resolve={p.resolve} onExit={p.onExit} onDone={() => setStage('acts')} />;
   }
   setTutorStep(s.kind);
@@ -138,6 +162,7 @@ export function ResultCard(p: { lesson: Lesson7; stars: 1 | 2 | 3; scores: Recor
         <img class="mascot" src={`${base}img/${p.lesson.strand === 'C' ? 'sam' : 'pu'}.svg`} alt="" />
         <h2 style={{ fontSize: '34px', color: 'var(--glow)' }}>{praise}</h2>
         <div class="stars">{[1, 2, 3].map((k) => <i class={k <= p.stars ? '' : 'off'} style={{ animationDelay: `${k * 0.2}s` }}>⭐</i>)}</div>
+        <Reward childId={currentChildId()} stars={p.stars} big />
       </div>
       <div class="glass" style={{ padding: '14px 16px', borderRadius: '22px' }}>
         {p.lesson.steps.map((s) => (

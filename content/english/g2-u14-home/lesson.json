@@ -12,42 +12,253 @@
    "vi": "phòng khách",
    "img": "📺",
    "audio": "audio/w-living-room.mp3",
-   "tags": []
+   "tags": [
+    "rooms"
+   ]
   },
   {
    "word": "kitchen",
-   "vi": "nhà bếp",
+   "vi": "phòng bếp",
    "img": "🍳",
    "audio": "audio/w-kitchen.mp3",
-   "tags": []
+   "tags": [
+    "rooms"
+   ]
   },
   {
    "word": "bedroom",
    "vi": "phòng ngủ",
    "img": "🛏️",
    "audio": "audio/w-bedroom.mp3",
-   "tags": []
+   "tags": [
+    "rooms"
+   ]
   },
   {
    "word": "bathroom",
    "vi": "phòng tắm",
    "img": "🛁",
    "audio": "audio/w-bathroom.mp3",
-   "tags": []
+   "tags": [
+    "rooms"
+   ]
+  },
+  {
+   "word": "garage",
+   "vi": "nhà để xe",
+   "img": "🚗",
+   "audio": "audio/w-garage.mp3",
+   "tags": [
+    "rooms"
+   ]
+  },
+  {
+   "word": "toilet",
+   "vi": "nhà vệ sinh",
+   "img": "🚽",
+   "audio": "audio/w-toilet.mp3",
+   "tags": [
+    "rooms"
+   ]
   },
   {
    "word": "sofa",
    "vi": "ghế sô-pha",
    "img": "🛋️",
    "audio": "audio/w-sofa.mp3",
-   "tags": []
+   "tags": [
+    "living"
+   ]
+  },
+  {
+   "word": "picture",
+   "vi": "bức tranh",
+   "img": "🖼️",
+   "audio": "audio/w-picture.mp3",
+   "tags": [
+    "living"
+   ]
+  },
+  {
+   "word": "plant",
+   "vi": "cây cảnh",
+   "img": "🪴",
+   "audio": "audio/w-plant.mp3",
+   "tags": [
+    "living"
+   ]
+  },
+  {
+   "word": "light",
+   "vi": "bóng đèn",
+   "img": "💡",
+   "audio": "audio/w-light.mp3",
+   "tags": [
+    "living"
+   ]
+  },
+  {
+   "word": "bookshelf",
+   "vi": "giá sách",
+   "img": "📚",
+   "audio": "audio/w-bookshelf.mp3",
+   "tags": [
+    "living"
+   ]
+  },
+  {
+   "word": "toy",
+   "vi": "đồ chơi",
+   "img": "🧸",
+   "audio": "audio/w-toy.mp3",
+   "tags": [
+    "living"
+   ]
+  },
+  {
+   "word": "knife",
+   "vi": "con dao",
+   "img": "🔪",
+   "audio": "audio/w-knife.mp3",
+   "tags": [
+    "chore"
+   ]
+  },
+  {
+   "word": "dishes",
+   "vi": "bát đĩa",
+   "img": "🍽️",
+   "audio": "audio/w-dishes.mp3",
+   "tags": [
+    "chore"
+   ]
+  },
+  {
+   "word": "wastebasket",
+   "vi": "thùng rác",
+   "img": "🗑️",
+   "audio": "audio/w-wastebasket.mp3",
+   "tags": [
+    "chore"
+   ]
+  },
+  {
+   "word": "broom",
+   "vi": "cái chổi",
+   "img": "🧹",
+   "audio": "audio/w-broom.mp3",
+   "tags": [
+    "chore"
+   ]
+  },
+  {
+   "word": "laundry",
+   "vi": "đồ giặt",
+   "img": "🧺",
+   "audio": "audio/w-laundry.mp3",
+   "tags": [
+    "chore"
+   ]
+  },
+  {
+   "word": "soap",
+   "vi": "xà phòng",
+   "img": "🧼",
+   "audio": "audio/w-soap.mp3",
+   "tags": [
+    "chore"
+   ]
+  },
+  {
+   "word": "toothbrush",
+   "vi": "bàn chải đánh răng",
+   "img": "🪥",
+   "audio": "audio/w-toothbrush.mp3",
+   "tags": [
+    "bath"
+   ]
+  },
+  {
+   "word": "lotion",
+   "vi": "kem dưỡng da",
+   "img": "🧴",
+   "audio": "audio/w-lotion.mp3",
+   "tags": [
+    "bath"
+   ]
+  },
+  {
+   "word": "toilet paper",
+   "vi": "giấy vệ sinh",
+   "img": "🧻",
+   "audio": "audio/w-toilet-paper.mp3",
+   "tags": [
+    "bath"
+   ]
+  },
+  {
+   "word": "alarm clock",
+   "vi": "đồng hồ báo thức",
+   "img": "⏰",
+   "audio": "audio/w-alarm-clock.mp3",
+   "tags": [
+    "bath"
+   ]
+  },
+  {
+   "word": "doorbell",
+   "vi": "chuông cửa",
+   "img": "🔔",
+   "audio": "audio/w-doorbell.mp3",
+   "tags": [
+    "bath"
+   ]
+  },
+  {
+   "word": "mailbox",
+   "vi": "hộp thư",
+   "img": "📬",
+   "audio": "audio/w-mailbox.mp3",
+   "tags": [
+    "bath"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "rooms",
+   "name": "Rooms",
+   "vi": "Các phòng trong nhà",
+   "img": "🏡",
+   "audio": "audio/k-rooms.mp3"
+  },
+  {
+   "id": "living",
+   "name": "Living room",
+   "vi": "Đồ trong phòng khách",
+   "img": "🪟",
+   "audio": "audio/k-living-room.mp3"
+  },
+  {
+   "id": "chore",
+   "name": "Chores",
+   "vi": "Việc nhà",
+   "img": "🧽",
+   "audio": "audio/k-chores.mp3"
+  },
+  {
+   "id": "bath",
+   "name": "Bath and door",
+   "vi": "Đồ phòng tắm, cửa",
+   "img": "🚪",
+   "audio": "audio/k-bath-and-door.mp3"
   }
  ],
  "patterns": [
   "Where's ___? – He's / She's in the ___.",
   "This is my ___."
  ],
- "review": "Chơi trốn tìm, hỏi \"Where's Dad?\" để con nói \"He's in the kitchen!\".",
+ "review": "Chơi trốn tìm trong nhà, hỏi \"Where's Dad?\" để con đáp \"He's in the kitchen!\". Dẫn con đi từng phòng, chỉ đồ vật và nói \"This is my bedroom / sofa / toy.\"",
  "steps": [
   {
    "kind": "warmup",
@@ -57,10 +268,16 @@
    "chant": {
     "audio": "audio/chant.mp3",
     "lines": [
-     "Where's Mum? In the kitchen!",
+     "Where's Mom? In the kitchen!",
      "Where's Dad? On the sofa, sitting!",
      "Living room, bedroom, bathroom too!",
      "At home, at home, me and you!"
+    ],
+    "imgs": [
+     "🍳",
+     "🛋️",
+     "🛁",
+     "🏠"
     ]
    }
   },
@@ -71,47 +288,7 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-living-room",
-     "type": "flashcard",
-     "word": "living room",
-     "vi": "phòng khách",
-     "img": "📺",
-     "audio": "audio/w-living-room.mp3"
-    },
-    {
-     "id": "fc-kitchen",
-     "type": "flashcard",
-     "word": "kitchen",
-     "vi": "nhà bếp",
-     "img": "🍳",
-     "audio": "audio/w-kitchen.mp3"
-    },
-    {
-     "id": "fc-bedroom",
-     "type": "flashcard",
-     "word": "bedroom",
-     "vi": "phòng ngủ",
-     "img": "🛏️",
-     "audio": "audio/w-bedroom.mp3"
-    },
-    {
-     "id": "fc-bathroom",
-     "type": "flashcard",
-     "word": "bathroom",
-     "vi": "phòng tắm",
-     "img": "🛁",
-     "audio": "audio/w-bathroom.mp3"
-    },
-    {
-     "id": "fc-sofa",
-     "type": "flashcard",
-     "word": "sofa",
-     "vi": "ghế sô-pha",
-     "img": "🛋️",
-     "audio": "audio/w-sofa.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-rooms",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -147,39 +324,185 @@
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-living",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🛋️"
+       },
+       "right": "sofa",
+       "audio": "audio/w-sofa.mp3"
+      },
+      {
+       "left": {
+        "img": "🖼️"
+       },
+       "right": "picture",
+       "audio": "audio/w-picture.mp3"
+      },
+      {
+       "left": {
+        "img": "🪴"
+       },
+       "right": "plant",
+       "audio": "audio/w-plant.mp3"
+      },
+      {
+       "left": {
+        "img": "💡"
+       },
+       "right": "light",
+       "audio": "audio/w-light.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-chore",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🔪"
+       },
+       "right": "knife",
+       "audio": "audio/w-knife.mp3"
+      },
+      {
+       "left": {
+        "img": "🍽️"
+       },
+       "right": "dishes",
+       "audio": "audio/w-dishes.mp3"
+      },
+      {
+       "left": {
+        "img": "🗑️"
+       },
+       "right": "wastebasket",
+       "audio": "audio/w-wastebasket.mp3"
+      },
+      {
+       "left": {
+        "img": "🧹"
+       },
+       "right": "broom",
+       "audio": "audio/w-broom.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-bath",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🪥"
+       },
+       "right": "toothbrush",
+       "audio": "audio/w-toothbrush.mp3"
+      },
+      {
+       "left": {
+        "img": "🧴"
+       },
+       "right": "lotion",
+       "audio": "audio/w-lotion.mp3"
+      },
+      {
+       "left": {
+        "img": "🧻"
+       },
+       "right": "toilet paper",
+       "audio": "audio/w-toilet-paper.mp3"
+      },
+      {
+       "left": {
+        "img": "⏰"
+       },
+       "right": "alarm clock",
+       "audio": "audio/w-alarm-clock.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-rooms",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-sofa.mp3",
+     "audio": "audio/w-toilet.mp3",
      "choices": [
       {
-       "img": "🛋️"
+       "img": "📚"
       },
       {
-       "img": "🛏️"
+       "img": "🧺"
       },
       {
-       "img": "📺"
+       "img": "🚽"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-living",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-bookshelf.mp3",
+     "choices": [
+      {
+       "img": "📚"
+      },
+      {
+       "img": "🧸"
+      },
+      {
+       "img": "💡"
       }
      ],
      "answer": 0
     },
     {
-     "id": "li-2",
+     "id": "li-chore",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-living-room.mp3",
+     "audio": "audio/w-laundry.mp3",
      "choices": [
       {
-       "img": "🛋️"
+       "img": "📚"
       },
       {
-       "img": "🛏️"
+       "img": "🧺"
       },
       {
-       "img": "📺"
+       "img": "🧴"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-bath",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-doorbell.mp3",
+     "choices": [
+      {
+       "img": "🛁"
+      },
+      {
+       "img": "🧹"
+      },
+      {
+       "img": "🔔"
       }
      ],
      "answer": 2
@@ -191,30 +514,110 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu shows Lucky around his home.",
+    "vi": "Pu dẫn Lucky đi xem nhà của mình.",
+    "img": "🏠",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "pu",
-     "text": "Where's Mum?",
-     "vi": "Mẹ đâu rồi?",
+     "text": "This is my home!",
+     "vi": "Đây là nhà của mình!",
+     "img": "🏠",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "sam",
-     "text": "She's in the kitchen.",
-     "vi": "Mẹ ở trong bếp.",
+     "text": "Where's your Mom?",
+     "vi": "Mẹ cậu đâu rồi?",
+     "img": "👩",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "pu",
-     "text": "Where's Dad?",
-     "vi": "Bố đâu rồi?",
+     "text": "She's in the kitchen.",
+     "vi": "Mẹ ở trong bếp.",
+     "img": "🍳",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "sam",
+     "text": "Where's your Dad?",
+     "vi": "Bố cậu đâu rồi?",
+     "img": "👨",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
      "text": "He's in the living room.",
      "vi": "Bố ở phòng khách.",
-     "audio": "audio/d4.mp3"
+     "img": "📺",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Look at the picture!",
+     "vi": "Nhìn bức tranh kìa!",
+     "img": "🖼️",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "This is my sofa. Sit down!",
+     "vi": "Đây là ghế sô-pha của mình. Ngồi đi!",
+     "img": "🛋️",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Where's your Grandma?",
+     "vi": "Bà cậu đâu rồi?",
+     "img": "👵",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "She's in the bathroom.",
+     "vi": "Bà ở phòng tắm.",
+     "img": "🛁",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Wow! What a big bookshelf!",
+     "vi": "Ôi! Giá sách to quá!",
+     "img": "📚",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "The alarm clock is in my bedroom.",
+     "vi": "Cái đồng hồ báo thức ở trong phòng ngủ của mình.",
+     "img": "⏰🛏️",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Where's my toy?",
+     "vi": "Đồ chơi của mình đâu rồi?",
+     "img": "🧸",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's in the garage!",
+     "vi": "Nó ở trong nhà để xe!",
+     "img": "🚗",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Turn off the light, please.",
+     "vi": "Làm ơn tắt đèn nhé.",
+     "img": "💡",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
@@ -226,16 +629,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🛁"
-      },
-      {
-       "img": "🛏️"
+       "img": "🚗"
       },
       {
        "img": "🍳"
+      },
+      {
+       "img": "🛏️"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -245,16 +648,73 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🛏️"
+       "img": "🪴"
       },
       {
-       "img": "🍳"
+       "img": "🖼️"
       },
       {
-       "img": "🛋️"
+       "img": "💡"
       }
      ],
      "answer": 0
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "⏰"
+      },
+      {
+       "img": "🔔"
+      },
+      {
+       "img": "🧴"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🧹"
+      },
+      {
+       "img": "🍽️"
+      },
+      {
+       "img": "🔪"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🛁"
+      },
+      {
+       "img": "🚿"
+      },
+      {
+       "img": "🚽"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -273,15 +733,15 @@
      "audio": "audio/p-sleep.mp3",
      "choices": [
       {
-       "img": "😴",
-       "text": "sleep"
-      },
-      {
        "img": "🪑",
        "text": "sit"
+      },
+      {
+       "img": "😴",
+       "text": "sleep"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -291,30 +751,30 @@
      "audio": "audio/p-tree.mp3",
      "choices": [
       {
-       "img": "🌳",
-       "text": "tree"
-      },
-      {
        "img": "🐷",
        "text": "pig"
+      },
+      {
+       "img": "🌳",
+       "text": "tree"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-sit.mp3",
+     "audio": "audio/p-pig.mp3",
      "choices": [
       {
        "img": "😴",
        "text": "sleep"
       },
       {
-       "img": "🪑",
-       "text": "sit"
+       "img": "🐷",
+       "text": "pig"
       }
      ],
      "answer": 1
@@ -324,15 +784,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-pig.mp3",
+     "audio": "audio/p-fish.mp3",
      "choices": [
       {
        "img": "🌳",
        "text": "tree"
       },
       {
-       "img": "🐷",
-       "text": "pig"
+       "img": "🐟",
+       "text": "fish"
       }
      ],
      "answer": 1
@@ -368,24 +828,40 @@
      "type": "speak",
      "img": "👩",
      "audio": "audio/s1.mp3",
-     "say": "Where's Mum?",
+     "say": "Where's Mom?",
      "promptVi": "Hỏi: Mẹ đâu?"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "🍳",
+     "img": "🛏️",
      "audio": "audio/s2.mp3",
-     "say": "She's in the kitchen.",
-     "promptVi": "Trả lời: Mẹ ở trong bếp"
+     "say": "She's in the bedroom.",
+     "promptVi": "Trả lời: Mẹ ở trong phòng ngủ"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🛏️",
+     "img": "🔪",
      "audio": "audio/s3.mp3",
-     "say": "This is my bedroom.",
-     "promptVi": "Nói: Đây là phòng ngủ của mình"
+     "say": "Be careful with the knife.",
+     "promptVi": "Nói: Cẩn thận với con dao nhé"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "👨",
+     "audio": "audio/s4.mp3",
+     "say": "Where's Dad?",
+     "promptVi": "Hỏi: Bố đâu?"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🍳",
+     "audio": "audio/s5.mp3",
+     "say": "He's in the kitchen.",
+     "promptVi": "Trả lời: Bố ở trong bếp"
     }
    ]
   },
@@ -396,98 +872,168 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "Where do you take a bath?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "🛁",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Tidy up!",
+     "promptVi": "Mẹ nhờ dọn nhà: nghe rồi chạm đúng đồ nào!",
+     "seller": "👩",
+     "basket": "🏠",
+     "stall": [
       {
-       "text": "🛁"
-      },
-      {
-       "text": "🍳"
-      },
-      {
-       "text": "🛋️"
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "Where's the bed?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "choices": [
-      {
-       "text": "🛋️"
-      },
-      {
-       "text": "🛏️"
-      },
-      {
-       "text": "🛁"
-      }
-     ],
-     "answer": 1
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "🛋️"
-       },
-       "right": "sofa",
+       "word": "sofa",
+       "img": "🛋️",
        "audio": "audio/w-sofa.mp3"
       },
       {
-       "left": {
-        "img": "📺"
-       },
-       "right": "living room",
-       "audio": "audio/w-living-room.mp3"
+       "word": "picture",
+       "img": "🖼️",
+       "audio": "audio/w-picture.mp3"
       },
       {
-       "left": {
-        "img": "🍳"
-       },
-       "right": "kitchen",
-       "audio": "audio/w-kitchen.mp3"
+       "word": "plant",
+       "img": "🪴",
+       "audio": "audio/w-plant.mp3"
       },
       {
-       "left": {
-        "img": "🛏️"
-       },
-       "right": "bedroom",
-       "audio": "audio/w-bedroom.mp3"
+       "word": "light",
+       "img": "💡",
+       "audio": "audio/w-light.mp3"
+      },
+      {
+       "word": "bookshelf",
+       "img": "📚",
+       "audio": "audio/w-bookshelf.mp3"
+      },
+      {
+       "word": "toy",
+       "img": "🧸",
+       "audio": "audio/w-toy.mp3"
+      },
+      {
+       "word": "broom",
+       "img": "🧹",
+       "audio": "audio/w-broom.mp3"
+      },
+      {
+       "word": "laundry",
+       "img": "🧺",
+       "audio": "audio/w-laundry.mp3"
+      },
+      {
+       "word": "wastebasket",
+       "img": "🗑️",
+       "audio": "audio/w-wastebasket.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "Please put the sofa and the plant in the living room.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "sofa",
+        "plant"
+       ]
+      },
+      {
+       "say": "Please put the toy and the picture in the bedroom.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "toy",
+        "picture"
+       ]
+      },
+      {
+       "say": "Please put the broom, the laundry and the wastebasket away.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "broom",
+        "laundry",
+        "wastebasket"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-bathroom.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Tidy up!",
+     "promptVi": "Mẹ nhờ dọn nhà: nghe rồi chạm đúng đồ nào!",
+     "seller": "👩",
+     "basket": "🏠",
+     "stall": [
       {
-       "img": "📺"
+       "word": "dishes",
+       "img": "🍽️",
+       "audio": "audio/w-dishes.mp3"
       },
       {
-       "img": "🍳"
+       "word": "knife",
+       "img": "🔪",
+       "audio": "audio/w-knife.mp3"
       },
       {
-       "img": "🛁"
+       "word": "soap",
+       "img": "🧼",
+       "audio": "audio/w-soap.mp3"
+      },
+      {
+       "word": "lotion",
+       "img": "🧴",
+       "audio": "audio/w-lotion.mp3"
+      },
+      {
+       "word": "toothbrush",
+       "img": "🪥",
+       "audio": "audio/w-toothbrush.mp3"
+      },
+      {
+       "word": "toilet paper",
+       "img": "🧻",
+       "audio": "audio/w-toilet-paper.mp3"
+      },
+      {
+       "word": "alarm clock",
+       "img": "⏰",
+       "audio": "audio/w-alarm-clock.mp3"
+      },
+      {
+       "word": "doorbell",
+       "img": "🔔",
+       "audio": "audio/w-doorbell.mp3"
+      },
+      {
+       "word": "mailbox",
+       "img": "📬",
+       "audio": "audio/w-mailbox.mp3"
       }
      ],
-     "answer": 2
+     "orders": [
+      {
+       "say": "Please put the dishes and the knife in the kitchen.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "dishes",
+        "knife"
+       ]
+      },
+      {
+       "say": "Please put the soap and the toothbrush in the bathroom.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "soap",
+        "toothbrush"
+       ]
+      },
+      {
+       "say": "Please put the lotion, the toilet paper and the alarm clock away.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "lotion",
+        "toilet paper",
+        "alarm clock"
+       ]
+      }
+     ]
     }
    ]
   }

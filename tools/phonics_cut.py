@@ -1,0 +1,323 @@
+"""
+Làm âm phonics đơn (s a t p i n) và âm ghép (b-<từ>.mp3) bằng cách CẮT từ các từ mẫu Kokoro đã đọc đúng,
+không nhờ máy đọc ký hiệu âm lẻ (máy tự chèn nguyên âm: "ess", "tơ", "pơ").
+Chạy: python3 tools/phonics_cut.py (cũng cắt lặng thừa của w-*, cue-*)   (cần ffmpeg, numpy). Sau mỗi lần từ mẫu được đọc lại (đổi dấu vân tay) phải chạy lại.
+Kết quả: content/phonics/ph-1/audio/s-*.mp3, b-*.mp3; ghi mốc thời gian từng âm vào lesson.json → blends[].t
+"""
+import json, os, shutil, subprocess, sys
+import numpy as np
+
+SR = 24000
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.join(HERE, '..', 'content', 'phonics')
+PACK = os.path.join(ROOT, 'ph-1')
+AUD = os.path.join(PACK, 'audio')   # chặng đang làm (đổi bằng use_stage)
+
+
+def use_stage(n):
+    global PACK, AUD
+    PACK = os.path.join(ROOT, f'ph-{n}')
+    AUD = os.path.join(PACK, 'audio')
+
+
+def load(f):
+    b = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', f, '-f', 's16le', '-ac', '1', '-ar', str(SR), '-'])
+    return np.frombuffer(b, dtype=np.int16).astype(np.float32) / 32768
+
+
+def save(x, f):
+    pcm = (np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes()
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-',
+                    '-codec:a', 'libmp3lame', '-b:a', '64k', f], input=pcm, check=True)
+
+
+def cut(w, t0, t1):
+    f = os.path.join(AUD, f'src-{w}.mp3')
+    for st in (1, 2, 3):  # chặng sau dùng lại nguồn âm đã đạt của chặng trước
+        if not os.path.exists(f): f = os.path.join(ROOT, f'ph-{st}', 'audio', f'src-{w}.mp3')
+    return load(f)[int(t0 * SR):int(t1 * SR)].copy()
+
+
+SOURCES = ['sat', 'tap', 'pin', 'pan']
+EXTRA = ['cat', 'pig', 'nut']  # nguồn nguyên âm /i/ (pig), âm mũi /n/ (đầu từ nut): đã chép sẵn từ các gói khác, không đổi
+
+
+def ensure_sources():
+    """Bản gốc chưa cắt lặng của 4 từ nguồn (src-*.mp3): mốc giây trong SRC tính trên bản này. Chép một lần từ w-*.mp3 còn nguyên lặng đầu 0,2 s."""
+    import shutil
+    for w in SOURCES:
+        dst = os.path.join(AUD, f'src-{w}.mp3')
+        if not os.path.exists(dst):
+            x = load(os.path.join(AUD, f'w-{w}.mp3'))
+            assert np.argmax(np.abs(x) > 0.02) / SR > 0.15, f'w-{w}.mp3 đã bị cắt lặng; cần bản gốc để cắt âm'
+            shutil.copy(os.path.join(AUD, f'w-{w}.mp3'), dst)
+
+
+def trim_silence(keep=0.06):
+    """Từ và câu nhắc đọc kèm 0,2 s lặng đầu và ~0,8 s lặng cuối → trễ khi bé bấm. Cắt còn ~60 ms mỗi đầu (làm lặp lại được)."""
+    for f in sorted(os.listdir(AUD)):
+        if not f.endswith('.mp3') or not f.startswith(('w-', 'cue-')): continue
+        x = load(os.path.join(AUD, f))
+        loud = np.where(np.abs(x) > 0.02 * float(np.abs(x).max()))[0]
+        if not len(loud): continue
+        k = int(keep * SR)
+        a, b = max(0, loud[0] - k), min(len(x), loud[-1] + k)
+        if a > int(0.01 * SR) or len(x) - b > int(0.01 * SR):
+            save(fade(x[a:b], 0.005, 0.02), os.path.join(AUD, f))
+
+
+def fade(x, fin=0.004, fout=0.02):
+    x = x.copy()
+    a, b = int(fin * SR), int(fout * SR)
+    if a: x[:a] *= np.linspace(0, 1, a, dtype=np.float32)
+    if b: x[-b:] *= np.linspace(1, 0, b, dtype=np.float32)
+    return x
+
+
+def rms(x): return float(np.sqrt((x ** 2).mean()) + 1e-9)
+
+
+def level(x, rms_to=0.1, peak=0.9):
+    y = x * (rms_to / rms(x))
+    p = float(np.abs(y).max())
+    return y * (peak / p) if p > peak else y
+
+
+def xfade(a, b, ov, power=False):
+    ov = min(ov, len(a), len(b))
+    t = np.linspace(0, 1, ov, dtype=np.float32)
+    wa, wb = (np.cos(t * np.pi / 2), np.sin(t * np.pi / 2)) if power else (1 - t, t)
+    return np.concatenate([a[:-ov], a[-ov:] * wa + b[:ov] * wb, b[ov:]])
+
+
+def atempo(x, target):
+    """Giãn/nén thời gian giữ nguyên cao độ và âm sắc (WSOLA của ffmpeg atempo), nghe tự nhiên hơn lặp chu kỳ."""
+    f = len(x) / SR / target
+    fl = []
+    while f < 0.5: fl.append(0.5); f /= 0.5
+    fl.append(f)
+    pcm = (np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes()
+    b = subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-filter:a',
+                        ','.join(f'atempo={v:.4f}' for v in fl), '-f', 's16le', '-'], input=pcm, capture_output=True, check=True).stdout
+    return np.frombuffer(b, dtype=np.int16).astype(np.float32) / 32768
+
+
+def stretch_noise(h, target, seed=1):
+    """Tiếng xì: nối các đoạn lấy ngẫu nhiên từ chính đoạn xì, hòa chéo đều công suất."""
+    rng = np.random.default_rng(seed)
+    ch = int(0.06 * SR)
+    out = h[:ch].copy() if len(h) >= ch else h.copy()
+    while len(out) < target * SR:
+        s = int(rng.integers(0, max(1, len(h) - ch)))
+        out = xfade(out, h[s:s + ch], int(0.02 * SR), power=True)
+    return out[:int(target * SR)]
+
+
+def pitch_period(seg):
+    n = len(seg)
+    mid = seg[n // 3:n // 3 + int(0.04 * SR)]
+    ac = np.correlate(mid, mid, 'full')[len(mid) - 1:]
+    lo, hi = int(SR / 400), int(SR / 80)
+    return lo + int(np.argmax(ac[lo:hi]))
+
+
+def f0(seg): return SR / pitch_period(seg)
+
+
+def retune(seg, ratio):
+    """Đổi cao độ bằng nội suy (ratio>1 cao hơn); chỉ dùng cho chênh vừa phải (âm mũi sát nguyên âm)."""
+    m = int(len(seg) / ratio)
+    return np.interp(np.linspace(0, len(seg) - 1, m), np.arange(len(seg)), seg).astype(np.float32)
+
+
+def pitch_rb(x, ratio):
+    """Đổi cao độ GIỮ NGUYÊN formant (rubberband của ffmpeg): đổi tốc độ mẫu sẽ đẩy formant lên theo (r nghe như w/ơ)."""
+    pcm = (np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes()
+    b = subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-filter:a',
+                        f'rubberband=pitch={ratio:.4f}:formant=preserved:pitchq=quality', '-f', 's16le', '-'], input=pcm, capture_output=True, check=True).stdout
+    return np.frombuffer(b, dtype=np.int16).astype(np.float32) / 32768
+
+
+def flatten(x, win=0.015, smooth=0.15):
+    """San phẳng nhịp phập phồng do hòa chéo lặp chu kỳ: chia cho đường bao nhanh, nhân đường bao chậm."""
+    w = int(win * SR)
+    env = np.sqrt(np.convolve(x ** 2, np.ones(w) / w, 'same')) + 1e-6
+    k = int(smooth * SR)
+    slow = np.sqrt(np.convolve(env ** 2, np.ones(k) / k, 'same'))
+    return x * np.clip(slow / env, 0.5, 2.0)
+
+
+def stretch_voiced(seg, target):
+    """Âm có giọng: lặp đoạn đúng bội số chu kỳ cao độ, chọn độ dài khớp pha nhất, hòa chéo 2 chu kỳ, rồi san phẳng biên độ."""
+    n = len(seg)
+    T = pitch_period(seg)
+    ov = 2 * T
+    k = n // 5
+    best, L = -2, max(3 * T, int(0.015 * SR))
+    ref = seg[k:k + ov]
+    for cand in range(max(3 * T, int(0.015 * SR)), min(int(0.11 * SR), n - k - ov)):
+        c = float(np.dot(ref, seg[k + cand:k + cand + ov]) / (np.linalg.norm(ref) * np.linalg.norm(seg[k + cand:k + cand + ov]) + 1e-9))
+        if c > best: best, L = c, cand
+    unit = seg[k:k + L + ov]
+    out = seg[:k + L + ov].copy()
+    goal = int(target * SR)
+    while len(out) < goal:
+        out = xfade(out, unit, ov)
+    return flatten(out[:max(goal, len(seg))])
+
+
+def highpass(x, fc):
+    return x - lowpass(x, fc)
+
+
+def lowpass(x, fc):
+    X = np.fft.rfft(x)
+    f = np.fft.rfftfreq(len(x), 1 / SR)
+    X *= 1 / (1 + (f / fc) ** 4)
+    return np.fft.irfft(X, len(x)).astype(np.float32)
+
+
+# Nguồn cắt: (từ mẫu, từ giây, đến giây, kiểu, độ dài mong muốn khi đọc riêng, độ dài khi ghép từ)
+SRC = {
+    's': ('sat', 0.208, 0.290, 'noise', 0.70, 0.38),   # tiếng xì đầu "sat"
+    't': ('tap', 0.190, 0.262, 'burst', 0, 0),          # tiếng bật đầu "tap", không kéo dài
+    'p': ('pan', 0.238, 0.332, 'burst', 0, 0),          # tiếng bật hơi đầu "pan" (bỏ đoạn rung giọng trước đó)
+    'a': ('tap', 0.290, 0.430, 'tempo', 0.40, 0.28),    # /æ/ trong "tap": cả nguyên âm tự nhiên, giãn mềm (anh Phúc chọn a-2)
+    'i': ('pig', 0.325, 0.450, 'tempo', 0.40, 0.26),    # /ɪ/ trong "pig" (chọn i-3)
+    'n': ('nut', 0.190, 0.270, 'tempo', 0.40, 0.26),    # /n/ đầu "nut": âm mũi thật, 90% năng lượng <400 Hz (chọn n-3)
+    # Chặng 2. Mốc đo bằng tools/qa phổ: phụ âm bật của giọng máy có 50 ms ngân giọng trước khi bật (200–250 ms), nên chỉ cắt đúng tiếng bật.
+    'm': ('map', 0.195, 0.285, 'tempo', 0.40, 0.26),    # /m/ đầu "map": âm mũi, ngân đều
+    'd': ('dad', 0.200, 0.300, 'vstop', 0, 0),          # /d/ trọn vẹn đầu "dad": tiếng ngân giọng khi đóng + tiếng bật
+    'g': ('goat', 0.200, 0.290, 'vstop', 0, 0),         # /g/ trọn vẹn đầu "goat": tiếng ngân giọng khi đóng + tiếng bật
+    'o': ('pot', 0.305, 0.390, 'tempo', 0.40, 0.28),    # /ɑ/ trong "pot": nguyên âm giữa từ, không trước âm mũi
+    'c': ('cup', 0.205, 0.268, 'burst', 0, 0),          # /k/ đầu "cup": tiếng bật hơi
+    'k': ('cup', 0.205, 0.268, 'burst', 0, 0),          # c và k cùng MỘT âm /k/ (dùng chung một cách cắt)
+    # Chặng 3 (nguồn đã đo bằng phổ; cắt bỏ ~50 ms ngân giọng giả đầu từ của giọng máy)
+    'f': ('fish', 0.200, 0.258, 'noise', 0.60, 0.30),  # /f/ đầu "fish": tiếng xì nhẹ, kéo dài
+    'h': ('hen', 0.226, 0.300, 'noise', 0.35, 0.22),   # /h/ đầu "hen": hơi thở
+    'b': ('bag', 0.215, 0.287, 'vstop', 0, 0),          # /b/ đầu "bag": ngân giọng khi đóng + tiếng bật
+    'e': ('bed', 0.300, 0.395, 'tempo', 0.40, 0.28),    # /ɛ/ đầu "egg": nguyên âm không trước âm mũi
+    'u': ('cup', 0.305, 0.402, 'tempo', 0.40, 0.28),    # /ʌ/ trong "cup"
+    'r': ('run', 0.196, 0.250, 'tempo', 0.40, 0.26),    # /r/ đầu "run"
+    'l': ('leg', 0.200, 0.282, 'tempo', 0.40, 0.26),    # /l/ đầu "leg"
+}
+STAGE_LETTERS = {1: 'satpin', 2: 'mdgock', 3: 'ebfhlru'}
+SRC_ORIGIN = {  # nguồn chặng 2: từ mẫu Kokoro đã có sẵn trong các gói khác (chép một lần vào ph-2/audio/src-*.mp3, không đổi)
+    'map': 'library/so-map/audio/w-map.mp3', 'dad': 'english/g3-u3-our-friends/audio/p-dad.mp3', 'pot': 'english/g1-u11-bus-stop/audio/p-pot.mp3',
+    'cup': 'english/g1-u2-dining-room/audio/w-cup.mp3', 'goat': 'english/g1-u2-dining-room/audio/p-goat.mp3',
+    'fish': 'english/g1-u5-fish-chips/audio/p-fish.mp3', 'hen': 'english/g2-u6-farm/audio/w-hen.mp3', 'bag': 'english/g1-u1-school-playground/audio/w-bag.mp3', 'bed': 'english/g1-u3-street-market/audio/p-bed.mp3',
+    'egg': 'english/g1-u3-street-market/audio/p-egg.mp3', 'run': 'english/g1-u11-bus-stop/audio/w-run.mp3', 'leg': 'library/s-frog-life/audio/w-leg.mp3',
+}
+LOUD = {'vstop': 0.17, 'noise': 0.13, 'burst': 0.13, 'voiced': 0.11, 'tempo': 0.11}
+
+
+VOWELS = 'aioeu'
+NASAL = 'nmlr'  # âm vang: kéo cao độ khớp nguyên âm bên cạnh
+
+
+def make(l, short=False, tune=None, initial=False):
+    w, t0, t1, kind, tl, ts = SRC[l]
+    if l == 'b':
+        # /b/: ngân giọng khi đóng môi (rất to so với tiếng bật) + tiếng bật môi (yếu): hạ tiếng ngân, nâng tiếng bật để nghe rõ "b"
+        a = cut(w, t0, 0.258)
+        if initial: a = a[-int(0.015 * SR):]
+        if tune: a = retune(a, tune / f0(cut(w, t0, 0.258)))
+        x = xfade(a * (0.3 if (tune or initial) else 0.2), cut(w, 0.262, t1) * 1.2, int(0.004 * SR))
+    elif kind == 'vstop' and (tune or initial):
+        # ghép trong từ: đoạn ngân giọng (trước 0,25 s) kéo cho khớp cao độ nguyên âm bên cạnh, nhỏ hơn và (đầu từ) chỉ giữ ~15 ms; tiếng bật giữ nguyên
+        mid = 0.250 if l in 'dg' else t0 + 0.02
+        a = cut(w, t0 + (0.035 if initial and l in 'dg' else 0), mid)
+        if tune: a = retune(a, tune / f0(cut(w, t0, mid)))
+        a = a * 0.6
+        x = xfade(a, cut(w, mid, t1), int(0.004 * SR))
+    else:
+        x = cut(w, t0, t1)
+    if l == 'p': x = lowpass(x, 2200)
+    if l == 'f': x = highpass(x, 600)  # bỏ tiếng ồn trầm có giọng (dễ nghe thành v)
+    if l in 'ck': x = lowpass(highpass(x, 1400), 4200)  # /k/ nhiều năng lượng 2–4 kHz, khác /p/ (trầm) và /t/ (sáng)  # tiếng bật môi trầm hơn tiếng bật lưỡi /t/ để hai âm khác nhau
+    if tune and kind in ('voiced', 'tempo'): x = pitch_rb(x, tune / f0(x)) if l in 'rl' else retune(x, tune / f0(x))
+    tgt = ts if short else tl
+    if kind == 'noise': x = stretch_noise(x, tgt)
+    elif kind == 'voiced': x = stretch_voiced(x, tgt)
+    elif kind == 'tempo': x = atempo(x, tgt)
+    if l == 'b': x = np.tanh(3 * x / float(np.abs(x).max())).astype(np.float32)  # nén: tiếng bật to hơn ngân giọng, không bị đỉnh nhọn ép nhỏ cả âm
+    x = level(x, LOUD[kind])
+    return fade(x, 0.003 if kind in ('burst', 'vstop') else 0.015, 0.008 if kind == 'burst' else 0.02 if kind == 'vstop' else 0.04)
+
+
+def f0_at(x, start):
+    """Cao độ (Hz) ở một đoạn 40 ms; start là giây (âm = tính từ cuối)."""
+    n = int(0.04 * SR)
+    i = int(start * SR) if start >= 0 else len(x) + int(start * SR)
+    return f0(np.concatenate([x[i:i + n]] * 3))
+
+
+def blend(word):
+    cache = {c: make(c, short=True) for c in VOWELS}
+    parts = []
+    for k, c in enumerate(word):
+        tune = None
+        if c in NASAL:  # âm mũi sát nguyên âm: kéo cao độ khớp điểm cuối nguyên âm đứng trước (hoặc điểm đầu nguyên âm đứng sau)
+            if k > 0 and word[k - 1] in VOWELS: tune = f0_at(cache[word[k - 1]], -0.09)
+            elif k + 1 < len(word) and word[k + 1] in VOWELS: tune = f0_at(cache[word[k + 1]], 0.03)
+        if c in 'dgb':
+            if k + 1 < len(word) and word[k + 1] in VOWELS: tune = f0_at(cache[word[k + 1]], 0.03)
+            elif k > 0 and word[k - 1] in VOWELS: tune = f0_at(cache[word[k - 1]], -0.03) * 0.93  # đúng cao độ cuối nguyên âm rồi hạ nhẹ
+        parts.append(cache[c] if c in VOWELS else make(c, short=True, tune=tune, initial=(k == 0)))
+    out = parts[0]
+    ends = [len(parts[0])]
+    for p in parts[1:]:
+        ov = int((0.03 if len(p) > 0.15 * SR else 0.004) * SR)
+        out = xfade(out, p, ov, power=True)
+        ends.append(len(out))
+    return fade(out, 0.004, 0.03), [round(e / SR, 3) for e in ends]
+
+
+def ensure_stage_sources(letters):
+    os.makedirs(AUD, exist_ok=True)
+    need = {SRC[l][0] for l in letters}
+    for w, rel in SRC_ORIGIN.items():
+        if w not in need: continue
+        dst = os.path.join(AUD, f'src-{w}.mp3')
+        if not os.path.exists(dst): shutil.copy(os.path.join(ROOT, '..', rel), dst)
+
+
+def main(stage=1):
+    sys.path.insert(0, HERE)
+    use_stage(stage)
+    letters = STAGE_LETTERS[stage]
+    if stage == 1:
+        ensure_sources()
+        for w in EXTRA: assert os.path.exists(os.path.join(AUD, f'src-{w}.mp3')), f'thiếu src-{w}.mp3'
+    else:
+        ensure_stage_sources(letters)
+    nas_ref = f0(cut(*SRC['i'][:3])) if stage == 1 else None
+    for l in letters:
+        tune = None
+        if l == 'n': tune = nas_ref
+        if l == 'r': tune = f0(cut(*SRC['i'][:3]))  # r giọng máy hơi trầm: kéo cho cùng tầm giọng các âm khác
+        save(make(l, tune=tune), os.path.join(AUD, f's-{l}.mp3'))
+    for st in range(1, stage):  # bé chạm chữ trong từ ghép phải nghe được MỌI âm đã học: chép âm các chặng trước vào gói này
+        for f in os.listdir(os.path.join(ROOT, f'ph-{st}', 'audio')):
+            if f.startswith('s-') and not os.path.exists(os.path.join(AUD, f)): shutil.copy(os.path.join(ROOT, f'ph-{st}', 'audio', f), os.path.join(AUD, f))
+    if stage == 3: shutil.copy(os.path.join(ROOT, 'ph-2', 'audio', 's-k.mp3'), os.path.join(AUD, 's-ck.mp3'))  # ck đọc /k/
+    lesson_f = os.path.join(PACK, 'lesson.json')
+    lesson = json.load(open(lesson_f, encoding='utf-8'))
+    for b in lesson['blends']:
+        x, t = blend(b['w'])
+        save(x, os.path.join(AUD, f'b-{b["w"]}.mp3'))
+        b['t'] = t
+    json.dump(lesson, open(lesson_f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    trim_silence()
+    cut_words = ['tas'] if stage == 1 else [n[k] for n in lesson['nonsense'] for k in ('w', 'd')]  # kể cả đáp án nhiễu (bé bấm nghe)
+    for w in cut_words:  # từ vô nghĩa đọc bằng đúng các âm đã đạt
+        x, _ = blend(w)
+        save(np.concatenate([np.zeros(int(0.06 * SR), dtype=np.float32), x, np.zeros(int(0.06 * SR), dtype=np.float32)]), os.path.join(AUD, f'w-{w}.mp3'))
+    import qa.phonics_sounds as Q
+    bad = Q.check_all(AUD, letters)
+    print(f'Đã làm {len(letters)} âm + {len(lesson["blends"])} từ ghép (chặng {stage});', 'lỗi đo:', bad or 'không')
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == '__main__':
+    main(int(sys.argv[1]) if len(sys.argv) > 1 else 1)

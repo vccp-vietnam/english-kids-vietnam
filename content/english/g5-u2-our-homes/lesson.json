@@ -12,49 +12,203 @@
    "vi": "ngôi nhà",
    "img": "🏠",
    "audio": "audio/w-house.mp3",
-   "tags": []
+   "tags": [
+    "build"
+   ]
   },
   {
-   "word": "flat",
+   "word": "apartment",
    "vi": "căn hộ",
    "img": "🏬",
-   "audio": "audio/w-flat.mp3",
-   "tags": []
+   "audio": "audio/w-apartment.mp3",
+   "tags": [
+    "build"
+   ]
   },
   {
    "word": "tower",
-   "vi": "tòa tháp, chung cư cao tầng",
+   "vi": "tòa nhà cao tầng",
    "img": "🏙️",
    "audio": "audio/w-tower.mp3",
-   "tags": []
+   "tags": [
+    "build"
+   ]
   },
   {
    "word": "building",
    "vi": "tòa nhà",
    "img": "🏢",
    "audio": "audio/w-building.mp3",
-   "tags": []
+   "tags": [
+    "build"
+   ]
+  },
+  {
+   "word": "villa",
+   "vi": "biệt thự",
+   "img": "🏡",
+   "audio": "audio/w-villa.mp3",
+   "tags": [
+    "build"
+   ]
+  },
+  {
+   "word": "hotel",
+   "vi": "khách sạn",
+   "img": "🏨",
+   "audio": "audio/w-hotel.mp3",
+   "tags": [
+    "build"
+   ]
   },
   {
    "word": "address",
-   "vi": "địa chỉ",
+   "vi": "địa chỉ nhà",
    "img": "📮",
    "audio": "audio/w-address.mp3",
-   "tags": []
+   "tags": [
+    "where"
+   ]
   },
   {
    "word": "street",
-   "vi": "đường phố",
+   "vi": "con phố",
    "img": "🛣️",
    "audio": "audio/w-street.mp3",
-   "tags": []
+   "tags": [
+    "where"
+   ]
   },
   {
    "word": "floor",
    "vi": "tầng",
    "img": "🔢",
    "audio": "audio/w-floor.mp3",
-   "tags": []
+   "tags": [
+    "where"
+   ]
+  },
+  {
+   "word": "town",
+   "vi": "thị trấn",
+   "img": "🏘️",
+   "audio": "audio/w-town.mp3",
+   "tags": [
+    "where"
+   ]
+  },
+  {
+   "word": "neighborhood",
+   "vi": "khu phố",
+   "img": "🌇",
+   "audio": "audio/w-neighborhood.mp3",
+   "tags": [
+    "where"
+   ]
+  },
+  {
+   "word": "neighbor",
+   "vi": "hàng xóm",
+   "img": "👋",
+   "audio": "audio/w-neighbor.mp3",
+   "tags": [
+    "where"
+   ]
+  },
+  {
+   "word": "convenience store",
+   "vi": "cửa hàng tiện lợi",
+   "img": "🏪",
+   "audio": "audio/w-convenience-store.mp3",
+   "tags": [
+    "near"
+   ]
+  },
+  {
+   "word": "hair salon",
+   "vi": "tiệm cắt tóc",
+   "img": "💈",
+   "audio": "audio/w-hair-salon.mp3",
+   "tags": [
+    "near"
+   ]
+  },
+  {
+   "word": "fire station",
+   "vi": "trạm cứu hỏa",
+   "img": "🚒",
+   "audio": "audio/w-fire-station.mp3",
+   "tags": [
+    "near"
+   ]
+  },
+  {
+   "word": "police station",
+   "vi": "đồn công an",
+   "img": "🚓",
+   "audio": "audio/w-police-station.mp3",
+   "tags": [
+    "near"
+   ]
+  },
+  {
+   "word": "ice cream shop",
+   "vi": "tiệm kem",
+   "img": "🍦",
+   "audio": "audio/w-ice-cream-shop.mp3",
+   "tags": [
+    "near"
+   ]
+  },
+  {
+   "word": "parking lot",
+   "vi": "bãi đỗ xe",
+   "img": "🅿️",
+   "audio": "audio/w-parking-lot.mp3",
+   "tags": [
+    "near"
+   ]
+  },
+  {
+   "word": "swimming pool",
+   "vi": "bể bơi",
+   "img": "🏊",
+   "audio": "audio/w-swimming-pool.mp3",
+   "tags": [
+    "near"
+   ]
+  },
+  {
+   "word": "gas station",
+   "vi": "trạm xăng",
+   "img": "⛽",
+   "audio": "audio/w-gas-station.mp3",
+   "tags": [
+    "near"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "build",
+   "name": "Buildings",
+   "vi": "Các tòa nhà",
+   "img": "🏘️",
+   "audio": "audio/k-buildings.mp3"
+  },
+  {
+   "id": "where",
+   "name": "Where it is",
+   "vi": "Ở đâu",
+   "img": "📍",
+   "audio": "audio/k-where-it-is.mp3"
+  },
+  {
+   "id": "near",
+   "name": "Near my home",
+   "vi": "Gần nhà em",
+   "img": "🏪",
+   "audio": "audio/k-near-my-home.mp3"
   }
  ],
  "patterns": [
@@ -73,8 +227,14 @@
     "lines": [
      "What's your address? What's your address?",
      "It's ten, Hoa Binh Street, the best!",
-     "Do you live in a flat? Yes, I do!",
+     "Do you live in an apartment? Yes, I do!",
      "On the fifth floor, with a view!"
+    ],
+    "imgs": [
+     "📮",
+     "🛣️",
+     "🏬",
+     "🌇"
     ]
    }
   },
@@ -85,63 +245,7 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-house",
-     "type": "flashcard",
-     "word": "house",
-     "vi": "ngôi nhà",
-     "img": "🏠",
-     "audio": "audio/w-house.mp3"
-    },
-    {
-     "id": "fc-flat",
-     "type": "flashcard",
-     "word": "flat",
-     "vi": "căn hộ",
-     "img": "🏬",
-     "audio": "audio/w-flat.mp3"
-    },
-    {
-     "id": "fc-tower",
-     "type": "flashcard",
-     "word": "tower",
-     "vi": "tòa tháp, chung cư cao tầng",
-     "img": "🏙️",
-     "audio": "audio/w-tower.mp3"
-    },
-    {
-     "id": "fc-building",
-     "type": "flashcard",
-     "word": "building",
-     "vi": "tòa nhà",
-     "img": "🏢",
-     "audio": "audio/w-building.mp3"
-    },
-    {
-     "id": "fc-address",
-     "type": "flashcard",
-     "word": "address",
-     "vi": "địa chỉ",
-     "img": "📮",
-     "audio": "audio/w-address.mp3"
-    },
-    {
-     "id": "fc-street",
-     "type": "flashcard",
-     "word": "street",
-     "vi": "đường phố",
-     "img": "🛣️",
-     "audio": "audio/w-street.mp3"
-    },
-    {
-     "id": "fc-floor",
-     "type": "flashcard",
-     "word": "floor",
-     "vi": "tầng",
-     "img": "🔢",
-     "audio": "audio/w-floor.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-build",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -157,8 +261,8 @@
        "left": {
         "img": "🏬"
        },
-       "right": "flat",
-       "audio": "audio/w-flat.mp3"
+       "right": "apartment",
+       "audio": "audio/w-apartment.mp3"
       },
       {
        "left": {
@@ -177,42 +281,133 @@
      ]
     },
     {
-     "id": "li-1",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-address.mp3",
-     "choices": [
+     "id": "ma-where",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
       {
-       "img": "🏬"
+       "left": {
+        "img": "📮"
+       },
+       "right": "address",
+       "audio": "audio/w-address.mp3"
       },
       {
-       "img": "📮"
+       "left": {
+        "img": "🛣️"
+       },
+       "right": "street",
+       "audio": "audio/w-street.mp3"
       },
       {
-       "img": "🔢"
+       "left": {
+        "img": "🔢"
+       },
+       "right": "floor",
+       "audio": "audio/w-floor.mp3"
+      },
+      {
+       "left": {
+        "img": "🏘️"
+       },
+       "right": "town",
+       "audio": "audio/w-town.mp3"
       }
-     ],
-     "answer": 1
+     ]
     },
     {
-     "id": "li-2",
+     "id": "ma-near",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏪"
+       },
+       "right": "convenience store",
+       "audio": "audio/w-convenience-store.mp3"
+      },
+      {
+       "left": {
+        "img": "💈"
+       },
+       "right": "hair salon",
+       "audio": "audio/w-hair-salon.mp3"
+      },
+      {
+       "left": {
+        "img": "🚒"
+       },
+       "right": "fire station",
+       "audio": "audio/w-fire-station.mp3"
+      },
+      {
+       "left": {
+        "img": "🚓"
+       },
+       "right": "police station",
+       "audio": "audio/w-police-station.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-build",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-street.mp3",
+     "audio": "audio/w-hotel.mp3",
      "choices": [
       {
-       "img": "🏢"
+       "img": "🏨"
       },
       {
-       "img": "📮"
+       "img": "🏘️"
       },
       {
-       "img": "🛣️"
+       "img": "💈"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-where",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-neighborhood.mp3",
+     "choices": [
+      {
+       "img": "🏡"
+      },
+      {
+       "img": "🏙️"
+      },
+      {
+       "img": "🌇"
       }
      ],
      "answer": 2
+    },
+    {
+     "id": "li-near",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-gas-station.mp3",
+     "choices": [
+      {
+       "img": "🚒"
+      },
+      {
+       "img": "⛽"
+      },
+      {
+       "img": "🍦"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -221,54 +416,214 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky draw a map of their neighborhood.",
+    "vi": "Pu và Lucky vẽ bản đồ khu phố của mình.",
+    "img": "🗺️✏️",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "sam",
      "text": "Where do you live, Pu?",
      "vi": "Pu sống ở đâu?",
+     "img": "🏘️",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "pu",
-     "text": "I live in a flat in Sun Tower.",
-     "vi": "Mình sống trong căn hộ ở tòa Sun Tower.",
+     "text": "In an apartment. It's in Sun Tower.",
+     "vi": "Trong một căn hộ. Ở tòa Sun Tower.",
+     "img": "🏬🏙️",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "sam",
      "text": "What's your address?",
      "vi": "Địa chỉ của bạn là gì?",
+     "img": "📮",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "pu",
      "text": "It's 25 Le Loi Street.",
      "vi": "Số 25 phố Lê Lợi.",
+     "img": "🛣️",
      "audio": "audio/d4.mp3"
     },
     {
      "who": "sam",
      "text": "Which floor is it on?",
      "vi": "Ở tầng mấy?",
+     "img": "🔢",
      "audio": "audio/d5.mp3"
     },
     {
      "who": "pu",
-     "text": "It's on the tenth floor.",
-     "vi": "Ở tầng mười.",
+     "text": "It's on the tenth floor. Do you live in a house, Lucky?",
+     "vi": "Ở tầng mười. Lucky sống trong ngôi nhà à?",
+     "img": "🔟🏠",
      "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "No, I don't. I live in a villa.",
+     "vi": "Không. Mình sống trong biệt thự.",
+     "img": "🏡",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Is there an ice cream shop near your villa?",
+     "vi": "Gần biệt thự có tiệm kem không?",
+     "img": "🍦🏡",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes! Our neighbor works in the shop.",
+     "vi": "Có! Hàng xóm mình làm ở tiệm đó.",
+     "img": "👋🍦",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "There's a convenience store and a police station.",
+     "vi": "Có cửa hàng tiện lợi và đồn công an.",
+     "img": "🏪🚓",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Is there a swimming pool?",
+     "vi": "Có bể bơi không?",
+     "img": "🏊",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes, in the hotel. The fire station is across the street.",
+     "vi": "Có, ở khách sạn. Trạm cứu hỏa ở bên kia đường.",
+     "img": "🏨🏊🚒",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Let's put it all on our map!",
+     "vi": "Mình ghi hết lên bản đồ nhé!",
+     "img": "🗺️",
+     "audio": "audio/d13.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🏡"
+      },
+      {
+       "img": "🏙️"
+      },
+      {
+       "img": "🏠"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🚓"
+      },
+      {
+       "img": "🍦"
+      },
+      {
+       "img": "⛽"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🚒"
+      },
+      {
+       "img": "🏪"
+      },
+      {
+       "img": "🏊"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "⛽"
+      },
+      {
+       "img": "🏪"
+      },
+      {
+       "img": "🏨"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "3️⃣"
+      },
+      {
+       "img": "9️⃣"
+      },
+      {
+       "img": "🔟"
+      }
+     ],
+     "answer": 1
+    },
     {
      "id": "or-1",
      "type": "order",
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "What's",
-      "your",
-      "address?"
+      "Is",
+      "there",
+      "a",
+      "hair",
+      "salon",
+      "near",
+      "here?"
      ]
     },
     {
@@ -283,6 +638,19 @@
       "the",
       "second",
       "floor."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Our",
+      "neighbor",
+      "is",
+      "very",
+      "friendly."
      ]
     },
     {
@@ -304,10 +672,23 @@
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
      "img": "🏬",
-     "sentence": "I live in a ___.",
+     "sentence": "I live in an ___.",
      "choices": [
-      "flat",
+      "apartment",
       "street"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "💈",
+     "sentence": "We get haircuts at the ___.",
+     "choices": [
+      "hair salon",
+      "fire station"
      ],
      "answer": 0
     }
@@ -318,7 +699,7 @@
    "icon": "🔤",
    "title": "Sounds",
    "vi": "Âm /æ/ và /aʊ/",
-   "note": "flat /æ/, tower /aʊ/, house /aʊ/.",
+   "note": "bag /æ/, tower /aʊ/, house /aʊ/.",
    "activities": [
     {
      "id": "ph-1",
@@ -328,8 +709,8 @@
      "audio": "audio/p-tower.mp3",
      "choices": [
       {
-       "img": "🏬",
-       "text": "flat"
+       "img": "👜",
+       "text": "bag"
       },
       {
        "img": "🏙️",
@@ -346,48 +727,48 @@
      "audio": "audio/p-house.mp3",
      "choices": [
       {
-       "img": "🏠",
-       "text": "house"
-      },
-      {
        "img": "📮",
        "text": "address"
+      },
+      {
+       "img": "🏠",
+       "text": "house"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-flat.mp3",
+     "audio": "audio/p-address.mp3",
      "choices": [
+      {
+       "img": "📮",
+       "text": "address"
+      },
       {
        "img": "🏙️",
        "text": "tower"
-      },
-      {
-       "img": "🏬",
-       "text": "flat"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-address.mp3",
+     "audio": "audio/p-map.mp3",
      "choices": [
       {
        "img": "🏠",
        "text": "house"
       },
       {
-       "img": "📮",
-       "text": "address"
+       "img": "🗺️",
+       "text": "map"
       }
      ],
      "answer": 1
@@ -423,8 +804,8 @@
      "type": "speak",
      "img": "📮",
      "audio": "audio/s1.mp3",
-     "say": "What's your address?",
-     "promptVi": "Hỏi: Địa chỉ của bạn là gì?"
+     "say": "Tell me your address, please.",
+     "promptVi": "Hỏi: Cho mình biết địa chỉ nhé?"
     },
     {
      "id": "sp-2",
@@ -449,6 +830,22 @@
      "audio": "audio/s4.mp3",
      "say": "Yes, I do. It's on the third floor.",
      "promptVi": "Trả lời: Đúng, ở tầng ba"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🏘️",
+     "audio": "audio/s5.mp3",
+     "say": "Is your town big or small?",
+     "promptVi": "Hỏi: Thị trấn của bạn lớn hay nhỏ?"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "👋💖",
+     "audio": "audio/s6.mp3",
+     "say": "It's small, but my neighbor is kind.",
+     "promptVi": "Trả lời: Nhỏ, nhưng hàng xóm mình tốt bụng"
     }
    ]
   },
@@ -459,93 +856,168 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "Which home is very tall?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "🏙️",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Neighborhood map! Pin the cards on the map.",
+     "promptVi": "Vẽ bản đồ khu phố! Ghim thẻ lên bản đồ nào.",
+     "seller": "👷",
+     "basket": "🗺️",
+     "stall": [
       {
-       "text": "A tower."
+       "word": "house",
+       "img": "🏠",
+       "audio": "audio/w-house.mp3"
       },
       {
-       "text": "A house."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "Do you live in a house?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "🏠",
-     "choices": [
-      {
-       "text": "Yes, I do."
+       "word": "apartment",
+       "img": "🏬",
+       "audio": "audio/w-apartment.mp3"
       },
       {
-       "text": "Yes, I am."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
+       "word": "tower",
+       "img": "🏙️",
+       "audio": "audio/w-tower.mp3"
+      },
       {
-       "left": {
-        "img": "📮"
-       },
-       "right": "address",
+       "word": "building",
+       "img": "🏢",
+       "audio": "audio/w-building.mp3"
+      },
+      {
+       "word": "villa",
+       "img": "🏡",
+       "audio": "audio/w-villa.mp3"
+      },
+      {
+       "word": "address",
+       "img": "📮",
        "audio": "audio/w-address.mp3"
       },
       {
-       "left": {
-        "img": "🛣️"
-       },
-       "right": "street",
+       "word": "street",
+       "img": "🛣️",
        "audio": "audio/w-street.mp3"
       },
       {
-       "left": {
-        "img": "🔢"
-       },
-       "right": "floor",
+       "word": "floor",
+       "img": "🔢",
        "audio": "audio/w-floor.mp3"
       },
       {
-       "left": {
-        "img": "🏠"
-       },
-       "right": "house",
-       "audio": "audio/w-house.mp3"
+       "word": "hotel",
+       "img": "🏨",
+       "audio": "audio/w-hotel.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "We live in an apartment on the third floor.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "apartment",
+        "floor"
+       ]
+      },
+      {
+       "say": "My address is 25 Le Loi Street.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "address",
+        "street"
+       ]
+      },
+      {
+       "say": "Our hotel building is next to the tower.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "hotel",
+        "building",
+        "tower"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-house.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Neighborhood map! Pin the cards on the map.",
+     "promptVi": "Vẽ bản đồ khu phố! Ghim thẻ lên bản đồ nào.",
+     "seller": "👷",
+     "basket": "🗺️",
+     "stall": [
       {
-       "img": "🏙️"
+       "word": "neighbor",
+       "img": "👋",
+       "audio": "audio/w-neighbor.mp3"
       },
       {
-       "img": "🏠"
+       "word": "town",
+       "img": "🏘️",
+       "audio": "audio/w-town.mp3"
       },
       {
-       "img": "🔢"
+       "word": "neighborhood",
+       "img": "🌇",
+       "audio": "audio/w-neighborhood.mp3"
+      },
+      {
+       "word": "convenience store",
+       "img": "🏪",
+       "audio": "audio/w-convenience-store.mp3"
+      },
+      {
+       "word": "hair salon",
+       "img": "💈",
+       "audio": "audio/w-hair-salon.mp3"
+      },
+      {
+       "word": "parking lot",
+       "img": "🅿️",
+       "audio": "audio/w-parking-lot.mp3"
+      },
+      {
+       "word": "swimming pool",
+       "img": "🏊",
+       "audio": "audio/w-swimming-pool.mp3"
+      },
+      {
+       "word": "gas station",
+       "img": "⛽",
+       "audio": "audio/w-gas-station.mp3"
+      },
+      {
+       "word": "ice cream shop",
+       "img": "🍦",
+       "audio": "audio/w-ice-cream-shop.mp3"
       }
      ],
-     "answer": 1
+     "orders": [
+      {
+       "say": "My neighbor lives in a small town.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "neighbor",
+        "town"
+       ]
+      },
+      {
+       "say": "Visit the ice cream shop and hair salon.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "ice cream shop",
+        "hair salon"
+       ]
+      },
+      {
+       "say": "The neighborhood has a gas station and parking lot.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "neighborhood",
+        "gas station",
+        "parking lot"
+       ]
+      }
+     ]
     }
    ]
   }

@@ -1,0 +1,932 @@
+{
+ "id": "ui-praise",
+ "strand": "A",
+ "level": "k",
+ "title": "Greetings and praise",
+ "titleVi": "Lời chào và lời khen",
+ "version": "0.1.0",
+ "sources": [
+  "vk-self-001",
+  "kokoro-82m"
+ ],
+ "note": "Giọng chào, khen, tên Unit cho màn chào đầu buổi và khen khi đúng (bước 2). Sinh bằng tools/gen/ui_praise.mjs.",
+ "tts": [
+  {
+   "file": "audio/p-excellent.mp3",
+   "text": "Excellent!",
+   "voice": "pu",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/p-goodjob.mp3",
+   "text": "Good job!",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/p-super.mp3",
+   "text": "Super!",
+   "voice": "pu",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/p-welldone.mp3",
+   "text": "Well done!",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/p-amazing.mp3",
+   "text": "Amazing!",
+   "voice": "pu",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/p-great.mp3",
+   "text": "Great!",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/p-fantastic.mp3",
+   "text": "Fantastic!",
+   "voice": "pu",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/p-wonderful.mp3",
+   "text": "Wonderful!",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/p-perfect.mp3",
+   "text": "Perfect!",
+   "voice": "pu",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/p-brilliant.mp3",
+   "text": "Brilliant!",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/p-star.mp3",
+   "text": "You're a star!",
+   "voice": "pu",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/p-try.mp3",
+   "text": "Try again!",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/g-morning.mp3",
+   "text": "Good morning!",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/g-afternoon.mp3",
+   "text": "Good afternoon!",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/g-evening.mp3",
+   "text": "Good evening!",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/g-todayis.mp3",
+   "text": "Today is",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/g-learning.mp3",
+   "text": "Today we are learning",
+   "voice": "sam",
+   "speed": 0.72,
+   "trim": true
+  },
+  {
+   "file": "audio/g-welcome.mp3",
+   "text": "Welcome back! I missed you!",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/g-letsgo.mp3",
+   "text": "Let's go!",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/g-big.mp3",
+   "text": "Hooray! You did it!",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/d-monday.mp3",
+   "text": "Monday",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/d-tuesday.mp3",
+   "text": "Tuesday",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/d-wednesday.mp3",
+   "text": "Wednesday",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/d-thursday.mp3",
+   "text": "Thursday",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/d-friday.mp3",
+   "text": "Friday",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/d-saturday.mp3",
+   "text": "Saturday",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/d-sunday.mp3",
+   "text": "Sunday",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-1.mp3",
+   "text": "Unit 1, In the school playground",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-2.mp3",
+   "text": "Unit 2, In the dining room",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-3.mp3",
+   "text": "Unit 3, At the street market",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-4.mp3",
+   "text": "Unit 4, In the bedroom",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-5.mp3",
+   "text": "Unit 5, At the fish and chip shop",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-6.mp3",
+   "text": "Unit 6, In the classroom",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-7.mp3",
+   "text": "Unit 7, In the garden",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-8.mp3",
+   "text": "Unit 8, In the park",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-9.mp3",
+   "text": "Unit 9, In the shop",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-10.mp3",
+   "text": "Unit 10, At the zoo",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-11.mp3",
+   "text": "Unit 11, At the bus stop",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-12.mp3",
+   "text": "Unit 12, At the lake",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-13.mp3",
+   "text": "Unit 13, In the school canteen",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-14.mp3",
+   "text": "Unit 14, In the toy shop",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-15.mp3",
+   "text": "Unit 15, At the football match",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g1-16.mp3",
+   "text": "Unit 16, At home",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-1.mp3",
+   "text": "Unit 1, At my birthday party",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-2.mp3",
+   "text": "Unit 2, In the backyard",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-3.mp3",
+   "text": "Unit 3, At the seaside",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-4.mp3",
+   "text": "Unit 4, In the countryside",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-5.mp3",
+   "text": "Unit 5, In the classroom",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-6.mp3",
+   "text": "Unit 6, On the farm",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-7.mp3",
+   "text": "Unit 7, In the kitchen",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-8.mp3",
+   "text": "Unit 8, In the village",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-9.mp3",
+   "text": "Unit 9, In the grocery store",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-10.mp3",
+   "text": "Unit 10, At the zoo",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-11.mp3",
+   "text": "Unit 11, In the playground",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-12.mp3",
+   "text": "Unit 12, At the café",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-13.mp3",
+   "text": "Unit 13, In the maths class",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-14.mp3",
+   "text": "Unit 14, At home",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-15.mp3",
+   "text": "Unit 15, In the clothes shop",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g2-16.mp3",
+   "text": "Unit 16, At the campsite",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-1.mp3",
+   "text": "Unit 1, Hello",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-2.mp3",
+   "text": "Unit 2, Our names",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-3.mp3",
+   "text": "Unit 3, Our friends",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-4.mp3",
+   "text": "Unit 4, Our bodies",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-5.mp3",
+   "text": "Unit 5, My hobbies",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-6.mp3",
+   "text": "Unit 6, Our school",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-7.mp3",
+   "text": "Unit 7, Classroom instructions",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-8.mp3",
+   "text": "Unit 8, My school things",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-9.mp3",
+   "text": "Unit 9, Colours",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-10.mp3",
+   "text": "Unit 10, Break time activities",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-11.mp3",
+   "text": "Unit 11, My family",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-12.mp3",
+   "text": "Unit 12, My friends' jobs",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-13.mp3",
+   "text": "Unit 13, My house",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-14.mp3",
+   "text": "Unit 14, My bedroom",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-15.mp3",
+   "text": "Unit 15, At the dining table",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-16.mp3",
+   "text": "Unit 16, My pets",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-17.mp3",
+   "text": "Unit 17, Our toys",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-18.mp3",
+   "text": "Unit 18, Playing and doing",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-19.mp3",
+   "text": "Unit 19, Outdoor activities",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g3-20.mp3",
+   "text": "Unit 20, At the zoo",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-1.mp3",
+   "text": "Unit 1, My friends",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-2.mp3",
+   "text": "Unit 2, Time and daily routines",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-3.mp3",
+   "text": "Unit 3, My week",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-4.mp3",
+   "text": "Unit 4, My birthday party",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-5.mp3",
+   "text": "Unit 5, Things we can do",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-6.mp3",
+   "text": "Unit 6, Our school facilities",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-7.mp3",
+   "text": "Unit 7, Our timetables",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-8.mp3",
+   "text": "Unit 8, My favourite subjects",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-9.mp3",
+   "text": "Unit 9, Our sports day",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-10.mp3",
+   "text": "Unit 10, Our summer holiday",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-11.mp3",
+   "text": "Unit 11, My home",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-12.mp3",
+   "text": "Unit 12, Jobs",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-13.mp3",
+   "text": "Unit 13, Appearance",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-14.mp3",
+   "text": "Unit 14, Daily activities",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-15.mp3",
+   "text": "Unit 15, My family's weekend",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-16.mp3",
+   "text": "Unit 16, Weather",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-17.mp3",
+   "text": "Unit 17, In the city",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-18.mp3",
+   "text": "Unit 18, At the shopping centre",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-19.mp3",
+   "text": "Unit 19, The animal world",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g4-20.mp3",
+   "text": "Unit 20, At summer camp",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-1.mp3",
+   "text": "Unit 1, All about me",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-2.mp3",
+   "text": "Unit 2, Our homes",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-3.mp3",
+   "text": "Unit 3, My foreign friends",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-4.mp3",
+   "text": "Unit 4, Our free-time activities",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-5.mp3",
+   "text": "Unit 5, My future job",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-6.mp3",
+   "text": "Unit 6, Our school rooms",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-7.mp3",
+   "text": "Unit 7, Our favourite school activities",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-8.mp3",
+   "text": "Unit 8, In our classroom",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-9.mp3",
+   "text": "Unit 9, Our outdoor activities",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-10.mp3",
+   "text": "Unit 10, Our school trip",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-11.mp3",
+   "text": "Unit 11, Family time",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-12.mp3",
+   "text": "Unit 12, Our Tet Holiday",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-13.mp3",
+   "text": "Unit 13, Our special days",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-14.mp3",
+   "text": "Unit 14, Staying healthy",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-15.mp3",
+   "text": "Unit 15, Our health",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-16.mp3",
+   "text": "Unit 16, Seasons and the weather",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-17.mp3",
+   "text": "Unit 17, Stories for children",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-18.mp3",
+   "text": "Unit 18, Means of transport",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-19.mp3",
+   "text": "Unit 19, Places of interest",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-g5-20.mp3",
+   "text": "Unit 20, Our summer holiday",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-k-animals.mp3",
+   "text": "Animals",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-k-me.mp3",
+   "text": "Me",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-k-family.mp3",
+   "text": "Family",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-k-colours.mp3",
+   "text": "Colours",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-k-numbers.mp3",
+   "text": "Numbers",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-k-toys.mp3",
+   "text": "Toys",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-k-food.mp3",
+   "text": "Food",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-k-body.mp3",
+   "text": "My body",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-k-weather.mp3",
+   "text": "Weather",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-k-school.mp3",
+   "text": "My school",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-k-festivals.mp3",
+   "text": "Festivals",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  },
+  {
+   "file": "audio/u-k-ready.mp3",
+   "text": "Ready for Grade 1",
+   "voice": "sam",
+   "speed": 0.88,
+   "trim": true
+  }
+ ]
+}

@@ -9,52 +9,188 @@
  "words": [
   {
    "word": "bed",
-   "vi": "giường",
+   "vi": "cái giường",
    "img": "🛏️",
    "audio": "audio/w-bed.mp3",
-   "tags": []
+   "tags": [
+    "furn"
+   ]
   },
   {
    "word": "chair",
-   "vi": "ghế",
+   "vi": "cái ghế",
    "img": "🪑",
    "audio": "audio/w-chair.mp3",
-   "tags": []
+   "tags": [
+    "furn"
+   ]
   },
   {
    "word": "desk",
    "vi": "bàn học",
-   "img": "🗄️",
+   "img": "✏️📓",
    "audio": "audio/w-desk.mp3",
-   "tags": []
+   "tags": [
+    "furn"
+   ]
+  },
+  {
+   "word": "lamp",
+   "vi": "cái đèn",
+   "img": "💡",
+   "audio": "audio/w-lamp.mp3",
+   "tags": [
+    "furn"
+   ]
+  },
+  {
+   "word": "shelf",
+   "vi": "kệ sách",
+   "img": "📚",
+   "audio": "audio/w-shelf.mp3",
+   "tags": [
+    "furn"
+   ]
   },
   {
    "word": "door",
    "vi": "cửa ra vào",
    "img": "🚪",
    "audio": "audio/w-door.mp3",
-   "tags": []
+   "tags": [
+    "room"
+   ]
   },
   {
    "word": "window",
    "vi": "cửa sổ",
    "img": "🪟",
    "audio": "audio/w-window.mp3",
-   "tags": []
-  },
-  {
-   "word": "lamp",
-   "vi": "đèn bàn",
-   "img": "💡",
-   "audio": "audio/w-lamp.mp3",
-   "tags": []
+   "tags": [
+    "room"
+   ]
   },
   {
    "word": "picture",
    "vi": "bức tranh",
    "img": "🖼️",
    "audio": "audio/w-picture.mp3",
-   "tags": []
+   "tags": [
+    "room"
+   ]
+  },
+  {
+   "word": "clock",
+   "vi": "đồng hồ",
+   "img": "⏰",
+   "audio": "audio/w-clock.mp3",
+   "tags": [
+    "room"
+   ]
+  },
+  {
+   "word": "radio",
+   "vi": "cái đài",
+   "img": "📻",
+   "audio": "audio/w-radio.mp3",
+   "tags": [
+    "room"
+   ]
+  },
+  {
+   "word": "TV",
+   "vi": "cái tivi",
+   "img": "📺",
+   "audio": "audio/w-tv.mp3",
+   "tags": [
+    "room"
+   ]
+  },
+  {
+   "word": "calendar",
+   "vi": "tờ lịch",
+   "img": "📅",
+   "audio": "audio/w-calendar.mp3",
+   "tags": [
+    "room"
+   ]
+  },
+  {
+   "word": "book",
+   "vi": "quyển sách",
+   "img": "📘",
+   "audio": "audio/w-book.mp3",
+   "tags": [
+    "stuff"
+   ]
+  },
+  {
+   "word": "shoes",
+   "vi": "đôi giày",
+   "img": "👟",
+   "audio": "audio/w-shoes.mp3",
+   "tags": [
+    "stuff"
+   ]
+  },
+  {
+   "word": "socks",
+   "vi": "đôi tất",
+   "img": "🧦",
+   "audio": "audio/w-socks.mp3",
+   "tags": [
+    "stuff"
+   ]
+  },
+  {
+   "word": "slippers",
+   "vi": "đôi dép đi trong nhà",
+   "img": "🩴",
+   "audio": "audio/w-slippers.mp3",
+   "tags": [
+    "stuff"
+   ]
+  },
+  {
+   "word": "cap",
+   "vi": "mũ lưỡi trai",
+   "img": "🧢",
+   "audio": "audio/w-cap.mp3",
+   "tags": [
+    "stuff"
+   ]
+  },
+  {
+   "word": "computer",
+   "vi": "máy tính",
+   "img": "💻",
+   "audio": "audio/w-computer.mp3",
+   "tags": [
+    "stuff"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "furn",
+   "name": "Furniture",
+   "vi": "Đồ đạc",
+   "img": "🛏️",
+   "audio": "audio/k-furniture.mp3"
+  },
+  {
+   "id": "room",
+   "name": "In the room",
+   "vi": "Trong phòng",
+   "img": "🚪",
+   "audio": "audio/k-in-the-room.mp3"
+  },
+  {
+   "id": "stuff",
+   "name": "My things",
+   "vi": "Đồ của em",
+   "img": "👟",
+   "audio": "audio/k-my-things.mp3"
   }
  ],
  "patterns": [
@@ -75,6 +211,12 @@
      "There's a bed and a desk for me!",
      "There are two windows and one big door!",
      "There's a lamp, a picture, and more!"
+    ],
+    "imgs": [
+     "👀🛏️",
+     "🛏️✏️📓",
+     "🪟🪟🚪",
+     "💡🖼️"
     ]
    }
   },
@@ -85,63 +227,7 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-bed",
-     "type": "flashcard",
-     "word": "bed",
-     "vi": "giường",
-     "img": "🛏️",
-     "audio": "audio/w-bed.mp3"
-    },
-    {
-     "id": "fc-chair",
-     "type": "flashcard",
-     "word": "chair",
-     "vi": "ghế",
-     "img": "🪑",
-     "audio": "audio/w-chair.mp3"
-    },
-    {
-     "id": "fc-desk",
-     "type": "flashcard",
-     "word": "desk",
-     "vi": "bàn học",
-     "img": "🗄️",
-     "audio": "audio/w-desk.mp3"
-    },
-    {
-     "id": "fc-door",
-     "type": "flashcard",
-     "word": "door",
-     "vi": "cửa ra vào",
-     "img": "🚪",
-     "audio": "audio/w-door.mp3"
-    },
-    {
-     "id": "fc-window",
-     "type": "flashcard",
-     "word": "window",
-     "vi": "cửa sổ",
-     "img": "🪟",
-     "audio": "audio/w-window.mp3"
-    },
-    {
-     "id": "fc-lamp",
-     "type": "flashcard",
-     "word": "lamp",
-     "vi": "đèn bàn",
-     "img": "💡",
-     "audio": "audio/w-lamp.mp3"
-    },
-    {
-     "id": "fc-picture",
-     "type": "flashcard",
-     "word": "picture",
-     "vi": "bức tranh",
-     "img": "🖼️",
-     "audio": "audio/w-picture.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-furn",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -162,57 +248,148 @@
       },
       {
        "left": {
-        "img": "🗄️"
+        "img": "✏️📓"
        },
        "right": "desk",
        "audio": "audio/w-desk.mp3"
       },
       {
        "left": {
-        "img": "🚪"
+        "img": "💡"
        },
-       "right": "door",
-       "audio": "audio/w-door.mp3"
+       "right": "lamp",
+       "audio": "audio/w-lamp.mp3"
       }
      ]
     },
     {
-     "id": "li-1",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-window.mp3",
-     "choices": [
+     "id": "ma-room",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
       {
-       "img": "🪑"
+       "left": {
+        "img": "🚪"
+       },
+       "right": "door",
+       "audio": "audio/w-door.mp3"
       },
       {
-       "img": "🗄️"
+       "left": {
+        "img": "🪟"
+       },
+       "right": "window",
+       "audio": "audio/w-window.mp3"
       },
       {
-       "img": "🪟"
+       "left": {
+        "img": "🖼️"
+       },
+       "right": "picture",
+       "audio": "audio/w-picture.mp3"
+      },
+      {
+       "left": {
+        "img": "⏰"
+       },
+       "right": "clock",
+       "audio": "audio/w-clock.mp3"
       }
-     ],
-     "answer": 2
+     ]
     },
     {
-     "id": "li-2",
+     "id": "ma-stuff",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "📘"
+       },
+       "right": "book",
+       "audio": "audio/w-book.mp3"
+      },
+      {
+       "left": {
+        "img": "👟"
+       },
+       "right": "shoes",
+       "audio": "audio/w-shoes.mp3"
+      },
+      {
+       "left": {
+        "img": "🧦"
+       },
+       "right": "socks",
+       "audio": "audio/w-socks.mp3"
+      },
+      {
+       "left": {
+        "img": "🩴"
+       },
+       "right": "slippers",
+       "audio": "audio/w-slippers.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-furn",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-lamp.mp3",
+     "audio": "audio/w-shelf.mp3",
      "choices": [
       {
+       "img": "📚"
+      },
+      {
+       "img": "📺"
+      },
+      {
        "img": "💡"
-      },
-      {
-       "img": "🖼️"
-      },
-      {
-       "img": "🪑"
       }
      ],
      "answer": 0
+    },
+    {
+     "id": "li-room",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-calendar.mp3",
+     "choices": [
+      {
+       "img": "📚"
+      },
+      {
+       "img": "📅"
+      },
+      {
+       "img": "🩴"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-stuff",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-computer.mp3",
+     "choices": [
+      {
+       "img": "🧦"
+      },
+      {
+       "img": "💻"
+      },
+      {
+       "img": "🛏️"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -221,39 +398,208 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu shows Lucky the new bedroom.",
+    "vi": "Pu cho Lucky xem phòng ngủ mới.",
+    "img": "🛏️🚪",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "sam",
      "text": "Is this your bedroom, Pu?",
      "vi": "Đây là phòng ngủ của Pu à?",
+     "img": "🛏️",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "pu",
-     "text": "Yes, it is. There's a big bed.",
-     "vi": "Đúng vậy. Có một cái giường to.",
+     "text": "Yes! There's a big bed.",
+     "vi": "Đúng vậy! Có một cái giường to.",
+     "img": "🛏️",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "sam",
      "text": "There's a lamp on the desk.",
      "vi": "Có cái đèn trên bàn học.",
+     "img": "💡✏️📓",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "pu",
      "text": "And there are two windows.",
      "vi": "Và có hai cửa sổ.",
+     "img": "🪟🪟",
      "audio": "audio/d4.mp3"
     },
     {
      "who": "sam",
-     "text": "I like your room!",
-     "vi": "Mình thích phòng của bạn!",
+     "text": "I see a clock and a radio.",
+     "vi": "Mình thấy đồng hồ và cái đài.",
+     "img": "⏰📻",
      "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "There's a TV, too.",
+     "vi": "Cũng có một cái ti vi nữa.",
+     "img": "📺",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Look at the picture and calendar!",
+     "vi": "Nhìn bức tranh và tờ lịch kìa!",
+     "img": "🖼️📅",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "There are two chairs by the desk.",
+     "vi": "Có hai cái ghế cạnh bàn học.",
+     "img": "🪑🪑",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Is that a computer?",
+     "vi": "Kia là máy tính à?",
+     "img": "💻",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes. There's a book on the shelf.",
+     "vi": "Đúng. Có quyển sách trên kệ.",
+     "img": "📘📚",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "There are shoes by the door.",
+     "vi": "Có giày cạnh cửa ra vào.",
+     "img": "👟🚪",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Socks and slippers, too!",
+     "vi": "Còn có tất và dép nữa!",
+     "img": "🧦🩴",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And a cap on the bed!",
+     "vi": "Và một cái mũ trên giường!",
+     "img": "🧢🛏️",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I like my bedroom!",
+     "vi": "Mình thích phòng ngủ của mình!",
+     "img": "🛏️🚪",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "📻"
+      },
+      {
+       "img": "⏰"
+      },
+      {
+       "img": "📅"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "📺"
+      },
+      {
+       "img": "💻"
+      },
+      {
+       "img": "📻"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🚪🚪"
+      },
+      {
+       "img": "🪟"
+      },
+      {
+       "img": "🪟🪟"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🩴"
+      },
+      {
+       "img": "👟"
+      },
+      {
+       "img": "🧦"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "⏰"
+      },
+      {
+       "img": "📻"
+      },
+      {
+       "img": "💡"
+      }
+     ],
+     "answer": 2
+    },
     {
      "id": "or-1",
      "type": "order",
@@ -262,10 +608,10 @@
      "words": [
       "There's",
       "a",
-      "desk",
-      "in",
+      "cap",
+      "on",
       "the",
-      "room."
+      "chair."
      ]
     },
     {
@@ -277,7 +623,19 @@
       "There",
       "are",
       "two",
-      "chairs."
+      "books."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Where",
+      "are",
+      "my",
+      "socks?"
      ]
     },
     {
@@ -285,8 +643,8 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🪑🪑",
-     "sentence": "There ___ two chairs.",
+     "img": "🪑🪑🪑",
+     "sentence": "There ___ three chairs.",
      "choices": [
       "are",
       "is"
@@ -298,11 +656,24 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "💡",
-     "sentence": "There's a ___ on the desk.",
+     "img": "📅",
+     "sentence": "There's a ___ on the wall.",
      "choices": [
-      "lamp",
-      "door"
+      "calendar",
+      "shoes"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "👟",
+     "sentence": "These ___ are new.",
+     "choices": [
+      "shoes",
+      "lamp"
      ],
      "answer": 0
     }
@@ -345,7 +716,7 @@
        "text": "doors"
       },
       {
-       "img": "🗄️🗄️",
+       "img": "✏️📓",
        "text": "desks"
       }
      ],
@@ -356,36 +727,36 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-lamps.mp3",
+     "audio": "audio/p-desks.mp3",
      "choices": [
+      {
+       "img": "✏️📓",
+       "text": "desks"
+      },
       {
        "img": "🛏️🛏️",
        "text": "beds"
-      },
-      {
-       "img": "💡💡",
-       "text": "lamps"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-desks.mp3",
+     "audio": "audio/p-books.mp3",
      "choices": [
-      {
-       "img": "🗄️🗄️",
-       "text": "desks"
-      },
       {
        "img": "🚪🚪",
        "text": "doors"
+      },
+      {
+       "img": "📚",
+       "text": "books"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -416,34 +787,50 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "🛏️",
+     "img": "✏️📓",
      "audio": "audio/s1.mp3",
-     "say": "There's a bed.",
-     "promptVi": "Nói: Có một cái giường"
+     "say": "There's a small desk.",
+     "promptVi": "Nói: Có một cái bàn học nhỏ"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "🪟🪟",
+     "img": "🚪🚪",
      "audio": "audio/s2.mp3",
-     "say": "There are two windows.",
-     "promptVi": "Nói: Có hai cửa sổ"
+     "say": "There are two doors.",
+     "promptVi": "Nói: Có hai cái cửa"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🖼️",
+     "img": "⏰",
      "audio": "audio/s3.mp3",
-     "say": "There's a picture.",
-     "promptVi": "Nói: Có một bức tranh"
+     "say": "There's a clock on the wall.",
+     "promptVi": "Nói: Có cái đồng hồ trên tường"
     },
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "💖",
+     "img": "📘📘📘",
      "audio": "audio/s4.mp3",
-     "say": "I like my bedroom.",
-     "promptVi": "Nói: Mình thích phòng ngủ của mình"
+     "say": "There are three books.",
+     "promptVi": "Nói: Có ba quyển sách"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "💡💡",
+     "audio": "audio/s5.mp3",
+     "say": "There are two lamps.",
+     "promptVi": "Nói: Có hai cái đèn"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🛏️✨",
+     "audio": "audio/s6.mp3",
+     "say": "My bedroom is nice.",
+     "promptVi": "Nói: Phòng ngủ của mình đẹp"
     }
    ]
   },
@@ -454,93 +841,168 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "How many chairs are there?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "🪑🪑🪑",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Dream room!",
+     "promptVi": "Nghe bạn nhỏ tả phòng mơ ước rồi chạm đúng đồ để xếp vào phòng!",
+     "seller": "🧑‍🎨",
+     "basket": "🛏️",
+     "stall": [
       {
-       "text": "There are three chairs."
+       "word": "bed",
+       "img": "🛏️",
+       "audio": "audio/w-bed.mp3"
       },
       {
-       "text": "There's a chair."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "What's in the room?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "🖼️",
-     "choices": [
-      {
-       "text": "There's a picture."
+       "word": "chair",
+       "img": "🪑",
+       "audio": "audio/w-chair.mp3"
       },
       {
-       "text": "There's a lamp."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "🪟"
-       },
-       "right": "window",
-       "audio": "audio/w-window.mp3"
+       "word": "desk",
+       "img": "✏️📓",
+       "audio": "audio/w-desk.mp3"
       },
       {
-       "left": {
-        "img": "💡"
-       },
-       "right": "lamp",
+       "word": "lamp",
+       "img": "💡",
        "audio": "audio/w-lamp.mp3"
       },
       {
-       "left": {
-        "img": "🖼️"
-       },
-       "right": "picture",
+       "word": "shelf",
+       "img": "📚",
+       "audio": "audio/w-shelf.mp3"
+      },
+      {
+       "word": "door",
+       "img": "🚪",
+       "audio": "audio/w-door.mp3"
+      },
+      {
+       "word": "window",
+       "img": "🪟",
+       "audio": "audio/w-window.mp3"
+      },
+      {
+       "word": "picture",
+       "img": "🖼️",
        "audio": "audio/w-picture.mp3"
       },
       {
-       "left": {
-        "img": "🛏️"
-       },
-       "right": "bed",
-       "audio": "audio/w-bed.mp3"
+       "word": "clock",
+       "img": "⏰",
+       "audio": "audio/w-clock.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "There's a bed and a lamp.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "bed",
+        "lamp"
+       ]
+      },
+      {
+       "say": "There are two chairs and a desk.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "chair",
+        "desk"
+       ]
+      },
+      {
+       "say": "There's a shelf, a picture and a window.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "shelf",
+        "picture",
+        "window"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-lamp.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Dream room!",
+     "promptVi": "Nghe bạn nhỏ tả phòng mơ ước rồi chạm đúng đồ để xếp vào phòng!",
+     "seller": "🧑‍🎨",
+     "basket": "🛏️",
+     "stall": [
       {
-       "img": "🖼️"
+       "word": "radio",
+       "img": "📻",
+       "audio": "audio/w-radio.mp3"
       },
       {
-       "img": "💡"
+       "word": "TV",
+       "img": "📺",
+       "audio": "audio/w-tv.mp3"
       },
       {
-       "img": "🪟"
+       "word": "calendar",
+       "img": "📅",
+       "audio": "audio/w-calendar.mp3"
+      },
+      {
+       "word": "book",
+       "img": "📘",
+       "audio": "audio/w-book.mp3"
+      },
+      {
+       "word": "shoes",
+       "img": "👟",
+       "audio": "audio/w-shoes.mp3"
+      },
+      {
+       "word": "socks",
+       "img": "🧦",
+       "audio": "audio/w-socks.mp3"
+      },
+      {
+       "word": "slippers",
+       "img": "🩴",
+       "audio": "audio/w-slippers.mp3"
+      },
+      {
+       "word": "cap",
+       "img": "🧢",
+       "audio": "audio/w-cap.mp3"
+      },
+      {
+       "word": "computer",
+       "img": "💻",
+       "audio": "audio/w-computer.mp3"
       }
      ],
-     "answer": 1
+     "orders": [
+      {
+       "say": "There's a radio and a TV.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "radio",
+        "TV"
+       ]
+      },
+      {
+       "say": "There are shoes, socks and slippers.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "shoes",
+        "socks",
+        "slippers"
+       ]
+      },
+      {
+       "say": "There's a computer and a book.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "computer",
+        "book"
+       ]
+      }
+     ]
     }
    ]
   }

@@ -8,60 +8,196 @@
  "emoji": "🏅",
  "words": [
   {
-   "word": "sports day",
-   "vi": "ngày hội thể thao",
-   "img": "🏅",
-   "audio": "audio/w-sports-day.mp3",
-   "tags": []
-  },
-  {
    "word": "volleyball",
    "vi": "bóng chuyền",
    "img": "🏐",
    "audio": "audio/w-volleyball.mp3",
-   "tags": []
+   "tags": [
+    "ball"
+   ]
   },
   {
    "word": "basketball",
    "vi": "bóng rổ",
    "img": "🏀",
    "audio": "audio/w-basketball.mp3",
-   "tags": []
-  },
-  {
-   "word": "table tennis",
-   "vi": "bóng bàn",
-   "img": "🏓",
-   "audio": "audio/w-table-tennis.mp3",
-   "tags": []
-  },
-  {
-   "word": "badminton",
-   "vi": "cầu lông",
-   "img": "🏸",
-   "audio": "audio/w-badminton.mp3",
-   "tags": []
-  },
-  {
-   "word": "running",
-   "vi": "chạy",
-   "img": "🏃",
-   "audio": "audio/w-running.mp3",
-   "tags": []
+   "tags": [
+    "ball"
+   ]
   },
   {
    "word": "football",
    "vi": "bóng đá",
    "img": "⚽",
    "audio": "audio/w-football.mp3",
-   "tags": []
+   "tags": [
+    "ball"
+   ]
+  },
+  {
+   "word": "table tennis",
+   "vi": "bóng bàn",
+   "img": "🏓",
+   "audio": "audio/w-table-tennis.mp3",
+   "tags": [
+    "ball"
+   ]
+  },
+  {
+   "word": "badminton",
+   "vi": "cầu lông",
+   "img": "🏸",
+   "audio": "audio/w-badminton.mp3",
+   "tags": [
+    "ball"
+   ]
+  },
+  {
+   "word": "tennis",
+   "vi": "quần vợt",
+   "img": "🎾",
+   "audio": "audio/w-tennis.mp3",
+   "tags": [
+    "ball"
+   ]
+  },
+  {
+   "word": "baseball",
+   "vi": "bóng chày",
+   "img": "⚾",
+   "audio": "audio/w-baseball.mp3",
+   "tags": [
+    "ball"
+   ]
+  },
+  {
+   "word": "running",
+   "vi": "chạy",
+   "img": "🏃",
+   "audio": "audio/w-running.mp3",
+   "tags": [
+    "more"
+   ]
+  },
+  {
+   "word": "swimming",
+   "vi": "bơi",
+   "img": "🏊",
+   "audio": "audio/w-swimming.mp3",
+   "tags": [
+    "more"
+   ]
+  },
+  {
+   "word": "cycling",
+   "vi": "đạp xe",
+   "img": "🚴",
+   "audio": "audio/w-cycling.mp3",
+   "tags": [
+    "more"
+   ]
+  },
+  {
+   "word": "gymnastics",
+   "vi": "thể dục dụng cụ",
+   "img": "🤸",
+   "audio": "audio/w-gymnastics.mp3",
+   "tags": [
+    "more"
+   ]
+  },
+  {
+   "word": "karate",
+   "vi": "võ ka-ra-tê",
+   "img": "🥋",
+   "audio": "audio/w-karate.mp3",
+   "tags": [
+    "more"
+   ]
+  },
+  {
+   "word": "sports day",
+   "vi": "ngày hội thể thao",
+   "img": "🏅",
+   "audio": "audio/w-sports-day.mp3",
+   "tags": [
+    "day"
+   ]
+  },
+  {
+   "word": "trophy",
+   "vi": "cái cúp",
+   "img": "🏆",
+   "audio": "audio/w-trophy.mp3",
+   "tags": [
+    "day"
+   ]
+  },
+  {
+   "word": "medal",
+   "vi": "huy chương",
+   "img": "🥇",
+   "audio": "audio/w-medal.mp3",
+   "tags": [
+    "day"
+   ]
+  },
+  {
+   "word": "team",
+   "vi": "đội",
+   "img": "👥",
+   "audio": "audio/w-team.mp3",
+   "tags": [
+    "day"
+   ]
+  },
+  {
+   "word": "coach",
+   "vi": "huấn luyện viên",
+   "img": "📣",
+   "audio": "audio/w-coach.mp3",
+   "tags": [
+    "day"
+   ]
+  },
+  {
+   "word": "stopwatch",
+   "vi": "đồng hồ bấm giờ",
+   "img": "⏱️",
+   "audio": "audio/w-stopwatch.mp3",
+   "tags": [
+    "day"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "ball",
+   "name": "Ball games",
+   "vi": "Môn bóng",
+   "img": "⚽",
+   "audio": "audio/k-ball-games.mp3"
+  },
+  {
+   "id": "more",
+   "name": "More sports",
+   "vi": "Môn thể thao",
+   "img": "🏊",
+   "audio": "audio/k-more-sports.mp3"
+  },
+  {
+   "id": "day",
+   "name": "Sports day",
+   "vi": "Ngày hội",
+   "img": "🏅",
+   "audio": "audio/k-sports-day.mp3"
   }
  ],
  "patterns": [
   "When's your sports day? – It's in ___.",
   "What are you going to do? – I'm going to play ___."
  ],
- "review": "Trước ngày hội thể thao, hỏi con \"What are you going to do?\".",
+ "review": "Trước ngày hội thể thao, hỏi con \"What are you going to do?\" và cùng con kể tên các môn bằng tiếng Anh.",
  "steps": [
   {
    "kind": "warmup",
@@ -75,6 +211,12 @@
      "Volleyball, basketball, so much fun!",
      "Table tennis, ping, pong, ping!",
      "Sports day, sports day, let's all sing!"
+    ],
+    "imgs": [
+     "🏃",
+     "🏐🏀",
+     "🏓",
+     "🏅"
     ]
    }
   },
@@ -85,74 +227,11 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-sports-day",
-     "type": "flashcard",
-     "word": "sports day",
-     "vi": "ngày hội thể thao",
-     "img": "🏅",
-     "audio": "audio/w-sports-day.mp3"
-    },
-    {
-     "id": "fc-volleyball",
-     "type": "flashcard",
-     "word": "volleyball",
-     "vi": "bóng chuyền",
-     "img": "🏐",
-     "audio": "audio/w-volleyball.mp3"
-    },
-    {
-     "id": "fc-basketball",
-     "type": "flashcard",
-     "word": "basketball",
-     "vi": "bóng rổ",
-     "img": "🏀",
-     "audio": "audio/w-basketball.mp3"
-    },
-    {
-     "id": "fc-table-tennis",
-     "type": "flashcard",
-     "word": "table tennis",
-     "vi": "bóng bàn",
-     "img": "🏓",
-     "audio": "audio/w-table-tennis.mp3"
-    },
-    {
-     "id": "fc-badminton",
-     "type": "flashcard",
-     "word": "badminton",
-     "vi": "cầu lông",
-     "img": "🏸",
-     "audio": "audio/w-badminton.mp3"
-    },
-    {
-     "id": "fc-running",
-     "type": "flashcard",
-     "word": "running",
-     "vi": "chạy",
-     "img": "🏃",
-     "audio": "audio/w-running.mp3"
-    },
-    {
-     "id": "fc-football",
-     "type": "flashcard",
-     "word": "football",
-     "vi": "bóng đá",
-     "img": "⚽",
-     "audio": "audio/w-football.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-ball",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
      "pairs": [
-      {
-       "left": {
-        "img": "🏅"
-       },
-       "right": "sports day",
-       "audio": "audio/w-sports-day.mp3"
-      },
       {
        "left": {
         "img": "🏐"
@@ -169,6 +248,13 @@
       },
       {
        "left": {
+        "img": "⚽"
+       },
+       "right": "football",
+       "audio": "audio/w-football.mp3"
+      },
+      {
+       "left": {
         "img": "🏓"
        },
        "right": "table tennis",
@@ -177,42 +263,133 @@
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-more",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏃"
+       },
+       "right": "running",
+       "audio": "audio/w-running.mp3"
+      },
+      {
+       "left": {
+        "img": "🏊"
+       },
+       "right": "swimming",
+       "audio": "audio/w-swimming.mp3"
+      },
+      {
+       "left": {
+        "img": "🚴"
+       },
+       "right": "cycling",
+       "audio": "audio/w-cycling.mp3"
+      },
+      {
+       "left": {
+        "img": "🤸"
+       },
+       "right": "gymnastics",
+       "audio": "audio/w-gymnastics.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-day",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏅"
+       },
+       "right": "sports day",
+       "audio": "audio/w-sports-day.mp3"
+      },
+      {
+       "left": {
+        "img": "🏆"
+       },
+       "right": "trophy",
+       "audio": "audio/w-trophy.mp3"
+      },
+      {
+       "left": {
+        "img": "🥇"
+       },
+       "right": "medal",
+       "audio": "audio/w-medal.mp3"
+      },
+      {
+       "left": {
+        "img": "👥"
+       },
+       "right": "team",
+       "audio": "audio/w-team.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-ball",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-badminton.mp3",
+     "audio": "audio/w-tennis.mp3",
      "choices": [
       {
-       "img": "🏀"
+       "img": "🎾"
       },
       {
-       "img": "🏸"
+       "img": "🚴"
       },
       {
-       "img": "🏐"
+       "img": "🏅"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-more",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-karate.mp3",
+     "choices": [
+      {
+       "img": "⏱️"
+      },
+      {
+       "img": "🥋"
+      },
+      {
+       "img": "🏊"
       }
      ],
      "answer": 1
     },
     {
-     "id": "li-2",
+     "id": "li-day",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-running.mp3",
+     "audio": "audio/w-coach.mp3",
      "choices": [
       {
-       "img": "🏸"
+       "img": "📣"
       },
       {
-       "img": "⚽"
+       "img": "🏓"
       },
       {
-       "img": "🏃"
+       "img": "🏅"
       }
      ],
-     "answer": 2
+     "answer": 0
     }
    ]
   },
@@ -221,57 +398,218 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky get ready for sports day at school.",
+    "vi": "Pu và Lucky chuẩn bị cho ngày hội thể thao ở trường.",
+    "img": "🏫🏅",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
-     "who": "pu",
-     "text": "When's your sports day?",
-     "vi": "Ngày hội thể thao của bạn vào khi nào?",
+     "who": "sam",
+     "text": "When's your sports day, Pu?",
+     "vi": "Pu ơi, ngày hội thể thao của bạn vào khi nào?",
+     "img": "🏅",
      "audio": "audio/d1.mp3"
     },
     {
-     "who": "sam",
-     "text": "It's in November.",
-     "vi": "Vào tháng Mười một.",
+     "who": "pu",
+     "text": "It's in November. Our team is ready!",
+     "vi": "Vào tháng Mười Một. Đội mình sẵn sàng rồi!",
+     "img": "🍂👥",
      "audio": "audio/d2.mp3"
     },
     {
-     "who": "pu",
+     "who": "sam",
      "text": "What are you going to do?",
      "vi": "Bạn sẽ làm gì?",
+     "img": "🏟️",
      "audio": "audio/d3.mp3"
     },
     {
-     "who": "sam",
-     "text": "I'm going to play badminton.",
-     "vi": "Mình sẽ chơi cầu lông.",
+     "who": "pu",
+     "text": "I'm going to play volleyball.",
+     "vi": "Mình sẽ chơi bóng chuyền.",
+     "img": "🏐",
      "audio": "audio/d4.mp3"
     },
     {
      "who": "sam",
-     "text": "And you?",
-     "vi": "Còn bạn?",
+     "text": "I'm going to play badminton and tennis.",
+     "vi": "Mình sẽ chơi cầu lông và quần vợt.",
+     "img": "🏸🎾",
      "audio": "audio/d5.mp3"
     },
     {
      "who": "pu",
-     "text": "I'm going to play football.",
-     "vi": "Mình sẽ đá bóng.",
+     "text": "Is your coach going to come?",
+     "vi": "Huấn luyện viên của bạn sẽ đến chứ?",
+     "img": "📣",
      "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes. He has a stopwatch for running.",
+     "vi": "Có. Thầy có đồng hồ bấm giờ cho môn chạy.",
+     "img": "⏱️🏃",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Are you in the swimming race, Lucky?",
+     "vi": "Lucky ơi, bạn có thi bơi không?",
+     "img": "🏊",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "No. I'm going to do karate and gymnastics.",
+     "vi": "Không. Mình sẽ thi võ và thể dục dụng cụ.",
+     "img": "🥋🤸",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "My brother is going to play football and basketball.",
+     "vi": "Anh mình sẽ chơi bóng đá và bóng rổ.",
+     "img": "⚽🏀",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'm going to play table tennis with my friend.",
+     "vi": "Mình sẽ chơi bóng bàn với bạn.",
+     "img": "🏓",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look! The winning team gets a trophy.",
+     "vi": "Nhìn kìa! Đội thắng nhận được cúp.",
+     "img": "🏆👥",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And every runner gets a medal.",
+     "vi": "Và mỗi người chạy đều nhận huy chương.",
+     "img": "🥇🏃",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Let's cheer for our team!",
+     "vi": "Cùng cổ vũ cho đội mình nào!",
+     "img": "📣👥",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🏃"
+      },
+      {
+       "img": "🚴"
+      },
+      {
+       "img": "🏊"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🥎"
+      },
+      {
+       "img": "⚾"
+      },
+      {
+       "img": "🏀"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🎈"
+      },
+      {
+       "img": "👟"
+      },
+      {
+       "img": "🥇"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "⏰"
+      },
+      {
+       "img": "⏱️"
+      },
+      {
+       "img": "⌚"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🏸"
+      },
+      {
+       "img": "🎾"
+      },
+      {
+       "img": "🏓"
+      }
+     ],
+     "answer": 1
+    },
     {
      "id": "or-1",
      "type": "order",
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "What",
-      "are",
-      "you",
-      "going",
-      "to",
-      "do?"
+      "Who",
+      "is",
+      "your",
+      "coach?"
      ]
     },
     {
@@ -280,11 +618,24 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "I'm",
+      "Our",
+      "team",
+      "is",
+      "very",
+      "fast."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "We",
+      "are",
       "going",
       "to",
-      "play",
-      "volleyball."
+      "win."
      ]
     },
     {
@@ -312,6 +663,19 @@
       "on"
      ],
      "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🏆",
+     "sentence": "Our team is going to get a ___.",
+     "choices": [
+      "trophy",
+      "ruler"
+     ],
+     "answer": 0
     }
    ]
   },
@@ -330,15 +694,15 @@
      "audio": "audio/p-sports.mp3",
      "choices": [
       {
-       "img": "🏐",
-       "text": "volleyball"
-      },
-      {
        "img": "🏅",
        "text": "sports"
+      },
+      {
+       "img": "🔥",
+       "text": "hot"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -352,8 +716,8 @@
        "text": "ball"
       },
       {
-       "img": "🔥",
-       "text": "hot"
+       "img": "🔝",
+       "text": "top"
       }
      ],
      "answer": 0
@@ -363,15 +727,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-volleyball.mp3",
+     "audio": "audio/p-top.mp3",
      "choices": [
       {
        "img": "🏅",
        "text": "sports"
       },
       {
-       "img": "🏐",
-       "text": "volleyball"
+       "img": "🔝",
+       "text": "top"
       }
      ],
      "answer": 1
@@ -381,18 +745,18 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-hot.mp3",
+     "audio": "audio/p-box.mp3",
      "choices": [
-      {
-       "img": "🔥",
-       "text": "hot"
-      },
       {
        "img": "⚽",
        "text": "ball"
+      },
+      {
+       "img": "📦",
+       "text": "box"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -408,9 +772,9 @@
      "type": "speak",
      "prompt": "Listen and say.",
      "promptVi": "Nghe rồi nói theo.",
-     "img": "🔝",
-     "audio": "audio/p-top.mp3",
-     "say": "top"
+     "img": "📦",
+     "audio": "audio/p-box.mp3",
+     "say": "box"
     }
    ]
   },
@@ -426,7 +790,7 @@
      "img": "🏅",
      "audio": "audio/s1.mp3",
      "say": "When's your sports day?",
-     "promptVi": "Hỏi: Ngày hội thể thao khi nào?"
+     "promptVi": "Hỏi: Ngày hội thể thao của bạn khi nào?"
     },
     {
      "id": "sp-2",
@@ -439,10 +803,10 @@
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "❓",
+     "img": "🏟️",
      "audio": "audio/s3.mp3",
-     "say": "What are you going to do?",
-     "promptVi": "Hỏi: Bạn sẽ làm gì?"
+     "say": "What are you going to play?",
+     "promptVi": "Hỏi: Bạn sẽ chơi môn gì?"
     },
     {
      "id": "sp-4",
@@ -451,6 +815,22 @@
      "audio": "audio/s4.mp3",
      "say": "I'm going to play basketball.",
      "promptVi": "Trả lời: Mình sẽ chơi bóng rổ"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🚴",
+     "audio": "audio/s5.mp3",
+     "say": "Cycling is my favourite.",
+     "promptVi": "Nói: Mình thích đạp xe nhất"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "📣",
+     "audio": "audio/s6.mp3",
+     "say": "Our coach is very nice.",
+     "promptVi": "Nói: Huấn luyện viên của tụi mình rất tốt"
     }
    ]
   },
@@ -461,93 +841,170 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "What is he going to play?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "👦🏐",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Stadium ready! Put the cards in the stadium.",
+     "promptVi": "Chuẩn bị sân vận động! Đưa các thẻ vào sân.",
+     "seller": "🧑‍🏫",
+     "basket": "🏟️",
+     "stall": [
       {
-       "text": "Volleyball."
+       "word": "volleyball",
+       "img": "🏐",
+       "audio": "audio/w-volleyball.mp3"
       },
       {
-       "text": "Badminton."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "What is she going to do?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "👧🏃",
-     "choices": [
-      {
-       "text": "She's going to run."
+       "word": "basketball",
+       "img": "🏀",
+       "audio": "audio/w-basketball.mp3"
       },
       {
-       "text": "She's going to swim."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "🏸"
-       },
-       "right": "badminton",
-       "audio": "audio/w-badminton.mp3"
-      },
-      {
-       "left": {
-        "img": "🏃"
-       },
-       "right": "running",
-       "audio": "audio/w-running.mp3"
-      },
-      {
-       "left": {
-        "img": "⚽"
-       },
-       "right": "football",
+       "word": "football",
+       "img": "⚽",
        "audio": "audio/w-football.mp3"
       },
       {
-       "left": {
-        "img": "🏅"
-       },
-       "right": "sports day",
-       "audio": "audio/w-sports-day.mp3"
+       "word": "table tennis",
+       "img": "🏓",
+       "audio": "audio/w-table-tennis.mp3"
+      },
+      {
+       "word": "badminton",
+       "img": "🏸",
+       "audio": "audio/w-badminton.mp3"
+      },
+      {
+       "word": "baseball",
+       "img": "⚾",
+       "audio": "audio/w-baseball.mp3"
+      },
+      {
+       "word": "trophy",
+       "img": "🏆",
+       "audio": "audio/w-trophy.mp3"
+      },
+      {
+       "word": "medal",
+       "img": "🥇",
+       "audio": "audio/w-medal.mp3"
+      },
+      {
+       "word": "team",
+       "img": "👥",
+       "audio": "audio/w-team.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "I'm going to play badminton and table tennis.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "badminton",
+        "table tennis"
+       ]
+      },
+      {
+       "say": "Our team plays football and wins a trophy.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "team",
+        "football",
+        "trophy"
+       ]
+      },
+      {
+       "say": "Volleyball and basketball winners get a medal.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "volleyball",
+        "basketball",
+        "medal"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-table-tennis.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Stadium ready! Put the cards in the stadium.",
+     "promptVi": "Chuẩn bị sân vận động! Đưa các thẻ vào sân.",
+     "seller": "🧑‍🏫",
+     "basket": "🏟️",
+     "stall": [
       {
-       "img": "🏀"
+       "word": "running",
+       "img": "🏃",
+       "audio": "audio/w-running.mp3"
       },
       {
-       "img": "🏓"
+       "word": "swimming",
+       "img": "🏊",
+       "audio": "audio/w-swimming.mp3"
       },
       {
-       "img": "🏅"
+       "word": "cycling",
+       "img": "🚴",
+       "audio": "audio/w-cycling.mp3"
+      },
+      {
+       "word": "gymnastics",
+       "img": "🤸",
+       "audio": "audio/w-gymnastics.mp3"
+      },
+      {
+       "word": "karate",
+       "img": "🥋",
+       "audio": "audio/w-karate.mp3"
+      },
+      {
+       "word": "sports day",
+       "img": "🏅",
+       "audio": "audio/w-sports-day.mp3"
+      },
+      {
+       "word": "tennis",
+       "img": "🎾",
+       "audio": "audio/w-tennis.mp3"
+      },
+      {
+       "word": "coach",
+       "img": "📣",
+       "audio": "audio/w-coach.mp3"
+      },
+      {
+       "word": "stopwatch",
+       "img": "⏱️",
+       "audio": "audio/w-stopwatch.mp3"
       }
      ],
-     "answer": 1
+     "orders": [
+      {
+       "say": "The coach has a stopwatch.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "coach",
+        "stopwatch"
+       ]
+      },
+      {
+       "say": "Running and swimming are on sports day.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "running",
+        "swimming",
+        "sports day"
+       ]
+      },
+      {
+       "say": "Try gymnastics, karate and tennis.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "gymnastics",
+        "karate",
+        "tennis"
+       ]
+      }
+     ]
     }
    ]
   }

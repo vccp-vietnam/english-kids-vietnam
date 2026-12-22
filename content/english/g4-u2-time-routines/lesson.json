@@ -12,56 +12,217 @@
    "vi": "thức dậy",
    "img": "🌅",
    "audio": "audio/w-get-up.mp3",
-   "tags": []
+   "tags": [
+    "morning"
+   ]
+  },
+  {
+   "word": "brush my teeth",
+   "vi": "đánh răng",
+   "img": "🪥",
+   "audio": "audio/w-brush-my-teeth.mp3",
+   "tags": [
+    "morning"
+   ]
+  },
+  {
+   "word": "get dressed",
+   "vi": "mặc quần áo",
+   "img": "👕",
+   "audio": "audio/w-get-dressed.mp3",
+   "tags": [
+    "morning"
+   ]
   },
   {
    "word": "have breakfast",
    "vi": "ăn sáng",
    "img": "🥣",
    "audio": "audio/w-have-breakfast.mp3",
-   "tags": []
+   "tags": [
+    "morning"
+   ]
   },
   {
    "word": "go to school",
    "vi": "đi học",
    "img": "🏫",
    "audio": "audio/w-go-to-school.mp3",
-   "tags": []
+   "tags": [
+    "morning"
+   ]
   },
   {
    "word": "have lunch",
    "vi": "ăn trưa",
    "img": "🍱",
    "audio": "audio/w-have-lunch.mp3",
-   "tags": []
+   "tags": [
+    "afternoon"
+   ]
+  },
+  {
+   "word": "go home",
+   "vi": "về nhà",
+   "img": "🏠",
+   "audio": "audio/w-go-home.mp3",
+   "tags": [
+    "afternoon"
+   ]
+  },
+  {
+   "word": "do homework",
+   "vi": "làm bài tập",
+   "img": "📝",
+   "audio": "audio/w-do-homework.mp3",
+   "tags": [
+    "afternoon"
+   ]
+  },
+  {
+   "word": "play football",
+   "vi": "chơi bóng đá",
+   "img": "⚽",
+   "audio": "audio/w-play-football.mp3",
+   "tags": [
+    "afternoon"
+   ]
+  },
+  {
+   "word": "read a book",
+   "vi": "đọc sách",
+   "img": "📖",
+   "audio": "audio/w-read-a-book.mp3",
+   "tags": [
+    "afternoon"
+   ]
   },
   {
    "word": "have dinner",
    "vi": "ăn tối",
    "img": "🍲",
    "audio": "audio/w-have-dinner.mp3",
-   "tags": []
+   "tags": [
+    "evening"
+   ]
+  },
+  {
+   "word": "watch TV",
+   "vi": "xem ti vi",
+   "img": "📺",
+   "audio": "audio/w-watch-tv.mp3",
+   "tags": [
+    "evening"
+   ]
+  },
+  {
+   "word": "take a bath",
+   "vi": "tắm bồn",
+   "img": "🛁",
+   "audio": "audio/w-take-a-bath.mp3",
+   "tags": [
+    "evening"
+   ]
+  },
+  {
+   "word": "listen to music",
+   "vi": "nghe nhạc",
+   "img": "🎧",
+   "audio": "audio/w-listen-to-music.mp3",
+   "tags": [
+    "evening"
+   ]
   },
   {
    "word": "go to bed",
    "vi": "đi ngủ",
    "img": "🛌",
    "audio": "audio/w-go-to-bed.mp3",
-   "tags": []
+   "tags": [
+    "evening"
+   ]
   },
   {
    "word": "o'clock",
    "vi": "giờ đúng",
    "img": "🕖",
    "audio": "audio/w-o-clock.mp3",
-   "tags": []
+   "tags": [
+    "time"
+   ]
+  },
+  {
+   "word": "half past",
+   "vi": "rưỡi",
+   "img": "🕢",
+   "audio": "audio/w-half-past.mp3",
+   "tags": [
+    "time"
+   ]
+  },
+  {
+   "word": "clock",
+   "vi": "đồng hồ treo tường",
+   "img": "🕰️",
+   "audio": "audio/w-clock.mp3",
+   "tags": [
+    "time"
+   ]
+  },
+  {
+   "word": "alarm clock",
+   "vi": "đồng hồ báo thức",
+   "img": "⏰",
+   "audio": "audio/w-alarm-clock.mp3",
+   "tags": [
+    "time"
+   ]
+  },
+  {
+   "word": "watch",
+   "vi": "đồng hồ đeo tay",
+   "img": "⌚",
+   "audio": "audio/w-watch.mp3",
+   "tags": [
+    "time"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "morning",
+   "name": "Morning",
+   "vi": "Buổi sáng",
+   "img": "🌄",
+   "audio": "audio/k-morning.mp3"
+  },
+  {
+   "id": "afternoon",
+   "name": "Afternoon",
+   "vi": "Buổi chiều",
+   "img": "🌇",
+   "audio": "audio/k-afternoon.mp3"
+  },
+  {
+   "id": "evening",
+   "name": "Evening",
+   "vi": "Buổi tối",
+   "img": "🌙",
+   "audio": "audio/k-evening.mp3"
+  },
+  {
+   "id": "time",
+   "name": "Telling time",
+   "vi": "Xem giờ",
+   "img": "⏱️",
+   "audio": "audio/k-telling-time.mp3"
   }
  ],
  "patterns": [
   "What time is it? – It's ___ o'clock.",
   "What time do you ___? – At ___."
  ],
- "review": "Mỗi lần nhìn đồng hồ, hỏi con \"What time is it?\"; tối hỏi \"What time do you go to bed?\".",
+ "review": "Mỗi lần nhìn đồng hồ, hỏi con \"What time is it?\"; tối hỏi \"What time do you go to bed?\". Cho con tự làm tờ lịch việc hằng ngày bằng hình.",
  "steps": [
   {
    "kind": "warmup",
@@ -75,6 +236,12 @@
      "Get up, get up, tick, tock, tock!",
      "What time is it? It's nine o'clock!",
      "Time for bed, I hear the clock!"
+    ],
+    "imgs": [
+     "🕖",
+     "🌅",
+     "🕘",
+     "🛌"
     ]
    }
   },
@@ -85,63 +252,7 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-get-up",
-     "type": "flashcard",
-     "word": "get up",
-     "vi": "thức dậy",
-     "img": "🌅",
-     "audio": "audio/w-get-up.mp3"
-    },
-    {
-     "id": "fc-have-breakfast",
-     "type": "flashcard",
-     "word": "have breakfast",
-     "vi": "ăn sáng",
-     "img": "🥣",
-     "audio": "audio/w-have-breakfast.mp3"
-    },
-    {
-     "id": "fc-go-to-school",
-     "type": "flashcard",
-     "word": "go to school",
-     "vi": "đi học",
-     "img": "🏫",
-     "audio": "audio/w-go-to-school.mp3"
-    },
-    {
-     "id": "fc-have-lunch",
-     "type": "flashcard",
-     "word": "have lunch",
-     "vi": "ăn trưa",
-     "img": "🍱",
-     "audio": "audio/w-have-lunch.mp3"
-    },
-    {
-     "id": "fc-have-dinner",
-     "type": "flashcard",
-     "word": "have dinner",
-     "vi": "ăn tối",
-     "img": "🍲",
-     "audio": "audio/w-have-dinner.mp3"
-    },
-    {
-     "id": "fc-go-to-bed",
-     "type": "flashcard",
-     "word": "go to bed",
-     "vi": "đi ngủ",
-     "img": "🛌",
-     "audio": "audio/w-go-to-bed.mp3"
-    },
-    {
-     "id": "fc-o-clock",
-     "type": "flashcard",
-     "word": "o'clock",
-     "vi": "giờ đúng",
-     "img": "🕖",
-     "audio": "audio/w-o-clock.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-morning",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -155,64 +266,210 @@
       },
       {
        "left": {
+        "img": "🪥"
+       },
+       "right": "brush my teeth",
+       "audio": "audio/w-brush-my-teeth.mp3"
+      },
+      {
+       "left": {
+        "img": "👕"
+       },
+       "right": "get dressed",
+       "audio": "audio/w-get-dressed.mp3"
+      },
+      {
+       "left": {
         "img": "🥣"
        },
        "right": "have breakfast",
        "audio": "audio/w-have-breakfast.mp3"
-      },
-      {
-       "left": {
-        "img": "🏫"
-       },
-       "right": "go to school",
-       "audio": "audio/w-go-to-school.mp3"
-      },
+      }
+     ]
+    },
+    {
+     "id": "ma-afternoon",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
       {
        "left": {
         "img": "🍱"
        },
        "right": "have lunch",
        "audio": "audio/w-have-lunch.mp3"
+      },
+      {
+       "left": {
+        "img": "🏠"
+       },
+       "right": "go home",
+       "audio": "audio/w-go-home.mp3"
+      },
+      {
+       "left": {
+        "img": "📝"
+       },
+       "right": "do homework",
+       "audio": "audio/w-do-homework.mp3"
+      },
+      {
+       "left": {
+        "img": "⚽"
+       },
+       "right": "play football",
+       "audio": "audio/w-play-football.mp3"
       }
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-evening",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍲"
+       },
+       "right": "have dinner",
+       "audio": "audio/w-have-dinner.mp3"
+      },
+      {
+       "left": {
+        "img": "📺"
+       },
+       "right": "watch TV",
+       "audio": "audio/w-watch-tv.mp3"
+      },
+      {
+       "left": {
+        "img": "🛁"
+       },
+       "right": "take a bath",
+       "audio": "audio/w-take-a-bath.mp3"
+      },
+      {
+       "left": {
+        "img": "🎧"
+       },
+       "right": "listen to music",
+       "audio": "audio/w-listen-to-music.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-time",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🕖"
+       },
+       "right": "o'clock",
+       "audio": "audio/w-o-clock.mp3"
+      },
+      {
+       "left": {
+        "img": "🕢"
+       },
+       "right": "half past",
+       "audio": "audio/w-half-past.mp3"
+      },
+      {
+       "left": {
+        "img": "🕰️"
+       },
+       "right": "clock",
+       "audio": "audio/w-clock.mp3"
+      },
+      {
+       "left": {
+        "img": "⏰"
+       },
+       "right": "alarm clock",
+       "audio": "audio/w-alarm-clock.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-morning",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-have-dinner.mp3",
+     "audio": "audio/w-go-to-school.mp3",
      "choices": [
       {
-       "img": "🍲"
-      },
-      {
-       "img": "🛌"
+       "img": "⏰"
       },
       {
        "img": "🌅"
+      },
+      {
+       "img": "🏫"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
-     "id": "li-2",
+     "id": "li-afternoon",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-read-a-book.mp3",
+     "choices": [
+      {
+       "img": "🕰️"
+      },
+      {
+       "img": "🏠"
+      },
+      {
+       "img": "📖"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-evening",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
      "audio": "audio/w-go-to-bed.mp3",
      "choices": [
       {
+       "img": "⏰"
+      },
+      {
+       "img": "🍲"
+      },
+      {
        "img": "🛌"
-      },
-      {
-       "img": "🌅"
-      },
-      {
-       "img": "🕖"
       }
      ],
-     "answer": 0
+     "answer": 2
+    },
+    {
+     "id": "li-time",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-watch.mp3",
+     "choices": [
+      {
+       "img": "👕"
+      },
+      {
+       "img": "🍱"
+      },
+      {
+       "img": "⌚"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -221,45 +478,208 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky make a poster about their day.",
+    "vi": "Pu và Lucky làm áp phích về một ngày của mình.",
+    "img": "🕰️🖼️",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
-     "who": "sam",
-     "text": "What time is it, Pu?",
-     "vi": "Mấy giờ rồi Pu?",
+     "who": "pu",
+     "text": "What time is it? Look at the clock.",
+     "vi": "Mấy giờ rồi? Nhìn đồng hồ kìa.",
+     "img": "🕰️",
      "audio": "audio/d1.mp3"
     },
     {
-     "who": "pu",
-     "text": "It's six thirty.",
-     "vi": "Sáu giờ rưỡi.",
+     "who": "sam",
+     "text": "It's half past six. Time to get up!",
+     "vi": "Sáu giờ rưỡi rồi. Đến giờ thức dậy!",
+     "img": "🕢🌅",
      "audio": "audio/d2.mp3"
     },
     {
-     "who": "sam",
-     "text": "What time do you get up?",
-     "vi": "Bạn thức dậy lúc mấy giờ?",
+     "who": "pu",
+     "text": "I brush my teeth and get dressed.",
+     "vi": "Mình đánh răng và mặc quần áo.",
+     "img": "🪥👕",
      "audio": "audio/d3.mp3"
     },
     {
-     "who": "pu",
-     "text": "I get up at six o'clock.",
-     "vi": "Mình thức dậy lúc sáu giờ.",
+     "who": "sam",
+     "text": "What time do you have breakfast?",
+     "vi": "Bạn ăn sáng lúc mấy giờ?",
+     "img": "🥣",
      "audio": "audio/d4.mp3"
     },
     {
      "who": "pu",
-     "text": "What time do you go to bed?",
-     "vi": "Bạn đi ngủ lúc mấy giờ?",
+     "text": "At seven o'clock.",
+     "vi": "Lúc bảy giờ.",
+     "img": "🕖",
      "audio": "audio/d5.mp3"
     },
     {
      "who": "sam",
-     "text": "At nine o'clock.",
-     "vi": "Lúc chín giờ.",
+     "text": "What time do you go to school?",
+     "vi": "Bạn đi học lúc mấy giờ?",
+     "img": "🏫",
      "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "At half past seven.",
+     "vi": "Lúc bảy giờ rưỡi.",
+     "img": "🕢",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I have lunch at twelve, then I go home.",
+     "vi": "Mình ăn trưa lúc mười hai giờ rồi về nhà.",
+     "img": "🍱🏠",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I do homework and read a book.",
+     "vi": "Mình làm bài tập và đọc sách.",
+     "img": "📝📖",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I play football at four o'clock.",
+     "vi": "Mình chơi bóng đá lúc bốn giờ.",
+     "img": "⚽🕓",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What time do you have dinner?",
+     "vi": "Bạn ăn tối lúc mấy giờ?",
+     "img": "🍲",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "At six thirty. Then I watch TV.",
+     "vi": "Lúc sáu giờ ba mươi. Rồi mình xem ti vi.",
+     "img": "🍲📺",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I take a bath and listen to music.",
+     "vi": "Mình tắm bồn và nghe nhạc.",
+     "img": "🛁🎧",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Good night! I go to bed at nine.",
+     "vi": "Chúc ngủ ngon! Mình đi ngủ lúc chín giờ.",
+     "img": "🛌🌙",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🕢"
+      },
+      {
+       "img": "🕗"
+      },
+      {
+       "img": "🕖"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🕰️"
+      },
+      {
+       "img": "⏰"
+      },
+      {
+       "img": "⌚"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "⏰"
+      },
+      {
+       "img": "⌚"
+      },
+      {
+       "img": "🔔"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🏫"
+      },
+      {
+       "img": "👕"
+      },
+      {
+       "img": "🪥"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "📖"
+      },
+      {
+       "img": "⚽"
+      },
+      {
+       "img": "📝"
+      }
+     ],
+     "answer": 1
+    },
     {
      "id": "or-1",
      "type": "order",
@@ -268,8 +688,10 @@
      "words": [
       "What",
       "time",
-      "is",
-      "it?"
+      "do",
+      "you",
+      "get",
+      "up?"
      ]
     },
     {
@@ -278,11 +700,27 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "I",
-      "have",
-      "breakfast",
+      "The",
+      "alarm",
+      "clock",
+      "rings",
       "at",
-      "seven."
+      "six."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "We",
+      "eat",
+      "dinner",
+      "at",
+      "half",
+      "past",
+      "six."
      ]
     },
     {
@@ -290,13 +728,13 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🕘",
-     "sentence": "It's nine ___.",
+     "img": "⌚",
+     "sentence": "I look at my ___.",
      "choices": [
-      "o'clock",
-      "clock"
+      "book",
+      "watch"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "fi-2",
@@ -304,12 +742,25 @@
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
      "img": "🛌",
-     "sentence": "I go to ___ at nine.",
+     "sentence": "It's ten o'clock. Time to go to ___.",
      "choices": [
       "bed",
       "school"
      ],
      "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🍲",
+     "sentence": "We have ___ at six thirty.",
+     "choices": [
+      "breakfast",
+      "dinner"
+     ],
+     "answer": 1
     }
    ]
   },
@@ -361,15 +812,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-six.mp3",
+     "audio": "audio/p-sit.mp3",
      "choices": [
       {
        "img": "⏰",
        "text": "time"
       },
       {
-       "img": "6️⃣",
-       "text": "six"
+       "img": "🪑",
+       "text": "sit"
       }
      ],
      "answer": 1
@@ -379,11 +830,11 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-sit.mp3",
+     "audio": "audio/p-big.mp3",
      "choices": [
       {
-       "img": "🪑",
-       "text": "sit"
+       "img": "🐘",
+       "text": "big"
       },
       {
        "img": "9️⃣",
@@ -423,32 +874,48 @@
      "type": "speak",
      "img": "⏰",
      "audio": "audio/s1.mp3",
-     "say": "What time is it?",
-     "promptVi": "Hỏi: Mấy giờ rồi?"
+     "say": "What time is it now?",
+     "promptVi": "Hỏi: Bây giờ mấy giờ rồi?"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "🕖",
+     "img": "🕔",
      "audio": "audio/s2.mp3",
-     "say": "It's seven o'clock.",
-     "promptVi": "Trả lời: Bảy giờ"
+     "say": "It's five o'clock.",
+     "promptVi": "Trả lời: Năm giờ"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🌅",
+     "img": "🛌",
      "audio": "audio/s3.mp3",
-     "say": "I get up at six.",
-     "promptVi": "Nói: Mình dậy lúc sáu giờ"
+     "say": "What time do you go to bed?",
+     "promptVi": "Hỏi: Bạn đi ngủ lúc mấy giờ?"
     },
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "🏫",
+     "img": "🕘",
      "audio": "audio/s4.mp3",
-     "say": "I go to school at seven.",
-     "promptVi": "Nói: Mình đi học lúc bảy giờ"
+     "say": "At nine o'clock.",
+     "promptVi": "Trả lời: Lúc chín giờ"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "📖🌙",
+     "audio": "audio/s5.mp3",
+     "say": "I read a book at night.",
+     "promptVi": "Nói: Mình đọc sách vào buổi tối"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🕰️",
+     "audio": "audio/s6.mp3",
+     "say": "Our clock is on the wall.",
+     "promptVi": "Nói: Đồng hồ của chúng mình treo trên tường"
     }
    ]
   },
@@ -459,93 +926,168 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "What time is it?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "🕒",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Routine poster! Pick the cards!",
+     "promptVi": "Làm áp phích việc hằng ngày! Chọn thẻ nào!",
+     "seller": "🧑‍🎨",
+     "basket": "🖼️",
+     "stall": [
       {
-       "text": "It's three o'clock."
-      },
-      {
-       "text": "It's ten o'clock."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "What time do you have dinner?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "🍲🕖",
-     "choices": [
-      {
-       "text": "At seven o'clock."
-      },
-      {
-       "text": "At two o'clock."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "🍲"
-       },
-       "right": "have dinner",
-       "audio": "audio/w-have-dinner.mp3"
-      },
-      {
-       "left": {
-        "img": "🛌"
-       },
-       "right": "go to bed",
-       "audio": "audio/w-go-to-bed.mp3"
-      },
-      {
-       "left": {
-        "img": "🕖"
-       },
-       "right": "o'clock",
-       "audio": "audio/w-o-clock.mp3"
-      },
-      {
-       "left": {
-        "img": "🌅"
-       },
-       "right": "get up",
+       "word": "get up",
+       "img": "🌅",
        "audio": "audio/w-get-up.mp3"
+      },
+      {
+       "word": "brush my teeth",
+       "img": "🪥",
+       "audio": "audio/w-brush-my-teeth.mp3"
+      },
+      {
+       "word": "get dressed",
+       "img": "👕",
+       "audio": "audio/w-get-dressed.mp3"
+      },
+      {
+       "word": "have breakfast",
+       "img": "🥣",
+       "audio": "audio/w-have-breakfast.mp3"
+      },
+      {
+       "word": "go to school",
+       "img": "🏫",
+       "audio": "audio/w-go-to-school.mp3"
+      },
+      {
+       "word": "have lunch",
+       "img": "🍱",
+       "audio": "audio/w-have-lunch.mp3"
+      },
+      {
+       "word": "go home",
+       "img": "🏠",
+       "audio": "audio/w-go-home.mp3"
+      },
+      {
+       "word": "do homework",
+       "img": "📝",
+       "audio": "audio/w-do-homework.mp3"
+      },
+      {
+       "word": "play football",
+       "img": "⚽",
+       "audio": "audio/w-play-football.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "I get up and brush my teeth.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "get up",
+        "brush my teeth"
+       ]
+      },
+      {
+       "say": "I have breakfast and go to school.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "have breakfast",
+        "go to school"
+       ]
+      },
+      {
+       "say": "After lunch I do homework and play football.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "have lunch",
+        "do homework",
+        "play football"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-go-to-school.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Routine poster! Pick the cards!",
+     "promptVi": "Làm áp phích việc hằng ngày! Chọn thẻ nào!",
+     "seller": "🧑‍🎨",
+     "basket": "🖼️",
+     "stall": [
       {
-       "img": "🏫"
+       "word": "have dinner",
+       "img": "🍲",
+       "audio": "audio/w-have-dinner.mp3"
       },
       {
-       "img": "🕖"
+       "word": "watch TV",
+       "img": "📺",
+       "audio": "audio/w-watch-tv.mp3"
       },
       {
-       "img": "🍱"
+       "word": "take a bath",
+       "img": "🛁",
+       "audio": "audio/w-take-a-bath.mp3"
+      },
+      {
+       "word": "listen to music",
+       "img": "🎧",
+       "audio": "audio/w-listen-to-music.mp3"
+      },
+      {
+       "word": "go to bed",
+       "img": "🛌",
+       "audio": "audio/w-go-to-bed.mp3"
+      },
+      {
+       "word": "read a book",
+       "img": "📖",
+       "audio": "audio/w-read-a-book.mp3"
+      },
+      {
+       "word": "o'clock",
+       "img": "🕖",
+       "audio": "audio/w-o-clock.mp3"
+      },
+      {
+       "word": "half past",
+       "img": "🕢",
+       "audio": "audio/w-half-past.mp3"
+      },
+      {
+       "word": "alarm clock",
+       "img": "⏰",
+       "audio": "audio/w-alarm-clock.mp3"
       }
      ],
-     "answer": 0
+     "orders": [
+      {
+       "say": "We have dinner and watch TV.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "have dinner",
+        "watch TV"
+       ]
+      },
+      {
+       "say": "Set the alarm clock for six o'clock.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "alarm clock",
+        "o'clock"
+       ]
+      },
+      {
+       "say": "Take a bath, read a book, go to bed.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "take a bath",
+        "read a book",
+        "go to bed"
+       ]
+      }
+     ]
     }
    ]
   }

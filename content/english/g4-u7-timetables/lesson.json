@@ -8,67 +8,196 @@
  "emoji": "🗓️",
  "words": [
   {
-   "word": "Maths",
+   "word": "Math",
    "vi": "môn Toán",
-   "img": "➗",
-   "audio": "audio/w-maths.mp3",
-   "tags": []
+   "img": "🔢",
+   "audio": "audio/w-math.mp3",
+   "tags": [
+    "core"
+   ]
   },
   {
    "word": "English",
    "vi": "môn Tiếng Anh",
    "img": "🔤",
    "audio": "audio/w-english.mp3",
-   "tags": []
+   "tags": [
+    "core"
+   ]
   },
   {
    "word": "Vietnamese",
    "vi": "môn Tiếng Việt",
    "img": "📖",
    "audio": "audio/w-vietnamese.mp3",
-   "tags": []
+   "tags": [
+    "core"
+   ]
   },
   {
    "word": "Science",
    "vi": "môn Khoa học",
    "img": "🔬",
    "audio": "audio/w-science.mp3",
-   "tags": []
+   "tags": [
+    "core"
+   ]
+  },
+  {
+   "word": "History",
+   "vi": "môn Lịch sử",
+   "img": "🏺",
+   "audio": "audio/w-history.mp3",
+   "tags": [
+    "core"
+   ]
   },
   {
    "word": "Art",
-   "vi": "môn Mĩ thuật",
+   "vi": "môn Mỹ thuật",
    "img": "🎨",
    "audio": "audio/w-art.mp3",
-   "tags": []
+   "tags": [
+    "fun"
+   ]
   },
   {
    "word": "Music",
    "vi": "môn Âm nhạc",
    "img": "🎵",
    "audio": "audio/w-music.mp3",
-   "tags": []
+   "tags": [
+    "fun"
+   ]
   },
   {
-   "word": "PE",
+   "word": "P.E.",
    "vi": "môn Thể dục",
    "img": "🤸",
-   "audio": "audio/w-pe.mp3",
-   "tags": []
+   "audio": "audio/w-p-e.mp3",
+   "tags": [
+    "fun"
+   ]
   },
   {
    "word": "IT",
    "vi": "môn Tin học",
    "img": "💻",
    "audio": "audio/w-it.mp3",
-   "tags": []
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "Handicraft",
+   "vi": "môn Thủ công",
+   "img": "🧶",
+   "audio": "audio/w-handicraft.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "timetable",
+   "vi": "thời khóa biểu",
+   "img": "🗓️",
+   "audio": "audio/w-timetable.mp3",
+   "tags": [
+    "bag"
+   ]
+  },
+  {
+   "word": "notebook",
+   "vi": "quyển vở",
+   "img": "📓",
+   "audio": "audio/w-notebook.mp3",
+   "tags": [
+    "bag"
+   ]
+  },
+  {
+   "word": "textbook",
+   "vi": "sách giáo khoa",
+   "img": "📕",
+   "audio": "audio/w-textbook.mp3",
+   "tags": [
+    "bag"
+   ]
+  },
+  {
+   "word": "pencil case",
+   "vi": "hộp bút",
+   "img": "👝",
+   "audio": "audio/w-pencil-case.mp3",
+   "tags": [
+    "bag"
+   ]
+  },
+  {
+   "word": "ruler",
+   "vi": "cái thước",
+   "img": "📏",
+   "audio": "audio/w-ruler.mp3",
+   "tags": [
+    "bag"
+   ]
+  },
+  {
+   "word": "homework",
+   "vi": "bài tập về nhà",
+   "img": "📝",
+   "audio": "audio/w-homework.mp3",
+   "tags": [
+    "bag"
+   ]
+  },
+  {
+   "word": "lunch box",
+   "vi": "hộp cơm trưa",
+   "img": "🍱",
+   "audio": "audio/w-lunch-box.mp3",
+   "tags": [
+    "bag"
+   ]
+  },
+  {
+   "word": "scissors",
+   "vi": "cái kéo",
+   "img": "✂️",
+   "audio": "audio/w-scissors.mp3",
+   "tags": [
+    "bag"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "core",
+   "name": "Core subjects",
+   "vi": "Môn chính",
+   "img": "📘",
+   "audio": "audio/k-core-subjects.mp3"
+  },
+  {
+   "id": "fun",
+   "name": "Fun subjects",
+   "vi": "Môn năng khiếu",
+   "img": "🎭",
+   "audio": "audio/k-fun-subjects.mp3"
+  },
+  {
+   "id": "bag",
+   "name": "In my bag",
+   "vi": "Trong cặp",
+   "img": "🎒",
+   "audio": "audio/k-in-my-bag.mp3"
   }
  ],
  "patterns": [
   "What subjects do you have today? – I have ___ and ___.",
   "When do you have ___? – I have it on ___s."
  ],
- "review": "Xem thời khóa biểu của con, hỏi \"What subjects do you have today?\".",
+ "review": "Mỗi tối xem thời khóa biểu cùng con và hỏi \"What subjects do you have tomorrow?\". Cho con tự soạn cặp và gọi tên từng món bằng tiếng Anh.",
  "steps": [
   {
    "kind": "warmup",
@@ -78,10 +207,16 @@
    "chant": {
     "audio": "audio/chant.mp3",
     "lines": [
-     "Maths and English, Art and Music!",
+     "Math and English, Art and Music!",
      "What do you have today?",
-     "Science on Monday, PE on Friday!",
+     "Science on Monday, P.E. on Friday!",
      "Learning is fun, hooray!"
+    ],
+    "imgs": [
+     "🔢🔤",
+     "🗓️",
+     "🔬",
+     "🎉"
     ]
    }
   },
@@ -92,81 +227,17 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-maths",
-     "type": "flashcard",
-     "word": "Maths",
-     "vi": "môn Toán",
-     "img": "➗",
-     "audio": "audio/w-maths.mp3"
-    },
-    {
-     "id": "fc-english",
-     "type": "flashcard",
-     "word": "English",
-     "vi": "môn Tiếng Anh",
-     "img": "🔤",
-     "audio": "audio/w-english.mp3"
-    },
-    {
-     "id": "fc-vietnamese",
-     "type": "flashcard",
-     "word": "Vietnamese",
-     "vi": "môn Tiếng Việt",
-     "img": "📖",
-     "audio": "audio/w-vietnamese.mp3"
-    },
-    {
-     "id": "fc-science",
-     "type": "flashcard",
-     "word": "Science",
-     "vi": "môn Khoa học",
-     "img": "🔬",
-     "audio": "audio/w-science.mp3"
-    },
-    {
-     "id": "fc-art",
-     "type": "flashcard",
-     "word": "Art",
-     "vi": "môn Mĩ thuật",
-     "img": "🎨",
-     "audio": "audio/w-art.mp3"
-    },
-    {
-     "id": "fc-music",
-     "type": "flashcard",
-     "word": "Music",
-     "vi": "môn Âm nhạc",
-     "img": "🎵",
-     "audio": "audio/w-music.mp3"
-    },
-    {
-     "id": "fc-pe",
-     "type": "flashcard",
-     "word": "PE",
-     "vi": "môn Thể dục",
-     "img": "🤸",
-     "audio": "audio/w-pe.mp3"
-    },
-    {
-     "id": "fc-it",
-     "type": "flashcard",
-     "word": "IT",
-     "vi": "môn Tin học",
-     "img": "💻",
-     "audio": "audio/w-it.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-core",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
      "pairs": [
       {
        "left": {
-        "img": "➗"
+        "img": "🔢"
        },
-       "right": "Maths",
-       "audio": "audio/w-maths.mp3"
+       "right": "Math",
+       "audio": "audio/w-math.mp3"
       },
       {
        "left": {
@@ -192,39 +263,130 @@
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-fun",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎨"
+       },
+       "right": "Art",
+       "audio": "audio/w-art.mp3"
+      },
+      {
+       "left": {
+        "img": "🎵"
+       },
+       "right": "Music",
+       "audio": "audio/w-music.mp3"
+      },
+      {
+       "left": {
+        "img": "🤸"
+       },
+       "right": "P.E.",
+       "audio": "audio/w-p-e.mp3"
+      },
+      {
+       "left": {
+        "img": "💻"
+       },
+       "right": "IT",
+       "audio": "audio/w-it.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-bag",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🗓️"
+       },
+       "right": "timetable",
+       "audio": "audio/w-timetable.mp3"
+      },
+      {
+       "left": {
+        "img": "📓"
+       },
+       "right": "notebook",
+       "audio": "audio/w-notebook.mp3"
+      },
+      {
+       "left": {
+        "img": "📕"
+       },
+       "right": "textbook",
+       "audio": "audio/w-textbook.mp3"
+      },
+      {
+       "left": {
+        "img": "👝"
+       },
+       "right": "pencil case",
+       "audio": "audio/w-pencil-case.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-core",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-art.mp3",
+     "audio": "audio/w-history.mp3",
      "choices": [
       {
-       "img": "🎨"
+       "img": "👝"
       },
       {
-       "img": "🔤"
+       "img": "🏺"
       },
       {
        "img": "🎵"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
-     "id": "li-2",
+     "id": "li-fun",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-music.mp3",
+     "audio": "audio/w-handicraft.mp3",
      "choices": [
       {
-       "img": "🤸"
+       "img": "🔤"
       },
       {
-       "img": "🎵"
+       "img": "🧶"
       },
       {
-       "img": "🎨"
+       "img": "✂️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-bag",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-scissors.mp3",
+     "choices": [
+      {
+       "img": "🔬"
+      },
+      {
+       "img": "✂️"
+      },
+      {
+       "img": "🗓️"
       }
      ],
      "answer": 1
@@ -236,50 +398,212 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky check the timetable and pack their schoolbags.",
+    "vi": "Pu và Lucky xem thời khóa biểu rồi soạn cặp sách.",
+    "img": "🗓️🎒",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
-     "who": "pu",
-     "text": "What subjects do you have today?",
-     "vi": "Hôm nay bạn học môn gì?",
+     "who": "sam",
+     "text": "Let's pack our schoolbags.",
+     "vi": "Mình soạn cặp sách nhé.",
+     "img": "🎒",
      "audio": "audio/d1.mp3"
     },
     {
-     "who": "sam",
-     "text": "I have Maths, English and Art.",
-     "vi": "Mình học Toán, Tiếng Anh và Mĩ thuật.",
+     "who": "pu",
+     "text": "OK. What subjects do you have today?",
+     "vi": "Được. Hôm nay bạn học môn gì?",
+     "img": "🗓️",
      "audio": "audio/d2.mp3"
     },
     {
-     "who": "pu",
-     "text": "When do you have Music?",
-     "vi": "Khi nào bạn học Âm nhạc?",
+     "who": "sam",
+     "text": "I have Math, English and Art.",
+     "vi": "Mình học Toán, Tiếng Anh và Mỹ thuật.",
+     "img": "🔢🔤🎨",
      "audio": "audio/d3.mp3"
     },
     {
-     "who": "sam",
-     "text": "I have it on Tuesdays and Thursdays.",
-     "vi": "Mình học vào thứ Ba và thứ Năm.",
+     "who": "pu",
+     "text": "I have Vietnamese, Science and History.",
+     "vi": "Mình học Tiếng Việt, Khoa học và Lịch sử.",
+     "img": "📖🔬🏺",
      "audio": "audio/d4.mp3"
     },
     {
-     "who": "pu",
-     "text": "Me too!",
-     "vi": "Mình cũng vậy!",
+     "who": "sam",
+     "text": "When do you have Music?",
+     "vi": "Khi nào bạn học Âm nhạc?",
+     "img": "🎵",
      "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I have it on Tuesdays and Thursdays.",
+     "vi": "Mình học vào thứ Ba và thứ Năm.",
+     "img": "2️⃣4️⃣",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "We have Handicraft tomorrow. Take scissors.",
+     "vi": "Mai có môn Thủ công. Nhớ mang kéo.",
+     "img": "🧶✂️",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I have a ruler, a pencil case and a textbook.",
+     "vi": "Mình có thước, hộp bút và sách giáo khoa.",
+     "img": "📏👝📕",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Do we have P.E. or IT tomorrow?",
+     "vi": "Mai mình học Thể dục hay Tin học?",
+     "img": "🤸💻",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "P.E. Bring your lunch box.",
+     "vi": "Thể dục. Nhớ mang hộp cơm.",
+     "img": "🤸🍱",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Is my homework in my notebook?",
+     "vi": "Bài tập về nhà của mình có trong vở không?",
+     "img": "📝📓",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes, it is. My bag is ready!",
+     "vi": "Có. Cặp của mình xong rồi!",
+     "img": "📓🎒",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Me too! Let's go to school.",
+     "vi": "Mình cũng vậy! Mình đi học thôi.",
+     "img": "🎒🏫",
+     "audio": "audio/d13.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🧪"
+      },
+      {
+       "img": "🔬"
+      },
+      {
+       "img": "🔭"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "✂️"
+      },
+      {
+       "img": "📏"
+      },
+      {
+       "img": "📌"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "📖"
+      },
+      {
+       "img": "📕"
+      },
+      {
+       "img": "📓"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🍙"
+      },
+      {
+       "img": "🍱"
+      },
+      {
+       "img": "🥪"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "⏰"
+      },
+      {
+       "img": "🗓️"
+      },
+      {
+       "img": "📅"
+      }
+     ],
+     "answer": 1
+    },
     {
      "id": "or-1",
      "type": "order",
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "When",
-      "do",
-      "you",
+      "I",
       "have",
-      "English?"
+      "History",
+      "on",
+      "Wednesdays."
      ]
     },
     {
@@ -288,11 +612,23 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "I",
-      "have",
-      "it",
-      "on",
-      "Mondays."
+      "Is",
+      "your",
+      "homework",
+      "ready?"
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "My",
+      "pencil",
+      "case",
+      "is",
+      "new."
      ]
     },
     {
@@ -300,10 +636,10 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "➗",
+     "img": "🔢",
      "sentence": "I have ___ today.",
      "choices": [
-      "Maths",
+      "Math",
       "Music"
      ],
      "answer": 0
@@ -314,10 +650,23 @@
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
      "img": "🤸",
-     "sentence": "I have PE ___ Fridays.",
+     "sentence": "I have P.E. ___ Fridays.",
      "choices": [
       "on",
       "in"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "📝",
+     "sentence": "I do my ___ after school.",
+     "choices": [
+      "homework",
+      "timetable"
      ],
      "answer": 0
     }
@@ -328,7 +677,7 @@
    "icon": "🔤",
    "title": "Sounds",
    "vi": "Trọng âm từ",
-   "note": "MA-ths, ENG-lish, MU-sic nhấn âm đầu; Vi-et-na-MESE nhấn cuối.",
+   "note": "MATH, ENG-lish, MU-sic nhấn âm đầu; Vi-et-na-MESE nhấn cuối.",
    "activities": [
     {
      "id": "ph-1",
@@ -371,15 +720,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-vietnamese.mp3",
+     "audio": "audio/p-today.mp3",
      "choices": [
       {
        "img": "🔤",
        "text": "English"
       },
       {
-       "img": "📖",
-       "text": "Vietnamese"
+       "img": "📅",
+       "text": "today"
       }
      ],
      "answer": 1
@@ -389,18 +738,18 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-today.mp3",
+     "audio": "audio/p-hello.mp3",
      "choices": [
-      {
-       "img": "📅",
-       "text": "today"
-      },
       {
        "img": "🔬",
        "text": "Science"
+      },
+      {
+       "img": "👋",
+       "text": "hello"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -431,26 +780,26 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "🗓️",
+     "img": "1️⃣",
      "audio": "audio/s1.mp3",
-     "say": "What subjects do you have today?",
-     "promptVi": "Hỏi: Hôm nay học môn gì?"
+     "say": "What subjects do you have on Monday?",
+     "promptVi": "Hỏi: Thứ Hai bạn học môn gì?"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "🔬",
+     "img": "🔤💻",
      "audio": "audio/s2.mp3",
-     "say": "I have Science and IT.",
-     "promptVi": "Trả lời: Mình học Khoa học và Tin học"
+     "say": "I have English and IT.",
+     "promptVi": "Trả lời: Mình học Tiếng Anh và Tin học"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🎨",
+     "img": "🔬",
      "audio": "audio/s3.mp3",
-     "say": "When do you have Art?",
-     "promptVi": "Hỏi: Khi nào học Mĩ thuật?"
+     "say": "When do you have Science?",
+     "promptVi": "Hỏi: Khi nào bạn học Khoa học?"
     },
     {
      "id": "sp-4",
@@ -459,6 +808,22 @@
      "audio": "audio/s4.mp3",
      "say": "I have it on Wednesdays.",
      "promptVi": "Trả lời: Mình học vào thứ Tư"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "📝",
+     "audio": "audio/s5.mp3",
+     "say": "Do you have homework today?",
+     "promptVi": "Hỏi: Hôm nay bạn có bài tập về nhà không?"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🔢📝",
+     "audio": "audio/s6.mp3",
+     "say": "Yes, I do. I have Math homework.",
+     "promptVi": "Trả lời: Có. Mình có bài tập Toán"
     }
    ]
   },
@@ -469,93 +834,170 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "Which subject is it?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "🔬",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Pack your schoolbag for tomorrow!",
+     "promptVi": "Soạn cặp cho ngày mai nào!",
+     "seller": "👩‍🏫",
+     "basket": "🎒",
+     "stall": [
       {
-       "text": "Science."
+       "word": "Math",
+       "img": "🔢",
+       "audio": "audio/w-math.mp3"
       },
       {
-       "text": "Art."
+       "word": "English",
+       "img": "🔤",
+       "audio": "audio/w-english.mp3"
+      },
+      {
+       "word": "Vietnamese",
+       "img": "📖",
+       "audio": "audio/w-vietnamese.mp3"
+      },
+      {
+       "word": "Science",
+       "img": "🔬",
+       "audio": "audio/w-science.mp3"
+      },
+      {
+       "word": "History",
+       "img": "🏺",
+       "audio": "audio/w-history.mp3"
+      },
+      {
+       "word": "notebook",
+       "img": "📓",
+       "audio": "audio/w-notebook.mp3"
+      },
+      {
+       "word": "textbook",
+       "img": "📕",
+       "audio": "audio/w-textbook.mp3"
+      },
+      {
+       "word": "ruler",
+       "img": "📏",
+       "audio": "audio/w-ruler.mp3"
+      },
+      {
+       "word": "homework",
+       "img": "📝",
+       "audio": "audio/w-homework.mp3"
       }
      ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "Which subject is it?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "💻",
-     "choices": [
+     "orders": [
       {
-       "text": "IT."
+       "say": "I have English tomorrow, so I pack my notebook.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "English",
+        "notebook"
+       ]
       },
       {
-       "text": "PE."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "🎨"
-       },
-       "right": "Art",
-       "audio": "audio/w-art.mp3"
+       "say": "We have Math. Take a ruler and textbook!",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "Math",
+        "ruler",
+        "textbook"
+       ]
       },
       {
-       "left": {
-        "img": "🎵"
-       },
-       "right": "Music",
-       "audio": "audio/w-music.mp3"
-      },
-      {
-       "left": {
-        "img": "🤸"
-       },
-       "right": "PE",
-       "audio": "audio/w-pe.mp3"
-      },
-      {
-       "left": {
-        "img": "💻"
-       },
-       "right": "IT",
-       "audio": "audio/w-it.mp3"
+       "say": "Vietnamese and History are on Friday. Pack your homework.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "Vietnamese",
+        "History",
+        "homework"
+       ]
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-art.mp3",
-     "choices": [
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Pack your schoolbag for tomorrow!",
+     "promptVi": "Soạn cặp cho ngày mai nào!",
+     "seller": "👩‍🏫",
+     "basket": "🎒",
+     "stall": [
       {
-       "img": "🎵"
+       "word": "Art",
+       "img": "🎨",
+       "audio": "audio/w-art.mp3"
       },
       {
-       "img": "🎨"
+       "word": "Music",
+       "img": "🎵",
+       "audio": "audio/w-music.mp3"
       },
       {
-       "img": "🔬"
+       "word": "P.E.",
+       "img": "🤸",
+       "audio": "audio/w-p-e.mp3"
+      },
+      {
+       "word": "IT",
+       "img": "💻",
+       "audio": "audio/w-it.mp3"
+      },
+      {
+       "word": "Handicraft",
+       "img": "🧶",
+       "audio": "audio/w-handicraft.mp3"
+      },
+      {
+       "word": "timetable",
+       "img": "🗓️",
+       "audio": "audio/w-timetable.mp3"
+      },
+      {
+       "word": "pencil case",
+       "img": "👝",
+       "audio": "audio/w-pencil-case.mp3"
+      },
+      {
+       "word": "lunch box",
+       "img": "🍱",
+       "audio": "audio/w-lunch-box.mp3"
+      },
+      {
+       "word": "scissors",
+       "img": "✂️",
+       "audio": "audio/w-scissors.mp3"
       }
      ],
-     "answer": 1
+     "orders": [
+      {
+       "say": "Check the timetable. We have P.E. today.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "timetable",
+        "P.E."
+       ]
+      },
+      {
+       "say": "We have Art and Handicraft, so take your scissors.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "Art",
+        "Handicraft",
+        "scissors"
+       ]
+      },
+      {
+       "say": "Music and IT today. My pencil case is ready.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "Music",
+        "IT",
+        "pencil case"
+       ]
+      }
+     ]
     }
    ]
   }
