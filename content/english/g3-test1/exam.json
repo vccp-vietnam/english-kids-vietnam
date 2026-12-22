@@ -1,0 +1,334 @@
+{
+ "id": "g3-test1",
+ "grade": "g3",
+ "k": 1,
+ "units": "1–5",
+ "parts": [
+  {
+   "key": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "t-l1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "👂"
+      },
+      {
+       "img": "👃"
+      },
+      {
+       "img": "👄"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🎤"
+      },
+      {
+       "img": "🎨"
+      },
+      {
+       "img": "💃"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-l3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🌅"
+      },
+      {
+       "img": "🌙"
+      },
+      {
+       "img": "🙋"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "👦"
+      },
+      {
+       "img": "👧"
+      },
+      {
+       "img": "🧑‍🏫"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-l5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "👄"
+      },
+      {
+       "img": "👁️"
+      },
+      {
+       "img": "👂"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc",
+   "activities": [
+    {
+     "id": "t-r1",
+     "type": "choice",
+     "prompt": "How old is Mai?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r1.mp3",
+     "passage": "Hello. My name's Mai. I'm eight years old. I like drawing. This is my friend Nam. Nam is nine years old. He likes singing.",
+     "choices": [
+      {
+       "text": "seven"
+      },
+      {
+       "text": "eight"
+      },
+      {
+       "text": "nine"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r2",
+     "type": "choice",
+     "prompt": "What's Mai's hobby?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r2.mp3",
+     "passage": "Hello. My name's Mai. I'm eight years old. I like drawing. This is my friend Nam. Nam is nine years old. He likes singing.",
+     "choices": [
+      {
+       "text": "singing"
+      },
+      {
+       "text": "dancing"
+      },
+      {
+       "text": "drawing"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r3",
+     "type": "choice",
+     "prompt": "Nam is Mai's ___.",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r3.mp3",
+     "passage": "Hello. My name's Mai. I'm eight years old. I like drawing. This is my friend Nam. Nam is nine years old. He likes singing.",
+     "choices": [
+      {
+       "text": "friend"
+      },
+      {
+       "text": "teacher"
+      },
+      {
+       "text": "dad"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-r4",
+     "type": "choice",
+     "prompt": "How old is Nam?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r4.mp3",
+     "passage": "Hello. My name's Mai. I'm eight years old. I like drawing. This is my friend Nam. Nam is nine years old. He likes singing.",
+     "choices": [
+      {
+       "text": "seven"
+      },
+      {
+       "text": "eight"
+      },
+      {
+       "text": "nine"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r5",
+     "type": "choice",
+     "prompt": "What's Nam's hobby?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r5.mp3",
+     "passage": "Hello. My name's Mai. I'm eight years old. I like drawing. This is my friend Nam. Nam is nine years old. He likes singing.",
+     "choices": [
+      {
+       "text": "singing"
+      },
+      {
+       "text": "dancing"
+      },
+      {
+       "text": "drawing"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Viết",
+   "activities": [
+    {
+     "id": "t-w1",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ.",
+     "word": "eye",
+     "img": "👁️"
+    },
+    {
+     "id": "t-w2",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "nose",
+     "frame": "Touch your ___!",
+     "img": "👃"
+    },
+    {
+     "id": "t-w3",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới.",
+     "word": "singing",
+     "frame": "I like ___.",
+     "accept": [
+      "singing",
+      "dancing",
+      "drawing",
+      "painting"
+     ]
+    },
+    {
+     "id": "t-w4",
+     "type": "write",
+     "mode": "letters",
+     "prompt": "Spell the word.",
+     "promptVi": "Ghép chữ thành từ.",
+     "word": "friend",
+     "img": "👫"
+    },
+    {
+     "id": "t-w5",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "dad",
+     "frame": "This is my ___.",
+     "img": "👨",
+     "vi": "bố"
+    }
+   ]
+  },
+  {
+   "key": "speak",
+   "icon": "🎤",
+   "title": "Speaking",
+   "vi": "Nói",
+   "activities": [
+    {
+     "id": "t-s1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "This is my friend."
+    },
+    {
+     "id": "t-s2",
+     "type": "speak",
+     "prompt": "What's your name?",
+     "promptVi": "Trả lời bằng tên của con.",
+     "audio": "audio/s2.mp3",
+     "say": "My name is",
+     "accept": [
+      "My name's"
+     ],
+     "frame": "My name's ___."
+    },
+    {
+     "id": "t-s3",
+     "type": "speak",
+     "prompt": "What's your hobby?",
+     "promptVi": "Trả lời về sở thích của con.",
+     "audio": "audio/s3.mp3",
+     "say": "I like singing.",
+     "accept": [
+      "I like dancing.",
+      "I like drawing.",
+      "I like painting."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "singing",
+      "dancing",
+      "drawing",
+      "painting"
+     ]
+    }
+   ]
+  }
+ ]
+}

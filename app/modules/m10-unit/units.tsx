@@ -1,7 +1,8 @@
 /** Danh sách Unit Global Success từng lớp + màn chọn Unit (M10). */
 import { useEffect, useState } from 'preact/hooks';
 import { listProgress, type Progress } from '../m06-games';
-import { navigate } from '../../core';
+import { isOn, navigate } from '../../core';
+import { EXAMS } from './exam';
 import { GRADE_EN, type Child, type Grade } from '../m07-profiles';
 
 const TABS: Grade[] = ['g1', 'g2', 'g3', 'g4', 'g5'];
@@ -76,6 +77,12 @@ export function UnitList(p: { child: Child; grade: Grade; onOpen: (packId: strin
                 </button>
               ) : <div class="unit review soon"><span class="cov">🎁</span><span class="tx"><b>Review {k}</b><small>Coming soon</small></span></div>;
             })()}
+            {isOn('exam') && EXAMS.includes(`${g}-${revAt.indexOf(u.n) + 1}`) && (
+              <button class="unit review open" onClick={() => { Audio.sfx('cham'); navigate(`/exam/${g}/${revAt.indexOf(u.n) + 1}`); }}>
+                <span class="cov">📝</span>
+                <span class="tx"><b>Kiểm tra 4 kỹ năng</b><small>Unit 1–{u.n} (bản thử)</small>{stars[`${g}-test${revAt.indexOf(u.n) + 1}`] ? <Stars n={stars[`${g}-test${revAt.indexOf(u.n) + 1}`]} /> : null}</span>
+              </button>
+            )}
           </>
         ))}
       </div>

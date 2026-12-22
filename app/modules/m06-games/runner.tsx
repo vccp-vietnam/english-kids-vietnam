@@ -21,10 +21,13 @@ export interface RunnerProps {
   title?: string;
   onFinish: (r: { results: ActivityResult[]; score: number; stars: 1 | 2 | 3 }) => void;
   onExit?: () => void;
+  /** Không hiện màn khen cuối (bài kiểm tra có bảng điểm riêng). */
+  noEnd?: boolean;
 }
 
 export function Runner(p: RunnerProps) {
-  useEffect(() => { resetStreak(); return () => stopClip(); }, []); // rời bước/màn hình: ngắt tiếng đang đọc
+  const alive = useRef(true);
+  useEffect(() => { resetStreak(); alive.current = true; return () => { alive.current = false; stopClip(); }; }, []); // rời bước/màn hình: ngắt tiếng đang đọc
   const [i, setI] = useState(0);
   const [cheer, setCheer] = useState<{ text: string; star: boolean } | null>(null);
   const [end, setEnd] = useState<ReturnType<typeof summarize> | null>(null);
@@ -37,9 +40,9 @@ export function Runner(p: RunnerProps) {
     guide: p.guide ?? 'pu',
     activityId: a?.id,
     activityType: a?.type,
-    done: (firstTry, tries, missedWords) => {
+    done: (firstTry, tries, missedWords, noMic) => {
       if (results.current.some((r) => r.id === a.id)) return; // chạm 2 lần
-      results.current.push({ id: a.id, type: a.type, firstTry, tries, missedWords });
+      results.current.push({ id: a.id, type: a.type, firstTry, tries, missedWords, ...(noMic && { noMic }) });
       // Khen bằng giọng (mục 6): chờ đọc xong (tối đa ~1,8 giây) rồi mới sang câu sau, để giọng không bị cắt.
       let wait: Promise<unknown> = Promise.resolve();
       if (a.type !== 'flashcard' && a.type !== 'read') {
@@ -51,7 +54,7 @@ export function Runner(p: RunnerProps) {
       if (i + 1 < p.activities.length) next().then(() => setI(i + 1));
       else {
         const s = summarize(results.current);
-        next().then(() => { sfx('sao'); setEnd(s); });
+        next().then(() => { if (p.noEnd) return alive.current && p.onFinish({ results: results.current, ...s }); sfx('sao'); setEnd(s); });
       }
     },
   };
