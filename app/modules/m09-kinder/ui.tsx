@@ -88,7 +88,7 @@ export function KinderVillage(props: { child: Child; onBack: () => void; onOpen:
 }
 
 /** Vận động theo lệnh (TPR): hình to chuyển động + lời đọc, con làm theo rồi bấm Done. */
-export function TprView(props: { items: Tpr[]; resolve: (m: string) => string; onDone: () => void }) {
+export function TprView(props: { items: Tpr[]; resolve: (m: string) => string; onDone: () => void; onExit?: () => void }) {
   useEffect(() => () => Audio.stopClip(), []); // rời bước/màn hình: ngắt tiếng đang đọc
   const [i, setI] = useState(0);
   const t = props.items[i];
@@ -96,7 +96,10 @@ export function TprView(props: { items: Tpr[]; resolve: (m: string) => string; o
   if (!t) return null;
   return (
     <div class="play">
-      <div class="pbar"><i style={{ width: `${(i / props.items.length) * 100}%` }} /></div>
+      <div class="play-top">
+        {props.onExit && <button class="xbtn" aria-label="Thoát" onClick={props.onExit}>✕</button>}
+        <div class="pbar"><i style={{ width: `${(i / props.items.length) * 100}%` }} /></div>
+      </div>
       <div class="tpr glass">
         <span class={`big mv-${t.move}`}>{t.emoji}</span>
         <h2>{t.text}</h2>
@@ -155,7 +158,7 @@ export function KinderLesson(props: { child: Child; packId: string; onExit: () =
   if (step != null) {
     const s = L.steps[step];
     setTutorStep(s.kind);
-    if (s.kind === 'move') return <TprView items={s.tpr} resolve={resolve} onDone={() => finishStep(s, 1)} />;
+    if (s.kind === 'move') return <TprView items={s.tpr} resolve={resolve} onDone={() => finishStep(s, 1)} onExit={() => setStep(null)} />;
     if (s.kind === 'phonics') return <PhonicsStep child={props.child} onExit={() => setStep(null)} onFinish={(r, score) => { results.current.push(...r); finishStep(s, score); }} />;
     return (
       <Runner activities={s.activities} level="kinder" resolve={resolve} guide={s.kind === 'play' ? 'sam' : 'pu'} onExit={() => setStep(null)}
@@ -168,7 +171,7 @@ export function KinderLesson(props: { child: Child; packId: string; onExit: () =
   const go = async (i: number) => {
     if (starting.current) return;
     starting.current = true;
-    await Promise.race([cue(props.packId, 'step-' + L.steps[i].kind), new Promise((r) => setTimeout(r, 2200))]);
+    await Promise.race([cue(props.packId, 'step-' + L.steps[i].kind), new Promise((r) => setTimeout(r, 1300))]); // tiếng lời gọi dứt ở ~1,1–1,45s, phần sau là im lặng
     starting.current = false;
     setStep(i);
   };
