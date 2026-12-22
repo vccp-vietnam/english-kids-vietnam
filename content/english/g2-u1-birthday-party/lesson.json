@@ -195,6 +195,15 @@
    "tags": [
     "party"
    ]
+  },
+  {
+   "word": "yummy",
+   "vi": "ngon",
+   "img": "😋",
+   "audio": "audio/w-yummy.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -225,11 +234,20 @@
    "vi": "Đồ dùng trong tiệc",
    "img": "🎉",
    "audio": "audio/k-party-things.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "I want some ___.",
-  "Happy birthday!"
+  "Happy birthday!",
+  "I like ___.",
+  "The ___ is yummy."
  ],
  "review": "Dịp sinh nhật người thân, cùng con chúc \"Happy birthday!\" rồi chọn món: hỏi \"What do you want?\", con đáp \"I want some pizza.\" Chỉ đồ trong tiệc (bóng bay, nến, quà) và nhờ con gọi tên bằng tiếng Anh.",
  "steps": [
@@ -450,13 +468,13 @@
      "audio": "audio/w-lemonade.mp3",
      "choices": [
       {
-       "img": "🍵"
+       "img": "🎁"
       },
       {
        "img": "🍋"
       },
       {
-       "img": "🥧"
+       "img": "🎈"
       }
      ],
      "answer": 1
@@ -469,13 +487,32 @@
      "audio": "audio/w-camera.mp3",
      "choices": [
       {
-       "img": "💌"
-      },
-      {
-       "img": "🍰"
+       "img": "🍋"
       },
       {
        "img": "📷"
+      },
+      {
+       "img": "🥛"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-yummy.mp3",
+     "choices": [
+      {
+       "img": "🕯️"
+      },
+      {
+       "img": "🍋"
+      },
+      {
+       "img": "😋"
       }
      ],
      "answer": 2
@@ -595,16 +632,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🧃"
+       "img": "🍵"
       },
       {
        "img": "🥛"
       },
       {
-       "img": "🍵"
+       "img": "🧃"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -614,16 +651,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🥧"
+       "img": "🍰"
       },
       {
        "img": "🍪"
       },
       {
-       "img": "🍰"
+       "img": "🥧"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -633,16 +670,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🍦"
+       "img": "🍬"
       },
       {
        "img": "🍪"
       },
       {
-       "img": "🍬"
+       "img": "🍦"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -652,16 +689,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "📷"
+       "img": "💌"
       },
       {
-       "img": "💌"
+       "img": "📷"
       },
       {
        "img": "🎁"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -671,16 +708,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🧃"
+       "img": "🍋"
       },
       {
-       "img": "🍋"
+       "img": "🧃"
       },
       {
        "img": "💧"
       }
      ],
-     "answer": 1
+     "answer": 0
     }
    ]
   },
@@ -753,15 +790,15 @@
      "audio": "audio/p-banana.mp3",
      "choices": [
       {
-       "img": "🍌",
-       "text": "banana"
-      },
-      {
        "img": "🍝",
        "text": "pasta"
+      },
+      {
+       "img": "🍌",
+       "text": "banana"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -828,6 +865,22 @@
      "audio": "audio/s5.mp3",
      "say": "Light the candle!",
      "promptVi": "Nói: Thắp nến nào!"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🍿",
+     "audio": "audio/s6.mp3",
+     "say": "I like popcorn.",
+     "promptVi": "Nói: Mình thích bắp rang"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🍰",
+     "audio": "audio/s7.mp3",
+     "say": "The cake is yummy.",
+     "promptVi": "Nói: Bánh ngọt ngon quá"
     }
    ]
   },

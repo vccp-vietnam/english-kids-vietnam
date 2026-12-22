@@ -204,6 +204,15 @@
    "tags": [
     "count"
    ]
+  },
+  {
+   "word": "fox",
+   "vi": "con cáo",
+   "img": "🦊",
+   "audio": "audio/w-fox.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -234,6 +243,13 @@
    "vi": "Số đếm",
    "img": "🔢",
    "audio": "audio/k-numbers.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -421,16 +437,16 @@
      "audio": "audio/w-chick.mp3",
      "choices": [
       {
-       "img": "🧺"
-      },
-      {
-       "img": "🐥"
+       "img": "🦊"
       },
       {
        "img": "🥕"
+      },
+      {
+       "img": "🐥"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-food",
@@ -443,10 +459,10 @@
        "img": "🍅"
       },
       {
-       "img": "🥔"
+       "img": "📦"
       },
       {
-       "img": "🦃"
+       "img": "🐂"
       }
      ],
      "answer": 0
@@ -459,16 +475,16 @@
      "audio": "audio/w-bell.mp3",
      "choices": [
       {
-       "img": "🌽"
-      },
-      {
-       "img": "3️⃣"
-      },
-      {
        "img": "🔔"
+      },
+      {
+       "img": "5️⃣"
+      },
+      {
+       "img": "🦊"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-count",
@@ -478,13 +494,32 @@
      "audio": "audio/w-six.mp3",
      "choices": [
       {
-       "img": "🥔"
+       "img": "🌽"
       },
       {
-       "img": "👜"
+       "img": "🥕"
       },
       {
        "img": "6️⃣"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-fox.mp3",
+     "choices": [
+      {
+       "img": "🔔"
+      },
+      {
+       "img": "🥕"
+      },
+      {
+       "img": "🦊"
       }
      ],
      "answer": 2
@@ -604,16 +639,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🐓"
-      },
-      {
        "img": "🐔"
       },
       {
        "img": "🦃"
+      },
+      {
+       "img": "🐓"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -626,10 +661,10 @@
        "img": "🐑"
       },
       {
-       "img": "🐖"
+       "img": "🐐"
       },
       {
-       "img": "🐐"
+       "img": "🐖"
       }
      ],
      "answer": 0
@@ -680,16 +715,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🌽"
-      },
-      {
        "img": "🥕"
       },
       {
        "img": "🥔"
+      },
+      {
+       "img": "🌽"
       }
      ],
-     "answer": 1
+     "answer": 0
     }
    ]
   },
@@ -726,15 +761,15 @@
      "audio": "audio/p-box.mp3",
      "choices": [
       {
-       "img": "🌊",
-       "text": "sea"
-      },
-      {
        "img": "📦",
        "text": "box"
+      },
+      {
+       "img": "🌊",
+       "text": "sea"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -762,15 +797,15 @@
      "audio": "audio/p-sand.mp3",
      "choices": [
       {
-       "img": "📦",
-       "text": "box"
-      },
-      {
        "img": "🏖️",
        "text": "sand"
+      },
+      {
+       "img": "📦",
+       "text": "box"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",

@@ -204,6 +204,33 @@
    "tags": [
     "night"
    ]
+  },
+  {
+   "word": "wash",
+   "vi": "rửa",
+   "img": "🧼",
+   "audio": "audio/w-wash.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "window",
+   "vi": "cửa sổ",
+   "img": "🪟",
+   "audio": "audio/w-window.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -234,12 +261,20 @@
    "vi": "Buổi tối",
    "img": "🌙",
    "audio": "audio/k-evening-and-night.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "This is the ___.",
   "Look at the ___!",
-  "Good night, ___."
+  "Good night, ___.",
+  "How many ___ can you see?"
  ],
  "review": "Buổi tối cùng con đi quanh nhà, chỉ từng phòng và nói \"This is the kitchen.\" Trước khi ngủ, nhắc \"Wash your hands!\" rồi chúc \"Good night, Mom and Dad!\"",
  "steps": [
@@ -415,6 +450,35 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧼"
+       },
+       "right": "wash",
+       "audio": "audio/w-wash.mp3"
+      },
+      {
+       "left": {
+        "img": "💧"
+       },
+       "right": "water",
+       "audio": "audio/w-water.mp3"
+      },
+      {
+       "left": {
+        "img": "🪟"
+       },
+       "right": "window",
+       "audio": "audio/w-window.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-house",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -422,16 +486,16 @@
      "audio": "audio/w-garage.mp3",
      "choices": [
       {
+       "img": "🔦"
+      },
+      {
+       "img": "🚰"
+      },
+      {
        "img": "🚗"
-      },
-      {
-       "img": "🏠"
-      },
-      {
-       "img": "😴"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-bath",
@@ -441,10 +505,10 @@
      "audio": "audio/w-tap.mp3",
      "choices": [
       {
-       "img": "🌃"
+       "img": "🧼"
       },
       {
-       "img": "🔦"
+       "img": "🚽"
       },
       {
        "img": "🚰"
@@ -460,32 +524,51 @@
      "audio": "audio/w-flashlight.mp3",
      "choices": [
       {
-       "img": "🚽"
-      },
-      {
        "img": "🔦"
       },
       {
-       "img": "🚰"
+       "img": "🪟"
+      },
+      {
+       "img": "🍽️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-night",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-dream.mp3",
+     "audio": "audio/w-story.mp3",
      "choices": [
       {
-       "img": "🍳"
+       "img": "🌙"
       },
       {
-       "img": "💭"
+       "img": "📺"
       },
       {
-       "img": "☎️"
+       "img": "📖"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-window.mp3",
+     "choices": [
+      {
+       "img": "🛏️"
+      },
+      {
+       "img": "🪟"
+      },
+      {
+       "img": "🍽️"
       }
      ],
      "answer": 1
@@ -612,16 +695,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "📺"
+       "img": "📖"
       },
       {
        "img": "📻"
       },
       {
-       "img": "📖"
+       "img": "📺"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -631,16 +714,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "🍳"
+      },
+      {
        "img": "🚗"
       },
       {
        "img": "🛏️"
-      },
-      {
-       "img": "🍳"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -650,16 +733,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "🚰"
+      },
+      {
        "img": "🛁"
       },
       {
        "img": "🚽"
-      },
-      {
-       "img": "🚰"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -669,16 +752,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🔦"
+       "img": "🕯️"
       },
       {
-       "img": "🕯️"
+       "img": "🔦"
       },
       {
        "img": "⭐"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -688,16 +771,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "😴"
-      },
-      {
        "img": "🛁"
       },
       {
        "img": "🍽️"
+      },
+      {
+       "img": "😴"
       }
      ],
-     "answer": 2
+     "answer": 1
     }
    ]
   },
@@ -734,15 +817,15 @@
      "audio": "audio/p-water.mp3",
      "choices": [
       {
-       "img": "💧",
-       "text": "water"
-      },
-      {
        "img": "🦺",
        "text": "vest"
+      },
+      {
+       "img": "💧",
+       "text": "water"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -770,15 +853,15 @@
      "audio": "audio/p-violin.mp3",
      "choices": [
       {
-       "img": "💧",
-       "text": "water"
-      },
-      {
        "img": "🎻",
        "text": "violin"
+      },
+      {
+       "img": "💧",
+       "text": "water"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -845,6 +928,22 @@
      "audio": "audio/s5.mp3",
      "say": "Good night, Mom and Dad!",
      "promptVi": "Nói: Chúc bố mẹ ngủ ngon!"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "⭐⭐⭐",
+     "audio": "audio/s6.mp3",
+     "say": "How many stars can you see?",
+     "promptVi": "Hỏi: Bạn thấy mấy ngôi sao?"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🕯️🕯️",
+     "audio": "audio/s7.mp3",
+     "say": "How many candles can you see?",
+     "promptVi": "Hỏi: Bạn thấy mấy cây nến?"
     }
    ]
   },

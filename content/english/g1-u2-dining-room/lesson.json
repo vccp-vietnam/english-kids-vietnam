@@ -213,6 +213,15 @@
    "tags": [
     "family"
    ]
+  },
+  {
+   "word": "car",
+   "vi": "ô tô",
+   "img": "🚗",
+   "audio": "audio/w-car.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -243,6 +252,13 @@
    "vi": "Cả nhà",
    "img": "👨‍👩‍👧",
    "audio": "audio/k-family.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -431,16 +447,16 @@
      "audio": "audio/w-fish.mp3",
      "choices": [
       {
+       "img": "🍜"
+      },
+      {
+       "img": "👴"
+      },
+      {
        "img": "🐟"
-      },
-      {
-       "img": "🥣"
-      },
-      {
-       "img": "🧃"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-drink",
@@ -453,7 +469,7 @@
        "img": "☕"
       },
       {
-       "img": "👴"
+       "img": "🚗"
       },
       {
        "img": "🥥"
@@ -491,13 +507,32 @@
        "img": "🐱"
       },
       {
-       "img": "👨"
+       "img": "👵"
       },
       {
        "img": "🥚"
       }
      ],
      "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-car.mp3",
+     "choices": [
+      {
+       "img": "🧃"
+      },
+      {
+       "img": "🚗"
+      },
+      {
+       "img": "🍜"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -621,16 +656,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "👴"
+       "img": "🐱"
       },
       {
-       "img": "🐱"
+       "img": "👴"
       },
       {
        "img": "👵"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -643,13 +678,13 @@
        "img": "🥥"
       },
       {
-       "img": "🍵"
+       "img": "🧃"
       },
       {
-       "img": "🧃"
+       "img": "🍵"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -659,16 +694,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🥄"
+       "img": "☕"
       },
       {
        "img": "🥣"
       },
       {
-       "img": "☕"
+       "img": "🥄"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -678,16 +713,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🍲"
+       "img": "🥣"
       },
       {
-       "img": "🥣"
+       "img": "🍲"
       },
       {
        "img": "🍜"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -697,16 +732,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "🥢"
+      },
+      {
        "img": "🍴"
       },
       {
        "img": "🥄"
-      },
-      {
-       "img": "🥢"
       }
      ],
-     "answer": 0
+     "answer": 1
     }
    ]
   },
@@ -725,15 +760,15 @@
      "audio": "audio/p-cake.mp3",
      "choices": [
       {
-       "img": "🍰",
-       "text": "cake"
-      },
-      {
        "img": "👧",
        "text": "girl"
+      },
+      {
+       "img": "🍰",
+       "text": "cake"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -743,15 +778,15 @@
      "audio": "audio/p-cat.mp3",
      "choices": [
       {
-       "img": "🐱",
-       "text": "cat"
-      },
-      {
        "img": "🐐",
        "text": "goat"
+      },
+      {
+       "img": "🐱",
+       "text": "cat"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -761,15 +796,15 @@
      "audio": "audio/p-goat.mp3",
      "choices": [
       {
-       "img": "🐐",
-       "text": "goat"
-      },
-      {
        "img": "🍰",
        "text": "cake"
+      },
+      {
+       "img": "🐐",
+       "text": "goat"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
