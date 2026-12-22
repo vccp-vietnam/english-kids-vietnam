@@ -145,6 +145,8 @@ async function toMap(p) {
 }
 /** Một thao tác tự chơi: ưu tiên nút tiếp tục/đáp án. Trả về nhãn thao tác (hoặc null). */
 async function stepAct(p) {
+  const scene = p.locator('.find-scene');
+  if (await scene.count()) { const x = await scene.getAttribute('data-want'); await p.locator(`.find-it[data-word="${x}"]`).click({ timeout: 800 }).catch(() => {}); return 'find'; }
   const pair = p.locator('.opt:not(.done):visible');
   if (await p.getByText(/^Match/).count() && (await pair.count()) >= 2) {
     await pair.first().click({ timeout: 800 }).catch(() => {});
