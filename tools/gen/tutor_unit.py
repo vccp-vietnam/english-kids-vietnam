@@ -146,4 +146,6 @@ def build(unit):
 
 units = sys.argv[1:] or sorted(os.path.basename(f)[:-4] for f in glob.glob(os.path.join(ROOT, 'tools/gen/tutor/g*.txt')))
 bad = [e for u in units for e in build(u)]
+if not bad:
+    import tutor_voice; tutor_voice.main()
 print('\n'.join(bad)); sys.exit(bool(bad))

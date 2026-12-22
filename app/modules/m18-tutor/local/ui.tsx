@@ -9,17 +9,18 @@ import { makeBrain, type Brain } from './brain';
 import { Talk, newMem, type Mem, type Mode, type Say, type Turn } from './talk';
 import { UnitTalk } from './unit-talk';
 import type { TutorData, UnitData } from './types';
+import { hush, loadVoice, say, type Voice } from './voice';
 import './talk.css';
 
 const base = import.meta.env.BASE_URL;
 
-/** Tải trước (một lần, khoảng 2,8 MB) để lần sau không cần mạng; không lưu được thì vẫn dùng khi có mạng. */
-async function load(unit: string): Promise<{ data: TutorData | UnitData; brain: Brain }> {
+/** Tải trước (một lần, khoảng 5 MB) để lần sau không cần mạng; không lưu được thì vẫn dùng khi có mạng. */
+async function load(unit: string): Promise<{ data: TutorData | UnitData; brain: Brain; voice: Voice }> {
   const packs = (await listPacks()).filter((p) => p.id === 'tutor-brain' || p.id === `tutor-${unit}`);
   await Promise.all(packs.map(async (p) => { if ((await status(p)) !== 'ready') await download(p); })).catch(() => {});
   const file = async (f: string) => { const r = await fetch(contentUrl(`tutor/${f}`)); if (!r.ok) throw new Error(`${f} (${r.status})`); return r; };
-  const [d, w, v] = await Promise.all([file(`${unit}/tutor.json`), file('brain/words.txt'), file('brain/vec.bin')]);
-  return { data: await d.json(), brain: makeBrain((await w.text()).trim().split('\n'), new Int8Array(await v.arrayBuffer())) };
+  const [voice, d, w, v] = await Promise.all([loadVoice([unit, 'brain']), file(`${unit}/tutor.json`), file('brain/words.txt'), file('brain/vec.bin')]);
+  return { voice, data: await d.json(), brain: makeBrain((await w.text()).trim().split('\n'), new Int8Array(await v.arrayBuffer())) };
 }
 
 const row = (childId: string, unit: string) => [childId, `tutor-${unit}`];
@@ -34,28 +35,6 @@ async function loadMem(childId: string, unit: string, lesson: string): Promise<M
 }
 const saveMem = (childId: string, unit: string, mem: Mem) =>
   db.put('progress', { childId, lessonId: `tutor-${unit}`, strand: 'B', stars: 0, bestScore: 0, tries: 0, steps: {}, missedWords: [], firstDoneAt: '', lastDoneAt: '', mem });
-
-// ---------- Giọng thầy: giọng tiếng Anh Mỹ có sẵn trong máy, ưu tiên giọng nam ----------
-const MALE = /\b(male|guy|aaron|alex|fred|tom|evan|davis|eric|roger|steffan|christopher|nathan|reed|eddy)\b|en-us-x-(iol|iom|tpd)/i;
-function teacherVoice(): SpeechSynthesisVoice | undefined {
-  const us = speechSynthesis.getVoices().filter((v) => /^en[-_]US/i.test(v.lang));
-  return us.find((v) => MALE.test(`${v.name} ${v.voiceURI}`) && !/female/i.test(v.name)) ?? us.find((v) => v.localService) ?? us[0];
-}
-let speaking = 0;
-function hush() { speaking++; try { speechSynthesis?.cancel(); } catch { /* máy không có giọng đọc */ } }
-function speak(text: string, slow: boolean): Promise<void> {
-  return new Promise((resolve) => {
-    if (typeof speechSynthesis === 'undefined') return resolve();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'en-US'; u.rate = slow ? 0.65 : 0.88;
-    const v = teacherVoice();
-    if (v) u.voice = v;
-    // Có máy không bao giờ báo đọc xong: tự đi tiếp theo độ dài câu.
-    const t = setTimeout(resolve, 2500 + text.length * (slow ? 140 : 100));
-    u.onend = u.onerror = () => { clearTimeout(t); resolve(); };
-    speechSynthesis.speak(u);
-  });
-}
 
 const MIC_MSG: Partial<Record<Speech.Reason, string>> = {
   'no-speech': 'Thầy chưa nghe thấy gì. Em bấm micro rồi nói to hơn nhé.',
@@ -79,8 +58,11 @@ export function LocalMia(p: { unit: string; onClose: () => void }) {
   const [typing, setTyping] = useState(false);
   const [text, setText] = useState('');
   const talk = useRef<Talk | null>(null);
-  const ctx = useRef<{ childId: string; name: string; data: TutorData | UnitData; brain: Brain; mem: Mem } | null>(null);
+  const ctx = useRef<{ childId: string; name: string; data: TutorData | UnitData; brain: Brain; voice: Voice; mem: Mem } | null>(null);
   const count = useRef(0);
+  /** Tăng mỗi lần thầy nói lượt mới hoặc bị ngắt lời: lượt cũ tự dừng. */
+  const turnNo = useRef(0);
+  const quiet = () => { turnNo.current++; hush(); };
   const box = useRef<HTMLDivElement>(null);
   const mic = Speech.canUse();
 
@@ -93,11 +75,11 @@ export function LocalMia(p: { unit: string; onClose: () => void }) {
     const c = ctx.current!;
     void saveMem(c.childId, p.unit, c.mem);
     hush();
-    const me = speaking;
+    const me = ++turnNo.current;
     if (t.mood === 'cheer') sfx('sao');
     if (t.song) await playClip(contentUrl(`english/${c.data.lesson}/${c.data.song.mp3}`)).catch(() => {});
-    for (let i = 0; i < t.say.length && me === speaking; i++) { setNow(from + i); await speak(t.say[i].en, !!t.slow); }
-    if (me === speaking) setNow(-1);
+    for (let i = 0; i < t.say.length && me === turnNo.current; i++) { setNow(from + i); await say(c.voice, t.say[i].en, !!t.slow, c.name); }
+    if (me === turnNo.current) setNow(-1);
   };
   const begin = (m: Mode) => {
     const c = ctx.current!;
@@ -110,22 +92,22 @@ export function LocalMia(p: { unit: string; onClose: () => void }) {
     stopAll();
     let off = false;
     (async () => {
-      const { data, brain } = await load(p.unit);
+      const { data, brain, voice } = await load(p.unit);
       const childId = currentChildId() ?? '';
       const child = childId ? await getChild(childId) : undefined;
       const mem = await loadMem(childId, p.unit, data.lesson);
       if (off) return;
-      ctx.current = { childId, name: child?.name ?? 'my friend', data, brain, mem };
+      ctx.current = { childId, name: child?.name ?? 'my friend', data, brain, voice, mem };
       begin('chat');
     })().catch((e) => { if (!off) setErr(e.message); });
-    return () => { off = true; hush(); stopAll(); Speech.stop(); };
+    return () => { off = true; quiet(); stopAll(); Speech.stop(); };
   }, []);
   useEffect(() => { box.current?.scrollTo({ top: box.current.scrollHeight, behavior: 'smooth' }); }, [log, now]);
 
   const answer = (alts: string[], shown = alts[0]) => { stopAll(); setTyping(false); setText(''); void show(talk.current!.hear(alts), shown); };
   const listen = async () => {
     if (live) return Speech.stop();
-    hush(); stopAll(); setNow(-1); setNote(''); setLive(true);
+    quiet(); stopAll(); setNow(-1); setNote(''); setLive(true);
     const r = await Speech.listen({ expected: turn?.target ?? '', timeoutMs: 10000 });
     setLive(false);
     if (!box.current) return; // đã đóng trong lúc nghe
@@ -147,10 +129,10 @@ export function LocalMia(p: { unit: string; onClose: () => void }) {
 
       <div class="mia-log" ref={box} aria-live="polite">
         {err && <p class="msg">Thầy Mía chưa mở được: {err}. Em bật mạng rồi thử lại nhé.</p>}
-        {!turn && !err && <p class="muted" style={{ textAlign: 'center' }}>Thầy Mía đang đến… (lần đầu tải 2,8 MB)</p>}
+        {!turn && !err && <p class="muted" style={{ textAlign: 'center' }}>Thầy Mía đang đến… (lần đầu tải khoảng 5 MB)</p>}
         {log.map((x) => 'me' in x ? <p class="b me">{x.me}</p> : (
           <div class={`b ${x.say.kind ?? ''} ${now === x.n ? 'now' : ''}`}>
-            <button class="line" aria-label={`Nghe lại: ${x.say.en}`} onClick={() => { stopAll(); hush(); const me = speaking; setNow(x.n); void speak(x.say.en, true).then(() => { if (me === speaking) setNow(-1); }); }}>{x.say.en} <i>🔊</i></button>
+            <button class="line" aria-label={`Nghe lại: ${x.say.en}`} onClick={() => { stopAll(); quiet(); const me = turnNo.current, c = ctx.current!; setNow(x.n); void say(c.voice, x.say.en, true, c.name).then(() => { if (me === turnNo.current) setNow(-1); }); }}>{x.say.en} <i>🔊</i></button>
             {x.say.vi && (x.say.kind || x.showVi || vi.has(x.n)
               ? <em>{x.say.vi}</em>
               : <button class="tr" aria-label="Xem tiếng Việt" onClick={() => setVi(new Set([...vi, x.n]))}>Dịch</button>)}
