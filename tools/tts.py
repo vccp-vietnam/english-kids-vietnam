@@ -183,14 +183,25 @@ def is_word(t):
 def read_word(pipe, text, voice, speed, lead=LEAD_INS[0]):
     """Đọc '<câu dẫn> <từ>' rồi cắt lấy từ, từ sau quãng nghỉ dài nhất (chừa 30 ms). Không thấy quãng nghỉ → None."""
     import numpy as np
-    x = np.concatenate([np.asarray(r.audio, dtype=np.float32) for r in pipe(f'{lead} {text}', voice=voice, speed=speed)])
+    res = list(pipe(f'{lead} {text}', voice=voice, speed=speed))
+    x = np.concatenate([np.asarray(r.audio, dtype=np.float32) for r in res])
     h = SR // 200
     e = np.array([np.sqrt((x[i:i + h] ** 2).mean()) for i in range(0, len(x) - h, h)])
     on = np.where(e >= 0.012 * e.max())[0]
     gaps = np.diff(on)
-    if not len(gaps) or gaps.max() < 13:
-        return None
-    x = x[max(0, on[int(gaps.argmax()) + 1] * h - int(0.03 * SR)):].copy()
+    if len(gaps) and gaps.max() >= 13:
+        start = on[int(gaps.argmax()) + 1]
+    else:   # giọng nam hơi thở lấp quãng nghỉ: dùng mốc giờ của máy đọc, lấy chỗ nhỏ tiếng nhất ngay trước từ
+        toks = [k for k in (getattr(res[-1], 'tokens', None) or []) if re.search(r'\w', k.text) and getattr(k, 'start_ts', None) is not None]
+        if len(res) > 1 or len(toks) < 2:
+            return None
+        a, b = int((toks[-1].start_ts - 0.15) * 200), int((toks[-1].start_ts + 0.05) * 200)
+        if a < 0 or b >= len(e):
+            return None
+        start = a + int(e[a:b].argmin()) + 1
+        if e[start - 1] > 0.05 * e.max():
+            return None
+    x = x[max(0, start * h - int(0.03 * SR)):].copy()
     n = int(0.01 * SR)
     x[:n] *= np.linspace(0, 1, n, dtype=np.float32)
     return x

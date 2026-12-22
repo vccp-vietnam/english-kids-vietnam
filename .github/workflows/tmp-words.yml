@@ -25,7 +25,7 @@ jobs:
       - env: { JOB: '${{ matrix.job }}' }
         run: |
           mkdir -p tools/tmp/out; set -o pipefail
-          python tools/tmp/hard.py $JOB/16 2>&1 | tee tools/tmp/out/logh-$JOB.txt
+          timeout 40m python tools/tmp/hard.py $JOB/16 2>&1 | tee tools/tmp/out/logh-$JOB.txt
       - if: always()
         run: |
           git config user.name "VietKids English TTS"; git config user.email "actions@users.noreply.github.com"

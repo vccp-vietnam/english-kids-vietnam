@@ -42,7 +42,7 @@ jobs:
         continue-on-error: true
         env:
           QA_MINUTES: '40'
-        run: python tools/qa/words.py fix
+        run: timeout 45m python tools/qa/words.py fix
       - name: Lưu MP3 và đăng lại bản thử
         env:
           GH_TOKEN: ${{ github.token }}

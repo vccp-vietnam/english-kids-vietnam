@@ -204,7 +204,7 @@ def fix(part='0/1'):
     todo = [k for k in all_jobs if k not in done][i::n]
     print(len(all_jobs), 'từ,', len(todo), 'cần chấm', flush=True)
     stop_at = time.time() + 60 * float(os.environ.get('QA_MINUTES', '1e9'))
-    new = {}
+    new, out = {}, OUT if n == 1 else OUT.replace('.json', f'-{i}.json')
     if todo:
         ear = Ear()
         wh = Whisper(ear)
@@ -235,8 +235,7 @@ def fix(part='0/1'):
                     write(keep, t, files)
             new[k] = [*best, how]
             print(*new[k], sep=' | ', flush=True)
-    out = OUT if n == 1 else OUT.replace('.json', f'-{i}.json')
-    save(new if n > 1 else {**done, **new}, out)
+            save(new if n > 1 else {**done, **new}, out)   # lưu từng từ: bị ngắt giữa chừng thì lượt sau soát tiếp
 
 
 def save(d, out):

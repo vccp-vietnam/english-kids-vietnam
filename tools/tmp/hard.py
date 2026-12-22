@@ -23,14 +23,15 @@ wh.ok_big = ok_big
 from kokoro import KPipeline
 pipe = KPipeline(lang_code='a')
 MIX = {'af_heart': 'af_heart,af_bella', 'am_michael': 'am_michael,am_fenrir'}
+EX = {'af_heart': ['af_bella', 'af_nicole', 'af_sarah'], 'am_michael': ['am_puck']}
 for k in T:
     t, fs = J[k]; t0 = time.time()
     v, sp = VOICES[t['voice']]; sp = t.get('speed', sp)
     best = both(fs[0], t); how, keep = 'cũ', None
     txt = normalize(t['text'], t['voice']).rstrip('.!?')
-    plans = [(v, L, d, m) for d in (0, .12, .22) for m in '.!' for L in LEAD_INS] + [(MIX.get(v, v), L, d, '.') for d in (0, .12, .2) for L in LEAD_INS[:4]]
+    plans = [(v, L, d, m) for d in (0, .12, .22) for m in '.!' for L in LEAD_INS] + [(x, L, d, '.') for x in EX.get(v, []) for d in (0, .12) for L in LEAD_INS[:3]] + [(MIX.get(v, v), L, d, '.') for d in (0, .12, .2) for L in LEAD_INS[:4]]
     for vo, L, d, m in plans:
-        if best[0] == 3 and best[1] > 1.5 or time.time() - t0 > 420: break
+        if best[0] == 3 and best[1] > 1.5 or time.time() - t0 > 600: break
         x = read_word(pipe, txt + m, vo, min(1.1, sp + d), L)
         if x is None or not .25 * SR < len(x) < 2.5 * SR: continue
         p = f'/tmp/h{i}.mp3'; W.write(x, t, [p]); r = both(p, t)
@@ -38,4 +39,4 @@ for k in T:
     if keep is not None: W.write(keep, t, fs)
     R[k] = [*best[2], how]; R[k][0] = 'ok' if best[0] == 3 else 'doubt'
     print(best[0], *R[k], best[3], round(time.time() - t0), sep=' | ', flush=True)
-W.save(R, f'tools/qa/words-{i}.json')
+    W.save(R, f'tools/qa/words-{i}.json')
