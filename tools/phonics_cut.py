@@ -205,7 +205,7 @@ SRC = {
     'v': ('van', 0.205, 0.282, 'tempo', 0.50, 0.30),   # /v/ đầu "van"
     'w': ('window', 0.205, 0.275, 'tempo', 0.40, 0.26),  # /w/ đầu "window"
     'y': ('yes', 0.205, 0.265, 'tempo', 0.40, 0.26),   # /j/ (chữ y) đầu "yes"
-    'j': ('juice', 0.205, 0.275, 'vstop', 0, 0),       # /dʒ/ đầu "juice": đóng + bật + xì
+    'j': ('juice', 0.205, 0.300, 'vstop', 0, 0),       # /dʒ/ đầu "juice": đóng + bật + xì
     'x': ('six', 0.495, 0.600, 'burst', 0, 0),         # /ks/ cuối "six"
     'q': ('queen', 0.255, 0.345, 'burst', 0, 0),       # /kw/ đầu "queen" (chữ qu)
 }
@@ -223,7 +223,7 @@ LOUD = {'vstop': 0.17, 'noise': 0.13, 'burst': 0.13, 'voiced': 0.11, 'tempo': 0.
 
 
 VOWELS = 'aioeu'
-NASAL = 'nmlrwy'  # âm vang: kéo cao độ khớp nguyên âm bên cạnh
+NASAL = 'nmlrwyvz'  # âm vang: kéo cao độ khớp nguyên âm bên cạnh
 
 
 def make(l, short=False, tune=None, initial=False):
@@ -234,6 +234,8 @@ def make(l, short=False, tune=None, initial=False):
         if initial: a = a[-int(0.015 * SR):]
         if tune: a = retune(a, tune / f0(cut(w, t0, 0.258)))
         x = xfade(a * (0.3 if (tune or initial) else 0.2), cut(w, 0.262, t1) * 1.2, int(0.004 * SR))
+    elif l == 'q':
+        x = np.zeros(8, dtype=np.float32)  # dựng ở cuối hàm
     elif kind == 'vstop' and (tune or initial):
         # ghép trong từ: đoạn ngân giọng (trước 0,25 s) kéo cho khớp cao độ nguyên âm bên cạnh, nhỏ hơn và (đầu từ) chỉ giữ ~15 ms; tiếng bật giữ nguyên
         mid = 0.250 if l in 'dg' else t0 + 0.02
@@ -246,12 +248,19 @@ def make(l, short=False, tune=None, initial=False):
     if l == 'p': x = lowpass(x, 2200)
     if l == 'f': x = highpass(x, 600)  # bỏ tiếng ồn trầm có giọng (dễ nghe thành v)
     if l in 'ck': x = lowpass(highpass(x, 1400), 4200)  # /k/ nhiều năng lượng 2–4 kHz, khác /p/ (trầm) và /t/ (sáng)  # tiếng bật môi trầm hơn tiếng bật lưỡi /t/ để hai âm khác nhau
-    if tune and kind in ('voiced', 'tempo'): x = pitch_rb(x, tune / f0(x)) if l in 'rlwy' else retune(x, tune / f0(x))
+    if tune and kind in ('voiced', 'tempo'): x = pitch_rb(x, tune / f0(x)) if l in 'rlwyvz' else retune(x, tune / f0(x))
     tgt = ts if short else tl
     if kind == 'noise': x = stretch_noise(x, tgt)
     elif kind == 'voiced': x = stretch_voiced(x, tgt)
     elif kind == 'tempo': x = atempo(x, tgt)
     if l == 'b': x = np.tanh(3 * x / float(np.abs(x).max())).astype(np.float32)  # nén: tiếng bật to hơn ngân giọng, không bị đỉnh nhọn ép nhỏ cả âm
+    if l == 'v':  # tiếng cọ môi–răng của giọng máy rất yếu: trộn thêm tiếng xì của /f/ (lọc ồn trầm) lên tiếng ngân
+        fz = highpass(cut('fish', 0.200, 0.258), 600)
+        x = x + 0.6 * level(stretch_noise(fz, len(x) / SR, seed=3), rms(x))[:len(x)]
+    if l == 'q':  # /kw/: tiếng bật k + /w/ có giọng (w của "queen" bị máy đọc vô thanh) lấy từ s-w, cao độ khớp
+        w = make('w', short=True)[:int(0.12 * SR)]
+        k = lowpass(highpass(cut('queen', 0.255, 0.292), 1400), 4200)
+        x = xfade(level(k, 0.13), level(w, 0.11), int(0.006 * SR))
     x = level(x, LOUD[kind])
     return fade(x, 0.003 if kind in ('burst', 'vstop') else 0.015, 0.008 if kind == 'burst' else 0.02 if kind == 'vstop' else 0.04)
 

@@ -90,7 +90,7 @@ def check(l, f):
         if weak < 0.15: e.append(f'{l}: gần như không có giọng ({weak:.0%})')
         if (A[:, 2] > 0.3).mean() < 0.3: e.append(f'{l}: thiếu tiếng xì')
     elif l in 'jxq':  # bật/xì ngắn
-        if (A[:, 2] > 0.3).mean() < 0.3: e.append(f'{l}: thiếu tiếng bật/xì (tần cao)')
+        if (A[:, 2] > 0.3).mean() < (0.2 if l == 'q' else 0.3): e.append(f'{l}: thiếu tiếng bật/xì (tần cao)')
     elif l in 'stpdgckfhb':
         if voiced[:max(1, len(A))].mean() > (0.9 if l in 'dgb' else 0.1): e.append(f'{l}: có đoạn có giọng ({voiced.mean():.0%} khung): máy thêm nguyên âm → nghe "ơ/ét"')
         if noisy.mean() < (0.15 if l in 'dgb' else 0.5 if l == 'h' else 0.7): e.append(f'{l}: chỉ {noisy.mean():.0%} khung là tiếng xì/bật hơi, phải ≥{0.15 if l in "dgb" else 0.5 if l == "h" else 0.7:.0%}')
