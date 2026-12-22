@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 17351 file, 455 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 17435 file, 456 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -80,6 +80,7 @@
 | 0.33 | content/english/g1-u14-toy-shop/audio/s1.mp3 | spin the top | a teddy bear |
 | 0.33 | content/english/g3-u18-playing-doing/audio/s4.mp3 | yes i am | no i'm not |
 | 0.33 | content/english/g3-u6-our-school/audio/w-gym.mp3 | gym | jim |
+| 0.33 | content/english/g4-u15-family-weekend/audio/w-gym.mp3 | gym | jim |
 | 0.33 | content/english/g4-u6-school-facilities/audio/w-gym.mp3 | gym | jim |
 | 0.33 | content/english/g5-u8-in-our-classroom/audio/p-in.mp3 | in | then |
 | 0.33 | content/library/jungle-book/audio/w-law.mp3 | law | lie |
