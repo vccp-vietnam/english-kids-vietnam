@@ -1,0 +1,345 @@
+{
+ "id": "g3-test3",
+ "grade": "g3",
+ "k": 3,
+ "units": "11–15",
+ "parts": [
+  {
+   "key": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "t-l1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "👴"
+      },
+      {
+       "img": "👵"
+      },
+      {
+       "img": "👶"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🧑‍⚕️"
+      },
+      {
+       "img": "🧑‍🌾"
+      },
+      {
+       "img": "🧑‍🍳"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-l3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🛏️"
+      },
+      {
+       "img": "🚗"
+      },
+      {
+       "img": "🌳"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-l4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🚪"
+      },
+      {
+       "img": "💡"
+      },
+      {
+       "img": "🪑"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🍞"
+      },
+      {
+       "img": "🍚"
+      },
+      {
+       "img": "🍲"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc",
+   "activities": [
+    {
+     "id": "t-r1",
+     "type": "choice",
+     "prompt": "What is the father's job?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r1.mp3",
+     "passage": "This is my family. My father is a farmer. My mother is a nurse. Our house has a garden. My bedroom has a bed and a desk. For dinner, we have rice and fish.",
+     "choices": [
+      {
+       "text": "a teacher"
+      },
+      {
+       "text": "a driver"
+      },
+      {
+       "text": "a farmer"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r2",
+     "type": "choice",
+     "prompt": "What is the mother's job?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r2.mp3",
+     "passage": "This is my family. My father is a farmer. My mother is a nurse. Our house has a garden. My bedroom has a bed and a desk. For dinner, we have rice and fish.",
+     "choices": [
+      {
+       "text": "a nurse"
+      },
+      {
+       "text": "a cook"
+      },
+      {
+       "text": "a singer"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-r3",
+     "type": "choice",
+     "prompt": "What does the house have?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r3.mp3",
+     "passage": "This is my family. My father is a farmer. My mother is a nurse. Our house has a garden. My bedroom has a bed and a desk. For dinner, we have rice and fish.",
+     "choices": [
+      {
+       "text": "a pool"
+      },
+      {
+       "text": "a garden"
+      },
+      {
+       "text": "a gym"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r4",
+     "type": "choice",
+     "prompt": "What is in the bedroom?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r4.mp3",
+     "passage": "This is my family. My father is a farmer. My mother is a nurse. Our house has a garden. My bedroom has a bed and a desk. For dinner, we have rice and fish.",
+     "choices": [
+      {
+       "text": "a bed and a desk"
+      },
+      {
+       "text": "a sofa and a TV"
+      },
+      {
+       "text": "a car and a bike"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-r5",
+     "type": "choice",
+     "prompt": "What do they have for dinner?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r5.mp3",
+     "passage": "This is my family. My father is a farmer. My mother is a nurse. Our house has a garden. My bedroom has a bed and a desk. For dinner, we have rice and fish.",
+     "choices": [
+      {
+       "text": "noodles and soup"
+      },
+      {
+       "text": "bread and eggs"
+      },
+      {
+       "text": "rice and fish"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "key": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Viết",
+   "activities": [
+    {
+     "id": "t-w1",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ.",
+     "word": "bed",
+     "img": "🛏️",
+     "vi": "cái giường"
+    },
+    {
+     "id": "t-w2",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "mother",
+     "frame": "This is my ___.",
+     "img": "👩",
+     "vi": "mẹ"
+    },
+    {
+     "id": "t-w3",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới.",
+     "word": "rice",
+     "frame": "I would like some ___.",
+     "accept": [
+      "rice",
+      "soup",
+      "bread",
+      "chicken"
+     ]
+    },
+    {
+     "id": "t-w4",
+     "type": "write",
+     "mode": "letters",
+     "prompt": "Spell the word.",
+     "promptVi": "Ghép chữ thành từ.",
+     "word": "door",
+     "img": "🚪",
+     "vi": "cái cửa"
+    },
+    {
+     "id": "t-w5",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "cook",
+     "frame": "He's a ___.",
+     "img": "🧑‍🍳",
+     "vi": "đầu bếp"
+    }
+   ]
+  },
+  {
+   "key": "speak",
+   "icon": "🎤",
+   "title": "Speaking",
+   "vi": "Nói",
+   "activities": [
+    {
+     "id": "t-s1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Where's the living room?"
+    },
+    {
+     "id": "t-s2",
+     "type": "speak",
+     "prompt": "What would you like to eat?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s2.mp3",
+     "say": "I'd like some rice.",
+     "accept": [
+      "I'd like some noodles.",
+      "I'd like some chicken.",
+      "I'd like some fish."
+     ],
+     "frame": "I'd like some ___.",
+     "bank": [
+      "rice",
+      "noodles",
+      "chicken",
+      "fish"
+     ]
+    },
+    {
+     "id": "t-s3",
+     "type": "speak",
+     "prompt": "What's in your bedroom?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s3.mp3",
+     "say": "There's a bed.",
+     "accept": [
+      "There's a desk.",
+      "There's a lamp.",
+      "There's a chair."
+     ],
+     "frame": "There's a ___.",
+     "bank": [
+      "bed",
+      "desk",
+      "lamp",
+      "chair"
+     ]
+    }
+   ]
+  }
+ ]
+}

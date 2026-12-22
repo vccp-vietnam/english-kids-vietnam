@@ -1203,6 +1203,119 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "next to = bên cạnh, opposite = đối diện, between = ở giữa hai nơi.",
+     "title": "Next to, opposite, between",
+     "img": "🏪",
+     "sentences": [
+      {
+       "text": "The bakery is next to the bank.",
+       "vi": "Tiệm bánh ở cạnh ngân hàng.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "The school is opposite the park.",
+       "vi": "Trường học đối diện công viên.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "The shop is between the cinema and the café.",
+       "vi": "Cửa hàng nằm giữa rạp phim và quán cà phê.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The pharmacy is ___ the bank and the bakery.",
+     "choices": [
+      "next",
+      "between",
+      "opposite"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The bookstore is next ___ the school.",
+     "choices": [
+      "to",
+      "of",
+      "at"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The park is ___ the two streets.",
+     "choices": [
+      "next",
+      "opposite",
+      "between"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The toy store is ___ to my house.",
+     "choices": [
+      "next",
+      "between",
+      "opposite"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "bakery",
+      "is",
+      "next",
+      "to",
+      "the",
+      "bookstore."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "park",
+      "is",
+      "opposite",
+      "my",
+      "school."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

@@ -1415,6 +1415,119 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "\"Have you ever been to...?\" = Bạn đã từng đến... chưa? Trả lời: Yes, I have. / No, I haven't.",
+     "title": "Have you ever...?",
+     "img": "🗺️",
+     "sentences": [
+      {
+       "text": "Have you ever been to Hue?",
+       "vi": "Bạn đã từng đến Huế chưa?",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "Yes, I have.",
+       "vi": "Rồi.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "I have never been to Sa Pa.",
+       "vi": "Mình chưa từng đến Sa Pa.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ you ever been to Hoi An?",
+     "choices": [
+      "Are",
+      "Have",
+      "Did"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She has ___ to Ha Long Bay.",
+     "choices": [
+      "been",
+      "be",
+      "was"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Have you been to Sa Pa? No, I ___.",
+     "choices": [
+      "didn't",
+      "am not",
+      "haven't"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I have ___ been to Hue. (chưa từng)",
+     "choices": [
+      "never",
+      "ever",
+      "not never"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Have",
+      "you",
+      "ever",
+      "been",
+      "to",
+      "Hue?"
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "have",
+      "never",
+      "been",
+      "to",
+      "Sa",
+      "Pa."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

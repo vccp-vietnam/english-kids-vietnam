@@ -1125,6 +1125,116 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "\"There is\" cho một thứ, \"There are\" cho nhiều thứ.",
+     "title": "There is, there are",
+     "img": "🏫",
+     "sentences": [
+      {
+       "text": "There is a library.",
+       "vi": "Có một thư viện.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "There are two gardens.",
+       "vi": "Có hai khu vườn.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "Is there a gym?",
+       "vi": "Có phòng tập không?",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "There ___ a computer room.",
+     "choices": [
+      "are",
+      "is",
+      "be"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "There ___ three music rooms.",
+     "choices": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ there a canteen?",
+     "choices": [
+      "Are",
+      "Do",
+      "Is"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "There are two ___.",
+     "choices": [
+      "playgrounds",
+      "playground",
+      "a playground"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "There",
+      "is",
+      "a",
+      "big",
+      "library."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "There",
+      "are",
+      "two",
+      "computer",
+      "rooms."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

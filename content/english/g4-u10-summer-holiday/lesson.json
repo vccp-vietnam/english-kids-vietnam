@@ -1208,6 +1208,116 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Chuyện đã qua: am/is → was, are → were, go → went.",
+     "title": "Was, were, went",
+     "img": "🏖️",
+     "sentences": [
+      {
+       "text": "I was at the beach.",
+       "vi": "Mình đã ở bãi biển.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "They were in the city.",
+       "vi": "Họ đã ở thành phố.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "We went to the island.",
+       "vi": "Chúng mình đã đi ra đảo.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I ___ in the countryside last summer.",
+     "choices": [
+      "am",
+      "was",
+      "were"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We ___ at the campsite yesterday.",
+     "choices": [
+      "were",
+      "was",
+      "are"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Last week, she ___ to the beach.",
+     "choices": [
+      "go",
+      "goes",
+      "went"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ you at home last night?",
+     "choices": [
+      "Were",
+      "Was",
+      "Are"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "We",
+      "went",
+      "to",
+      "the",
+      "beach."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Where",
+      "were",
+      "you",
+      "last",
+      "summer?"
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

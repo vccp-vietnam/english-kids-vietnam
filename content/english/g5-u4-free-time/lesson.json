@@ -1180,6 +1180,118 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Hỏi mức độ thường xuyên: How often...? Trả lời: once (một lần), twice (hai lần), three times (ba lần) a week.",
+     "title": "How often",
+     "img": "🧘",
+     "sentences": [
+      {
+       "text": "How often do you do yoga?",
+       "vi": "Bạn tập yoga bao lâu một lần?",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "Once a week.",
+       "vi": "Mỗi tuần một lần.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "I ride my bike twice a week.",
+       "vi": "Mình đạp xe hai lần một tuần.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ often do you read books?",
+     "choices": [
+      "What",
+      "How",
+      "Why"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I go swimming two days a week. I go ___ a week.",
+     "choices": [
+      "twice",
+      "once",
+      "two time"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She plays football three ___ a week.",
+     "choices": [
+      "time",
+      "day",
+      "times"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I do puzzles ___ a week. (một lần)",
+     "choices": [
+      "once",
+      "one",
+      "first"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "How",
+      "often",
+      "do",
+      "you",
+      "do",
+      "yoga?"
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "go",
+      "swimming",
+      "twice",
+      "a",
+      "week."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

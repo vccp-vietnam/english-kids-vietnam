@@ -1188,6 +1188,118 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "because = bởi vì (nêu lý do). so = vì vậy (nêu kết quả).",
+     "title": "Because and so",
+     "img": "🧪",
+     "sentences": [
+      {
+       "text": "I like projects because they're fun.",
+       "vi": "Mình thích làm dự án vì vui.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "It's fun, so I like it.",
+       "vi": "Nó vui nên mình thích.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "I love stories, so I read every day.",
+       "vi": "Mình mê truyện nên ngày nào cũng đọc.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I like math ___ it's useful.",
+     "choices": [
+      "so",
+      "because",
+      "but"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "It's raining, ___ we stay inside.",
+     "choices": [
+      "so",
+      "because",
+      "or"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "She likes drawing ___ it's relaxing.",
+     "choices": [
+      "so",
+      "but",
+      "because"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I'm hungry, ___ I eat a banana.",
+     "choices": [
+      "so",
+      "because",
+      "who"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "like",
+      "reading",
+      "because",
+      "it's",
+      "interesting."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "It's",
+      "fun",
+      "so",
+      "I",
+      "like",
+      "it."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",

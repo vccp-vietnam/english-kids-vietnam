@@ -1,0 +1,345 @@
+{
+ "id": "g4-test4",
+ "grade": "g4",
+ "k": 4,
+ "units": "16–20",
+ "parts": [
+  {
+   "key": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "t-l1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "🌧️"
+      },
+      {
+       "img": "❄️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "📚"
+      },
+      {
+       "img": "🧸"
+      },
+      {
+       "img": "💊"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-l3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "👕"
+      },
+      {
+       "img": "👖"
+      },
+      {
+       "img": "👗"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-l4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🐘"
+      },
+      {
+       "img": "🐒"
+      },
+      {
+       "img": "🐍"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "⛺"
+      },
+      {
+       "img": "🔥"
+      },
+      {
+       "img": "🔦"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc",
+   "activities": [
+    {
+     "id": "t-r1",
+     "type": "choice",
+     "prompt": "What's the weather like today?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r1.mp3",
+     "passage": "It's sunny today. Mai is at the shopping centre. She buys a red T-shirt. It is fifty thousand dong. Then she goes to the bakery. It is opposite the supermarket.",
+     "choices": [
+      {
+       "text": "rainy"
+      },
+      {
+       "text": "sunny"
+      },
+      {
+       "text": "windy"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r2",
+     "type": "choice",
+     "prompt": "Where is Mai?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r2.mp3",
+     "passage": "It's sunny today. Mai is at the shopping centre. She buys a red T-shirt. It is fifty thousand dong. Then she goes to the bakery. It is opposite the supermarket.",
+     "choices": [
+      {
+       "text": "at the shopping centre"
+      },
+      {
+       "text": "at summer camp"
+      },
+      {
+       "text": "at the zoo"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-r3",
+     "type": "choice",
+     "prompt": "What does Mai buy?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r3.mp3",
+     "passage": "It's sunny today. Mai is at the shopping centre. She buys a red T-shirt. It is fifty thousand dong. Then she goes to the bakery. It is opposite the supermarket.",
+     "choices": [
+      {
+       "text": "a blue skirt"
+      },
+      {
+       "text": "black shoes"
+      },
+      {
+       "text": "a red T-shirt"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r4",
+     "type": "choice",
+     "prompt": "How much is it?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r4.mp3",
+     "passage": "It's sunny today. Mai is at the shopping centre. She buys a red T-shirt. It is fifty thousand dong. Then she goes to the bakery. It is opposite the supermarket.",
+     "choices": [
+      {
+       "text": "fifteen thousand dong"
+      },
+      {
+       "text": "fifty thousand dong"
+      },
+      {
+       "text": "five thousand dong"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r5",
+     "type": "choice",
+     "prompt": "The bakery is ___ the supermarket.",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r5.mp3",
+     "passage": "It's sunny today. Mai is at the shopping centre. She buys a red T-shirt. It is fifty thousand dong. Then she goes to the bakery. It is opposite the supermarket.",
+     "choices": [
+      {
+       "text": "opposite"
+      },
+      {
+       "text": "behind"
+      },
+      {
+       "text": "in"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Viết",
+   "activities": [
+    {
+     "id": "t-w1",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ.",
+     "word": "fox",
+     "img": "🦊",
+     "vi": "con cáo"
+    },
+    {
+     "id": "t-w2",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "windy",
+     "frame": "It's ___ today.",
+     "img": "🌬️",
+     "vi": "có gió"
+    },
+    {
+     "id": "t-w3",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới.",
+     "word": "monkeys",
+     "frame": "I like ___.",
+     "accept": [
+      "monkeys",
+      "elephants",
+      "tigers",
+      "dolphins"
+     ]
+    },
+    {
+     "id": "t-w4",
+     "type": "write",
+     "mode": "letters",
+     "prompt": "Spell the word.",
+     "promptVi": "Ghép chữ thành từ.",
+     "word": "shoes",
+     "img": "👟",
+     "vi": "đôi giày"
+    },
+    {
+     "id": "t-w5",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "left",
+     "frame": "Go straight and turn ___.",
+     "img": "⬅️",
+     "vi": "bên trái"
+    }
+   ]
+  },
+  {
+   "key": "speak",
+   "icon": "🎤",
+   "title": "Speaking",
+   "vi": "Nói",
+   "activities": [
+    {
+     "id": "t-s1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "How can I get to the supermarket?"
+    },
+    {
+     "id": "t-s2",
+     "type": "speak",
+     "prompt": "What's the weather like today?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s2.mp3",
+     "say": "It's sunny.",
+     "accept": [
+      "It's rainy.",
+      "It's cloudy.",
+      "It's windy."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "sunny",
+      "rainy",
+      "cloudy",
+      "windy"
+     ]
+    },
+    {
+     "id": "t-s3",
+     "type": "speak",
+     "prompt": "What animal do you like?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s3.mp3",
+     "say": "I like monkeys.",
+     "accept": [
+      "I like elephants.",
+      "I like tigers.",
+      "I like dolphins."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "monkeys",
+      "elephants",
+      "tigers",
+      "dolphins"
+     ]
+    }
+   ]
+  }
+ ]
+}

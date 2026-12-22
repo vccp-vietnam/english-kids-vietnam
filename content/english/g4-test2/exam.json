@@ -1,0 +1,345 @@
+{
+ "id": "g4-test2",
+ "grade": "g4",
+ "k": 2,
+ "units": "6–10",
+ "parts": [
+  {
+   "key": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "t-l1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "📚"
+      },
+      {
+       "img": "💻"
+      },
+      {
+       "img": "🎨"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-l2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🔬"
+      },
+      {
+       "img": "🎵"
+      },
+      {
+       "img": "🧮"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🎨"
+      },
+      {
+       "img": "📖"
+      },
+      {
+       "img": "🔬"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-l4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "⚽"
+      },
+      {
+       "img": "🏸"
+      },
+      {
+       "img": "🏀"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🏖️"
+      },
+      {
+       "img": "⛰️"
+      },
+      {
+       "img": "🏙️"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc",
+   "activities": [
+    {
+     "id": "t-r1",
+     "type": "choice",
+     "prompt": "What does Nam's school have?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r1.mp3",
+     "passage": "Nam's school has a computer room and a big gym. He has maths and English today. He likes English because he wants to be a teacher. Last summer, he was in the countryside.",
+     "choices": [
+      {
+       "text": "a swimming pool"
+      },
+      {
+       "text": "a computer room"
+      },
+      {
+       "text": "a farm"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r2",
+     "type": "choice",
+     "prompt": "What subjects does Nam have today?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r2.mp3",
+     "passage": "Nam's school has a computer room and a big gym. He has maths and English today. He likes English because he wants to be a teacher. Last summer, he was in the countryside.",
+     "choices": [
+      {
+       "text": "maths and English"
+      },
+      {
+       "text": "art and music"
+      },
+      {
+       "text": "science and history"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-r3",
+     "type": "choice",
+     "prompt": "Nam wants to be a ___.",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r3.mp3",
+     "passage": "Nam's school has a computer room and a big gym. He has maths and English today. He likes English because he wants to be a teacher. Last summer, he was in the countryside.",
+     "choices": [
+      {
+       "text": "doctor"
+      },
+      {
+       "text": "singer"
+      },
+      {
+       "text": "teacher"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r4",
+     "type": "choice",
+     "prompt": "Where was Nam last summer?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r4.mp3",
+     "passage": "Nam's school has a computer room and a big gym. He has maths and English today. He likes English because he wants to be a teacher. Last summer, he was in the countryside.",
+     "choices": [
+      {
+       "text": "at the beach"
+      },
+      {
+       "text": "in the countryside"
+      },
+      {
+       "text": "in the city"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r5",
+     "type": "choice",
+     "prompt": "Nam likes ___.",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r5.mp3",
+     "passage": "Nam's school has a computer room and a big gym. He has maths and English today. He likes English because he wants to be a teacher. Last summer, he was in the countryside.",
+     "choices": [
+      {
+       "text": "English"
+      },
+      {
+       "text": "music"
+      },
+      {
+       "text": "art"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Viết",
+   "activities": [
+    {
+     "id": "t-w1",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ.",
+     "word": "ball",
+     "img": "⚽",
+     "vi": "quả bóng"
+    },
+    {
+     "id": "t-w2",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "art",
+     "frame": "I have ___ on Mondays.",
+     "img": "🎨",
+     "vi": "môn mỹ thuật"
+    },
+    {
+     "id": "t-w3",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới.",
+     "word": "English",
+     "frame": "My favourite subject is ___.",
+     "accept": [
+      "English",
+      "maths",
+      "music",
+      "science"
+     ]
+    },
+    {
+     "id": "t-w4",
+     "type": "write",
+     "mode": "letters",
+     "prompt": "Spell the word.",
+     "promptVi": "Ghép chữ thành từ.",
+     "word": "island",
+     "img": "🏝️",
+     "vi": "hòn đảo"
+    },
+    {
+     "id": "t-w5",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "beach",
+     "frame": "I was at the ___ last summer.",
+     "img": "🏖️",
+     "vi": "bãi biển"
+    }
+   ]
+  },
+  {
+   "key": "speak",
+   "icon": "🎤",
+   "title": "Speaking",
+   "vi": "Nói",
+   "activities": [
+    {
+     "id": "t-s1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "When is your sports day?"
+    },
+    {
+     "id": "t-s2",
+     "type": "speak",
+     "prompt": "What's your favourite subject?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s2.mp3",
+     "say": "It's English.",
+     "accept": [
+      "It's maths.",
+      "It's music.",
+      "It's art."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "English",
+      "maths",
+      "music",
+      "art"
+     ]
+    },
+    {
+     "id": "t-s3",
+     "type": "speak",
+     "prompt": "Where were you last summer?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s3.mp3",
+     "say": "I was at the beach.",
+     "accept": [
+      "I was at the campsite.",
+      "I was at the lake.",
+      "I was at the zoo."
+     ],
+     "frame": "I was at the ___.",
+     "bank": [
+      "beach",
+      "campsite",
+      "lake",
+      "zoo"
+     ]
+    }
+   ]
+  }
+ ]
+}

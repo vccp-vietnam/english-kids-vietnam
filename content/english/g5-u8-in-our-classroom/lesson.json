@@ -1286,6 +1286,114 @@
    ]
   },
   {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Whose...? hỏi \"của ai?\". mine = của mình, yours = của bạn, his = của bạn nam, hers = của bạn nữ.",
+     "title": "Mine, yours",
+     "img": "🎒",
+     "sentences": [
+      {
+       "text": "Whose bag is this?",
+       "vi": "Cặp này của ai?",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "It's mine.",
+       "vi": "Của mình.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "Is this pen yours?",
+       "vi": "Bút này của bạn à?",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ book is this?",
+     "choices": [
+      "Who",
+      "Whose",
+      "Who's"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "This is my ruler. It's ___.",
+     "choices": [
+      "mine",
+      "my",
+      "me"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "That is her eraser. It's ___.",
+     "choices": [
+      "her",
+      "she",
+      "hers"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Is this pencil ___?",
+     "choices": [
+      "yours",
+      "your",
+      "you"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Whose",
+      "bag",
+      "is",
+      "this?"
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "This",
+      "book",
+      "is",
+      "mine."
+     ]
+    }
+   ]
+  },
+  {
    "kind": "listening",
    "icon": "🎧",
    "title": "Listening",
