@@ -6,8 +6,8 @@ import { cheerRight, cheerWrong } from '../m19-cheer/cheer';
 import { MiniFireworks } from '../m19-cheer/fx';
 import { startTake, type Take } from './recorder';
 
-/** Có máy Android không cho vừa thu vừa nhận dạng giọng: gặp một lần thì thôi thu, ưu tiên chấm điểm. */
-let canRecord = true;
+/** Có máy Android không cho vừa thu vừa nhận dạng giọng: lỗi 2 lần liền khi đang thu thì thôi thu, ưu tiên chấm điểm. */
+let recFails = 0;
 
 /** Tô màu theo từng chữ trên trang: máy chấm theo từ đã mở rút gọn ("can't" → "can not") nên phải gộp lại. */
 export function tokenMarks(line: string, words: { ok: boolean }[]): { text: string; ok: boolean }[] {
@@ -60,12 +60,12 @@ export function ReadAloud(p: { lines: string[]; level: 'kinder' | 'easy' | 'norm
     setLive(true); setRes(null); setMine('');
     // Gọi nhận dạng trước (ngay trong lần chạm), rồi mới mở thu âm song song.
     const heard = Speech.listen({ expected: p.lines[n], level: p.level === 'easy' ? 'easy' : 'normal', timeoutMs: 10000 });
-    const t = (take.current = canRecord ? startTake() : null);
+    const t = (take.current = recFails < 2 ? startTake() : null);
     const r = await heard;
     const url = t ? await t.stop() : null;
     take.current = null;
     if (gone.current) { if (url) URL.revokeObjectURL(url); return; }
-    if (t && (r.reason === 'error' || r.reason === 'no-speech')) canRecord = false;
+    if (t) recFails = r.reason === 'error' || r.reason === 'no-speech' ? recFails + 1 : 0;
     if (url) { if (r.reason) URL.revokeObjectURL(url); else setMine(url); }
     setLive(false); setRes(r);
     if (r.reason) return;

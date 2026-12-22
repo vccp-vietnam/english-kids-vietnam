@@ -14,10 +14,13 @@ export function startTake(): Take {
     const off = () => stream.getTracks().forEach((t) => t.stop());
     // Con đọc xong trước khi micro kịp mở (đang hỏi quyền): tắt ngay.
     if (stopped) return off();
-    rec = new MediaRecorder(stream);
-    rec.ondataavailable = (e) => { if (e.data.size) chunks.push(e.data); };
-    rec.addEventListener('stop', off);
-    rec.start();
+    try {
+      const r = new MediaRecorder(stream);
+      r.ondataavailable = (e) => { if (e.data.size) chunks.push(e.data); };
+      r.addEventListener('stop', off);
+      r.start();
+      rec = r;
+    } catch { off(); }
   })().catch(() => {});
   return {
     async stop() {
