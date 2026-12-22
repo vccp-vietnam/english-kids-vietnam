@@ -967,6 +967,178 @@
      "audio": "audio/s6.mp3",
      "say": "Is this your doll?",
      "promptVi": "Hỏi: Đây là búp bê của bạn à?"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Who's this?",
+     "promptVi": "Đây là ai?",
+     "say": "It's my friend.",
+     "accept": [
+      "It's my classmate.",
+      "It's my teacher."
+     ],
+     "frame": "It's my ___.",
+     "bank": [
+      "friend",
+      "classmate",
+      "teacher"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What toy do you have?",
+     "promptVi": "Bạn có đồ chơi gì?",
+     "say": "I have a doll.",
+     "accept": [
+      "I have a robot.",
+      "I have a kite.",
+      "I have a ball.",
+      "I have a puzzle.",
+      "I have a teddy bear."
+     ],
+     "frame": "I have a ___.",
+     "bank": [
+      "doll",
+      "robot",
+      "kite",
+      "ball",
+      "puzzle",
+      "teddy bear"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Vy and Tom",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Tom, who's that boy?",
+       "vi": "Tom ơi, bạn trai kia là ai?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's my friend Nam, Vy.",
+       "vi": "Đó là bạn Nam của mình, Vy ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Is that his kite?",
+       "vi": "Kia là diều của bạn ấy à?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "No, it isn't. It's my kite.",
+       "vi": "Không phải. Là diều của mình.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "Who's that girl with glasses, Tom?",
+       "vi": "Tom ơi, bạn gái đeo kính là ai?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "It's Linda. She's my classmate.",
+       "vi": "Là Linda. Bạn ấy học cùng lớp mình.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Who is Tom's friend?",
+     "promptVi": "Ai là bạn của Tom?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Ben"
+      },
+      {
+       "text": "Nam"
+      },
+      {
+       "text": "Mai"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Whose kite is it?",
+     "promptVi": "Con diều của ai?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Tom's"
+      },
+      {
+       "text": "Nam's"
+      },
+      {
+       "text": "Linda's"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Who has glasses?",
+     "promptVi": "Ai đeo kính?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Vy"
+      },
+      {
+       "text": "Nam"
+      },
+      {
+       "text": "Linda"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1236,6 +1408,56 @@
      "frame": "She has ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "friend",
+     "vi": "Đây là ... của mình.",
+     "frame": "This is my ___.",
+     "accept": [
+      "friend",
+      "classmate",
+      "teacher"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "hat",
+     "vi": "Bạn mình có một ...",
+     "frame": "My friend has a ___.",
+     "accept": [
+      "hat",
+      "kite",
+      "doll",
+      "ball",
+      "robot",
+      "bike"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "scarf",
+     "vi": "Mình có một ...",
+     "frame": "I have a ___.",
+     "accept": [
+      "scarf",
+      "hat",
+      "jacket",
+      "puzzle",
+      "teddy bear"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

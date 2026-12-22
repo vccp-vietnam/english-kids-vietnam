@@ -935,6 +935,182 @@
      "audio": "audio/s6.mp3",
      "say": "Skating is fun!",
      "promptVi": "Nói: Trượt băng vui lắm!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What's your hobby?",
+     "promptVi": "Sở thích của bạn là gì?",
+     "say": "It's singing.",
+     "accept": [
+      "It's dancing.",
+      "It's drawing.",
+      "It's painting.",
+      "It's swimming.",
+      "It's reading."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "singing",
+      "dancing",
+      "drawing",
+      "painting",
+      "swimming",
+      "reading"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What do you like?",
+     "promptVi": "Bạn thích gì?",
+     "say": "I like running.",
+     "accept": [
+      "I like badminton.",
+      "I like chess.",
+      "I like cycling.",
+      "I like skating."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "running",
+      "badminton",
+      "chess",
+      "cycling",
+      "skating"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Nhi and Khoa",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Khoa, what's your hobby?",
+       "vi": "Khoa ơi, sở thích của bạn là gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's swimming, Nhi. What's your hobby?",
+       "vi": "Là bơi, Nhi ạ. Còn Nhi thích gì?",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "My hobby is drawing.",
+       "vi": "Sở thích của mình là vẽ.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Do you like singing, Nhi?",
+       "vi": "Nhi có thích hát không?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "Yes, Khoa. I like the piano, too.",
+       "vi": "Có, Khoa. Mình cũng thích đàn piano.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Cool! I like the drum.",
+       "vi": "Hay quá! Mình thích cái trống.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What is Khoa's hobby?",
+     "promptVi": "Sở thích của Khoa là gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Drawing"
+      },
+      {
+       "text": "Swimming"
+      },
+      {
+       "text": "Cooking"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What is Nhi's hobby?",
+     "promptVi": "Sở thích của Nhi là gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Drawing"
+      },
+      {
+       "text": "Running"
+      },
+      {
+       "text": "Fishing"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What does Khoa like?",
+     "promptVi": "Khoa thích gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The piano"
+      },
+      {
+       "text": "The violin"
+      },
+      {
+       "text": "The drum"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1204,6 +1380,57 @@
      "frame": "Mom's hobby is ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "singing",
+     "vi": "Sở thích của mình là ...",
+     "frame": "My hobby is ___.",
+     "accept": [
+      "singing",
+      "dancing",
+      "drawing",
+      "swimming",
+      "reading",
+      "cycling"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "piano",
+     "vi": "Mình thích đàn/trống ...",
+     "frame": "I like the ___.",
+     "accept": [
+      "piano",
+      "guitar",
+      "drum",
+      "violin"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "cooking",
+     "vi": "Mẹ mình thích ...",
+     "frame": "My mom likes ___.",
+     "accept": [
+      "cooking",
+      "reading",
+      "singing",
+      "dancing",
+      "swimming"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

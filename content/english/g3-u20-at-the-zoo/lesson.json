@@ -856,6 +856,184 @@
      "audio": "audio/s6.mp3",
      "say": "I like the wolf and the bear.",
      "promptVi": "Nói: Mình thích con chó sói và con gấu"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What animal do you like?",
+     "promptVi": "Bạn thích con vật nào?",
+     "say": "I like elephants.",
+     "accept": [
+      "I like giraffes.",
+      "I like pandas.",
+      "I like monkeys.",
+      "I like tigers.",
+      "I like penguins."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "elephants",
+      "giraffes",
+      "pandas",
+      "monkeys",
+      "tigers",
+      "penguins"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Pick an animal. What's it doing?",
+     "promptVi": "Chọn một con vật. Nó đang làm gì?",
+     "say": "It's walking.",
+     "accept": [
+      "It's eating.",
+      "It's sleeping.",
+      "It's running.",
+      "It's swimming.",
+      "It's climbing."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "walking",
+      "eating",
+      "sleeping",
+      "running",
+      "swimming",
+      "climbing"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Anh and Lucas",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Lucas, what's that?",
+       "vi": "Lucas ơi, kia là con gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's a panda, Anh. It's eating.",
+       "vi": "Là gấu trúc, Anh ạ. Nó đang ăn.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What's the monkey doing, Lucas?",
+       "vi": "Lucas ơi, con khỉ đang làm gì?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "It's climbing a tree.",
+       "vi": "Nó đang trèo cây.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "Look! The crocodile is sleeping.",
+       "vi": "Nhìn kìa! Con cá sấu đang ngủ.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Wow! Let's see the penguins, Anh.",
+       "vi": "Ồ! Mình đi xem chim cánh cụt đi, Anh.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What is the panda doing?",
+     "promptVi": "Gấu trúc đang làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Eating"
+      },
+      {
+       "text": "Sleeping"
+      },
+      {
+       "text": "Walking"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What is the monkey doing?",
+     "promptVi": "Con khỉ đang làm gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Running"
+      },
+      {
+       "text": "Climbing"
+      },
+      {
+       "text": "Swimming"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Which animal is sleeping?",
+     "promptVi": "Con vật nào đang ngủ?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The panda"
+      },
+      {
+       "text": "The monkey"
+      },
+      {
+       "text": "The crocodile"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1125,6 +1303,60 @@
      "frame": "The ___ is big.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "elephant",
+     "vi": "Mình thích con ...",
+     "frame": "I like the ___.",
+     "accept": [
+      "elephant",
+      "giraffe",
+      "panda",
+      "tiger",
+      "penguin",
+      "turtle"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "pandas",
+     "vi": "Mình thích ...",
+     "frame": "I like ___.",
+     "accept": [
+      "pandas",
+      "monkeys",
+      "lions",
+      "zebras",
+      "parrots",
+      "penguins"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "hippo",
+     "vi": "Ở vườn thú, mình thấy một con ...",
+     "frame": "At the zoo, I can see a ___.",
+     "accept": [
+      "hippo",
+      "camel",
+      "bear",
+      "lion",
+      "peacock",
+      "snake"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

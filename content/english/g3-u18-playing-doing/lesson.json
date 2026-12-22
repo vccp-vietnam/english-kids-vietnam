@@ -859,6 +859,180 @@
      "audio": "audio/s6.mp3",
      "say": "No, I'm not. I'm sweeping the floor.",
      "promptVi": "Trả lời: Không. Mình đang quét nhà"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What are you doing?",
+     "promptVi": "Bạn đang làm gì?",
+     "say": "I'm reading.",
+     "accept": [
+      "I'm drawing.",
+      "I'm singing.",
+      "I'm listening to music.",
+      "I'm watching TV."
+     ],
+     "frame": "I'm ___.",
+     "bank": [
+      "reading",
+      "drawing",
+      "singing",
+      "listening to music",
+      "watching TV"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What's your friend doing?",
+     "promptVi": "Bạn của con đang làm gì?",
+     "say": "My friend is reading.",
+     "accept": [
+      "My friend is drawing.",
+      "My friend is singing.",
+      "My friend is dancing.",
+      "My friend is playing with a ball."
+     ],
+     "frame": "My friend is ___.",
+     "bank": [
+      "reading",
+      "drawing",
+      "singing",
+      "dancing",
+      "playing with a ball"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Giang and Paul",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hi, Paul! What are you doing?",
+       "vi": "Chào Paul! Bạn đang làm gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Hi, Giang. I'm doing my homework.",
+       "vi": "Chào Giang. Mình đang làm bài tập.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Are you listening to music, Paul?",
+       "vi": "Paul đang nghe nhạc à?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "No, I'm not. What are you doing?",
+       "vi": "Không. Còn bạn đang làm gì?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I'm feeding the cat.",
+       "vi": "Mình đang cho mèo ăn.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Great, Giang!",
+       "vi": "Hay quá, Giang!",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What is Paul doing?",
+     "promptVi": "Paul đang làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Watching TV"
+      },
+      {
+       "text": "Doing homework"
+      },
+      {
+       "text": "Cooking"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Is Paul listening to music?",
+     "promptVi": "Paul có đang nghe nhạc không?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "No, he isn't."
+      },
+      {
+       "text": "Yes, he is."
+      },
+      {
+       "text": "We don't know."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is Giang doing?",
+     "promptVi": "Giang đang làm gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Making the bed"
+      },
+      {
+       "text": "Sweeping the floor"
+      },
+      {
+       "text": "Feeding the cat"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1084,6 +1258,57 @@
      "frame": "I'm ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "reading",
+     "vi": "Bây giờ mình đang ...",
+     "frame": "Now I'm ___.",
+     "accept": [
+      "reading",
+      "drawing",
+      "singing",
+      "watching TV",
+      "doing homework"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "cooking",
+     "vi": "Bây giờ mẹ mình đang ...",
+     "frame": "My mom is ___ now.",
+     "accept": [
+      "cooking",
+      "washing the dishes",
+      "sweeping the floor",
+      "reading",
+      "talking on the phone"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "dancing",
+     "vi": "Bây giờ mình không ...",
+     "frame": "I'm not ___ now.",
+     "accept": [
+      "dancing",
+      "cooking",
+      "taking a shower",
+      "playing the piano",
+      "playing the guitar"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

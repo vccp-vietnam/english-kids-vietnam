@@ -955,6 +955,186 @@
      "audio": "audio/s6.mp3",
      "say": "The cook has a pan.",
      "promptVi": "Nói: Đầu bếp có cái chảo"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What's your mom's job?",
+     "promptVi": "Mẹ bạn làm nghề gì?",
+     "say": "She's a teacher.",
+     "accept": [
+      "She's a doctor.",
+      "She's a nurse.",
+      "She's a farmer.",
+      "She's a driver.",
+      "She's a cook.",
+      "She's a singer."
+     ],
+     "frame": "She's a ___.",
+     "bank": [
+      "teacher",
+      "doctor",
+      "nurse",
+      "farmer",
+      "driver",
+      "cook",
+      "singer"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What's your dad's job?",
+     "promptVi": "Bố bạn làm nghề gì?",
+     "say": "He's a teacher.",
+     "accept": [
+      "He's a doctor.",
+      "He's a farmer.",
+      "He's a driver.",
+      "He's a cook.",
+      "He's a singer."
+     ],
+     "frame": "He's a ___.",
+     "bank": [
+      "teacher",
+      "doctor",
+      "farmer",
+      "driver",
+      "cook",
+      "singer"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Chau and David",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "David, what's your mom's job?",
+       "vi": "David ơi, mẹ bạn làm nghề gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "She's a nurse, Chau.",
+       "vi": "Mẹ mình là y tá, Chau ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Is your dad a doctor?",
+       "vi": "Bố bạn là bác sĩ à?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "No, he isn't. He's a driver.",
+       "vi": "Không. Bố là tài xế.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "My dad is a cook, David.",
+       "vi": "David ơi, bố mình là đầu bếp.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Cool, Chau! He has a big pan!",
+       "vi": "Hay quá, Chau! Chú có cái chảo to!",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What is David's mom's job?",
+     "promptVi": "Mẹ David làm nghề gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A nurse"
+      },
+      {
+       "text": "A teacher"
+      },
+      {
+       "text": "A singer"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What is David's dad's job?",
+     "promptVi": "Bố David làm nghề gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A doctor"
+      },
+      {
+       "text": "A farmer"
+      },
+      {
+       "text": "A driver"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Who is a cook?",
+     "promptVi": "Ai là đầu bếp?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "David's dad"
+      },
+      {
+       "text": "Chau's dad"
+      },
+      {
+       "text": "Chau's mom"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1224,6 +1404,59 @@
      "frame": "The farmer has ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "teacher",
+     "vi": "Mẹ mình là ...",
+     "frame": "My mom is a ___.",
+     "accept": [
+      "teacher",
+      "doctor",
+      "nurse",
+      "farmer",
+      "driver",
+      "cook",
+      "singer"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "teacher",
+     "vi": "Bố mình là ...",
+     "frame": "My dad is a ___.",
+     "accept": [
+      "teacher",
+      "doctor",
+      "farmer",
+      "driver",
+      "cook",
+      "singer"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "book",
+     "vi": "Cô giáo mình có một ...",
+     "frame": "My teacher has a ___.",
+     "accept": [
+      "book",
+      "globe",
+      "microphone",
+      "bag"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

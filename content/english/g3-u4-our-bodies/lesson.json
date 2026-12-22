@@ -952,6 +952,182 @@
      "audio": "audio/s6.mp3",
      "say": "My nose, ears and eyes!",
      "promptVi": "Nói: Mũi, tai và mắt của mình!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What's this? Point and say.",
+     "promptVi": "Đây là gì? Chỉ rồi nói.",
+     "say": "It's my nose.",
+     "accept": [
+      "It's my mouth.",
+      "It's my face.",
+      "It's my head.",
+      "It's my hand.",
+      "It's my foot."
+     ],
+     "frame": "It's my ___.",
+     "bank": [
+      "nose",
+      "mouth",
+      "face",
+      "head",
+      "hand",
+      "foot"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What do you wash with soap?",
+     "promptVi": "Bạn rửa gì bằng xà phòng?",
+     "say": "I wash my hands.",
+     "accept": [
+      "I wash my face.",
+      "I wash my feet.",
+      "I wash my arms.",
+      "I wash my legs."
+     ],
+     "frame": "I wash my ___.",
+     "bank": [
+      "hands",
+      "face",
+      "feet",
+      "arms",
+      "legs"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Mai and Bin",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Bin, touch your nose!",
+       "vi": "Bin ơi, chạm vào mũi đi!",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "OK, Mai. This is my nose.",
+       "vi": "Được, Mai. Đây là mũi mình.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Now wash your hands with soap, Bin.",
+       "vi": "Giờ rửa tay bằng xà phòng nhé, Bin.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Yes! What's this, Mai?",
+       "vi": "Ừ! Mai ơi, đây là cái gì?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "It's a toothbrush. Brush your teeth!",
+       "vi": "Là bàn chải. Đánh răng đi!",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Look, Mai! My teeth are clean.",
+       "vi": "Nhìn này, Mai! Răng mình sạch rồi.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What does Bin touch?",
+     "promptVi": "Bin chạm vào đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "His nose"
+      },
+      {
+       "text": "His ear"
+      },
+      {
+       "text": "His leg"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What does Bin use for his hands?",
+     "promptVi": "Bin rửa tay bằng gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Shampoo"
+      },
+      {
+       "text": "A toothbrush"
+      },
+      {
+       "text": "Soap"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is clean now?",
+     "promptVi": "Bây giờ cái gì đã sạch?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "His hair"
+      },
+      {
+       "text": "His teeth"
+      },
+      {
+       "text": "His feet"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1221,6 +1397,55 @@
      "frame": "Wash your hands with ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "hands",
+     "vi": "Mình rửa ... bằng xà phòng.",
+     "frame": "I wash my ___ with soap.",
+     "accept": [
+      "hands",
+      "face",
+      "feet",
+      "arms",
+      "legs"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "teeth",
+     "vi": "Mình chải ...",
+     "frame": "I brush my ___.",
+     "accept": [
+      "teeth",
+      "hair",
+      "tongue"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "clap my hands",
+     "vi": "Mình có thể ...",
+     "frame": "I can ___.",
+     "accept": [
+      "clap my hands",
+      "touch my nose",
+      "wave my hand",
+      "shake hands",
+      "smile"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
