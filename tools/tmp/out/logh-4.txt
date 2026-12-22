@@ -1,26 +1,19 @@
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 38787.02it/s]
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 25172.47it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 23954.54it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 14080.19it/s]
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   warnings.warn(
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 Collecting en-core-web-sm==3.8.0
   Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 28.9 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 202.4 MB/s  0:00:00
 Installing collected packages: en-core-web-sm
 Successfully installed en-core-web-sm-3.8.0
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 [38;5;2m✔ Download and installation successful[0m
 You can now load the package via spacy.load('en_core_web_sm')
-3 | ok | Ha | -1.25 | mất h@0 | x ɑ | Ha! | Now listen... 1.02. am_michael,am_fenrir | [-0.79, 'mất h@0'] | 100
-3 | ok | Furniture | 2.78 |  | f ɜː n ɪ tʃ ɚ | Furniture | cũ | [1.96, 'thay tʃ→dʒ@4'] | 10
-3 | ok | feed | 3.94 |  | f iː d | Feed | Now listen... 0.78. af_heart | [4.25, 'thay f→v@0'] | 35
-3 | ok | scorpion | -3.22 | mất ɹ@3 | s k oːɹ p i ə n | Scorpion | Say this word: 0.80! af_heart | [0.02, 'thay ɔː→uː@2'] | 425
-3 | ok | plus | 2.61 |  | p l ʌ s | Plus | Now listen... 0.80. af_heart | [2.53, 'thay ʌ→ɑː@2'] | 22
-3 | ok | sick | 4.21 |  | s ɪ k | sick | Okay. 0.78. af_heart | [1.36, 'thay ɪ→ɛ@1'] | 26
-3 | ok | deer | -0.25 | mất ɹ@2 | d iː | Dear. | Now listen... 0.96. af_heart | [-0.98, 'mất ɹ@2'] | 426
-3 | ok | picnic | -0.85 | thay ɪ→ɛ@4 | p ɪ k n ɛ k | Picnic | Say this word: 0.92. af_heart,af_bella | [-4.72, 'thay ɪ→ɛ@4'] | 243
-3 | ok | million | 1.23 |  | m ɪ l j ə n | million | cũ | [1.88, 'mất j@3'] | 12
-3 | ok | dog | 1.01 |  | d ɑː ɡ | DOG | Now listen... 0.80. af_heart | [1.82, 'thay ɑː→aʊ@1'] | 15
-3 | ok | Sights | 3.15 |  | s aɪ t s | Sights | Now listen... 0.80. af_heart | [0.32, 'chen f@0'] | 14
+1 | doubt | restaurant | -3.24 | thay ɑː→ə@5 | ɹ ɛ s t ɚ ɹ ə n t | Restaurant | Now listen... 0.80! af_heart | [-7.95, 'thay ɑː→ə@5'] | 365
+3 | ok | Me | 0.42 |  | m i | Me | Now listen... 0.80. am_puck | [1.43, 'mất iː@1'] | 62
+1 | doubt | oatmeal | -0.1 | mất ə@4 | oʊ t m iː l | Oatmeal | Say this word: 0.92. af_heart | [-6.79, 'thay iə→iː@3'] | 354
+2 | doubt | millilitre | 2.39 |  | m ɪ l ɐ l iː d ɚ | milliliter | Say this word: 0.80. af_heart | [2.56, 'thay ɾ→ð@6'] | 602
