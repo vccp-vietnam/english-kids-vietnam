@@ -861,6 +861,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Linh at school",
+     "img": "📝",
+     "sentences": [
+      {
+       "text": "Hi, I'm Linh.",
+       "vi": "Chào bạn, mình là Linh.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I'm a student.",
+       "vi": "Mình là học sinh.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I have a pencil.",
+       "vi": "Mình có một cây bút chì.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I draw a star.",
+       "vi": "Mình vẽ một ngôi sao.",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Linh.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm a student.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have a pencil.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I draw a star.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Who is Linh?",
+     "promptVi": "Linh là ai?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Linh. I'm a student. I have a pencil. I draw a star.",
+     "choices": [
+      {
+       "text": "a teacher"
+      },
+      {
+       "text": "a queen"
+      },
+      {
+       "text": "a student"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What does Linh have?",
+     "promptVi": "Linh có cái gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Linh. I'm a student. I have a pencil. I draw a star.",
+     "choices": [
+      {
+       "text": "a pencil"
+      },
+      {
+       "text": "a ruler"
+      },
+      {
+       "text": "a map"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does Linh draw?",
+     "promptVi": "Linh vẽ gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Linh. I'm a student. I have a pencil. I draw a star.",
+     "choices": [
+      {
+       "text": "a heart"
+      },
+      {
+       "text": "a star"
+      },
+      {
+       "text": "a circle"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-pencil",
+     "type": "write",
+     "mode": "letters",
+     "word": "pencil",
+     "vi": "bút chì",
+     "img": "✏️",
+     "audio": "audio/w-pencil.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-ruler",
+     "type": "write",
+     "mode": "letters",
+     "word": "ruler",
+     "vi": "cái thước",
+     "img": "📏",
+     "audio": "audio/w-ruler.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-book",
+     "type": "write",
+     "mode": "letters",
+     "word": "book",
+     "vi": "quyển sách",
+     "img": "📘",
+     "audio": "audio/w-book.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-pen",
+     "type": "write",
+     "mode": "type",
+     "word": "pen",
+     "vi": "bút mực",
+     "img": "🖊️",
+     "audio": "audio/w-pen.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-map",
+     "type": "write",
+     "mode": "type",
+     "word": "map",
+     "vi": "bản đồ",
+     "img": "🗺️",
+     "audio": "audio/w-map.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "quiet",
+     "vi": "yên lặng",
+     "img": "🤫",
+     "frame": "Be ___, please.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

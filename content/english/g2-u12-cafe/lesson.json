@@ -841,6 +841,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Anna at the café",
+     "img": "☕",
+     "sentences": [
+      {
+       "text": "Hi, I'm Anna.",
+       "vi": "Chào bạn, mình là Anna.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I'd like some cake.",
+       "vi": "Mình muốn ăn bánh ngọt.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I'd like some milk too.",
+       "vi": "Mình cũng muốn uống sữa.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "The cupcake is yummy!",
+       "vi": "Bánh cupcake ngon quá!",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Anna.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'd like some cake.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'd like some milk too.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The cupcake is yummy!",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What food does Anna ask for?",
+     "promptVi": "Anna gọi món ăn nào?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Anna. I'd like some cake. I'd like some milk too. The cupcake is yummy!",
+     "choices": [
+      {
+       "text": "a bagel"
+      },
+      {
+       "text": "a waffle"
+      },
+      {
+       "text": "cake"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What does Anna want to drink?",
+     "promptVi": "Anna muốn uống gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Anna. I'd like some cake. I'd like some milk too. The cupcake is yummy!",
+     "choices": [
+      {
+       "text": "milk"
+      },
+      {
+       "text": "tea"
+      },
+      {
+       "text": "coffee"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What is yummy?",
+     "promptVi": "Cái gì ngon?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Anna. I'd like some cake. I'd like some milk too. The cupcake is yummy!",
+     "choices": [
+      {
+       "text": "the pancake"
+      },
+      {
+       "text": "the cupcake"
+      },
+      {
+       "text": "the melon"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-cupcake",
+     "type": "write",
+     "mode": "letters",
+     "word": "cupcake",
+     "vi": "bánh cupcake",
+     "img": "🧁",
+     "audio": "audio/w-cupcake.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-grapes",
+     "type": "write",
+     "mode": "letters",
+     "word": "grapes",
+     "vi": "chùm nho",
+     "img": "🍇",
+     "audio": "audio/w-grapes.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-cake",
+     "type": "write",
+     "mode": "letters",
+     "word": "cake",
+     "vi": "bánh ngọt",
+     "img": "🍰",
+     "audio": "audio/w-cake.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-tea",
+     "type": "write",
+     "mode": "type",
+     "word": "tea",
+     "vi": "trà",
+     "img": "🍵",
+     "audio": "audio/w-tea.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-pear",
+     "type": "write",
+     "mode": "type",
+     "word": "pear",
+     "vi": "quả lê",
+     "img": "🍐",
+     "audio": "audio/w-pear.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "cherries",
+     "vi": "quả anh đào",
+     "img": "🍒",
+     "frame": "Would you like some ___? 🍒",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",
