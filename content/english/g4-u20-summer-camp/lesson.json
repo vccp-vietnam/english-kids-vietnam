@@ -927,6 +927,196 @@
      "audio": "audio/s6.mp3",
      "say": "Look at the moon and the stars!",
      "promptVi": "Nói: Nhìn mặt trăng và các ngôi sao kìa!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What do you like doing at camp?",
+     "promptVi": "Ở trại bạn thích làm gì?",
+     "say": "I like singing songs.",
+     "accept": [
+      "I like telling stories.",
+      "I like dancing.",
+      "I like playing games.",
+      "I like making crafts."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "singing songs",
+      "telling stories",
+      "dancing",
+      "playing games",
+      "making crafts"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What are you doing now?",
+     "promptVi": "Bây giờ bạn đang làm gì?",
+     "say": "I'm singing.",
+     "accept": [
+      "I'm dancing.",
+      "I'm playing.",
+      "I'm learning English.",
+      "I'm reading."
+     ],
+     "frame": "I'm ___.",
+     "bank": [
+      "singing",
+      "dancing",
+      "playing",
+      "learning English",
+      "reading"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Nam and Julie",
+     "img": "⛺",
+     "sentences": [
+      {
+       "text": "Hi, Nam! Where are you now?",
+       "vi": "Chào Nam! Bạn đang ở đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Hi, Julie! I'm at summer camp.",
+       "vi": "Chào Julie! Mình đang ở trại hè.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What are you doing, Nam?",
+       "vi": "Nam đang làm gì vậy?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "We're singing songs by the campfire.",
+       "vi": "Chúng mình đang hát bên lửa trại.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "What are your friends doing?",
+       "vi": "Các bạn của cậu đang làm gì?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "They're making crafts in the tent.",
+       "vi": "Các bạn đang làm đồ thủ công trong lều.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Have fun at camp, Nam!",
+       "vi": "Đi trại vui nhé, Nam!",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Thank you, Julie!",
+       "vi": "Cảm ơn Julie!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where is Nam?",
+     "promptVi": "Nam đang ở đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "At school."
+      },
+      {
+       "text": "At summer camp."
+      },
+      {
+       "text": "At home."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What is Nam doing?",
+     "promptVi": "Nam đang làm gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Singing songs."
+      },
+      {
+       "text": "Telling stories."
+      },
+      {
+       "text": "Riding a horse."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Where are Nam's friends making crafts?",
+     "promptVi": "Các bạn của Nam làm đồ thủ công ở đâu?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "In the forest."
+      },
+      {
+       "text": "By the campfire."
+      },
+      {
+       "text": "In the tent."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1196,6 +1386,57 @@
      "frame": "Look! A ___ is flying over the flower.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "sing songs",
+     "vi": "Ở trại hè, mình muốn ...",
+     "frame": "At summer camp, I want to ___.",
+     "accept": [
+      "sing songs",
+      "tell stories",
+      "play games",
+      "make crafts",
+      "ride a horse"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "the stars",
+     "vi": "Ở trại, mình thấy ...",
+     "frame": "At camp, I can see ___.",
+     "accept": [
+      "the stars",
+      "the moon",
+      "a butterfly",
+      "a canoe",
+      "a tent"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "a hot dog",
+     "vi": "Mình muốn ăn ...",
+     "frame": "I want to eat ___.",
+     "accept": [
+      "a hot dog",
+      "a sandwich",
+      "some corn",
+      "an apple",
+      "a pancake"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

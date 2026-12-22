@@ -832,6 +832,196 @@
      "audio": "audio/s6.mp3",
      "say": "I love the weekend!",
      "promptVi": "Nói: Mình thích cuối tuần"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What do you do on Saturdays?",
+     "promptVi": "Thứ Bảy bạn làm gì?",
+     "say": "I play the piano.",
+     "accept": [
+      "I visit my grandparents.",
+      "I go shopping.",
+      "I clean the house.",
+      "I play badminton."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "play the piano",
+      "visit my grandparents",
+      "go shopping",
+      "clean the house",
+      "play badminton"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What day is it today?",
+     "promptVi": "Hôm nay là thứ mấy?",
+     "say": "It's Monday.",
+     "accept": [
+      "It's Wednesday.",
+      "It's Friday.",
+      "It's Saturday.",
+      "It's Sunday."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "Monday",
+      "Wednesday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Vy and Tom",
+     "img": "📅",
+     "sentences": [
+      {
+       "text": "Hi, Tom! What day is it today?",
+       "vi": "Chào Tom! Hôm nay là thứ mấy?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Hi, Vy! It's Tuesday. We have Art today.",
+       "vi": "Chào Vy! Thứ Ba. Hôm nay mình có Mỹ thuật.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "I like Art. Do we have Music today?",
+       "vi": "Mình thích Mỹ thuật. Hôm nay có Âm nhạc không?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "No, we have Music on Thursdays.",
+       "vi": "Không, mình có Âm nhạc vào thứ Năm.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "What do you do on Saturdays, Tom?",
+       "vi": "Thứ Bảy bạn làm gì, Tom?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "I play badminton. What about you, Vy?",
+       "vi": "Mình chơi cầu lông. Còn bạn, Vy?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "I visit my grandparents on Sundays.",
+       "vi": "Chủ nhật mình thăm ông bà.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "That's nice!",
+       "vi": "Hay quá!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What day is it today?",
+     "promptVi": "Hôm nay là thứ mấy?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Thursday."
+      },
+      {
+       "text": "Saturday."
+      },
+      {
+       "text": "Tuesday."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "When do they have Music?",
+     "promptVi": "Họ học Âm nhạc khi nào?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "On Thursdays."
+      },
+      {
+       "text": "On Tuesdays."
+      },
+      {
+       "text": "On Sundays."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What does Tom do on Saturdays?",
+     "promptVi": "Thứ Bảy Tom làm gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "He visits his grandparents."
+      },
+      {
+       "text": "He plays badminton."
+      },
+      {
+       "text": "He goes shopping."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1101,6 +1291,58 @@
      "frame": "I count numbers in ___ class.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "play the piano",
+     "vi": "Chủ nhật, mình ...",
+     "frame": "On Sundays, I ___.",
+     "accept": [
+      "play the piano",
+      "visit my grandparents",
+      "go shopping",
+      "clean the house",
+      "play badminton"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "Monday",
+     "vi": "Hôm nay là ...",
+     "frame": "Today is ___.",
+     "accept": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "Math",
+     "vi": "Mình thích môn ...",
+     "frame": "I like ___.",
+     "accept": [
+      "Math",
+      "English",
+      "Science",
+      "Art",
+      "Music"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

@@ -933,6 +933,188 @@
      "audio": "audio/s6.mp3",
      "say": "Please wash the pot with soap.",
      "promptVi": "Nói: Làm ơn rửa cái nồi bằng xà phòng"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What do you do in the morning?",
+     "promptVi": "Buổi sáng bạn làm gì?",
+     "say": "I feed the cat.",
+     "accept": [
+      "I water the flowers.",
+      "I have breakfast.",
+      "I go to school.",
+      "I brush my teeth."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "feed the cat",
+      "water the flowers",
+      "have breakfast",
+      "go to school",
+      "brush my teeth"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What do you do in the evening?",
+     "promptVi": "Buổi tối bạn làm gì?",
+     "say": "I set the table.",
+     "accept": [
+      "I pick up toys.",
+      "I take out the trash.",
+      "I fold the clothes.",
+      "I watch TV."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "set the table",
+      "pick up toys",
+      "take out the trash",
+      "fold the clothes",
+      "watch TV"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Khoa and Mia",
+     "img": "🧹",
+     "sentences": [
+      {
+       "text": "Khoa, what do you do in the morning?",
+       "vi": "Khoa ơi, buổi sáng bạn làm gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I feed the cat, Mia.",
+       "vi": "Mình cho mèo ăn, Mia ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "I water the flowers in the morning.",
+       "vi": "Buổi sáng mình tưới hoa.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "What do you do in the evening, Mia?",
+       "vi": "Buổi tối bạn làm gì, Mia?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I set the table.",
+       "vi": "Mình dọn bàn ăn.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "What does your brother do?",
+       "vi": "Anh bạn làm gì?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "He takes out the trash every day.",
+       "vi": "Ngày nào anh ấy cũng đổ rác.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What does Khoa do in the morning?",
+     "promptVi": "Buổi sáng Khoa làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "He feeds the cat."
+      },
+      {
+       "text": "He waters the flowers."
+      },
+      {
+       "text": "He walks the dog."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What does Mia do in the evening?",
+     "promptVi": "Buổi tối Mia làm gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "She folds the clothes."
+      },
+      {
+       "text": "She cooks dinner."
+      },
+      {
+       "text": "She sets the table."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Who takes out the trash?",
+     "promptVi": "Ai đổ rác?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Khoa."
+      },
+      {
+       "text": "Mia's brother."
+      },
+      {
+       "text": "Mia's mom."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1180,6 +1362,55 @@
      "frame": "I go to bed at ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "feed the cat",
+     "vi": "Sau giờ học, mình ...",
+     "frame": "After school, I ___.",
+     "accept": [
+      "feed the cat",
+      "walk the dog",
+      "pick up toys",
+      "set the table",
+      "water the flowers"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "take out the trash",
+     "vi": "Ngày nào mình cũng ...",
+     "frame": "I ___ every day.",
+     "accept": [
+      "take out the trash",
+      "pick up toys",
+      "fold the clothes",
+      "clean the floor"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "cook dinner",
+     "vi": "Mẹ mình biết ...",
+     "frame": "My mother can ___.",
+     "accept": [
+      "cook dinner",
+      "wash the car",
+      "wash the clothes",
+      "water the flowers"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

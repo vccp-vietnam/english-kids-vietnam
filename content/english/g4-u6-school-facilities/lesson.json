@@ -834,6 +834,186 @@
      "audio": "audio/s6.mp3",
      "say": "Yes, there is. Let's go!",
      "promptVi": "Trả lời: Có. Mình đi thôi"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What's at your school?",
+     "promptVi": "Trường bạn có gì?",
+     "say": "There is a library.",
+     "accept": [
+      "There is a computer room.",
+      "There is a music room.",
+      "There is a garden.",
+      "There is a playground."
+     ],
+     "frame": "There is a ___.",
+     "bank": [
+      "library",
+      "computer room",
+      "music room",
+      "garden",
+      "playground"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Where's your school?",
+     "promptVi": "Trường bạn ở đâu?",
+     "say": "It's in the village.",
+     "accept": [
+      "It's in the city.",
+      "It's in Ha Noi.",
+      "It's in Da Nang."
+     ],
+     "frame": "It's in ___.",
+     "bank": [
+      "the village",
+      "the city",
+      "Ha Noi",
+      "Da Nang"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Thu and Jack",
+     "img": "🏫",
+     "sentences": [
+      {
+       "text": "Jack, is there a library at your school?",
+       "vi": "Jack ơi, trường bạn có thư viện không?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Yes, there is, Thu. It's in the new building.",
+       "vi": "Có, Thu ạ. Nó ở trong tòa nhà mới.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Is there a computer room?",
+       "vi": "Có phòng máy tính không?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Yes, there is. Is there a gym at your school?",
+       "vi": "Có. Trường bạn có phòng thể dục không?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "No, there isn't. But there's a big playground.",
+       "vi": "Không có. Nhưng có một sân chơi lớn.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Where's your school, Thu?",
+       "vi": "Trường bạn ở đâu, Thu?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "It's in the village. There's a garden too.",
+       "vi": "Ở trong làng. Có cả một khu vườn nữa.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where is the library at Jack's school?",
+     "promptVi": "Thư viện trường Jack ở đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "In the new building."
+      },
+      {
+       "text": "In the garden."
+      },
+      {
+       "text": "In the village."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Is there a gym at Thu's school?",
+     "promptVi": "Trường Thu có phòng thể dục không?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Yes, there is."
+      },
+      {
+       "text": "Yes, there are."
+      },
+      {
+       "text": "No, there isn't."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Where is Thu's school?",
+     "promptVi": "Trường Thu ở đâu?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "In the city."
+      },
+      {
+       "text": "In the village."
+      },
+      {
+       "text": "In the new building."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1103,6 +1283,58 @@
      "frame": "The ___ shows pictures on the wall.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "library",
+     "vi": "Ở trường mình có một ...",
+     "frame": "At my school, there is a ___.",
+     "accept": [
+      "library",
+      "computer room",
+      "music room",
+      "gym",
+      "garden",
+      "playground"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "computer",
+     "vi": "Lớp mình có một ...",
+     "frame": "My classroom has a ___.",
+     "accept": [
+      "computer",
+      "projector",
+      "piano",
+      "microphone"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "library",
+     "vi": "Mình thích ... ở trường.",
+     "frame": "I like the ___ at my school.",
+     "accept": [
+      "library",
+      "art room",
+      "music room",
+      "canteen",
+      "playground",
+      "garden"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

@@ -926,6 +926,188 @@
      "audio": "audio/s6.mp3",
      "say": "My camera is in my backpack.",
      "promptVi": "Nói: Máy ảnh nằm trong ba lô của mình"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What does your family do at the weekend?",
+     "promptVi": "Cuối tuần nhà bạn làm gì?",
+     "say": "We go shopping.",
+     "accept": [
+      "We go to the zoo.",
+      "We have a barbecue.",
+      "We watch a movie.",
+      "We visit Grandma."
+     ],
+     "frame": "We ___.",
+     "bank": [
+      "go shopping",
+      "go to the zoo",
+      "have a barbecue",
+      "watch a movie",
+      "visit Grandma"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What does your mother do on Sundays?",
+     "promptVi": "Chủ nhật mẹ bạn làm gì?",
+     "say": "She goes shopping.",
+     "accept": [
+      "She goes swimming.",
+      "She bakes cookies.",
+      "She watches a movie.",
+      "She visits Grandma."
+     ],
+     "frame": "She ___.",
+     "bank": [
+      "goes shopping",
+      "goes swimming",
+      "bakes cookies",
+      "watches a movie",
+      "visits Grandma"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Phuong and Leo",
+     "img": "🎣",
+     "sentences": [
+      {
+       "text": "Leo, what does your family do at the weekend?",
+       "vi": "Leo ơi, cuối tuần nhà bạn làm gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "We go camping, Phuong.",
+       "vi": "Nhà mình đi cắm trại, Phương ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What does your father do on Sundays?",
+       "vi": "Chủ nhật bố bạn làm gì?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "He goes fishing. What about your family, Phuong?",
+       "vi": "Bố đi câu cá. Còn nhà bạn, Phương?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "We go to the zoo or watch a movie.",
+       "vi": "Nhà mình đi sở thú hoặc xem phim.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Do you bake cookies, Phuong?",
+       "vi": "Phương có nướng bánh quy không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Yes, I do. I bake cookies with my mother.",
+       "vi": "Có. Mình nướng bánh quy với mẹ.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What does Leo's family do at the weekend?",
+     "promptVi": "Cuối tuần nhà Leo làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "They go hiking."
+      },
+      {
+       "text": "They go camping."
+      },
+      {
+       "text": "They go boating."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What does Leo's father do on Sundays?",
+     "promptVi": "Chủ nhật bố Leo làm gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "He goes fishing."
+      },
+      {
+       "text": "He goes swimming."
+      },
+      {
+       "text": "He goes shopping."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Who does Phuong bake cookies with?",
+     "promptVi": "Phương nướng bánh quy với ai?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Her father."
+      },
+      {
+       "text": "Her grandma."
+      },
+      {
+       "text": "Her mother."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1162,6 +1344,55 @@
      "frame": "We go camping at the ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "go shopping",
+     "vi": "Cuối tuần, nhà mình ...",
+     "frame": "At the weekend, we ___.",
+     "accept": [
+      "go shopping",
+      "go swimming",
+      "go camping",
+      "have a picnic",
+      "play board games"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "go to the park",
+     "vi": "Chủ nhật, mình ...",
+     "frame": "On Sundays, I ___.",
+     "accept": [
+      "go to the park",
+      "watch a movie",
+      "visit Grandma",
+      "bake cookies"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "tent",
+     "vi": "Mình có một ...",
+     "frame": "I have a ___.",
+     "accept": [
+      "tent",
+      "backpack",
+      "camera",
+      "ticket"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

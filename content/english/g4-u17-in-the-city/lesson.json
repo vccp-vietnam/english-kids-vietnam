@@ -928,6 +928,186 @@
      "audio": "audio/s6.mp3",
      "say": "The bus stop is opposite the museum.",
      "promptVi": "Nói: Bến xe buýt ở đối diện bảo tàng"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Where's your school?",
+     "promptVi": "Trường bạn ở đâu?",
+     "say": "It's next to a park.",
+     "accept": [
+      "It's next to a bank.",
+      "It's next to a bakery.",
+      "It's next to a supermarket.",
+      "It's next to my house."
+     ],
+     "frame": "It's next to ___.",
+     "bank": [
+      "a park",
+      "a bank",
+      "a bakery",
+      "a supermarket",
+      "my house"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "How can I get to your school?",
+     "promptVi": "Đến trường bạn đi thế nào?",
+     "say": "Go straight.",
+     "accept": [
+      "Turn left.",
+      "Turn right.",
+      "Go straight and turn left."
+     ],
+     "frame": "___.",
+     "bank": [
+      "Go straight",
+      "Turn left",
+      "Turn right",
+      "Go straight and turn left"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Long and Lucy",
+     "img": "🏙️",
+     "sentences": [
+      {
+       "text": "Long, where's the bookstore?",
+       "vi": "Long ơi, hiệu sách ở đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's next to the bakery, Lucy.",
+       "vi": "Nó ở cạnh tiệm bánh, Lucy ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "How can I get to the museum?",
+       "vi": "Mình đến bảo tàng bằng cách nào?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Go straight and turn left, Lucy.",
+       "vi": "Đi thẳng rồi rẽ trái, Lucy.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "Is the museum opposite the park?",
+       "vi": "Bảo tàng đối diện công viên à?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Yes, it is. There's a bus stop too.",
+       "vi": "Đúng vậy. Ở đó có cả trạm xe buýt.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Thank you, Long!",
+       "vi": "Cảm ơn Long!",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where is the bookstore?",
+     "promptVi": "Hiệu sách ở đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Next to the bakery."
+      },
+      {
+       "text": "Next to the bank."
+      },
+      {
+       "text": "Opposite the zoo."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "How can Lucy get to the museum?",
+     "promptVi": "Lucy đến bảo tàng thế nào?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Turn right."
+      },
+      {
+       "text": "Go by taxi."
+      },
+      {
+       "text": "Go straight and turn left."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is opposite the museum?",
+     "promptVi": "Cái gì đối diện bảo tàng?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The bakery."
+      },
+      {
+       "text": "The park."
+      },
+      {
+       "text": "The bookstore."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1197,6 +1377,58 @@
      "frame": "I can buy many books at the ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "bakery",
+     "vi": "Gần nhà mình có một ...",
+     "frame": "Near my home, there is a ___.",
+     "accept": [
+      "bakery",
+      "supermarket",
+      "pharmacy",
+      "park",
+      "bank",
+      "bus stop"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "bookstore",
+     "vi": "Mình thích đến ...",
+     "frame": "I like going to the ___.",
+     "accept": [
+      "bookstore",
+      "toy store",
+      "cinema",
+      "museum",
+      "zoo"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "bridge",
+     "vi": "Ở thành phố, mình thấy một ...",
+     "frame": "In the city, I can see a ___.",
+     "accept": [
+      "bridge",
+      "fountain",
+      "taxi",
+      "traffic light",
+      "crosswalk"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

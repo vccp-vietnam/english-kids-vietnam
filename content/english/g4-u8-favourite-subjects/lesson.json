@@ -852,6 +852,186 @@
      "audio": "audio/s6.mp3",
      "say": "Let's look at the atlas together.",
      "promptVi": "Nói: Mình cùng xem tập bản đồ nhé"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What's your favourite subject?",
+     "promptVi": "Bạn thích môn nào nhất?",
+     "say": "It's Math.",
+     "accept": [
+      "It's English.",
+      "It's Science.",
+      "It's Geography.",
+      "It's Music.",
+      "It's P.E.."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "Math",
+      "English",
+      "Science",
+      "Geography",
+      "Music",
+      "P.E."
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Why do you like Science?",
+     "promptVi": "Vì sao bạn thích Khoa học?",
+     "say": "Because I want to be a scientist.",
+     "accept": [
+      "Because I want to be a doctor.",
+      "Because I want to be a teacher."
+     ],
+     "frame": "Because I want to be a ___.",
+     "bank": [
+      "scientist",
+      "doctor",
+      "teacher"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Trang and Peter",
+     "img": "⭐",
+     "sentences": [
+      {
+       "text": "Peter, what's your favourite subject?",
+       "vi": "Peter ơi, bạn thích môn nào nhất?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's Science, Trang.",
+       "vi": "Môn Khoa học, Trang ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Why do you like Science?",
+       "vi": "Vì sao bạn thích Khoa học?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Because I want to be a scientist.",
+       "vi": "Vì mình muốn làm nhà khoa học.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "My favourite subject is Literature.",
+       "vi": "Môn mình thích nhất là Văn.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Why do you like it, Trang?",
+       "vi": "Sao bạn thích môn đó, Trang?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Because I want to be a writer.",
+       "vi": "Vì mình muốn làm nhà văn.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What is Peter's favourite subject?",
+     "promptVi": "Peter thích môn nào nhất?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Literature."
+      },
+      {
+       "text": "Geography."
+      },
+      {
+       "text": "Science."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What does Peter want to be?",
+     "promptVi": "Peter muốn làm gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A scientist."
+      },
+      {
+       "text": "A writer."
+      },
+      {
+       "text": "A doctor."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Why does Trang like Literature?",
+     "promptVi": "Vì sao Trang thích Văn?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "She wants to be a doctor."
+      },
+      {
+       "text": "She wants to be a writer."
+      },
+      {
+       "text": "She wants to be a scientist."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1121,6 +1301,58 @@
      "frame": "I like Math ___ it is fun.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "Math",
+     "vi": "Môn mình thích nhất là ...",
+     "frame": "My favourite subject is ___.",
+     "accept": [
+      "Math",
+      "English",
+      "Science",
+      "Geography",
+      "Literature",
+      "Art"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "scientist",
+     "vi": "Mình muốn làm ...",
+     "frame": "I want to be a ___.",
+     "accept": [
+      "scientist",
+      "doctor",
+      "writer",
+      "teacher",
+      "singer"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "storybook",
+     "vi": "Mình thích ... của mình.",
+     "frame": "I like my ___.",
+     "accept": [
+      "storybook",
+      "calculator",
+      "atlas",
+      "magnet",
+      "telescope"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

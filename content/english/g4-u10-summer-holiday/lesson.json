@@ -843,6 +843,188 @@
      "audio": "audio/s6.mp3",
      "say": "It was a great summer!",
      "promptVi": "Nói: Đó là một mùa hè tuyệt vời"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Where were you last summer?",
+     "promptVi": "Hè trước bạn ở đâu?",
+     "say": "I was at the beach.",
+     "accept": [
+      "I was at home.",
+      "I was in the city.",
+      "I was in the countryside.",
+      "I was in the mountains."
+     ],
+     "frame": "I was ___.",
+     "bank": [
+      "at the beach",
+      "at home",
+      "in the city",
+      "in the countryside",
+      "in the mountains"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What did you do last summer?",
+     "promptVi": "Hè trước bạn làm gì?",
+     "say": "I swam.",
+     "accept": [
+      "I visited my grandparents.",
+      "I went fishing.",
+      "I took photos.",
+      "I ate ice cream."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "swam",
+      "visited my grandparents",
+      "went fishing",
+      "took photos",
+      "ate ice cream"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Yen and Max",
+     "img": "🏖️",
+     "sentences": [
+      {
+       "text": "Max, where were you last summer?",
+       "vi": "Max ơi, hè trước bạn ở đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I was on an island, Yen.",
+       "vi": "Mình ở trên một hòn đảo, Yến ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What did you do there?",
+       "vi": "Bạn làm gì ở đó?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "I swam and ate seafood.",
+       "vi": "Mình bơi và ăn hải sản.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I was in the countryside last summer.",
+       "vi": "Hè trước mình ở nông thôn.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "What did you do there, Yen?",
+       "vi": "Bạn làm gì ở đó, Yến?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "I went fishing and took photos.",
+       "vi": "Mình đi câu cá và chụp ảnh.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where was Max last summer?",
+     "promptVi": "Hè trước Max ở đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "In the city."
+      },
+      {
+       "text": "On an island."
+      },
+      {
+       "text": "In the countryside."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What did Max do there?",
+     "promptVi": "Max làm gì ở đó?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "He swam and ate seafood."
+      },
+      {
+       "text": "He went fishing."
+      },
+      {
+       "text": "He built a sandcastle."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What did Yen do last summer?",
+     "promptVi": "Hè trước Yến làm gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "She ate seafood."
+      },
+      {
+       "text": "She swam."
+      },
+      {
+       "text": "She went fishing."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1112,6 +1294,56 @@
      "frame": "Last week we ___ our grandparents.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "at the beach",
+     "vi": "Hè trước, mình ở ...",
+     "frame": "Last summer, I was ___.",
+     "accept": [
+      "at the beach",
+      "in the city",
+      "in the countryside",
+      "at a campsite",
+      "on an island"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "swam",
+     "vi": "Hè trước, mình ...",
+     "frame": "Last summer, I ___.",
+     "accept": [
+      "swam",
+      "ate seafood",
+      "went fishing",
+      "built a sandcastle",
+      "took photos"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "swimsuit",
+     "vi": "Mình có một ... mới.",
+     "frame": "I have a new ___.",
+     "accept": [
+      "swimsuit",
+      "hat",
+      "bag",
+      "camera"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

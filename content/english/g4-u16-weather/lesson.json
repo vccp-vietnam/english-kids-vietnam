@@ -922,6 +922,186 @@
      "audio": "audio/s6.mp3",
      "say": "My Mom has a big umbrella.",
      "promptVi": "Nói: Mẹ mình có một cái ô to"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What's the weather like today?",
+     "promptVi": "Hôm nay thời tiết thế nào?",
+     "say": "It's sunny and hot.",
+     "accept": [
+      "It's rainy and cold.",
+      "It's cloudy and cool.",
+      "It's windy and warm."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "sunny and hot",
+      "rainy and cold",
+      "cloudy and cool",
+      "windy and warm"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What weather do you like?",
+     "promptVi": "Bạn thích thời tiết nào?",
+     "say": "I like sunny weather.",
+     "accept": [
+      "I like rainy weather.",
+      "I like windy weather.",
+      "I like snowy weather.",
+      "I like cool weather."
+     ],
+     "frame": "I like ___ weather.",
+     "bank": [
+      "sunny",
+      "rainy",
+      "windy",
+      "snowy",
+      "cool"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Bao and Rosie",
+     "img": "🌦️",
+     "sentences": [
+      {
+       "text": "Bao, what's the weather like today?",
+       "vi": "Bảo ơi, hôm nay thời tiết thế nào?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's rainy and cold, Rosie.",
+       "vi": "Trời mưa và lạnh, Rosie ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Take your umbrella and your raincoat.",
+       "vi": "Bạn mang ô và áo mưa nhé.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Thanks! What's the weather like in your city, Rosie?",
+       "vi": "Cảm ơn! Thành phố bạn thời tiết thế nào?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "It's sunny and hot.",
+       "vi": "Trời nắng và nóng.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "I like sunny weather.",
+       "vi": "Mình thích trời nắng.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "I like snowy weather, Bao.",
+       "vi": "Mình thích trời có tuyết, Bảo ạ.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What's the weather like for Bao?",
+     "promptVi": "Chỗ Bảo thời tiết thế nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Sunny and hot."
+      },
+      {
+       "text": "Windy and cool."
+      },
+      {
+       "text": "Rainy and cold."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What's the weather like in Rosie's city?",
+     "promptVi": "Thành phố của Rosie thời tiết thế nào?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Sunny and hot."
+      },
+      {
+       "text": "Cloudy and warm."
+      },
+      {
+       "text": "Snowy and cold."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What weather does Rosie like?",
+     "promptVi": "Rosie thích thời tiết nào?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Sunny."
+      },
+      {
+       "text": "Snowy."
+      },
+      {
+       "text": "Rainy."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1191,6 +1371,57 @@
      "frame": "There is a ___ around my neck.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "sunny",
+     "vi": "Hôm nay trời ...",
+     "frame": "Today it's ___.",
+     "accept": [
+      "sunny",
+      "rainy",
+      "cloudy",
+      "windy",
+      "hot",
+      "cool"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "sunny",
+     "vi": "Mình thích những ngày ...",
+     "frame": "I like ___ days.",
+     "accept": [
+      "sunny",
+      "rainy",
+      "windy",
+      "cool",
+      "warm"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "a scarf",
+     "vi": "Khi trời lạnh, mình có ...",
+     "frame": "When it's cold, I have ___.",
+     "accept": [
+      "a scarf",
+      "gloves",
+      "boots",
+      "a raincoat"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
