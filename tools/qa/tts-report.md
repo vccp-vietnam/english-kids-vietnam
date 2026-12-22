@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 16939 file, 450 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 17013 file, 451 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -230,6 +230,7 @@
 | 0.58 | content/english/g3-u19-outdoor/audio/s4.mp3 | yes she is | is she skating |
 | 0.58 | content/english/g4-u7-timetables/audio/d4.mp3 | i have vietnamese science and history | i have it on tuesdays and thursdays |
 | 0.59 | content/english/g3-u17-our-toys/audio/d4.mp3 | yes she does and a teddy bear | yes he does he has two robots |
+| 0.59 | content/english/g1-u1-school-playground/audio/s7.mp3 | bye pu | bye bye poo |
 | 0.59 | content/english/g1-u13-canteen/audio/d3.mp3 | i like rice and eggs | i like bananas |
 | 0.59 | content/english/g3-u17-our-toys/audio/s1.mp3 | i have a rocket | i have a teddy bear |
 | 0.59 | content/english/g4-u14-daily-activities/audio/s4.mp3 | she sets the table | he cleans the floor |
