@@ -5,7 +5,7 @@ import { ConsentAsk, ConsentSwitch, FeedbackTab } from '../m16-insights';
 import { GiftsParent } from '../m17-gifts/parent';
 import { TUTOR_URL } from '../m18-tutor';
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { updateSettings, setFlag, APP_VERSION } from '../../core';
+import { updateSettings, setFlag } from '../../core';
 import { useSettings, useFlag } from '../../core/preact';
 import { listProgress, type Progress } from '../m06-games';
 import { ProfileEditor, useChildren } from '../m07-profiles';
@@ -237,7 +237,6 @@ function MoveTab() {
   );
 }
 
-export function hasNews(_seen: string) { return false; }
 
 /** Sổ liên lạc. Gọi sau khi đã qua cổng PIN (M5). */
 export function ParentBook(p: { onExit: () => void; day?: string }) {

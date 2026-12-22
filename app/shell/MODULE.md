@@ -41,4 +41,4 @@ Mỗi trình duyệt/ứng dụng có kho dữ liệu riêng, không máy chủ 
 - Dấu ấn build: `tools/brand.mjs` (dòng /*! … VKE-2026-TSP */ đầu mọi file JS/CSS, sửa ở generateBundle để mã băm SRI tính đúng); `tools/pack.mjs` ghi `copyright` vào mọi manifest; SVG có chú thích ©. Giấy phép: LICENSE (code), LICENSE-CONTENT.txt (nội dung), BAN-QUYEN.md.
 
 ## Kiểm thử theo vai (14/12)
-Bộ script Playwright đóng vai bố mẹ/bé ở `tools/qa/e2e/` (xem README trong đó): build, phục vụ `dist/` ở cổng 8765, chạy `node tools/qa/e2e/<kịch bản>.cjs`; `QA_URL` đổi sang bản thử /beta/.
+Bộ kiểm thử theo vai ở `tools/qa/gate/` (xem README trong đó): `node tools/qa/gate/run.cjs`; `QA_URL` đổi sang bản thử /beta/.

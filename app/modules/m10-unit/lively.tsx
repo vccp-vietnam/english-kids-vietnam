@@ -2,7 +2,6 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import * as Audio from '../m02-audio';
 import type { Media } from '../m06-games';
-import { chantLineAt } from './player-util';
 import type { Lesson7, Step, Word } from './types';
 
 const isEmo = (m?: string) => !!m && !/\.[a-z0-9]{2,4}$/i.test(m);
@@ -42,7 +41,6 @@ export function ChantPics(p: { lines: string[]; imgs: Media[]; cur: number; reso
 
 type Layout = 'sun' | 'tree' | 'bubble';
 const LAYOUTS: Layout[] = ['sun', 'tree', 'bubble'];
-export const layoutOf = (lesson: Lesson7): Layout => LAYOUTS[((lesson.unit ?? 0) + (lesson.grade.charCodeAt(1) || 0)) % 3];
 
 function place(layout: Layout, n: number): { x: number; y: number }[] {
   return Array.from({ length: n }, (_, i) => {
