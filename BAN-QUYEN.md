@@ -10,7 +10,7 @@ Bản gốc miễn phí: https://vccp-vietnam.github.io/english-kids-vietnam/
 
 | Phần | Giấy phép | Tóm tắt |
 |---|---|---|
-| Mã nguồn (thư mục `app/`, `lab/`, `tools/`, `tests/`, cấu hình build) | [PolyForm Noncommercial 1.0.0](LICENSE) | Được xem, học, dùng và sửa cho mục đích phi thương mại. Cấm mọi hình thức dùng để kinh doanh. |
+| Mã nguồn (thư mục `app/`, `tools/`, `tests/`, cấu hình build) | [PolyForm Noncommercial 1.0.0](LICENSE) | Được xem, học, dùng và sửa cho mục đích phi thương mại. Cấm mọi hình thức dùng để kinh doanh. |
 | Nội dung học tập (thư mục `content/`, `public/img/`, `public/media/`: truyện, tranh, bài học, lời chant, câu đố, âm thanh tự tạo) | [CC BY-NC-SA 4.0](LICENSE-CONTENT.txt) | Được chia sẻ, chỉnh sửa nếu ghi rõ nguồn "VietKids English", không dùng cho mục đích thương mại, và bản chỉnh sửa phải dùng cùng giấy phép. |
 | Tên "VietKids English", linh vật Pu, Lucky và Sam | Thuộc tác giả | Không được dùng để đặt tên, quảng bá hay bán sản phẩm khác. |
 

@@ -3,7 +3,7 @@ import preact from '@preact/preset-vite';
 import { brand } from './tools/brand.mjs';
 import { security } from './tools/security.mjs';
 import { resolve, join, extname } from 'node:path';
-import { readFileSync, readdirSync, existsSync, cpSync, createReadStream } from 'node:fs';
+import { readFileSync, existsSync, cpSync, createReadStream } from 'node:fs';
 
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8'));
 const root = import.meta.dirname;
@@ -26,17 +26,10 @@ const content = (): Plugin => ({
   },
 });
 
-// Mỗi thư mục lab/mNN là một trang thử.
-const labs = Object.fromEntries(
-  readdirSync(join(root, 'lab'))
-    .filter((d) => /^m\d\d$/.test(d))
-    .map((d) => [d, resolve(root, 'lab', d, 'index.html')]),
-);
-
 export default defineConfig({
   base: process.env.VITE_BASE ?? '/',
   plugins: [preact(), content(), brand(), security({ root, base: process.env.VITE_BASE ?? '/' })],
   define: { 'import.meta.env.VITE_APP_VERSION': JSON.stringify(pkg.version) },
-  build: { sourcemap: false, rollupOptions: { input: { main: resolve(root, 'index.html'), ...labs } } },
+  build: { sourcemap: false, rollupOptions: { input: { main: resolve(root, 'index.html') } } },
   test: { environment: 'happy-dom', include: ['tests/**/*.test.ts'] },
 } as any);

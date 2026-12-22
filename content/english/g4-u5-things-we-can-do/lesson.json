@@ -222,6 +222,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "ski",
+   "vi": "trượt tuyết",
+   "img": "⛷️",
+   "audio": "audio/w-ski.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "snowboard",
+   "vi": "trượt ván tuyết",
+   "img": "🏂",
+   "audio": "audio/w-snowboard.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "juggle",
+   "vi": "tung hứng",
+   "img": "🤹",
+   "audio": "audio/w-juggle.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "sew",
+   "vi": "khâu vá",
+   "img": "🧵",
+   "audio": "audio/w-sew.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "boxing",
+   "vi": "đấm bốc",
+   "img": "🥊",
+   "audio": "audio/w-boxing.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -259,6 +304,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -462,6 +514,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⛷️"
+       },
+       "right": "ski",
+       "audio": "audio/w-ski.mp3"
+      },
+      {
+       "left": {
+        "img": "🏂"
+       },
+       "right": "snowboard",
+       "audio": "audio/w-snowboard.mp3"
+      },
+      {
+       "left": {
+        "img": "🤹"
+       },
+       "right": "juggle",
+       "audio": "audio/w-juggle.mp3"
+      },
+      {
+       "left": {
+        "img": "🧵"
+       },
+       "right": "sew",
+       "audio": "audio/w-sew.mp3"
+      },
+      {
+       "left": {
+        "img": "🥊"
+       },
+       "right": "boxing",
+       "audio": "audio/w-boxing.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-sports",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -469,13 +564,13 @@
      "audio": "audio/w-play-basketball.mp3",
      "choices": [
       {
-       "img": "🏓"
+       "img": "🎤"
       },
       {
        "img": "🏀"
       },
       {
-       "img": "🪴"
+       "img": "📷"
       }
      ],
      "answer": 1
@@ -488,7 +583,7 @@
      "audio": "audio/w-paint.mp3",
      "choices": [
       {
-       "img": "🏊"
+       "img": "🪁"
       },
       {
        "img": "🎨"
@@ -510,7 +605,7 @@
        "img": "🛏️"
       },
       {
-       "img": "⛸️"
+       "img": "🪴"
       },
       {
        "img": "🏀"
@@ -526,13 +621,13 @@
      "audio": "audio/w-do-a-puzzle.mp3",
      "choices": [
       {
-       "img": "⛸️"
+       "img": "🤹"
       },
       {
        "img": "🧩"
       },
       {
-       "img": "📷"
+       "img": "🏀"
       }
      ],
      "answer": 1
@@ -545,16 +640,35 @@
      "audio": "audio/w-roller-skate.mp3",
      "choices": [
       {
-       "img": "🍳"
-      },
-      {
-       "img": "🎤"
+       "img": "🛏️"
       },
       {
        "img": "🛼"
+      },
+      {
+       "img": "🏊"
       }
      ],
-     "answer": 2
+     "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-boxing.mp3",
+     "choices": [
+      {
+       "img": "🧵"
+      },
+      {
+       "img": "🥊"
+      },
+      {
+       "img": "🎤"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -697,16 +811,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🎲"
-      },
-      {
        "img": "🧩"
       },
       {
        "img": "♟️"
+      },
+      {
+       "img": "🎲"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -738,13 +852,13 @@
        "img": "🏓"
       },
       {
-       "img": "♟️"
+       "img": "🧩"
       },
       {
-       "img": "🧩"
+       "img": "♟️"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -757,10 +871,10 @@
        "img": "🏀"
       },
       {
-       "img": "⚽"
+       "img": "🏐"
       },
       {
-       "img": "🏐"
+       "img": "⚽"
       }
      ],
      "answer": 0
@@ -859,15 +973,15 @@
      "audio": "audio/p-i-can.mp3",
      "choices": [
       {
-       "img": "👍",
-       "text": "I can"
-      },
-      {
        "img": "🙅",
        "text": "I can't"
+      },
+      {
+       "img": "👍",
+       "text": "I can"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -895,15 +1009,15 @@
      "audio": "audio/p-you-can-t.mp3",
      "choices": [
       {
-       "img": "👍",
-       "text": "I can"
-      },
-      {
        "img": "✋",
        "text": "you can't"
+      },
+      {
+       "img": "👍",
+       "text": "I can"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -1012,6 +1126,22 @@
      "audio": "audio/s8.mp3",
      "say": "She can't cook, but she can draw.",
      "promptVi": "Nói: Bạn ấy không biết nấu ăn nhưng biết vẽ"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "⛷️",
+     "audio": "audio/s9.mp3",
+     "say": "Can you ski?",
+     "promptVi": "Hỏi: Cậu biết trượt tuyết không?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🤹",
+     "audio": "audio/s10.mp3",
+     "say": "No, but I can juggle.",
+     "promptVi": "Trả lời: Không, nhưng mình biết tung hứng"
     },
     {
      "id": "so-1",

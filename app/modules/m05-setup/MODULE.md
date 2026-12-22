@@ -1,7 +1,7 @@
 # M5 · Thiết lập + PIN — `m05-v0.1` (đã duyệt 14/12, có trên bản chính)
 
 Thiết lập lần đầu (PIN, câu hỏi bảo mật, mã khôi phục, đồng ý micro), cổng PIN trước Sổ liên lạc, quên PIN 3 lớp, khóa tạm tăng dần.
-Cần: M1. Trang thử: `/beta/lab/m05/` · Mã: `app/modules/m05-setup/` · Thử tự động: `tests/m05-pin.test.ts`
+Cần: M1. Mã: `app/modules/m05-setup/` · Thử tự động: `tests/m05-pin.test.ts`
 
 ## Danh sách hàm cố định
 | Hàm | Ghi chú |

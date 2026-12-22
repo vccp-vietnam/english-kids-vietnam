@@ -285,6 +285,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "go on a cruise",
+   "vi": "đi du thuyền",
+   "img": "🛳️",
+   "audio": "audio/w-go-on-a-cruise.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "go surfing",
+   "vi": "đi lướt sóng",
+   "img": "🏄",
+   "audio": "audio/w-go-surfing.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "see the dolphins",
+   "vi": "ngắm cá heo",
+   "img": "🐬",
+   "audio": "audio/w-see-the-dolphins.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "ride a camel",
+   "vi": "cưỡi lạc đà",
+   "img": "🐫",
+   "audio": "audio/w-ride-a-camel.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "write postcards",
+   "vi": "viết bưu thiếp",
+   "img": "💌",
+   "audio": "audio/w-write-postcards.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -322,6 +367,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -576,6 +628,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🛳️"
+       },
+       "right": "go on a cruise",
+       "audio": "audio/w-go-on-a-cruise.mp3"
+      },
+      {
+       "left": {
+        "img": "🏄"
+       },
+       "right": "go surfing",
+       "audio": "audio/w-go-surfing.mp3"
+      },
+      {
+       "left": {
+        "img": "🐬"
+       },
+       "right": "see the dolphins",
+       "audio": "audio/w-see-the-dolphins.mp3"
+      },
+      {
+       "left": {
+        "img": "🐫"
+       },
+       "right": "ride a camel",
+       "audio": "audio/w-ride-a-camel.mp3"
+      },
+      {
+       "left": {
+        "img": "💌"
+       },
+       "right": "write postcards",
+       "audio": "audio/w-write-postcards.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-where",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -583,32 +678,32 @@
      "audio": "audio/w-hometown.mp3",
      "choices": [
       {
-       "img": "➡️"
-      },
-      {
-       "img": "🎵"
-      },
-      {
        "img": "🏡"
+      },
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "🛏️"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-do",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-watch-the-sunrise.mp3",
+     "audio": "audio/w-join-a-summer-camp.mp3",
      "choices": [
       {
-       "img": "🌅"
+       "img": "⛺"
       },
       {
-       "img": "🎵"
+       "img": "🦺"
       },
       {
-       "img": "🏰"
+       "img": "➡️"
       }
      ],
      "answer": 0
@@ -621,35 +716,35 @@
      "audio": "audio/w-binoculars.mp3",
      "choices": [
       {
+       "img": "🥽"
+      },
+      {
        "img": "🔭"
       },
       {
-       "img": "🦺"
-      },
-      {
-       "img": "🏕️"
+       "img": "🦇"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-when",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-next-month.mp3",
+     "audio": "audio/w-tomorrow.mp3",
      "choices": [
       {
-       "img": "🏕️"
+       "img": "⏭️"
       },
       {
-       "img": "🗓️"
+       "img": "🦇"
       },
       {
        "img": "🏖️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-sgk",
@@ -659,13 +754,32 @@
      "audio": "audio/w-visit-an-eco-farm.mp3",
      "choices": [
       {
+       "img": "⛺"
+      },
+      {
        "img": "🚜"
       },
       {
-       "img": "🏖️"
+       "img": "⏭️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-write-postcards.mp3",
+     "choices": [
+      {
+       "img": "💌"
       },
       {
-       "img": "🦇"
+       "img": "🐬"
+      },
+      {
+       "img": "🐠"
       }
      ],
      "answer": 0
@@ -833,10 +947,10 @@
        "img": "🎡"
       },
       {
-       "img": "🏰"
+       "img": "🎢"
       },
       {
-       "img": "🎢"
+       "img": "🏰"
       }
      ],
      "answer": 0
@@ -849,16 +963,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "⛰️"
+       "img": "🌋"
       },
       {
-       "img": "🌋"
+       "img": "⛰️"
       },
       {
        "img": "🏜️"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -979,15 +1093,15 @@
      "audio": "audio/p-i-ll.mp3",
      "choices": [
       {
-       "img": "➡️",
-       "text": "I'll"
-      },
-      {
        "img": "📅",
        "text": "will"
+      },
+      {
+       "img": "➡️",
+       "text": "I'll"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -1033,15 +1147,15 @@
      "audio": "audio/p-fill.mp3",
      "choices": [
       {
-       "img": "🥤",
-       "text": "fill"
-      },
-      {
        "img": "🙌",
        "text": "we'll"
+      },
+      {
+       "img": "🥤",
+       "text": "fill"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -1132,6 +1246,22 @@
      "audio": "audio/s8.mp3",
      "say": "I'm going to visit Phu Quoc Island.",
      "promptVi": "Trả lời: Mình sẽ thăm đảo Phú Quốc"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "☀️",
+     "audio": "audio/s9.mp3",
+     "say": "What will you do this summer?",
+     "promptVi": "Hỏi: Hè này bạn sẽ làm gì?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🛳️🐬",
+     "audio": "audio/s10.mp3",
+     "say": "I will go on a cruise and see the dolphins.",
+     "promptVi": "Trả lời: Mình sẽ đi du thuyền và ngắm cá heo"
     },
     {
      "id": "so-1",

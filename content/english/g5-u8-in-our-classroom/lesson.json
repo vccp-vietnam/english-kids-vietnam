@@ -285,6 +285,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "battery",
+   "vi": "cục pin",
+   "img": "🔋",
+   "audio": "audio/w-battery.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "cabinet",
+   "vi": "tủ hồ sơ",
+   "img": "🗄️",
+   "audio": "audio/w-cabinet.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "socket",
+   "vi": "ổ cắm điện",
+   "img": "🔌",
+   "audio": "audio/w-socket.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "sand timer",
+   "vi": "đồng hồ cát",
+   "img": "⌛",
+   "audio": "audio/w-sand-timer.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "envelope",
+   "vi": "phong bì",
+   "img": "✉️",
+   "audio": "audio/w-envelope.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -322,6 +367,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -561,6 +613,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🔋"
+       },
+       "right": "battery",
+       "audio": "audio/w-battery.mp3"
+      },
+      {
+       "left": {
+        "img": "🗄️"
+       },
+       "right": "cabinet",
+       "audio": "audio/w-cabinet.mp3"
+      },
+      {
+       "left": {
+        "img": "🔌"
+       },
+       "right": "socket",
+       "audio": "audio/w-socket.mp3"
+      },
+      {
+       "left": {
+        "img": "⌛"
+       },
+       "right": "sand timer",
+       "audio": "audio/w-sand-timer.mp3"
+      },
+      {
+       "left": {
+        "img": "✉️"
+       },
+       "right": "envelope",
+       "audio": "audio/w-envelope.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-wall",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -568,10 +663,10 @@
      "audio": "audio/w-ceiling-light.mp3",
      "choices": [
       {
-       "img": "👫"
+       "img": "🌿"
       },
       {
-       "img": "⬇️"
+       "img": "⌛"
       },
       {
        "img": "💡"
@@ -587,51 +682,51 @@
      "audio": "audio/w-shoe-rack.mp3",
      "choices": [
       {
-       "img": "🪑"
-      },
-      {
-       "img": "📱"
+       "img": "🧴"
       },
       {
        "img": "👟"
+      },
+      {
+       "img": "🖊️"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-sup",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-binder.mp3",
+     "audio": "audio/w-highlighter.mp3",
      "choices": [
       {
+       "img": "🖊️"
+      },
+      {
+       "img": "👟"
+      },
+      {
        "img": "📱"
-      },
-      {
-       "img": "🔪✏️"
-      },
-      {
-       "img": "📒"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-prep",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-on-the-right.mp3",
+     "audio": "audio/w-on-the-left.mp3",
      "choices": [
       {
-       "img": "🎨"
+       "img": "🔋"
       },
       {
-       "img": "⬆️"
+       "img": "🖊️"
       },
       {
-       "img": "➡️"
+       "img": "⬅️"
       }
      ],
      "answer": 2
@@ -641,19 +736,38 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-pencil-sharpener.mp3",
+     "audio": "audio/w-set-square.mp3",
      "choices": [
       {
-       "img": "🔪✏️"
+       "img": "⬅️"
       },
       {
-       "img": "💻"
+       "img": "📥"
       },
       {
-       "img": "⬇️"
+       "img": "📐"
       }
      ],
-     "answer": 0
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-envelope.mp3",
+     "choices": [
+      {
+       "img": "🧴"
+      },
+      {
+       "img": "🔝"
+      },
+      {
+       "img": "✉️"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -815,16 +929,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "🪑"
+      },
+      {
        "img": "🌿"
       },
       {
        "img": "👟"
-      },
-      {
-       "img": "🪑"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -834,16 +948,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🚰"
+       "img": "🐠"
       },
       {
        "img": "♻️"
       },
       {
-       "img": "🐠"
+       "img": "🚰"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -853,10 +967,10 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "📽️"
+       "img": "❄️"
       },
       {
-       "img": "❄️"
+       "img": "📽️"
       },
       {
        "img": "🔊"
@@ -995,15 +1109,15 @@
      "audio": "audio/p-not.mp3",
      "choices": [
       {
-       "img": "🚫",
-       "text": "not"
-      },
-      {
        "img": "📥",
        "text": "in"
+      },
+      {
+       "img": "🚫",
+       "text": "not"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -1013,15 +1127,15 @@
      "audio": "audio/p-hot.mp3",
      "choices": [
       {
-       "img": "📌",
-       "text": "pin"
-      },
-      {
        "img": "🔥",
        "text": "hot"
+      },
+      {
+       "img": "📌",
+       "text": "pin"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -1112,6 +1226,22 @@
      "audio": "audio/s8.mp3",
      "say": "It's Mai's.",
      "promptVi": "Trả lời: Của bạn Mai"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "✉️",
+     "audio": "audio/s9.mp3",
+     "say": "Where's the envelope?",
+     "promptVi": "Hỏi: Phong bì ở đâu?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🗄️",
+     "audio": "audio/s10.mp3",
+     "say": "It's on top of the cabinet.",
+     "promptVi": "Trả lời: Ở trên nóc tủ hồ sơ"
     },
     {
      "id": "so-1",

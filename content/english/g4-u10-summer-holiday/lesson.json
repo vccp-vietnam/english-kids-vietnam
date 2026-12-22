@@ -249,6 +249,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "shell",
+   "vi": "vỏ sò",
+   "img": "🐚",
+   "audio": "audio/w-shell.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "crab",
+   "vi": "con cua",
+   "img": "🦀",
+   "audio": "audio/w-crab.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "palm tree",
+   "vi": "cây cọ",
+   "img": "🌴",
+   "audio": "audio/w-palm-tree.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "coconut",
+   "vi": "quả dừa",
+   "img": "🥥",
+   "audio": "audio/w-coconut.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "beach umbrella",
+   "vi": "ô che nắng",
+   "img": "⛱️",
+   "audio": "audio/w-beach-umbrella.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -279,6 +324,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -496,6 +548,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐚"
+       },
+       "right": "shell",
+       "audio": "audio/w-shell.mp3"
+      },
+      {
+       "left": {
+        "img": "🦀"
+       },
+       "right": "crab",
+       "audio": "audio/w-crab.mp3"
+      },
+      {
+       "left": {
+        "img": "🌴"
+       },
+       "right": "palm tree",
+       "audio": "audio/w-palm-tree.mp3"
+      },
+      {
+       "left": {
+        "img": "🥥"
+       },
+       "right": "coconut",
+       "audio": "audio/w-coconut.mp3"
+      },
+      {
+       "left": {
+        "img": "⛱️"
+       },
+       "right": "beach umbrella",
+       "audio": "audio/w-beach-umbrella.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-places",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -503,16 +598,16 @@
      "audio": "audio/w-island.mp3",
      "choices": [
       {
-       "img": "☀️"
-      },
-      {
-       "img": "📆"
-      },
-      {
        "img": "🏝️"
+      },
+      {
+       "img": "⛱️"
+      },
+      {
+       "img": "🧴"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-did",
@@ -522,16 +617,16 @@
      "audio": "audio/w-built-a-sandcastle.mp3",
      "choices": [
       {
-       "img": "📷"
-      },
-      {
        "img": "🏰"
       },
       {
-       "img": "🍦"
+       "img": "🏝️"
+      },
+      {
+       "img": "🏙️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-fun",
@@ -544,10 +639,10 @@
        "img": "🍉"
       },
       {
-       "img": "🕶️"
+       "img": "🗼"
       },
       {
-       "img": "🦐"
+       "img": "🌴"
       }
      ],
      "answer": 0
@@ -560,16 +655,35 @@
      "audio": "audio/w-bay.mp3",
      "choices": [
       {
-       "img": "🍉"
-      },
-      {
        "img": "⛵🌊"
       },
       {
-       "img": "🕶️"
+       "img": "☀️"
+      },
+      {
+       "img": "⏮️"
       }
      ],
-     "answer": 1
+     "answer": 0
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-beach-umbrella.mp3",
+     "choices": [
+      {
+       "img": "⛱️"
+      },
+      {
+       "img": "🏰"
+      },
+      {
+       "img": "📷"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -696,10 +810,10 @@
        "img": "🏕️"
       },
       {
-       "img": "🏙️"
+       "img": "🏝️"
       },
       {
-       "img": "🏝️"
+       "img": "🏙️"
       }
      ],
      "answer": 0
@@ -712,16 +826,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🦀"
+       "img": "🦐"
       },
       {
-       "img": "🦐"
+       "img": "🦀"
       },
       {
        "img": "🍣"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -731,16 +845,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🏰"
-      },
-      {
        "img": "⛺"
       },
       {
        "img": "🏯"
+      },
+      {
+       "img": "🏰"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -753,13 +867,13 @@
        "img": "👓"
       },
       {
-       "img": "🧢"
+       "img": "🕶️"
       },
       {
-       "img": "🕶️"
+       "img": "🧢"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -769,16 +883,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🧃"
+       "img": "🧴"
       },
       {
-       "img": "🧴"
+       "img": "🧃"
       },
       {
        "img": "🧼"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -895,15 +1009,15 @@
      "audio": "audio/p-painted.mp3",
      "choices": [
       {
-       "img": "🎨",
-       "text": "painted"
-      },
-      {
        "img": "🏠",
        "text": "stayed"
+      },
+      {
+       "img": "🎨",
+       "text": "painted"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -931,15 +1045,15 @@
      "audio": "audio/p-cleaned.mp3",
      "choices": [
       {
-       "img": "🧹",
-       "text": "cleaned"
-      },
-      {
        "img": "🎨",
        "text": "painted"
+      },
+      {
+       "img": "🧹",
+       "text": "cleaned"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -1030,6 +1144,22 @@
      "audio": "audio/s8.mp3",
      "say": "No, I wasn't. I was in the city.",
      "promptVi": "Trả lời: Không. Mình ở thành phố"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🏖️",
+     "audio": "audio/s9.mp3",
+     "say": "What did you see on the beach?",
+     "promptVi": "Hỏi: Cậu đã thấy gì trên bãi biển?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🦀🐚",
+     "audio": "audio/s10.mp3",
+     "say": "I saw a crab and a shell.",
+     "promptVi": "Trả lời: Mình đã thấy một con cua và một vỏ sò"
     },
     {
      "id": "so-1",

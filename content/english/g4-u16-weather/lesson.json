@@ -249,6 +249,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "tornado",
+   "vi": "lốc xoáy",
+   "img": "🌪️",
+   "audio": "audio/w-tornado.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "ice",
+   "vi": "băng đá",
+   "img": "🧊",
+   "audio": "audio/w-ice.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "raindrop",
+   "vi": "giọt mưa",
+   "img": "💧",
+   "audio": "audio/w-raindrop.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "flood",
+   "vi": "lũ lụt",
+   "img": "🌊",
+   "audio": "audio/w-flood.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "sun hat",
+   "vi": "mũ che nắng",
+   "img": "👒",
+   "audio": "audio/w-sun-hat.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -286,6 +331,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -526,6 +578,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌪️"
+       },
+       "right": "tornado",
+       "audio": "audio/w-tornado.mp3"
+      },
+      {
+       "left": {
+        "img": "🧊"
+       },
+       "right": "ice",
+       "audio": "audio/w-ice.mp3"
+      },
+      {
+       "left": {
+        "img": "💧"
+       },
+       "right": "raindrop",
+       "audio": "audio/w-raindrop.mp3"
+      },
+      {
+       "left": {
+        "img": "🌊"
+       },
+       "right": "flood",
+       "audio": "audio/w-flood.mp3"
+      },
+      {
+       "left": {
+        "img": "👒"
+       },
+       "right": "sun hat",
+       "audio": "audio/w-sun-hat.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-sky",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -533,16 +628,16 @@
      "audio": "audio/w-snowy.mp3",
      "choices": [
       {
-       "img": "👢"
+       "img": "🌨️"
       },
       {
-       "img": "🌨️"
+       "img": "🥐"
       },
       {
        "img": "⚡"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-more",
@@ -552,7 +647,7 @@
      "audio": "audio/w-snowflake.mp3",
      "choices": [
       {
-       "img": "👢"
+       "img": "🌪️"
       },
       {
        "img": "❄️"
@@ -571,13 +666,13 @@
      "audio": "audio/w-thermometer.mp3",
      "choices": [
       {
-       "img": "📚"
+       "img": "💦"
       },
       {
        "img": "🌡️"
       },
       {
-       "img": "🧣"
+       "img": "🥶"
       }
      ],
      "answer": 1
@@ -590,32 +685,51 @@
      "audio": "audio/w-gloves.mp3",
      "choices": [
       {
+       "img": "🌫️"
+      },
+      {
        "img": "🧤"
       },
       {
-       "img": "🌡️"
-      },
-      {
-       "img": "🍃"
+       "img": "☀️"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-sgk",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-supermarket.mp3",
+     "audio": "audio/w-water-park.mp3",
      "choices": [
       {
-       "img": "🛒"
+       "img": "💦"
+      },
+      {
+       "img": "🌫️"
+      },
+      {
+       "img": "🧤"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-sun-hat.mp3",
+     "choices": [
+      {
+       "img": "👒"
       },
       {
        "img": "🌦️"
       },
       {
-       "img": "🧥"
+       "img": "👢"
       }
      ],
      "answer": 0
@@ -761,16 +875,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🧣"
+       "img": "☂️"
       },
       {
        "img": "🧥"
       },
       {
-       "img": "☂️"
+       "img": "🧣"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -780,16 +894,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🧦"
-      },
-      {
        "img": "🧤"
       },
       {
        "img": "🧣"
+      },
+      {
+       "img": "🧦"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -799,16 +913,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🌈"
+       "img": "🌤️"
       },
       {
        "img": "⚡"
       },
       {
-       "img": "🌤️"
+       "img": "🌈"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -818,16 +932,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🌤️"
+       "img": "🥶"
       },
       {
-       "img": "🥶"
+       "img": "🌤️"
       },
       {
        "img": "🥵"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -925,15 +1039,15 @@
      "audio": "audio/p-sunny.mp3",
      "choices": [
       {
-       "img": "🌞",
-       "text": "sun"
-      },
-      {
        "img": "☀️",
        "text": "sunny"
+      },
+      {
+       "img": "🌞",
+       "text": "sun"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -961,15 +1075,15 @@
      "audio": "audio/p-rain.mp3",
      "choices": [
       {
-       "img": "☀️",
-       "text": "sunny"
-      },
-      {
        "img": "☔",
        "text": "rain"
+      },
+      {
+       "img": "☀️",
+       "text": "sunny"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -979,15 +1093,15 @@
      "audio": "audio/p-wind.mp3",
      "choices": [
       {
-       "img": "💨",
-       "text": "wind"
-      },
-      {
        "img": "🌧️",
        "text": "rainy"
+      },
+      {
+       "img": "💨",
+       "text": "wind"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -1078,6 +1192,22 @@
      "audio": "audio/s8.mp3",
      "say": "Do you want to go to the water park?",
      "promptVi": "Rủ: Bạn muốn đi công viên nước không?"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🧊🛣️",
+     "audio": "audio/s9.mp3",
+     "say": "Look at the ice on the road!",
+     "promptVi": "Nói: Nhìn lớp băng trên đường kìa!"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🥶👒",
+     "audio": "audio/s10.mp3",
+     "say": "It's cold. I don't need my sun hat.",
+     "promptVi": "Nói: Trời lạnh, mình không cần mũ che nắng"
     },
     {
      "id": "so-1",

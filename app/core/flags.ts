@@ -21,9 +21,10 @@ export const FLAGS = {
   backgroundAudio: { on: true, label: 'Phát nền khi tắt màn hình' },
   donate: { on: false, label: 'Ủng hộ & Cửa hàng (tạm hoãn)' },
   library: { on: true, label: 'Thư viện truyện' },
-  step8: { on: false, betaOn: true, label: 'Mẫu thử: Tìm hình (lớp 1 Unit 10) và bé đọc lại truyện Sư tử và chuột' },
+  step8: { on: false, betaOn: true, label: 'Mẫu thử: Tìm hình (các Unit lớp 1)' },
   mia2: { on: false, betaOn: true, label: 'Mẫu thử: Thầy Mía 2.0 chạy trong máy (lớp 5 Unit 4)' },
   exam: { on: false, betaOn: true, label: 'Mẫu thử: bài kiểm tra 4 kỹ năng (lớp 3 Unit 1–5)' },
+  grammar: { on: false, betaOn: true, label: 'Mẫu thử: bước Ngữ pháp (lớp 5 Unit 2)' },
 } satisfies Record<string, FlagDef>;
 
 export type FlagName = keyof typeof FLAGS;

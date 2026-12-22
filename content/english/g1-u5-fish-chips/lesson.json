@@ -497,12 +497,7 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
-   "scene": {
-    "text": "Pu and Lucky go to the chip shop.",
-    "vi": "Pu và Lucky đến tiệm khoai tây chiên.",
-    "img": "🍟",
-    "audio": "audio/scene.mp3"
-   },
+   "scene": "shop",
    "dialogue": [
     {
      "who": "pu",
@@ -906,6 +901,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "fish",
+       "img": "🐟",
+       "audio": "audio/w-fish.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the fish!",
+        "audio": "audio/find-the-fish.mp3"
+       }
+      },
+      {
+       "word": "chips",
+       "img": "🍟",
+       "audio": "audio/w-chips.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the chips!",
+        "audio": "audio/find-the-chips.mp3"
+       }
+      },
+      {
+       "word": "chicken",
+       "img": "🍗",
+       "audio": "audio/w-chicken.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the chicken!",
+        "audio": "audio/find-the-chicken.mp3"
+       }
+      },
+      {
+       "word": "burger",
+       "img": "🍔",
+       "audio": "audio/w-burger.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the burger!",
+        "audio": "audio/find-the-burger.mp3"
+       }
+      },
+      {
+       "word": "pizza",
+       "img": "🍕",
+       "audio": "audio/w-pizza.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the pizza!",
+        "audio": "audio/find-the-pizza.mp3"
+       }
+      },
+      {
+       "word": "sandwich",
+       "img": "🥪",
+       "audio": "audio/w-sandwich.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the sandwich!",
+        "audio": "audio/find-the-sandwich.mp3"
+       }
+      },
+      {
+       "word": "juice",
+       "img": "🧃",
+       "audio": "audio/w-juice.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the juice!",
+        "audio": "audio/find-the-juice.mp3"
+       }
+      },
+      {
+       "word": "ice cream",
+       "img": "🍦",
+       "audio": "audio/w-ice-cream.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the ice cream!",
+        "audio": "audio/find-the-ice-cream.mp3"
+       }
+      },
+      {
+       "word": "cake",
+       "img": "🍰",
+       "audio": "audio/w-cake.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the cake!",
+        "audio": "audio/find-the-cake.mp3"
+       }
+      },
+      {
+       "word": "donut",
+       "img": "🍩",
+       "audio": "audio/w-donut.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the donut!",
+        "audio": "audio/find-the-donut.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

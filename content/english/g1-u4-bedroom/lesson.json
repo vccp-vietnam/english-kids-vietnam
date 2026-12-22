@@ -507,12 +507,7 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
-   "scene": {
-    "text": "Pu and Lucky tidy up the bedroom.",
-    "vi": "Pu và Lucky dọn phòng ngủ.",
-    "img": "img/t.webp",
-    "audio": "audio/scene.mp3"
-   },
+   "scene": "room",
    "dialogue": [
     {
      "who": "pu",
@@ -932,6 +927,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "shirt",
+       "img": "👕",
+       "audio": "audio/w-shirt.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the shirt!",
+        "audio": "audio/find-the-shirt.mp3"
+       }
+      },
+      {
+       "word": "dress",
+       "img": "👗",
+       "audio": "audio/w-dress.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the dress!",
+        "audio": "audio/find-the-dress.mp3"
+       }
+      },
+      {
+       "word": "hat",
+       "img": "👒",
+       "audio": "audio/w-hat.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the hat!",
+        "audio": "audio/find-the-hat.mp3"
+       }
+      },
+      {
+       "word": "teddy bear",
+       "img": "🧸",
+       "audio": "audio/w-teddy-bear.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the teddy bear!",
+        "audio": "audio/find-the-teddy-bear.mp3"
+       }
+      },
+      {
+       "word": "robot",
+       "img": "🤖",
+       "audio": "audio/w-robot.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the robot!",
+        "audio": "audio/find-the-robot.mp3"
+       }
+      },
+      {
+       "word": "bed",
+       "img": "🛏️",
+       "audio": "audio/w-bed.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the bed!",
+        "audio": "audio/find-the-bed.mp3"
+       }
+      },
+      {
+       "word": "chair",
+       "img": "🪑",
+       "audio": "audio/w-chair.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the chair!",
+        "audio": "audio/find-the-chair.mp3"
+       }
+      },
+      {
+       "word": "shoes",
+       "img": "👟",
+       "audio": "audio/w-shoes.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the shoes!",
+        "audio": "audio/find-the-shoes.mp3"
+       }
+      },
+      {
+       "word": "socks",
+       "img": "🧦",
+       "audio": "audio/w-socks.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the socks!",
+        "audio": "audio/find-the-socks.mp3"
+       }
+      },
+      {
+       "word": "ball",
+       "img": "⚽",
+       "audio": "audio/w-ball.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the ball!",
+        "audio": "audio/find-the-ball.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

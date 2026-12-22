@@ -231,6 +231,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "skyscraper",
+   "vi": "nhà chọc trời",
+   "img": "🌆",
+   "audio": "audio/w-skyscraper.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "farmhouse",
+   "vi": "nhà ở nông trại",
+   "img": "🚜",
+   "audio": "audio/w-farmhouse.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "houseboat",
+   "vi": "nhà thuyền",
+   "img": "🛥️",
+   "audio": "audio/w-houseboat.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "fountain",
+   "vi": "đài phun nước",
+   "img": "⛲",
+   "audio": "audio/w-fountain.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "palace",
+   "vi": "cung điện",
+   "img": "🏰",
+   "audio": "audio/w-palace.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -261,6 +306,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -448,6 +500,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌆"
+       },
+       "right": "skyscraper",
+       "audio": "audio/w-skyscraper.mp3"
+      },
+      {
+       "left": {
+        "img": "🚜"
+       },
+       "right": "farmhouse",
+       "audio": "audio/w-farmhouse.mp3"
+      },
+      {
+       "left": {
+        "img": "🛥️"
+       },
+       "right": "houseboat",
+       "audio": "audio/w-houseboat.mp3"
+      },
+      {
+       "left": {
+        "img": "⛲"
+       },
+       "right": "fountain",
+       "audio": "audio/w-fountain.mp3"
+      },
+      {
+       "left": {
+        "img": "🏰"
+       },
+       "right": "palace",
+       "audio": "audio/w-palace.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-build",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -455,10 +550,10 @@
      "audio": "audio/w-hotel.mp3",
      "choices": [
       {
-       "img": "📮"
+       "img": "1️⃣1️⃣6️⃣"
       },
       {
-       "img": "🏘️"
+       "img": "🚒"
       },
       {
        "img": "🏨"
@@ -471,16 +566,16 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-neighbor.mp3",
+     "audio": "audio/w-neighborhood.mp3",
      "choices": [
       {
-       "img": "👋"
+       "img": "🌇"
       },
       {
        "img": "🔢"
       },
       {
-       "img": "🏪"
+       "img": "🍦"
       }
      ],
      "answer": 0
@@ -490,19 +585,19 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-gas-station.mp3",
+     "audio": "audio/w-parking-lot.mp3",
      "choices": [
-      {
-       "img": "🏘️"
-      },
       {
        "img": "🛣️"
       },
       {
-       "img": "⛽"
+       "img": "🅿️"
+      },
+      {
+       "img": "🌆"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-sgk",
@@ -512,16 +607,35 @@
      "audio": "audio/w-one-hundred-and-sixteen.mp3",
      "choices": [
       {
-       "img": "🔢"
+       "img": "🏊"
       },
       {
        "img": "1️⃣1️⃣6️⃣"
       },
       {
-       "img": "3️⃣8️⃣"
+       "img": "🍦"
       }
      ],
      "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-palace.mp3",
+     "choices": [
+      {
+       "img": "🏰"
+      },
+      {
+       "img": "1️⃣1️⃣6️⃣"
+      },
+      {
+       "img": "🏠"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -641,10 +755,10 @@
        "img": "🏙️"
       },
       {
-       "img": "🏡"
+       "img": "🏠"
       },
       {
-       "img": "🏠"
+       "img": "🏡"
       }
      ],
      "answer": 0
@@ -657,10 +771,10 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "⛽"
+       "img": "🍦"
       },
       {
-       "img": "🍦"
+       "img": "⛽"
       },
       {
        "img": "🚓"
@@ -676,16 +790,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🏊"
+       "img": "🚒"
       },
       {
-       "img": "🚒"
+       "img": "🏊"
       },
       {
        "img": "🏪"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -695,16 +809,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "⛽"
+      },
+      {
        "img": "🏪"
       },
       {
        "img": "🏨"
-      },
-      {
-       "img": "⛽"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -717,10 +831,10 @@
        "img": "9️⃣"
       },
       {
-       "img": "🔟"
+       "img": "3️⃣"
       },
       {
-       "img": "3️⃣"
+       "img": "🔟"
       }
      ],
      "answer": 0
@@ -859,15 +973,15 @@
      "audio": "audio/p-address.mp3",
      "choices": [
       {
-       "img": "📮",
-       "text": "address"
-      },
-      {
        "img": "🏙️",
        "text": "tower"
+      },
+      {
+       "img": "📮",
+       "text": "address"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -962,6 +1076,22 @@
      "promptVi": "Trả lời: Nhỏ, nhưng hàng xóm mình tốt bụng"
     },
     {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🚜",
+     "audio": "audio/s7.mp3",
+     "say": "Do you live in a farmhouse?",
+     "promptVi": "Hỏi: Bạn sống trong ngôi nhà ở nông trại à?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🛥️",
+     "audio": "audio/s8.mp3",
+     "say": "No. I live in a houseboat.",
+     "promptVi": "Trả lời: Không, mình sống trên nhà thuyền"
+    },
+    {
      "id": "so-1",
      "type": "speak",
      "prompt": "Where do you live?",
@@ -1002,6 +1132,125 @@
       "an ice cream shop"
      ],
      "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "So sánh hai thứ: thêm \"er\" vào tính từ rồi thêm \"than\". big → bigger (gấp đôi chữ g), tall → taller, noisy → noisier (đổi y thành i).",
+     "title": "Comparatives",
+     "img": "📏",
+     "sentences": [
+      {
+       "text": "A villa is bigger than a flat.",
+       "vi": "Biệt thự to hơn căn hộ.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "A tower is taller than a house.",
+       "vi": "Tòa tháp cao hơn ngôi nhà.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "A village is smaller than a city.",
+       "vi": "Ngôi làng nhỏ hơn thành phố.",
+       "audio": "audio/gr3.mp3"
+      },
+      {
+       "text": "The city is noisier than the village.",
+       "vi": "Thành phố ồn hơn ngôi làng.",
+       "audio": "audio/gr4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "A tower is ___ than a house.",
+     "choices": [
+      "tall",
+      "taller",
+      "tallest"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "My flat is ___ than your villa.",
+     "choices": [
+      "smaller",
+      "small",
+      "more small"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The town is ___ than the village.",
+     "choices": [
+      "big",
+      "biggest",
+      "bigger"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "A hotel is bigger ___ a house.",
+     "choices": [
+      "that",
+      "than",
+      "then"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "A",
+      "villa",
+      "is",
+      "bigger",
+      "than",
+      "a",
+      "flat."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "My",
+      "house",
+      "is",
+      "smaller",
+      "than",
+      "the",
+      "hotel."
+     ]
     }
    ]
   },

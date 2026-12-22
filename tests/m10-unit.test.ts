@@ -14,7 +14,7 @@ describe('M10 Unit tiếng Anh', () => {
   });
   it('Unit 16 đủ 6 bước học + dữ liệu hợp lệ', () => {
     const L = checkPack('content/english/g3-u16-pets/');
-    expect(L.steps.map((s) => s.kind).filter((k) => k !== 'listening' && k !== 'reading' && k !== 'writing')).toEqual(['warmup', 'vocab', 'patterns', 'phonics', 'speak', 'game']);
+    expect(L.steps.map((s) => s.kind).filter((k) => k !== 'listening' && k !== 'reading' && k !== 'writing' && k !== 'grammar')).toEqual(['warmup', 'vocab', 'patterns', 'phonics', 'speak', 'game']);
     expect(L.id).toBe('g3-u16');
   });
   it('nhập vai lấy đúng lời của vai', () => {

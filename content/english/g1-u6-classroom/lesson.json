@@ -600,12 +600,7 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
-   "scene": {
-    "text": "Pu and Lucky go to class.",
-    "vi": "Pu và Lucky vào lớp học.",
-    "img": "🏫",
-    "audio": "audio/scene.mp3"
-   },
+   "scene": "room",
    "dialogue": [
     {
      "who": "pu",
@@ -1025,6 +1020,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "globe",
+       "img": "🌍",
+       "audio": "audio/w-globe.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the globe!",
+        "audio": "audio/find-the-globe.mp3"
+       }
+      },
+      {
+       "word": "bell",
+       "img": "🔔",
+       "audio": "audio/w-bell.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the bell!",
+        "audio": "audio/find-the-bell.mp3"
+       }
+      },
+      {
+       "word": "computer",
+       "img": "💻",
+       "audio": "audio/w-computer.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the computer!",
+        "audio": "audio/find-the-computer.mp3"
+       }
+      },
+      {
+       "word": "guitar",
+       "img": "🎸",
+       "audio": "audio/w-guitar.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the guitar!",
+        "audio": "audio/find-the-guitar.mp3"
+       }
+      },
+      {
+       "word": "piano",
+       "img": "🎹",
+       "audio": "audio/w-piano.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the piano!",
+        "audio": "audio/find-the-piano.mp3"
+       }
+      },
+      {
+       "word": "flag",
+       "img": "🚩",
+       "audio": "audio/w-flag.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the flag!",
+        "audio": "audio/find-the-flag.mp3"
+       }
+      },
+      {
+       "word": "calendar",
+       "img": "📅",
+       "audio": "audio/w-calendar.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the calendar!",
+        "audio": "audio/find-the-calendar.mp3"
+       }
+      },
+      {
+       "word": "trophy",
+       "img": "🏆",
+       "audio": "audio/w-trophy.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the trophy!",
+        "audio": "audio/find-the-trophy.mp3"
+       }
+      },
+      {
+       "word": "chair",
+       "img": "🪑",
+       "audio": "audio/w-chair.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the chair!",
+        "audio": "audio/find-the-chair.mp3"
+       }
+      },
+      {
+       "word": "pencil",
+       "img": "✏️",
+       "audio": "audio/w-pencil.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the pencil!",
+        "audio": "audio/find-the-pencil.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

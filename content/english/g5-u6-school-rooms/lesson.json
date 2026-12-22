@@ -231,6 +231,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "changing room",
+   "vi": "phòng thay đồ",
+   "img": "🎽",
+   "audio": "audio/w-changing-room.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "security room",
+   "vi": "phòng bảo vệ",
+   "img": "💂",
+   "audio": "audio/w-security-room.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "broadcasting room",
+   "vi": "phòng phát thanh",
+   "img": "🎙️",
+   "audio": "audio/w-broadcasting-room.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "chemistry lab",
+   "vi": "phòng thí nghiệm hóa",
+   "img": "⚗️",
+   "audio": "audio/w-chemistry-lab.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "dance studio",
+   "vi": "phòng tập múa",
+   "img": "🩰",
+   "audio": "audio/w-dance-studio.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -268,6 +313,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -449,6 +501,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎽"
+       },
+       "right": "changing room",
+       "audio": "audio/w-changing-room.mp3"
+      },
+      {
+       "left": {
+        "img": "💂"
+       },
+       "right": "security room",
+       "audio": "audio/w-security-room.mp3"
+      },
+      {
+       "left": {
+        "img": "🎙️"
+       },
+       "right": "broadcasting room",
+       "audio": "audio/w-broadcasting-room.mp3"
+      },
+      {
+       "left": {
+        "img": "⚗️"
+       },
+       "right": "chemistry lab",
+       "audio": "audio/w-chemistry-lab.mp3"
+      },
+      {
+       "left": {
+        "img": "🩰"
+       },
+       "right": "dance studio",
+       "audio": "audio/w-dance-studio.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-rm",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -456,16 +551,16 @@
      "audio": "audio/w-dining-hall.mp3",
      "choices": [
       {
+       "img": "🩰"
+      },
+      {
        "img": "🍽️"
       },
       {
-       "img": "🚶"
-      },
-      {
-       "img": "🔽"
+       "img": "🎭"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-fl",
@@ -475,35 +570,35 @@
      "audio": "audio/w-top-floor.mp3",
      "choices": [
       {
-       "img": "🔝"
-      },
-      {
-       "img": "🚶"
-      },
-      {
        "img": "↔️"
+      },
+      {
+       "img": "🏥"
+      },
+      {
+       "img": "🔝"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-way",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-turn-right.mp3",
+     "audio": "audio/w-upstairs.mp3",
      "choices": [
       {
-       "img": "👩‍🏫"
+       "img": "🔼"
       },
       {
-       "img": "↔️"
+       "img": "0️⃣"
       },
       {
-       "img": "➡️"
+       "img": "🔽"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-near",
@@ -516,10 +611,10 @@
        "img": "🧲"
       },
       {
-       "img": "🔬"
+       "img": "🚶"
       },
       {
-       "img": "⏩"
+       "img": "👩‍🏫"
       }
      ],
      "answer": 0
@@ -532,13 +627,32 @@
      "audio": "audio/w-go-past.mp3",
      "choices": [
       {
-       "img": "🔙"
+       "img": "➡️"
+      },
+      {
+       "img": "💂"
       },
       {
        "img": "⏩"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-dance-studio.mp3",
+     "choices": [
+      {
+       "img": "🎙️"
       },
       {
-       "img": "🔼"
+       "img": "🩰"
+      },
+      {
+       "img": "⬆️"
       }
      ],
      "answer": 1
@@ -665,16 +779,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "📦"
+       "img": "🎭"
       },
       {
-       "img": "🎭"
+       "img": "📦"
       },
       {
        "img": "🍽️"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -703,10 +817,10 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "⬅️"
+       "img": "🔽"
       },
       {
-       "img": "🔽"
+       "img": "⬅️"
       },
       {
        "img": "🔼"
@@ -722,16 +836,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🧑‍💼"
+       "img": "🏥"
       },
       {
-       "img": "🏥"
+       "img": "🧑‍💼"
       },
       {
        "img": "📦"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -849,15 +963,15 @@
      "audio": "audio/p-first.mp3",
      "choices": [
       {
-       "img": "1️⃣",
-       "text": "first"
-      },
-      {
        "img": "☝️",
        "text": "one"
+      },
+      {
+       "img": "1️⃣",
+       "text": "first"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -885,15 +999,15 @@
      "audio": "audio/p-two.mp3",
      "choices": [
       {
-       "img": "✌️",
-       "text": "two"
-      },
-      {
        "img": "1️⃣",
        "text": "first"
+      },
+      {
+       "img": "✌️",
+       "text": "two"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -1002,6 +1116,22 @@
      "audio": "audio/s8.mp3",
      "say": "Go straight and turn left.",
      "promptVi": "Trả lời: Đi thẳng rồi rẽ trái"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🩰",
+     "audio": "audio/s9.mp3",
+     "say": "Where's the dance studio?",
+     "promptVi": "Hỏi: Phòng tập múa ở đâu?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🎽",
+     "audio": "audio/s10.mp3",
+     "say": "It's next to the changing room.",
+     "promptVi": "Trả lời: Ở cạnh phòng thay đồ"
     },
     {
      "id": "so-1",

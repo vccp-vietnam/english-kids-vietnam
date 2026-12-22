@@ -213,6 +213,60 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "yawn",
+   "vi": "ngáp",
+   "img": "🥱",
+   "audio": "audio/w-yawn.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "sleep",
+   "vi": "ngủ",
+   "img": "😴",
+   "audio": "audio/w-sleep.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "dream",
+   "vi": "giấc mơ",
+   "img": "💭",
+   "audio": "audio/w-dream.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "sunrise",
+   "vi": "bình minh",
+   "img": "🌄",
+   "audio": "audio/w-sunrise.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "midnight",
+   "vi": "nửa đêm",
+   "img": "🕛",
+   "audio": "audio/w-midnight.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "minute",
+   "vi": "phút",
+   "img": "⏳",
+   "audio": "audio/w-minute.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -250,6 +304,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -459,6 +520,64 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🥱"
+       },
+       "right": "yawn",
+       "audio": "audio/w-yawn.mp3"
+      },
+      {
+       "left": {
+        "img": "😴"
+       },
+       "right": "sleep",
+       "audio": "audio/w-sleep.mp3"
+      },
+      {
+       "left": {
+        "img": "💭"
+       },
+       "right": "dream",
+       "audio": "audio/w-dream.mp3"
+      },
+      {
+       "left": {
+        "img": "🌄"
+       },
+       "right": "sunrise",
+       "audio": "audio/w-sunrise.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🕛"
+       },
+       "right": "midnight",
+       "audio": "audio/w-midnight.mp3"
+      },
+      {
+       "left": {
+        "img": "⏳"
+       },
+       "right": "minute",
+       "audio": "audio/w-minute.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-morning",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -466,13 +585,13 @@
      "audio": "audio/w-go-to-school.mp3",
      "choices": [
       {
-       "img": "🪥"
+       "img": "🏠"
       },
       {
        "img": "🏫"
       },
       {
-       "img": "🌅"
+       "img": "📺"
       }
      ],
      "answer": 1
@@ -485,16 +604,16 @@
      "audio": "audio/w-read-a-book.mp3",
      "choices": [
       {
-       "img": "🎧"
-      },
-      {
        "img": "📖"
       },
       {
-       "img": "🛁"
+       "img": "3️⃣0️⃣"
+      },
+      {
+       "img": "⏳"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-evening",
@@ -507,10 +626,10 @@
        "img": "🛌"
       },
       {
-       "img": "⏰"
+       "img": "📖"
       },
       {
-       "img": "👕"
+       "img": "🏫"
       }
      ],
      "answer": 0
@@ -523,16 +642,16 @@
      "audio": "audio/w-watch.mp3",
      "choices": [
       {
-       "img": "🍱"
+       "img": "📝"
+      },
+      {
+       "img": "4️⃣5️⃣"
       },
       {
        "img": "⌚"
-      },
-      {
-       "img": "🏠"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-sgk",
@@ -542,16 +661,35 @@
      "audio": "audio/w-forty-five.mp3",
      "choices": [
       {
-       "img": "📝"
-      },
-      {
-       "img": "3️⃣0️⃣"
+       "img": "🏠"
       },
       {
        "img": "4️⃣5️⃣"
+      },
+      {
+       "img": "🥣"
       }
      ],
-     "answer": 2
+     "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-midnight.mp3",
+     "choices": [
+      {
+       "img": "🕖"
+      },
+      {
+       "img": "🕛"
+      },
+      {
+       "img": "👕"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -675,16 +813,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🕗"
+       "img": "🕖"
       },
       {
-       "img": "🕖"
+       "img": "🕗"
       },
       {
        "img": "🕢"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -694,13 +832,13 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🕰️"
+       "img": "⏰"
       },
       {
        "img": "⌚"
       },
       {
-       "img": "⏰"
+       "img": "🕰️"
       }
      ],
      "answer": 1
@@ -713,16 +851,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "⏰"
-      },
-      {
        "img": "🔔"
       },
       {
        "img": "⌚"
+      },
+      {
+       "img": "⏰"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -751,16 +889,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "⚽"
+       "img": "📝"
       },
       {
        "img": "📖"
       },
       {
-       "img": "📝"
+       "img": "⚽"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -861,15 +999,15 @@
      "audio": "audio/p-time.mp3",
      "choices": [
       {
-       "img": "⏰",
-       "text": "time"
-      },
-      {
        "img": "6️⃣",
        "text": "six"
+      },
+      {
+       "img": "⏰",
+       "text": "time"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -879,15 +1017,15 @@
      "audio": "audio/p-nine.mp3",
      "choices": [
       {
-       "img": "9️⃣",
-       "text": "nine"
-      },
-      {
        "img": "🪑",
        "text": "sit"
+      },
+      {
+       "img": "9️⃣",
+       "text": "nine"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -897,15 +1035,15 @@
      "audio": "audio/p-sit.mp3",
      "choices": [
       {
-       "img": "⏰",
-       "text": "time"
-      },
-      {
        "img": "🪑",
        "text": "sit"
+      },
+      {
+       "img": "⏰",
+       "text": "time"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -998,6 +1136,22 @@
      "audio": "audio/s6.mp3",
      "say": "Our clock is on the wall.",
      "promptVi": "Nói: Đồng hồ của chúng mình treo trên tường"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🥱🌄",
+     "audio": "audio/s7.mp3",
+     "say": "Why do you yawn in the morning?",
+     "promptVi": "Hỏi: Sao buổi sáng cậu lại ngáp?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "😴",
+     "audio": "audio/s8.mp3",
+     "say": "Because I'm sleepy.",
+     "promptVi": "Trả lời: Vì mình buồn ngủ"
     },
     {
      "id": "so-1",

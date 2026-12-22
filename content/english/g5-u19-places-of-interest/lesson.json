@@ -339,6 +339,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "desert",
+   "vi": "sa mạc",
+   "img": "🏜️",
+   "audio": "audio/w-desert.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "jungle",
+   "vi": "rừng rậm",
+   "img": "🌴",
+   "audio": "audio/w-jungle.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "coral reef",
+   "vi": "rạn san hô",
+   "img": "🐠",
+   "audio": "audio/w-coral-reef.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "lotus pond",
+   "vi": "đầm sen",
+   "img": "🌸",
+   "audio": "audio/w-lotus-pond.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "sunset",
+   "vi": "hoàng hôn",
+   "img": "🌇",
+   "audio": "audio/w-sunset.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -376,6 +421,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -688,6 +740,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏜️"
+       },
+       "right": "desert",
+       "audio": "audio/w-desert.mp3"
+      },
+      {
+       "left": {
+        "img": "🌴"
+       },
+       "right": "jungle",
+       "audio": "audio/w-jungle.mp3"
+      },
+      {
+       "left": {
+        "img": "🐠"
+       },
+       "right": "coral reef",
+       "audio": "audio/w-coral-reef.mp3"
+      },
+      {
+       "left": {
+        "img": "🌸"
+       },
+       "right": "lotus pond",
+       "audio": "audio/w-lotus-pond.mp3"
+      },
+      {
+       "left": {
+        "img": "🌇"
+       },
+       "right": "sunset",
+       "audio": "audio/w-sunset.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-place",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -695,16 +790,16 @@
      "audio": "audio/w-mekong-delta.mp3",
      "choices": [
       {
-       "img": "💯"
-      },
-      {
        "img": "🛶"
       },
       {
-       "img": "🏙️"
+       "img": "2️⃣9️⃣"
+      },
+      {
+       "img": "🏮"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-sight",
@@ -714,35 +809,35 @@
      "audio": "audio/w-rice-terraces.mp3",
      "choices": [
       {
+       "img": "🕊️"
+      },
+      {
+       "img": "🌴"
+      },
+      {
        "img": "🌾"
-      },
-      {
-       "img": "2️⃣9️⃣"
-      },
-      {
-       "img": "🏛️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-desc",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-crowded.mp3",
+     "audio": "audio/w-colorful.mp3",
      "choices": [
       {
-       "img": "2️⃣9️⃣"
+       "img": "4️⃣0️⃣"
       },
       {
-       "img": "👥"
+       "img": "🏛️"
       },
       {
-       "img": "🏯"
+       "img": "🌈"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-visit",
@@ -752,35 +847,54 @@
      "audio": "audio/w-gift-shop.mp3",
      "choices": [
       {
-       "img": "🖼️"
-      },
-      {
-       "img": "👥"
-      },
-      {
        "img": "🎁"
+      },
+      {
+       "img": "🎭"
+      },
+      {
+       "img": "2️⃣9️⃣"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-sgk",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-city.mp3",
+     "audio": "audio/w-one-hundred.mp3",
      "choices": [
       {
-       "img": "🏛️"
+       "img": "🖼️"
       },
       {
-       "img": "🌆"
+       "img": "💯"
       },
       {
-       "img": "😍"
+       "img": "🏔️"
       }
      ],
      "answer": 1
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-sunset.mp3",
+     "choices": [
+      {
+       "img": "🌇"
+      },
+      {
+       "img": "😍"
+      },
+      {
+       "img": "🏝️"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -904,16 +1018,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🏞️"
-      },
-      {
        "img": "⛲"
       },
       {
        "img": "🌊"
+      },
+      {
+       "img": "🏞️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -923,16 +1037,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "⛪"
+      },
+      {
        "img": "🏯"
       },
       {
        "img": "🏰"
-      },
-      {
-       "img": "⛪"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -942,16 +1056,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🍜"
-      },
-      {
        "img": "🎁"
       },
       {
        "img": "🛒"
+      },
+      {
+       "img": "🍜"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -983,13 +1097,13 @@
        "img": "🍔"
       },
       {
-       "img": "🍕"
+       "img": "🍜"
       },
       {
-       "img": "🍜"
+       "img": "🍕"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -1084,15 +1198,15 @@
      "audio": "audio/p-beautiful.mp3",
      "choices": [
       {
-       "img": "😄",
-       "text": "fun"
-      },
-      {
        "img": "😍",
        "text": "beautiful"
+      },
+      {
+       "img": "😄",
+       "text": "fun"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -1102,15 +1216,15 @@
      "audio": "audio/p-colorful.mp3",
      "choices": [
       {
-       "img": "🈵",
-       "text": "full"
-      },
-      {
        "img": "🌈",
        "text": "colorful"
+      },
+      {
+       "img": "🈵",
+       "text": "full"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -1138,15 +1252,15 @@
      "audio": "audio/p-foot.mp3",
      "choices": [
       {
-       "img": "🦶",
-       "text": "foot"
-      },
-      {
        "img": "🌈",
        "text": "colorful"
+      },
+      {
+       "img": "🦶",
+       "text": "foot"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -1237,6 +1351,22 @@
      "audio": "audio/s8.mp3",
      "say": "I think it's beautiful.",
      "promptVi": "Trả lời: Mình thấy Hội An đẹp"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🐠",
+     "audio": "audio/s9.mp3",
+     "say": "Have you seen a coral reef?",
+     "promptVi": "Hỏi: Bạn đã thấy rạn san hô bao giờ chưa?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🌸",
+     "audio": "audio/s10.mp3",
+     "say": "No, but I have seen a lotus pond.",
+     "promptVi": "Trả lời: Chưa, nhưng mình đã thấy đầm sen"
     },
     {
      "id": "so-1",

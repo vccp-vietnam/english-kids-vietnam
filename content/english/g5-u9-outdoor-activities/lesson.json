@@ -294,6 +294,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "went skiing",
+   "vi": "đã đi trượt tuyết",
+   "img": "⛷️",
+   "audio": "audio/w-went-skiing.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "went surfing",
+   "vi": "đã đi lướt sóng",
+   "img": "🏄",
+   "audio": "audio/w-went-surfing.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "climbed a mountain",
+   "vi": "đã leo núi",
+   "img": "🧗",
+   "audio": "audio/w-climbed-a-mountain.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "rowed a boat",
+   "vi": "đã chèo thuyền",
+   "img": "🚣",
+   "audio": "audio/w-rowed-a-boat.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "built a snowman",
+   "vi": "đã đắp người tuyết",
+   "img": "⛄",
+   "audio": "audio/w-built-a-snowman.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -331,6 +376,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -606,6 +658,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⛷️"
+       },
+       "right": "went skiing",
+       "audio": "audio/w-went-skiing.mp3"
+      },
+      {
+       "left": {
+        "img": "🏄"
+       },
+       "right": "went surfing",
+       "audio": "audio/w-went-surfing.mp3"
+      },
+      {
+       "left": {
+        "img": "🧗"
+       },
+       "right": "climbed a mountain",
+       "audio": "audio/w-climbed-a-mountain.mp3"
+      },
+      {
+       "left": {
+        "img": "🚣"
+       },
+       "right": "rowed a boat",
+       "audio": "audio/w-rowed-a-boat.mp3"
+      },
+      {
+       "left": {
+        "img": "⛄"
+       },
+       "right": "built a snowman",
+       "audio": "audio/w-built-a-snowman.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-sp",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -616,10 +711,10 @@
        "img": "🏐"
       },
       {
-       "img": "💃"
+       "img": "🚣"
       },
       {
-       "img": "🎭"
+       "img": "🍎"
       }
      ],
      "answer": 0
@@ -629,19 +724,19 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-collected-leaves.mp3",
+     "audio": "audio/w-planted-a-tree.mp3",
      "choices": [
       {
-       "img": "🐠"
+       "img": "🚲"
       },
       {
-       "img": "🥾"
+       "img": "🌱"
       },
       {
-       "img": "🍂"
+       "img": "⛄"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-trip",
@@ -651,16 +746,16 @@
      "audio": "audio/w-went-sailing.mp3",
      "choices": [
       {
+       "img": "⛄"
+      },
+      {
        "img": "⛵"
       },
       {
-       "img": "🏐"
-      },
-      {
-       "img": "🎾"
+       "img": "🍎"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-time",
@@ -670,35 +765,54 @@
      "audio": "audio/w-two-days-ago.mp3",
      "choices": [
       {
-       "img": "🏃"
-      },
-      {
        "img": "⏪"
       },
       {
-       "img": "🦆"
+       "img": "🍂"
+      },
+      {
+       "img": "🚲"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-sgk",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-watch-the-fish.mp3",
+     "audio": "audio/w-listen-to-music.mp3",
      "choices": [
       {
-       "img": "🐟"
+       "img": "🎧"
       },
       {
-       "img": "🚲"
+       "img": "⛷️"
       },
       {
-       "img": "🔥"
+       "img": "🥾"
       }
      ],
      "answer": 0
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-built-a-snowman.mp3",
+     "choices": [
+      {
+       "img": "🗓️"
+      },
+      {
+       "img": "⛄"
+      },
+      {
+       "img": "🏕️"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -815,16 +929,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "⛵"
+       "img": "⛺"
       },
       {
-       "img": "⛺"
+       "img": "⛵"
       },
       {
        "img": "🏖️"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -837,13 +951,13 @@
        "img": "🎾"
       },
       {
-       "img": "⚽"
+       "img": "🏐"
       },
       {
-       "img": "🏐"
+       "img": "⚽"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -853,16 +967,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🚲"
+       "img": "🏃"
       },
       {
-       "img": "🏃"
+       "img": "🚲"
       },
       {
        "img": "🪁"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -872,13 +986,13 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🍎"
+       "img": "🌱"
       },
       {
        "img": "🍂"
       },
       {
-       "img": "🌱"
+       "img": "🍎"
       }
      ],
      "answer": 1
@@ -891,16 +1005,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "⛺"
+       "img": "🥾"
       },
       {
-       "img": "🥾"
+       "img": "⛺"
       },
       {
        "img": "🧺"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -1000,15 +1114,15 @@
      "audio": "audio/p-went.mp3",
      "choices": [
       {
-       "img": "🚶",
-       "text": "went"
-      },
-      {
        "img": "🏃",
        "text": "go"
+      },
+      {
+       "img": "🚶",
+       "text": "went"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -1054,15 +1168,15 @@
      "audio": "audio/p-take.mp3",
      "choices": [
       {
-       "img": "🤲",
-       "text": "take"
-      },
-      {
        "img": "🪁",
        "text": "flew"
+      },
+      {
+       "img": "🤲",
+       "text": "take"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -1153,6 +1267,22 @@
      "audio": "audio/s8.mp3",
      "say": "Yes, I was.",
      "promptVi": "Trả lời: Đúng vậy"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🗓️",
+     "audio": "audio/s9.mp3",
+     "say": "What did you do last weekend?",
+     "promptVi": "Hỏi: Cuối tuần trước bạn đã làm gì?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🚣",
+     "audio": "audio/s10.mp3",
+     "say": "I rowed a boat on the lake.",
+     "promptVi": "Trả lời: Mình đã chèo thuyền trên hồ"
     },
     {
      "id": "so-1",

@@ -231,6 +231,51 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "recycle",
+   "vi": "tái chế",
+   "img": "♻️",
+   "audio": "audio/w-recycle.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "feed the fish",
+   "vi": "cho cá ăn",
+   "img": "🐠",
+   "audio": "audio/w-feed-the-fish.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "feed the birds",
+   "vi": "cho chim ăn",
+   "img": "🐦",
+   "audio": "audio/w-feed-the-birds.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "make sandwiches",
+   "vi": "làm bánh mì kẹp",
+   "img": "🥪",
+   "audio": "audio/w-make-sandwiches.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "brush the dog",
+   "vi": "chải lông cho chó",
+   "img": "🐩",
+   "audio": "audio/w-brush-the-dog.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -268,6 +313,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -479,6 +531,49 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "♻️"
+       },
+       "right": "recycle",
+       "audio": "audio/w-recycle.mp3"
+      },
+      {
+       "left": {
+        "img": "🐠"
+       },
+       "right": "feed the fish",
+       "audio": "audio/w-feed-the-fish.mp3"
+      },
+      {
+       "left": {
+        "img": "🐦"
+       },
+       "right": "feed the birds",
+       "audio": "audio/w-feed-the-birds.mp3"
+      },
+      {
+       "left": {
+        "img": "🥪"
+       },
+       "right": "make sandwiches",
+       "audio": "audio/w-make-sandwiches.mp3"
+      },
+      {
+       "left": {
+        "img": "🐩"
+       },
+       "right": "brush the dog",
+       "audio": "audio/w-brush-the-dog.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-chores",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -486,16 +581,16 @@
      "audio": "audio/w-water-the-flowers.mp3",
      "choices": [
       {
-       "img": "🧺"
-      },
-      {
        "img": "🌷"
       },
       {
-       "img": "🏫"
+       "img": "🧹"
+      },
+      {
+       "img": "🐩"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-more",
@@ -511,7 +606,7 @@
        "img": "🚮"
       },
       {
-       "img": "🧺"
+       "img": "📆"
       }
      ],
      "answer": 0
@@ -524,16 +619,16 @@
      "audio": "audio/w-every-day.mp3",
      "choices": [
       {
-       "img": "🍲"
-      },
-      {
-       "img": "🍽️"
+       "img": "🐦"
       },
       {
        "img": "📆"
+      },
+      {
+       "img": "🥘"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-tools",
@@ -543,16 +638,16 @@
      "audio": "audio/w-pot.mp3",
      "choices": [
       {
+       "img": "🗑️"
+      },
+      {
        "img": "🥘"
       },
       {
-       "img": "👕"
-      },
-      {
-       "img": "🍲"
+       "img": "🚗"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-sgk",
@@ -565,10 +660,29 @@
        "img": "🍽️"
       },
       {
-       "img": "🏫"
+       "img": "👕"
       },
       {
-       "img": "📆"
+       "img": "🍲"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-brush-the-dog.mp3",
+     "choices": [
+      {
+       "img": "🐩"
+      },
+      {
+       "img": "🍽️"
+      },
+      {
+       "img": "🧸"
       }
      ],
      "answer": 0
@@ -695,16 +809,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🧦"
-      },
-      {
        "img": "👗"
       },
       {
        "img": "👕"
+      },
+      {
+       "img": "🧦"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -714,16 +828,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🧹"
-      },
-      {
        "img": "🍲"
       },
       {
        "img": "🚗"
+      },
+      {
+       "img": "🧹"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -733,16 +847,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🐱"
-      },
-      {
        "img": "🐰"
       },
       {
        "img": "🐕"
+      },
+      {
+       "img": "🐱"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -755,13 +869,13 @@
        "img": "🧼"
       },
       {
-       "img": "🧽"
+       "img": "🧹"
       },
       {
-       "img": "🧹"
+       "img": "🧽"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -771,16 +885,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "👚"
+       "img": "🌷"
       },
       {
        "img": "🍴"
       },
       {
-       "img": "🌷"
+       "img": "👚"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -1033,6 +1147,22 @@
      "audio": "audio/s8.mp3",
      "say": "I watch TV in the evening.",
      "promptVi": "Trả lời: Mình xem ti vi vào buổi tối"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🐠",
+     "audio": "audio/s9.mp3",
+     "say": "Can you feed the fish?",
+     "promptVi": "Hỏi: Cậu cho cá ăn được không?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🐦",
+     "audio": "audio/s10.mp3",
+     "say": "Sure. Then I feed the birds.",
+     "promptVi": "Trả lời: Được chứ, rồi mình cho chim ăn"
     },
     {
      "id": "so-1",

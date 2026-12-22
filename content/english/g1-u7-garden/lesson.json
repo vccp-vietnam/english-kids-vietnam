@@ -516,12 +516,7 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
-   "scene": {
-    "text": "Pu and Lucky play in the garden.",
-    "vi": "Pu và Lucky chơi trong vườn.",
-    "img": "🏡",
-    "audio": "audio/scene.mp3"
-   },
+   "scene": "park",
    "dialogue": [
     {
      "who": "pu",
@@ -941,6 +936,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "sun",
+       "img": "☀️",
+       "audio": "audio/w-sun.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the sun!",
+        "audio": "audio/find-the-sun.mp3"
+       }
+      },
+      {
+       "word": "rainbow",
+       "img": "🌈",
+       "audio": "audio/w-rainbow.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the rainbow!",
+        "audio": "audio/find-the-rainbow.mp3"
+       }
+      },
+      {
+       "word": "butterfly",
+       "img": "🦋",
+       "audio": "audio/w-butterfly.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the butterfly!",
+        "audio": "audio/find-the-butterfly.mp3"
+       }
+      },
+      {
+       "word": "tree",
+       "img": "🌳",
+       "audio": "audio/w-tree.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the tree!",
+        "audio": "audio/find-the-tree.mp3"
+       }
+      },
+      {
+       "word": "bee",
+       "img": "🐝",
+       "audio": "audio/w-bee.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the bee!",
+        "audio": "audio/find-the-bee.mp3"
+       }
+      },
+      {
+       "word": "rose",
+       "img": "🌹",
+       "audio": "audio/w-rose.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the rose!",
+        "audio": "audio/find-the-rose.mp3"
+       }
+      },
+      {
+       "word": "frog",
+       "img": "🐸",
+       "audio": "audio/w-frog.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the frog!",
+        "audio": "audio/find-the-frog.mp3"
+       }
+      },
+      {
+       "word": "sunflower",
+       "img": "🌻",
+       "audio": "audio/w-sunflower.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the sunflower!",
+        "audio": "audio/find-the-sunflower.mp3"
+       }
+      },
+      {
+       "word": "snail",
+       "img": "🐌",
+       "audio": "audio/w-snail.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the snail!",
+        "audio": "audio/find-the-snail.mp3"
+       }
+      },
+      {
+       "word": "goat",
+       "img": "🐐",
+       "audio": "audio/w-goat.mp3",
+       "x": 255,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the goat!",
+        "audio": "audio/find-the-goat.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

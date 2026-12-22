@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { summarize, shuffleDifferent, validateActivity } from '../app/modules/m06-games/types';
-import { SAMPLES } from '../lab/m06/samples';
+import { SAMPLES } from './m06-samples';
 
 describe('Bộ trò chơi', () => {
   it('dữ liệu mẫu của cả 10 dạng hợp lệ', () => {

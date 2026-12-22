@@ -294,6 +294,60 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "saw penguins",
+   "vi": "đã xem chim cánh cụt",
+   "img": "🐧",
+   "audio": "audio/w-saw-penguins.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "saw monkeys",
+   "vi": "đã xem khỉ",
+   "img": "🐒",
+   "audio": "audio/w-saw-monkeys.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "fed the rabbits",
+   "vi": "đã cho thỏ ăn",
+   "img": "🐰",
+   "audio": "audio/w-fed-the-rabbits.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "picked strawberries",
+   "vi": "đã hái dâu tây",
+   "img": "🍓",
+   "audio": "audio/w-picked-strawberries.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "circus",
+   "vi": "rạp xiếc",
+   "img": "🎪",
+   "audio": "audio/w-circus.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "tour bus",
+   "vi": "xe du lịch",
+   "img": "🚍",
+   "audio": "audio/w-tour-bus.mp3",
+   "tags": [
+    "ext"
+   ]
   }
  ],
  "groups": [
@@ -331,6 +385,13 @@
    "vi": "Trong sách",
    "img": "📗",
    "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "⭐",
+   "audio": "audio/k-more-words.mp3"
   }
  ],
  "patterns": [
@@ -586,6 +647,64 @@
      ]
     },
     {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐧"
+       },
+       "right": "saw penguins",
+       "audio": "audio/w-saw-penguins.mp3"
+      },
+      {
+       "left": {
+        "img": "🐒"
+       },
+       "right": "saw monkeys",
+       "audio": "audio/w-saw-monkeys.mp3"
+      },
+      {
+       "left": {
+        "img": "🐰"
+       },
+       "right": "fed the rabbits",
+       "audio": "audio/w-fed-the-rabbits.mp3"
+      },
+      {
+       "left": {
+        "img": "🍓"
+       },
+       "right": "picked strawberries",
+       "audio": "audio/w-picked-strawberries.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎪"
+       },
+       "right": "circus",
+       "audio": "audio/w-circus.mp3"
+      },
+      {
+       "left": {
+        "img": "🚍"
+       },
+       "right": "tour bus",
+       "audio": "audio/w-tour-bus.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-pl",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -596,10 +715,10 @@
        "img": "🧑‍🌾"
       },
       {
-       "img": "🐢"
+       "img": "🏮"
       },
       {
-       "img": "😫"
+       "img": "🎪"
       }
      ],
      "answer": 0
@@ -615,10 +734,10 @@
        "img": "🏮"
       },
       {
-       "img": "🏺"
+       "img": "🌇"
       },
       {
-       "img": "🐠"
+       "img": "🌙"
       }
      ],
      "answer": 0
@@ -631,16 +750,16 @@
      "audio": "audio/w-tiring.mp3",
      "choices": [
       {
+       "img": "🔬"
+      },
+      {
        "img": "😫"
       },
       {
-       "img": "🥚"
-      },
-      {
-       "img": "🌅"
+       "img": "🍯"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-when",
@@ -653,10 +772,10 @@
        "img": "🌇"
       },
       {
-       "img": "🏮"
+       "img": "📅"
       },
       {
-       "img": "🌺"
+       "img": "🚌"
       }
      ],
      "answer": 0
@@ -666,16 +785,35 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-walk-around-the-lake.mp3",
+     "audio": "audio/w-visit-the-buildings.mp3",
      "choices": [
       {
-       "img": "🚌"
+       "img": "🏢"
       },
       {
-       "img": "🚶"
+       "img": "🎪"
       },
       {
-       "img": "🏭"
+       "img": "🌺"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-circus.mp3",
+     "choices": [
+      {
+       "img": "🎲"
+      },
+      {
+       "img": "🎪"
+      },
+      {
+       "img": "📅"
       }
      ],
      "answer": 1
@@ -821,13 +959,13 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🏺"
+       "img": "🏭"
       },
       {
        "img": "🛕"
       },
       {
-       "img": "🏭"
+       "img": "🏺"
       }
      ],
      "answer": 1
@@ -840,10 +978,10 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🏮"
+       "img": "🥚"
       },
       {
-       "img": "🥚"
+       "img": "🏮"
       },
       {
        "img": "🍯"
@@ -862,10 +1000,10 @@
        "img": "🌺"
       },
       {
-       "img": "🧑‍🌾"
+       "img": "🔬"
       },
       {
-       "img": "🔬"
+       "img": "🧑‍🌾"
       }
      ],
      "answer": 0
@@ -878,16 +1016,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "😫"
+      },
+      {
        "img": "✨"
       },
       {
        "img": "😋"
-      },
-      {
-       "img": "😫"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -1003,15 +1141,15 @@
      "audio": "audio/p-wanted.mp3",
      "choices": [
       {
-       "img": "👀",
-       "text": "watched"
-      },
-      {
        "img": "💭",
        "text": "wanted"
+      },
+      {
+       "img": "👀",
+       "text": "watched"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -1170,6 +1308,22 @@
      "audio": "audio/s12.mp3",
      "say": "They saw sharks.",
      "promptVi": "Trả lời: Họ đã xem cá mập"
+    },
+    {
+     "id": "sp-13",
+     "type": "speak",
+     "img": "🎪",
+     "audio": "audio/s13.mp3",
+     "say": "Did you go to the circus?",
+     "promptVi": "Hỏi: Bạn đã đi xem xiếc à?"
+    },
+    {
+     "id": "sp-14",
+     "type": "speak",
+     "img": "🐧",
+     "audio": "audio/s14.mp3",
+     "say": "No. We saw penguins.",
+     "promptVi": "Trả lời: Không, chúng mình đã xem chim cánh cụt"
     },
     {
      "id": "so-1",
