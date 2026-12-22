@@ -959,6 +959,196 @@
      "audio": "audio/s6.mp3",
      "say": "Working in groups is fun.",
      "promptVi": "Nói: Làm việc theo nhóm thật vui"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What school activity do you like?",
+     "promptVi": "Bạn thích hoạt động nào ở trường?",
+     "say": "I like doing experiments.",
+     "accept": [
+      "I like solving math problems.",
+      "I like writing stories.",
+      "I like working in groups.",
+      "I like acting in plays."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "doing experiments",
+      "solving math problems",
+      "writing stories",
+      "working in groups",
+      "acting in plays"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Why do you like reading books?",
+     "promptVi": "Sao bạn thích đọc sách?",
+     "say": "Because it's fun.",
+     "accept": [
+      "Because it's interesting.",
+      "Because it's exciting.",
+      "Because it's useful.",
+      "Because it's relaxing."
+     ],
+     "frame": "Because it's ___.",
+     "bank": [
+      "fun",
+      "interesting",
+      "exciting",
+      "useful",
+      "relaxing"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Yen and Duc",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hi, Duc! What school activity do you like?",
+       "vi": "Chào Đức! Bạn thích hoạt động nào ở trường?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I like planting trees, Yen.",
+       "vi": "Mình thích trồng cây, Yến ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Why do you like it?",
+       "vi": "Sao bạn thích hoạt động đó?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Because it's useful. And you?",
+       "vi": "Vì nó có ích. Còn bạn?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I like acting in plays.",
+       "vi": "Mình thích đóng kịch.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Is it difficult?",
+       "vi": "Có khó không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Yes, a little, but it's very interesting.",
+       "vi": "Có, hơi khó, nhưng rất thú vị.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Let's work in groups on Friday!",
+       "vi": "Thứ Sáu mình làm việc nhóm nhé!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What does Duc like doing?",
+     "promptVi": "Đức thích làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Making crafts."
+      },
+      {
+       "text": "Planting trees."
+      },
+      {
+       "text": "Singing songs."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Why does Duc like it?",
+     "promptVi": "Vì sao Đức thích?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "It's useful."
+      },
+      {
+       "text": "It's easy."
+      },
+      {
+       "text": "It's relaxing."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What does Yen like doing?",
+     "promptVi": "Yến thích làm gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Reading books."
+      },
+      {
+       "text": "Doing projects."
+      },
+      {
+       "text": "Acting in plays."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1195,6 +1385,58 @@
      "frame": "I like reading in bed. It's ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "reading books",
+     "vi": "Mình thích ...",
+     "frame": "I like ___.",
+     "accept": [
+      "reading books",
+      "singing songs",
+      "drawing pictures",
+      "playing games",
+      "making crafts",
+      "planting trees"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "fun",
+     "vi": "Mình thấy làm dự án thật ...",
+     "frame": "I think doing projects is ___.",
+     "accept": [
+      "fun",
+      "interesting",
+      "exciting",
+      "easy",
+      "difficult",
+      "useful"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "at recess",
+     "vi": "Mình thích chơi trò chơi ...",
+     "frame": "I like playing games ___.",
+     "accept": [
+      "at recess",
+      "after school",
+      "in the yard",
+      "with my friends"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

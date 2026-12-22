@@ -924,6 +924,194 @@
      "audio": "audio/s6.mp3",
      "say": "I never skip breakfast.",
      "promptVi": "Nói: Mình không bao giờ bỏ bữa sáng"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What do you do to stay healthy?",
+     "promptVi": "Bạn làm gì để khỏe mạnh?",
+     "say": "I eat vegetables.",
+     "accept": [
+      "I drink milk.",
+      "I do morning exercise.",
+      "I go to bed early.",
+      "I take a walk."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "eat vegetables",
+      "drink milk",
+      "do morning exercise",
+      "go to bed early",
+      "take a walk"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "How often do you do morning exercise?",
+     "promptVi": "Bạn tập thể dục sáng bao lâu một lần?",
+     "say": "Every day.",
+     "accept": [
+      "Every morning.",
+      "Sometimes.",
+      "Once a week."
+     ],
+     "frame": "___.",
+     "bank": [
+      "Every day",
+      "Every morning",
+      "Sometimes",
+      "Once a week"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Quynh and Tung",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Tung, what do you do to stay healthy?",
+       "vi": "Tùng ơi, bạn làm gì để giữ sức khỏe?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I drink milk and do morning exercise, Quynh.",
+       "vi": "Mình uống sữa và tập thể dục buổi sáng, Quỳnh ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "How often do you exercise?",
+       "vi": "Bạn tập thể dục bao lâu một lần?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Every day. What about you?",
+       "vi": "Ngày nào cũng tập. Còn bạn?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I eat vegetables three times a day.",
+       "vi": "Mình ăn rau ngày ba lần.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Do you eat fast food?",
+       "vi": "Bạn có ăn đồ ăn nhanh không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Sometimes, but I never skip breakfast.",
+       "vi": "Thỉnh thoảng, nhưng mình không bao giờ bỏ bữa sáng.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Good! I brush my teeth twice a day.",
+       "vi": "Tốt! Mình đánh răng ngày hai lần.",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "How often does Tung exercise?",
+     "promptVi": "Tùng tập thể dục bao lâu một lần?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Every day."
+      },
+      {
+       "text": "Sometimes."
+      },
+      {
+       "text": "Twice a day."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "How often does Quynh eat vegetables?",
+     "promptVi": "Quỳnh ăn rau bao lâu một lần?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Once a day."
+      },
+      {
+       "text": "Twice a day."
+      },
+      {
+       "text": "Three times a day."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What does Tung do twice a day?",
+     "promptVi": "Tùng làm gì ngày hai lần?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "He drinks milk."
+      },
+      {
+       "text": "He brushes his teeth."
+      },
+      {
+       "text": "He washes his hands."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1138,6 +1326,55 @@
      "frame": "I ___ drink juice, but not every day.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "drink milk",
+     "vi": "Để khỏe mạnh, mình ...",
+     "frame": "To stay healthy, I ___.",
+     "accept": [
+      "drink milk",
+      "do morning exercise",
+      "go to bed early",
+      "take a walk",
+      "wash my hands"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "vegetables",
+     "vi": "Mình ăn ... để khỏe",
+     "frame": "I eat ___ to stay healthy.",
+     "accept": [
+      "vegetables",
+      "salad",
+      "fresh fruit",
+      "oatmeal",
+      "healthy food"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "twice a day",
+     "vi": "Mình đánh răng ...",
+     "frame": "I brush my teeth ___.",
+     "accept": [
+      "twice a day",
+      "three times a day",
+      "every day"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

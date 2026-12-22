@@ -844,6 +844,194 @@
      "audio": "audio/s6.mp3",
      "say": "I send an email every week.",
      "promptVi": "Nói: Mình gửi thư điện tử mỗi tuần"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What nationality are you?",
+     "promptVi": "Bạn là người nước nào?",
+     "say": "I'm Vietnamese.",
+     "accept": [
+      "I'm from Vietnam.",
+      "I'm a Vietnamese pupil."
+     ],
+     "frame": "I'm ___.",
+     "bank": [
+      "Vietnamese",
+      "from Vietnam",
+      "a Vietnamese pupil"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What's your friend like?",
+     "promptVi": "Bạn của con là người thế nào?",
+     "say": "My friend is friendly.",
+     "accept": [
+      "My friend is kind.",
+      "My friend is clever.",
+      "My friend is funny.",
+      "My friend is shy.",
+      "My friend is helpful."
+     ],
+     "frame": "My friend is ___.",
+     "bank": [
+      "friendly",
+      "kind",
+      "clever",
+      "funny",
+      "shy",
+      "helpful"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Vy and Long",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hi, Long! Who is that boy in the photo?",
+       "vi": "Chào Long! Bạn trai trong ảnh là ai thế?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "He's my pen pal, Vy. His name is Hiro.",
+       "vi": "Bạn qua thư của mình đó Vy. Bạn ấy tên Hiro.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What nationality is he?",
+       "vi": "Bạn ấy là người nước nào?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "He's Japanese.",
+       "vi": "Bạn ấy là người Nhật.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "What's he like?",
+       "vi": "Bạn ấy là người thế nào?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "He's kind and clever.",
+       "vi": "Bạn ấy tốt bụng và thông minh.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "My pen pal is Canadian. She sends me postcards.",
+       "vi": "Bạn qua thư của mình là người Canada. Bạn ấy gửi bưu thiếp cho mình.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Cool! I send Hiro an email every week, Vy.",
+       "vi": "Hay quá! Tuần nào mình cũng gửi thư điện tử cho Hiro, Vy ạ.",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What nationality is Hiro?",
+     "promptVi": "Hiro là người nước nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Korean"
+      },
+      {
+       "text": "Japanese"
+      },
+      {
+       "text": "Chinese"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What's Hiro like?",
+     "promptVi": "Hiro là người thế nào?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Kind and clever."
+      },
+      {
+       "text": "Shy and quiet."
+      },
+      {
+       "text": "Funny and active."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What does Vy's pen pal send her?",
+     "promptVi": "Bạn qua thư của Vy gửi gì cho Vy?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Emails"
+      },
+      {
+       "text": "Souvenirs"
+      },
+      {
+       "text": "Postcards"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1113,6 +1301,56 @@
      "frame": "I can speak one foreign ___: English.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "Vietnamese",
+     "vi": "Mình là người ...",
+     "frame": "I'm ___.",
+     "accept": [
+      "Vietnamese",
+      "friendly",
+      "kind",
+      "funny"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "Vietnamese",
+     "vi": "Mình thích đồ ăn ...",
+     "frame": "I like ___ food.",
+     "accept": [
+      "Vietnamese",
+      "Japanese",
+      "Chinese",
+      "Korean",
+      "Thai",
+      "Italian"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "an email",
+     "vi": "Mình có thể gửi bạn mình ...",
+     "frame": "I can send my friend ___.",
+     "accept": [
+      "an email",
+      "a postcard",
+      "a souvenir",
+      "a photo"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

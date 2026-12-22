@@ -941,6 +941,192 @@
      "audio": "audio/s6.mp3",
      "say": "Merry Christmas and Happy New Year!",
      "promptVi": "Chúc: Giáng sinh vui vẻ và chúc mừng năm mới!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What will you do at the Mid-Autumn Festival?",
+     "promptVi": "Trung thu bạn sẽ làm gì?",
+     "say": "I'll carry a lantern.",
+     "accept": [
+      "I'll eat mooncakes.",
+      "I'll have a party.",
+      "I'll dress up."
+     ],
+     "frame": "I'll ___.",
+     "bank": [
+      "carry a lantern",
+      "eat mooncakes",
+      "have a party",
+      "dress up"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What will you do on Children's Day?",
+     "promptVi": "Ngày Thiếu nhi bạn sẽ làm gì?",
+     "say": "I'll have a party.",
+     "accept": [
+      "I'll open presents.",
+      "I'll play with my friends.",
+      "I'll visit my grandparents."
+     ],
+     "frame": "I'll ___.",
+     "bank": [
+      "have a party",
+      "open presents",
+      "play with my friends",
+      "visit my grandparents"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "My and Son",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Son, when is your birthday?",
+       "vi": "Sơn ơi, sinh nhật bạn khi nào?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's on the second of May, My.",
+       "vi": "Ngày mùng hai tháng Năm, My ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What will you do on your birthday?",
+       "vi": "Sinh nhật bạn sẽ làm gì?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "I'll have a party and open presents.",
+       "vi": "Mình sẽ tổ chức tiệc và mở quà.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "When is Christmas?",
+       "vi": "Giáng sinh là khi nào?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "It's on the twenty-fifth of December.",
+       "vi": "Ngày 25 tháng Mười Hai.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "I'll make a card for you, Son.",
+       "vi": "Mình sẽ làm thiệp cho bạn, Sơn.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Thank you! I'll give you flowers on Women's Day.",
+       "vi": "Cảm ơn! Ngày Phụ nữ mình sẽ tặng bạn hoa.",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "When is Son's birthday?",
+     "promptVi": "Sinh nhật Sơn khi nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The first of June."
+      },
+      {
+       "text": "The second of May."
+      },
+      {
+       "text": "The second of September."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What will Son do on his birthday?",
+     "promptVi": "Sinh nhật Sơn sẽ làm gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Have a party."
+      },
+      {
+       "text": "Carry a lantern."
+      },
+      {
+       "text": "Eat mooncakes."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What will My make for Son?",
+     "promptVi": "My sẽ làm gì cho Sơn?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A lantern."
+      },
+      {
+       "text": "A cake."
+      },
+      {
+       "text": "A card."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1144,6 +1330,55 @@
      "audio": "audio/w-halloween.mp3",
      "prompt": "Spell the word.",
      "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "Children's Day",
+     "vi": "Ngày đặc biệt mình thích nhất là ...",
+     "frame": "My favorite special day is ___.",
+     "accept": [
+      "Children's Day",
+      "Teachers' Day",
+      "Christmas",
+      "Halloween",
+      "the Mid-Autumn Festival"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "have a party",
+     "vi": "Sinh nhật mình sẽ ...",
+     "frame": "On my birthday, I'll ___.",
+     "accept": [
+      "have a party",
+      "open presents",
+      "dress up",
+      "make a wish"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "give flowers to my teacher",
+     "vi": "Ngày Nhà giáo, mình sẽ ...",
+     "frame": "On Teachers' Day, I'll ___.",
+     "accept": [
+      "give flowers to my teacher",
+      "make a card",
+      "sing a song",
+      "draw a picture"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

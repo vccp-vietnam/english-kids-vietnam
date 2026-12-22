@@ -944,6 +944,194 @@
      "audio": "audio/s6.mp3",
      "say": "Have a great summer!",
      "promptVi": "Chúc: Chúc bạn một mùa hè tuyệt vời!"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Where will you go this summer?",
+     "promptVi": "Hè này bạn sẽ đi đâu?",
+     "say": "I'll go to the seaside.",
+     "accept": [
+      "I'll go to the mountains.",
+      "I'll go to a water park.",
+      "I'll go to my hometown."
+     ],
+     "frame": "I'll go to ___.",
+     "bank": [
+      "the seaside",
+      "the mountains",
+      "a water park",
+      "my hometown"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What will you do this summer?",
+     "promptVi": "Hè này bạn sẽ làm gì?",
+     "say": "I'll learn to swim.",
+     "accept": [
+      "I'll go hiking.",
+      "I'll watch the sunrise.",
+      "I'll visit my grandparents.",
+      "I'll join a summer camp."
+     ],
+     "frame": "I'll ___.",
+     "bank": [
+      "learn to swim",
+      "go hiking",
+      "watch the sunrise",
+      "visit my grandparents",
+      "join a summer camp"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Diep and Hai",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hai, where will you go this summer?",
+       "vi": "Hải ơi, hè này bạn sẽ đi đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I'll go to the seaside, Diep.",
+       "vi": "Mình sẽ đi biển, Diệp ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What will you do there?",
+       "vi": "Bạn sẽ làm gì ở đó?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "I'll go snorkeling and have a barbecue.",
+       "vi": "Mình sẽ lặn ống thở và ăn tiệc nướng.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I'll go to my hometown next month.",
+       "vi": "Tháng sau mình sẽ về quê.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Will you go to the water park?",
+       "vi": "Bạn có đi công viên nước không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "No, I won't. I'll learn to swim.",
+       "vi": "Không. Mình sẽ học bơi.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Good luck, Diep!",
+       "vi": "Chúc may mắn, Diệp!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where will Hai go this summer?",
+     "promptVi": "Hè này Hải đi đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "To the seaside."
+      },
+      {
+       "text": "To the mountains."
+      },
+      {
+       "text": "To a theme park."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What will Hai do there?",
+     "promptVi": "Hải sẽ làm gì ở đó?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Go hiking."
+      },
+      {
+       "text": "Join a summer camp."
+      },
+      {
+       "text": "Go snorkeling."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What will Diep do?",
+     "promptVi": "Diệp sẽ làm gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Watch the sunrise."
+      },
+      {
+       "text": "Learn to swim."
+      },
+      {
+       "text": "Build sandcastles."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1191,6 +1379,56 @@
      "frame": "I can see birds far away with my ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "the seaside",
+     "vi": "Hè này, mình sẽ đến ...",
+     "frame": "This summer, I'll go to ___.",
+     "accept": [
+      "the seaside",
+      "the mountains",
+      "a water park",
+      "a theme park",
+      "my hometown"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "learn to swim",
+     "vi": "Hè này mình sẽ ...",
+     "frame": "I'll ___ this summer.",
+     "accept": [
+      "learn to swim",
+      "build sandcastles",
+      "go hiking",
+      "join a summer camp",
+      "have a barbecue"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "swim goggles",
+     "vi": "Mình sẽ xếp ... vào va li",
+     "frame": "I'll pack my ___ in my suitcase.",
+     "accept": [
+      "swim goggles",
+      "life jacket",
+      "sleeping bag",
+      "binoculars"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

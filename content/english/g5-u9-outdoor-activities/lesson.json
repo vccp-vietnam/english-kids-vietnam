@@ -926,6 +926,194 @@
      "audio": "audio/s6.mp3",
      "say": "We went to the beach last weekend.",
      "promptVi": "Nói: Cuối tuần trước bọn mình đi biển"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What did you do last weekend?",
+     "promptVi": "Cuối tuần trước bạn làm gì?",
+     "say": "I played soccer.",
+     "accept": [
+      "I rode a bike.",
+      "I planted a tree.",
+      "I flew a kite.",
+      "I went hiking."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "played soccer",
+      "rode a bike",
+      "planted a tree",
+      "flew a kite",
+      "went hiking"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Where did you go last summer?",
+     "promptVi": "Hè trước bạn đi đâu?",
+     "say": "I went to the beach.",
+     "accept": [
+      "I went camping.",
+      "I went hiking.",
+      "I went to my hometown."
+     ],
+     "frame": "I went ___.",
+     "bank": [
+      "to the beach",
+      "camping",
+      "hiking",
+      "to my hometown"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "An and Phong",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hi, Phong! What did you do last Sunday?",
+       "vi": "Chào Phong! Chủ nhật tuần trước bạn làm gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Hi, An! I went camping with my dad.",
+       "vi": "Chào An! Mình đi cắm trại với bố.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Did you go sailing?",
+       "vi": "Bạn có đi thuyền buồm không?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "No, I didn't. I ran a race.",
+       "vi": "Không. Mình chạy đua.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I played badminton yesterday.",
+       "vi": "Hôm qua mình chơi cầu lông.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Did you ride a bike too?",
+       "vi": "Bạn cũng đạp xe chứ?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Yes, I did. I rode a bike this morning.",
+       "vi": "Có. Sáng nay mình đạp xe.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "That sounds fun, An!",
+       "vi": "Nghe vui đấy, An!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What did Phong do last Sunday?",
+     "promptVi": "Chủ nhật trước Phong làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "He went camping."
+      },
+      {
+       "text": "He went hiking."
+      },
+      {
+       "text": "He went sailing."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Did Phong go sailing?",
+     "promptVi": "Phong có đi thuyền buồm không?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Yes, he did."
+      },
+      {
+       "text": "No, he didn't."
+      },
+      {
+       "text": "Yes, with An."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "When did An ride a bike?",
+     "promptVi": "An đạp xe khi nào?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Yesterday."
+      },
+      {
+       "text": "Last Sunday."
+      },
+      {
+       "text": "This morning."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1107,6 +1295,56 @@
      "audio": "audio/w-yesterday.mp3",
      "prompt": "Spell the word.",
      "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "rode a bike",
+     "vi": "Cuối tuần trước, mình đã ...",
+     "frame": "Last weekend, I ___.",
+     "accept": [
+      "rode a bike",
+      "flew a kite",
+      "played soccer",
+      "played badminton",
+      "went to the beach",
+      "had a picnic"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "soccer",
+     "vi": "Chủ nhật trước mình chơi ...",
+     "frame": "I played ___ last Sunday.",
+     "accept": [
+      "soccer",
+      "tennis",
+      "volleyball",
+      "badminton"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "yesterday",
+     "vi": "Mình thả diều ...",
+     "frame": "I flew a kite ___.",
+     "accept": [
+      "yesterday",
+      "last weekend",
+      "last Sunday",
+      "two days ago"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

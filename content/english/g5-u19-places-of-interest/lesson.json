@@ -937,6 +937,196 @@
      "audio": "audio/s6.mp3",
      "say": "Sure! It's a famous place.",
      "promptVi": "Trả lời: Được chứ! Đó là nơi nổi tiếng"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Which place would you like to visit?",
+     "promptVi": "Bạn muốn thăm nơi nào?",
+     "say": "I'd like to visit Ha Long Bay.",
+     "accept": [
+      "I'd like to visit Hoi An.",
+      "I'd like to visit Sa Pa.",
+      "I'd like to visit Phong Nha Cave.",
+      "I'd like to visit the Mekong Delta."
+     ],
+     "frame": "I'd like to visit ___.",
+     "bank": [
+      "Ha Long Bay",
+      "Hoi An",
+      "Sa Pa",
+      "Phong Nha Cave",
+      "the Mekong Delta"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What's your hometown like?",
+     "promptVi": "Quê bạn thế nào?",
+     "say": "It's beautiful.",
+     "accept": [
+      "It's peaceful.",
+      "It's famous.",
+      "It's crowded.",
+      "It's colorful."
+     ],
+     "frame": "It's ___.",
+     "bank": [
+      "beautiful",
+      "peaceful",
+      "famous",
+      "crowded",
+      "colorful"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Tram and Loc",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Loc, which place would you like to visit?",
+       "vi": "Lộc ơi, bạn muốn đến thăm nơi nào?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I'd like to visit Sa Pa, Tram.",
+       "vi": "Mình muốn thăm Sa Pa, Trâm ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What's Sa Pa like?",
+       "vi": "Sa Pa thế nào?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "It's cool and beautiful.",
+       "vi": "Ở đó mát mẻ và đẹp.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I'd like to visit Hue.",
+       "vi": "Mình muốn thăm Huế.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Is Hue ancient?",
+       "vi": "Huế có cổ kính không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Yes, it is. It has a famous citadel.",
+       "vi": "Có. Ở đó có kinh thành nổi tiếng.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Let's ask our parents, Tram!",
+       "vi": "Mình hỏi bố mẹ nhé, Trâm!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Which place would Loc like to visit?",
+     "promptVi": "Lộc muốn thăm nơi nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Hoi An."
+      },
+      {
+       "text": "Sa Pa."
+      },
+      {
+       "text": "Ha Noi."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What's Sa Pa like?",
+     "promptVi": "Sa Pa thế nào?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Cool and beautiful."
+      },
+      {
+       "text": "Hot and crowded."
+      },
+      {
+       "text": "Old and noisy."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What does Hue have?",
+     "promptVi": "Huế có gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A big waterfall."
+      },
+      {
+       "text": "Rice terraces."
+      },
+      {
+       "text": "A famous citadel."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1195,6 +1385,57 @@
      "frame": "A ___ visits many places and takes photos.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "Ha Long Bay",
+     "vi": "Mình muốn thăm ...",
+     "frame": "I'd like to visit ___.",
+     "accept": [
+      "Ha Long Bay",
+      "Hoi An",
+      "Hue",
+      "Sa Pa",
+      "Ha Noi"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "temple",
+     "vi": "Mình muốn ngắm ...",
+     "frame": "I'd like to see a ___.",
+     "accept": [
+      "temple",
+      "bridge",
+      "citadel",
+      "waterfall"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "beautiful",
+     "vi": "Quê mình ...",
+     "frame": "My hometown is ___.",
+     "accept": [
+      "beautiful",
+      "ancient",
+      "famous",
+      "peaceful",
+      "colorful",
+      "crowded"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

@@ -919,6 +919,194 @@
      "audio": "audio/s6.mp3",
      "say": "We painted the fence and raked leaves.",
      "promptVi": "Trả lời: Bọn mình sơn hàng rào và cào lá"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What did your family do last weekend?",
+     "promptVi": "Cuối tuần trước nhà bạn làm gì?",
+     "say": "We cleaned the house.",
+     "accept": [
+      "We made dumplings.",
+      "We went to the market.",
+      "We watched a movie.",
+      "We went to a wedding."
+     ],
+     "frame": "We ___.",
+     "bank": [
+      "cleaned the house",
+      "made dumplings",
+      "went to the market",
+      "watched a movie",
+      "went to a wedding"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What did you do last night?",
+     "promptVi": "Tối qua bạn làm gì?",
+     "say": "I watched a movie.",
+     "accept": [
+      "I cleaned the house.",
+      "I squeezed oranges.",
+      "I cooked with my mom."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "watched a movie",
+      "cleaned the house",
+      "squeezed oranges",
+      "cooked with my mom"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Ngoc and Kien",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Kien, what did your family do last weekend?",
+       "vi": "Kiên ơi, cuối tuần trước nhà bạn làm gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "We painted the fence on Saturday, Ngoc.",
+       "vi": "Thứ Bảy nhà mình sơn hàng rào, Ngọc ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What did you do on Sunday?",
+       "vi": "Chủ nhật bạn làm gì?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "We went to a concert in the evening.",
+       "vi": "Buổi tối nhà mình đi xem hòa nhạc.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I visited my grandparents.",
+       "vi": "Mình đi thăm ông bà.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "What did you do with your grandpa?",
+       "vi": "Bạn làm gì với ông?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "We raked leaves together.",
+       "vi": "Ông cháu mình cùng cào lá.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "That's nice!",
+       "vi": "Hay quá!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What did Kien's family do on Saturday?",
+     "promptVi": "Thứ Bảy nhà Kiên làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "They mowed the lawn."
+      },
+      {
+       "text": "They painted the fence."
+      },
+      {
+       "text": "They went to a wedding."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Where did they go on Sunday evening?",
+     "promptVi": "Tối Chủ nhật họ đi đâu?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "To a concert."
+      },
+      {
+       "text": "To the market."
+      },
+      {
+       "text": "To the cinema."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What did Ngoc do with her grandpa?",
+     "promptVi": "Ngọc làm gì với ông?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "They made soup."
+      },
+      {
+       "text": "They fixed a bike."
+      },
+      {
+       "text": "They raked leaves."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1111,6 +1299,56 @@
      "audio": "audio/w-together.mp3",
      "prompt": "Spell the word.",
      "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "cleaned the house",
+     "vi": "Cuối tuần trước, nhà mình đã ...",
+     "frame": "Last weekend, my family ___.",
+     "accept": [
+      "cleaned the house",
+      "watched a movie",
+      "went to the market",
+      "made dumplings",
+      "visited my grandparents"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "on Saturday",
+     "vi": "Nhà mình dọn nhà ...",
+     "frame": "We cleaned the house ___.",
+     "accept": [
+      "on Saturday",
+      "on Sunday",
+      "in the evening",
+      "last night"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "cooked",
+     "vi": "Mình đã ... với mẹ",
+     "frame": "I ___ with my mom.",
+     "accept": [
+      "cooked",
+      "made soup",
+      "baked a pie",
+      "squeezed oranges",
+      "watched a movie"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

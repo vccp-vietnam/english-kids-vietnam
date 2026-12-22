@@ -953,6 +953,198 @@
      "audio": "audio/s6.mp3",
      "say": "I'd like to be a tour guide.",
      "promptVi": "Nói: Mình muốn làm hướng dẫn viên du lịch"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What would you like to be in the future?",
+     "promptVi": "Sau này bạn muốn làm nghề gì?",
+     "say": "I'd like to be a lawyer.",
+     "accept": [
+      "I'd like to be a reporter.",
+      "I'd like to be a dancer.",
+      "I'd like to be a detective.",
+      "I'd like to be an athlete.",
+      "I'd like to be an artist."
+     ],
+     "frame": "I'd like to be ___.",
+     "bank": [
+      "a lawyer",
+      "a reporter",
+      "a dancer",
+      "a detective",
+      "an athlete",
+      "an artist"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "Why would you like to do that job?",
+     "promptVi": "Sao bạn muốn làm nghề đó?",
+     "say": "Because I'd like to help people.",
+     "accept": [
+      "Because I'd like to save people.",
+      "Because I'd like to grow flowers.",
+      "Because I'd like to invent things.",
+      "Because I'd like to make people smile."
+     ],
+     "frame": "Because I'd like to ___.",
+     "bank": [
+      "help people",
+      "save people",
+      "grow flowers",
+      "invent things",
+      "make people smile"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Ha and Quan",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Quan, what would you like to be in the future?",
+       "vi": "Quân, sau này bạn muốn làm nghề gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I'd like to be a pilot, Ha.",
+       "vi": "Mình muốn làm phi công, Hà ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Why would you like to be a pilot?",
+       "vi": "Sao bạn muốn làm phi công?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Because I'd like to fly planes. What about you?",
+       "vi": "Vì mình muốn lái máy bay. Còn bạn?",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I'd like to be a gardener.",
+       "vi": "Mình muốn làm người làm vườn.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Why would you like to be a gardener?",
+       "vi": "Sao bạn muốn làm người làm vườn?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Because I'd like to grow flowers.",
+       "vi": "Vì mình muốn trồng hoa.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "That's a great job!",
+       "vi": "Đó là một nghề tuyệt vời!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What would Quan like to be?",
+     "promptVi": "Quân muốn làm nghề gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A sailor."
+      },
+      {
+       "text": "A pilot."
+      },
+      {
+       "text": "A writer."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What would Ha like to be?",
+     "promptVi": "Hà muốn làm nghề gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A gardener."
+      },
+      {
+       "text": "A dancer."
+      },
+      {
+       "text": "A designer."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "Why would Ha like to do that job?",
+     "promptVi": "Vì sao Hà muốn làm nghề đó?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "To save people."
+      },
+      {
+       "text": "To fly planes."
+      },
+      {
+       "text": "To grow flowers."
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -1222,6 +1414,59 @@
      "frame": "A ___ grows flowers and trees.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "a pilot",
+     "vi": "Mình muốn làm ...",
+     "frame": "I'd like to be ___.",
+     "accept": [
+      "a pilot",
+      "a scientist",
+      "a writer",
+      "an artist",
+      "an architect",
+      "a firefighter"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "help people",
+     "vi": "Mình muốn ...",
+     "frame": "I'd like to ___.",
+     "accept": [
+      "help people",
+      "save people",
+      "grow flowers",
+      "invent things",
+      "fly planes",
+      "make people smile"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "a pilot",
+     "vi": "Nghề mơ ước của mình là ...",
+     "frame": "My dream job is ___.",
+     "accept": [
+      "a pilot",
+      "a scientist",
+      "a designer",
+      "a musician",
+      "a programmer"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },

@@ -949,6 +949,196 @@
      "audio": "audio/s6.mp3",
      "say": "We tasted honey in the afternoon.",
      "promptVi": "Nói: Buổi chiều bọn mình nếm mật ong"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Where did you go on your last school trip?",
+     "promptVi": "Chuyến dã ngoại trước bạn đi đâu?",
+     "say": "We went to a farm.",
+     "accept": [
+      "We went to a pagoda.",
+      "We went to a factory.",
+      "We went to a history museum.",
+      "We went to an aquarium."
+     ],
+     "frame": "We went to ___.",
+     "bank": [
+      "a farm",
+      "a pagoda",
+      "a factory",
+      "a history museum",
+      "an aquarium"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "How was your school trip?",
+     "promptVi": "Chuyến đi của bạn thế nào?",
+     "say": "It was amazing.",
+     "accept": [
+      "It was fun.",
+      "It was interesting.",
+      "It was tiring.",
+      "It was noisy."
+     ],
+     "frame": "It was ___.",
+     "bank": [
+      "amazing",
+      "fun",
+      "interesting",
+      "tiring",
+      "noisy"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Trang and Hung",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Hung, where did you go last Friday?",
+       "vi": "Hùng ơi, thứ Sáu tuần trước bạn đi đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "We went to the botanical garden, Trang.",
+       "vi": "Bọn mình đến vườn bách thảo, Trang ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What did you do there?",
+       "vi": "Các bạn làm gì ở đó?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "We saw many flowers. It was amazing!",
+       "vi": "Bọn mình ngắm nhiều hoa. Thật tuyệt!",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "My class went to a farm.",
+       "vi": "Lớp mình đi nông trại.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Did you ride a tractor?",
+       "vi": "Bạn có đi máy kéo không?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Yes, I did. I tasted honey, too.",
+       "vi": "Có. Mình còn nếm mật ong nữa.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "Yummy! Was it delicious?",
+       "vi": "Ngon quá! Có ngon không?",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where did Hung go?",
+     "promptVi": "Hùng đã đi đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "To a pagoda."
+      },
+      {
+       "text": "To a factory."
+      },
+      {
+       "text": "To the botanical garden."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Where did Trang's class go?",
+     "promptVi": "Lớp Trang đi đâu?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "To a farm."
+      },
+      {
+       "text": "To an aquarium."
+      },
+      {
+       "text": "To a science center."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What did Trang taste?",
+     "promptVi": "Trang đã nếm gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Eggs."
+      },
+      {
+       "text": "Honey."
+      },
+      {
+       "text": "Milk."
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -1218,6 +1408,59 @@
      "frame": "The honey was ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "aquarium",
+     "vi": "Bọn mình đã đến ...",
+     "frame": "We went to the ___.",
+     "accept": [
+      "aquarium",
+      "botanical garden",
+      "science center",
+      "farm",
+      "history museum",
+      "pagoda"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "amazing",
+     "vi": "Chuyến đi thật ...",
+     "frame": "The school trip was ___.",
+     "accept": [
+      "amazing",
+      "scary",
+      "noisy",
+      "tiring",
+      "fun"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "saw sharks",
+     "vi": "Trong chuyến đi, mình đã ...",
+     "frame": "On my school trip, I ___.",
+     "accept": [
+      "saw sharks",
+      "milked a cow",
+      "collected eggs",
+      "rode a tractor",
+      "made a lantern",
+      "tasted honey"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
