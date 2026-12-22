@@ -2,22 +2,22 @@
 .ph h2 { font: 800 28px var(--font-title); }
 .ph .stage { padding: 14px; border-radius: 24px; display: flex; flex-direction: column; gap: 10px; }
 .ph .stage.lock { opacity: .55; }
-.ph .stage .sounds { font: 800 22px var(--font-title); letter-spacing: 2px; color: var(--glow); }
+.ph .stage .sounds { font: 800 22px var(--font-title); letter-spacing: 2px; color: var(--glow-ink); }
 .ph .letters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
-.ph .lt { min-height: 92px; border-radius: 22px; border: 2px solid var(--glass-line); background: rgba(255,255,255,.06); color: var(--text); font: 800 56px/1 var(--font-title); cursor: pointer; position: relative; }
+.ph .lt { min-height: 92px; border-radius: 22px; border: 2px solid var(--glass-line); background: var(--card); color: var(--text); font: 800 56px/1 var(--font-title); cursor: pointer; position: relative; }
 .ph .lt small { position: absolute; right: 8px; bottom: 6px; font-size: 14px; }
-.ph .big { font: 800 150px/1 var(--font-title); text-align: center; color: var(--glow); text-shadow: 0 0 28px rgba(125,249,255,.55); cursor: pointer; user-select: none; }
+.ph .big { font: 800 150px/1 var(--font-title); text-align: center; color: var(--glow-ink); cursor: pointer; user-select: none; }
 .ph .pic { font-size: 96px; text-align: center; }
 .ph .cap { text-align: center; font: 700 26px var(--font-title); }
 .ph .tip { text-align: center; font: 400 14px var(--font-body); color: var(--muted); }
 .ph .tiles { display: flex; justify-content: center; gap: 12px; }
-.ph .tile { width: 84px; height: 96px; border-radius: 20px; border: 2px solid var(--glass-line); background: rgba(255,255,255,.08); color: var(--text); font: 800 56px/1 var(--font-title); cursor: pointer; transition: transform .2s; }
-.ph .tile.lit { border-color: var(--star); box-shadow: 0 0 22px rgba(255,214,107,.7); transform: scale(1.12); }
+.ph .tile { width: 84px; height: 96px; border-radius: 20px; border: 2px solid var(--glass-line); background: var(--card); color: var(--text); font: 800 56px/1 var(--font-title); cursor: pointer; transition: transform .2s; }
+.ph .tile.lit { border-color: var(--star); box-shadow: 0 3px 0 var(--shade); transform: scale(1.12); }
 .ph .tiles.merged .tile { margin: 0 -6px; border-radius: 14px; }
-.trace svg { width: min(78vw, 320px); height: min(78vw, 320px); display: block; margin: 0 auto; border-radius: 28px; background: rgba(255,255,255,.06); border: 2px solid var(--glass-line); }
-.trace .tl { stroke: rgba(255,255,255,.18); stroke-width: .6; stroke-dasharray: 2 2; }
-.trace .ghost { fill: none; stroke: rgba(255,255,255,.2); stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
-.trace .ghost.done { stroke: rgba(182,255,107,.35); }
+.trace svg { width: min(78vw, 320px); height: min(78vw, 320px); display: block; margin: 0 auto; border-radius: 28px; background: var(--card); border: 2px solid var(--glass-line); }
+.trace .tl { stroke: #b9d3df; stroke-width: .6; stroke-dasharray: 2 2; }
+.trace .ghost { fill: none; stroke: #dbe7ec; stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
+.trace .ghost.done { stroke: rgba(90, 168, 74, .35); }
 .trace .guide { fill: none; stroke: var(--star); stroke-width: 2; stroke-dasharray: 3 4; stroke-linecap: round; }
 .trace .ink { fill: none; stroke: var(--lime); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
 .trace .pen { fill: var(--star); filter: drop-shadow(0 0 4px var(--star)); }

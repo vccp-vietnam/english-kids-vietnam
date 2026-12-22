@@ -39,7 +39,7 @@ export const LEVELS = [
   { n: 7, days: 100, icon: '🌟', en: 'Legend', vi: 'Huyền thoại' },
 ] as const;
 
-export const TIERS = { 1: { en: 'Bronze', vi: 'Đồng', color: '#E0A070' }, 2: { en: 'Silver', vi: 'Bạc', color: '#C8D6E8' }, 3: { en: 'Gold', vi: 'Vàng', color: '#FFD66B' }, 4: { en: 'Diamond', vi: 'Kim cương', color: '#7DF9FF' }, 5: { en: 'Legend', vi: 'Huyền thoại', color: '#FF7BE5' } } as const;
+export const TIERS = { 1: { en: 'Bronze', vi: 'Đồng', color: '#a35a22' }, 2: { en: 'Silver', vi: 'Bạc', color: '#56708f' }, 3: { en: 'Gold', vi: 'Vàng', color: '#8a5a00' }, 4: { en: 'Diamond', vi: 'Kim cương', color: '#1c5f96' }, 5: { en: 'Legend', vi: 'Huyền thoại', color: '#b3305c' } } as const;
 
 /** Quà trong tủ: giá tăng dần, bậc cao cần cấp chăm chỉ cao. */
 export const GIFTS: Gift[] = [

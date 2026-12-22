@@ -75,7 +75,7 @@ export function ReviewPlayer(p: { child: Child; grade: Grade; k: number; onExit:
   if (!go)
     return (
       <div class="play">
-        <div class="play-top"><button class="xbtn" aria-label="Quay lại" onClick={p.onExit}>←</button><h2 style={{ flex: 1, fontSize: '24px', color: 'var(--glow)' }}>🎁 Review {p.k}</h2></div>
+        <div class="play-top"><button class="xbtn" aria-label="Quay lại" onClick={p.onExit}>←</button><h2 style={{ flex: 1, fontSize: '24px', color: 'var(--glow-ink)' }}>🎁 Review {p.k}</h2></div>
         <div class="glass" style={{ padding: '20px', borderRadius: '24px', textAlign: 'center' }}>
           <img class="mascot" src={`${base}img/pu.svg`} alt="" />
           <h3 style={{ margin: '6px 0' }}>Treasure chest! Let's review.</h3>

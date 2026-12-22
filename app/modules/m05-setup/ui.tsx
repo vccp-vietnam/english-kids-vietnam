@@ -102,7 +102,7 @@ export function SetupWizard(props: { onDone: () => void }) {
         <div class="stepn">Bước 3 / {N}</div>
         <h2>Mã khôi phục</h2>
         <p>Nếu quên PIN, nhập mã này để đặt PIN mới. Bố mẹ chép ra giấy hoặc chụp màn hình và cất kỹ.</p>
-        <p class="kick" style={{ color: 'var(--star)' }}>Mã của gia đình</p>
+        <p class="kick" style={{ color: 'var(--star-ink)' }}>Mã của gia đình</p>
         <div class="code">{code}</div>
         <button class="btn ghost" onClick={() => navigator.clipboard?.writeText(code).then(() => setCopied(true), () => {})}>{copied ? '✓ Đã sao chép' : 'Sao chép mã'}</button>
         <label class="check"><input type="checkbox" checked={saved} onChange={(e) => setSaved((e.target as HTMLInputElement).checked)} /> <span>Tôi đã cất mã khôi phục ở nơi an toàn</span></label>

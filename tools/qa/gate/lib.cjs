@@ -133,6 +133,7 @@ async function setup(p, url, { grade, name = 'Su', tap, mic = true } = {}) {
 async function closeHello(p) {
   const later = p.getByRole('button', { name: 'Later · Để sau' });
   if (await later.waitFor({ timeout: 3000 }).then(() => true, () => false)) await later.click({ timeout: 3000 });
+  await p.locator('.install-nudge .ghost').click({ timeout: 1000 }).catch(() => {}); // thẻ nhắc cài app cũng che bản đồ
 }
 /** Làm hết bài xếp lớp tới khi thấy bản đồ. */
 async function toMap(p) {
@@ -152,7 +153,7 @@ async function stepAct(p) {
     return 'match';
   }
   if ((await p.locator('.opt.sel').count()) && (await p.locator('.bins .bin:visible').count())) { const bn = p.locator('.bins .bin:visible'); await bn.nth(Math.floor(Math.random() * (await bn.count()))).click({ timeout: 800 }).catch(() => {}); return 'bin'; }
-  const sel = ['.opt.hint:visible', '.opts button:not(.done):visible', '.pool button:visible', '.bins .bin:visible', '.keypad button:visible', '.opt:not(.done):visible', 'button.choice:visible', '.btn.lime:visible', '.mic-skip:visible', 'button:has-text("Skip"):visible', 'button:has-text("Bỏ qua"):visible', 'button.btn:has-text("➜"):visible', 'button.btn:has-text("Continue"):visible', 'button.btn:has-text("Next"):visible', 'button.btn.pink:visible'];
+  const sel = ['.opt.hint:visible', '.chip.hint:visible', '.opts button:not(.done):visible', '.pool button:visible', '.bins .bin:visible', '.keypad button:visible', '.opt:not(.done):visible', 'button.choice:visible', '.btn.lime:visible', '.mic-skip:visible', 'button:has-text("Skip"):visible', 'button:has-text("Bỏ qua"):visible', 'button.btn:has-text("➜"):visible', 'button.btn:has-text("Continue"):visible', 'button.btn:has-text("Next"):visible', 'button.btn.pink:visible'];
   for (const s of sel) { const l = p.locator(s); const n = await l.count(); if (n) { const i = s.includes('opts') || s.includes('pool') ? Math.floor(Math.random() * n) : 0; await l.nth(i).click({ timeout: 800 }).catch(() => {}); return s; } }
   return null;
 }

@@ -3,7 +3,7 @@ import { useEffect, useState } from 'preact/hooks';
 import { sfx, stopClip } from '../m02-audio';
 import { getGifts } from '../m17-gifts/gifts';
 import { listProgress } from '../m06-games/progress';
-import { unitsOf } from '../m10-unit/units';
+import { currentUnit } from '../m10-unit/units';
 import { TOPICS } from '../m09-kinder/data';
 import type { Child, Grade } from '../m07-profiles';
 import { say, stopVoice, warm } from './voice';
@@ -16,19 +16,17 @@ let greeted = '';
 export const partOfDay = (h: number): 'morning' | 'afternoon' | 'evening' => (h < 12 ? 'morning' : h < 18 ? 'afternoon' : 'evening');
 const dayDiff = (a: string, b: Date) => Math.round((b.getTime() - Date.parse(a + 'T00:00:00')) / 86_400_000);
 
-/** Unit đang dở: Unit đầu tiên của lớp bé có bài mà chưa có sao. Mầm non chưa có Unit → null. */
-export async function nextUnit(c: Child): Promise<{ n: number; title: string; pack: string; grade: Grade; clip?: string } | null> {
+/** Unit đang dở (xem currentUnit). Mầm non chưa có Unit → null. */
+export async function nextUnit(c: Child): Promise<{ n: number; title: string; pack: string; grade: Grade; emoji?: string; clip?: string } | null> {
   const g = (c.grade ?? c.level) as Grade;
   if (g === 'k') { // Mầm non: chủ đề đầu tiên chưa học
     const seen = new Set((await listProgress(c.id)).map((p) => p.lessonId));
     const ts = TOPICS.filter((t) => t.pack);
     const t = ts.find((x) => !seen.has(x.pack!)) ?? ts[0];
-    return t ? { n: 0, title: t.en, pack: t.pack!, grade: 'k', clip: `u-k-${t.id}` } : null;
+    return t ? { n: 0, title: t.en, pack: t.pack!, grade: 'k', emoji: t.emoji, clip: `u-k-${t.id}` } : null;
   }
-  const done = new Set((await listProgress(c.id)).filter((p) => p.stars > 0).map((p) => p.lessonId));
-  const us = unitsOf(g).filter((u) => u.pack);
-  const u = us.find((x) => !done.has(x.pack!)) ?? us[us.length - 1];
-  return u ? { n: u.n, title: u.title, pack: u.pack!, grade: g } : null;
+  const u = currentUnit(g, await listProgress(c.id));
+  return u ? { n: u.n, title: u.title, pack: u.pack!, grade: g, emoji: u.emoji } : null;
 }
 
 export function Hello(p: { child: Child; onGo: (route: string) => void }) {

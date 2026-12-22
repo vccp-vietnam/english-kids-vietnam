@@ -8,7 +8,7 @@ export function Labs() {
   return (
     <main style={{ maxWidth: '520px', margin: '0 auto', padding: '32px 20px', textAlign: 'center' }}>
       <img src={`${base}img/pu.svg`} width={110} height={110} alt="Pu" />
-      <h1 style={{ fontSize: '30px', color: 'var(--glow)' }}>Trang thử module</h1>
+      <h1 style={{ fontSize: '30px', color: 'var(--glow-ink)' }}>Trang thử module</h1>
       <div class="glass" style={{ padding: '18px', marginTop: '16px', textAlign: 'left' }}>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
           {LABS.map(([code, name]) => (
@@ -16,7 +16,7 @@ export function Labs() {
           ))}
         </div>
       </div>
-      <p><a href="#/" style={{ color: 'var(--glow)' }}>← Vào app</a></p>
+      <p><a href="#/" style={{ color: 'var(--glow-ink)' }}>← Vào app</a></p>
       <p style={{ color: 'var(--muted)', fontSize: '13px' }}>v{APP_VERSION}</p>
     </main>
   );
