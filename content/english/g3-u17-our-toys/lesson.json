@@ -862,6 +862,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Peter's toys",
+     "img": "🧸",
+     "sentences": [
+      {
+       "text": "I'm Peter.",
+       "vi": "Mình là Peter.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I have a robot and two cars.",
+       "vi": "Mình có một rô-bốt và hai ô tô.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I have a kite, too.",
+       "vi": "Mình cũng có một con diều.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My sister has a doll.",
+       "vi": "Em gái mình có một con búp bê.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "She has a teddy bear.",
+       "vi": "Em ấy có một con gấu bông.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My brother has a big train.",
+       "vi": "Anh trai mình có một tàu hỏa to.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Peter.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have a robot and two cars.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have a kite, too.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My sister has a doll.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "She has a teddy bear.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My brother has a big train.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "How many cars does Peter have?",
+     "promptVi": "Peter có mấy ô tô?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Peter. I have a robot and two cars. I have a kite, too. My sister has a doll. She has a teddy bear. My brother has a big train.",
+     "choices": [
+      {
+       "text": "two"
+      },
+      {
+       "text": "three"
+      },
+      {
+       "text": "one"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who has a doll?",
+     "promptVi": "Ai có búp bê?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Peter. I have a robot and two cars. I have a kite, too. My sister has a doll. She has a teddy bear. My brother has a big train.",
+     "choices": [
+      {
+       "text": "Peter"
+      },
+      {
+       "text": "Peter's brother"
+      },
+      {
+       "text": "Peter's sister"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does Peter's brother have?",
+     "promptVi": "Anh trai Peter có gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Peter. I have a robot and two cars. I have a kite, too. My sister has a doll. She has a teddy bear. My brother has a big train.",
+     "choices": [
+      {
+       "text": "A robot"
+      },
+      {
+       "text": "A train"
+      },
+      {
+       "text": "A kite"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-robot",
+     "type": "write",
+     "mode": "letters",
+     "word": "robot",
+     "vi": "rô-bốt",
+     "img": "🤖",
+     "audio": "audio/w-robot.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-kite",
+     "type": "write",
+     "mode": "letters",
+     "word": "kite",
+     "vi": "con diều",
+     "img": "🪁",
+     "audio": "audio/w-kite.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-car",
+     "type": "write",
+     "mode": "letters",
+     "word": "car",
+     "vi": "ô tô",
+     "img": "🚗",
+     "audio": "audio/w-car.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-doll",
+     "type": "write",
+     "mode": "type",
+     "word": "doll",
+     "vi": "búp bê",
+     "img": "🎎",
+     "audio": "audio/w-doll.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-train",
+     "type": "write",
+     "mode": "type",
+     "word": "train",
+     "vi": "tàu hỏa",
+     "img": "🚆",
+     "audio": "audio/w-train.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-ball",
+     "type": "write",
+     "mode": "type",
+     "word": "ball",
+     "vi": "quả bóng",
+     "img": "⚽",
+     "audio": "audio/w-ball.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "rocket",
+     "vi": "tên lửa",
+     "img": "🚀",
+     "frame": "I have a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "ship",
+     "vi": "con tàu",
+     "img": "🚢",
+     "frame": "Does she have a ___?",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "plane",
+     "vi": "máy bay",
+     "img": "✈️",
+     "frame": "He has a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

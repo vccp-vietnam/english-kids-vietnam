@@ -836,6 +836,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Ben's week",
+     "img": "📅",
+     "sentences": [
+      {
+       "text": "Hello, I'm Ben.",
+       "vi": "Xin chào, mình là Ben.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I have Math on Monday.",
+       "vi": "Thứ Hai mình học Toán.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I have Science on Tuesday.",
+       "vi": "Thứ Ba mình học Khoa học.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "On Friday, we have Art.",
+       "vi": "Thứ Sáu, bọn mình học Mỹ thuật.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "On Saturday, I play badminton.",
+       "vi": "Thứ Bảy, mình chơi cầu lông.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "On Sunday, I visit my grandparents.",
+       "vi": "Chủ nhật, mình thăm ông bà.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Ben.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have Math on Monday.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have Science on Tuesday.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "On Friday, we have Art.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "On Saturday, I play badminton.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "On Sunday, I visit my grandparents.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "When does Ben have Math?",
+     "promptVi": "Khi nào Ben học Toán?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Ben. I have Math on Monday. I have Science on Tuesday. On Friday, we have Art. On Saturday, I play badminton. On Sunday, I visit my grandparents.",
+     "choices": [
+      {
+       "text": "On Monday."
+      },
+      {
+       "text": "On Tuesday."
+      },
+      {
+       "text": "On Friday."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What subject does Ben have on Friday?",
+     "promptVi": "Thứ Sáu Ben học môn gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Ben. I have Math on Monday. I have Science on Tuesday. On Friday, we have Art. On Saturday, I play badminton. On Sunday, I visit my grandparents.",
+     "choices": [
+      {
+       "text": "Science"
+      },
+      {
+       "text": "Math"
+      },
+      {
+       "text": "Art"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does Ben do on Saturday?",
+     "promptVi": "Thứ Bảy Ben làm gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Ben. I have Math on Monday. I have Science on Tuesday. On Friday, we have Art. On Saturday, I play badminton. On Sunday, I visit my grandparents.",
+     "choices": [
+      {
+       "text": "He visits his grandparents."
+      },
+      {
+       "text": "He plays badminton."
+      },
+      {
+       "text": "He goes shopping."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-monday",
+     "type": "write",
+     "mode": "letters",
+     "word": "Monday",
+     "vi": "thứ Hai",
+     "img": "1️⃣",
+     "audio": "audio/w-monday.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-friday",
+     "type": "write",
+     "mode": "letters",
+     "word": "Friday",
+     "vi": "thứ Sáu",
+     "img": "5️⃣",
+     "audio": "audio/w-friday.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-sunday",
+     "type": "write",
+     "mode": "letters",
+     "word": "Sunday",
+     "vi": "Chủ nhật",
+     "img": "☀️",
+     "audio": "audio/w-sunday.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-art",
+     "type": "write",
+     "mode": "letters",
+     "word": "Art",
+     "vi": "môn Mỹ thuật",
+     "img": "🎨",
+     "audio": "audio/w-art.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-tuesday",
+     "type": "write",
+     "mode": "type",
+     "word": "Tuesday",
+     "vi": "thứ Ba",
+     "img": "2️⃣",
+     "audio": "audio/w-tuesday.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-music",
+     "type": "write",
+     "mode": "type",
+     "word": "Music",
+     "vi": "môn Âm nhạc",
+     "img": "🎵",
+     "audio": "audio/w-music.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-weekend",
+     "type": "write",
+     "mode": "type",
+     "word": "weekend",
+     "vi": "cuối tuần",
+     "img": "🛋️",
+     "audio": "audio/w-weekend.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "Thursday",
+     "vi": "thứ Năm",
+     "img": "4️⃣",
+     "frame": "Today is Wednesday. Tomorrow is ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "Math",
+     "vi": "môn Toán",
+     "img": "🔢",
+     "frame": "I count numbers in ___ class.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

@@ -838,6 +838,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Linh's school",
+     "img": "🏫",
+     "sentences": [
+      {
+       "text": "Hi, I'm Linh.",
+       "vi": "Chào, mình là Linh.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "My school is in the city.",
+       "vi": "Trường mình ở trong thành phố.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "There is a big library.",
+       "vi": "Có một thư viện lớn.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "There is a computer room, too.",
+       "vi": "Cũng có một phòng máy tính.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "There isn't a gym.",
+       "vi": "Không có phòng thể dục.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "We play on the playground.",
+       "vi": "Chúng mình chơi ở sân chơi.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Linh.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My school is in the city.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "There is a big library.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "There is a computer room, too.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "There isn't a gym.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "We play on the playground.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where is Linh's school?",
+     "promptVi": "Trường của Linh ở đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Linh. My school is in the city. There is a big library. There is a computer room, too. There isn't a gym. We play on the playground.",
+     "choices": [
+      {
+       "text": "In the village."
+      },
+      {
+       "text": "In the city."
+      },
+      {
+       "text": "On an island."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Is there a gym at Linh's school?",
+     "promptVi": "Trường Linh có phòng thể dục không?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Linh. My school is in the city. There is a big library. There is a computer room, too. There isn't a gym. We play on the playground.",
+     "choices": [
+      {
+       "text": "No, there isn't."
+      },
+      {
+       "text": "Yes, there is."
+      },
+      {
+       "text": "Yes, it is."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Where do the children play?",
+     "promptVi": "Các bạn chơi ở đâu?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Linh. My school is in the city. There is a big library. There is a computer room, too. There isn't a gym. We play on the playground.",
+     "choices": [
+      {
+       "text": "In the library."
+      },
+      {
+       "text": "In the computer room."
+      },
+      {
+       "text": "On the playground."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-library",
+     "type": "write",
+     "mode": "letters",
+     "word": "library",
+     "vi": "thư viện",
+     "img": "📚",
+     "audio": "audio/w-library.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-garden",
+     "type": "write",
+     "mode": "letters",
+     "word": "garden",
+     "vi": "vườn trường",
+     "img": "🌳",
+     "audio": "audio/w-garden.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-gym",
+     "type": "write",
+     "mode": "letters",
+     "word": "gym",
+     "vi": "phòng thể dục",
+     "img": "🏋️",
+     "audio": "audio/w-gym.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-canteen",
+     "type": "write",
+     "mode": "letters",
+     "word": "canteen",
+     "vi": "căng-tin",
+     "img": "🍽️",
+     "audio": "audio/w-canteen.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-piano",
+     "type": "write",
+     "mode": "type",
+     "word": "piano",
+     "vi": "đàn piano",
+     "img": "🎹",
+     "audio": "audio/w-piano.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-building",
+     "type": "write",
+     "mode": "type",
+     "word": "building",
+     "vi": "tòa nhà",
+     "img": "🏢",
+     "audio": "audio/w-building.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-computer",
+     "type": "write",
+     "mode": "type",
+     "word": "computer",
+     "vi": "máy tính",
+     "img": "🖥️",
+     "audio": "audio/w-computer.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "microphone",
+     "vi": "cái micro",
+     "img": "🎤",
+     "frame": "The teacher sings into the ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "projector",
+     "vi": "máy chiếu",
+     "img": "📽️",
+     "frame": "The ___ shows pictures on the wall.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

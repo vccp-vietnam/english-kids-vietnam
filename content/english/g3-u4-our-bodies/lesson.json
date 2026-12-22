@@ -956,6 +956,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Nam gets clean",
+     "img": "🧼",
+     "sentences": [
+      {
+       "text": "Hi, I'm Nam.",
+       "vi": "Chào bạn, mình là Nam.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I wash my hands with soap.",
+       "vi": "Mình rửa tay bằng xà phòng.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I brush my teeth with a toothbrush.",
+       "vi": "Mình đánh răng bằng bàn chải.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I wash my hair with shampoo.",
+       "vi": "Mình gội đầu bằng dầu gội.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "Then I take a shower.",
+       "vi": "Sau đó mình tắm vòi sen.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "I smile at my mom.",
+       "vi": "Mình mỉm cười với mẹ.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Nam.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I wash my hands with soap.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I brush my teeth with a toothbrush.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I wash my hair with shampoo.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Then I take a shower.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I smile at my mom.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What does Nam wash with soap?",
+     "promptVi": "Nam rửa gì bằng xà phòng?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Nam. I wash my hands with soap. I brush my teeth with a toothbrush. I wash my hair with shampoo. Then I take a shower. I smile at my mom.",
+     "choices": [
+      {
+       "text": "His hair"
+      },
+      {
+       "text": "His feet"
+      },
+      {
+       "text": "His hands"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What does Nam use for his hair?",
+     "promptVi": "Nam dùng gì để gội đầu?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Nam. I wash my hands with soap. I brush my teeth with a toothbrush. I wash my hair with shampoo. Then I take a shower. I smile at my mom.",
+     "choices": [
+      {
+       "text": "Shampoo"
+      },
+      {
+       "text": "Soap"
+      },
+      {
+       "text": "A toothbrush"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Who does Nam smile at?",
+     "promptVi": "Nam mỉm cười với ai?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Nam. I wash my hands with soap. I brush my teeth with a toothbrush. I wash my hair with shampoo. Then I take a shower. I smile at my mom.",
+     "choices": [
+      {
+       "text": "His dad"
+      },
+      {
+       "text": "His mom"
+      },
+      {
+       "text": "His friend"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-nose",
+     "type": "write",
+     "mode": "letters",
+     "word": "nose",
+     "vi": "cái mũi",
+     "img": "👃",
+     "audio": "audio/w-nose.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-mouth",
+     "type": "write",
+     "mode": "letters",
+     "word": "mouth",
+     "vi": "cái miệng",
+     "img": "👄",
+     "audio": "audio/w-mouth.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-hand",
+     "type": "write",
+     "mode": "letters",
+     "word": "hand",
+     "vi": "bàn tay",
+     "img": "✋",
+     "audio": "audio/w-hand.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-hair",
+     "type": "write",
+     "mode": "type",
+     "word": "hair",
+     "vi": "tóc",
+     "img": "💇",
+     "audio": "audio/w-hair.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-face",
+     "type": "write",
+     "mode": "type",
+     "word": "face",
+     "vi": "khuôn mặt",
+     "img": "🙂",
+     "audio": "audio/w-face.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-foot",
+     "type": "write",
+     "mode": "type",
+     "word": "foot",
+     "vi": "bàn chân",
+     "img": "🦶",
+     "audio": "audio/w-foot.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "leg",
+     "vi": "cái chân",
+     "img": "🦵",
+     "frame": "It's a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "ear",
+     "vi": "cái tai",
+     "img": "👂",
+     "frame": "It's an ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "soap",
+     "vi": "xà phòng",
+     "img": "🧼",
+     "frame": "Wash your hands with ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

@@ -963,6 +963,242 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Lucy at school",
+     "img": "🧪",
+     "sentences": [
+      {
+       "text": "I'm Lucy. I love my school.",
+       "vi": "Mình là Lucy. Mình yêu trường của mình.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I like reading books at recess.",
+       "vi": "Mình thích đọc sách vào giờ ra chơi.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I like it because it's relaxing.",
+       "vi": "Mình thích vì nó thư giãn.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "After school, I like planting trees.",
+       "vi": "Sau giờ học, mình thích trồng cây.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "It's useful and fun.",
+       "vi": "Việc đó hữu ích và vui.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "Solving math problems is difficult, but it's interesting.",
+       "vi": "Giải toán khó, nhưng thú vị.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Lucy. I love my school.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I like reading books at recess.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I like it because it's relaxing.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "After school, I like planting trees.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "It's useful and fun.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Solving math problems is difficult, but it's interesting.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What does Lucy like doing at recess?",
+     "promptVi": "Lucy thích làm gì vào giờ ra chơi?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Lucy. I love my school. I like reading books at recess. I like it because it's relaxing. After school, I like planting trees. It's useful and fun. Solving math problems is difficult, but it's interesting.",
+     "choices": [
+      {
+       "text": "Reading books."
+      },
+      {
+       "text": "Singing songs."
+      },
+      {
+       "text": "Making crafts."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "When does she like planting trees?",
+     "promptVi": "Bạn ấy thích trồng cây khi nào?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Lucy. I love my school. I like reading books at recess. I like it because it's relaxing. After school, I like planting trees. It's useful and fun. Solving math problems is difficult, but it's interesting.",
+     "choices": [
+      {
+       "text": "At recess."
+      },
+      {
+       "text": "Every Friday."
+      },
+      {
+       "text": "After school."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does she think of solving math problems?",
+     "promptVi": "Bạn ấy thấy giải toán thế nào?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Lucy. I love my school. I like reading books at recess. I like it because it's relaxing. After school, I like planting trees. It's useful and fun. Solving math problems is difficult, but it's interesting.",
+     "choices": [
+      {
+       "text": "Easy and relaxing."
+      },
+      {
+       "text": "Difficult but interesting."
+      },
+      {
+       "text": "Easy but not useful."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-fun",
+     "type": "write",
+     "mode": "letters",
+     "word": "fun",
+     "vi": "vui",
+     "img": "😄",
+     "audio": "audio/w-fun.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-easy",
+     "type": "write",
+     "mode": "letters",
+     "word": "easy",
+     "vi": "dễ",
+     "img": "😌",
+     "audio": "audio/w-easy.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-useful",
+     "type": "write",
+     "mode": "letters",
+     "word": "useful",
+     "vi": "hữu ích",
+     "img": "🛠️",
+     "audio": "audio/w-useful.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-difficult",
+     "type": "write",
+     "mode": "type",
+     "word": "difficult",
+     "vi": "khó",
+     "img": "😰",
+     "audio": "audio/w-difficult.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-exciting",
+     "type": "write",
+     "mode": "type",
+     "word": "exciting",
+     "vi": "hấp dẫn, hồi hộp",
+     "img": "🎢",
+     "audio": "audio/w-exciting.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "relaxing",
+     "vi": "thư giãn",
+     "img": "🛋️",
+     "frame": "I like reading in bed. It's ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

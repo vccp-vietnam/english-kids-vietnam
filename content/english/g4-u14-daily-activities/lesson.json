@@ -937,6 +937,253 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Nga helps at home",
+     "img": "🧹",
+     "sentences": [
+      {
+       "text": "Hi, I'm Nga.",
+       "vi": "Chào, mình là Nga.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I help my family every day.",
+       "vi": "Mình giúp đỡ gia đình mỗi ngày.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "In the morning, I feed the cat.",
+       "vi": "Buổi sáng, mình cho mèo ăn.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "After school, I water the flowers.",
+       "vi": "Sau giờ học, mình tưới hoa.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "In the evening, I set the table.",
+       "vi": "Buổi tối, mình dọn bàn ăn.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My brother takes out the trash.",
+       "vi": "Anh mình đi đổ rác.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Nga.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I help my family every day.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In the morning, I feed the cat.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "After school, I water the flowers.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In the evening, I set the table.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My brother takes out the trash.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What does Nga do in the morning?",
+     "promptVi": "Buổi sáng Nga làm gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Nga. I help my family every day. In the morning, I feed the cat. After school, I water the flowers. In the evening, I set the table. My brother takes out the trash.",
+     "choices": [
+      {
+       "text": "She feeds the cat."
+      },
+      {
+       "text": "She sets the table."
+      },
+      {
+       "text": "She waters the flowers."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "When does Nga water the flowers?",
+     "promptVi": "Nga tưới hoa khi nào?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Nga. I help my family every day. In the morning, I feed the cat. After school, I water the flowers. In the evening, I set the table. My brother takes out the trash.",
+     "choices": [
+      {
+       "text": "In the morning."
+      },
+      {
+       "text": "After school."
+      },
+      {
+       "text": "At night."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Who takes out the trash?",
+     "promptVi": "Ai đi đổ rác?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Nga. I help my family every day. In the morning, I feed the cat. After school, I water the flowers. In the evening, I set the table. My brother takes out the trash.",
+     "choices": [
+      {
+       "text": "Nga."
+      },
+      {
+       "text": "Nga's mom."
+      },
+      {
+       "text": "Nga's brother."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-sponge",
+     "type": "write",
+     "mode": "letters",
+     "word": "sponge",
+     "vi": "miếng bọt biển",
+     "img": "🧽",
+     "audio": "audio/w-sponge.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-pot",
+     "type": "write",
+     "mode": "letters",
+     "word": "pot",
+     "vi": "cái nồi",
+     "img": "🥘",
+     "audio": "audio/w-pot.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-morning",
+     "type": "write",
+     "mode": "letters",
+     "word": "morning",
+     "vi": "buổi sáng",
+     "img": "🌅",
+     "audio": "audio/w-morning.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-evening",
+     "type": "write",
+     "mode": "type",
+     "word": "evening",
+     "vi": "buổi tối",
+     "img": "🌆",
+     "audio": "audio/w-evening.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-afternoon",
+     "type": "write",
+     "mode": "type",
+     "word": "afternoon",
+     "vi": "buổi chiều",
+     "img": "🌇",
+     "audio": "audio/w-afternoon.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "soap",
+     "vi": "xà phòng",
+     "img": "🧼",
+     "frame": "I wash my hands with ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "night",
+     "vi": "ban đêm",
+     "img": "🌙",
+     "frame": "I go to bed at ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

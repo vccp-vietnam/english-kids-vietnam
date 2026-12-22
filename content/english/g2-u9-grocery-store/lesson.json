@@ -866,6 +866,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Vy at the store",
+     "img": "🛒",
+     "sentences": [
+      {
+       "text": "Hi, I'm Vy.",
+       "vi": "Chào bạn, mình là Vy.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Can I have some yogurt?",
+       "vi": "Cho mình ít sữa chua nhé?",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "Can I have some peanuts?",
+       "vi": "Cho mình ít đậu phộng nhé?",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "Here is the money.",
+       "vi": "Tiền đây ạ.",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Vy.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Can I have some yogurt?",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Can I have some peanuts?",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Here is the money.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What does Vy ask for first?",
+     "promptVi": "Đầu tiên Vy hỏi mua gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Vy. Can I have some yogurt? Can I have some peanuts? Here is the money.",
+     "choices": [
+      {
+       "text": "dumplings"
+      },
+      {
+       "text": "sausages"
+      },
+      {
+       "text": "yogurt"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What does Vy ask for next?",
+     "promptVi": "Tiếp theo Vy hỏi mua gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Vy. Can I have some yogurt? Can I have some peanuts? Here is the money.",
+     "choices": [
+      {
+       "text": "eggs"
+      },
+      {
+       "text": "peanuts"
+      },
+      {
+       "text": "salt"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does Vy give?",
+     "promptVi": "Vy đưa cái gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Vy. Can I have some yogurt? Can I have some peanuts? Here is the money.",
+     "choices": [
+      {
+       "text": "money"
+      },
+      {
+       "text": "a bag"
+      },
+      {
+       "text": "a robot"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-money",
+     "type": "write",
+     "mode": "letters",
+     "word": "money",
+     "vi": "tiền",
+     "img": "💵",
+     "audio": "audio/w-money.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-robot",
+     "type": "write",
+     "mode": "letters",
+     "word": "robot",
+     "vi": "rô-bốt",
+     "img": "🤖",
+     "audio": "audio/w-robot.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-salt",
+     "type": "write",
+     "mode": "letters",
+     "word": "salt",
+     "vi": "muối",
+     "img": "🧂",
+     "audio": "audio/w-salt.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-egg",
+     "type": "write",
+     "mode": "type",
+     "word": "egg",
+     "vi": "quả trứng",
+     "img": "🥚",
+     "audio": "audio/w-egg.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-yam",
+     "type": "write",
+     "mode": "type",
+     "word": "yam",
+     "vi": "khoai lang",
+     "img": "🍠",
+     "audio": "audio/w-yam.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "blue",
+     "vi": "màu xanh dương",
+     "img": "💙",
+     "frame": "My teddy bear is ___. 💙",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

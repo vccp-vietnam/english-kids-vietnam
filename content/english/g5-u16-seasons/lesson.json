@@ -941,6 +941,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Emma's seasons",
+     "img": "🍂",
+     "sentences": [
+      {
+       "text": "I'm Emma. There are four seasons in my country.",
+       "vi": "Mình là Emma. Nước mình có bốn mùa.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "In spring, it's warm and there are many flowers.",
+       "vi": "Mùa xuân trời ấm áp và có nhiều hoa.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "In summer, it's hot and sunny. I go swimming.",
+       "vi": "Mùa hè trời nóng và nắng. Mình đi bơi.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "In autumn, it's cool and windy.",
+       "vi": "Mùa thu trời mát mẻ và có gió.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "In winter, it's cold and snowy.",
+       "vi": "Mùa đông trời lạnh và có tuyết.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "I make a snowman and drink hot chocolate.",
+       "vi": "Mình đắp người tuyết và uống ca cao nóng.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Emma. There are four seasons in my country.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In spring, it's warm and there are many flowers.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In summer, it's hot and sunny. I go swimming.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In autumn, it's cool and windy.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In winter, it's cold and snowy.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I make a snowman and drink hot chocolate.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What's the weather like in summer?",
+     "promptVi": "Mùa hè thời tiết thế nào?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Emma. There are four seasons in my country. In spring, it's warm and there are many flowers. In summer, it's hot and sunny. I go swimming. In autumn, it's cool and windy. In winter, it's cold and snowy. I make a snowman and drink hot chocolate.",
+     "choices": [
+      {
+       "text": "Cool and windy."
+      },
+      {
+       "text": "Cold and snowy."
+      },
+      {
+       "text": "Hot and sunny."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "When is it cool and windy?",
+     "promptVi": "Khi nào trời mát và có gió?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Emma. There are four seasons in my country. In spring, it's warm and there are many flowers. In summer, it's hot and sunny. I go swimming. In autumn, it's cool and windy. In winter, it's cold and snowy. I make a snowman and drink hot chocolate.",
+     "choices": [
+      {
+       "text": "In autumn."
+      },
+      {
+       "text": "In spring."
+      },
+      {
+       "text": "In winter."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does Emma do in winter?",
+     "promptVi": "Mùa đông Emma làm gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Emma. There are four seasons in my country. In spring, it's warm and there are many flowers. In summer, it's hot and sunny. I go swimming. In autumn, it's cool and windy. In winter, it's cold and snowy. I make a snowman and drink hot chocolate.",
+     "choices": [
+      {
+       "text": "She goes swimming."
+      },
+      {
+       "text": "She makes a snowman."
+      },
+      {
+       "text": "She flies a kite."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-spring",
+     "type": "write",
+     "mode": "letters",
+     "word": "spring",
+     "vi": "mùa xuân",
+     "img": "🌸",
+     "audio": "audio/w-spring.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-sunny",
+     "type": "write",
+     "mode": "letters",
+     "word": "sunny",
+     "vi": "nắng",
+     "img": "🌞",
+     "audio": "audio/w-sunny.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-snowman",
+     "type": "write",
+     "mode": "letters",
+     "word": "snowman",
+     "vi": "người tuyết",
+     "img": "⛄",
+     "audio": "audio/w-snowman.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-cool",
+     "type": "write",
+     "mode": "letters",
+     "word": "cool",
+     "vi": "mát mẻ",
+     "img": "🍃",
+     "audio": "audio/w-cool.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-summer",
+     "type": "write",
+     "mode": "type",
+     "word": "summer",
+     "vi": "mùa hè",
+     "img": "☀️",
+     "audio": "audio/w-summer.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-windy",
+     "type": "write",
+     "mode": "type",
+     "word": "windy",
+     "vi": "có gió",
+     "img": "💨",
+     "audio": "audio/w-windy.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-raincoat",
+     "type": "write",
+     "mode": "type",
+     "word": "raincoat",
+     "vi": "áo mưa",
+     "img": "🧥",
+     "audio": "audio/w-raincoat.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "winter",
+     "vi": "mùa đông",
+     "img": "❄️",
+     "frame": "In ___, it's cold. I wear warm clothes.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "rainy",
+     "vi": "mưa",
+     "img": "🌧️",
+     "frame": "It's ___ today. Take your umbrella.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

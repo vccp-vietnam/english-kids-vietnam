@@ -777,6 +777,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Mai's breakfast",
+     "img": "🍳",
+     "sentences": [
+      {
+       "text": "Hi, I'm Mai.",
+       "vi": "Chào bạn, mình là Mai.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I want some bread.",
+       "vi": "Mình muốn ăn bánh mì.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "Can I have some jam?",
+       "vi": "Cho mình ít mứt nhé?",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I want some juice too.",
+       "vi": "Mình cũng muốn uống nước ép.",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Mai.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I want some bread.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Can I have some jam?",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I want some juice too.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What food does Mai want?",
+     "promptVi": "Mai muốn món ăn nào?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Mai. I want some bread. Can I have some jam? I want some juice too.",
+     "choices": [
+      {
+       "text": "noodles"
+      },
+      {
+       "text": "cheese"
+      },
+      {
+       "text": "bread"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What does Mai ask for?",
+     "promptVi": "Mai xin cái gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Mai. I want some bread. Can I have some jam? I want some juice too.",
+     "choices": [
+      {
+       "text": "jam"
+      },
+      {
+       "text": "butter"
+      },
+      {
+       "text": "jelly"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does Mai want to drink?",
+     "promptVi": "Mai muốn uống gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Mai. I want some bread. Can I have some jam? I want some juice too.",
+     "choices": [
+      {
+       "text": "milk"
+      },
+      {
+       "text": "juice"
+      },
+      {
+       "text": "water"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-bread",
+     "type": "write",
+     "mode": "letters",
+     "word": "bread",
+     "vi": "bánh mì",
+     "img": "🍞",
+     "audio": "audio/w-bread.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-banana",
+     "type": "write",
+     "mode": "letters",
+     "word": "banana",
+     "vi": "quả chuối",
+     "img": "🍌",
+     "audio": "audio/w-banana.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-spoon",
+     "type": "write",
+     "mode": "letters",
+     "word": "spoon",
+     "vi": "cái thìa",
+     "img": "🥄",
+     "audio": "audio/w-spoon.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-jam",
+     "type": "write",
+     "mode": "type",
+     "word": "jam",
+     "vi": "mứt",
+     "img": "🍯",
+     "audio": "audio/w-jam.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-pot",
+     "type": "write",
+     "mode": "type",
+     "word": "pot",
+     "vi": "cái nồi",
+     "img": "🍲",
+     "audio": "audio/w-pot.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "noodles",
+     "vi": "mì sợi",
+     "img": "🍜",
+     "frame": "Can I have some ___? 🍜",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

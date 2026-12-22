@@ -859,6 +859,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Bi in the park",
+     "img": "🛝",
+     "sentences": [
+      {
+       "text": "Hi, I'm Bi.",
+       "vi": "Chào bạn, mình là Bi.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Let's play on the slide!",
+       "vi": "Cùng chơi cầu trượt nào!",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I'm riding my bicycle.",
+       "vi": "Mình đang đạp xe đạp.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "Look at my kite!",
+       "vi": "Nhìn con diều của mình này!",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Bi.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Let's play on the slide!",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm riding my bicycle.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Look at my kite!",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where can we play?",
+     "promptVi": "Chúng ta chơi ở đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Bi. Let's play on the slide! I'm riding my bicycle. Look at my kite!",
+     "choices": [
+      {
+       "text": "on the slide"
+      },
+      {
+       "text": "on the bench"
+      },
+      {
+       "text": "on the sand"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What is Bi riding?",
+     "promptVi": "Bi đang đạp gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Bi. Let's play on the slide! I'm riding my bicycle. Look at my kite!",
+     "choices": [
+      {
+       "text": "a rocket"
+      },
+      {
+       "text": "a bicycle"
+      },
+      {
+       "text": "a horse"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What can Bi show you?",
+     "promptVi": "Bi khoe cái gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Bi. Let's play on the slide! I'm riding my bicycle. Look at my kite!",
+     "choices": [
+      {
+       "text": "a frisbee"
+      },
+      {
+       "text": "a balloon"
+      },
+      {
+       "text": "a kite"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-slide",
+     "type": "write",
+     "mode": "letters",
+     "word": "slide",
+     "vi": "cầu trượt",
+     "img": "🛝",
+     "audio": "audio/w-slide.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-park",
+     "type": "write",
+     "mode": "letters",
+     "word": "park",
+     "vi": "công viên",
+     "img": "🏞️",
+     "audio": "audio/w-park.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-rocket",
+     "type": "write",
+     "mode": "letters",
+     "word": "rocket",
+     "vi": "tên lửa",
+     "img": "🚀",
+     "audio": "audio/w-rocket.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-run",
+     "type": "write",
+     "mode": "type",
+     "word": "run",
+     "vi": "chạy",
+     "img": "🏃",
+     "audio": "audio/w-run.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-ride",
+     "type": "write",
+     "mode": "type",
+     "word": "ride",
+     "vi": "đạp, cưỡi",
+     "img": "🚴",
+     "audio": "audio/w-ride.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "drive",
+     "vi": "lái",
+     "img": "🚗",
+     "frame": "Let's ___ a racing car. 🏎️",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

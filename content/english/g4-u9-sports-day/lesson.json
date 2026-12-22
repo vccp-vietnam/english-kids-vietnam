@@ -835,6 +835,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Peter's sports day",
+     "img": "🏅",
+     "sentences": [
+      {
+       "text": "Hello, I'm Peter.",
+       "vi": "Xin chào, mình là Peter.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Our sports day is in March.",
+       "vi": "Ngày hội thể thao của bọn mình vào tháng Ba.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I'm going to play football.",
+       "vi": "Mình sẽ chơi bóng đá.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My friend Lan is going to play badminton.",
+       "vi": "Bạn Lan của mình sẽ chơi cầu lông.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "Our coach has a stopwatch.",
+       "vi": "Huấn luyện viên của bọn mình có đồng hồ bấm giờ.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "The winning team gets a trophy.",
+       "vi": "Đội thắng được nhận cúp.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Peter.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Our sports day is in March.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm going to play football.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My friend Lan is going to play badminton.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Our coach has a stopwatch.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The winning team gets a trophy.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "When is the sports day?",
+     "promptVi": "Ngày hội thể thao vào khi nào?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Peter. Our sports day is in March. I'm going to play football. My friend Lan is going to play badminton. Our coach has a stopwatch. The winning team gets a trophy.",
+     "choices": [
+      {
+       "text": "In May."
+      },
+      {
+       "text": "In March."
+      },
+      {
+       "text": "In November."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What is Lan going to play?",
+     "promptVi": "Lan sẽ chơi môn gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Peter. Our sports day is in March. I'm going to play football. My friend Lan is going to play badminton. Our coach has a stopwatch. The winning team gets a trophy.",
+     "choices": [
+      {
+       "text": "Football."
+      },
+      {
+       "text": "Tennis."
+      },
+      {
+       "text": "Badminton."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Who has a stopwatch?",
+     "promptVi": "Ai có đồng hồ bấm giờ?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Peter. Our sports day is in March. I'm going to play football. My friend Lan is going to play badminton. Our coach has a stopwatch. The winning team gets a trophy.",
+     "choices": [
+      {
+       "text": "The coach."
+      },
+      {
+       "text": "Peter."
+      },
+      {
+       "text": "Lan."
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-trophy",
+     "type": "write",
+     "mode": "letters",
+     "word": "trophy",
+     "vi": "cái cúp",
+     "img": "🏆",
+     "audio": "audio/w-trophy.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-medal",
+     "type": "write",
+     "mode": "letters",
+     "word": "medal",
+     "vi": "huy chương",
+     "img": "🥇",
+     "audio": "audio/w-medal.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-team",
+     "type": "write",
+     "mode": "letters",
+     "word": "team",
+     "vi": "đội",
+     "img": "👥",
+     "audio": "audio/w-team.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-tennis",
+     "type": "write",
+     "mode": "letters",
+     "word": "tennis",
+     "vi": "quần vợt",
+     "img": "🎾",
+     "audio": "audio/w-tennis.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-football",
+     "type": "write",
+     "mode": "type",
+     "word": "football",
+     "vi": "bóng đá",
+     "img": "⚽",
+     "audio": "audio/w-football.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-baseball",
+     "type": "write",
+     "mode": "type",
+     "word": "baseball",
+     "vi": "bóng chày",
+     "img": "⚾",
+     "audio": "audio/w-baseball.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-swimming",
+     "type": "write",
+     "mode": "type",
+     "word": "swimming",
+     "vi": "bơi",
+     "img": "🏊",
+     "audio": "audio/w-swimming.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "coach",
+     "vi": "huấn luyện viên",
+     "img": "📣",
+     "frame": "Our ___ helps the team.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "karate",
+     "vi": "võ ka-ra-tê",
+     "img": "🥋",
+     "frame": "I'm going to do ___ on sports day.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

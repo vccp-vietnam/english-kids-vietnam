@@ -863,6 +863,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Lan's profile",
+     "img": "🙋",
+     "sentences": [
+      {
+       "text": "Hello, I'm Lan.",
+       "vi": "Xin chào, mình là Lan.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I'm in class 5A, grade 5.",
+       "vi": "Mình học lớp 5A, khối 5.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I'm friendly and helpful, but a little shy.",
+       "vi": "Mình thân thiện và hay giúp đỡ, nhưng hơi nhút nhát.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My favorite subject is Math.",
+       "vi": "Môn học yêu thích của mình là Toán.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "My favorite color is pink.",
+       "vi": "Màu yêu thích của mình là màu hồng.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "I have a pet cat. It's very funny.",
+       "vi": "Mình có một thú cưng là mèo. Nó rất hài hước.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Lan.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm in class 5A, grade 5.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm friendly and helpful, but a little shy.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My favorite subject is Math.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My favorite color is pink.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have a pet cat. It's very funny.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What class is Lan in?",
+     "promptVi": "Lan học lớp nào?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Lan. I'm in class 5A, grade 5. I'm friendly and helpful, but a little shy. My favorite subject is Math. My favorite color is pink. I have a pet cat. It's very funny.",
+     "choices": [
+      {
+       "text": "5B"
+      },
+      {
+       "text": "5A"
+      },
+      {
+       "text": "5C"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What is Lan's favorite subject?",
+     "promptVi": "Môn học yêu thích của Lan là gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Lan. I'm in class 5A, grade 5. I'm friendly and helpful, but a little shy. My favorite subject is Math. My favorite color is pink. I have a pet cat. It's very funny.",
+     "choices": [
+      {
+       "text": "Math"
+      },
+      {
+       "text": "Art"
+      },
+      {
+       "text": "Music"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What pet does Lan have?",
+     "promptVi": "Lan nuôi thú cưng gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Lan. I'm in class 5A, grade 5. I'm friendly and helpful, but a little shy. My favorite subject is Math. My favorite color is pink. I have a pet cat. It's very funny.",
+     "choices": [
+      {
+       "text": "A dog"
+      },
+      {
+       "text": "A hamster"
+      },
+      {
+       "text": "A cat"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-class",
+     "type": "write",
+     "mode": "letters",
+     "word": "class",
+     "vi": "lớp",
+     "img": "🏫",
+     "audio": "audio/w-class.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-kind",
+     "type": "write",
+     "mode": "letters",
+     "word": "kind",
+     "vi": "tốt bụng",
+     "img": "💖",
+     "audio": "audio/w-kind.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-shy",
+     "type": "write",
+     "mode": "letters",
+     "word": "shy",
+     "vi": "nhút nhát",
+     "img": "🙈",
+     "audio": "audio/w-shy.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-pet",
+     "type": "write",
+     "mode": "letters",
+     "word": "pet",
+     "vi": "thú cưng",
+     "img": "🐾",
+     "audio": "audio/w-pet.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-clever",
+     "type": "write",
+     "mode": "type",
+     "word": "clever",
+     "vi": "thông minh",
+     "img": "🧠",
+     "audio": "audio/w-clever.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-funny",
+     "type": "write",
+     "mode": "type",
+     "word": "funny",
+     "vi": "hài hước",
+     "img": "😂",
+     "audio": "audio/w-funny.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-color",
+     "type": "write",
+     "mode": "type",
+     "word": "color",
+     "vi": "màu sắc",
+     "img": "🌈",
+     "audio": "audio/w-color.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "subject",
+     "vi": "môn học",
+     "img": "📚",
+     "frame": "My favorite ___ is Math.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "sport",
+     "vi": "môn thể thao",
+     "img": "🏅",
+     "frame": "Swimming is my favorite ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

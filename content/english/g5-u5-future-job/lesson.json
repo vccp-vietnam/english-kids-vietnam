@@ -957,6 +957,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Linh's dream job",
+     "img": "🚀",
+     "sentences": [
+      {
+       "text": "My name is Linh.",
+       "vi": "Tên mình là Linh.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "My mom is an architect.",
+       "vi": "Mẹ mình là kiến trúc sư.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "My dad is a firefighter. He likes to save people.",
+       "vi": "Bố mình là lính cứu hỏa. Bố thích cứu người.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I'd like to be a scientist in the future.",
+       "vi": "Sau này mình muốn làm nhà khoa học.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "I'd like to invent things.",
+       "vi": "Mình muốn phát minh ra đồ mới.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My brother would like to be a pilot.",
+       "vi": "Anh mình muốn làm phi công.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My name is Linh.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mom is an architect.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My dad is a firefighter. He likes to save people.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'd like to be a scientist in the future.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'd like to invent things.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My brother would like to be a pilot.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What is Linh's mom?",
+     "promptVi": "Mẹ của Linh làm nghề gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "My name is Linh. My mom is an architect. My dad is a firefighter. He likes to save people. I'd like to be a scientist in the future. I'd like to invent things. My brother would like to be a pilot.",
+     "choices": [
+      {
+       "text": "A lawyer"
+      },
+      {
+       "text": "An architect"
+      },
+      {
+       "text": "A writer"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What would Linh like to be?",
+     "promptVi": "Linh muốn làm nghề gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "My name is Linh. My mom is an architect. My dad is a firefighter. He likes to save people. I'd like to be a scientist in the future. I'd like to invent things. My brother would like to be a pilot.",
+     "choices": [
+      {
+       "text": "A scientist"
+      },
+      {
+       "text": "A firefighter"
+      },
+      {
+       "text": "A pilot"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Who would like to be a pilot?",
+     "promptVi": "Ai muốn làm phi công?",
+     "audio": "audio/q3.mp3",
+     "passage": "My name is Linh. My mom is an architect. My dad is a firefighter. He likes to save people. I'd like to be a scientist in the future. I'd like to invent things. My brother would like to be a pilot.",
+     "choices": [
+      {
+       "text": "Linh's dad"
+      },
+      {
+       "text": "Linh"
+      },
+      {
+       "text": "Linh's brother"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-pilot",
+     "type": "write",
+     "mode": "letters",
+     "word": "pilot",
+     "vi": "phi công",
+     "img": "🧑‍✈️",
+     "audio": "audio/w-pilot.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-artist",
+     "type": "write",
+     "mode": "letters",
+     "word": "artist",
+     "vi": "họa sĩ",
+     "img": "🧑‍🎨",
+     "audio": "audio/w-artist.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-writer",
+     "type": "write",
+     "mode": "letters",
+     "word": "writer",
+     "vi": "nhà văn",
+     "img": "✍️",
+     "audio": "audio/w-writer.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-dancer",
+     "type": "write",
+     "mode": "letters",
+     "word": "dancer",
+     "vi": "vũ công",
+     "img": "💃",
+     "audio": "audio/w-dancer.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-lawyer",
+     "type": "write",
+     "mode": "type",
+     "word": "lawyer",
+     "vi": "luật sư",
+     "img": "⚖️",
+     "audio": "audio/w-lawyer.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-sailor",
+     "type": "write",
+     "mode": "type",
+     "word": "sailor",
+     "vi": "thủy thủ",
+     "img": "⚓",
+     "audio": "audio/w-sailor.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-athlete",
+     "type": "write",
+     "mode": "type",
+     "word": "athlete",
+     "vi": "vận động viên",
+     "img": "🏅",
+     "audio": "audio/w-athlete.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "musician",
+     "vi": "nhạc công",
+     "img": "🎷",
+     "frame": "A ___ plays music.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "gardener",
+     "vi": "người làm vườn",
+     "img": "🌻",
+     "frame": "A ___ grows flowers and trees.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

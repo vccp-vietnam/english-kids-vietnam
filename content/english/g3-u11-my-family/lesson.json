@@ -835,6 +835,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Quan's family picnic",
+     "img": "🧺",
+     "sentences": [
+      {
+       "text": "I'm Quan.",
+       "vi": "Mình là Quan.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Today we have a picnic at the park.",
+       "vi": "Hôm nay nhà mình đi dã ngoại ở công viên.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "My father and mother are here.",
+       "vi": "Bố và mẹ mình ở đây.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My sister has a balloon.",
+       "vi": "Em gái mình có một quả bóng bay.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "My uncle has a big cake.",
+       "vi": "Chú mình có một cái bánh to.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My grandmother has a present for me.",
+       "vi": "Bà mình có một món quà cho mình.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Quan.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Today we have a picnic at the park.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My father and mother are here.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My sister has a balloon.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My uncle has a big cake.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My grandmother has a present for me.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where is the picnic?",
+     "promptVi": "Buổi dã ngoại ở đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Quan. Today we have a picnic at the park. My father and mother are here. My sister has a balloon. My uncle has a big cake. My grandmother has a present for me.",
+     "choices": [
+      {
+       "text": "At the beach"
+      },
+      {
+       "text": "At the park"
+      },
+      {
+       "text": "In the garden"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who has a balloon?",
+     "promptVi": "Ai có quả bóng bay?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Quan. Today we have a picnic at the park. My father and mother are here. My sister has a balloon. My uncle has a big cake. My grandmother has a present for me.",
+     "choices": [
+      {
+       "text": "Quan's sister"
+      },
+      {
+       "text": "Quan's uncle"
+      },
+      {
+       "text": "Quan's mother"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does the uncle have?",
+     "promptVi": "Chú có gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Quan. Today we have a picnic at the park. My father and mother are here. My sister has a balloon. My uncle has a big cake. My grandmother has a present for me.",
+     "choices": [
+      {
+       "text": "A present"
+      },
+      {
+       "text": "A photo"
+      },
+      {
+       "text": "A cake"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-baby",
+     "type": "write",
+     "mode": "letters",
+     "word": "baby",
+     "vi": "em bé",
+     "img": "👶",
+     "audio": "audio/w-baby.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-cake",
+     "type": "write",
+     "mode": "letters",
+     "word": "cake",
+     "vi": "bánh ngọt",
+     "img": "🍰",
+     "audio": "audio/w-cake.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-park",
+     "type": "write",
+     "mode": "letters",
+     "word": "park",
+     "vi": "công viên",
+     "img": "🏞️",
+     "audio": "audio/w-park.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-father",
+     "type": "write",
+     "mode": "type",
+     "word": "father",
+     "vi": "bố",
+     "img": "👨",
+     "audio": "audio/w-father.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-mother",
+     "type": "write",
+     "mode": "type",
+     "word": "mother",
+     "vi": "mẹ",
+     "img": "👩",
+     "audio": "audio/w-mother.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-sister",
+     "type": "write",
+     "mode": "type",
+     "word": "sister",
+     "vi": "chị, em gái",
+     "img": "👧",
+     "audio": "audio/w-sister.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "present",
+     "vi": "món quà",
+     "img": "🎁",
+     "frame": "Here is your ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "beach",
+     "vi": "bãi biển",
+     "img": "🏖️",
+     "frame": "Let's go to the ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "balloon",
+     "vi": "quả bóng bay",
+     "img": "🎈",
+     "frame": "Look at the red ___!",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

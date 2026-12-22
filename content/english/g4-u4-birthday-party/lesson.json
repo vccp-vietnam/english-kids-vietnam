@@ -864,6 +864,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Hoa's party",
+     "img": "🎂",
+     "sentences": [
+      {
+       "text": "Hi, I'm Hoa.",
+       "vi": "Chào, mình là Hoa.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "My birthday is in June.",
+       "vi": "Sinh nhật mình vào tháng Sáu.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "Today is my birthday party.",
+       "vi": "Hôm nay là tiệc sinh nhật của mình.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "There is a big cake with a candle.",
+       "vi": "Có một cái bánh to có cắm nến.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "My friend Tom would like some pizza.",
+       "vi": "Bạn Tom của mình muốn ăn pizza.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "I'd like some juice.",
+       "vi": "Mình muốn uống nước ép.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Hoa.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My birthday is in June.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Today is my birthday party.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "There is a big cake with a candle.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My friend Tom would like some pizza.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'd like some juice.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "When is Hoa's birthday?",
+     "promptVi": "Sinh nhật Hoa vào khi nào?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Hoa. My birthday is in June. Today is my birthday party. There is a big cake with a candle. My friend Tom would like some pizza. I'd like some juice.",
+     "choices": [
+      {
+       "text": "In May."
+      },
+      {
+       "text": "In June."
+      },
+      {
+       "text": "In July."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What would Tom like?",
+     "promptVi": "Tom muốn gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Hoa. My birthday is in June. Today is my birthday party. There is a big cake with a candle. My friend Tom would like some pizza. I'd like some juice.",
+     "choices": [
+      {
+       "text": "Some chips."
+      },
+      {
+       "text": "Some juice."
+      },
+      {
+       "text": "Some pizza."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What would Hoa like?",
+     "promptVi": "Hoa muốn gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Hoa. My birthday is in June. Today is my birthday party. There is a big cake with a candle. My friend Tom would like some pizza. I'd like some juice.",
+     "choices": [
+      {
+       "text": "Some juice."
+      },
+      {
+       "text": "Some lemonade."
+      },
+      {
+       "text": "Some chips."
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-cake",
+     "type": "write",
+     "mode": "letters",
+     "word": "cake",
+     "vi": "bánh ngọt",
+     "img": "🍰",
+     "audio": "audio/w-cake.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-candle",
+     "type": "write",
+     "mode": "letters",
+     "word": "candle",
+     "vi": "cây nến",
+     "img": "🕯️",
+     "audio": "audio/w-candle.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-party",
+     "type": "write",
+     "mode": "letters",
+     "word": "party",
+     "vi": "bữa tiệc",
+     "img": "🎉",
+     "audio": "audio/w-party.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-juice",
+     "type": "write",
+     "mode": "letters",
+     "word": "juice",
+     "vi": "nước ép",
+     "img": "🧃",
+     "audio": "audio/w-juice.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-balloon",
+     "type": "write",
+     "mode": "type",
+     "word": "balloon",
+     "vi": "quả bóng bay",
+     "img": "🎈",
+     "audio": "audio/w-balloon.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-present",
+     "type": "write",
+     "mode": "type",
+     "word": "present",
+     "vi": "món quà",
+     "img": "🎁",
+     "audio": "audio/w-present.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-pizza",
+     "type": "write",
+     "mode": "type",
+     "word": "pizza",
+     "vi": "bánh pizza",
+     "img": "🍕",
+     "audio": "audio/w-pizza.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "birthday",
+     "vi": "sinh nhật",
+     "img": "🎂",
+     "frame": "Today is my ___. I am ten!",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "lemonade",
+     "vi": "nước chanh",
+     "img": "🍋",
+     "frame": "I'd like some ___, please.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

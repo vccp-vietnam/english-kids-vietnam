@@ -936,6 +936,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Nga goes to school",
+     "img": "🚆",
+     "sentences": [
+      {
+       "text": "I'm Nga. I go to school by electric bike.",
+       "vi": "Mình là Nga. Mình đi học bằng xe đạp điện.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "My mom takes me. We wear helmets.",
+       "vi": "Mẹ đưa mình đi. Chúng mình đội mũ bảo hiểm.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "My friend Nam goes to school on foot.",
+       "vi": "Bạn Nam của mình đi bộ đến trường.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "Last summer, I went to Da Nang.",
+       "vi": "Hè năm ngoái, mình đã đi Đà Nẵng.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "I went there by plane. It was fast.",
+       "vi": "Mình đến đó bằng máy bay. Đi rất nhanh.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My dad went by train. It was slow but safe.",
+       "vi": "Bố mình đi tàu hỏa. Đi chậm nhưng an toàn.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Nga. I go to school by electric bike.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mom takes me. We wear helmets.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My friend Nam goes to school on foot.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Last summer, I went to Da Nang.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I went there by plane. It was fast.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My dad went by train. It was slow but safe.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "How does Nga get to school?",
+     "promptVi": "Nga đến trường bằng gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Nga. I go to school by electric bike. My mom takes me. We wear helmets. My friend Nam goes to school on foot. Last summer, I went to Da Nang. I went there by plane. It was fast. My dad went by train. It was slow but safe.",
+     "choices": [
+      {
+       "text": "By bus."
+      },
+      {
+       "text": "On foot."
+      },
+      {
+       "text": "By electric bike."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "How did Nga go to Da Nang?",
+     "promptVi": "Nga đã đi Đà Nẵng bằng gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Nga. I go to school by electric bike. My mom takes me. We wear helmets. My friend Nam goes to school on foot. Last summer, I went to Da Nang. I went there by plane. It was fast. My dad went by train. It was slow but safe.",
+     "choices": [
+      {
+       "text": "By plane."
+      },
+      {
+       "text": "By train."
+      },
+      {
+       "text": "By boat."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Who went by train?",
+     "promptVi": "Ai đã đi tàu hỏa?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Nga. I go to school by electric bike. My mom takes me. We wear helmets. My friend Nam goes to school on foot. Last summer, I went to Da Nang. I went there by plane. It was fast. My dad went by train. It was slow but safe.",
+     "choices": [
+      {
+       "text": "Nga's mom."
+      },
+      {
+       "text": "Nga's dad."
+      },
+      {
+       "text": "Nam."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-bus",
+     "type": "write",
+     "mode": "letters",
+     "word": "bus",
+     "vi": "xe buýt",
+     "img": "🚌",
+     "audio": "audio/w-bus.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-taxi",
+     "type": "write",
+     "mode": "letters",
+     "word": "taxi",
+     "vi": "xe taxi",
+     "img": "🚕",
+     "audio": "audio/w-taxi.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-train",
+     "type": "write",
+     "mode": "letters",
+     "word": "train",
+     "vi": "tàu hỏa",
+     "img": "🚆",
+     "audio": "audio/w-train.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-slow",
+     "type": "write",
+     "mode": "letters",
+     "word": "slow",
+     "vi": "chậm",
+     "img": "🐌",
+     "audio": "audio/w-slow.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-subway",
+     "type": "write",
+     "mode": "type",
+     "word": "subway",
+     "vi": "tàu điện ngầm",
+     "img": "🚇",
+     "audio": "audio/w-subway.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-helmet",
+     "type": "write",
+     "mode": "type",
+     "word": "helmet",
+     "vi": "mũ bảo hiểm",
+     "img": "⛑️",
+     "audio": "audio/w-helmet.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-station",
+     "type": "write",
+     "mode": "type",
+     "word": "station",
+     "vi": "nhà ga",
+     "img": "🚉",
+     "audio": "audio/w-station.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "crosswalk",
+     "vi": "vạch qua đường",
+     "img": "🚸",
+     "frame": "We cross the street at the ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "dangerous",
+     "vi": "nguy hiểm",
+     "img": "⚠️",
+     "frame": "Don't play on the road. It's ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

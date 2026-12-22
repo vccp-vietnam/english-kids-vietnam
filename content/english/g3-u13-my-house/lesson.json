@@ -89,39 +89,39 @@
    ]
   },
   {
-   "word": "butterfly",
-   "vi": "con bướm",
-   "img": "🦋",
-   "audio": "audio/w-butterfly.mp3",
+   "word": "flower",
+   "vi": "bông hoa",
+   "img": "🌷",
+   "audio": "audio/w-flower.mp3",
    "tags": [
     "garden"
    ]
   },
   {
-   "word": "bird",
-   "vi": "con chim",
-   "img": "🐦",
-   "audio": "audio/w-bird.mp3",
+   "word": "chair",
+   "vi": "cái ghế",
+   "img": "🪑",
+   "audio": "audio/w-chair.mp3",
    "tags": [
     "garden"
    ]
   },
   {
-   "word": "bee",
-   "vi": "con ong",
-   "img": "🐝",
-   "audio": "audio/w-bee.mp3",
+   "word": "window",
+   "vi": "cửa sổ",
+   "img": "🪟",
+   "audio": "audio/w-window.mp3",
    "tags": [
-    "garden"
+    "things"
    ]
   },
   {
-   "word": "ladybug",
-   "vi": "bọ rùa",
-   "img": "🐞",
-   "audio": "audio/w-ladybug.mp3",
+   "word": "door",
+   "vi": "cửa ra vào",
+   "img": "🚪",
+   "audio": "audio/w-door.mp3",
    "tags": [
-    "garden"
+    "things"
    ]
   },
   {
@@ -197,7 +197,7 @@
   "This is my ___.",
   "Where's the ___? – It's here / there."
  ],
- "review": "Dẫn con đi một vòng nhà, hỏi \"Where's the kitchen?\" để con chỉ và nói \"It's here/there\". Ra vườn tìm bee, bird, butterfly.",
+ "review": "Dẫn con đi một vòng nhà, hỏi \"Where's the kitchen?\" để con chỉ và nói \"It's here/there\". Ra vườn tìm tree, grass, flower.",
  "steps": [
   {
    "kind": "warmup",
@@ -284,17 +284,17 @@
       },
       {
        "left": {
-        "img": "🦋"
+        "img": "🌷"
        },
-       "right": "butterfly",
-       "audio": "audio/w-butterfly.mp3"
+       "right": "flower",
+       "audio": "audio/w-flower.mp3"
       },
       {
        "left": {
-        "img": "🐦"
+        "img": "🪑"
        },
-       "right": "bird",
-       "audio": "audio/w-bird.mp3"
+       "right": "chair",
+       "audio": "audio/w-chair.mp3"
       }
      ]
     },
@@ -304,6 +304,20 @@
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
      "pairs": [
+      {
+       "left": {
+        "img": "🪟"
+       },
+       "right": "window",
+       "audio": "audio/w-window.mp3"
+      },
+      {
+       "left": {
+        "img": "🚪"
+       },
+       "right": "door",
+       "audio": "audio/w-door.mp3"
+      },
       {
        "left": {
         "img": "☎️"
@@ -317,20 +331,6 @@
        },
        "right": "mailbox",
        "audio": "audio/w-mailbox.mp3"
-      },
-      {
-       "left": {
-        "img": "🚽"
-       },
-       "right": "toilet",
-       "audio": "audio/w-toilet.mp3"
-      },
-      {
-       "left": {
-        "img": "🔑"
-       },
-       "right": "key",
-       "audio": "audio/w-key.mp3"
       }
      ]
     },
@@ -358,16 +358,16 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-ladybug.mp3",
+     "audio": "audio/w-chair.mp3",
      "choices": [
       {
-       "img": "🛎️"
+       "img": "🚽"
       },
       {
-       "img": "🐞"
+       "img": "🪑"
       },
       {
-       "img": "🌿"
+       "img": "🛁"
       }
      ],
      "answer": 1
@@ -380,7 +380,7 @@
      "audio": "audio/w-doorbell.mp3",
      "choices": [
       {
-       "img": "🐞"
+       "img": "🚪"
       },
       {
        "img": "🚗"
@@ -470,16 +470,16 @@
     },
     {
      "who": "sam",
-     "text": "I see a tree and a bird!",
-     "vi": "Mình thấy cái cây và con chim!",
-     "img": "🌳🐦",
+     "text": "I see a tree and a flower!",
+     "vi": "Mình thấy cái cây và bông hoa!",
+     "img": "🌳🌷",
      "audio": "audio/d10.mp3"
     },
     {
      "who": "pu",
-     "text": "And a bee, a butterfly, a ladybug!",
-     "vi": "Và con ong, con bướm, con bọ rùa!",
-     "img": "🐝🦋🐞",
+     "text": "And a chair, a door and a window!",
+     "vi": "Và cái ghế, cửa ra vào và cửa sổ!",
+     "img": "🪑🚪🪟",
      "audio": "audio/d11.mp3"
     },
     {
@@ -643,7 +643,7 @@
      "sentence": "Here's the ___ to my house.",
      "choices": [
       "key",
-      "bee"
+      "chair"
      ],
      "answer": 0
     },
@@ -652,10 +652,10 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🦋",
+     "img": "🌷",
      "sentence": "I see a ___ in the garden.",
      "choices": [
-      "butterfly",
+      "flower",
       "telephone"
      ],
      "answer": 0
@@ -815,10 +815,10 @@
     {
      "id": "sp-5",
      "type": "speak",
-     "img": "🐝",
+     "img": "🌷",
      "audio": "audio/s5.mp3",
-     "say": "I see a bee.",
-     "promptVi": "Nói: Mình thấy một con ong"
+     "say": "I see a flower.",
+     "promptVi": "Nói: Mình thấy một bông hoa"
     },
     {
      "id": "sp-6",
@@ -827,6 +827,275 @@
      "audio": "audio/s6.mp3",
      "say": "I like my house!",
      "promptVi": "Nói: Mình thích nhà của mình!"
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Minh's house",
+     "img": "🏠",
+     "sentences": [
+      {
+       "text": "Hello, I'm Minh.",
+       "vi": "Xin chào, mình là Minh.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "This is my house.",
+       "vi": "Đây là nhà của mình.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "There is a living room and a kitchen.",
+       "vi": "Có một phòng khách và một phòng bếp.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My bedroom is small and nice.",
+       "vi": "Phòng ngủ của mình nhỏ và đẹp.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "In the garden, I can see a tree and a flower.",
+       "vi": "Trong vườn, mình thấy một cái cây và một bông hoa.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My dad's car is in the garage.",
+       "vi": "Ô tô của bố mình ở trong nhà để xe.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Minh.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "This is my house.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "There is a living room and a kitchen.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My bedroom is small and nice.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In the garden, I can see a tree and a flower.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My dad's car is in the garage.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What's his name?",
+     "promptVi": "Tên bạn ấy là gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Minh. This is my house. There is a living room and a kitchen. My bedroom is small and nice. In the garden, I can see a tree and a flower. My dad's car is in the garage.",
+     "choices": [
+      {
+       "text": "Minh"
+      },
+      {
+       "text": "Nam"
+      },
+      {
+       "text": "Mai"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What is in the garden?",
+     "promptVi": "Trong vườn có gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Minh. This is my house. There is a living room and a kitchen. My bedroom is small and nice. In the garden, I can see a tree and a flower. My dad's car is in the garage.",
+     "choices": [
+      {
+       "text": "A car and a key."
+      },
+      {
+       "text": "A tree and a flower."
+      },
+      {
+       "text": "A bed and a bath."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Where is the car?",
+     "promptVi": "Ô tô ở đâu?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Minh. This is my house. There is a living room and a kitchen. My bedroom is small and nice. In the garden, I can see a tree and a flower. My dad's car is in the garage.",
+     "choices": [
+      {
+       "text": "In the kitchen."
+      },
+      {
+       "text": "In the bedroom."
+      },
+      {
+       "text": "In the garage."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-tree",
+     "type": "write",
+     "mode": "letters",
+     "word": "tree",
+     "vi": "cái cây",
+     "img": "🌳",
+     "audio": "audio/w-tree.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-door",
+     "type": "write",
+     "mode": "letters",
+     "word": "door",
+     "vi": "cửa ra vào",
+     "img": "🚪",
+     "audio": "audio/w-door.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-house",
+     "type": "write",
+     "mode": "letters",
+     "word": "house",
+     "vi": "ngôi nhà",
+     "img": "🏠",
+     "audio": "audio/w-house.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-kitchen",
+     "type": "write",
+     "mode": "letters",
+     "word": "kitchen",
+     "vi": "phòng bếp",
+     "img": "🍳",
+     "audio": "audio/w-kitchen.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-window",
+     "type": "write",
+     "mode": "type",
+     "word": "window",
+     "vi": "cửa sổ",
+     "img": "🪟",
+     "audio": "audio/w-window.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-garden",
+     "type": "write",
+     "mode": "type",
+     "word": "garden",
+     "vi": "khu vườn",
+     "img": "🌻",
+     "audio": "audio/w-garden.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-grass",
+     "type": "write",
+     "mode": "type",
+     "word": "grass",
+     "vi": "cỏ",
+     "img": "🌿",
+     "audio": "audio/w-grass.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "flower",
+     "vi": "bông hoa",
+     "img": "🌷",
+     "frame": "I can see a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "key",
+     "vi": "chìa khóa",
+     "img": "🔑",
+     "frame": "Where's my ___?",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
     }
    ]
   },
@@ -942,24 +1211,24 @@
        "audio": "audio/w-grass.mp3"
       },
       {
-       "word": "butterfly",
-       "img": "🦋",
-       "audio": "audio/w-butterfly.mp3"
+       "word": "flower",
+       "img": "🌷",
+       "audio": "audio/w-flower.mp3"
       },
       {
-       "word": "bird",
-       "img": "🐦",
-       "audio": "audio/w-bird.mp3"
+       "word": "chair",
+       "img": "🪑",
+       "audio": "audio/w-chair.mp3"
       },
       {
-       "word": "bee",
-       "img": "🐝",
-       "audio": "audio/w-bee.mp3"
+       "word": "window",
+       "img": "🪟",
+       "audio": "audio/w-window.mp3"
       },
       {
-       "word": "ladybug",
-       "img": "🐞",
-       "audio": "audio/w-ladybug.mp3"
+       "word": "door",
+       "img": "🚪",
+       "audio": "audio/w-door.mp3"
       },
       {
        "word": "key",
@@ -982,21 +1251,20 @@
        ]
       },
       {
-       "say": "A bird, a butterfly and a bee, please.",
+       "say": "A flower and a chair, please.",
        "audio": "audio/m2o2.mp3",
        "want": [
-        "bird",
-        "butterfly",
-        "bee"
+        "flower",
+        "chair"
        ]
       },
       {
-       "say": "A ladybug, a doorbell and a key, please.",
+       "say": "A door, a window and a doorbell, please.",
        "audio": "audio/m2o3.mp3",
        "want": [
-        "ladybug",
-        "doorbell",
-        "key"
+        "door",
+        "window",
+        "doorbell"
        ]
       }
      ]

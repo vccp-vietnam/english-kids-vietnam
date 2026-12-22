@@ -925,6 +925,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Duc likes animals",
+     "img": "🦘",
+     "sentences": [
+      {
+       "text": "Hello, I'm Duc.",
+       "vi": "Xin chào, mình là Duc.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I like koalas.",
+       "vi": "Mình thích gấu túi.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I like them because they can climb trees.",
+       "vi": "Mình thích chúng vì chúng leo cây được.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My sister likes otters.",
+       "vi": "Chị mình thích rái cá.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "They can swim very well.",
+       "vi": "Chúng bơi rất giỏi.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My friend likes eagles because they can fly.",
+       "vi": "Bạn mình thích đại bàng vì chúng bay được.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Duc.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I like koalas.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I like them because they can climb trees.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My sister likes otters.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "They can swim very well.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My friend likes eagles because they can fly.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What animal does Duc like?",
+     "promptVi": "Duc thích con vật nào?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Duc. I like koalas. I like them because they can climb trees. My sister likes otters. They can swim very well. My friend likes eagles because they can fly.",
+     "choices": [
+      {
+       "text": "Otters."
+      },
+      {
+       "text": "Eagles."
+      },
+      {
+       "text": "Koalas."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Why does Duc like them?",
+     "promptVi": "Vì sao Duc thích chúng?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Duc. I like koalas. I like them because they can climb trees. My sister likes otters. They can swim very well. My friend likes eagles because they can fly.",
+     "choices": [
+      {
+       "text": "Because they can climb trees."
+      },
+      {
+       "text": "Because they can swim."
+      },
+      {
+       "text": "Because they can fly."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Who likes otters?",
+     "promptVi": "Ai thích rái cá?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Duc. I like koalas. I like them because they can climb trees. My sister likes otters. They can swim very well. My friend likes eagles because they can fly.",
+     "choices": [
+      {
+       "text": "Duc."
+      },
+      {
+       "text": "Duc's sister."
+      },
+      {
+       "text": "Duc's friend."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-fox",
+     "type": "write",
+     "mode": "letters",
+     "word": "fox",
+     "vi": "con cáo",
+     "img": "🦊",
+     "audio": "audio/w-fox.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-koala",
+     "type": "write",
+     "mode": "letters",
+     "word": "koala",
+     "vi": "con gấu túi",
+     "img": "🐨",
+     "audio": "audio/w-koala.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-eagle",
+     "type": "write",
+     "mode": "letters",
+     "word": "eagle",
+     "vi": "con đại bàng",
+     "img": "🦅",
+     "audio": "audio/w-eagle.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-spider",
+     "type": "write",
+     "mode": "letters",
+     "word": "spider",
+     "vi": "con nhện",
+     "img": "🕷️",
+     "audio": "audio/w-spider.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-otter",
+     "type": "write",
+     "mode": "type",
+     "word": "otter",
+     "vi": "con rái cá",
+     "img": "🦦",
+     "audio": "audio/w-otter.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-lizard",
+     "type": "write",
+     "mode": "type",
+     "word": "lizard",
+     "vi": "con thằn lằn",
+     "img": "🦎",
+     "audio": "audio/w-lizard.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-squid",
+     "type": "write",
+     "mode": "type",
+     "word": "squid",
+     "vi": "con mực",
+     "img": "🦑",
+     "audio": "audio/w-squid.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "cheetah",
+     "vi": "con báo săn",
+     "img": "🐆",
+     "frame": "A ___ is very fast. It can run.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "sloth",
+     "vi": "con lười",
+     "img": "🦥",
+     "frame": "A ___ is very slow. It sleeps in the tree.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

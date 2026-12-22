@@ -833,6 +833,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Lucy's school bag",
+     "img": "🎒",
+     "sentences": [
+      {
+       "text": "Hello, I'm Lucy.",
+       "vi": "Xin chào, mình là Lucy.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I have a new school bag.",
+       "vi": "Mình có một cái cặp sách mới.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I have a pencil case and two books.",
+       "vi": "Mình có một hộp bút và hai quyển sách.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I have a pen and a ruler.",
+       "vi": "Mình có một bút mực và một cái thước.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "I don't have an eraser.",
+       "vi": "Mình không có cục tẩy.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My umbrella is in my bag, too.",
+       "vi": "Cái ô của mình cũng ở trong cặp.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Lucy.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have a new school bag.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have a pencil case and two books.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have a pen and a ruler.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I don't have an eraser.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My umbrella is in my bag, too.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "How many books does Lucy have?",
+     "promptVi": "Lucy có mấy quyển sách?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Lucy. I have a new school bag. I have a pencil case and two books. I have a pen and a ruler. I don't have an eraser. My umbrella is in my bag, too.",
+     "choices": [
+      {
+       "text": "one"
+      },
+      {
+       "text": "three"
+      },
+      {
+       "text": "two"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What doesn't Lucy have?",
+     "promptVi": "Lucy không có gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Lucy. I have a new school bag. I have a pencil case and two books. I have a pen and a ruler. I don't have an eraser. My umbrella is in my bag, too.",
+     "choices": [
+      {
+       "text": "An eraser"
+      },
+      {
+       "text": "A ruler"
+      },
+      {
+       "text": "A pen"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Where is the umbrella?",
+     "promptVi": "Cái ô ở đâu?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Lucy. I have a new school bag. I have a pencil case and two books. I have a pen and a ruler. I don't have an eraser. My umbrella is in my bag, too.",
+     "choices": [
+      {
+       "text": "In the pencil case"
+      },
+      {
+       "text": "In her bag"
+      },
+      {
+       "text": "In the lunch box"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-pen",
+     "type": "write",
+     "mode": "letters",
+     "word": "pen",
+     "vi": "bút mực",
+     "img": "🖊️",
+     "audio": "audio/w-pen.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-ruler",
+     "type": "write",
+     "mode": "letters",
+     "word": "ruler",
+     "vi": "cái thước",
+     "img": "📏",
+     "audio": "audio/w-ruler.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-book",
+     "type": "write",
+     "mode": "letters",
+     "word": "book",
+     "vi": "quyển sách",
+     "img": "📘",
+     "audio": "audio/w-book.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-paper",
+     "type": "write",
+     "mode": "type",
+     "word": "paper",
+     "vi": "tờ giấy",
+     "img": "📄",
+     "audio": "audio/w-paper.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-folder",
+     "type": "write",
+     "mode": "type",
+     "word": "folder",
+     "vi": "bìa hồ sơ",
+     "img": "📁",
+     "audio": "audio/w-folder.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-pencil",
+     "type": "write",
+     "mode": "type",
+     "word": "pencil",
+     "vi": "bút chì",
+     "img": "✏️",
+     "audio": "audio/w-pencil.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "umbrella",
+     "vi": "cái ô",
+     "img": "☂️",
+     "frame": "I have an ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "scissors",
+     "vi": "cái kéo",
+     "img": "✂️",
+     "frame": "I cut paper with ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "clipboard",
+     "vi": "bìa kẹp giấy",
+     "img": "📋",
+     "frame": "I have a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

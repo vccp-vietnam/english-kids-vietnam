@@ -884,6 +884,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Khoa at the zoo",
+     "img": "🦓",
+     "sentences": [
+      {
+       "text": "Hi, I'm Khoa.",
+       "vi": "Chào bạn, mình là Khoa.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Look at the zebra!",
+       "vi": "Nhìn con ngựa vằn kìa!",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "The monkey likes bananas.",
+       "vi": "Con khỉ thích chuối.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "The panda eats bamboo.",
+       "vi": "Con gấu trúc ăn tre.",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Khoa.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Look at the zebra!",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The monkey likes bananas.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The panda eats bamboo.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What can you look at?",
+     "promptVi": "Có thể nhìn con gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Khoa. Look at the zebra! The monkey likes bananas. The panda eats bamboo.",
+     "choices": [
+      {
+       "text": "a tiger"
+      },
+      {
+       "text": "a hippo"
+      },
+      {
+       "text": "a zebra"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What does the monkey like?",
+     "promptVi": "Con khỉ thích gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Khoa. Look at the zebra! The monkey likes bananas. The panda eats bamboo.",
+     "choices": [
+      {
+       "text": "bananas"
+      },
+      {
+       "text": "fish"
+      },
+      {
+       "text": "meat"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What eats bamboo?",
+     "promptVi": "Con gì ăn tre?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Khoa. Look at the zebra! The monkey likes bananas. The panda eats bamboo.",
+     "choices": [
+      {
+       "text": "the bear"
+      },
+      {
+       "text": "the panda"
+      },
+      {
+       "text": "the parrot"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-zebra",
+     "type": "write",
+     "mode": "letters",
+     "word": "zebra",
+     "vi": "con ngựa vằn",
+     "img": "🦓",
+     "audio": "audio/w-zebra.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-panda",
+     "type": "write",
+     "mode": "letters",
+     "word": "panda",
+     "vi": "con gấu trúc",
+     "img": "🐼",
+     "audio": "audio/w-panda.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-monkey",
+     "type": "write",
+     "mode": "letters",
+     "word": "monkey",
+     "vi": "con khỉ",
+     "img": "🐒",
+     "audio": "audio/w-monkey.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-zoo",
+     "type": "write",
+     "mode": "type",
+     "word": "zoo",
+     "vi": "vườn thú",
+     "img": "🦁",
+     "audio": "audio/w-zoo.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-bear",
+     "type": "write",
+     "mode": "type",
+     "word": "bear",
+     "vi": "con gấu",
+     "img": "🐻",
+     "audio": "audio/w-bear.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "fish",
+     "vi": "con cá",
+     "img": "🐟",
+     "frame": "The penguin eats ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

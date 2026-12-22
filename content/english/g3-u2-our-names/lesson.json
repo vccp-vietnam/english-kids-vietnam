@@ -924,6 +924,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Hoa's new friend",
+     "img": "🏷️",
+     "sentences": [
+      {
+       "text": "Hi! My name's Hoa.",
+       "vi": "Chào bạn! Mình tên là Hoa.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I'm eight years old.",
+       "vi": "Mình tám tuổi.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "This is my friend Nam.",
+       "vi": "Đây là bạn Nam của mình.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "Nam is nine years old.",
+       "vi": "Nam chín tuổi.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "I have a pen in my bag.",
+       "vi": "Mình có một cái bút mực trong túi.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "Nam has a ruler and a notebook.",
+       "vi": "Nam có một cái thước và một quyển vở.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi! My name's Hoa.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm eight years old.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "This is my friend Nam.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Nam is nine years old.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have a pen in my bag.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Nam has a ruler and a notebook.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "How old is Hoa?",
+     "promptVi": "Hoa bao nhiêu tuổi?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi! My name's Hoa. I'm eight years old. This is my friend Nam. Nam is nine years old. I have a pen in my bag. Nam has a ruler and a notebook.",
+     "choices": [
+      {
+       "text": "seven"
+      },
+      {
+       "text": "nine"
+      },
+      {
+       "text": "eight"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who is nine years old?",
+     "promptVi": "Ai chín tuổi?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi! My name's Hoa. I'm eight years old. This is my friend Nam. Nam is nine years old. I have a pen in my bag. Nam has a ruler and a notebook.",
+     "choices": [
+      {
+       "text": "Nam"
+      },
+      {
+       "text": "Hoa"
+      },
+      {
+       "text": "Tom"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What is in Hoa's bag?",
+     "promptVi": "Trong túi của Hoa có gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi! My name's Hoa. I'm eight years old. This is my friend Nam. Nam is nine years old. I have a pen in my bag. Nam has a ruler and a notebook.",
+     "choices": [
+      {
+       "text": "A ruler"
+      },
+      {
+       "text": "A pen"
+      },
+      {
+       "text": "A notebook"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-bag",
+     "type": "write",
+     "mode": "letters",
+     "word": "bag",
+     "vi": "cái túi",
+     "img": "👜",
+     "audio": "audio/w-bag.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-pen",
+     "type": "write",
+     "mode": "letters",
+     "word": "pen",
+     "vi": "bút mực",
+     "img": "🖊️",
+     "audio": "audio/w-pen.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-six",
+     "type": "write",
+     "mode": "letters",
+     "word": "six",
+     "vi": "sáu",
+     "img": "6️⃣",
+     "audio": "audio/w-six.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-ten",
+     "type": "write",
+     "mode": "type",
+     "word": "ten",
+     "vi": "mười",
+     "img": "🔟",
+     "audio": "audio/w-ten.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-name",
+     "type": "write",
+     "mode": "type",
+     "word": "name",
+     "vi": "tên",
+     "img": "🏷️",
+     "audio": "audio/w-name.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-ruler",
+     "type": "write",
+     "mode": "type",
+     "word": "ruler",
+     "vi": "cái thước",
+     "img": "📏",
+     "audio": "audio/w-ruler.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "eight",
+     "vi": "tám",
+     "img": "8️⃣",
+     "frame": "I'm ___ years old.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "birthday",
+     "vi": "sinh nhật",
+     "img": "🎉",
+     "frame": "It's my ___!",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "pencil",
+     "vi": "bút chì",
+     "img": "✏️",
+     "frame": "I have a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

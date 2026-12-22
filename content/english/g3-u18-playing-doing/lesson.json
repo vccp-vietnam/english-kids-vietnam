@@ -863,6 +863,231 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Chi's family at home",
+     "img": "🏠",
+     "sentences": [
+      {
+       "text": "I'm Chi.",
+       "vi": "Mình là Chi.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I'm doing my homework.",
+       "vi": "Mình đang làm bài tập.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "My mom is cooking.",
+       "vi": "Mẹ mình đang nấu ăn.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My dad is washing the dishes.",
+       "vi": "Bố mình đang rửa bát.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "My brother is watching TV.",
+       "vi": "Anh trai mình đang xem ti vi.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My sister is feeding the cat.",
+       "vi": "Chị mình đang cho mèo ăn.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Chi.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm doing my homework.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mom is cooking.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My dad is washing the dishes.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My brother is watching TV.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My sister is feeding the cat.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What is Chi doing?",
+     "promptVi": "Chi đang làm gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Chi. I'm doing my homework. My mom is cooking. My dad is washing the dishes. My brother is watching TV. My sister is feeding the cat.",
+     "choices": [
+      {
+       "text": "Making the bed"
+      },
+      {
+       "text": "Drawing"
+      },
+      {
+       "text": "Doing homework"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who is washing the dishes?",
+     "promptVi": "Ai đang rửa bát?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Chi. I'm doing my homework. My mom is cooking. My dad is washing the dishes. My brother is watching TV. My sister is feeding the cat.",
+     "choices": [
+      {
+       "text": "Chi's dad"
+      },
+      {
+       "text": "Chi's mom"
+      },
+      {
+       "text": "Chi's brother"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What is Chi's brother doing?",
+     "promptVi": "Anh trai Chi đang làm gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Chi. I'm doing my homework. My mom is cooking. My dad is washing the dishes. My brother is watching TV. My sister is feeding the cat.",
+     "choices": [
+      {
+       "text": "Cooking"
+      },
+      {
+       "text": "Watching TV"
+      },
+      {
+       "text": "Feeding the cat"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-reading",
+     "type": "write",
+     "mode": "letters",
+     "word": "reading",
+     "vi": "đọc sách",
+     "img": "📖",
+     "audio": "audio/w-reading.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-cooking",
+     "type": "write",
+     "mode": "letters",
+     "word": "cooking",
+     "vi": "nấu ăn",
+     "img": "🍳",
+     "audio": "audio/w-cooking.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-singing",
+     "type": "write",
+     "mode": "type",
+     "word": "singing",
+     "vi": "hát",
+     "img": "🎤",
+     "audio": "audio/w-singing.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-drawing",
+     "type": "write",
+     "mode": "type",
+     "word": "drawing",
+     "vi": "vẽ",
+     "img": "✏️",
+     "audio": "audio/w-drawing.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "dancing",
+     "vi": "nhảy múa",
+     "img": "💃",
+     "frame": "I'm ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

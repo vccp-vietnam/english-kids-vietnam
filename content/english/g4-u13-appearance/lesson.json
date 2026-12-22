@@ -928,6 +928,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Bill's family",
+     "img": "🧍",
+     "sentences": [
+      {
+       "text": "Hello, I'm Bill.",
+       "vi": "Xin chào, mình là Bill.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "My dad is tall.",
+       "vi": "Bố mình cao.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "He has short hair.",
+       "vi": "Bố có tóc ngắn.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My mom has long hair and big eyes.",
+       "vi": "Mẹ mình có tóc dài và đôi mắt to.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "My grandpa is old.",
+       "vi": "Ông mình đã già.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "He wears glasses.",
+       "vi": "Ông đeo kính.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Bill.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My dad is tall.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "He has short hair.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mom has long hair and big eyes.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My grandpa is old.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "He wears glasses.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What does Bill's dad look like?",
+     "promptVi": "Bố của Bill trông thế nào?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Bill. My dad is tall. He has short hair. My mom has long hair and big eyes. My grandpa is old. He wears glasses.",
+     "choices": [
+      {
+       "text": "He's short."
+      },
+      {
+       "text": "He's tall."
+      },
+      {
+       "text": "He's young."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who has long hair?",
+     "promptVi": "Ai có tóc dài?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Bill. My dad is tall. He has short hair. My mom has long hair and big eyes. My grandpa is old. He wears glasses.",
+     "choices": [
+      {
+       "text": "Bill's dad."
+      },
+      {
+       "text": "Bill's grandpa."
+      },
+      {
+       "text": "Bill's mom."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Who wears glasses?",
+     "promptVi": "Ai đeo kính?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Bill. My dad is tall. He has short hair. My mom has long hair and big eyes. My grandpa is old. He wears glasses.",
+     "choices": [
+      {
+       "text": "Bill's grandpa."
+      },
+      {
+       "text": "Bill's mom."
+      },
+      {
+       "text": "Bill's dad."
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-eyes",
+     "type": "write",
+     "mode": "letters",
+     "word": "eyes",
+     "vi": "đôi mắt",
+     "img": "👀",
+     "audio": "audio/w-eyes.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-nose",
+     "type": "write",
+     "mode": "letters",
+     "word": "nose",
+     "vi": "cái mũi",
+     "img": "👃",
+     "audio": "audio/w-nose.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-ears",
+     "type": "write",
+     "mode": "letters",
+     "word": "ears",
+     "vi": "đôi tai",
+     "img": "👂",
+     "audio": "audio/w-ears.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-mouth",
+     "type": "write",
+     "mode": "letters",
+     "word": "mouth",
+     "vi": "cái miệng",
+     "img": "👄",
+     "audio": "audio/w-mouth.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-glasses",
+     "type": "write",
+     "mode": "type",
+     "word": "glasses",
+     "vi": "kính mắt",
+     "img": "👓",
+     "audio": "audio/w-glasses.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-beard",
+     "type": "write",
+     "mode": "type",
+     "word": "beard",
+     "vi": "bộ râu",
+     "img": "🧔",
+     "audio": "audio/w-beard.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-young",
+     "type": "write",
+     "mode": "type",
+     "word": "young",
+     "vi": "trẻ",
+     "img": "👶",
+     "audio": "audio/w-young.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "tall",
+     "vi": "cao",
+     "img": "🦒",
+     "frame": "A giraffe is very ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "slim",
+     "vi": "mảnh khảnh",
+     "img": "🧍",
+     "frame": "She's thin. She's ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

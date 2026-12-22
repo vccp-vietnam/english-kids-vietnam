@@ -835,6 +835,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Mary's bedroom",
+     "img": "🛏️",
+     "sentences": [
+      {
+       "text": "I'm Mary.",
+       "vi": "Mình là Mary.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "This is my bedroom.",
+       "vi": "Đây là phòng ngủ của mình.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "There's a bed and a desk.",
+       "vi": "Có một cái giường và một cái bàn học.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "There's a lamp on the desk.",
+       "vi": "Có một cái đèn trên bàn học.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "There are two windows.",
+       "vi": "Có hai cửa sổ.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "There are three books on the shelf.",
+       "vi": "Có ba quyển sách trên kệ.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Mary.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "This is my bedroom.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "There's a bed and a desk.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "There's a lamp on the desk.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "There are two windows.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "There are three books on the shelf.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What is on the desk?",
+     "promptVi": "Trên bàn học có gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Mary. This is my bedroom. There's a bed and a desk. There's a lamp on the desk. There are two windows. There are three books on the shelf.",
+     "choices": [
+      {
+       "text": "A clock"
+      },
+      {
+       "text": "A lamp"
+      },
+      {
+       "text": "A cap"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "How many windows are there?",
+     "promptVi": "Có mấy cửa sổ?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Mary. This is my bedroom. There's a bed and a desk. There's a lamp on the desk. There are two windows. There are three books on the shelf.",
+     "choices": [
+      {
+       "text": "two"
+      },
+      {
+       "text": "one"
+      },
+      {
+       "text": "three"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Where are the books?",
+     "promptVi": "Những quyển sách ở đâu?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Mary. This is my bedroom. There's a bed and a desk. There's a lamp on the desk. There are two windows. There are three books on the shelf.",
+     "choices": [
+      {
+       "text": "On the bed"
+      },
+      {
+       "text": "By the door"
+      },
+      {
+       "text": "On the shelf"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-bed",
+     "type": "write",
+     "mode": "letters",
+     "word": "bed",
+     "vi": "cái giường",
+     "img": "🛏️",
+     "audio": "audio/w-bed.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-lamp",
+     "type": "write",
+     "mode": "letters",
+     "word": "lamp",
+     "vi": "cái đèn",
+     "img": "💡",
+     "audio": "audio/w-lamp.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-door",
+     "type": "write",
+     "mode": "letters",
+     "word": "door",
+     "vi": "cửa ra vào",
+     "img": "🚪",
+     "audio": "audio/w-door.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-clock",
+     "type": "write",
+     "mode": "type",
+     "word": "clock",
+     "vi": "đồng hồ",
+     "img": "⏰",
+     "audio": "audio/w-clock.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-window",
+     "type": "write",
+     "mode": "type",
+     "word": "window",
+     "vi": "cửa sổ",
+     "img": "🪟",
+     "audio": "audio/w-window.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-radio",
+     "type": "write",
+     "mode": "type",
+     "word": "radio",
+     "vi": "cái đài",
+     "img": "📻",
+     "audio": "audio/w-radio.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "cap",
+     "vi": "mũ lưỡi trai",
+     "img": "🧢",
+     "frame": "There's a ___ on the bed.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "shoes",
+     "vi": "đôi giày",
+     "img": "👟",
+     "frame": "There are ___ by the door.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "computer",
+     "vi": "máy tính",
+     "img": "💻",
+     "frame": "There's a ___ on the desk.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

@@ -841,6 +841,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Tom's farm",
+     "img": "🐄",
+     "sentences": [
+      {
+       "text": "Hi, I'm Tom.",
+       "vi": "Chào bạn, mình là Tom.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Look at the cow!",
+       "vi": "Nhìn con bò kìa!",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "The hen is in the box.",
+       "vi": "Con gà mái ở trong hộp.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I see two sheep.",
+       "vi": "Mình thấy hai con cừu.",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Tom.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Look at the cow!",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The hen is in the box.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I see two sheep.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where is the hen?",
+     "promptVi": "Con gà mái ở đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Tom. Look at the cow! The hen is in the box. I see two sheep.",
+     "choices": [
+      {
+       "text": "in the bag"
+      },
+      {
+       "text": "in the box"
+      },
+      {
+       "text": "in the basket"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "How many sheep does Tom see?",
+     "promptVi": "Tom thấy mấy con cừu?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Tom. Look at the cow! The hen is in the box. I see two sheep.",
+     "choices": [
+      {
+       "text": "three"
+      },
+      {
+       "text": "four"
+      },
+      {
+       "text": "two"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What animal can Tom see?",
+     "promptVi": "Tom thấy con gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Tom. Look at the cow! The hen is in the box. I see two sheep.",
+     "choices": [
+      {
+       "text": "a cow"
+      },
+      {
+       "text": "an ox"
+      },
+      {
+       "text": "a turkey"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-hen",
+     "type": "write",
+     "mode": "letters",
+     "word": "hen",
+     "vi": "con gà mái",
+     "img": "🐔",
+     "audio": "audio/w-hen.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-sheep",
+     "type": "write",
+     "mode": "letters",
+     "word": "sheep",
+     "vi": "con cừu",
+     "img": "🐑",
+     "audio": "audio/w-sheep.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-corn",
+     "type": "write",
+     "mode": "letters",
+     "word": "corn",
+     "vi": "bắp ngô",
+     "img": "🌽",
+     "audio": "audio/w-corn.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-ox",
+     "type": "write",
+     "mode": "type",
+     "word": "ox",
+     "vi": "con bò đực",
+     "img": "🐂",
+     "audio": "audio/w-ox.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-box",
+     "type": "write",
+     "mode": "type",
+     "word": "box",
+     "vi": "cái hộp",
+     "img": "📦",
+     "audio": "audio/w-box.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "three",
+     "vi": "ba",
+     "img": "3️⃣",
+     "frame": "I see ___ chicks. 🐥🐥🐥",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

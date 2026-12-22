@@ -856,6 +856,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Minh's favourite subject",
+     "img": "⭐",
+     "sentences": [
+      {
+       "text": "Hi, I'm Minh.",
+       "vi": "Chào, mình là Minh.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "My favourite subject is Biology.",
+       "vi": "Môn mình thích nhất là Sinh học.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I like it because I want to be a doctor.",
+       "vi": "Mình thích vì mình muốn làm bác sĩ.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My friend Mai likes Geography.",
+       "vi": "Bạn Mai của mình thích môn Địa lý.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "She wants to be an explorer.",
+       "vi": "Bạn ấy muốn làm nhà thám hiểm.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "She has a big atlas.",
+       "vi": "Bạn ấy có một tập bản đồ to.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Minh.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My favourite subject is Biology.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I like it because I want to be a doctor.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My friend Mai likes Geography.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "She wants to be an explorer.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "She has a big atlas.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What is Minh's favourite subject?",
+     "promptVi": "Môn Minh thích nhất là gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Minh. My favourite subject is Biology. I like it because I want to be a doctor. My friend Mai likes Geography. She wants to be an explorer. She has a big atlas.",
+     "choices": [
+      {
+       "text": "Geography"
+      },
+      {
+       "text": "Chemistry"
+      },
+      {
+       "text": "Biology"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What does Minh want to be?",
+     "promptVi": "Minh muốn làm gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Minh. My favourite subject is Biology. I like it because I want to be a doctor. My friend Mai likes Geography. She wants to be an explorer. She has a big atlas.",
+     "choices": [
+      {
+       "text": "A doctor."
+      },
+      {
+       "text": "An explorer."
+      },
+      {
+       "text": "A writer."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does Mai have?",
+     "promptVi": "Mai có gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Minh. My favourite subject is Biology. I like it because I want to be a doctor. My friend Mai likes Geography. She wants to be an explorer. She has a big atlas.",
+     "choices": [
+      {
+       "text": "A telescope."
+      },
+      {
+       "text": "An atlas."
+      },
+      {
+       "text": "A magnet."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-doctor",
+     "type": "write",
+     "mode": "letters",
+     "word": "doctor",
+     "vi": "bác sĩ",
+     "img": "🧑‍⚕️",
+     "audio": "audio/w-doctor.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-writer",
+     "type": "write",
+     "mode": "letters",
+     "word": "writer",
+     "vi": "nhà văn",
+     "img": "✍️",
+     "audio": "audio/w-writer.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-magnet",
+     "type": "write",
+     "mode": "letters",
+     "word": "magnet",
+     "vi": "nam châm",
+     "img": "🧲",
+     "audio": "audio/w-magnet.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-atlas",
+     "type": "write",
+     "mode": "letters",
+     "word": "atlas",
+     "vi": "tập bản đồ",
+     "img": "🗺️",
+     "audio": "audio/w-atlas.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-engineer",
+     "type": "write",
+     "mode": "type",
+     "word": "engineer",
+     "vi": "kỹ sư",
+     "img": "🏗️",
+     "audio": "audio/w-engineer.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-scientist",
+     "type": "write",
+     "mode": "type",
+     "word": "scientist",
+     "vi": "nhà khoa học",
+     "img": "🧑‍🔬",
+     "audio": "audio/w-scientist.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-astronaut",
+     "type": "write",
+     "mode": "type",
+     "word": "astronaut",
+     "vi": "phi hành gia",
+     "img": "🧑‍🚀",
+     "audio": "audio/w-astronaut.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "telescope",
+     "vi": "kính thiên văn",
+     "img": "🔭",
+     "frame": "I can see the stars with a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "because",
+     "vi": "bởi vì",
+     "img": "💡",
+     "frame": "I like Math ___ it is fun.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

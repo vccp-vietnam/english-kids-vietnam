@@ -859,6 +859,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Hoa in the countryside",
+     "img": "🌾",
+     "sentences": [
+      {
+       "text": "Hi, I'm Hoa.",
+       "vi": "Chào bạn, mình là Hoa.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I like the countryside.",
+       "vi": "Mình thích miền quê.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "Look at the river!",
+       "vi": "Nhìn dòng sông kìa!",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I like the rabbit.",
+       "vi": "Mình thích con thỏ.",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Hoa.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I like the countryside.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Look at the river!",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I like the rabbit.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What does Hoa like?",
+     "promptVi": "Hoa thích gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Hoa. I like the countryside. Look at the river! I like the rabbit.",
+     "choices": [
+      {
+       "text": "the school"
+      },
+      {
+       "text": "the countryside"
+      },
+      {
+       "text": "the rain"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What can Hoa see?",
+     "promptVi": "Hoa thấy cái gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Hoa. I like the countryside. Look at the river! I like the rabbit.",
+     "choices": [
+      {
+       "text": "a road"
+      },
+      {
+       "text": "a cloud"
+      },
+      {
+       "text": "a river"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What animal does Hoa like?",
+     "promptVi": "Hoa thích con vật nào?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Hoa. I like the countryside. Look at the river! I like the rabbit.",
+     "choices": [
+      {
+       "text": "the rabbit"
+      },
+      {
+       "text": "the pig"
+      },
+      {
+       "text": "the goat"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-river",
+     "type": "write",
+     "mode": "letters",
+     "word": "river",
+     "vi": "dòng sông",
+     "img": "🏞️",
+     "audio": "audio/w-river.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-rabbit",
+     "type": "write",
+     "mode": "letters",
+     "word": "rabbit",
+     "vi": "con thỏ",
+     "img": "🐰",
+     "audio": "audio/w-rabbit.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-road",
+     "type": "write",
+     "mode": "letters",
+     "word": "road",
+     "vi": "con đường",
+     "img": "🛣️",
+     "audio": "audio/w-road.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-cow",
+     "type": "write",
+     "mode": "type",
+     "word": "cow",
+     "vi": "con bò",
+     "img": "🐄",
+     "audio": "audio/w-cow.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-pig",
+     "type": "write",
+     "mode": "type",
+     "word": "pig",
+     "vi": "con heo",
+     "img": "🐖",
+     "audio": "audio/w-pig.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "mountain",
+     "vi": "ngọn núi",
+     "img": "⛰️",
+     "frame": "Look at the big ___!",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

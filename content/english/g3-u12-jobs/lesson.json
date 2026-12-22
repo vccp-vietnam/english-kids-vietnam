@@ -959,6 +959,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Bill's family jobs",
+     "img": "👩‍⚕️",
+     "sentences": [
+      {
+       "text": "Hello, I'm Bill.",
+       "vi": "Xin chào, mình là Bill.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "My mom is a nurse.",
+       "vi": "Mẹ mình là y tá.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "My dad is a driver.",
+       "vi": "Bố mình là tài xế.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "He has a big truck.",
+       "vi": "Bố có một chiếc xe tải to.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "My uncle is a farmer.",
+       "vi": "Chú mình là nông dân.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My aunt is a singer.",
+       "vi": "Cô mình là ca sĩ.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Bill.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mom is a nurse.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My dad is a driver.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "He has a big truck.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My uncle is a farmer.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My aunt is a singer.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What is Bill's mom's job?",
+     "promptVi": "Mẹ Bill làm nghề gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Bill. My mom is a nurse. My dad is a driver. He has a big truck. My uncle is a farmer. My aunt is a singer.",
+     "choices": [
+      {
+       "text": "A doctor"
+      },
+      {
+       "text": "A cook"
+      },
+      {
+       "text": "A nurse"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What does Bill's dad have?",
+     "promptVi": "Bố Bill có gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Bill. My mom is a nurse. My dad is a driver. He has a big truck. My uncle is a farmer. My aunt is a singer.",
+     "choices": [
+      {
+       "text": "A truck"
+      },
+      {
+       "text": "A tractor"
+      },
+      {
+       "text": "A microphone"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Who is a farmer?",
+     "promptVi": "Ai là nông dân?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Bill. My mom is a nurse. My dad is a driver. He has a big truck. My uncle is a farmer. My aunt is a singer.",
+     "choices": [
+      {
+       "text": "His dad"
+      },
+      {
+       "text": "His uncle"
+      },
+      {
+       "text": "His aunt"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-farmer",
+     "type": "write",
+     "mode": "letters",
+     "word": "farmer",
+     "vi": "bác nông dân",
+     "img": "🧑‍🌾",
+     "audio": "audio/w-farmer.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-singer",
+     "type": "write",
+     "mode": "letters",
+     "word": "singer",
+     "vi": "ca sĩ",
+     "img": "🧑‍🎤",
+     "audio": "audio/w-singer.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-teacher",
+     "type": "write",
+     "mode": "letters",
+     "word": "teacher",
+     "vi": "cô giáo",
+     "img": "🧑‍🏫",
+     "audio": "audio/w-teacher.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-cook",
+     "type": "write",
+     "mode": "type",
+     "word": "cook",
+     "vi": "đầu bếp",
+     "img": "🧑‍🍳",
+     "audio": "audio/w-cook.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-nurse",
+     "type": "write",
+     "mode": "type",
+     "word": "nurse",
+     "vi": "cô y tá",
+     "img": "👩‍⚕️",
+     "audio": "audio/w-nurse.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-doctor",
+     "type": "write",
+     "mode": "type",
+     "word": "doctor",
+     "vi": "bác sĩ",
+     "img": "🧑‍⚕️",
+     "audio": "audio/w-doctor.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "mask",
+     "vi": "khẩu trang",
+     "img": "😷",
+     "frame": "She has a ___ on her face.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "truck",
+     "vi": "xe tải",
+     "img": "🚚",
+     "frame": "Look at the big ___!",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "corn",
+     "vi": "bắp ngô",
+     "img": "🌽",
+     "frame": "The farmer has ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

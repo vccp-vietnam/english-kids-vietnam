@@ -832,6 +832,214 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Nam's birthday",
+     "img": "🎂",
+     "sentences": [
+      {
+       "text": "Hi, I'm Nam.",
+       "vi": "Chào bạn, mình là Nam.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "It's my birthday.",
+       "vi": "Hôm nay là sinh nhật mình.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I want some pizza.",
+       "vi": "Mình muốn ăn pizza.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "Look at my balloons!",
+       "vi": "Nhìn những quả bóng bay của mình!",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Nam.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "It's my birthday.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I want some pizza.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Look at my balloons!",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Whose birthday is it?",
+     "promptVi": "Sinh nhật của ai?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Nam. It's my birthday. I want some pizza. Look at my balloons!",
+     "choices": [
+      {
+       "text": "Ben"
+      },
+      {
+       "text": "Nam"
+      },
+      {
+       "text": "Lan"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What does Nam want?",
+     "promptVi": "Nam muốn ăn gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Nam. It's my birthday. I want some pizza. Look at my balloons!",
+     "choices": [
+      {
+       "text": "pizza"
+      },
+      {
+       "text": "pasta"
+      },
+      {
+       "text": "popcorn"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What can you look at?",
+     "promptVi": "Có thể nhìn cái gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Nam. It's my birthday. I want some pizza. Look at my balloons!",
+     "choices": [
+      {
+       "text": "candles"
+      },
+      {
+       "text": "cards"
+      },
+      {
+       "text": "balloons"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-cake",
+     "type": "write",
+     "mode": "letters",
+     "word": "cake",
+     "vi": "bánh ngọt",
+     "img": "🍰",
+     "audio": "audio/w-cake.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-pizza",
+     "type": "write",
+     "mode": "letters",
+     "word": "pizza",
+     "vi": "bánh pizza",
+     "img": "🍕",
+     "audio": "audio/w-pizza.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-candy",
+     "type": "write",
+     "mode": "letters",
+     "word": "candy",
+     "vi": "kẹo",
+     "img": "🍬",
+     "audio": "audio/w-candy.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-pie",
+     "type": "write",
+     "mode": "type",
+     "word": "pie",
+     "vi": "bánh nướng nhân trái cây",
+     "img": "🥧",
+     "audio": "audio/w-pie.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-milk",
+     "type": "write",
+     "mode": "type",
+     "word": "milk",
+     "vi": "sữa",
+     "img": "🥛",
+     "audio": "audio/w-milk.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "juice",
+     "vi": "nước ép",
+     "img": "🧃",
+     "frame": "I want some ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

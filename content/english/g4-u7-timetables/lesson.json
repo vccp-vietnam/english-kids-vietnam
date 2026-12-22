@@ -828,6 +828,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Lucy's timetable",
+     "img": "🗓️",
+     "sentences": [
+      {
+       "text": "Hello, I'm Lucy.",
+       "vi": "Xin chào, mình là Lucy.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "This is my timetable.",
+       "vi": "Đây là thời khóa biểu của mình.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "Today I have Math and Vietnamese.",
+       "vi": "Hôm nay mình học Toán và Tiếng Việt.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I have History on Wednesdays.",
+       "vi": "Mình học Lịch sử vào thứ Tư.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "I have P.E. on Fridays.",
+       "vi": "Mình học Thể dục vào thứ Sáu.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My notebook and ruler are in my bag.",
+       "vi": "Vở và thước của mình ở trong cặp.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Lucy.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "This is my timetable.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Today I have Math and Vietnamese.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have History on Wednesdays.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have P.E. on Fridays.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My notebook and ruler are in my bag.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What does Lucy have today?",
+     "promptVi": "Hôm nay Lucy học gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Lucy. This is my timetable. Today I have Math and Vietnamese. I have History on Wednesdays. I have P.E. on Fridays. My notebook and ruler are in my bag.",
+     "choices": [
+      {
+       "text": "Art and Music."
+      },
+      {
+       "text": "Math and Vietnamese."
+      },
+      {
+       "text": "Math and Science."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "When does Lucy have History?",
+     "promptVi": "Khi nào Lucy học Lịch sử?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Lucy. This is my timetable. Today I have Math and Vietnamese. I have History on Wednesdays. I have P.E. on Fridays. My notebook and ruler are in my bag.",
+     "choices": [
+      {
+       "text": "On Wednesdays."
+      },
+      {
+       "text": "On Fridays."
+      },
+      {
+       "text": "On Mondays."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What is in Lucy's bag?",
+     "promptVi": "Trong cặp Lucy có gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Lucy. This is my timetable. Today I have Math and Vietnamese. I have History on Wednesdays. I have P.E. on Fridays. My notebook and ruler are in my bag.",
+     "choices": [
+      {
+       "text": "A lunch box and scissors."
+      },
+      {
+       "text": "A textbook and a pencil case."
+      },
+      {
+       "text": "A notebook and a ruler."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-ruler",
+     "type": "write",
+     "mode": "letters",
+     "word": "ruler",
+     "vi": "cái thước",
+     "img": "📏",
+     "audio": "audio/w-ruler.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-notebook",
+     "type": "write",
+     "mode": "letters",
+     "word": "notebook",
+     "vi": "quyển vở",
+     "img": "📓",
+     "audio": "audio/w-notebook.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-history",
+     "type": "write",
+     "mode": "letters",
+     "word": "History",
+     "vi": "môn Lịch sử",
+     "img": "🏺",
+     "audio": "audio/w-history.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-it",
+     "type": "write",
+     "mode": "letters",
+     "word": "IT",
+     "vi": "môn Tin học",
+     "img": "💻",
+     "audio": "audio/w-it.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-textbook",
+     "type": "write",
+     "mode": "type",
+     "word": "textbook",
+     "vi": "sách giáo khoa",
+     "img": "📕",
+     "audio": "audio/w-textbook.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-homework",
+     "type": "write",
+     "mode": "type",
+     "word": "homework",
+     "vi": "bài tập về nhà",
+     "img": "📝",
+     "audio": "audio/w-homework.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-timetable",
+     "type": "write",
+     "mode": "type",
+     "word": "timetable",
+     "vi": "thời khóa biểu",
+     "img": "🗓️",
+     "audio": "audio/w-timetable.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "Handicraft",
+     "vi": "môn Thủ công",
+     "img": "🧶",
+     "frame": "We make things in ___ class.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "scissors",
+     "vi": "cái kéo",
+     "img": "✂️",
+     "frame": "We cut paper with ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

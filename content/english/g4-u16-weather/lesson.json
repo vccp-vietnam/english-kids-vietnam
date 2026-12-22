@@ -926,6 +926,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Phong's weather report",
+     "img": "🌦️",
+     "sentences": [
+      {
+       "text": "Hi, I'm Phong.",
+       "vi": "Chào, mình là Phong.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Today it's rainy and cold in Hanoi.",
+       "vi": "Hôm nay ở Hà Nội trời mưa và lạnh.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I have my umbrella and my boots.",
+       "vi": "Mình có ô và ủng.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "In Da Nang, it's sunny and hot.",
+       "vi": "Ở Đà Nẵng trời nắng và nóng.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "My cousin Vy is there.",
+       "vi": "Em họ Vy của mình ở đó.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "She can see a rainbow.",
+       "vi": "Em ấy nhìn thấy cầu vồng.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Phong.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Today it's rainy and cold in Hanoi.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have my umbrella and my boots.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In Da Nang, it's sunny and hot.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My cousin Vy is there.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "She can see a rainbow.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What's the weather like in Hanoi?",
+     "promptVi": "Thời tiết ở Hà Nội thế nào?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Phong. Today it's rainy and cold in Hanoi. I have my umbrella and my boots. In Da Nang, it's sunny and hot. My cousin Vy is there. She can see a rainbow.",
+     "choices": [
+      {
+       "text": "Sunny and hot."
+      },
+      {
+       "text": "Rainy and cold."
+      },
+      {
+       "text": "Snowy and windy."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Where is Vy?",
+     "promptVi": "Vy ở đâu?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Phong. Today it's rainy and cold in Hanoi. I have my umbrella and my boots. In Da Nang, it's sunny and hot. My cousin Vy is there. She can see a rainbow.",
+     "choices": [
+      {
+       "text": "In Da Nang."
+      },
+      {
+       "text": "In Hanoi."
+      },
+      {
+       "text": "In Sapa."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What can Vy see?",
+     "promptVi": "Vy nhìn thấy gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Phong. Today it's rainy and cold in Hanoi. I have my umbrella and my boots. In Da Nang, it's sunny and hot. My cousin Vy is there. She can see a rainbow.",
+     "choices": [
+      {
+       "text": "A snowman."
+      },
+      {
+       "text": "Lightning."
+      },
+      {
+       "text": "A rainbow."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-sunny",
+     "type": "write",
+     "mode": "letters",
+     "word": "sunny",
+     "vi": "nắng",
+     "img": "☀️",
+     "audio": "audio/w-sunny.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-rainy",
+     "type": "write",
+     "mode": "letters",
+     "word": "rainy",
+     "vi": "mưa",
+     "img": "🌧️",
+     "audio": "audio/w-rainy.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-windy",
+     "type": "write",
+     "mode": "letters",
+     "word": "windy",
+     "vi": "có gió",
+     "img": "🌬️",
+     "audio": "audio/w-windy.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-boots",
+     "type": "write",
+     "mode": "letters",
+     "word": "boots",
+     "vi": "đôi ủng",
+     "img": "👢",
+     "audio": "audio/w-boots.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-cloudy",
+     "type": "write",
+     "mode": "type",
+     "word": "cloudy",
+     "vi": "nhiều mây",
+     "img": "☁️",
+     "audio": "audio/w-cloudy.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-umbrella",
+     "type": "write",
+     "mode": "type",
+     "word": "umbrella",
+     "vi": "cái ô",
+     "img": "☂️",
+     "audio": "audio/w-umbrella.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-raincoat",
+     "type": "write",
+     "mode": "type",
+     "word": "raincoat",
+     "vi": "áo mưa",
+     "img": "🧥",
+     "audio": "audio/w-raincoat.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "gloves",
+     "vi": "găng tay",
+     "img": "🧤",
+     "frame": "My hands are cold. I wear my ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "scarf",
+     "vi": "khăn quàng",
+     "img": "🧣",
+     "frame": "There is a ___ around my neck.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

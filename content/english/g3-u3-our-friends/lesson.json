@@ -971,6 +971,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Mai's friends",
+     "img": "👫",
+     "sentences": [
+      {
+       "text": "Hello, I'm Mai.",
+       "vi": "Xin chào, mình là Mai.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "This is my friend Tom.",
+       "vi": "Đây là bạn Tom của mình.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "He has a hat and a kite.",
+       "vi": "Bạn ấy có một cái mũ và một con diều.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "That's my friend Linda.",
+       "vi": "Kia là bạn Linda của mình.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "She has glasses and a scarf.",
+       "vi": "Bạn ấy đeo kính và có khăn.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "Linda has a robot, too.",
+       "vi": "Linda cũng có một con rô-bốt.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Mai.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "This is my friend Tom.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "He has a hat and a kite.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "That's my friend Linda.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "She has glasses and a scarf.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Linda has a robot, too.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Who has a kite?",
+     "promptVi": "Ai có con diều?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Mai. This is my friend Tom. He has a hat and a kite. That's my friend Linda. She has glasses and a scarf. Linda has a robot, too.",
+     "choices": [
+      {
+       "text": "Linda"
+      },
+      {
+       "text": "Tom"
+      },
+      {
+       "text": "Mai"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who has glasses?",
+     "promptVi": "Ai đeo kính?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Mai. This is my friend Tom. He has a hat and a kite. That's my friend Linda. She has glasses and a scarf. Linda has a robot, too.",
+     "choices": [
+      {
+       "text": "Linda"
+      },
+      {
+       "text": "Tom"
+      },
+      {
+       "text": "Mai"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What toy does Linda have?",
+     "promptVi": "Linda có đồ chơi gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Mai. This is my friend Tom. He has a hat and a kite. That's my friend Linda. She has glasses and a scarf. Linda has a robot, too.",
+     "choices": [
+      {
+       "text": "A kite"
+      },
+      {
+       "text": "A ball"
+      },
+      {
+       "text": "A robot"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-boy",
+     "type": "write",
+     "mode": "letters",
+     "word": "boy",
+     "vi": "bạn trai",
+     "img": "👦",
+     "audio": "audio/w-boy.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-girl",
+     "type": "write",
+     "mode": "letters",
+     "word": "girl",
+     "vi": "bạn gái",
+     "img": "👧",
+     "audio": "audio/w-girl.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-hat",
+     "type": "write",
+     "mode": "letters",
+     "word": "hat",
+     "vi": "cái mũ",
+     "img": "👒",
+     "audio": "audio/w-hat.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-ball",
+     "type": "write",
+     "mode": "type",
+     "word": "ball",
+     "vi": "quả bóng",
+     "img": "⚽",
+     "audio": "audio/w-ball.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-bike",
+     "type": "write",
+     "mode": "type",
+     "word": "bike",
+     "vi": "xe đạp",
+     "img": "🚲",
+     "audio": "audio/w-bike.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-friend",
+     "type": "write",
+     "mode": "type",
+     "word": "friend",
+     "vi": "người bạn",
+     "img": "👫",
+     "audio": "audio/w-friend.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "dress",
+     "vi": "cái váy",
+     "img": "👗",
+     "frame": "She has a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "kite",
+     "vi": "con diều",
+     "img": "🪁",
+     "frame": "He has a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "glasses",
+     "vi": "kính mắt",
+     "img": "👓",
+     "frame": "She has ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",
