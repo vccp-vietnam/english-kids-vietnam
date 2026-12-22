@@ -177,6 +177,42 @@
    "tags": [
     "friends"
    ]
+  },
+  {
+   "word": "active",
+   "vi": "năng động",
+   "img": "🏃",
+   "audio": "audio/w-active.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "clever",
+   "vi": "thông minh",
+   "img": "🧠",
+   "audio": "audio/w-clever.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "friendly",
+   "vi": "thân thiện",
+   "img": "🤗",
+   "audio": "audio/w-friendly.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "helpful",
+   "vi": "hay giúp đỡ",
+   "img": "🤝",
+   "audio": "audio/w-helpful.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -200,6 +236,13 @@
    "vi": "Kết bạn",
    "img": "✉️",
    "audio": "audio/k-making-friends.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -344,6 +387,42 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏃"
+       },
+       "right": "active",
+       "audio": "audio/w-active.mp3"
+      },
+      {
+       "left": {
+        "img": "🧠"
+       },
+       "right": "clever",
+       "audio": "audio/w-clever.mp3"
+      },
+      {
+       "left": {
+        "img": "🤗"
+       },
+       "right": "friendly",
+       "audio": "audio/w-friendly.mp3"
+      },
+      {
+       "left": {
+        "img": "🤝"
+       },
+       "right": "helpful",
+       "audio": "audio/w-helpful.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-asia",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -351,32 +430,32 @@
      "audio": "audio/w-vietnamese.mp3",
      "choices": [
       {
-       "img": "🇹🇭"
-      },
-      {
-       "img": "🇦🇺"
+       "img": "🇯🇵"
       },
       {
        "img": "🇻🇳"
+      },
+      {
+       "img": "🇹🇭"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-world",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-italian.mp3",
+     "audio": "audio/w-french.mp3",
      "choices": [
       {
-       "img": "🇮🇹"
+       "img": "🇫🇷"
       },
       {
-       "img": "🇬🇧"
+       "img": "🇦🇺"
       },
       {
-       "img": "🇹🇭"
+       "img": "🇺🇸"
       }
      ],
      "answer": 0
@@ -386,19 +465,38 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-nationality.mp3",
+     "audio": "audio/w-language.mp3",
      "choices": [
       {
-       "img": "📹"
+       "img": "🇨🇳"
       },
       {
-       "img": "🇮🇹"
+       "img": "🗣️"
+      },
+      {
+       "img": "📹"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-helpful.mp3",
+     "choices": [
+      {
+       "img": "🇬🇧"
+      },
+      {
+       "img": "🤝"
       },
       {
        "img": "🛂"
       }
      ],
-     "answer": 2
+     "answer": 1
     }
    ]
   },
@@ -525,10 +623,10 @@
        "img": "🇮🇹"
       },
       {
-       "img": "🇨🇦"
+       "img": "🇫🇷"
       },
       {
-       "img": "🇫🇷"
+       "img": "🇨🇦"
       }
      ],
      "answer": 0
@@ -544,10 +642,10 @@
        "img": "💌"
       },
       {
-       "img": "🎁"
+       "img": "📧"
       },
       {
-       "img": "📧"
+       "img": "🎁"
       }
      ],
      "answer": 0
@@ -560,16 +658,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🇨🇳"
+       "img": "🇨🇦"
       },
       {
-       "img": "🇨🇦"
+       "img": "🇨🇳"
       },
       {
        "img": "🇺🇸"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -579,16 +677,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🎁"
+       "img": "📹"
       },
       {
        "img": "✉️"
       },
       {
-       "img": "📹"
+       "img": "🎁"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",

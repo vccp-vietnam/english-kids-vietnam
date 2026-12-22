@@ -195,6 +195,60 @@
    "tags": [
     "bring"
    ]
+  },
+  {
+   "word": "shopping centre",
+   "vi": "trung tâm mua sắm",
+   "img": "🏬",
+   "audio": "audio/w-shopping-centre.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "sports centre",
+   "vi": "trung tâm thể thao",
+   "img": "🏟️",
+   "audio": "audio/w-sports-centre.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "swimming pool",
+   "vi": "bể bơi",
+   "img": "🤽",
+   "audio": "audio/w-swimming-pool.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "cook meals",
+   "vi": "nấu cơm",
+   "img": "🍳",
+   "audio": "audio/w-cook-meals.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "do yoga",
+   "vi": "tập yoga",
+   "img": "🧘",
+   "audio": "audio/w-do-yoga.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "play tennis",
+   "vi": "chơi quần vợt",
+   "img": "🎾",
+   "audio": "audio/w-play-tennis.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -225,11 +279,19 @@
    "vi": "Mang theo gì",
    "img": "🎒",
    "audio": "audio/k-what-we-bring.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "What does your family do at the weekend? – We ___.",
-  "What does your father do on Sundays? – He ___."
+  "What does your father do on Sundays? – He ___.",
+  "Where does he / she go on Saturdays? – He / She goes to the ___."
  ],
  "review": "Chiều Chủ nhật hỏi con \"What does our family do at the weekend?\".",
  "steps": [
@@ -405,6 +467,64 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏬"
+       },
+       "right": "shopping centre",
+       "audio": "audio/w-shopping-centre.mp3"
+      },
+      {
+       "left": {
+        "img": "🏟️"
+       },
+       "right": "sports centre",
+       "audio": "audio/w-sports-centre.mp3"
+      },
+      {
+       "left": {
+        "img": "🤽"
+       },
+       "right": "swimming pool",
+       "audio": "audio/w-swimming-pool.mp3"
+      },
+      {
+       "left": {
+        "img": "🍳"
+       },
+       "right": "cook meals",
+       "audio": "audio/w-cook-meals.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧘"
+       },
+       "right": "do yoga",
+       "audio": "audio/w-do-yoga.mp3"
+      },
+      {
+       "left": {
+        "img": "🎾"
+       },
+       "right": "play tennis",
+       "audio": "audio/w-play-tennis.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-trips",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -412,10 +532,10 @@
      "audio": "audio/w-go-to-the-park.mp3",
      "choices": [
       {
-       "img": "🥾"
+       "img": "🎒"
       },
       {
-       "img": "🧺"
+       "img": "🏕️"
       },
       {
        "img": "🌳"
@@ -431,10 +551,10 @@
      "audio": "audio/w-go-boating.mp3",
      "choices": [
       {
-       "img": "🛍️"
+       "img": "🧺"
       },
       {
-       "img": "🏕️"
+       "img": "📷"
       },
       {
        "img": "🚣"
@@ -450,16 +570,16 @@
      "audio": "audio/w-watch-a-movie.mp3",
      "choices": [
       {
-       "img": "🌳"
-      },
-      {
        "img": "📽️"
       },
       {
-       "img": "👵"
+       "img": "🏟️"
+      },
+      {
+       "img": "⛺"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-bring",
@@ -472,13 +592,32 @@
        "img": "📷"
       },
       {
-       "img": "🎲"
+       "img": "🍳"
       },
       {
        "img": "👵"
       }
      ],
      "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-play-tennis.mp3",
+     "choices": [
+      {
+       "img": "🎒"
+      },
+      {
+       "img": "🎾"
+      },
+      {
+       "img": "🏬"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -602,16 +741,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🎬"
-      },
-      {
        "img": "🦁"
       },
       {
        "img": "🌳"
+      },
+      {
+       "img": "🎬"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -621,13 +760,13 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🍟"
+       "img": "🌽"
       },
       {
        "img": "🍿"
       },
       {
-       "img": "🌽"
+       "img": "🍟"
       }
      ],
      "answer": 1
@@ -643,13 +782,13 @@
        "img": "🧳"
       },
       {
-       "img": "👜"
+       "img": "🎒"
       },
       {
-       "img": "🎒"
+       "img": "👜"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -678,16 +817,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🎣"
+       "img": "🎲"
       },
       {
-       "img": "🎲"
+       "img": "🎣"
       },
       {
        "img": "🍿"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -789,15 +928,15 @@
      "audio": "audio/p-fishing.mp3",
      "choices": [
       {
-       "img": "📥",
-       "text": "in"
-      },
-      {
        "img": "🎣",
        "text": "fishing"
+      },
+      {
+       "img": "📥",
+       "text": "in"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -926,6 +1065,22 @@
      "audio": "audio/s6.mp3",
      "say": "My camera is in my backpack.",
      "promptVi": "Nói: Máy ảnh nằm trong ba lô của mình"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "👦📅",
+     "audio": "audio/s7.mp3",
+     "say": "Where does he go on Saturdays?",
+     "promptVi": "Hỏi: Thứ Bảy bạn ấy đi đâu?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🏟️",
+     "audio": "audio/s8.mp3",
+     "say": "He goes to the sports centre.",
+     "promptVi": "Trả lời: Bạn ấy đến trung tâm thể thao"
     },
     {
      "id": "so-1",

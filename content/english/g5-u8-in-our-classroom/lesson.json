@@ -231,6 +231,60 @@
    "tags": [
     "prep"
    ]
+  },
+  {
+   "word": "beside",
+   "vi": "bên cạnh",
+   "img": "👫",
+   "audio": "audio/w-beside.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "in front of",
+   "vi": "phía trước",
+   "img": "🧍📦",
+   "audio": "audio/w-in-front-of.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "crayon",
+   "vi": "bút sáp màu",
+   "img": "🖍️",
+   "audio": "audio/w-crayon.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "glue stick",
+   "vi": "hồ dán khô",
+   "img": "🧴",
+   "audio": "audio/w-glue-stick.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "pencil sharpener",
+   "vi": "gọt bút chì",
+   "img": "🔪✏️",
+   "audio": "audio/w-pencil-sharpener.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "set square",
+   "vi": "ê ke",
+   "img": "📐",
+   "audio": "audio/w-set-square.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -261,11 +315,19 @@
    "vi": "Ở đâu?",
    "img": "📍",
    "audio": "audio/k-where.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Where's the ___? – It's on / in / under / next to the ___.",
-  "Where are the ___? – They're ___ the ___."
+  "Where are the ___? – They're ___ the ___.",
+  "Whose ___ is this? – It's ___'s."
  ],
  "review": "Giấu đồ vật trong phòng, hỏi \"Where's the pen?\" để con tìm và nói vị trí.",
  "steps": [
@@ -441,6 +503,64 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👫"
+       },
+       "right": "beside",
+       "audio": "audio/w-beside.mp3"
+      },
+      {
+       "left": {
+        "img": "🧍📦"
+       },
+       "right": "in front of",
+       "audio": "audio/w-in-front-of.mp3"
+      },
+      {
+       "left": {
+        "img": "🖍️"
+       },
+       "right": "crayon",
+       "audio": "audio/w-crayon.mp3"
+      },
+      {
+       "left": {
+        "img": "🧴"
+       },
+       "right": "glue stick",
+       "audio": "audio/w-glue-stick.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🔪✏️"
+       },
+       "right": "pencil sharpener",
+       "audio": "audio/w-pencil-sharpener.mp3"
+      },
+      {
+       "left": {
+        "img": "📐"
+       },
+       "right": "set square",
+       "audio": "audio/w-set-square.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-wall",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -448,54 +568,54 @@
      "audio": "audio/w-ceiling-light.mp3",
      "choices": [
       {
+       "img": "👫"
+      },
+      {
+       "img": "⬇️"
+      },
+      {
        "img": "💡"
-      },
-      {
-       "img": "🖊️"
-      },
-      {
-       "img": "❄️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-thing",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-stool.mp3",
+     "audio": "audio/w-shoe-rack.mp3",
      "choices": [
-      {
-       "img": "🚰"
-      },
       {
        "img": "🪑"
       },
       {
        "img": "📱"
+      },
+      {
+       "img": "👟"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-sup",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-highlighter.mp3",
+     "audio": "audio/w-binder.mp3",
      "choices": [
       {
-       "img": "🖊️"
+       "img": "📱"
       },
       {
-       "img": "⬇️"
+       "img": "🔪✏️"
       },
       {
-       "img": "⬅️"
+       "img": "📒"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-prep",
@@ -505,16 +625,35 @@
      "audio": "audio/w-on-the-right.mp3",
      "choices": [
       {
-       "img": "📥"
+       "img": "🎨"
+      },
+      {
+       "img": "⬆️"
       },
       {
        "img": "➡️"
-      },
-      {
-       "img": "🗒️"
       }
      ],
-     "answer": 1
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-pencil-sharpener.mp3",
+     "choices": [
+      {
+       "img": "🔪✏️"
+      },
+      {
+       "img": "💻"
+      },
+      {
+       "img": "⬇️"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -638,16 +777,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "💡"
+       "img": "❄️"
       },
       {
-       "img": "❄️"
+       "img": "💡"
       },
       {
        "img": "🔊"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -657,10 +796,10 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🗒️"
+       "img": "📒"
       },
       {
-       "img": "📒"
+       "img": "🗒️"
       },
       {
        "img": "🎨"
@@ -676,16 +815,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "👟"
+       "img": "🌿"
       },
       {
-       "img": "🌿"
+       "img": "👟"
       },
       {
        "img": "🪑"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -695,10 +834,10 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "♻️"
+       "img": "🚰"
       },
       {
-       "img": "🚰"
+       "img": "♻️"
       },
       {
        "img": "🐠"
@@ -820,15 +959,15 @@
      "audio": "audio/p-in.mp3",
      "choices": [
       {
-       "img": "🍲",
-       "text": "pot"
-      },
-      {
        "img": "📥",
        "text": "in"
+      },
+      {
+       "img": "🍲",
+       "text": "pot"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -838,15 +977,15 @@
      "audio": "audio/p-pin.mp3",
      "choices": [
       {
-       "img": "📌",
-       "text": "pin"
-      },
-      {
        "img": "🚫",
        "text": "not"
+      },
+      {
+       "img": "📌",
+       "text": "pin"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -856,15 +995,15 @@
      "audio": "audio/p-not.mp3",
      "choices": [
       {
-       "img": "📥",
-       "text": "in"
-      },
-      {
        "img": "🚫",
        "text": "not"
+      },
+      {
+       "img": "📥",
+       "text": "in"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -874,15 +1013,15 @@
      "audio": "audio/p-hot.mp3",
      "choices": [
       {
-       "img": "🔥",
-       "text": "hot"
-      },
-      {
        "img": "📌",
        "text": "pin"
+      },
+      {
+       "img": "🔥",
+       "text": "hot"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -957,6 +1096,22 @@
      "audio": "audio/s6.mp3",
      "say": "The air conditioner is on the wall.",
      "promptVi": "Nói: Máy điều hòa ở trên tường"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🖍️❓",
+     "audio": "audio/s7.mp3",
+     "say": "Whose crayon is this?",
+     "promptVi": "Hỏi: Bút sáp này của ai?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "👧",
+     "audio": "audio/s8.mp3",
+     "say": "It's Mai's.",
+     "promptVi": "Trả lời: Của bạn Mai"
     },
     {
      "id": "so-1",

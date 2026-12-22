@@ -204,6 +204,33 @@
    "tags": [
     "getting"
    ]
+  },
+  {
+   "word": "get to",
+   "vi": "đi đến",
+   "img": "📍",
+   "audio": "audio/w-get-to.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "stop",
+   "vi": "dừng lại",
+   "img": "🛑",
+   "audio": "audio/w-stop.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "turn round",
+   "vi": "quay lại",
+   "img": "🔄",
+   "audio": "audio/w-turn-round.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -234,11 +261,19 @@
    "vi": "Đi lại",
    "img": "🧭",
    "audio": "audio/k-getting-around.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Where's the ___? – It's next to / opposite / between ___.",
-  "How can I get to ___? – Go straight. Turn left / right."
+  "How can I get to ___? – Go straight. Turn left / right.",
+  "What does the sign say? – It says '___'."
  ],
  "review": "Khi đi đường, nhờ con chỉ \"Turn left! Turn right! Go straight!\".",
  "steps": [
@@ -414,6 +449,35 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "📍"
+       },
+       "right": "get to",
+       "audio": "audio/w-get-to.mp3"
+      },
+      {
+       "left": {
+        "img": "🛑"
+       },
+       "right": "stop",
+       "audio": "audio/w-stop.mp3"
+      },
+      {
+       "left": {
+        "img": "🔄"
+       },
+       "right": "turn round",
+       "audio": "audio/w-turn-round.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-shops",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -424,10 +488,10 @@
        "img": "🧸"
       },
       {
-       "img": "📮"
+       "img": "🏦"
       },
       {
-       "img": "💐"
+       "img": "🛑"
       }
      ],
      "answer": 0
@@ -440,16 +504,16 @@
      "audio": "audio/w-bank.mp3",
      "choices": [
       {
+       "img": "🚕"
+      },
+      {
+       "img": "⛲"
+      },
+      {
        "img": "🏦"
-      },
-      {
-       "img": "🛒"
-      },
-      {
-       "img": "🚸"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-street",
@@ -459,10 +523,10 @@
      "audio": "audio/w-fountain.mp3",
      "choices": [
       {
-       "img": "🚸"
+       "img": "⬆️"
       },
       {
-       "img": "🎬"
+       "img": "🌳"
       },
       {
        "img": "⛲"
@@ -478,16 +542,35 @@
      "audio": "audio/w-taxi.mp3",
      "choices": [
       {
+       "img": "🎬"
+      },
+      {
        "img": "🚕"
       },
       {
-       "img": "🚏"
-      },
-      {
-       "img": "🏦"
+       "img": "🥐"
       }
      ],
-     "answer": 0
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-turn-round.mp3",
+     "choices": [
+      {
+       "img": "📖"
+      },
+      {
+       "img": "🔄"
+      },
+      {
+       "img": "📍"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -611,16 +694,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "➡️"
+      },
+      {
        "img": "⬆️"
       },
       {
        "img": "⬅️"
-      },
-      {
-       "img": "➡️"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -630,16 +713,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🌳"
-      },
-      {
        "img": "⛲"
       },
       {
        "img": "🌉"
+      },
+      {
+       "img": "🌳"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -649,10 +732,10 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🚓"
+       "img": "🚌"
       },
       {
-       "img": "🚌"
+       "img": "🚓"
       },
       {
        "img": "🚕"
@@ -690,10 +773,10 @@
        "img": "🧸"
       },
       {
-       "img": "💐"
+       "img": "🥐"
       },
       {
-       "img": "🥐"
+       "img": "💐"
       }
      ],
      "answer": 0
@@ -791,15 +874,15 @@
      "audio": "audio/p-city.mp3",
      "choices": [
       {
-       "img": "🏙️",
-       "text": "city"
-      },
-      {
        "img": "🛣️",
        "text": "street"
+      },
+      {
+       "img": "🏙️",
+       "text": "city"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -827,15 +910,15 @@
      "audio": "audio/p-sweet.mp3",
      "choices": [
       {
-       "img": "🏙️",
-       "text": "city"
-      },
-      {
        "img": "🍬",
        "text": "sweet"
+      },
+      {
+       "img": "🏙️",
+       "text": "city"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -845,15 +928,15 @@
      "audio": "audio/p-sea.mp3",
      "choices": [
       {
-       "img": "🌊",
-       "text": "sea"
-      },
-      {
        "img": "🎬",
        "text": "cinema"
+      },
+      {
+       "img": "🌊",
+       "text": "sea"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -928,6 +1011,22 @@
      "audio": "audio/s6.mp3",
      "say": "The bus stop is opposite the museum.",
      "promptVi": "Nói: Bến xe buýt ở đối diện bảo tàng"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🪧",
+     "audio": "audio/s7.mp3",
+     "say": "What does the sign say?",
+     "promptVi": "Hỏi: Biển báo ghi gì?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🛑",
+     "audio": "audio/s8.mp3",
+     "say": "It says 'Stop'.",
+     "promptVi": "Trả lời: Biển ghi 'Dừng lại'"
     },
     {
      "id": "so-1",

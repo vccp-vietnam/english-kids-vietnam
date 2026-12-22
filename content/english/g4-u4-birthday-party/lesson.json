@@ -204,6 +204,33 @@
    "tags": [
     "food"
    ]
+  },
+  {
+   "word": "grapes",
+   "vi": "quả nho",
+   "img": "🍇",
+   "audio": "audio/w-grapes.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "jam",
+   "vi": "mứt",
+   "img": "🫙🍓",
+   "audio": "audio/w-jam.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "water",
+   "vi": "nước lọc",
+   "img": "💧",
+   "audio": "audio/w-water.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -227,6 +254,13 @@
    "vi": "Ăn uống",
    "img": "🍽️",
    "audio": "audio/k-food-and-drink.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -371,6 +405,35 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍇"
+       },
+       "right": "grapes",
+       "audio": "audio/w-grapes.mp3"
+      },
+      {
+       "left": {
+        "img": "🫙🍓"
+       },
+       "right": "jam",
+       "audio": "audio/w-jam.mp3"
+      },
+      {
+       "left": {
+        "img": "💧"
+       },
+       "right": "water",
+       "audio": "audio/w-water.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-months",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -381,7 +444,7 @@
        "img": "🎆"
       },
       {
-       "img": "🦃"
+       "img": "🏖️"
       },
       {
        "img": "🍂"
@@ -397,16 +460,16 @@
      "audio": "audio/w-candle.mp3",
      "choices": [
       {
-       "img": "💝"
+       "img": "🎄"
+      },
+      {
+       "img": "🏖️"
       },
       {
        "img": "🕯️"
-      },
-      {
-       "img": "🎆"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-food",
@@ -416,13 +479,32 @@
      "audio": "audio/w-pizza.mp3",
      "choices": [
       {
-       "img": "🎄"
-      },
-      {
-       "img": "🕯️"
-      },
-      {
        "img": "🍕"
+      },
+      {
+       "img": "❄️"
+      },
+      {
+       "img": "☔"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-water.mp3",
+     "choices": [
+      {
+       "img": "🧃"
+      },
+      {
+       "img": "🌼"
+      },
+      {
+       "img": "💧"
       }
      ],
      "answer": 2
@@ -545,10 +627,10 @@
        "img": "🎆"
       },
       {
-       "img": "🌞"
+       "img": "❄️"
       },
       {
-       "img": "❄️"
+       "img": "🌞"
       }
      ],
      "answer": 0
@@ -561,16 +643,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🍋"
+       "img": "🧃"
       },
       {
-       "img": "🧃"
+       "img": "🍋"
       },
       {
        "img": "🥛"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -580,16 +662,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🕯️"
-      },
-      {
        "img": "🔦"
       },
       {
        "img": "🎈"
+      },
+      {
+       "img": "🕯️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -599,13 +681,13 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🍰"
+       "img": "🎈"
       },
       {
        "img": "🎁"
       },
       {
-       "img": "🎈"
+       "img": "🍰"
       }
      ],
      "answer": 1
@@ -618,16 +700,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🎒"
+       "img": "🌞"
       },
       {
-       "img": "🌞"
+       "img": "🎒"
       },
       {
        "img": "🍂"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -759,15 +841,15 @@
      "audio": "audio/p-six.mp3",
      "choices": [
       {
-       "img": "6️⃣",
-       "text": "six"
-      },
-      {
        "img": "🎂",
        "text": "birthday"
+      },
+      {
+       "img": "6️⃣",
+       "text": "six"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -777,15 +859,15 @@
      "audio": "audio/p-sun.mp3",
      "choices": [
       {
-       "img": "☀️",
-       "text": "sun"
-      },
-      {
        "img": "3️⃣",
        "text": "three"
+      },
+      {
+       "img": "☀️",
+       "text": "sun"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",

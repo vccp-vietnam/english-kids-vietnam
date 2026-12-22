@@ -213,6 +213,51 @@
    "tags": [
     "date"
    ]
+  },
+  {
+   "word": "apple juice",
+   "vi": "nước táo",
+   "img": "🧃",
+   "audio": "audio/w-apple-juice.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "milk tea",
+   "vi": "trà sữa",
+   "img": "🧋",
+   "audio": "audio/w-milk-tea.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "pizza",
+   "vi": "bánh pi-za",
+   "img": "🍕",
+   "audio": "audio/w-pizza.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "burger",
+   "vi": "bánh mì kẹp thịt",
+   "img": "🍔",
+   "audio": "audio/w-burger.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Sports Day",
+   "vi": "Ngày hội thể thao",
+   "img": "🏅",
+   "audio": "audio/w-sports-day.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -243,11 +288,19 @@
    "vi": "Ngày tháng",
    "img": "📆",
    "audio": "audio/k-dates.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "When is ___? – It's on ___.",
-  "What will you do on ___? – I'll ___."
+  "What will you do on ___? – I'll ___.",
+  "Will you have ___? – Yes, we will. / No, we won't."
  ],
  "review": "Trước mỗi ngày lễ, hỏi con \"What will you do on …?\".",
  "steps": [
@@ -423,6 +476,49 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧃"
+       },
+       "right": "apple juice",
+       "audio": "audio/w-apple-juice.mp3"
+      },
+      {
+       "left": {
+        "img": "🧋"
+       },
+       "right": "milk tea",
+       "audio": "audio/w-milk-tea.mp3"
+      },
+      {
+       "left": {
+        "img": "🍕"
+       },
+       "right": "pizza",
+       "audio": "audio/w-pizza.mp3"
+      },
+      {
+       "left": {
+        "img": "🍔"
+       },
+       "right": "burger",
+       "audio": "audio/w-burger.mp3"
+      },
+      {
+       "left": {
+        "img": "🏅"
+       },
+       "right": "Sports Day",
+       "audio": "audio/w-sports-day.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-vn",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -430,54 +526,54 @@
      "audio": "audio/w-mid-autumn-festival.mp3",
      "choices": [
       {
-       "img": "🦃"
-      },
-      {
-       "img": "2️⃣"
+       "img": "🎂"
       },
       {
        "img": "🌕"
+      },
+      {
+       "img": "🧃"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-world",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-valentine-s-day.mp3",
+     "audio": "audio/w-birthday.mp3",
      "choices": [
       {
+       "img": "🎊"
+      },
+      {
+       "img": "🌕"
+      },
+      {
        "img": "🎂"
-      },
-      {
-       "img": "💝"
-      },
-      {
-       "img": "🎃"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-act",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-have-a-party.mp3",
+     "audio": "audio/w-dress-up.mp3",
      "choices": [
       {
-       "img": "🎂"
-      },
-      {
-       "img": "🥮"
+       "img": "🎭"
       },
       {
        "img": "🥳"
+      },
+      {
+       "img": "🌕"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-date",
@@ -487,16 +583,35 @@
      "audio": "audio/w-the-twenty-fifth-of-december.mp3",
      "choices": [
       {
-       "img": "1️⃣"
-      },
-      {
-       "img": "🌕"
-      },
-      {
        "img": "🗓️"
+      },
+      {
+       "img": "🍕"
+      },
+      {
+       "img": "🎊"
       }
      ],
-     "answer": 2
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-sports-day.mp3",
+     "choices": [
+      {
+       "img": "8️⃣"
+      },
+      {
+       "img": "🏅"
+      },
+      {
+       "img": "🎄"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -620,16 +735,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🦃"
-      },
-      {
        "img": "🎃"
       },
       {
        "img": "🎄"
+      },
+      {
+       "img": "🦃"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -639,16 +754,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "🥮"
+      },
+      {
        "img": "🎁"
       },
       {
        "img": "🎂"
-      },
-      {
-       "img": "🥮"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -677,16 +792,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🎊"
+       "img": "🎂"
       },
       {
-       "img": "🎂"
+       "img": "🎊"
       },
       {
        "img": "🎄"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -696,16 +811,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "💌"
-      },
-      {
        "img": "🌕"
       },
       {
        "img": "💐"
+      },
+      {
+       "img": "💌"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -822,15 +937,15 @@
      "audio": "audio/p-first.mp3",
      "choices": [
       {
-       "img": "1️⃣",
-       "text": "first"
-      },
-      {
        "img": "🎉",
        "text": "party"
+      },
+      {
+       "img": "1️⃣",
+       "text": "first"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -840,15 +955,15 @@
      "audio": "audio/p-party.mp3",
      "choices": [
       {
-       "img": "🎂",
-       "text": "birthday"
-      },
-      {
        "img": "🎉",
        "text": "party"
+      },
+      {
+       "img": "🎂",
+       "text": "birthday"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -941,6 +1056,22 @@
      "audio": "audio/s6.mp3",
      "say": "Merry Christmas and Happy New Year!",
      "promptVi": "Chúc: Giáng sinh vui vẻ và chúc mừng năm mới!"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🍕",
+     "audio": "audio/s7.mp3",
+     "say": "Will you have pizza at the party?",
+     "promptVi": "Hỏi: Ở bữa tiệc các bạn sẽ ăn pizza chứ?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s8.mp3",
+     "say": "Yes, we will.",
+     "promptVi": "Trả lời: Có chứ"
     },
     {
      "id": "so-1",

@@ -195,6 +195,60 @@
    "tags": [
     "gear"
    ]
+  },
+  {
+   "word": "weather",
+   "vi": "thời tiết",
+   "img": "🌦️",
+   "audio": "audio/w-weather.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "bakery",
+   "vi": "tiệm bánh",
+   "img": "🥐",
+   "audio": "audio/w-bakery.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "bookshop",
+   "vi": "hiệu sách",
+   "img": "📚",
+   "audio": "audio/w-bookshop.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "food stall",
+   "vi": "quầy đồ ăn",
+   "img": "🍢",
+   "audio": "audio/w-food-stall.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "water park",
+   "vi": "công viên nước",
+   "img": "💦",
+   "audio": "audio/w-water-park.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "supermarket",
+   "vi": "siêu thị",
+   "img": "🛒",
+   "audio": "audio/w-supermarket.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -225,11 +279,20 @@
    "vi": "Đồ theo thời tiết",
    "img": "☂️",
    "audio": "audio/k-weather-gear.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "What's the weather like today? – It's ___.",
-  "What's the weather like in ___? – It's ___ and ___."
+  "What's the weather like in ___? – It's ___ and ___.",
+  "What was the weather like last weekend? – It was ___.",
+  "Do you want to go to the ___? – Great! Let's go. / Sorry, I can't."
  ],
  "review": "Mỗi sáng nhìn trời hỏi con \"What's the weather like today?\".",
  "steps": [
@@ -405,6 +468,64 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌦️"
+       },
+       "right": "weather",
+       "audio": "audio/w-weather.mp3"
+      },
+      {
+       "left": {
+        "img": "🥐"
+       },
+       "right": "bakery",
+       "audio": "audio/w-bakery.mp3"
+      },
+      {
+       "left": {
+        "img": "📚"
+       },
+       "right": "bookshop",
+       "audio": "audio/w-bookshop.mp3"
+      },
+      {
+       "left": {
+        "img": "🍢"
+       },
+       "right": "food stall",
+       "audio": "audio/w-food-stall.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "💦"
+       },
+       "right": "water park",
+       "audio": "audio/w-water-park.mp3"
+      },
+      {
+       "left": {
+        "img": "🛒"
+       },
+       "right": "supermarket",
+       "audio": "audio/w-supermarket.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-sky",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -412,16 +533,16 @@
      "audio": "audio/w-snowy.mp3",
      "choices": [
       {
-       "img": "🌬️"
-      },
-      {
-       "img": "🧣"
+       "img": "👢"
       },
       {
        "img": "🌨️"
+      },
+      {
+       "img": "⚡"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-more",
@@ -431,13 +552,13 @@
      "audio": "audio/w-snowflake.mp3",
      "choices": [
       {
-       "img": "🌫️"
+       "img": "👢"
       },
       {
        "img": "❄️"
       },
       {
-       "img": "🧤"
+       "img": "🥶"
       }
      ],
      "answer": 1
@@ -450,13 +571,13 @@
      "audio": "audio/w-thermometer.mp3",
      "choices": [
       {
-       "img": "🌨️"
+       "img": "📚"
       },
       {
        "img": "🌡️"
       },
       {
-       "img": "🥶"
+       "img": "🧣"
       }
      ],
      "answer": 1
@@ -469,16 +590,35 @@
      "audio": "audio/w-gloves.mp3",
      "choices": [
       {
-       "img": "⛄"
-      },
-      {
        "img": "🧤"
       },
       {
-       "img": "👢"
+       "img": "🌡️"
+      },
+      {
+       "img": "🍃"
       }
      ],
-     "answer": 1
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-supermarket.mp3",
+     "choices": [
+      {
+       "img": "🛒"
+      },
+      {
+       "img": "🌦️"
+      },
+      {
+       "img": "🧥"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -602,13 +742,13 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🌧️"
+       "img": "☁️"
       },
       {
        "img": "🌨️"
       },
       {
-       "img": "☁️"
+       "img": "🌧️"
       }
      ],
      "answer": 1
@@ -621,16 +761,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "☂️"
-      },
-      {
        "img": "🧣"
       },
       {
        "img": "🧥"
+      },
+      {
+       "img": "☂️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -640,16 +780,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "🧦"
+      },
+      {
        "img": "🧤"
       },
       {
        "img": "🧣"
-      },
-      {
-       "img": "🧦"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -659,16 +799,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "⚡"
+       "img": "🌈"
       },
       {
-       "img": "🌈"
+       "img": "⚡"
       },
       {
        "img": "🌤️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -678,16 +818,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "🌤️"
+      },
+      {
        "img": "🥶"
       },
       {
        "img": "🥵"
-      },
-      {
-       "img": "🌤️"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -821,15 +961,15 @@
      "audio": "audio/p-rain.mp3",
      "choices": [
       {
-       "img": "☔",
-       "text": "rain"
-      },
-      {
        "img": "☀️",
        "text": "sunny"
+      },
+      {
+       "img": "☔",
+       "text": "rain"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -839,15 +979,15 @@
      "audio": "audio/p-wind.mp3",
      "choices": [
       {
-       "img": "🌧️",
-       "text": "rainy"
-      },
-      {
        "img": "💨",
        "text": "wind"
+      },
+      {
+       "img": "🌧️",
+       "text": "rainy"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -922,6 +1062,22 @@
      "audio": "audio/s6.mp3",
      "say": "My Mom has a big umbrella.",
      "promptVi": "Nói: Mẹ mình có một cái ô to"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "☀️",
+     "audio": "audio/s7.mp3",
+     "say": "What was the weather like last weekend? It was sunny.",
+     "promptVi": "Hỏi và đáp: Cuối tuần trước trời nắng"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "💦",
+     "audio": "audio/s8.mp3",
+     "say": "Do you want to go to the water park?",
+     "promptVi": "Rủ: Bạn muốn đi công viên nước không?"
     },
     {
      "id": "so-1",

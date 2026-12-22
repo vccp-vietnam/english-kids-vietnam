@@ -168,6 +168,69 @@
    "tags": [
     "day"
    ]
+  },
+  {
+   "word": "June",
+   "vi": "tháng Sáu",
+   "img": "🌞",
+   "audio": "audio/w-june.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "July",
+   "vi": "tháng Bảy",
+   "img": "🌻",
+   "audio": "audio/w-july.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "August",
+   "vi": "tháng Tám",
+   "img": "🏖️",
+   "audio": "audio/w-august.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "September",
+   "vi": "tháng Chín",
+   "img": "🎒",
+   "audio": "audio/w-september.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "October",
+   "vi": "tháng Mười",
+   "img": "🍂",
+   "audio": "audio/w-october.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "November",
+   "vi": "tháng Mười Một",
+   "img": "🌬️",
+   "audio": "audio/w-november.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "December",
+   "vi": "tháng Mười Hai",
+   "img": "🎄",
+   "audio": "audio/w-december.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -191,11 +254,19 @@
    "vi": "Ngày hội",
    "img": "🏅",
    "audio": "audio/k-sports-day.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "When's your sports day? – It's in ___.",
-  "What are you going to do? – I'm going to play ___."
+  "What are you going to do? – I'm going to play ___.",
+  "Is your sports day at the ___? – Yes, it is. / No, it isn't."
  ],
  "review": "Trước ngày hội thể thao, hỏi con \"What are you going to do?\" và cùng con kể tên các môn bằng tiếng Anh.",
  "steps": [
@@ -335,6 +406,71 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌞"
+       },
+       "right": "June",
+       "audio": "audio/w-june.mp3"
+      },
+      {
+       "left": {
+        "img": "🌻"
+       },
+       "right": "July",
+       "audio": "audio/w-july.mp3"
+      },
+      {
+       "left": {
+        "img": "🏖️"
+       },
+       "right": "August",
+       "audio": "audio/w-august.mp3"
+      },
+      {
+       "left": {
+        "img": "🎒"
+       },
+       "right": "September",
+       "audio": "audio/w-september.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍂"
+       },
+       "right": "October",
+       "audio": "audio/w-october.mp3"
+      },
+      {
+       "left": {
+        "img": "🌬️"
+       },
+       "right": "November",
+       "audio": "audio/w-november.mp3"
+      },
+      {
+       "left": {
+        "img": "🎄"
+       },
+       "right": "December",
+       "audio": "audio/w-december.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-ball",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -345,10 +481,10 @@
        "img": "🎾"
       },
       {
-       "img": "🚴"
+       "img": "🍂"
       },
       {
-       "img": "🏅"
+       "img": "⚽"
       }
      ],
      "answer": 0
@@ -361,13 +497,13 @@
      "audio": "audio/w-karate.mp3",
      "choices": [
       {
-       "img": "⏱️"
+       "img": "🎒"
       },
       {
        "img": "🥋"
       },
       {
-       "img": "🏊"
+       "img": "👥"
       }
      ],
      "answer": 1
@@ -380,13 +516,32 @@
      "audio": "audio/w-coach.mp3",
      "choices": [
       {
+       "img": "👥"
+      },
+      {
        "img": "📣"
       },
       {
-       "img": "🏓"
+       "img": "🏖️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-october.mp3",
+     "choices": [
+      {
+       "img": "🍂"
       },
       {
-       "img": "🏅"
+       "img": "🏖️"
+      },
+      {
+       "img": "🌞"
       }
      ],
      "answer": 0
@@ -513,13 +668,13 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🏃"
+       "img": "🏊"
       },
       {
        "img": "🚴"
       },
       {
-       "img": "🏊"
+       "img": "🏃"
       }
      ],
      "answer": 1
@@ -532,13 +687,13 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🥎"
+       "img": "🏀"
       },
       {
        "img": "⚾"
       },
       {
-       "img": "🏀"
+       "img": "🥎"
       }
      ],
      "answer": 1
@@ -589,16 +744,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🏸"
-      },
-      {
        "img": "🎾"
       },
       {
        "img": "🏓"
+      },
+      {
+       "img": "🏸"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -730,15 +885,15 @@
      "audio": "audio/p-top.mp3",
      "choices": [
       {
-       "img": "🏅",
-       "text": "sports"
-      },
-      {
        "img": "🔝",
        "text": "top"
+      },
+      {
+       "img": "🏅",
+       "text": "sports"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -831,6 +986,22 @@
      "audio": "audio/s6.mp3",
      "say": "Our coach is very nice.",
      "promptVi": "Nói: Huấn luyện viên của tụi mình rất tốt"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🏟️",
+     "audio": "audio/s7.mp3",
+     "say": "Is your sports day at the stadium?",
+     "promptVi": "Hỏi: Ngày hội thể thao tổ chức ở sân vận động à?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🏫🤸",
+     "audio": "audio/s8.mp3",
+     "say": "No, it isn't. It's at the school gym.",
+     "promptVi": "Trả lời: Không. Ở nhà thể chất của trường"
     },
     {
      "id": "so-1",

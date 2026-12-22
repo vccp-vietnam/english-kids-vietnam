@@ -195,6 +195,24 @@
    "tags": [
     "no"
    ]
+  },
+  {
+   "word": "go to the dentist",
+   "vi": "đi khám răng",
+   "img": "🧑‍⚕️🦷",
+   "audio": "audio/w-go-to-the-dentist.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "have a rest",
+   "vi": "nghỉ ngơi",
+   "img": "😌",
+   "audio": "audio/w-have-a-rest.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -225,6 +243,13 @@
    "vi": "Em không nên",
    "img": "🚫",
    "audio": "audio/k-you-shouldn-t.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -405,6 +430,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧑‍⚕️🦷"
+       },
+       "right": "go to the dentist",
+       "audio": "audio/w-go-to-the-dentist.mp3"
+      },
+      {
+       "left": {
+        "img": "😌"
+       },
+       "right": "have a rest",
+       "audio": "audio/w-have-a-rest.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-ache",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -412,16 +459,16 @@
      "audio": "audio/w-sore-eyes.mp3",
      "choices": [
       {
-       "img": "🦶"
-      },
-      {
-       "img": "🤢"
-      },
-      {
        "img": "👁️"
+      },
+      {
+       "img": "🏃"
+      },
+      {
+       "img": "👂"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-ill",
@@ -431,32 +478,32 @@
      "audio": "audio/w-sprained-ankle.mp3",
      "choices": [
       {
-       "img": "🏃"
+       "img": "🦷"
+      },
+      {
+       "img": "🥶"
       },
       {
        "img": "🦶"
-      },
-      {
-       "img": "🤕"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-rx",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-gargle-with-salt-water.mp3",
+     "audio": "audio/w-put-on-a-bandage.mp3",
      "choices": [
       {
-       "img": "🧂"
+       "img": "🩹"
       },
       {
-       "img": "🦶"
+       "img": "😷"
       },
       {
-       "img": "🏫"
+       "img": "🌧️"
       }
      ],
      "answer": 0
@@ -472,13 +519,32 @@
        "img": "🍬"
       },
       {
-       "img": "🏫"
+       "img": "🦷"
       },
       {
-       "img": "🤕"
+       "img": "🏫"
       }
      ],
-     "answer": 1
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-have-a-rest.mp3",
+     "choices": [
+      {
+       "img": "🤕"
+      },
+      {
+       "img": "🛏️"
+      },
+      {
+       "img": "😌"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -602,16 +668,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🤕"
+      },
+      {
        "img": "🦷"
       },
       {
        "img": "👂"
-      },
-      {
-       "img": "🤕"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -624,13 +690,13 @@
        "img": "🍵"
       },
       {
-       "img": "💊"
+       "img": "🧂"
       },
       {
-       "img": "🧂"
+       "img": "💊"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -640,16 +706,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🦶"
+       "img": "🤕"
       },
       {
        "img": "🩹"
       },
       {
-       "img": "🤕"
+       "img": "🦶"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -659,16 +725,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "😷"
+       "img": "🤒"
       },
       {
-       "img": "🤒"
+       "img": "😷"
       },
       {
        "img": "🥶"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -805,15 +871,15 @@
      "audio": "audio/p-toothache.mp3",
      "choices": [
       {
-       "img": "🦷",
-       "text": "toothache"
-      },
-      {
        "img": "🛏️",
        "text": "bed"
+      },
+      {
+       "img": "🦷",
+       "text": "toothache"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -823,15 +889,15 @@
      "audio": "audio/p-bed.mp3",
      "choices": [
       {
-       "img": "🛏️",
-       "text": "bed"
-      },
-      {
        "img": "🤕",
        "text": "headache"
+      },
+      {
+       "img": "🛏️",
+       "text": "bed"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",

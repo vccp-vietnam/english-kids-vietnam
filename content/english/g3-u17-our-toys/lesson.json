@@ -195,6 +195,24 @@
    "tags": [
     "play"
    ]
+  },
+  {
+   "word": "bus",
+   "vi": "xe buýt",
+   "img": "🚌",
+   "audio": "audio/w-bus.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "truck",
+   "vi": "xe tải",
+   "img": "🚚",
+   "audio": "audio/w-truck.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -218,11 +236,20 @@
    "vi": "Trò chơi",
    "img": "🎲",
    "audio": "audio/k-games-and-fun.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Does he / she have a ___? – Yes, he / she does.",
-  "I have ___ ___s."
+  "I have ___ ___s.",
+  "He / She has ___.",
+  "They have ___."
  ],
  "review": "Cùng con xếp đồ chơi, đếm và nói \"I have three cars\". Hỏi \"Does he have a robot?\" khi xem tranh đồ chơi.",
  "steps": [
@@ -362,6 +389,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚌"
+       },
+       "right": "bus",
+       "audio": "audio/w-bus.mp3"
+      },
+      {
+       "left": {
+        "img": "🚚"
+       },
+       "right": "truck",
+       "audio": "audio/w-truck.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-dolls",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -369,54 +418,73 @@
      "audio": "audio/w-unicorn.mp3",
      "choices": [
       {
-       "img": "🚢"
-      },
-      {
        "img": "🦄"
       },
       {
        "img": "⚽"
+      },
+      {
+       "img": "🧸"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-ride",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-helicopter.mp3",
+     "audio": "audio/w-rocket.mp3",
      "choices": [
       {
-       "img": "🚁"
+       "img": "🧱"
       },
       {
-       "img": "🎎"
+       "img": "⚽"
       },
       {
-       "img": "🦄"
+       "img": "🚀"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-play",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-skateboard.mp3",
+     "audio": "audio/w-trumpet.mp3",
      "choices": [
       {
-       "img": "🪁"
+       "img": "🛴"
       },
       {
-       "img": "🎎"
+       "img": "🎺"
       },
       {
-       "img": "🛹"
+       "img": "🚒"
       }
      ],
-     "answer": 2
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-truck.mp3",
+     "choices": [
+      {
+       "img": "🚚"
+      },
+      {
+       "img": "🛴"
+      },
+      {
+       "img": "🚒"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -540,10 +608,10 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🎲"
+       "img": "🏀"
       },
       {
-       "img": "🏀"
+       "img": "🎲"
       },
       {
        "img": "⚽"
@@ -559,16 +627,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🐥"
-      },
-      {
        "img": "🦆"
       },
       {
        "img": "🧸"
+      },
+      {
+       "img": "🐥"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -581,10 +649,10 @@
        "img": "🧱"
       },
       {
-       "img": "🎲"
+       "img": "🧩"
       },
       {
-       "img": "🧩"
+       "img": "🎲"
       }
      ],
      "answer": 0
@@ -597,16 +665,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🎺"
+      },
+      {
        "img": "🎸"
       },
       {
        "img": "🥁"
-      },
-      {
-       "img": "🎺"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -616,16 +684,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🚑"
-      },
-      {
        "img": "🚒"
       },
       {
        "img": "🚌"
+      },
+      {
+       "img": "🚑"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -757,15 +825,15 @@
      "audio": "audio/p-train.mp3",
      "choices": [
       {
-       "img": "🚆",
-       "text": "train"
-      },
-      {
        "img": "🪁",
        "text": "kite"
+      },
+      {
+       "img": "🚆",
+       "text": "train"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -775,15 +843,15 @@
      "audio": "audio/p-cake.mp3",
      "choices": [
       {
-       "img": "🚲",
-       "text": "bike"
-      },
-      {
        "img": "🎂",
        "text": "cake"
+      },
+      {
+       "img": "🚲",
+       "text": "bike"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -858,6 +926,22 @@
      "audio": "audio/s6.mp3",
      "say": "No, he doesn't. He has blocks.",
      "promptVi": "Trả lời: Không. Bạn ấy có khối xếp hình"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "👦🚚",
+     "audio": "audio/s7.mp3",
+     "say": "He has a truck.",
+     "promptVi": "Nói: Bạn ấy có một chiếc xe tải"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🚌🚌",
+     "audio": "audio/s8.mp3",
+     "say": "They have two buses.",
+     "promptVi": "Nói: Các bạn ấy có hai chiếc xe buýt"
     },
     {
      "id": "so-1",

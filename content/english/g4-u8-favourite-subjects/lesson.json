@@ -186,6 +186,60 @@
    "tags": [
     "tools"
    ]
+  },
+  {
+   "word": "IT",
+   "vi": "môn Tin học",
+   "img": "💻",
+   "audio": "audio/w-it.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "PE",
+   "vi": "môn Thể dục",
+   "img": "🤸",
+   "audio": "audio/w-pe.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "English teacher",
+   "vi": "giáo viên Tiếng Anh",
+   "img": "🧑‍🏫",
+   "audio": "audio/w-english-teacher.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "maths teacher",
+   "vi": "giáo viên Toán",
+   "img": "👩‍🏫",
+   "audio": "audio/w-maths-teacher.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "painter",
+   "vi": "họa sĩ",
+   "img": "🧑‍🎨",
+   "audio": "audio/w-painter.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "why",
+   "vi": "tại sao",
+   "img": "❓",
+   "audio": "audio/w-why.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -209,6 +263,13 @@
    "vi": "Dụng cụ",
    "img": "🧰",
    "audio": "audio/k-tools.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -353,6 +414,64 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "💻"
+       },
+       "right": "IT",
+       "audio": "audio/w-it.mp3"
+      },
+      {
+       "left": {
+        "img": "🤸"
+       },
+       "right": "PE",
+       "audio": "audio/w-pe.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🏫"
+       },
+       "right": "English teacher",
+       "audio": "audio/w-english-teacher.mp3"
+      },
+      {
+       "left": {
+        "img": "👩‍🏫"
+       },
+       "right": "maths teacher",
+       "audio": "audio/w-maths-teacher.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧑‍🎨"
+       },
+       "right": "painter",
+       "audio": "audio/w-painter.mp3"
+      },
+      {
+       "left": {
+        "img": "❓"
+       },
+       "right": "why",
+       "audio": "audio/w-why.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-subjects",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -360,54 +479,73 @@
      "audio": "audio/w-physics.mp3",
      "choices": [
       {
-       "img": "🗺️"
-      },
-      {
        "img": "⚡"
       },
       {
-       "img": "🧪"
+       "img": "🌍"
+      },
+      {
+       "img": "🏗️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-jobs",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-explorer.mp3",
+     "audio": "audio/w-astronaut.mp3",
      "choices": [
+      {
+       "img": "🤸"
+      },
       {
        "img": "🧑‍🚀"
       },
       {
-       "img": "🧲"
-      },
-      {
-       "img": "🧭"
+       "img": "👩‍🏫"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-tools",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-magnet.mp3",
+     "audio": "audio/w-atlas.mp3",
      "choices": [
       {
-       "img": "🧲"
+       "img": "🧑‍🏫"
       },
       {
-       "img": "🧬"
+       "img": "🗺️"
+      },
+      {
+       "img": "🧑‍🔬"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-painter.mp3",
+     "choices": [
+      {
+       "img": "🔬"
       },
       {
        "img": "🧑‍⚕️"
+      },
+      {
+       "img": "🧑‍🎨"
       }
      ],
-     "answer": 0
+     "answer": 2
     }
    ]
   },
@@ -531,16 +669,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🧑‍🔬"
+      },
+      {
        "img": "🧑‍🚀"
       },
       {
        "img": "🧑‍⚕️"
-      },
-      {
-       "img": "🧑‍🔬"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -550,16 +688,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🔭"
-      },
-      {
        "img": "🧪"
       },
       {
        "img": "🔬"
+      },
+      {
+       "img": "🔭"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -607,16 +745,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "📜"
+      },
+      {
        "img": "🌍"
       },
       {
        "img": "🧬"
-      },
-      {
-       "img": "📜"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -715,15 +853,15 @@
      "audio": "audio/p-favourite.mp3",
      "choices": [
       {
-       "img": "🧲",
-       "text": "magnet"
-      },
-      {
        "img": "⭐",
        "text": "favourite"
+      },
+      {
+       "img": "🧲",
+       "text": "magnet"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -733,15 +871,15 @@
      "audio": "audio/p-play.mp3",
      "choices": [
       {
-       "img": "🎮",
-       "text": "play"
-      },
-      {
        "img": "🍎",
        "text": "apple"
+      },
+      {
+       "img": "🎮",
+       "text": "play"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -769,15 +907,15 @@
      "audio": "audio/p-cat.mp3",
      "choices": [
       {
-       "img": "🐱",
-       "text": "cat"
-      },
-      {
        "img": "🎮",
        "text": "play"
+      },
+      {
+       "img": "🐱",
+       "text": "cat"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",

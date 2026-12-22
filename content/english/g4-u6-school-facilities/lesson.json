@@ -168,6 +168,42 @@
    "tags": [
     "things"
    ]
+  },
+  {
+   "word": "city",
+   "vi": "thành phố",
+   "img": "🏙️",
+   "audio": "audio/w-city.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "mountains",
+   "vi": "vùng núi",
+   "img": "⛰️",
+   "audio": "audio/w-mountains.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "town",
+   "vi": "thị trấn",
+   "img": "🏘️",
+   "audio": "audio/w-town.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "village",
+   "vi": "làng quê",
+   "img": "🛖",
+   "audio": "audio/w-village.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -191,11 +227,19 @@
    "vi": "Đồ trong phòng",
    "img": "🎒",
    "audio": "audio/k-in-the-rooms.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Is there a ___ at your school? – Yes, there is. / No, there isn't.",
-  "Where's your school? – It's in ___."
+  "Where's your school? – It's in ___.",
+  "How many ___ are there? – There are ___."
  ],
  "review": "Hỏi con \"Is there a library at your school?\" và để con kể trường có những phòng gì. Cùng con vẽ sơ đồ trường và dán nhãn từng phòng bằng tiếng Anh.",
  "steps": [
@@ -335,6 +379,42 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏙️"
+       },
+       "right": "city",
+       "audio": "audio/w-city.mp3"
+      },
+      {
+       "left": {
+        "img": "⛰️"
+       },
+       "right": "mountains",
+       "audio": "audio/w-mountains.mp3"
+      },
+      {
+       "left": {
+        "img": "🏘️"
+       },
+       "right": "town",
+       "audio": "audio/w-town.mp3"
+      },
+      {
+       "left": {
+        "img": "🛖"
+       },
+       "right": "village",
+       "audio": "audio/w-village.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-rooms",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -342,16 +422,16 @@
      "audio": "audio/w-gym.mp3",
      "choices": [
       {
-       "img": "🎨"
+       "img": "🚩"
+      },
+      {
+       "img": "🍽️"
       },
       {
        "img": "🏋️"
-      },
-      {
-       "img": "🖥️"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-outside",
@@ -361,16 +441,16 @@
      "audio": "audio/w-flagpole.mp3",
      "choices": [
       {
-       "img": "🎤"
-      },
-      {
-       "img": "📽️"
-      },
-      {
        "img": "🚩"
+      },
+      {
+       "img": "🚪"
+      },
+      {
+       "img": "📚"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-things",
@@ -380,16 +460,35 @@
      "audio": "audio/w-projector.mp3",
      "choices": [
       {
-       "img": "🎹"
-      },
-      {
-       "img": "🏃"
+       "img": "⛰️"
       },
       {
        "img": "📽️"
+      },
+      {
+       "img": "🏘️"
       }
      ],
-     "answer": 2
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-village.mp3",
+     "choices": [
+      {
+       "img": "🛖"
+      },
+      {
+       "img": "🚪"
+      },
+      {
+       "img": "🏘️"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -513,16 +612,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🍽️"
-      },
-      {
        "img": "📚"
       },
       {
        "img": "🏋️"
+      },
+      {
+       "img": "🍽️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -535,13 +634,13 @@
        "img": "🏢"
       },
       {
-       "img": "🚪"
+       "img": "🏫"
       },
       {
-       "img": "🏫"
+       "img": "🚪"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -551,16 +650,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🎸"
-      },
-      {
        "img": "🎧"
       },
       {
        "img": "🎤"
+      },
+      {
+       "img": "🎸"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -570,16 +669,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🌳"
+       "img": "🚩"
       },
       {
-       "img": "🚩"
+       "img": "🌳"
       },
       {
        "img": "⚽"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -697,15 +796,15 @@
      "audio": "audio/p-there.mp3",
      "choices": [
       {
-       "img": "👉",
-       "text": "there"
-      },
-      {
        "img": "👇",
        "text": "here"
+      },
+      {
+       "img": "👉",
+       "text": "there"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -715,15 +814,15 @@
      "audio": "audio/p-chair.mp3",
      "choices": [
       {
-       "img": "🪑",
-       "text": "chair"
-      },
-      {
        "img": "👂",
        "text": "ear"
+      },
+      {
+       "img": "🪑",
+       "text": "chair"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -733,15 +832,15 @@
      "audio": "audio/p-ear.mp3",
      "choices": [
       {
-       "img": "👂",
-       "text": "ear"
-      },
-      {
        "img": "👉",
        "text": "there"
+      },
+      {
+       "img": "👂",
+       "text": "ear"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -751,15 +850,15 @@
      "audio": "audio/p-near.mp3",
      "choices": [
       {
-       "img": "🪑",
-       "text": "chair"
-      },
-      {
        "img": "📍",
        "text": "near"
+      },
+      {
+       "img": "🪑",
+       "text": "chair"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -834,6 +933,22 @@
      "audio": "audio/s6.mp3",
      "say": "Yes, there is. Let's go!",
      "promptVi": "Trả lời: Có. Mình đi thôi"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🏢❓",
+     "audio": "audio/s7.mp3",
+     "say": "How many buildings are there?",
+     "promptVi": "Hỏi: Có mấy tòa nhà?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🏢🏢🏢",
+     "audio": "audio/s8.mp3",
+     "say": "There are three buildings.",
+     "promptVi": "Trả lời: Có ba tòa nhà"
     },
     {
      "id": "so-1",

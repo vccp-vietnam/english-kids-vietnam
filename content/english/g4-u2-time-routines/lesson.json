@@ -186,6 +186,33 @@
    "tags": [
     "time"
    ]
+  },
+  {
+   "word": "fifteen",
+   "vi": "mười lăm",
+   "img": "1️⃣5️⃣",
+   "audio": "audio/w-fifteen.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "thirty",
+   "vi": "ba mươi",
+   "img": "3️⃣0️⃣",
+   "audio": "audio/w-thirty.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "forty-five",
+   "vi": "bốn mươi lăm",
+   "img": "4️⃣5️⃣",
+   "audio": "audio/w-forty-five.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -216,6 +243,13 @@
    "vi": "Xem giờ",
    "img": "⏱️",
    "audio": "audio/k-telling-time.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -396,6 +430,35 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "1️⃣5️⃣"
+       },
+       "right": "fifteen",
+       "audio": "audio/w-fifteen.mp3"
+      },
+      {
+       "left": {
+        "img": "3️⃣0️⃣"
+       },
+       "right": "thirty",
+       "audio": "audio/w-thirty.mp3"
+      },
+      {
+       "left": {
+        "img": "4️⃣5️⃣"
+       },
+       "right": "forty-five",
+       "audio": "audio/w-forty-five.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-morning",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -403,16 +466,16 @@
      "audio": "audio/w-go-to-school.mp3",
      "choices": [
       {
-       "img": "⏰"
-      },
-      {
-       "img": "🌅"
+       "img": "🪥"
       },
       {
        "img": "🏫"
+      },
+      {
+       "img": "🌅"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-afternoon",
@@ -422,16 +485,16 @@
      "audio": "audio/w-read-a-book.mp3",
      "choices": [
       {
-       "img": "🕰️"
-      },
-      {
-       "img": "🏠"
+       "img": "🎧"
       },
       {
        "img": "📖"
+      },
+      {
+       "img": "🛁"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-evening",
@@ -441,16 +504,16 @@
      "audio": "audio/w-go-to-bed.mp3",
      "choices": [
       {
+       "img": "🛌"
+      },
+      {
        "img": "⏰"
       },
       {
-       "img": "🍲"
-      },
-      {
-       "img": "🛌"
+       "img": "👕"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-time",
@@ -460,13 +523,32 @@
      "audio": "audio/w-watch.mp3",
      "choices": [
       {
-       "img": "👕"
-      },
-      {
        "img": "🍱"
       },
       {
        "img": "⌚"
+      },
+      {
+       "img": "🏠"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-forty-five.mp3",
+     "choices": [
+      {
+       "img": "📝"
+      },
+      {
+       "img": "3️⃣0️⃣"
+      },
+      {
+       "img": "4️⃣5️⃣"
       }
      ],
      "answer": 2
@@ -593,16 +675,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🕢"
-      },
-      {
        "img": "🕗"
       },
       {
        "img": "🕖"
+      },
+      {
+       "img": "🕢"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -615,13 +697,13 @@
        "img": "🕰️"
       },
       {
-       "img": "⏰"
+       "img": "⌚"
       },
       {
-       "img": "⌚"
+       "img": "⏰"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -634,10 +716,10 @@
        "img": "⏰"
       },
       {
-       "img": "⌚"
+       "img": "🔔"
       },
       {
-       "img": "🔔"
+       "img": "⌚"
       }
      ],
      "answer": 0
@@ -650,13 +732,13 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🏫"
+       "img": "🪥"
       },
       {
        "img": "👕"
       },
       {
-       "img": "🪥"
+       "img": "🏫"
       }
      ],
      "answer": 1
@@ -669,16 +751,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "📖"
+       "img": "⚽"
       },
       {
-       "img": "⚽"
+       "img": "📖"
       },
       {
        "img": "📝"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -833,15 +915,15 @@
      "audio": "audio/p-big.mp3",
      "choices": [
       {
-       "img": "🐘",
-       "text": "big"
-      },
-      {
        "img": "9️⃣",
        "text": "nine"
+      },
+      {
+       "img": "🐘",
+       "text": "big"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",

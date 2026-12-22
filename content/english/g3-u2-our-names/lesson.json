@@ -204,6 +204,15 @@
    "tags": [
     "things"
    ]
+  },
+  {
+   "word": "old",
+   "vi": "tuổi, cũ",
+   "img": "⏳",
+   "audio": "audio/w-old.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -234,6 +243,13 @@
    "vi": "Đồ dùng của em",
    "img": "🎒",
    "audio": "audio/k-my-things.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -421,10 +437,10 @@
      "audio": "audio/w-phone.mp3",
      "choices": [
       {
-       "img": "8️⃣"
+       "img": "7️⃣"
       },
       {
-       "img": "9️⃣"
+       "img": "⏳"
       },
       {
        "img": "📱"
@@ -440,16 +456,16 @@
      "audio": "audio/w-ben.mp3",
      "choices": [
       {
+       "img": "👧"
+      },
+      {
        "img": "🧒"
       },
       {
-       "img": "7️⃣"
-      },
-      {
-       "img": "🖊️"
+       "img": "6️⃣"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-numbers",
@@ -459,16 +475,16 @@
      "audio": "audio/w-ten.mp3",
      "choices": [
       {
-       "img": "👧"
-      },
-      {
-       "img": "👦"
+       "img": "🖊️"
       },
       {
        "img": "🔟"
+      },
+      {
+       "img": "7️⃣"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-things",
@@ -478,16 +494,35 @@
      "audio": "audio/w-ruler.mp3",
      "choices": [
       {
-       "img": "👦"
+       "img": "📏"
       },
       {
-       "img": "📏"
+       "img": "👩"
       },
       {
        "img": "🏷️"
       }
      ],
-     "answer": 1
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-old.mp3",
+     "choices": [
+      {
+       "img": "⏳"
+      },
+      {
+       "img": "7️⃣"
+      },
+      {
+       "img": "👜"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -607,13 +642,13 @@
        "img": "7️⃣"
       },
       {
-       "img": "6️⃣"
+       "img": "5️⃣"
       },
       {
-       "img": "5️⃣"
+       "img": "6️⃣"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -645,13 +680,13 @@
        "img": "👨"
       },
       {
-       "img": "🧒"
+       "img": "👩"
       },
       {
-       "img": "👩"
+       "img": "🧒"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -661,16 +696,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🏠"
+      },
+      {
        "img": "📱"
       },
       {
        "img": "🎉"
-      },
-      {
-       "img": "🏠"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -680,16 +715,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "📏🖊️"
+       "img": "📏✏️"
       },
       {
        "img": "📓✏️"
       },
       {
-       "img": "📏✏️"
+       "img": "📏🖊️"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -783,15 +818,15 @@
      "audio": "audio/p-nine.mp3",
      "choices": [
       {
-       "img": "👧",
-       "text": "Mai"
-      },
-      {
        "img": "9️⃣",
        "text": "nine"
+      },
+      {
+       "img": "👧",
+       "text": "Mai"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -819,15 +854,15 @@
      "audio": "audio/p-my.mp3",
      "choices": [
       {
-       "img": "9️⃣",
-       "text": "nine"
-      },
-      {
        "img": "🙋",
        "text": "my"
+      },
+      {
+       "img": "9️⃣",
+       "text": "nine"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",
@@ -837,15 +872,15 @@
      "audio": "audio/p-mum.mp3",
      "choices": [
       {
-       "img": "👩",
-       "text": "mum"
-      },
-      {
        "img": "🏷️",
        "text": "name"
+      },
+      {
+       "img": "👩",
+       "text": "mum"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",

@@ -204,6 +204,24 @@
    "tags": [
     "family"
    ]
+  },
+  {
+   "word": "face",
+   "vi": "khuôn mặt",
+   "img": "🙂",
+   "audio": "audio/w-face.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "round",
+   "vi": "tròn",
+   "img": "⭕",
+   "audio": "audio/w-round.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -234,6 +252,13 @@
    "vi": "Gia đình",
    "img": "👨‍👩‍👧",
    "audio": "audio/k-family.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -414,6 +439,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🙂"
+       },
+       "right": "face",
+       "audio": "audio/w-face.mp3"
+      },
+      {
+       "left": {
+        "img": "⭕"
+       },
+       "right": "round",
+       "audio": "audio/w-round.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-size",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -424,7 +471,7 @@
        "img": "👴"
       },
       {
-       "img": "👨"
+       "img": "🙂"
       },
       {
        "img": "🐿️"
@@ -440,32 +487,32 @@
      "audio": "audio/w-gray-hair.mp3",
      "choices": [
       {
-       "img": "👓"
-      },
-      {
        "img": "🧓"
       },
       {
-       "img": "🧑‍🦱"
+       "img": "🧔"
+      },
+      {
+       "img": "👓"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-face",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-glasses.mp3",
+     "audio": "audio/w-beard.mp3",
      "choices": [
       {
-       "img": "👓"
+       "img": "🧔"
       },
       {
-       "img": "🧍"
+       "img": "👦"
       },
       {
-       "img": "👧"
+       "img": "🙂"
       }
      ],
      "answer": 0
@@ -478,16 +525,35 @@
      "audio": "audio/w-dad.mp3",
      "choices": [
       {
-       "img": "🧑‍🦱"
+       "img": "👨"
       },
       {
        "img": "👶"
       },
       {
-       "img": "👨"
+       "img": "🧑‍🦱"
       }
      ],
-     "answer": 2
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-round.mp3",
+     "choices": [
+      {
+       "img": "⭕"
+      },
+      {
+       "img": "💇‍♂️"
+      },
+      {
+       "img": "👴"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -604,10 +670,10 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "💇‍♂️"
+       "img": "👱"
       },
       {
-       "img": "👱"
+       "img": "💇‍♂️"
       },
       {
        "img": "🧑‍🦱"
@@ -623,16 +689,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🧔"
+       "img": "👨"
       },
       {
-       "img": "👨"
+       "img": "🧔"
       },
       {
        "img": "👓"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -642,16 +708,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "👀"
+       "img": "👂"
       },
       {
-       "img": "👂"
+       "img": "👀"
       },
       {
        "img": "👃"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -661,16 +727,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🐿️"
+       "img": "🦒"
       },
       {
-       "img": "🦒"
+       "img": "🐿️"
       },
       {
        "img": "🐘"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -683,10 +749,10 @@
        "img": "🧓"
       },
       {
-       "img": "👱"
+       "img": "🧒"
       },
       {
-       "img": "🧒"
+       "img": "👱"
       }
      ],
      "answer": 0
@@ -823,15 +889,15 @@
      "audio": "audio/p-arm.mp3",
      "choices": [
       {
-       "img": "💪",
-       "text": "arm"
-      },
-      {
        "img": "🧑‍🦱",
        "text": "curly"
+      },
+      {
+       "img": "💪",
+       "text": "arm"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -841,15 +907,15 @@
      "audio": "audio/p-car.mp3",
      "choices": [
       {
-       "img": "👧",
-       "text": "girl"
-      },
-      {
        "img": "🚗",
        "text": "car"
+      },
+      {
+       "img": "👧",
+       "text": "girl"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",

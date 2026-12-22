@@ -222,6 +222,15 @@
    "tags": [
     "near"
    ]
+  },
+  {
+   "word": "go past",
+   "vi": "đi ngang qua",
+   "img": "⏩",
+   "audio": "audio/w-go-past.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -252,6 +261,13 @@
    "vi": "Ở vị trí nào?",
    "img": "📍",
    "audio": "audio/k-where-exactly.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -442,10 +458,10 @@
        "img": "🍽️"
       },
       {
-       "img": "🚪"
+       "img": "🚶"
       },
       {
-       "img": "0️⃣"
+       "img": "🔽"
       }
      ],
      "answer": 0
@@ -464,7 +480,7 @@
        "img": "🚶"
       },
       {
-       "img": "🆚"
+       "img": "↔️"
       }
      ],
      "answer": 0
@@ -502,10 +518,29 @@
        "img": "🔬"
       },
       {
-       "img": "↔️"
+       "img": "⏩"
       }
      ],
      "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-go-past.mp3",
+     "choices": [
+      {
+       "img": "🔙"
+      },
+      {
+       "img": "⏩"
+      },
+      {
+       "img": "🔼"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -629,16 +664,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "📦"
+      },
+      {
        "img": "🎭"
       },
       {
        "img": "🍽️"
-      },
-      {
-       "img": "📦"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -648,16 +683,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🍽️"
+       "img": "🔬"
       },
       {
        "img": "🏥"
       },
       {
-       "img": "🔬"
+       "img": "🍽️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -667,16 +702,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "⬅️"
+      },
+      {
        "img": "🔽"
       },
       {
        "img": "🔼"
-      },
-      {
-       "img": "⬅️"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -689,13 +724,13 @@
        "img": "🧑‍💼"
       },
       {
-       "img": "📦"
+       "img": "🏥"
       },
       {
-       "img": "🏥"
+       "img": "📦"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -831,15 +866,15 @@
      "audio": "audio/p-second.mp3",
      "choices": [
       {
-       "img": "✌️",
-       "text": "two"
-      },
-      {
        "img": "2️⃣",
        "text": "second"
+      },
+      {
+       "img": "✌️",
+       "text": "two"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -849,15 +884,15 @@
      "audio": "audio/p-two.mp3",
      "choices": [
       {
-       "img": "1️⃣",
-       "text": "first"
-      },
-      {
        "img": "✌️",
        "text": "two"
+      },
+      {
+       "img": "1️⃣",
+       "text": "first"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-4",

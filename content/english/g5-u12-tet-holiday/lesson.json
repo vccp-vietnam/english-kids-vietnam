@@ -204,6 +204,78 @@
    "tags": [
     "time"
    ]
+  },
+  {
+   "word": "decorate the house",
+   "vi": "trang trí nhà cửa",
+   "img": "🏠",
+   "audio": "audio/w-decorate-the-house.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "do the shopping",
+   "vi": "đi mua sắm",
+   "img": "🛒",
+   "audio": "audio/w-do-the-shopping.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "make banh chung",
+   "vi": "gói bánh chưng",
+   "img": "🫔",
+   "audio": "audio/w-make-banh-chung.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "make spring rolls",
+   "vi": "làm nem rán",
+   "img": "🌯",
+   "audio": "audio/w-make-spring-rolls.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "buy roses",
+   "vi": "mua hoa hồng",
+   "img": "🌹",
+   "audio": "audio/w-buy-roses.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "fireworks show",
+   "vi": "màn pháo hoa",
+   "img": "🎇",
+   "audio": "audio/w-fireworks-show.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "flower festival",
+   "vi": "lễ hội hoa",
+   "img": "💐",
+   "audio": "audio/w-flower-festival.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "New Year party",
+   "vi": "tiệc năm mới",
+   "img": "🥳",
+   "audio": "audio/w-new-year-party.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -234,11 +306,19 @@
    "vi": "Thời gian",
    "img": "⏰",
    "audio": "audio/k-tet-time.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "What do you do at Tet? – I ___.",
-  "What will you do this Tet? – I'll ___."
+  "What will you do this Tet? – I'll ___.",
+  "Where will you go at Tet? – I'll go to ___."
  ],
  "review": "Dịp Tết, nhờ con chúc Tết ông bà bằng tiếng Anh: \"Happy New Year!\".",
  "steps": [
@@ -414,6 +494,78 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏠"
+       },
+       "right": "decorate the house",
+       "audio": "audio/w-decorate-the-house.mp3"
+      },
+      {
+       "left": {
+        "img": "🛒"
+       },
+       "right": "do the shopping",
+       "audio": "audio/w-do-the-shopping.mp3"
+      },
+      {
+       "left": {
+        "img": "🫔"
+       },
+       "right": "make banh chung",
+       "audio": "audio/w-make-banh-chung.mp3"
+      },
+      {
+       "left": {
+        "img": "🌯"
+       },
+       "right": "make spring rolls",
+       "audio": "audio/w-make-spring-rolls.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌹"
+       },
+       "right": "buy roses",
+       "audio": "audio/w-buy-roses.mp3"
+      },
+      {
+       "left": {
+        "img": "🎇"
+       },
+       "right": "fireworks show",
+       "audio": "audio/w-fireworks-show.mp3"
+      },
+      {
+       "left": {
+        "img": "💐"
+       },
+       "right": "flower festival",
+       "audio": "audio/w-flower-festival.mp3"
+      },
+      {
+       "left": {
+        "img": "🥳"
+       },
+       "right": "New Year party",
+       "audio": "audio/w-new-year-party.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-food",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -421,10 +573,10 @@
      "audio": "audio/w-melon-seeds.mp3",
      "choices": [
       {
-       "img": "🍬"
+       "img": "🎆"
       },
       {
-       "img": "🌼"
+       "img": "🌸"
       },
       {
        "img": "🌻"
@@ -440,13 +592,13 @@
      "audio": "audio/w-red-couplets.mp3",
      "choices": [
       {
-       "img": "🍊"
+       "img": "🌼"
       },
       {
        "img": "📜"
       },
       {
-       "img": "🧅"
+       "img": "👘"
       }
      ],
      "answer": 1
@@ -459,16 +611,16 @@
      "audio": "audio/w-dragon-dance.mp3",
      "choices": [
       {
-       "img": "🌠"
-      },
-      {
-       "img": "🎍"
+       "img": "🛒"
       },
       {
        "img": "🐉"
+      },
+      {
+       "img": "🌸"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-time",
@@ -478,16 +630,35 @@
      "audio": "audio/w-at-midnight.mp3",
      "choices": [
       {
-       "img": "🔄"
+       "img": "👨‍👩‍👧‍👦"
+      },
+      {
+       "img": "📜"
       },
       {
        "img": "🌃"
-      },
-      {
-       "img": "🎆"
       }
      ],
-     "answer": 1
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-flower-festival.mp3",
+     "choices": [
+      {
+       "img": "🌼"
+      },
+      {
+       "img": "🌹"
+      },
+      {
+       "img": "💐"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -611,16 +782,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🍚"
-      },
-      {
        "img": "🍬"
       },
       {
        "img": "🌻"
+      },
+      {
+       "img": "🍚"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -630,13 +801,13 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🌸"
+       "img": "🍇"
       },
       {
        "img": "🍊"
       },
       {
-       "img": "🍇"
+       "img": "🌸"
       }
      ],
      "answer": 1
@@ -649,16 +820,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
+       "img": "🐉"
+      },
+      {
        "img": "🎆"
       },
       {
        "img": "🦁"
-      },
-      {
-       "img": "🐉"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -668,16 +839,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🎆"
+      },
+      {
        "img": "🌠"
       },
       {
        "img": "🐉"
-      },
-      {
-       "img": "🎆"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -690,13 +861,13 @@
        "img": "👘"
       },
       {
-       "img": "🍬"
+       "img": "💰"
       },
       {
-       "img": "💰"
+       "img": "🍬"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "or-1",
@@ -852,15 +1023,15 @@
      "audio": "audio/p-here.mp3",
      "choices": [
       {
-       "img": "👇",
-       "text": "here"
-      },
-      {
        "img": "💛",
        "text": "yellow"
+      },
+      {
+       "img": "👇",
+       "text": "here"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -935,6 +1106,22 @@
      "audio": "audio/s6.mp3",
      "say": "Happy New Year! Good health to you!",
      "promptVi": "Chúc: Chúc mừng năm mới! Chúc bạn nhiều sức khỏe!"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🧧❓",
+     "audio": "audio/s7.mp3",
+     "say": "Where will you go at Tet?",
+     "promptVi": "Hỏi: Tết bạn sẽ đi đâu?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "💐",
+     "audio": "audio/s8.mp3",
+     "say": "I'll go to the flower festival.",
+     "promptVi": "Trả lời: Mình sẽ đi lễ hội hoa"
     },
     {
      "id": "so-1",

@@ -168,6 +168,51 @@
    "tags": [
     "stuff"
    ]
+  },
+  {
+   "word": "room",
+   "vi": "căn phòng",
+   "img": "🚪🛏️",
+   "audio": "audio/w-room.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "big",
+   "vi": "to, lớn",
+   "img": "🔵",
+   "audio": "audio/w-big.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "small",
+   "vi": "nhỏ",
+   "img": "🔹",
+   "audio": "audio/w-small.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "new",
+   "vi": "mới",
+   "img": "🆕",
+   "audio": "audio/w-new.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "old",
+   "vi": "cũ",
+   "img": "🏚️",
+   "audio": "audio/w-old.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -191,11 +236,19 @@
    "vi": "Đồ của em",
    "img": "👟",
    "audio": "audio/k-my-things.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "There's a ___ in the room.",
-  "There are ___ ___s."
+  "There are ___ ___s.",
+  "The ___ is ___. / The ___s are ___."
  ],
  "review": "Cùng con dọn phòng, nói \"There's a bed. There are two pillows.\" để con đếm và nói theo.",
  "steps": [
@@ -335,6 +388,49 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚪🛏️"
+       },
+       "right": "room",
+       "audio": "audio/w-room.mp3"
+      },
+      {
+       "left": {
+        "img": "🔵"
+       },
+       "right": "big",
+       "audio": "audio/w-big.mp3"
+      },
+      {
+       "left": {
+        "img": "🔹"
+       },
+       "right": "small",
+       "audio": "audio/w-small.mp3"
+      },
+      {
+       "left": {
+        "img": "🆕"
+       },
+       "right": "new",
+       "audio": "audio/w-new.mp3"
+      },
+      {
+       "left": {
+        "img": "🏚️"
+       },
+       "right": "old",
+       "audio": "audio/w-old.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-furn",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -342,16 +438,16 @@
      "audio": "audio/w-shelf.mp3",
      "choices": [
       {
+       "img": "✏️📓"
+      },
+      {
+       "img": "🚪🛏️"
+      },
+      {
        "img": "📚"
-      },
-      {
-       "img": "📺"
-      },
-      {
-       "img": "💡"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-room",
@@ -361,13 +457,13 @@
      "audio": "audio/w-calendar.mp3",
      "choices": [
       {
-       "img": "📚"
+       "img": "🆕"
       },
       {
        "img": "📅"
       },
       {
-       "img": "🩴"
+       "img": "👟"
       }
      ],
      "answer": 1
@@ -377,19 +473,38 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-computer.mp3",
+     "audio": "audio/w-cap.mp3",
      "choices": [
       {
-       "img": "🧦"
+       "img": "🖼️"
       },
       {
-       "img": "💻"
+       "img": "🩴"
+      },
+      {
+       "img": "🧢"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-old.mp3",
+     "choices": [
+      {
+       "img": "📅"
       },
       {
        "img": "🛏️"
+      },
+      {
+       "img": "🏚️"
       }
      ],
-     "answer": 1
+     "answer": 2
     }
    ]
   },
@@ -532,16 +647,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
+       "img": "📻"
+      },
+      {
        "img": "📺"
       },
       {
        "img": "💻"
-      },
-      {
-       "img": "📻"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -554,13 +669,13 @@
        "img": "🚪🚪"
       },
       {
-       "img": "🪟"
+       "img": "🪟🪟"
       },
       {
-       "img": "🪟🪟"
+       "img": "🪟"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -570,16 +685,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🧦"
+      },
+      {
        "img": "🩴"
       },
       {
        "img": "👟"
-      },
-      {
-       "img": "🧦"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -589,16 +704,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "💡"
+      },
+      {
        "img": "⏰"
       },
       {
        "img": "📻"
-      },
-      {
-       "img": "💡"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -712,15 +827,15 @@
      "audio": "audio/p-doors.mp3",
      "choices": [
       {
-       "img": "🚪🚪",
-       "text": "doors"
-      },
-      {
        "img": "✏️📓",
        "text": "desks"
+      },
+      {
+       "img": "🚪🚪",
+       "text": "doors"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -748,15 +863,15 @@
      "audio": "audio/p-books.mp3",
      "choices": [
       {
-       "img": "🚪🚪",
-       "text": "doors"
-      },
-      {
        "img": "📚",
        "text": "books"
+      },
+      {
+       "img": "🚪🚪",
+       "text": "doors"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -831,6 +946,22 @@
      "audio": "audio/s6.mp3",
      "say": "My bedroom is nice.",
      "promptVi": "Nói: Phòng ngủ của mình đẹp"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🛏️",
+     "audio": "audio/s7.mp3",
+     "say": "The bed is big.",
+     "promptVi": "Tả: Cái giường thì to"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "💡💡",
+     "audio": "audio/s8.mp3",
+     "say": "The lamps are new.",
+     "promptVi": "Tả: Những cái đèn còn mới"
     },
     {
      "id": "so-1",

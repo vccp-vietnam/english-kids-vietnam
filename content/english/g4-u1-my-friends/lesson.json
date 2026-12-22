@@ -204,6 +204,15 @@
    "tags": [
     "travel"
    ]
+  },
+  {
+   "word": "Singapore",
+   "vi": "nước Xin-ga-po",
+   "img": "🇸🇬",
+   "audio": "audio/w-singapore.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -234,6 +243,13 @@
    "vi": "Du lịch",
    "img": "🧳",
    "audio": "audio/k-travel.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -421,10 +437,10 @@
      "audio": "audio/w-china.mp3",
      "choices": [
       {
-       "img": "🇦🇺"
+       "img": "🇯🇵"
       },
       {
-       "img": "🇲🇾"
+       "img": "🇦🇺"
       },
       {
        "img": "🇨🇳"
@@ -440,16 +456,16 @@
      "audio": "audio/w-italy.mp3",
      "choices": [
       {
-       "img": "🚩"
+       "img": "🗺️"
+      },
+      {
+       "img": "🇹🇭"
       },
       {
        "img": "🇮🇹"
-      },
-      {
-       "img": "👦"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-people",
@@ -478,13 +494,32 @@
      "audio": "audio/w-passport.mp3",
      "choices": [
       {
-       "img": "🇯🇵"
-      },
-      {
        "img": "🇨🇳"
       },
       {
+       "img": "🚩"
+      },
+      {
        "img": "🛂"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-singapore.mp3",
+     "choices": [
+      {
+       "img": "🧑‍🤝‍🧑"
+      },
+      {
+       "img": "🇫🇷"
+      },
+      {
+       "img": "🇸🇬"
       }
      ],
      "answer": 2
@@ -614,10 +649,10 @@
        "img": "🇹🇭"
       },
       {
-       "img": "🇻🇳"
+       "img": "🇲🇾"
       },
       {
-       "img": "🇲🇾"
+       "img": "🇻🇳"
       }
      ],
      "answer": 0
@@ -630,16 +665,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🇯🇵"
-      },
-      {
        "img": "🇰🇷"
       },
       {
        "img": "🇨🇳"
+      },
+      {
+       "img": "🇯🇵"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -649,16 +684,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🇬🇧"
-      },
-      {
        "img": "🇦🇺"
       },
       {
        "img": "🇺🇸"
+      },
+      {
+       "img": "🇬🇧"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -668,16 +703,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🌐"
+      },
+      {
        "img": "🗺️"
       },
       {
        "img": "🚩"
-      },
-      {
-       "img": "🌐"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -690,10 +725,10 @@
        "img": "🛂"
       },
       {
-       "img": "🎫"
+       "img": "✈️"
       },
       {
-       "img": "✈️"
+       "img": "🎫"
       }
      ],
      "answer": 0
@@ -791,15 +826,15 @@
      "audio": "audio/p-thailand.mp3",
      "choices": [
       {
-       "img": "🇯🇵",
-       "text": "Japan"
-      },
-      {
        "img": "🇹🇭",
        "text": "Thailand"
+      },
+      {
+       "img": "🇯🇵",
+       "text": "Japan"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -809,15 +844,15 @@
      "audio": "audio/p-britain.mp3",
      "choices": [
       {
-       "img": "🇺🇸",
-       "text": "America"
-      },
-      {
        "img": "🇬🇧",
        "text": "Britain"
+      },
+      {
+       "img": "🇺🇸",
+       "text": "America"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",

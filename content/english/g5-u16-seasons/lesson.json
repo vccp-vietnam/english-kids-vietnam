@@ -213,6 +213,42 @@
    "tags": [
     "thg"
    ]
+  },
+  {
+   "word": "jeans",
+   "vi": "quần bò",
+   "img": "🔵👖",
+   "audio": "audio/w-jeans.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "trousers",
+   "vi": "quần dài",
+   "img": "👖",
+   "audio": "audio/w-trousers.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "jumper",
+   "vi": "áo len chui đầu",
+   "img": "🧶",
+   "audio": "audio/w-jumper.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "warm blouse",
+   "vi": "áo sơ mi nữ ấm",
+   "img": "👚",
+   "audio": "audio/w-warm-blouse.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -243,11 +279,19 @@
    "vi": "Đồ và vật",
    "img": "🧥",
    "audio": "audio/k-weather-things.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "What's the weather like in ___? – It's ___.",
-  "What do you do in ___? – I ___."
+  "What do you do in ___? – I ___.",
+  "What do you usually wear in ___? – I usually wear ___."
  ],
  "review": "Hỏi con \"What's the weather like today?\" mỗi sáng và cho con chọn \"What should I wear?\".",
  "steps": [
@@ -423,6 +467,42 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🔵👖"
+       },
+       "right": "jeans",
+       "audio": "audio/w-jeans.mp3"
+      },
+      {
+       "left": {
+        "img": "👖"
+       },
+       "right": "trousers",
+       "audio": "audio/w-trousers.mp3"
+      },
+      {
+       "left": {
+        "img": "🧶"
+       },
+       "right": "jumper",
+       "audio": "audio/w-jumper.mp3"
+      },
+      {
+       "left": {
+        "img": "👚"
+       },
+       "right": "warm blouse",
+       "audio": "audio/w-warm-blouse.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-ss",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -430,32 +510,32 @@
      "audio": "audio/w-season.mp3",
      "choices": [
       {
+       "img": "🌧️"
+      },
+      {
+       "img": "💧"
+      },
+      {
        "img": "🗓️"
-      },
-      {
-       "img": "🌞"
-      },
-      {
-       "img": "💨"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-wx",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-foggy.mp3",
+     "audio": "audio/w-snowy.mp3",
      "choices": [
       {
+       "img": "☕"
+      },
+      {
+       "img": "🔵👖"
+      },
+      {
        "img": "🌨️"
-      },
-      {
-       "img": "🌤️"
-      },
-      {
-       "img": "🌫️"
       }
      ],
      "answer": 2
@@ -468,16 +548,16 @@
      "audio": "audio/w-humid.mp3",
      "choices": [
       {
-       "img": "🥶"
-      },
-      {
-       "img": "⛄"
+       "img": "🧶"
       },
       {
        "img": "💧"
+      },
+      {
+       "img": "👚"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-thg",
@@ -487,16 +567,35 @@
      "audio": "audio/w-weather-forecast.mp3",
      "choices": [
       {
+       "img": "🧥"
+      },
+      {
+       "img": "☀️"
+      },
+      {
        "img": "📺"
-      },
-      {
-       "img": "🥶"
-      },
-      {
-       "img": "🌨️"
       }
      ],
-     "answer": 0
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-warm-blouse.mp3",
+     "choices": [
+      {
+       "img": "⛄"
+      },
+      {
+       "img": "👚"
+      },
+      {
+       "img": "🌫️"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -620,16 +719,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🌨️"
+       "img": "⛄"
       },
       {
        "img": "🥶"
       },
       {
-       "img": "⛄"
+       "img": "🌨️"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -642,13 +741,13 @@
        "img": "💨"
       },
       {
-       "img": "🌧️"
+       "img": "⚡"
       },
       {
-       "img": "⚡"
+       "img": "🌧️"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -658,16 +757,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🧥"
+       "img": "☂️"
       },
       {
-       "img": "☂️"
+       "img": "🧥"
       },
       {
        "img": "🧢"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -677,16 +776,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "💨"
+       "img": "🌫️"
       },
       {
-       "img": "🌫️"
+       "img": "💨"
       },
       {
        "img": "☁️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -696,16 +795,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "☀️"
+       "img": "🍂"
       },
       {
        "img": "🌸"
       },
       {
-       "img": "🍂"
+       "img": "☀️"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -818,15 +917,15 @@
      "audio": "audio/p-june.mp3",
      "choices": [
       {
-       "img": "🌞",
-       "text": "June"
-      },
-      {
        "img": "📖",
        "text": "book"
+      },
+      {
+       "img": "🌞",
+       "text": "June"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -854,15 +953,15 @@
      "audio": "audio/p-foot.mp3",
      "choices": [
       {
-       "img": "🌞",
-       "text": "June"
-      },
-      {
        "img": "🦶",
        "text": "foot"
+      },
+      {
+       "img": "🌞",
+       "text": "June"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -937,6 +1036,22 @@
      "audio": "audio/s6.mp3",
      "say": "I read books at home.",
      "promptVi": "Trả lời: Mình đọc sách ở nhà"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "❄️❓",
+     "audio": "audio/s7.mp3",
+     "say": "What do you usually wear in winter?",
+     "promptVi": "Hỏi: Mùa đông bạn thường mặc gì?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🧶👖",
+     "audio": "audio/s8.mp3",
+     "say": "I usually wear a jumper and jeans.",
+     "promptVi": "Trả lời: Mình thường mặc áo len và quần bò"
     },
     {
      "id": "so-1",

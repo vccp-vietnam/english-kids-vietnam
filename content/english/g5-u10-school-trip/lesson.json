@@ -222,6 +222,78 @@
    "tags": [
     "when"
    ]
+  },
+  {
+   "word": "Bai Dinh Pagoda",
+   "vi": "chùa Bái Đính",
+   "img": "🙏",
+   "audio": "audio/w-bai-dinh-pagoda.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Ba Na Hills",
+   "vi": "Bà Nà Hills",
+   "img": "🚠",
+   "audio": "audio/w-ba-na-hills.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Hoan Kiem Lake",
+   "vi": "hồ Hoàn Kiếm",
+   "img": "🐢",
+   "audio": "audio/w-hoan-kiem-lake.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Suoi Tien Theme Park",
+   "vi": "công viên Suối Tiên",
+   "img": "🎢",
+   "audio": "audio/w-suoi-tien-theme-park.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "plant trees",
+   "vi": "trồng cây",
+   "img": "🌱",
+   "audio": "audio/w-plant-trees.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "play games",
+   "vi": "chơi trò chơi",
+   "img": "🎲",
+   "audio": "audio/w-play-games.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "visit the buildings",
+   "vi": "tham quan các tòa nhà",
+   "img": "🏢",
+   "audio": "audio/w-visit-the-buildings.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "walk around the lake",
+   "vi": "đi bộ quanh hồ",
+   "img": "🚶",
+   "audio": "audio/w-walk-around-the-lake.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -252,11 +324,19 @@
    "vi": "Thời gian",
    "img": "⏰",
    "audio": "audio/k-trip-time.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Where did you go? – We went to ___.",
-  "What did you do there? – We ___."
+  "What did you do there? – We ___.",
+  "How was the trip? – It was ___."
  ],
  "review": "Sau chuyến đi chơi, hỏi con \"Where did you go? What did you see?\".",
  "steps": [
@@ -432,6 +512,78 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🙏"
+       },
+       "right": "Bai Dinh Pagoda",
+       "audio": "audio/w-bai-dinh-pagoda.mp3"
+      },
+      {
+       "left": {
+        "img": "🚠"
+       },
+       "right": "Ba Na Hills",
+       "audio": "audio/w-ba-na-hills.mp3"
+      },
+      {
+       "left": {
+        "img": "🐢"
+       },
+       "right": "Hoan Kiem Lake",
+       "audio": "audio/w-hoan-kiem-lake.mp3"
+      },
+      {
+       "left": {
+        "img": "🎢"
+       },
+       "right": "Suoi Tien Theme Park",
+       "audio": "audio/w-suoi-tien-theme-park.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌱"
+       },
+       "right": "plant trees",
+       "audio": "audio/w-plant-trees.mp3"
+      },
+      {
+       "left": {
+        "img": "🎲"
+       },
+       "right": "play games",
+       "audio": "audio/w-play-games.mp3"
+      },
+      {
+       "left": {
+        "img": "🏢"
+       },
+       "right": "visit the buildings",
+       "audio": "audio/w-visit-the-buildings.mp3"
+      },
+      {
+       "left": {
+        "img": "🚶"
+       },
+       "right": "walk around the lake",
+       "audio": "audio/w-walk-around-the-lake.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-pl",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -439,35 +591,35 @@
      "audio": "audio/w-farm.mp3",
      "choices": [
       {
-       "img": "🔊"
-      },
-      {
-       "img": "📅"
-      },
-      {
        "img": "🧑‍🌾"
+      },
+      {
+       "img": "🐢"
+      },
+      {
+       "img": "😫"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-did",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-rode-a-tractor.mp3",
+     "audio": "audio/w-made-a-lantern.mp3",
      "choices": [
       {
+       "img": "🏮"
+      },
+      {
+       "img": "🏺"
+      },
+      {
        "img": "🐠"
-      },
-      {
-       "img": "🚜"
-      },
-      {
-       "img": "🔊"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-how",
@@ -480,10 +632,10 @@
        "img": "😫"
       },
       {
-       "img": "🚜"
+       "img": "🥚"
       },
       {
-       "img": "🌙"
+       "img": "🌅"
       }
      ],
      "answer": 0
@@ -496,16 +648,35 @@
      "audio": "audio/w-in-the-afternoon.mp3",
      "choices": [
       {
-       "img": "😱"
-      },
-      {
-       "img": "😫"
-      },
-      {
        "img": "🌇"
+      },
+      {
+       "img": "🏮"
+      },
+      {
+       "img": "🌺"
       }
      ],
-     "answer": 2
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-walk-around-the-lake.mp3",
+     "choices": [
+      {
+       "img": "🚌"
+      },
+      {
+       "img": "🚶"
+      },
+      {
+       "img": "🏭"
+      }
+     ],
+     "answer": 1
     }
    ]
   },
@@ -632,13 +803,13 @@
        "img": "🥚"
       },
       {
-       "img": "🚜"
+       "img": "🐄"
       },
       {
-       "img": "🐄"
+       "img": "🚜"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -648,16 +819,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🏭"
-      },
-      {
        "img": "🏺"
       },
       {
        "img": "🛕"
+      },
+      {
+       "img": "🏭"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -667,16 +838,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🍯"
-      },
-      {
        "img": "🏮"
       },
       {
        "img": "🥚"
+      },
+      {
+       "img": "🍯"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -686,16 +857,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🔬"
-      },
-      {
        "img": "🌺"
       },
       {
        "img": "🧑‍🌾"
+      },
+      {
+       "img": "🔬"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -708,13 +879,13 @@
        "img": "✨"
       },
       {
-       "img": "😫"
+       "img": "😋"
       },
       {
-       "img": "😋"
+       "img": "😫"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -812,15 +983,15 @@
      "audio": "audio/p-visited.mp3",
      "choices": [
       {
-       "img": "🏛️",
-       "text": "visited"
-      },
-      {
        "img": "🚶",
        "text": "walked"
+      },
+      {
+       "img": "🏛️",
+       "text": "visited"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -830,15 +1001,15 @@
      "audio": "audio/p-wanted.mp3",
      "choices": [
       {
-       "img": "💭",
-       "text": "wanted"
-      },
-      {
        "img": "👀",
        "text": "watched"
+      },
+      {
+       "img": "💭",
+       "text": "wanted"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -949,6 +1120,22 @@
      "audio": "audio/s6.mp3",
      "say": "We tasted honey in the afternoon.",
      "promptVi": "Nói: Buổi chiều bọn mình nếm mật ong"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🚌❓",
+     "audio": "audio/s7.mp3",
+     "say": "How was the school trip?",
+     "promptVi": "Hỏi: Chuyến tham quan thế nào?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "✨",
+     "audio": "audio/s8.mp3",
+     "say": "It was amazing.",
+     "promptVi": "Trả lời: Tuyệt vời lắm"
     },
     {
      "id": "so-1",

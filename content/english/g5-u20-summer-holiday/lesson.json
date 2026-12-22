@@ -213,6 +213,78 @@
    "tags": [
     "when"
    ]
+  },
+  {
+   "word": "Dam Sen Aquarium",
+   "vi": "thủy cung Đầm Sen",
+   "img": "🐠",
+   "audio": "audio/w-dam-sen-aquarium.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "go camping",
+   "vi": "đi cắm trại",
+   "img": "🏕️",
+   "audio": "audio/w-go-camping.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Huong River",
+   "vi": "sông Hương",
+   "img": "🛶",
+   "audio": "audio/w-huong-river.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "join a music club",
+   "vi": "tham gia câu lạc bộ âm nhạc",
+   "img": "🎵",
+   "audio": "audio/w-join-a-music-club.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Phong Nha Cave",
+   "vi": "động Phong Nha",
+   "img": "🦇",
+   "audio": "audio/w-phong-nha-cave.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Phu Quoc Island",
+   "vi": "đảo Phú Quốc",
+   "img": "🏝️",
+   "audio": "audio/w-phu-quoc-island.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "practise swimming",
+   "vi": "luyện bơi",
+   "img": "🤽",
+   "audio": "audio/w-practise-swimming.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "visit an eco-farm",
+   "vi": "thăm nông trại sinh thái",
+   "img": "🚜",
+   "audio": "audio/w-visit-an-eco-farm.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -243,11 +315,20 @@
    "vi": "Khi nào",
    "img": "📅",
    "audio": "audio/k-when.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Where will you go this summer? – I'll go to ___.",
-  "What will you do there? – I'll ___."
+  "What will you do there? – I'll ___.",
+  "Where are you going to visit? – I'm going to visit ___.",
+  "What are you going to do? – I'm going to ___."
  ],
  "review": "Cùng con lên kế hoạch hè bằng tiếng Anh: \"This summer, I'll…\" và cho con tự soạn danh sách đồ mang theo.",
  "steps": [
@@ -423,6 +504,78 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐠"
+       },
+       "right": "Dam Sen Aquarium",
+       "audio": "audio/w-dam-sen-aquarium.mp3"
+      },
+      {
+       "left": {
+        "img": "🏕️"
+       },
+       "right": "go camping",
+       "audio": "audio/w-go-camping.mp3"
+      },
+      {
+       "left": {
+        "img": "🛶"
+       },
+       "right": "Huong River",
+       "audio": "audio/w-huong-river.mp3"
+      },
+      {
+       "left": {
+        "img": "🎵"
+       },
+       "right": "join a music club",
+       "audio": "audio/w-join-a-music-club.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🦇"
+       },
+       "right": "Phong Nha Cave",
+       "audio": "audio/w-phong-nha-cave.mp3"
+      },
+      {
+       "left": {
+        "img": "🏝️"
+       },
+       "right": "Phu Quoc Island",
+       "audio": "audio/w-phu-quoc-island.mp3"
+      },
+      {
+       "left": {
+        "img": "🤽"
+       },
+       "right": "practise swimming",
+       "audio": "audio/w-practise-swimming.mp3"
+      },
+      {
+       "left": {
+        "img": "🚜"
+       },
+       "right": "visit an eco-farm",
+       "audio": "audio/w-visit-an-eco-farm.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-where",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -430,16 +583,16 @@
      "audio": "audio/w-hometown.mp3",
      "choices": [
       {
+       "img": "➡️"
+      },
+      {
+       "img": "🎵"
+      },
+      {
        "img": "🏡"
-      },
-      {
-       "img": "🌊"
-      },
-      {
-       "img": "🎡"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-do",
@@ -452,10 +605,10 @@
        "img": "🌅"
       },
       {
-       "img": "⏭️"
+       "img": "🎵"
       },
       {
-       "img": "🧳"
+       "img": "🏰"
       }
      ],
      "answer": 0
@@ -468,16 +621,16 @@
      "audio": "audio/w-binoculars.mp3",
      "choices": [
       {
-       "img": "⏭️"
-      },
-      {
        "img": "🔭"
       },
       {
-       "img": "🥾"
+       "img": "🦺"
+      },
+      {
+       "img": "🏕️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "li-when",
@@ -487,16 +640,35 @@
      "audio": "audio/w-next-month.mp3",
      "choices": [
       {
-       "img": "🎢"
+       "img": "🏕️"
       },
       {
        "img": "🗓️"
       },
       {
-       "img": "➡️"
+       "img": "🏖️"
       }
      ],
      "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-visit-an-eco-farm.mp3",
+     "choices": [
+      {
+       "img": "🚜"
+      },
+      {
+       "img": "🏖️"
+      },
+      {
+       "img": "🦇"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -623,13 +795,13 @@
        "img": "🌭"
       },
       {
-       "img": "🍖"
+       "img": "🍔"
       },
       {
-       "img": "🍔"
+       "img": "🍖"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -658,16 +830,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🏰"
+       "img": "🎡"
       },
       {
-       "img": "🎡"
+       "img": "🏰"
       },
       {
        "img": "🎢"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -677,16 +849,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🏜️"
-      },
-      {
        "img": "⛰️"
       },
       {
        "img": "🌋"
+      },
+      {
+       "img": "🏜️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -696,16 +868,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🐚"
+       "img": "🦀"
       },
       {
        "img": "⛱️"
       },
       {
-       "img": "🦀"
+       "img": "🐚"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -807,15 +979,15 @@
      "audio": "audio/p-i-ll.mp3",
      "choices": [
       {
-       "img": "📅",
-       "text": "will"
-      },
-      {
        "img": "➡️",
        "text": "I'll"
+      },
+      {
+       "img": "📅",
+       "text": "will"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -843,15 +1015,15 @@
      "audio": "audio/p-hill.mp3",
      "choices": [
       {
-       "img": "⛰️",
-       "text": "hill"
-      },
-      {
        "img": "➡️",
        "text": "I'll"
+      },
+      {
+       "img": "⛰️",
+       "text": "hill"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -944,6 +1116,22 @@
      "audio": "audio/s6.mp3",
      "say": "Have a great summer!",
      "promptVi": "Chúc: Chúc bạn một mùa hè tuyệt vời!"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🧳❓",
+     "audio": "audio/s7.mp3",
+     "say": "Where are you going to visit?",
+     "promptVi": "Hỏi: Bạn định đi thăm đâu?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🏝️",
+     "audio": "audio/s8.mp3",
+     "say": "I'm going to visit Phu Quoc Island.",
+     "promptVi": "Trả lời: Mình sẽ thăm đảo Phú Quốc"
     },
     {
      "id": "so-1",

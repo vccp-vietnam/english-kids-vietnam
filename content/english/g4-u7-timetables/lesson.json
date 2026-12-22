@@ -168,6 +168,15 @@
    "tags": [
     "bag"
    ]
+  },
+  {
+   "word": "history and geography",
+   "vi": "Lịch sử và Địa lí",
+   "img": "🌏",
+   "audio": "audio/w-history-and-geography.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -191,6 +200,13 @@
    "vi": "Trong cặp",
    "img": "🎒",
    "audio": "audio/k-in-my-bag.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -342,13 +358,13 @@
      "audio": "audio/w-history.mp3",
      "choices": [
       {
-       "img": "👝"
+       "img": "📏"
       },
       {
        "img": "🏺"
       },
       {
-       "img": "🎵"
+       "img": "👝"
       }
      ],
      "answer": 1
@@ -367,7 +383,7 @@
        "img": "🧶"
       },
       {
-       "img": "✂️"
+       "img": "📕"
       }
      ],
      "answer": 1
@@ -377,16 +393,35 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-scissors.mp3",
+     "audio": "audio/w-ruler.mp3",
      "choices": [
-      {
-       "img": "🔬"
-      },
       {
        "img": "✂️"
       },
       {
+       "img": "👝"
+      },
+      {
+       "img": "📏"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-history-and-geography.mp3",
+     "choices": [
+      {
        "img": "🗓️"
+      },
+      {
+       "img": "🌏"
+      },
+      {
+       "img": "💻"
       }
      ],
      "answer": 1
@@ -506,16 +541,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🧪"
-      },
-      {
        "img": "🔬"
       },
       {
        "img": "🔭"
+      },
+      {
+       "img": "🧪"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -525,16 +560,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "✂️"
-      },
-      {
        "img": "📏"
       },
       {
        "img": "📌"
+      },
+      {
+       "img": "✂️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -547,13 +582,13 @@
        "img": "📖"
       },
       {
-       "img": "📕"
+       "img": "📓"
       },
       {
-       "img": "📓"
+       "img": "📕"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "ls-4",
@@ -582,16 +617,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "⏰"
+       "img": "🗓️"
       },
       {
-       "img": "🗓️"
+       "img": "⏰"
       },
       {
        "img": "📅"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -705,15 +740,15 @@
      "audio": "audio/p-science.mp3",
      "choices": [
       {
-       "img": "🔬",
-       "text": "Science"
-      },
-      {
        "img": "📅",
        "text": "today"
+      },
+      {
+       "img": "🔬",
+       "text": "Science"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
@@ -741,15 +776,15 @@
      "audio": "audio/p-hello.mp3",
      "choices": [
       {
-       "img": "🔬",
-       "text": "Science"
-      },
-      {
        "img": "👋",
        "text": "hello"
+      },
+      {
+       "img": "🔬",
+       "text": "Science"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",

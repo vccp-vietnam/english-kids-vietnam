@@ -204,6 +204,51 @@
    "tags": [
     "how"
    ]
+  },
+  {
+   "word": "by bicycle",
+   "vi": "bằng xe đạp",
+   "img": "🚴",
+   "audio": "audio/w-by-bicycle.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Dragon Bridge",
+   "vi": "cầu Rồng",
+   "img": "🐉",
+   "audio": "audio/w-dragon-bridge.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Ha Noi Opera House",
+   "vi": "Nhà hát Lớn Hà Nội",
+   "img": "🎭",
+   "audio": "audio/w-ha-noi-opera-house.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Ho Chi Minh City Museum",
+   "vi": "Bảo tàng Thành phố Hồ Chí Minh",
+   "img": "🏛️",
+   "audio": "audio/w-ho-chi-minh-city-museum.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Ngo Mon Square",
+   "vi": "quảng trường Ngọ Môn",
+   "img": "🏯",
+   "audio": "audio/w-ngo-mon-square.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -234,11 +279,20 @@
    "vi": "Cách đi",
    "img": "🚶",
    "audio": "audio/k-how-we-go.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "How do you get to ___? – By ___. / On foot.",
-  "How did you go to ___? – I went by ___."
+  "How did you go to ___? – I went by ___.",
+  "Where do you want to visit? – I want to visit ___.",
+  "How can I get to ___? – You can get there by ___."
  ],
  "review": "Mỗi lần đi đâu, hỏi con \"How do we get there?\" để con nói \"By bus / By taxi / On foot\".",
  "steps": [
@@ -414,6 +468,49 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚴"
+       },
+       "right": "by bicycle",
+       "audio": "audio/w-by-bicycle.mp3"
+      },
+      {
+       "left": {
+        "img": "🐉"
+       },
+       "right": "Dragon Bridge",
+       "audio": "audio/w-dragon-bridge.mp3"
+      },
+      {
+       "left": {
+        "img": "🎭"
+       },
+       "right": "Ha Noi Opera House",
+       "audio": "audio/w-ha-noi-opera-house.mp3"
+      },
+      {
+       "left": {
+        "img": "🏛️"
+       },
+       "right": "Ho Chi Minh City Museum",
+       "audio": "audio/w-ho-chi-minh-city-museum.mp3"
+      },
+      {
+       "left": {
+        "img": "🏯"
+       },
+       "right": "Ngo Mon Square",
+       "audio": "audio/w-ngo-mon-square.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-road",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -421,10 +518,10 @@
      "audio": "audio/w-electric-bike.mp3",
      "choices": [
       {
-       "img": "🚆"
+       "img": "🚋"
       },
       {
-       "img": "🚸"
+       "img": "🧳"
       },
       {
        "img": "🚲"
@@ -440,13 +537,13 @@
      "audio": "audio/w-ferry.mp3",
      "choices": [
       {
-       "img": "🛺"
+       "img": "🚠"
       },
       {
        "img": "⛴️"
       },
       {
-       "img": "🚕"
+       "img": "🐌"
       }
      ],
      "answer": 1
@@ -459,16 +556,16 @@
      "audio": "audio/w-traffic-jam.mp3",
      "choices": [
       {
+       "img": "🏯"
+      },
+      {
+       "img": "🏍️"
+      },
+      {
        "img": "🚗"
-      },
-      {
-       "img": "💨"
-      },
-      {
-       "img": "⚠️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-how",
@@ -478,16 +575,35 @@
      "audio": "audio/w-dangerous.mp3",
      "choices": [
       {
+       "img": "🚠"
+      },
+      {
+       "img": "🚗"
+      },
+      {
        "img": "⚠️"
-      },
-      {
-       "img": "🛡️"
-      },
-      {
-       "img": "⛑️"
       }
      ],
-     "answer": 0
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-ngo-mon-square.mp3",
+     "choices": [
+      {
+       "img": "💨"
+      },
+      {
+       "img": "🧳"
+      },
+      {
+       "img": "🏯"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -611,16 +727,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🚆"
+       "img": "🚇"
       },
       {
-       "img": "🚇"
+       "img": "🚆"
       },
       {
        "img": "🚋"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-2",
@@ -633,10 +749,10 @@
        "img": "⛴️"
       },
       {
-       "img": "⛵"
+       "img": "🚤"
       },
       {
-       "img": "🚤"
+       "img": "⛵"
       }
      ],
      "answer": 0
@@ -668,16 +784,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "⛑️"
+       "img": "🧢"
       },
       {
-       "img": "🧢"
+       "img": "⛑️"
       },
       {
        "img": "👒"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -687,16 +803,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🚧"
-      },
-      {
        "img": "🚸"
       },
       {
        "img": "🚦"
+      },
+      {
+       "img": "🚧"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -831,15 +947,15 @@
      "audio": "audio/p-sun.mp3",
      "choices": [
       {
-       "img": "☀️",
-       "text": "sun"
-      },
-      {
        "img": "⛵",
        "text": "boat"
+      },
+      {
+       "img": "☀️",
+       "text": "sun"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-4",
@@ -932,6 +1048,22 @@
      "audio": "audio/s6.mp3",
      "say": "It was long, but it was fun!",
      "promptVi": "Trả lời: Dài nhưng vui!"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🗺️❓",
+     "audio": "audio/s7.mp3",
+     "say": "Where do you want to visit?",
+     "promptVi": "Hỏi: Bạn muốn đến thăm đâu?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🐉🚕",
+     "audio": "audio/s8.mp3",
+     "say": "How can I get to Dragon Bridge? By taxi.",
+     "promptVi": "Hỏi và đáp: Đến cầu Rồng bằng cách nào? Bằng tắc xi"
     },
     {
      "id": "so-1",

@@ -204,6 +204,24 @@
    "tags": [
     "fun"
    ]
+  },
+  {
+   "word": "ride a horse",
+   "vi": "cưỡi ngựa",
+   "img": "🏇",
+   "audio": "audio/w-ride-a-horse.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "roller skate",
+   "vi": "trượt patin",
+   "img": "🛼",
+   "audio": "audio/w-roller-skate.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -234,11 +252,19 @@
    "vi": "Giờ vui chơi",
    "img": "🎡",
    "audio": "audio/k-fun-time.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "Can you ___? – Yes, I can. / No, I can't.",
-  "What can you do? – I can ___."
+  "What can you do? – I can ___.",
+  "He / She can't ___, but he / she can ___."
  ],
  "review": "Hỏi con \"Can you …?\" về việc con làm được: cook, swim, ride a bike…; mỗi tuần thử một việc mới và hỏi lại \"What can you do?\".",
  "steps": [
@@ -414,6 +440,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏇"
+       },
+       "right": "ride a horse",
+       "audio": "audio/w-ride-a-horse.mp3"
+      },
+      {
+       "left": {
+        "img": "🛼"
+       },
+       "right": "roller skate",
+       "audio": "audio/w-roller-skate.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-sports",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -421,16 +469,16 @@
      "audio": "audio/w-play-basketball.mp3",
      "choices": [
       {
+       "img": "🏓"
+      },
+      {
        "img": "🏀"
       },
       {
-       "img": "🛏️"
-      },
-      {
-       "img": "🍽️"
+       "img": "🪴"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-art",
@@ -440,13 +488,13 @@
      "audio": "audio/w-paint.mp3",
      "choices": [
       {
-       "img": "📷"
+       "img": "🏊"
       },
       {
        "img": "🎨"
       },
       {
-       "img": "🪴"
+       "img": "🎸"
       }
      ],
      "answer": 1
@@ -459,16 +507,16 @@
      "audio": "audio/w-make-the-bed.mp3",
      "choices": [
       {
-       "img": "🏊"
-      },
-      {
-       "img": "💃"
-      },
-      {
        "img": "🛏️"
+      },
+      {
+       "img": "⛸️"
+      },
+      {
+       "img": "🏀"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-fun",
@@ -478,7 +526,7 @@
      "audio": "audio/w-do-a-puzzle.mp3",
      "choices": [
       {
-       "img": "🧹"
+       "img": "⛸️"
       },
       {
        "img": "🧩"
@@ -488,6 +536,25 @@
       }
      ],
      "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-roller-skate.mp3",
+     "choices": [
+      {
+       "img": "🍳"
+      },
+      {
+       "img": "🎤"
+      },
+      {
+       "img": "🛼"
+      }
+     ],
+     "answer": 2
     }
    ]
   },
@@ -614,13 +681,13 @@
        "img": "⚽"
       },
       {
-       "img": "🏸"
+       "img": "🏓"
       },
       {
-       "img": "🏓"
+       "img": "🏸"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -630,13 +697,13 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "♟️"
+       "img": "🎲"
       },
       {
        "img": "🧩"
       },
       {
-       "img": "🎲"
+       "img": "♟️"
       }
      ],
      "answer": 1
@@ -649,16 +716,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🚲"
-      },
-      {
        "img": "🏃"
       },
       {
        "img": "🧗"
+      },
+      {
+       "img": "🚲"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "ls-4",
@@ -668,16 +735,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "♟️"
+       "img": "🏓"
       },
       {
-       "img": "🏓"
+       "img": "♟️"
       },
       {
        "img": "🧩"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -687,16 +754,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "🏀"
+      },
+      {
        "img": "⚽"
       },
       {
        "img": "🏐"
-      },
-      {
-       "img": "🏀"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -929,6 +996,22 @@
      "audio": "audio/s6.mp3",
      "say": "I can fly a kite and take photos.",
      "promptVi": "Nói: Mình thả diều và chụp ảnh được"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "👦🏃",
+     "audio": "audio/s7.mp3",
+     "say": "He can't swim, but he can run.",
+     "promptVi": "Nói: Bạn ấy không biết bơi nhưng chạy được"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "👧✏️",
+     "audio": "audio/s8.mp3",
+     "say": "She can't cook, but she can draw.",
+     "promptVi": "Nói: Bạn ấy không biết nấu ăn nhưng biết vẽ"
     },
     {
      "id": "so-1",

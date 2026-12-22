@@ -213,6 +213,15 @@
    "tags": [
     "free"
    ]
+  },
+  {
+   "word": "walking",
+   "vi": "đi bộ",
+   "img": "🚶",
+   "audio": "audio/w-walking.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -243,6 +252,13 @@
    "vi": "Giờ rảnh",
    "img": "🛋️",
    "audio": "audio/k-free-time.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
@@ -430,16 +446,16 @@
      "audio": "audio/w-violin.mp3",
      "choices": [
       {
+       "img": "🏃"
+      },
+      {
+       "img": "📷"
+      },
+      {
        "img": "🎻"
-      },
-      {
-       "img": "🎣"
-      },
-      {
-       "img": "♟️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-art",
@@ -449,16 +465,16 @@
      "audio": "audio/w-scissors.mp3",
      "choices": [
       {
-       "img": "🥁"
-      },
-      {
-       "img": "🧗"
+       "img": "✏️"
       },
       {
        "img": "✂️"
+      },
+      {
+       "img": "📷"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-sport",
@@ -468,16 +484,16 @@
      "audio": "audio/w-skating.mp3",
      "choices": [
       {
+       "img": "🚴"
+      },
+      {
+       "img": "🏃"
+      },
+      {
        "img": "⛸️"
-      },
-      {
-       "img": "🎹"
-      },
-      {
-       "img": "📖"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-free",
@@ -487,13 +503,32 @@
      "audio": "audio/w-camera.mp3",
      "choices": [
       {
-       "img": "🎹"
+       "img": "📷"
       },
+      {
+       "img": "🚶"
+      },
+      {
+       "img": "💃"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-walking.mp3",
+     "choices": [
       {
        "img": "📷"
       },
       {
-       "img": "💃"
+       "img": "🚶"
+      },
+      {
+       "img": "🎨"
       }
      ],
      "answer": 1
@@ -620,16 +655,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "⛸️"
+       "img": "🏊"
       },
       {
        "img": "🚴"
       },
       {
-       "img": "🏊"
+       "img": "⛸️"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -639,16 +674,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🎻"
-      },
-      {
        "img": "🎸"
       },
       {
        "img": "🥁"
+      },
+      {
+       "img": "🎻"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-3",
@@ -658,10 +693,10 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🖌️"
+       "img": "🖍️"
       },
       {
-       "img": "🖍️"
+       "img": "🖌️"
       },
       {
        "img": "✂️"
@@ -677,16 +712,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🧗"
-      },
-      {
        "img": "🏃"
       },
       {
        "img": "🚴"
+      },
+      {
+       "img": "🧗"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-5",
@@ -696,16 +731,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "📷"
+       "img": "📖"
       },
       {
-       "img": "📖"
+       "img": "📷"
       },
       {
        "img": "🖼️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -798,15 +833,15 @@
      "audio": "audio/p-singing.mp3",
      "choices": [
       {
-       "img": "🎤",
-       "text": "singing"
-      },
-      {
        "img": "🏃‍♂️",
        "text": "run"
+      },
+      {
+       "img": "🎤",
+       "text": "singing"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -816,15 +851,15 @@
      "audio": "audio/p-dancing.mp3",
      "choices": [
       {
-       "img": "☀️",
-       "text": "sun"
-      },
-      {
        "img": "💃",
        "text": "dancing"
+      },
+      {
+       "img": "☀️",
+       "text": "sun"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-3",
@@ -852,15 +887,15 @@
      "audio": "audio/p-fun.mp3",
      "choices": [
       {
-       "img": "🥳",
-       "text": "fun"
-      },
-      {
        "img": "💃",
        "text": "dancing"
+      },
+      {
+       "img": "🥳",
+       "text": "fun"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",

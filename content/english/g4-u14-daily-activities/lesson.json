@@ -204,6 +204,33 @@
    "tags": [
     "tools"
    ]
+  },
+  {
+   "word": "noon",
+   "vi": "buổi trưa",
+   "img": "🕛",
+   "audio": "audio/w-noon.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "help with the cooking",
+   "vi": "phụ nấu ăn",
+   "img": "🧑‍🍳",
+   "audio": "audio/w-help-with-the-cooking.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "wash the dishes",
+   "vi": "rửa bát",
+   "img": "🍽️",
+   "audio": "audio/w-wash-the-dishes.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -234,11 +261,20 @@
    "vi": "Đồ dọn dẹp",
    "img": "🧼",
    "audio": "audio/k-cleaning-tools.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "What do you do in the morning / evening? – I ___.",
-  "What does he / she do? – He / She ___."
+  "What does he / she do? – He / She ___.",
+  "When do you ___? – I ___ in the ___.",
+  "I ___ at noon."
  ],
  "review": "Giao con một việc nhà nhỏ, hỏi \"What do you do?\" để con nói \"I water the flowers\".",
  "steps": [
@@ -414,6 +450,35 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🕛"
+       },
+       "right": "noon",
+       "audio": "audio/w-noon.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍🍳"
+       },
+       "right": "help with the cooking",
+       "audio": "audio/w-help-with-the-cooking.mp3"
+      },
+      {
+       "left": {
+        "img": "🍽️"
+       },
+       "right": "wash the dishes",
+       "audio": "audio/w-wash-the-dishes.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-chores",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -421,16 +486,16 @@
      "audio": "audio/w-water-the-flowers.mp3",
      "choices": [
       {
+       "img": "🧺"
+      },
+      {
        "img": "🌷"
       },
       {
-       "img": "🥘"
-      },
-      {
-       "img": "👚"
+       "img": "🏫"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-more",
@@ -443,10 +508,10 @@
        "img": "👚"
       },
       {
-       "img": "🗑️"
+       "img": "🚮"
       },
       {
-       "img": "🚮"
+       "img": "🧺"
       }
      ],
      "answer": 0
@@ -459,10 +524,10 @@
      "audio": "audio/w-every-day.mp3",
      "choices": [
       {
-       "img": "🌷"
+       "img": "🍲"
       },
       {
-       "img": "👚"
+       "img": "🍽️"
       },
       {
        "img": "📆"
@@ -478,16 +543,35 @@
      "audio": "audio/w-pot.mp3",
      "choices": [
       {
-       "img": "🧼"
-      },
-      {
        "img": "🥘"
       },
       {
-       "img": "🧸"
+       "img": "👕"
+      },
+      {
+       "img": "🍲"
       }
      ],
-     "answer": 1
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-wash-the-dishes.mp3",
+     "choices": [
+      {
+       "img": "🍽️"
+      },
+      {
+       "img": "🏫"
+      },
+      {
+       "img": "📆"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -611,16 +695,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "👕"
+       "img": "🧦"
       },
       {
        "img": "👗"
       },
       {
-       "img": "🧦"
+       "img": "👕"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -630,16 +714,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🍲"
+       "img": "🧹"
       },
       {
-       "img": "🧹"
+       "img": "🍲"
       },
       {
        "img": "🚗"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-3",
@@ -668,16 +752,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
+       "img": "🧼"
+      },
+      {
        "img": "🧽"
       },
       {
        "img": "🧹"
-      },
-      {
-       "img": "🧼"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-5",
@@ -687,16 +771,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🍴"
+       "img": "👚"
       },
       {
-       "img": "👚"
+       "img": "🍴"
       },
       {
        "img": "🌷"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -796,15 +880,15 @@
      "audio": "audio/p-wash.mp3",
      "choices": [
       {
-       "img": "🧦",
-       "text": "sock"
-      },
-      {
        "img": "💦",
        "text": "wash"
+      },
+      {
+       "img": "🧦",
+       "text": "sock"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -850,15 +934,15 @@
      "audio": "audio/p-soap.mp3",
      "choices": [
       {
-       "img": "👟",
-       "text": "shoes"
-      },
-      {
        "img": "🧼",
        "text": "soap"
+      },
+      {
+       "img": "👟",
+       "text": "shoes"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -933,6 +1017,22 @@
      "audio": "audio/s6.mp3",
      "say": "Please wash the pot with soap.",
      "promptVi": "Nói: Làm ơn rửa cái nồi bằng xà phòng"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "📺",
+     "audio": "audio/s7.mp3",
+     "say": "When do you watch TV?",
+     "promptVi": "Hỏi: Bạn xem ti vi khi nào?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "📺🌆",
+     "audio": "audio/s8.mp3",
+     "say": "I watch TV in the evening.",
+     "promptVi": "Trả lời: Mình xem ti vi vào buổi tối"
     },
     {
      "id": "so-1",
