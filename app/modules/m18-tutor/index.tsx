@@ -6,7 +6,8 @@
  * Mã trang: /mnt/project-files/code/ai-tutor/ (tpl.html + tools/gen/ai_index.py sinh danh mục bài).
  */
 import { useEffect, useState } from 'preact/hooks';
-import { on } from '../../core';
+import { isOn, on } from '../../core';
+import { LOCAL_UNITS, LocalMia } from './local/ui';
 import './tutor.css';
 
 export const TUTOR_URL = 'https://claude.ai/artifact/GezxgckQDRNo8CCyxFkuBL';
@@ -27,6 +28,9 @@ export function AskMia(p: { pack: string }) {
   const [open, setOpen] = useState(false);
   // Trong bài: nút nằm trên thanh đầu (CSS chừa sẵn chỗ) để không bao giờ che đáp án
   useEffect(() => { document.body.classList.add('has-ask'); return () => document.body.classList.remove('has-ask'); }, []);
+  // Thầy Mía 2.0: Unit đã soạn thì nói chuyện ngay trong app, không cần mạng, không cần tài khoản.
+  const unit = isOn('mia2') ? LOCAL_UNITS[p.pack] : undefined;
+  if (unit && open) return <LocalMia unit={unit} onClose={() => setOpen(false)} />;
   return (
     <>
       <button class="ask-mia" aria-label="Hỏi thầy Mía" onClick={() => setOpen(true)}>
