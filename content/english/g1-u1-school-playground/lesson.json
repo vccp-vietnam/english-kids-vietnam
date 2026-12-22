@@ -428,12 +428,7 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
-   "scene": {
-    "text": "Pu and Lucky play at school.",
-    "vi": "Pu và Lucky chơi ở trường.",
-    "img": "img/t.webp",
-    "audio": "audio/scene.mp3"
-   },
+   "scene": "park",
    "dialogue": [
     {
      "who": "pu",
@@ -853,6 +848,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "kite",
+       "img": "🪁",
+       "audio": "audio/w-kite.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the kite!",
+        "audio": "audio/find-the-kite.mp3"
+       }
+      },
+      {
+       "word": "balloon",
+       "img": "🎈",
+       "audio": "audio/w-balloon.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the balloon!",
+        "audio": "audio/find-the-balloon.mp3"
+       }
+      },
+      {
+       "word": "slide",
+       "img": "🛝",
+       "audio": "audio/w-slide.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the slide!",
+        "audio": "audio/find-the-slide.mp3"
+       }
+      },
+      {
+       "word": "bike",
+       "img": "🚲",
+       "audio": "audio/w-bike.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the bike!",
+        "audio": "audio/find-the-bike.mp3"
+       }
+      },
+      {
+       "word": "robot",
+       "img": "🤖",
+       "audio": "audio/w-robot.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the robot!",
+        "audio": "audio/find-the-robot.mp3"
+       }
+      },
+      {
+       "word": "ball",
+       "img": "⚽",
+       "audio": "audio/w-ball.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the ball!",
+        "audio": "audio/find-the-ball.mp3"
+       }
+      },
+      {
+       "word": "doll",
+       "img": "🪆",
+       "audio": "audio/w-doll.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the doll!",
+        "audio": "audio/find-the-doll.mp3"
+       }
+      },
+      {
+       "word": "bag",
+       "img": "👜",
+       "audio": "audio/w-bag.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the bag!",
+        "audio": "audio/find-the-bag.mp3"
+       }
+      },
+      {
+       "word": "book",
+       "img": "📘",
+       "audio": "audio/w-book.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the book!",
+        "audio": "audio/find-the-book.mp3"
+       }
+      },
+      {
+       "word": "apple",
+       "img": "🍎",
+       "audio": "audio/w-apple.mp3",
+       "x": 255,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the apple!",
+        "audio": "audio/find-the-apple.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

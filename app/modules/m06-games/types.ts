@@ -47,7 +47,7 @@ export interface Write extends Base { type: 'write'; mode: 'letters' | 'type'; w
   accept?: string[] }
 
 /** Tìm hình: nghe "Find the monkey!" rồi chạm đúng vật trong cảnh ghép 360×430; mỗi lượt hỏi `rounds` vật. */
-export interface Find extends Base { type: 'find'; scene: 'zoo'; rounds: number; items: { word: string; img: Media; audio?: Media; x: number; y: number; size: number; ask: { text: string; audio?: Media } }[] }
+export interface Find extends Base { type: 'find'; scene: 'zoo' | 'room' | 'shop' | 'park' | 'lake' | 'street'; rounds: number; items: { word: string; img: Media; audio?: Media; x: number; y: number; size: number; ask: { text: string; audio?: Media } }[] }
 
 export type Activity = Find | Read | Write | Flashcard | Choice | Listen | Match | Order | Sort | Speak | Count | NumberIn | Fill | Shop;
 export type ActivityType = Activity['type'];

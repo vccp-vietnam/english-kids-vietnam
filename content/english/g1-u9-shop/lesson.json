@@ -524,12 +524,7 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
-   "scene": {
-    "text": "Pu and Lucky go into a shop.",
-    "vi": "Pu và Lucky vào một cửa hàng.",
-    "img": "🏪",
-    "audio": "audio/scene.mp3"
-   },
+   "scene": "shop",
    "dialogue": [
     {
      "who": "pu",
@@ -933,6 +928,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "clock",
+       "img": "⏰",
+       "audio": "audio/w-clock.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the clock!",
+        "audio": "audio/find-the-clock.mp3"
+       }
+      },
+      {
+       "word": "lamp",
+       "img": "💡",
+       "audio": "audio/w-lamp.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the lamp!",
+        "audio": "audio/find-the-lamp.mp3"
+       }
+      },
+      {
+       "word": "mirror",
+       "img": "🪞",
+       "audio": "audio/w-mirror.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the mirror!",
+        "audio": "audio/find-the-mirror.mp3"
+       }
+      },
+      {
+       "word": "pan",
+       "img": "🍳",
+       "audio": "audio/w-pan.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the pan!",
+        "audio": "audio/find-the-pan.mp3"
+       }
+      },
+      {
+       "word": "cup",
+       "img": "☕",
+       "audio": "audio/w-cup.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the cup!",
+        "audio": "audio/find-the-cup.mp3"
+       }
+      },
+      {
+       "word": "key",
+       "img": "🔑",
+       "audio": "audio/w-key.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the key!",
+        "audio": "audio/find-the-key.mp3"
+       }
+      },
+      {
+       "word": "umbrella",
+       "img": "☂️",
+       "audio": "audio/w-umbrella.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the umbrella!",
+        "audio": "audio/find-the-umbrella.mp3"
+       }
+      },
+      {
+       "word": "mop",
+       "img": "🧹",
+       "audio": "audio/w-mop.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the mop!",
+        "audio": "audio/find-the-mop.mp3"
+       }
+      },
+      {
+       "word": "soap",
+       "img": "🧼",
+       "audio": "audio/w-soap.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the soap!",
+        "audio": "audio/find-the-soap.mp3"
+       }
+      },
+      {
+       "word": "bucket",
+       "img": "🪣",
+       "audio": "audio/w-bucket.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the bucket!",
+        "audio": "audio/find-the-bucket.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

@@ -516,12 +516,7 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
-   "scene": {
-    "text": "Pu and Lucky go to a big toy shop.",
-    "vi": "Pu và Lucky đến một cửa hàng đồ chơi lớn.",
-    "img": "🏪",
-    "audio": "audio/scene.mp3"
-   },
+   "scene": "shop",
    "dialogue": [
     {
      "who": "pu",
@@ -941,6 +936,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "teddy bear",
+       "img": "🧸",
+       "audio": "audio/w-teddy-bear.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the teddy bear!",
+        "audio": "audio/find-the-teddy-bear.mp3"
+       }
+      },
+      {
+       "word": "rabbit",
+       "img": "🐰",
+       "audio": "audio/w-rabbit.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the rabbit!",
+        "audio": "audio/find-the-rabbit.mp3"
+       }
+      },
+      {
+       "word": "turtle",
+       "img": "🐢",
+       "audio": "audio/w-turtle.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the turtle!",
+        "audio": "audio/find-the-turtle.mp3"
+       }
+      },
+      {
+       "word": "ball",
+       "img": "⚽",
+       "audio": "audio/w-ball.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the ball!",
+        "audio": "audio/find-the-ball.mp3"
+       }
+      },
+      {
+       "word": "car",
+       "img": "🚗",
+       "audio": "audio/w-car.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the car!",
+        "audio": "audio/find-the-car.mp3"
+       }
+      },
+      {
+       "word": "robot",
+       "img": "🤖",
+       "audio": "audio/w-robot.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the robot!",
+        "audio": "audio/find-the-robot.mp3"
+       }
+      },
+      {
+       "word": "doll",
+       "img": "🪆",
+       "audio": "audio/w-doll.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the doll!",
+        "audio": "audio/find-the-doll.mp3"
+       }
+      },
+      {
+       "word": "train",
+       "img": "🚆",
+       "audio": "audio/w-train.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the train!",
+        "audio": "audio/find-the-train.mp3"
+       }
+      },
+      {
+       "word": "drum",
+       "img": "🥁",
+       "audio": "audio/w-drum.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the drum!",
+        "audio": "audio/find-the-drum.mp3"
+       }
+      },
+      {
+       "word": "kite",
+       "img": "🪁",
+       "audio": "audio/w-kite.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the kite!",
+        "audio": "audio/find-the-kite.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",

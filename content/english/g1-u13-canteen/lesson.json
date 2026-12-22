@@ -516,12 +516,7 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
-   "scene": {
-    "text": "It is lunch time. Pu and Lucky go to the school canteen.",
-    "vi": "Đến giờ ăn trưa. Pu và Lucky đến căng tin trường.",
-    "img": "🍜",
-    "audio": "audio/scene.mp3"
-   },
+   "scene": "shop",
    "dialogue": [
     {
      "who": "pu",
@@ -941,6 +936,134 @@
    "title": "Game",
    "vi": "Trò chơi ôn tập",
    "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "noodles",
+       "img": "🍜",
+       "audio": "audio/w-noodles.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the noodles!",
+        "audio": "audio/find-the-noodles.mp3"
+       }
+      },
+      {
+       "word": "rice",
+       "img": "🍚",
+       "audio": "audio/w-rice.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the rice!",
+        "audio": "audio/find-the-rice.mp3"
+       }
+      },
+      {
+       "word": "sandwich",
+       "img": "🥪",
+       "audio": "audio/w-sandwich.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the sandwich!",
+        "audio": "audio/find-the-sandwich.mp3"
+       }
+      },
+      {
+       "word": "egg",
+       "img": "🥚",
+       "audio": "audio/w-egg.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the egg!",
+        "audio": "audio/find-the-egg.mp3"
+       }
+      },
+      {
+       "word": "soup",
+       "img": "🍲",
+       "audio": "audio/w-soup.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the soup!",
+        "audio": "audio/find-the-soup.mp3"
+       }
+      },
+      {
+       "word": "bread",
+       "img": "🍞",
+       "audio": "audio/w-bread.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the bread!",
+        "audio": "audio/find-the-bread.mp3"
+       }
+      },
+      {
+       "word": "orange",
+       "img": "🍊",
+       "audio": "audio/w-orange.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the orange!",
+        "audio": "audio/find-the-orange.mp3"
+       }
+      },
+      {
+       "word": "cookie",
+       "img": "🍪",
+       "audio": "audio/w-cookie.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the cookie!",
+        "audio": "audio/find-the-cookie.mp3"
+       }
+      },
+      {
+       "word": "milk",
+       "img": "🥛",
+       "audio": "audio/w-milk.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the milk!",
+        "audio": "audio/find-the-milk.mp3"
+       }
+      },
+      {
+       "word": "spoon",
+       "img": "🥄",
+       "audio": "audio/w-spoon.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the spoon!",
+        "audio": "audio/find-the-spoon.mp3"
+       }
+      }
+     ]
+    },
     {
      "id": "sh-1",
      "type": "shop",
