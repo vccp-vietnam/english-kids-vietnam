@@ -1490,6 +1490,122 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "bed",
+       "img": "🛏️",
+       "audio": "audio/w-bed.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the bed!",
+        "audio": "audio/find-the-bed.mp3"
+       }
+      },
+      {
+       "word": "chair",
+       "img": "🪑",
+       "audio": "audio/w-chair.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the chair!",
+        "audio": "audio/find-the-chair.mp3"
+       }
+      },
+      {
+       "word": "window",
+       "img": "🪟",
+       "audio": "audio/w-window.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the window!",
+        "audio": "audio/find-the-window.mp3"
+       }
+      },
+      {
+       "word": "clock",
+       "img": "⏰",
+       "audio": "audio/w-clock.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the clock!",
+        "audio": "audio/find-the-clock.mp3"
+       }
+      },
+      {
+       "word": "radio",
+       "img": "📻",
+       "audio": "audio/w-radio.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the radio!",
+        "audio": "audio/find-the-radio.mp3"
+       }
+      },
+      {
+       "word": "TV",
+       "img": "📺",
+       "audio": "audio/w-tv.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the TV!",
+        "audio": "audio/find-the-tv.mp3"
+       }
+      },
+      {
+       "word": "socks",
+       "img": "🧦",
+       "audio": "audio/w-socks.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the socks!",
+        "audio": "audio/find-the-socks.mp3"
+       }
+      },
+      {
+       "word": "cap",
+       "img": "🧢",
+       "audio": "audio/w-cap.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the cap!",
+        "audio": "audio/find-the-cap.mp3"
+       }
+      },
+      {
+       "word": "computer",
+       "img": "💻",
+       "audio": "audio/w-computer.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the computer!",
+        "audio": "audio/find-the-computer.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Dream room!",

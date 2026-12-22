@@ -1127,6 +1127,134 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "pencil",
+       "img": "✏️",
+       "audio": "audio/w-pencil.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the pencil!",
+        "audio": "audio/find-the-pencil.mp3"
+       }
+      },
+      {
+       "word": "ruler",
+       "img": "📏",
+       "audio": "audio/w-ruler.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the ruler!",
+        "audio": "audio/find-the-ruler.mp3"
+       }
+      },
+      {
+       "word": "scissors",
+       "img": "✂️",
+       "audio": "audio/w-scissors.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the scissors!",
+        "audio": "audio/find-the-scissors.mp3"
+       }
+      },
+      {
+       "word": "paintbrush",
+       "img": "🖌️",
+       "audio": "audio/w-paintbrush.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the paintbrush!",
+        "audio": "audio/find-the-paintbrush.mp3"
+       }
+      },
+      {
+       "word": "notebook",
+       "img": "📓",
+       "audio": "audio/w-notebook.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the notebook!",
+        "audio": "audio/find-the-notebook.mp3"
+       }
+      },
+      {
+       "word": "folder",
+       "img": "📁",
+       "audio": "audio/w-folder.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the folder!",
+        "audio": "audio/find-the-folder.mp3"
+       }
+      },
+      {
+       "word": "calendar",
+       "img": "📅",
+       "audio": "audio/w-calendar.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the calendar!",
+        "audio": "audio/find-the-calendar.mp3"
+       }
+      },
+      {
+       "word": "map",
+       "img": "🗺️",
+       "audio": "audio/w-map.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the map!",
+        "audio": "audio/find-the-map.mp3"
+       }
+      },
+      {
+       "word": "envelope",
+       "img": "✉️",
+       "audio": "audio/w-envelope.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the envelope!",
+        "audio": "audio/find-the-envelope.mp3"
+       }
+      },
+      {
+       "word": "star",
+       "img": "⭐",
+       "audio": "audio/w-star.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the star!",
+        "audio": "audio/find-the-star.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Art class!",

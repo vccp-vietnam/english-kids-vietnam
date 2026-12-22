@@ -1408,6 +1408,98 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "chair",
+       "img": "🪑",
+       "audio": "audio/w-chair.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the chair!",
+        "audio": "audio/find-the-chair.mp3"
+       }
+      },
+      {
+       "word": "window",
+       "img": "🪟",
+       "audio": "audio/w-window.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the window!",
+        "audio": "audio/find-the-window.mp3"
+       }
+      },
+      {
+       "word": "door",
+       "img": "🚪",
+       "audio": "audio/w-door.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the door!",
+        "audio": "audio/find-the-door.mp3"
+       }
+      },
+      {
+       "word": "telephone",
+       "img": "☎️",
+       "audio": "audio/w-telephone.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the telephone!",
+        "audio": "audio/find-the-telephone.mp3"
+       }
+      },
+      {
+       "word": "mailbox",
+       "img": "📬",
+       "audio": "audio/w-mailbox.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the mailbox!",
+        "audio": "audio/find-the-mailbox.mp3"
+       }
+      },
+      {
+       "word": "toilet",
+       "img": "🚽",
+       "audio": "audio/w-toilet.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the toilet!",
+        "audio": "audio/find-the-toilet.mp3"
+       }
+      },
+      {
+       "word": "key",
+       "img": "🔑",
+       "audio": "audio/w-key.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the key!",
+        "audio": "audio/find-the-key.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Decorate the house!",

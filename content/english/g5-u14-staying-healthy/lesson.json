@@ -1719,6 +1719,98 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "salad",
+       "img": "🥗",
+       "audio": "audio/w-salad.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the salad!",
+        "audio": "audio/find-the-salad.mp3"
+       }
+      },
+      {
+       "word": "avocado",
+       "img": "🥑",
+       "audio": "audio/w-avocado.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the avocado!",
+        "audio": "audio/find-the-avocado.mp3"
+       }
+      },
+      {
+       "word": "pear",
+       "img": "🍐",
+       "audio": "audio/w-pear.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the pear!",
+        "audio": "audio/find-the-pear.mp3"
+       }
+      },
+      {
+       "word": "kiwi",
+       "img": "🥝",
+       "audio": "audio/w-kiwi.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the kiwi!",
+        "audio": "audio/find-the-kiwi.mp3"
+       }
+      },
+      {
+       "word": "nuts",
+       "img": "🥜",
+       "audio": "audio/w-nuts.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the nuts!",
+        "audio": "audio/find-the-nuts.mp3"
+       }
+      },
+      {
+       "word": "pineapple",
+       "img": "🍍",
+       "audio": "audio/w-pineapple.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the pineapple!",
+        "audio": "audio/find-the-pineapple.mp3"
+       }
+      },
+      {
+       "word": "oatmeal",
+       "img": "🥣",
+       "audio": "audio/w-oatmeal.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the oatmeal!",
+        "audio": "audio/find-the-oatmeal.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Health passport! Stamp the cards in the book.",

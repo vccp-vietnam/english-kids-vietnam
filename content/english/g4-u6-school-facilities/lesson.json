@@ -1590,6 +1590,122 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "computer",
+       "img": "🖥️",
+       "audio": "audio/w-computer.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the computer!",
+        "audio": "audio/find-the-computer.mp3"
+       }
+      },
+      {
+       "word": "piano",
+       "img": "🎹",
+       "audio": "audio/w-piano.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the piano!",
+        "audio": "audio/find-the-piano.mp3"
+       }
+      },
+      {
+       "word": "microphone",
+       "img": "🎤",
+       "audio": "audio/w-microphone.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the microphone!",
+        "audio": "audio/find-the-microphone.mp3"
+       }
+      },
+      {
+       "word": "paintbrush",
+       "img": "🖌️",
+       "audio": "audio/w-paintbrush.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the paintbrush!",
+        "audio": "audio/find-the-paintbrush.mp3"
+       }
+      },
+      {
+       "word": "projector",
+       "img": "📽️",
+       "audio": "audio/w-projector.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the projector!",
+        "audio": "audio/find-the-projector.mp3"
+       }
+      },
+      {
+       "word": "school bell",
+       "img": "🔔",
+       "audio": "audio/w-school-bell.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the school bell!",
+        "audio": "audio/find-the-school-bell.mp3"
+       }
+      },
+      {
+       "word": "printer",
+       "img": "🖨️",
+       "audio": "audio/w-printer.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the printer!",
+        "audio": "audio/find-the-printer.mp3"
+       }
+      },
+      {
+       "word": "keyboard",
+       "img": "⌨️",
+       "audio": "audio/w-keyboard.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the keyboard!",
+        "audio": "audio/find-the-keyboard.mp3"
+       }
+      },
+      {
+       "word": "computer mouse",
+       "img": "🖱️",
+       "audio": "audio/w-computer-mouse.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the computer mouse!",
+        "audio": "audio/find-the-computer-mouse.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Name tags! Stick the tags around the school.",

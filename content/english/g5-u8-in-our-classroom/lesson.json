@@ -1756,6 +1756,110 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "speaker",
+       "img": "🔊",
+       "audio": "audio/w-speaker.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the speaker!",
+        "audio": "audio/find-the-speaker.mp3"
+       }
+      },
+      {
+       "word": "laptop",
+       "img": "💻",
+       "audio": "audio/w-laptop.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the laptop!",
+        "audio": "audio/find-the-laptop.mp3"
+       }
+      },
+      {
+       "word": "tablet",
+       "img": "📱",
+       "audio": "audio/w-tablet.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the tablet!",
+        "audio": "audio/find-the-tablet.mp3"
+       }
+      },
+      {
+       "word": "sand timer",
+       "img": "⌛",
+       "audio": "audio/w-sand-timer.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the sand timer!",
+        "audio": "audio/find-the-sand-timer.mp3"
+       }
+      },
+      {
+       "word": "set square",
+       "img": "📐",
+       "audio": "audio/w-set-square.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the set square!",
+        "audio": "audio/find-the-set-square.mp3"
+       }
+      },
+      {
+       "word": "crayon",
+       "img": "🖍️",
+       "audio": "audio/w-crayon.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the crayon!",
+        "audio": "audio/find-the-crayon.mp3"
+       }
+      },
+      {
+       "word": "envelope",
+       "img": "✉️",
+       "audio": "audio/w-envelope.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the envelope!",
+        "audio": "audio/find-the-envelope.mp3"
+       }
+      },
+      {
+       "word": "battery",
+       "img": "🔋",
+       "audio": "audio/w-battery.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the battery!",
+        "audio": "audio/find-the-battery.mp3"
+       }
+      }
+     ]
+    },
+    {
      "id": "sh-1",
      "type": "shop",
      "prompt": "Design our classroom! Put the cards on the floor plan.",
