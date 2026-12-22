@@ -852,6 +852,242 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Tom in class",
+     "img": "✋",
+     "sentences": [
+      {
+       "text": "I'm Tom.",
+       "vi": "Mình là Tom.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "The teacher says, \"Come in, please.\"",
+       "vi": "Cô giáo nói: \"Mời vào lớp.\"",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "We sit down and open our books.",
+       "vi": "Chúng mình ngồi xuống và mở sách ra.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "We listen and write.",
+       "vi": "Chúng mình lắng nghe và viết.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "I raise my hand to ask a question.",
+       "vi": "Mình giơ tay để đặt câu hỏi.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "Then we stand up and sing.",
+       "vi": "Sau đó chúng mình đứng lên và hát.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Tom.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The teacher says, \"Come in, please.\"",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "We sit down and open our books.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "We listen and write.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I raise my hand to ask a question.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Then we stand up and sing.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What do they open?",
+     "promptVi": "Các bạn mở gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Tom. The teacher says, \"Come in, please.\" We sit down and open our books. We listen and write. I raise my hand to ask a question. Then we stand up and sing.",
+     "choices": [
+      {
+       "text": "The door"
+      },
+      {
+       "text": "Their books"
+      },
+      {
+       "text": "The window"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What does Tom raise?",
+     "promptVi": "Tom giơ cái gì lên?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Tom. The teacher says, \"Come in, please.\" We sit down and open our books. We listen and write. I raise my hand to ask a question. Then we stand up and sing.",
+     "choices": [
+      {
+       "text": "His hand"
+      },
+      {
+       "text": "His book"
+      },
+      {
+       "text": "His pen"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What do they do when they stand up?",
+     "promptVi": "Đứng lên rồi các bạn làm gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Tom. The teacher says, \"Come in, please.\" We sit down and open our books. We listen and write. I raise my hand to ask a question. Then we stand up and sing.",
+     "choices": [
+      {
+       "text": "Draw"
+      },
+      {
+       "text": "Read"
+      },
+      {
+       "text": "Sing"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-read",
+     "type": "write",
+     "mode": "letters",
+     "word": "read",
+     "vi": "đọc",
+     "img": "📃",
+     "audio": "audio/w-read.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-write",
+     "type": "write",
+     "mode": "letters",
+     "word": "write",
+     "vi": "viết",
+     "img": "✍️",
+     "audio": "audio/w-write.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-sing",
+     "type": "write",
+     "mode": "letters",
+     "word": "sing",
+     "vi": "hát",
+     "img": "🎤",
+     "audio": "audio/w-sing.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-draw",
+     "type": "write",
+     "mode": "type",
+     "word": "draw",
+     "vi": "vẽ",
+     "img": "🖌️",
+     "audio": "audio/w-draw.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-answer",
+     "type": "write",
+     "mode": "type",
+     "word": "answer",
+     "vi": "trả lời",
+     "img": "💬",
+     "audio": "audio/w-answer.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "listen",
+     "vi": "lắng nghe",
+     "img": "👂",
+     "frame": "Be quiet and ___, please.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

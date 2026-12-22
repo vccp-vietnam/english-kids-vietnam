@@ -940,6 +940,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Nga's picture",
+     "img": "🌈",
+     "sentences": [
+      {
+       "text": "I'm Nga.",
+       "vi": "Mình là Nga.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "This is my picture.",
+       "vi": "Đây là bức tranh của mình.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "The sun is yellow.",
+       "vi": "Mặt trời màu vàng.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "The leaf is green.",
+       "vi": "Chiếc lá màu xanh lá.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "The flowers are pink.",
+       "vi": "Những bông hoa màu hồng.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "The apples are red.",
+       "vi": "Những quả táo màu đỏ.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Nga.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "This is my picture.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The sun is yellow.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The leaf is green.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The flowers are pink.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The apples are red.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What color is the sun?",
+     "promptVi": "Mặt trời màu gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Nga. This is my picture. The sun is yellow. The leaf is green. The flowers are pink. The apples are red.",
+     "choices": [
+      {
+       "text": "red"
+      },
+      {
+       "text": "yellow"
+      },
+      {
+       "text": "blue"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What color are the flowers?",
+     "promptVi": "Những bông hoa màu gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Nga. This is my picture. The sun is yellow. The leaf is green. The flowers are pink. The apples are red.",
+     "choices": [
+      {
+       "text": "pink"
+      },
+      {
+       "text": "purple"
+      },
+      {
+       "text": "white"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What is green?",
+     "promptVi": "Cái gì màu xanh lá?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Nga. This is my picture. The sun is yellow. The leaf is green. The flowers are pink. The apples are red.",
+     "choices": [
+      {
+       "text": "The sun"
+      },
+      {
+       "text": "The apple"
+      },
+      {
+       "text": "The leaf"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-red",
+     "type": "write",
+     "mode": "letters",
+     "word": "red",
+     "vi": "màu đỏ",
+     "img": "🔴",
+     "audio": "audio/w-red.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-blue",
+     "type": "write",
+     "mode": "letters",
+     "word": "blue",
+     "vi": "màu xanh dương",
+     "img": "🔵",
+     "audio": "audio/w-blue.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-yellow",
+     "type": "write",
+     "mode": "letters",
+     "word": "yellow",
+     "vi": "màu vàng",
+     "img": "🟡",
+     "audio": "audio/w-yellow.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-green",
+     "type": "write",
+     "mode": "type",
+     "word": "green",
+     "vi": "màu xanh lá",
+     "img": "🟢",
+     "audio": "audio/w-green.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-black",
+     "type": "write",
+     "mode": "type",
+     "word": "black",
+     "vi": "màu đen",
+     "img": "⚫",
+     "audio": "audio/w-black.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-white",
+     "type": "write",
+     "mode": "type",
+     "word": "white",
+     "vi": "màu trắng",
+     "img": "⚪",
+     "audio": "audio/w-white.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "brown",
+     "vi": "màu nâu",
+     "img": "🟤",
+     "frame": "It's ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "purple",
+     "vi": "màu tím",
+     "img": "🟣",
+     "frame": "They're ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "orange",
+     "vi": "màu cam",
+     "img": "🟠",
+     "frame": "It's ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

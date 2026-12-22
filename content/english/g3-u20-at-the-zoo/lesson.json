@@ -860,6 +860,275 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Kate at the zoo",
+     "img": "🦒",
+     "sentences": [
+      {
+       "text": "I'm Kate.",
+       "vi": "Mình là Kate.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I'm at the zoo today.",
+       "vi": "Hôm nay mình ở vườn thú.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "The elephant is drinking.",
+       "vi": "Con voi đang uống nước.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "The monkey is climbing.",
+       "vi": "Con khỉ đang leo trèo.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "The penguin is swimming.",
+       "vi": "Chim cánh cụt đang bơi.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "The tiger is sleeping.",
+       "vi": "Con hổ đang ngủ.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Kate.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm at the zoo today.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The elephant is drinking.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The monkey is climbing.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The penguin is swimming.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The tiger is sleeping.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What is the elephant doing?",
+     "promptVi": "Con voi đang làm gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Kate. I'm at the zoo today. The elephant is drinking. The monkey is climbing. The penguin is swimming. The tiger is sleeping.",
+     "choices": [
+      {
+       "text": "Sleeping"
+      },
+      {
+       "text": "Running"
+      },
+      {
+       "text": "Drinking"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What is the monkey doing?",
+     "promptVi": "Con khỉ đang làm gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Kate. I'm at the zoo today. The elephant is drinking. The monkey is climbing. The penguin is swimming. The tiger is sleeping.",
+     "choices": [
+      {
+       "text": "Climbing"
+      },
+      {
+       "text": "Swimming"
+      },
+      {
+       "text": "Eating"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Which animal is sleeping?",
+     "promptVi": "Con vật nào đang ngủ?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Kate. I'm at the zoo today. The elephant is drinking. The monkey is climbing. The penguin is swimming. The tiger is sleeping.",
+     "choices": [
+      {
+       "text": "The penguin"
+      },
+      {
+       "text": "The tiger"
+      },
+      {
+       "text": "The monkey"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-lion",
+     "type": "write",
+     "mode": "letters",
+     "word": "lion",
+     "vi": "con sư tử",
+     "img": "🦁",
+     "audio": "audio/w-lion.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-tiger",
+     "type": "write",
+     "mode": "letters",
+     "word": "tiger",
+     "vi": "con hổ",
+     "img": "🐯",
+     "audio": "audio/w-tiger.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-bear",
+     "type": "write",
+     "mode": "letters",
+     "word": "bear",
+     "vi": "con gấu",
+     "img": "🐻",
+     "audio": "audio/w-bear.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-zebra",
+     "type": "write",
+     "mode": "type",
+     "word": "zebra",
+     "vi": "con ngựa vằn",
+     "img": "🦓",
+     "audio": "audio/w-zebra.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-monkey",
+     "type": "write",
+     "mode": "type",
+     "word": "monkey",
+     "vi": "con khỉ",
+     "img": "🐒",
+     "audio": "audio/w-monkey.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-panda",
+     "type": "write",
+     "mode": "type",
+     "word": "panda",
+     "vi": "con gấu trúc",
+     "img": "🐼",
+     "audio": "audio/w-panda.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "giraffe",
+     "vi": "con hươu cao cổ",
+     "img": "🦒",
+     "frame": "It's a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "snake",
+     "vi": "con rắn",
+     "img": "🐍",
+     "frame": "Look! It's a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "elephant",
+     "vi": "con voi",
+     "img": "🐘",
+     "frame": "The ___ is big.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

@@ -924,6 +924,209 @@
    ]
   },
   {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "An's break time",
+     "img": "⚽",
+     "sentences": [
+      {
+       "text": "Hi, I'm An.",
+       "vi": "Chào bạn, mình là An.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "At break time, I play football.",
+       "vi": "Giờ ra chơi, mình đá bóng.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "My friend Mai reads comics.",
+       "vi": "Bạn Mai của mình đọc truyện tranh.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "Nam and Ben play chess.",
+       "vi": "Nam và Ben chơi cờ.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "Then I eat an apple.",
+       "vi": "Sau đó mình ăn một quả táo.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "I drink milk, too.",
+       "vi": "Mình cũng uống sữa.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm An.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "At break time, I play football.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My friend Mai reads comics.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Nam and Ben play chess.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Then I eat an apple.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I drink milk, too.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What does An play at break time?",
+     "promptVi": "Giờ ra chơi An chơi gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm An. At break time, I play football. My friend Mai reads comics. Nam and Ben play chess. Then I eat an apple. I drink milk, too.",
+     "choices": [
+      {
+       "text": "Chess"
+      },
+      {
+       "text": "Tennis"
+      },
+      {
+       "text": "Football"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who reads comics?",
+     "promptVi": "Ai đọc truyện tranh?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm An. At break time, I play football. My friend Mai reads comics. Nam and Ben play chess. Then I eat an apple. I drink milk, too.",
+     "choices": [
+      {
+       "text": "Mai"
+      },
+      {
+       "text": "Nam"
+      },
+      {
+       "text": "Ben"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does An drink?",
+     "promptVi": "An uống gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm An. At break time, I play football. My friend Mai reads comics. Nam and Ben play chess. Then I eat an apple. I drink milk, too.",
+     "choices": [
+      {
+       "text": "Juice"
+      },
+      {
+       "text": "Milk"
+      },
+      {
+       "text": "Water"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-chat",
+     "type": "write",
+     "mode": "letters",
+     "word": "chat",
+     "vi": "trò chuyện",
+     "img": "💬",
+     "audio": "audio/w-chat.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-skip",
+     "type": "write",
+     "mode": "type",
+     "word": "skip",
+     "vi": "nhảy dây",
+     "img": "🤸",
+     "audio": "audio/w-skip.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "race",
+     "vi": "chạy đua",
+     "img": "🏁",
+     "frame": "Let's ___!",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
    "kind": "game",
    "icon": "🎲",
    "title": "Game",

@@ -118,6 +118,25 @@ def reading_writing(u, say, words):
     return steps
 
 
+def add_to_kept(pid, u):
+    """Gói soạn tay (keep:): chỉ chèn thêm bước Đọc hiểu và Tập viết trước Game, giữ nguyên phần còn lại."""
+    d = os.path.join(ROOT, 'content', 'english', pid)
+    read = lambda f: json.load(open(os.path.join(d, f), encoding='utf-8'))
+    lesson, pack = read('lesson.json'), read('pack.json')
+    tts = [t for t in pack['tts'] if not re.match(r'audio/[rq]\d+\.mp3$', t['file'])]
+
+    def say(text, voice='narrator', speed=0.85, name=None):
+        f = 'audio/' + name + '.mp3'
+        tts.append({'file': f, 'text': text, 'voice': voice, 'speed': speed})
+        return f
+    steps = [s for s in lesson['steps'] if s['kind'] not in ('reading', 'writing')]
+    at = next(i for i, s in enumerate(steps) if s['kind'] == 'game')
+    steps[at:at] = reading_writing(u, say, lesson['words'])
+    lesson['steps'], pack['tts'] = steps, tts
+    for f, x in (('pack.json', pack), ('lesson.json', lesson)):
+        json.dump(x, open(os.path.join(d, f), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+
 def build(g, u):
     pid = f"{g}-u{u['n']}-{u['slug']}"
     rnd = random.Random(pid)
@@ -305,6 +324,8 @@ def main():
             pack = None
             if u['slug'].startswith('keep:'):
                 pack = u['slug'][5:]
+                if u.get('RD') or u.get('WL'):
+                    add_to_kept(pack, u)
             elif u['slug'] != '-' and 'W' in u:
                 pack, n = build(g, u)
                 total += n
