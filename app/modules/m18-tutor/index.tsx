@@ -5,7 +5,7 @@
  * Trang chạy bằng tài khoản Claude của bố mẹ; lời nhắc khóa chặt trong bài, tối đa 12 lượt/buổi.
  * Mã trang: /mnt/project-files/code/ai-tutor/ (tpl.html + tools/gen/ai_index.py sinh danh mục bài).
  */
-import { useState } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
 import { on } from '../../core';
 import './tutor.css';
 
@@ -25,6 +25,8 @@ export function tutorLink(pack: string, s: string | null = step): string {
 /** Nút tròn Thầy Mía ở góc màn bài học. */
 export function AskMia(p: { pack: string }) {
   const [open, setOpen] = useState(false);
+  // Trong bài: nút nằm trên thanh đầu (CSS chừa sẵn chỗ) để không bao giờ che đáp án
+  useEffect(() => { document.body.classList.add('has-ask'); return () => document.body.classList.remove('has-ask'); }, []);
   return (
     <>
       <button class="ask-mia" aria-label="Hỏi thầy Mía" onClick={() => setOpen(true)}>
