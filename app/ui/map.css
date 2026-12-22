@@ -15,13 +15,13 @@
 .mapbar .who span:first-child { font-size: 28px; }
 .mapbar .who span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .mapbar .pill { height: 46px; border: 0; box-shadow: 0 2px 0 rgba(35, 64, 110, .18); }
-.pill { display: flex; align-items: center; gap: 4px; padding: 6px 10px; border-radius: 99px; background: var(--card); border: 1px solid var(--glass-line); font: 800 16px var(--font-title); color: var(--text); cursor: pointer; min-height: 40px; }
+.pill { display: flex; align-items: center; gap: 4px; padding: 6px 10px; border-radius: 99px; background: var(--card); border: 1px solid var(--glass-line); font: 800 16px var(--font-title); color: var(--text); cursor: pointer; min-height: 44px; }
 .sheet { position: fixed; inset: 0; z-index: 30; background: rgba(35, 64, 110, .55); display: flex; align-items: flex-end; justify-content: center; }
 .sheet > div { width: 100%; max-width: 520px; max-height: 85dvh; overflow: auto; padding: 20px 18px calc(20px + env(safe-area-inset-bottom)); border-radius: 28px 28px 0 0; background: var(--card); border: 1px solid var(--glass-line); }
 .badges { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 12px 0; }
 .badge { text-align: center; padding: 10px 6px; border-radius: 18px; background: var(--page); border: 1px solid var(--glass-line); }
 .badge .i { font-size: 40px; display: block; }
-.badge b { font: 800 14px var(--font-title); display: block; }
+.badge b { font: 800 13.5px var(--font-title); letter-spacing: -.02em; display: block; }
 .badge small { font-size: 11px; color: var(--muted); }
 .badge.off .i { filter: grayscale(1) opacity(.3); }
 .badge.off b { color: var(--muted); }

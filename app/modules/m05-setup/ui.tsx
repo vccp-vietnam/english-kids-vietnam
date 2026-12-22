@@ -126,7 +126,7 @@ export function SetupWizard(props: { onDone: () => void }) {
     <div class="panel glass">
       <div class="stepn">Bước 4 / {N}</div>
       <h2>Cho con luyện nói bằng micro?</h2>
-      <p>Khi con bấm micro, giọng nói được trình duyệt gửi tới dịch vụ nhận dạng của Google (Android) hoặc Apple (iPhone) để chuyển thành chữ. VietKids English không ghi âm và không lưu giọng của con. Bố mẹ đổi được trong Sổ liên lạc.</p>
+      <p>Khi con bấm micro, giọng nói được trình duyệt gửi tới dịch vụ nhận dạng của Google (Android) hoặc Apple (iPhone) để chuyển thành chữ. VietKids English không lưu và không gửi giọng của con đi đâu; khi con đọc truyện, tiếng đọc chỉ được giữ tạm trong máy để con nghe lại rồi bỏ. Bố mẹ đổi được trong Sổ liên lạc.</p>
       <button class="btn lime wide" onClick={async () => { await updateSettings({ micConsent: true }); afterMic(); }}>Đồng ý cho dùng micro</button>
       <button class="btn ghost wide" onClick={async () => { await updateSettings({ micConsent: false }); afterMic(); }}>Chưa, để sau</button>
     </div>

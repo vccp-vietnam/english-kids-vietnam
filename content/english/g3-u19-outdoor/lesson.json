@@ -208,8 +208,26 @@
   {
    "word": "skipping",
    "vi": "nhảy dây",
-   "img": "🪢",
+   "img": "🏃🪢",
    "audio": "audio/w-skipping.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "playing football",
+   "vi": "chơi bóng đá",
+   "img": "⚽",
+   "audio": "audio/w-playing-football.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "playing volleyball",
+   "vi": "chơi bóng chuyền",
+   "img": "🏐",
+   "audio": "audio/w-playing-volleyball.mp3",
    "tags": [
     "sgk"
    ]
@@ -401,10 +419,24 @@
       },
       {
        "left": {
-        "img": "🪢"
+        "img": "🏃🪢"
        },
        "right": "skipping",
        "audio": "audio/w-skipping.mp3"
+      },
+      {
+       "left": {
+        "img": "⚽"
+       },
+       "right": "playing football",
+       "audio": "audio/w-playing-football.mp3"
+      },
+      {
+       "left": {
+        "img": "🏐"
+       },
+       "right": "playing volleyball",
+       "audio": "audio/w-playing-volleyball.mp3"
       }
      ]
     },
@@ -416,32 +448,32 @@
      "audio": "audio/w-walking-the-dog.mp3",
      "choices": [
       {
+       "img": "🏸"
+      },
+      {
        "img": "🐕"
       },
       {
-       "img": "🏃"
-      },
-      {
-       "img": "🏄"
+       "img": "🚴"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "li-water",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-diving.mp3",
+     "audio": "audio/w-building-a-sandcastle.mp3",
      "choices": [
       {
-       "img": "🤿"
+       "img": "🏖️"
       },
       {
-       "img": "🏄"
+       "img": "⛺"
       },
       {
-       "img": "🎨"
+       "img": "🏃🪢"
       }
      ],
      "answer": 0
@@ -454,35 +486,35 @@
      "audio": "audio/w-playing-frisbee.mp3",
      "choices": [
       {
-       "img": "🏄"
-      },
-      {
-       "img": "⛵"
-      },
-      {
        "img": "🥏"
+      },
+      {
+       "img": "🚶"
+      },
+      {
+       "img": "⛸️"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-sgk",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-skipping.mp3",
+     "audio": "audio/w-playing-volleyball.mp3",
      "choices": [
       {
-       "img": "🪢"
+       "img": "🐕"
       },
       {
-       "img": "🐦"
+       "img": "🏐"
       },
       {
-       "img": "🤿"
+       "img": "🚣"
       }
      ],
-     "answer": 0
+     "answer": 1
     }
    ]
   },
@@ -625,10 +657,10 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🏊"
+       "img": "🚣"
       },
       {
-       "img": "🚣"
+       "img": "🏊"
       },
       {
        "img": "🏄"
@@ -663,16 +695,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🪁"
+       "img": "🥏"
       },
       {
        "img": "🏸"
       },
       {
-       "img": "🥏"
+       "img": "🪁"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "ls-5",
@@ -682,16 +714,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
+       "img": "🐦"
+      },
+      {
        "img": "🧺"
       },
       {
        "img": "🌸"
-      },
-      {
-       "img": "🐦"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "or-1",
@@ -838,15 +870,15 @@
      "audio": "audio/p-key.mp3",
      "choices": [
       {
-       "img": "🔑",
-       "text": "key"
-      },
-      {
        "img": "🌌",
        "text": "sky"
+      },
+      {
+       "img": "🔑",
+       "text": "key"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",

@@ -249,6 +249,15 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "gym",
+   "vi": "phòng tập thể dục",
+   "img": "🏋️",
+   "audio": "audio/w-gym.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -521,6 +530,13 @@
        },
        "right": "play tennis",
        "audio": "audio/w-play-tennis.mp3"
+      },
+      {
+       "left": {
+        "img": "🏋️"
+       },
+       "right": "gym",
+       "audio": "audio/w-gym.mp3"
       }
      ]
     },
@@ -532,7 +548,7 @@
      "audio": "audio/w-go-to-the-park.mp3",
      "choices": [
       {
-       "img": "🎒"
+       "img": "📷"
       },
       {
        "img": "🏕️"
@@ -551,35 +567,35 @@
      "audio": "audio/w-go-boating.mp3",
      "choices": [
       {
-       "img": "🧺"
+       "img": "🚣"
+      },
+      {
+       "img": "🍳"
       },
       {
        "img": "📷"
-      },
-      {
-       "img": "🚣"
       }
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "id": "li-family",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-watch-a-movie.mp3",
+     "audio": "audio/w-visit-grandma.mp3",
      "choices": [
       {
-       "img": "📽️"
+       "img": "🏬"
       },
       {
-       "img": "🏟️"
+       "img": "🧺"
       },
       {
-       "img": "⛺"
+       "img": "👵"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "li-bring",
@@ -592,10 +608,10 @@
        "img": "📷"
       },
       {
-       "img": "🍳"
+       "img": "🍪"
       },
       {
-       "img": "👵"
+       "img": "🍳"
       }
      ],
      "answer": 0
@@ -608,16 +624,16 @@
      "audio": "audio/w-play-tennis.mp3",
      "choices": [
       {
-       "img": "🎒"
-      },
-      {
        "img": "🎾"
       },
       {
-       "img": "🏬"
+       "img": "🏕️"
+      },
+      {
+       "img": "🛍️"
       }
      ],
-     "answer": 1
+     "answer": 0
     }
    ]
   },
@@ -741,16 +757,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
+       "img": "🎬"
+      },
+      {
        "img": "🦁"
       },
       {
        "img": "🌳"
-      },
-      {
-       "img": "🎬"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ls-2",
@@ -760,16 +776,16 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🌽"
-      },
-      {
        "img": "🍿"
       },
       {
        "img": "🍟"
+      },
+      {
+       "img": "🌽"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-3",
@@ -779,16 +795,16 @@
      "audio": "audio/l3.mp3",
      "choices": [
       {
-       "img": "🧳"
+       "img": "🎒"
       },
       {
-       "img": "🎒"
+       "img": "🧳"
       },
       {
        "img": "👜"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-4",
@@ -798,16 +814,16 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🚲"
-      },
-      {
        "img": "🥾"
       },
       {
        "img": "👟"
+      },
+      {
+       "img": "🚲"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ls-5",

@@ -113,3 +113,12 @@
 .reader.long.lv-g4 .ln { font-size: 18.5px; }
 .reader.long.lv-g5 .ln { font-size: 17.5px; }
 @media (min-width: 640px) { .reader.long .pic { width: 38%; } }
+
+/* Bé đọc lại (mục 16) */
+.ra { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 12px; border-radius: 22px; text-align: center; }
+.ra-line { margin: 0; font: 800 26px/1.4 var(--font-body); }
+.ra-line .ok { color: var(--lime-ink); }
+.ra-line .no { color: var(--pink-ink); text-decoration: underline dotted; }
+.ra-big { font-size: 48px; }
+.ra .row { justify-content: center; }
+.ra-go { align-self: center; }

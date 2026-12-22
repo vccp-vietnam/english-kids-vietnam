@@ -213,6 +213,15 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "farm",
+   "vi": "trang trại",
+   "img": "🚜",
+   "audio": "audio/w-farm.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -254,7 +263,10 @@
  ],
  "patterns": [
   "The ___ is in the box.",
-  "I see six ___s."
+  "I see six ___s.",
+  "Is there a / an ___? – Yes, there is. / No, there isn't.",
+  "There's a ___ in the ___.",
+  "I can see a / an ___."
  ],
  "review": "Xem tranh trang trại cùng con, hỏi \"What do you see?\" để con đáp \"I see six hens.\" Cùng đếm từ hai đến sáu, rồi chơi giấu con vật trong hộp: \"The hen is in the box!\" Nhờ con gọi tên các con vật và đồ ăn của chúng.",
  "steps": [
@@ -430,6 +442,28 @@
      ]
     },
     {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🦊"
+       },
+       "right": "fox",
+       "audio": "audio/w-fox.mp3"
+      },
+      {
+       "left": {
+        "img": "🚜"
+       },
+       "right": "farm",
+       "audio": "audio/w-farm.mp3"
+      }
+     ]
+    },
+    {
      "id": "li-animal",
      "type": "listen",
      "prompt": "Listen and choose.",
@@ -437,16 +471,16 @@
      "audio": "audio/w-chick.mp3",
      "choices": [
       {
-       "img": "🦊"
-      },
-      {
-       "img": "🥕"
+       "img": "🧺"
       },
       {
        "img": "🐥"
+      },
+      {
+       "img": "🍎"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-food",
@@ -459,7 +493,7 @@
        "img": "🍅"
       },
       {
-       "img": "📦"
+       "img": "🦃"
       },
       {
        "img": "🐂"
@@ -478,10 +512,10 @@
        "img": "🔔"
       },
       {
-       "img": "5️⃣"
+       "img": "6️⃣"
       },
       {
-       "img": "🦊"
+       "img": "🚜"
       }
      ],
      "answer": 0
@@ -494,32 +528,32 @@
      "audio": "audio/w-six.mp3",
      "choices": [
       {
-       "img": "🌽"
-      },
-      {
        "img": "🥕"
       },
       {
        "img": "6️⃣"
+      },
+      {
+       "img": "👜"
       }
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "id": "li-sgk",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-fox.mp3",
+     "audio": "audio/w-farm.mp3",
      "choices": [
       {
-       "img": "🔔"
+       "img": "🪣"
       },
       {
-       "img": "🥕"
+       "img": "👜"
       },
       {
-       "img": "🦊"
+       "img": "🚜"
       }
      ],
      "answer": 2
@@ -872,6 +906,54 @@
      "audio": "audio/s5.mp3",
      "say": "Look at my bucket!",
      "promptVi": "Nói: Nhìn cái xô của mình nè!"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🦊❓",
+     "audio": "audio/s6.mp3",
+     "say": "Is there a fox?",
+     "promptVi": "Hỏi: Có con cáo không?"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s7.mp3",
+     "say": "Yes, there is.",
+     "promptVi": "Trả lời: Có"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🐔📦",
+     "audio": "audio/s8.mp3",
+     "say": "There's a hen in the box.",
+     "promptVi": "Nói: Có con gà mái trong hộp"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🔔👜",
+     "audio": "audio/s9.mp3",
+     "say": "There's a bell in the bag.",
+     "promptVi": "Nói: Có cái chuông trong túi"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🐂",
+     "audio": "audio/s10.mp3",
+     "say": "I can see an ox.",
+     "promptVi": "Nói: Mình thấy con bò đực"
+    },
+    {
+     "id": "sp-11",
+     "type": "speak",
+     "img": "🚜",
+     "audio": "audio/s11.mp3",
+     "say": "I can see a farm.",
+     "promptVi": "Nói: Mình thấy trang trại"
     }
    ]
   },

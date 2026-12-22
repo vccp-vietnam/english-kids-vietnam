@@ -240,6 +240,15 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "report the news",
+   "vi": "đưa tin",
+   "img": "📰",
+   "audio": "audio/w-report-the-news.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -475,6 +484,13 @@
        },
        "right": "write stories",
        "audio": "audio/w-write-stories.mp3"
+      },
+      {
+       "left": {
+        "img": "📰"
+       },
+       "right": "report the news",
+       "audio": "audio/w-report-the-news.mp3"
       }
      ]
     },
@@ -486,32 +502,32 @@
      "audio": "audio/w-detective.mp3",
      "choices": [
       {
-       "img": "🧑‍🏫"
+       "img": "⚖️"
+      },
+      {
+       "img": "⚓"
       },
       {
        "img": "🕵️"
-      },
-      {
-       "img": "🎙️"
       }
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "id": "li-art",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-magician.mp3",
+     "audio": "audio/w-dancer.mp3",
      "choices": [
       {
-       "img": "🎩"
-      },
-      {
-       "img": "🌻"
+       "img": "💃"
       },
       {
        "img": "🌼"
+      },
+      {
+       "img": "🧯"
       }
      ],
      "answer": 0
@@ -524,10 +540,10 @@
      "audio": "audio/w-tour-guide.mp3",
      "choices": [
       {
-       "img": "🏛️"
+       "img": "🎩"
       },
       {
-       "img": "🧑‍💻"
+       "img": "✍️"
       },
       {
        "img": "🚩"
@@ -546,10 +562,10 @@
        "img": "💡"
       },
       {
-       "img": "📖"
+       "img": "🧑‍🚒"
       },
       {
-       "img": "✍️"
+       "img": "🧑‍✈️"
       }
      ],
      "answer": 0
@@ -559,19 +575,19 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-write-stories.mp3",
+     "audio": "audio/w-report-the-news.mp3",
      "choices": [
       {
-       "img": "🌼"
+       "img": "📰"
       },
       {
        "img": "✈️"
       },
       {
-       "img": "📖"
+       "img": "🌻"
       }
      ],
-     "answer": 2
+     "answer": 0
     }
    ]
   },
@@ -736,10 +752,10 @@
        "img": "🕵️"
       },
       {
-       "img": "🎙️"
+       "img": "🧑‍🚒"
       },
       {
-       "img": "🧑‍🚒"
+       "img": "🎙️"
       }
      ],
      "answer": 0
@@ -752,10 +768,10 @@
      "audio": "audio/l4.mp3",
      "choices": [
       {
-       "img": "🎼"
+       "img": "⚓"
       },
       {
-       "img": "⚓"
+       "img": "🎼"
       },
       {
        "img": "🚩"
@@ -771,16 +787,16 @@
      "audio": "audio/l5.mp3",
      "choices": [
       {
-       "img": "🌻"
+       "img": "⚓"
       },
       {
-       "img": "⚓"
+       "img": "🌻"
       },
       {
        "img": "✍️"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "or-1",
@@ -882,15 +898,15 @@
      "audio": "audio/p-i-d-like.mp3",
      "choices": [
       {
-       "img": "👍",
-       "text": "I'd like"
-      },
-      {
        "img": "🧑‍🎨",
        "text": "artist"
+      },
+      {
+       "img": "👍",
+       "text": "I'd like"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-2",
@@ -936,15 +952,15 @@
      "audio": "audio/p-fish.mp3",
      "choices": [
       {
-       "img": "✍️",
-       "text": "writer"
-      },
-      {
        "img": "🐟",
        "text": "fish"
+      },
+      {
+       "img": "✍️",
+       "text": "writer"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",

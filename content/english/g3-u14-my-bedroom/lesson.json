@@ -213,6 +213,15 @@
    "tags": [
     "sgk"
    ]
+  },
+  {
+   "word": "table",
+   "vi": "cái bàn",
+   "img": "🍽️",
+   "audio": "audio/w-table.mp3",
+   "tags": [
+    "sgk"
+   ]
   }
  ],
  "groups": [
@@ -420,13 +429,28 @@
        },
        "right": "new",
        "audio": "audio/w-new.mp3"
-      },
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
       {
        "left": {
         "img": "🏚️"
        },
        "right": "old",
        "audio": "audio/w-old.mp3"
+      },
+      {
+       "left": {
+        "img": "🍽️"
+       },
+       "right": "table",
+       "audio": "audio/w-table.mp3"
       }
      ]
     },
@@ -441,7 +465,7 @@
        "img": "✏️📓"
       },
       {
-       "img": "🚪🛏️"
+       "img": "🖼️"
       },
       {
        "img": "📚"
@@ -479,7 +503,7 @@
        "img": "🖼️"
       },
       {
-       "img": "🩴"
+       "img": "📅"
       },
       {
        "img": "🧢"
