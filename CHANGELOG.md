@@ -1,5 +1,10 @@
 # Có gì mới
 
+## 23/12 — Phonics: từ khó học thuộc và kệ sách phonics (bản thử)
+- Mỗi chặng phonics có thêm bài "🧠 Tricky words": các từ không đọc theo âm từng chữ (I, the, to, no, go, he, she, we, me, was, you, they, all, are, my, her). Bé nhìn cả từ, nghe từ và câu mẫu, rồi nghe chọn từ. Bài này nằm giữa phần ghép âm và kiểm tra cuối chặng.
+- Thư viện có kệ mới "📘 Phonics readers": 5 truyện ngắn (Stage 1–5) chỉ dùng âm bé đã học và các từ khó của chặng.
+- Âm riêng của Unit lớp 1–2 (âm, âm, từ) và chant lớp 1–2 dùng âm sạch cắt từ giọng thật, không còn "bə/mm".
+
 ## 23/12 — Sửa phát âm từ đơn ("egg" và gần 2.000 bản đọc khác)
 - Máy đọc Kokoro hay chèn tiếng thừa khi đọc một từ đứng một mình: "egg" nghe thành "leg", "under" thành "thunder", "six" thành "sexa". Nay từ đơn được đọc sau một câu dẫn rồi cắt câu dẫn đi, nên từ sạch hơn.
 - Đã chấm từng âm 3.410 bản đọc từ đơn, đọc lại bản nghe sai hoặc chưa rõ. Từ chưa chắc ghi ở tools/qa/words-reviewed.json.

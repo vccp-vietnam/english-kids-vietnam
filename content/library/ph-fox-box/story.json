@@ -1,0 +1,200 @@
+{
+ "id": "ph-fox-box",
+ "pack": "lib-ph-fox-box",
+ "title": "Fox in a Box",
+ "titleVi": "Cáo trong hộp",
+ "emoji": "🦊",
+ "level": "g1",
+ "origin": "VietKids English Phonics Reader (original)",
+ "originVi": "Sách tập đọc phonics VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Yes, yes, yes! You can win!",
+  "vi": "Được rồi! Bạn thắng được!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "fox",
+   "vi": "con cáo",
+   "img": "🦊",
+   "audio": "audio/w-fox.mp3"
+  },
+  {
+   "word": "box",
+   "vi": "cái hộp",
+   "img": "📦",
+   "audio": "audio/w-box.mp3"
+  },
+  {
+   "word": "van",
+   "vi": "xe tải nhỏ",
+   "img": "🚐",
+   "audio": "audio/w-van.mp3"
+  },
+  {
+   "word": "zip",
+   "vi": "kéo khóa",
+   "img": "🤐",
+   "audio": "audio/w-zip.mp3"
+  },
+  {
+   "word": "six",
+   "vi": "sáu",
+   "img": "6️⃣",
+   "audio": "audio/w-six.mp3"
+  },
+  {
+   "word": "win",
+   "vi": "thắng",
+   "img": "🏆",
+   "audio": "audio/w-win.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🦊+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A fox.",
+     "vi": "Một chú cáo.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🦊 📦+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The fox got in a box.",
+     "vi": "Cáo chui vào hộp.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "📦 🚐+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A van! The box sat in the van.",
+     "vi": "Một chiếc xe! Cái hộp nằm trên xe.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🚐+ ~💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zip, zap, zip!",
+     "vi": "Vút, vút, vút!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🦊 ~😄 📦+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Yes, yes, yes!",
+     "vi": "Được rồi, được rồi!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🦊 6️⃣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The fox was quick.",
+     "vi": "Cáo nhanh lắm.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "town",
+   "art": "🦊+ 🏆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "You can win, fox! They can not win.",
+     "vi": "Bạn thắng được, cáo ơi! Các bạn kia không thắng nổi.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ph-fox-box-q1",
+   "type": "choice",
+   "prompt": "Where did the fox go?",
+   "promptVi": "Cáo chui vào đâu?",
+   "img": "🦊",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🏠"
+    },
+    {
+     "img": "🌳"
+    },
+    {
+     "img": "📦"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ph-fox-box-q2",
+   "type": "choice",
+   "prompt": "What did the fox win?",
+   "promptVi": "Cáo thắng được gì?",
+   "img": "🦊",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🏆"
+    },
+    {
+     "img": "🎈"
+    },
+    {
+     "img": "🍎"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ph-fox-box-q3",
+   "type": "choice",
+   "prompt": "Was the fox quick?",
+   "promptVi": "Cáo có nhanh không?",
+   "img": "🦊",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "👎"
+    },
+    {
+     "img": "👍"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "phonics"
+}
