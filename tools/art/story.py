@@ -42,7 +42,9 @@ def prompt(pg, title='', custom=None):
 if sys.argv[1] == 'cfg':
     ids = sys.argv[2].split(',') if len(sys.argv) > 2 else None
     pics = []
-    cp = json.load(open(os.path.join(ROOT, 'tools/art/story-prompts.json')))
+    cp = {}
+    for pf in [os.path.join(ROOT, 'tools/art/story-prompts.json')] + sorted(glob.glob(os.path.join(ROOT, 'tools/art/sp/*.json'))):
+        cp.update(json.load(open(pf)))
     for d, f in stories(ids):
         s = json.load(open(f, encoding='utf8'))
         for i, pg in enumerate(s['pages']):
