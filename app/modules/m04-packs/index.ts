@@ -11,6 +11,8 @@ export interface PackFile { path: string; bytes: number; sha: string }
 export interface PackInfo {
   id: string; path: string; strand: 'A' | 'B' | 'C'; level: string;
   title: string; titleVi?: string; version: string; bytes: number; files: number;
+  /** Ảnh bìa (đường dẫn trong gói), do tools/pack.mjs tự chọn. */
+  cover?: string;
 }
 export interface Manifest extends Omit<PackInfo, 'files'> { sources: string[]; files: PackFile[]; note?: string }
 export interface Installed { id: string; version: string; bytes: number; at: string }

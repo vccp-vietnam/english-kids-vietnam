@@ -1,0 +1,196 @@
+topic: friends from other countries | các bạn đến từ nước khác
+riddle: Listen and guess the word!|Nghe rồi đoán xem đó là từ gì nhé!
+chip: The word is: {a}.
+
+[fix]
+he-is ~ \b(he|she) (friendly|kind|clever|active|helpful|funny|japanese|chinese|korean|american|australian|british|french) ~ $1 is $2 ~ Nói ai đó là người thế nào cần có "is": He is friendly.
+
+[words]
+# id|say|nghĩa|hình|nhóm|từ khóa|thầy đáp|dịch|câu hỏi có/không|dịch|đáp nếu có|dịch|đáp nếu không|dịch|nghĩa tiếng Anh|dịch
+japanese|Japanese|người Nhật|🇯🇵|nat|japanese;japan|In Japan, people say Konnichiwa for hello.|Ở Nhật, người ta chào là Konnichiwa.|Can you fold paper animals?|Em có biết gấp con vật bằng giấy không?|Great! That art is called origami in Japan.|Hay quá! Ở Nhật, nghệ thuật đó gọi là origami.|You can try with one small paper.|Em thử gấp với một tờ giấy nhỏ nhé.|a person from Japan|người đến từ nước Nhật
+chinese|Chinese|người Trung Quốc|🇨🇳|nat|chinese;china|In China, people say Ni hao for hello.|Ở Trung Quốc, người ta chào là Ni hao.|Do you like pandas?|Em có thích gấu trúc không?|Me too! Pandas love bamboo.|Thầy cũng thế! Gấu trúc mê ăn tre.|That is OK. There are many other animals.|Không sao. Còn nhiều con vật khác mà.|a person from China|người đến từ Trung Quốc
+korean|Korean|người Hàn Quốc|🇰🇷|nat|korean;korea|In Korea, kimchi is a famous food.|Ở Hàn Quốc, kim chi là món nổi tiếng.|Do you like spicy food?|Em có thích ăn cay không?|Wow! You may like kimchi.|Ồ! Có thể em sẽ thích kim chi.|That is fine. Not all food is spicy.|Không sao. Đâu phải món nào cũng cay.|a person from Korea|người đến từ Hàn Quốc
+thai|Thai|người Thái|🇹🇭|nat|thai;thailand|In Thailand, people say Sawasdee for hello.|Ở Thái Lan, người ta chào là Sawasdee.|Do you like elephants?|Em có thích voi không?|Elephants are big and clever.|Voi to lớn và thông minh.|OK! You may like small animals more.|Được! Có lẽ em thích con vật nhỏ hơn.|a person from Thailand|người đến từ Thái Lan
+malaysian|Malaysian|người Ma-lai-xi-a|🇲🇾|nat|malaysian;malaysia|Malaysia is near Viet Nam.|Ma-lai-xi-a ở gần Việt Nam.|||||||a person from Malaysia|người đến từ Ma-lai-xi-a
+vietnamese|Vietnamese|người Việt Nam|🇻🇳|nat|vietnamese;viet nam;vietnam|Vietnamese people love their New Year, Tet.|Người Việt Nam rất yêu ngày Tết.|Are you proud of your language?|Em có tự hào về tiếng mẹ đẻ không?|Lovely! Teach a friend one word.|Hay quá! Dạy bạn bè một từ nhé.|It is a beautiful language. Listen to it.|Đó là tiếng nói đẹp lắm. Em nghe thử xem.|a person from Viet Nam|người đến từ Việt Nam
+american|American|người Mỹ|🇺🇸|nat|american;america|The American flag has many stars.|Cờ Mỹ có rất nhiều ngôi sao.|||||||a person from the United States|người đến từ nước Mỹ
+australian|Australian|người Úc|🇦🇺|nat|australian;australia|Australia has kangaroos and koalas.|Nước Úc có chuột túi và gấu túi.|Can you jump like a kangaroo?|Em nhảy được như chuột túi không?|Jump, jump! Good one!|Nhảy, nhảy! Giỏi lắm!|You can try small jumps.|Em thử nhảy nhỏ thôi cũng được.|a person from Australia|người đến từ nước Úc
+british|British|người Anh|🇬🇧|nat|british;britain;england|British people speak English.|Người Anh nói tiếng Anh.|||||||a person from Britain|người đến từ nước Anh
+canadian|Canadian|người Ca-na-đa|🇨🇦|nat|canadian;canada|The Canadian flag has a red maple leaf.|Cờ Ca-na-đa có chiếc lá phong đỏ.|||||||a person from Canada|người đến từ Ca-na-đa
+french|French|người Pháp|🇫🇷|nat|french;france|In France, people say Bonjour for hello.|Ở Pháp, người ta chào là Bonjour.|||||||a person from France|người đến từ nước Pháp
+italian|Italian|người Ý|🇮🇹|nat|italian;italy|Italy is famous for pizza.|Nước Ý nổi tiếng với bánh pizza.|||||||a person from Italy|người đến từ nước Ý
+indian|Indian|người Ấn Độ|🇮🇳|nat|indian;india|India has many languages.|Ấn Độ có rất nhiều thứ tiếng.|||||||a person from India|người đến từ Ấn Độ
+active|active|năng động|🏃|trait|active|Active friends like to play and move.|Bạn năng động thích chạy nhảy vui chơi.|||||||always moving and doing things|luôn vận động và làm việc này việc kia
+clever|clever|thông minh|🧠|trait|clever;smart|A clever friend can teach you new things.|Bạn thông minh dạy được em nhiều điều.|||||||quick to understand and learn|hiểu nhanh và học nhanh
+friendly|friendly|thân thiện|🤗|trait|friendly|A friendly smile works in every country.|Nụ cười thân thiện ở nước nào cũng hiểu.|||||||nice to other people and happy to talk|dễ gần và vui vẻ trò chuyện
+helpful|helpful|hay giúp đỡ|🤝|trait|helpful|A helpful friend is good to have.|Có người bạn hay giúp đỡ thật quý.|||||||ready to help other people|sẵn sàng giúp người khác
+kind|kind|tốt bụng|💖|trait|kind|Kind people are loved everywhere.|Người tốt bụng ở đâu cũng được quý.|||||||good to other people|đối xử tốt với người khác
+funny|funny|hài hước|😂|trait|funny|Funny friends make us laugh.|Bạn hài hước làm ta cười.|||||||making people laugh|làm người khác cười
+penpal|a pen pal|bạn qua thư|✉️|friend|pen pal*|A pen pal writes letters to you.|Bạn qua thư sẽ viết thư cho em.|||||||a friend you write to|người bạn em viết thư cho
+email|an email|thư điện tử|📧|friend|email*;e mail*|An email travels very fast.|Thư điện tử đi nhanh lắm.|||||||a letter you send by computer|bức thư gửi bằng máy tính
+videocall|a video call|cuộc gọi video|📹|friend|video call*|In a video call, you can see your friend.|Gọi video thì nhìn thấy được bạn.|||||||a call where you see each other|cuộc gọi nhìn thấy mặt nhau
+postcard|a postcard|bưu thiếp|💌|friend|postcard*;post card|A postcard has a pretty picture on it.|Bưu thiếp có hình rất đẹp.|||||||a card with a picture that you send|tấm thiệp có hình để gửi đi
+souvenir|a souvenir|quà lưu niệm|🎁|friend|souvenir*|A souvenir helps you remember a place.|Quà lưu niệm giúp ta nhớ về một nơi.|||||||a small thing to remember a place|món nhỏ để nhớ về một nơi
+language|a language|ngôn ngữ|🗣️|friend|language*|Each language sounds different and nice.|Mỗi thứ tiếng nghe một kiểu, đều hay.|||||||the words people speak in a country|tiếng nói của người dân một nước
+nationality|a nationality|quốc tịch|🛂|friend|nationality*|Your nationality tells which country you belong to.|Quốc tịch cho biết em là người nước nào.|||||||the country you belong to|nước mà em là công dân
+
+[beats]
+@yuki
+q: This is Yuki. She is from Japan. What nationality is she?|Đây là Yuki. Bạn ấy đến từ Nhật. Bạn ấy quốc tịch gì?
+q: Look, this is Yuki from Japan. What nationality is she?|Nhìn này, Yuki đến từ Nhật. Bạn ấy là người nước nào?
+hint: She's ___.
+- She's Japanese.|Bạn ấy là người Nhật.|🇯🇵|japanese|Yes! Japan, Japanese. Well done!|Đúng rồi! Japan, Japanese. Giỏi lắm!
+- She's Chinese.|Bạn ấy là người Trung Quốc.|🇨🇳|chinese|Not quite. She is from Japan, so she is Japanese.|Chưa đúng. Bạn ấy đến từ Nhật nên là người Nhật.
+- She's Korean.|Bạn ấy là người Hàn Quốc.|🇰🇷|korean|Not quite. She is from Japan, so she is Japanese.|Chưa đúng. Bạn ấy đến từ Nhật nên là người Nhật.
+open: she is
+any: Yuki is from Japan, so she is Japanese.|Yuki đến từ Nhật nên bạn ấy là người Nhật.
+@tom
+q: This is Tom. He is from Australia. What nationality is he?|Đây là Tom. Bạn ấy đến từ Úc. Bạn ấy quốc tịch gì?
+hint: He's ___.
+- He's Australian.|Bạn ấy là người Úc.|🇦🇺|australian|Great! Australia, Australian.|Tuyệt! Australia, Australian.
+- He's American.|Bạn ấy là người Mỹ.|🇺🇸|american|Almost! He is from Australia, so he is Australian.|Gần đúng! Bạn ấy đến từ Úc nên là người Úc.
+- He's British.|Bạn ấy là người Anh.|🇬🇧|british|Almost! He is from Australia, so he is Australian.|Gần đúng! Bạn ấy đến từ Úc nên là người Úc.
+open: he is
+any: Tom is from Australia, so he is Australian.|Tom đến từ Úc nên bạn ấy là người Úc.
+@dream
+q: Pretend you have a new friend far away. What nationality is your friend?|Tưởng tượng em có bạn mới ở xa. Bạn ấy là người nước nào?
+q: Choose a pretend friend. What nationality is your friend?|Chọn một người bạn tưởng tượng. Bạn ấy quốc tịch gì?
+hint: My friend is ___.
+cat: nat
+say: My friend is {a}.
+you: Your pretend friend is {a}.|bạn tưởng tượng của em là {a}.
+open: my friend is;he is;she is
+any: A new friend! That is fun to imagine.|Một người bạn mới! Tưởng tượng vui thật.
+@like
+q: What is your pretend friend like?|Người bạn tưởng tượng ấy thế nào?
+hint: My friend is ___.
+cat: trait
+say: My friend is {a}.
+you: Your pretend friend is {a}.|bạn tưởng tượng của em rất {a}.
+open: my friend is;he is;she is
+any: That sounds like a nice friend.|Nghe như một người bạn dễ mến.
+@send
+q: Your friend is far away. What can you send or do?|Bạn ở xa. Em có thể gửi gì hoặc làm gì?
+hint: I can ___.
+- I can send a postcard.|Em có thể gửi bưu thiếp.|💌|postcard;card|A postcard can show your beautiful country.|Bưu thiếp khoe được đất nước đẹp của em.
+- I can draw a picture.|Em có thể vẽ một bức tranh.|🖍️|draw*;picture|A picture from you is a great gift.|Tranh em vẽ là món quà tuyệt.
+- I can write a letter.|Em có thể viết thư.|✉️|letter;write*|Letters are fun to open.|Mở thư ra xem vui lắm.
+- We can video call in class.|Cả lớp có thể gọi video.|📹|video;call*|A class video call with your teacher is fun.|Cả lớp gọi video cùng thầy cô vui lắm.
+open: i can;we can
+any: There are many ways to stay friends.|Có nhiều cách để giữ tình bạn.
+@language
+q: What language would you like to learn?|Em muốn học thứ tiếng nào?
+hint: I'd like to learn ___.
+- I'd like to learn English.|Em muốn học tiếng Anh.|🇬🇧|english|You are learning it now. Great!|Em đang học đấy. Tuyệt!
+- I'd like to learn Japanese.|Em muốn học tiếng Nhật.|🇯🇵|japanese|Start with Konnichiwa. That means hello.|Bắt đầu với Konnichiwa, nghĩa là xin chào.
+- I'd like to learn French.|Em muốn học tiếng Pháp.|🇫🇷|french|Start with Bonjour. That means hello.|Bắt đầu với Bonjour, nghĩa là xin chào.
+- I'd like to learn Korean.|Em muốn học tiếng Hàn.|🇰🇷|korean|Korean letters look very interesting.|Chữ Hàn trông rất thú vị.
+open: i would like to;i want to
+any: Learning a language opens new doors.|Học một thứ tiếng mở ra nhiều cánh cửa mới.
+@show
+q: A friend visits your class. What do you show your friend?|Một bạn đến thăm lớp. Em khoe với bạn điều gì?
+hint: I can show ___.
+- I can show our food.|Em khoe món ăn của mình.|🍜|food;pho;rice cake*|Yummy! Vietnamese food is wonderful.|Ngon quá! Món Việt tuyệt lắm.
+- I can show our games.|Em khoe trò chơi của mình.|🪁|game*;play*|Games help friends laugh together.|Trò chơi giúp bạn bè cười vui.|game
+- I can show the rice fields.|Em khoe cánh đồng lúa.|🌾|rice field*;field*|Green rice fields are so pretty.|Đồng lúa xanh đẹp quá.
+- I can show my school.|Em khoe trường của em.|🏫|school;class*|A school tour! Your friend will like it.|Đi thăm trường! Bạn sẽ thích lắm.
+open: i can;i will
+any: Your friend will be happy to see it.|Bạn em sẽ vui khi được xem.
+@game sub
+q: Can you teach your friend how to play it?|Em dạy bạn cách chơi được không?
+- Yes, I can.|Được ạ.|👍|yes|You will be a good little teacher.|Em sẽ là giáo viên nhí giỏi.
+- I can try.|Em sẽ thử.|🌱|try|Trying is a great start. Use your hands, too!|Thử là khởi đầu tốt. Dùng cả tay ra hiệu nhé!
+any: Friends can learn without many words.|Bạn bè học nhau không cần nhiều lời.
+@tell
+q: Now introduce your pretend friend. Say two things.|Giờ giới thiệu người bạn tưởng tượng. Em nói hai điều.
+hint: My friend is ___ and very ___.
+cat: nat
+say: My friend is {a} and very friendly.
+you: Your pretend friend is {a}.|bạn tưởng tượng của em là {a}.
+open: my friend;he is;she is;this is
+any: Nice to meet your friend! Thank you.|Rất vui được biết bạn của em! Cảm ơn em.
+
+[faq]
+what nationality are you;are you vietnamese;where are you from|I live in this app. I speak English and Vietnamese.|Thầy sống trong app này. Thầy nói tiếng Anh và tiếng Việt.|Where are you from?
+what are you like|I am friendly and I love new words.|Thầy thân thiện và mê từ mới.|What are you like?
+do you have a foreign friend;do you have a friend|My friends are the pupils in this app, like you!|Bạn của thầy là các em học sinh trong app, như em đó!|Do you have a friend?
+what languages do you speak;can you speak japanese|I speak English and Vietnamese. I know some hellos!|Thầy nói tiếng Anh và tiếng Việt. Thầy biết vài câu chào!|What languages do you speak?
+how do you say hello in japanese|In Japanese, we say Konnichiwa.|Tiếng Nhật chào là Konnichiwa.|How do you say hello in Japanese?
+which country do you like;what country do you like|Every country has something nice to learn.|Nước nào cũng có điều hay để học.|Which country do you like?
+
+[riddles]
+japanese|You can see Mount Fuji in my country.=Ở nước tôi, em thấy được núi Phú Sĩ.|I bow when I meet people.=Tôi cúi chào khi gặp mọi người.|I say Konnichiwa for hello.=Tôi chào là Konnichiwa.
+chinese|My country is very, very big.=Đất nước tôi rất, rất rộng.|Pandas live in my country.=Gấu trúc sống ở nước tôi.|We have a very long Great Wall.=Chúng tôi có Vạn Lý Trường Thành rất dài.
+korean|We often eat with metal chopsticks.=Chúng tôi hay ăn bằng đũa kim loại.|Kimchi is on our table every day.=Ngày nào bàn ăn cũng có kim chi.|I say Annyeong to my friends.=Tôi chào bạn bè là Annyeong.
+australian|It is summer here in December.=Tháng Mười Hai ở đây là mùa hè.|We have a famous Opera House by the sea.=Chúng tôi có Nhà hát Con Sò nổi tiếng bên biển.|Kangaroos jump in my country.=Chuột túi nhảy ở nước tôi.
+canadian|My country is cold in winter.=Mùa đông nước tôi lạnh.|We love sweet maple syrup.=Chúng tôi mê si-rô cây phong ngọt.|Our flag has a red maple leaf.=Cờ nước tôi có lá phong đỏ.
+french|My flag is blue, white and red.=Cờ nước tôi màu xanh, trắng, đỏ.|I say Bonjour in the morning.=Buổi sáng tôi chào Bonjour.|The Eiffel Tower is in my country.=Tháp Ép-phen ở nước tôi.
+italian|My country looks like a boot on the map.=Trên bản đồ, nước tôi giống chiếc ủng.|I say Ciao to my friends.=Tôi chào bạn bè là Ciao.|Pizza comes from my country.=Bánh pizza có gốc từ nước tôi.
+vietnamese|We wear a hat shaped like a cone.=Chúng tôi đội chiếc nón hình chóp.|We love a bowl of pho.=Chúng tôi mê bát phở.|Our New Year is called Tet.=Năm mới của chúng tôi gọi là Tết.
+postcard|I am flat and small.=Tôi phẳng và nhỏ.|I travel with a stamp.=Tôi đi xa cùng con tem.|I have a pretty picture on one side.=Một mặt của tôi có hình đẹp.
+videocall|You need a screen and a camera for me.=Muốn có tôi cần màn hình và máy quay.|You can wave to a friend far away.=Em vẫy tay được với bạn ở xa.|You see and hear each other live.=Hai bên nhìn và nghe nhau ngay lúc đó.
+souvenir|People often take me home from a trip.=Đi chơi xa về, người ta hay mang tôi theo.|I can be a small doll or a key ring.=Tôi có thể là búp bê nhỏ hay móc khóa.|I help you remember a place.=Tôi giúp em nhớ về một nơi.
+penpal|I am a person far away.=Tôi là một người ở xa.|I wait for your news.=Tôi chờ tin của em.|We are friends by writing letters.=Chúng ta làm bạn qua những lá thư.
+
+[song]
+Quốc tịch gì thế? Nói tôi nghe nhé!
+Bạn ấy là người Nhật, bạn ấy là người Nhật!
+Bạn ấy thế nào? Bạn ấy thân thiện và tốt bụng!
+Bạn bè phương xa, bạn bè của tôi!
+
+[story]
+The Lost Doll|Con búp bê bị lạc
+@a 🎪🌍
+There is a class festival today. Friends from many countries come.|Hôm nay lớp có hội. Các bạn từ nhiều nước đến dự.
+Emi is Japanese. Her little souvenir doll is lost!|Emi là người Nhật. Con búp bê lưu niệm của bạn bị lạc!
+? Do they look at the food table or on the stage?|Các bạn tìm ở bàn đồ ăn hay trên sân khấu?
+> Look at the food table.|Tìm ở bàn đồ ăn.|🍜|food;table|b
+> Look on the stage.|Tìm trên sân khấu.|🎭|stage|c
+@b 🍜👨‍🍳
+Leo is at the food table. He is French and very friendly.|Leo đứng ở bàn đồ ăn. Bạn là người Pháp và rất thân thiện.
+“I did not see it,” he says. “Ask Ava or Arjun.”|Leo nói: Tớ không thấy. Hỏi Ava hoặc Arjun xem.
+? Do they ask Ava or Arjun?|Các bạn hỏi Ava hay Arjun?
+> They ask Ava.|Các bạn hỏi Ava.|🦘|ava|d
+> They ask Arjun.|Các bạn hỏi Arjun.|🪁|arjun|e
+@c 🎭🎶
+On the stage, a girl is singing. She is Mai, a Vietnamese girl.|Trên sân khấu, một bạn gái đang hát. Đó là Mai, người Việt Nam.
+Behind her, there is a big box of hats and fans.|Phía sau bạn là một thùng to đựng mũ và quạt.
+? Do they open the box or wait for the song to end?|Các bạn mở thùng hay đợi bài hát kết thúc?
+> They open the box.|Các bạn mở thùng.|📦|open*;box|f
+> They wait for the song.|Các bạn đợi hết bài hát.|🎵|wait*;song|g
+@d 🦘🎨
+Ava is Australian. She is clever and helpful.|Ava là người Úc. Bạn thông minh và hay giúp đỡ.
+“Let's make a poster,” she says. “Or ask the teacher.”|Ava nói: Mình làm tờ thông báo đi. Hoặc hỏi thầy giáo.
+? Do they make a poster or ask the teacher?|Các bạn làm tờ thông báo hay hỏi thầy giáo?
+> They make a poster.|Các bạn làm tờ thông báo.|📋|poster|h
+> They ask the teacher.|Các bạn hỏi thầy giáo.|🧑‍🏫|teacher|i
+@e 🪁🎎
+Arjun is Indian. He is flying a kite near the flags.|Arjun là người Ấn Độ. Bạn đang thả diều gần dãy cờ.
+Under the Japanese flag sits the little doll!|Dưới lá cờ Nhật, con búp bê nhỏ đang ngồi đó!
+! The doll was waiting at home, under its flag. The end.|Búp bê ngồi chờ ở “nhà”, dưới lá cờ của mình. Hết.
+@f 📦🎎
+In the box, under a red fan, they see the doll.|Trong thùng, dưới chiếc quạt đỏ, các bạn thấy búp bê.
+Emi is so happy. “Arigato!” she says. That means thank you.|Emi vui lắm. Bạn nói: Arigato! Nghĩa là cảm ơn.
+? Does Emi give them a paper bird or teach a song?|Emi tặng chim giấy hay dạy một bài hát?
+> She gives a paper bird.|Bạn tặng chim giấy.|🕊️|paper;bird|j
+> She teaches a song.|Bạn dạy một bài hát.|🎶|teach*|k
+@g 🎵👏
+The song ends. Mai says, “Is this your doll? I kept it safe.”|Hết bài hát, Mai nói: Búp bê của cậu đúng không? Tớ giữ hộ đấy.
+Emi hugs the doll and thanks her new friend.|Emi ôm búp bê và cảm ơn người bạn mới.
+! Mai and Emi are now pen pals. The end.|Giờ Mai và Emi là bạn qua thư. Hết.
+@h 📋🎎
+They draw the doll on a big poster.|Các bạn vẽ búp bê lên tờ giấy to.
+A little boy sees it and brings the doll back.|Một em trai nhìn thấy và mang búp bê trả lại.
+! What a helpful little boy! The end.|Em trai thật ngoan và hay giúp đỡ! Hết.
+@i 🧑‍🏫🎎
+The teacher smiles. The doll is on his desk.|Thầy giáo mỉm cười. Búp bê đang ở trên bàn thầy.
+Emi says, “Thank you! You are very kind.”|Emi nói: Em cảm ơn thầy! Thầy tốt quá.
+! Then everyone dances at the festival. The end.|Sau đó mọi người cùng nhảy múa trong hội. Hết.
+@j 🕊️🌈
+Emi folds paper birds for all her friends.|Emi gấp chim giấy tặng tất cả các bạn.
+Each friend writes “hello” in a different language on one bird.|Mỗi bạn viết lời chào bằng một thứ tiếng lên chim giấy.
+! Now they have a rainbow of hellos. The end.|Giờ các bạn có cả một cầu vồng lời chào. Hết.
+@k 🎶🌸
+Emi teaches a Japanese song about cherry flowers.|Emi dạy một bài hát Nhật về hoa anh đào.
+Then Mai teaches a Vietnamese song. Everyone claps.|Rồi Mai dạy một bài hát Việt Nam. Ai cũng vỗ tay.
+! Songs make friends from far away close. The end.|Bài hát đưa bạn phương xa lại gần nhau. Hết.

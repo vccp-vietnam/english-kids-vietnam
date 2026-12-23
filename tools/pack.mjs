@@ -49,9 +49,19 @@ for (const file of walk(ROOT).filter((f) => f.endsWith(`${sep}pack.json`))) {
   for (const k of REQUIRED) if (meta[k] == null) errors.push(`${rel}: pack.json thiếu "${k}"`);
   for (const s of meta.sources ?? []) if (!sources.has(s)) errors.push(`${rel}: nguồn "${s}" không có trong sources.csv`);
   const ttsFiles = new Set((meta.tts ?? []).map((t) => t.file));
-  for (const t of meta.tts ?? []) if (!t.file || !t.text || !['pu', 'sam', 'narrator'].includes(t.voice)) errors.push(`${rel}: dòng tts lỗi ${JSON.stringify(t)}`);
+  for (const t of meta.tts ?? []) if (!t.file || !t.text || !['pu', 'sam', 'narrator', 'mia'].includes(t.voice)) errors.push(`${rel}: dòng tts lỗi ${JSON.stringify(t)}`);
+  // Gói có hàng trăm câu ngắn ("bundle": "v"): dồn v/*.mp3 vào một file v.bin để tải một lần; v.json = { mã câu: [vị trí, độ dài] }.
+  const loose = meta.bundle ? join(dir, meta.bundle) + sep : null;
+  if (loose) {
+    const clips = existsSync(loose) ? readdirSync(loose).filter((f) => f.endsWith('.mp3')).sort() : [];
+    const index = {}, bufs = [];
+    let at = 0;
+    for (const f of clips) { const b = readFileSync(join(loose, f)); index[f.slice(0, -4)] = [at, b.length]; bufs.push(b); at += b.length; }
+    writeFileSync(join(dir, `${meta.bundle}.bin`), Buffer.concat(bufs));
+    writeFileSync(join(dir, `${meta.bundle}.json`), JSON.stringify(index));
+  }
   const files = walk(dir)
-    .filter((f) => !f.endsWith('manifest.json') && !f.endsWith('pack.json'))
+    .filter((f) => !f.endsWith('manifest.json') && !f.endsWith('pack.json') && !(loose && f.startsWith(loose)))
     .map((f) => {
       const buf = readFileSync(f);
       const path = relative(dir, f).split(sep).join('/');
@@ -81,7 +91,9 @@ for (const file of walk(ROOT).filter((f) => f.endsWith(`${sep}pack.json`))) {
   const { tts, ...pub } = meta;
   const manifest = { ...pub, path: rel, bytes, files, copyright: COPYRIGHT };
   writeFileSync(join(dir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
-  packs.push({ id: meta.id, path: rel, strand: meta.strand, level: meta.level, title: meta.title, titleVi: meta.titleVi, version: meta.version, bytes, files: files.length });
+  // Ảnh bìa hiện ở danh sách Unit: tranh màu nước của bài (t.webp nếu có, không thì tranh đầu tiên)
+  const cover = ['img/t.webp', 'img/p01.webp'].find((c) => files.some((f) => f.path === c));
+  packs.push({ id: meta.id, path: rel, strand: meta.strand, level: meta.level, title: meta.title, titleVi: meta.titleVi, version: meta.version, bytes, files: files.length, ...(cover ? { cover } : {}) });
 }
 const ids = packs.map((p) => p.id);
 for (const id of ids) if (ids.indexOf(id) !== ids.lastIndexOf(id)) errors.push(`Trùng mã gói ${id}`);

@@ -1,0 +1,345 @@
+{
+ "id": "g3-test2",
+ "grade": "g3",
+ "k": 2,
+ "units": "6–10",
+ "parts": [
+  {
+   "key": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "t-l1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🏃"
+      },
+      {
+       "img": "📚"
+      },
+      {
+       "img": "🎨"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🧍"
+      },
+      {
+       "img": "🪑"
+      },
+      {
+       "img": "🛏️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-l3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "✂️"
+      },
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "📏"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-l4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🔴"
+      },
+      {
+       "img": "🟢"
+      },
+      {
+       "img": "🔵"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "⚽"
+      },
+      {
+       "img": "🏀"
+      },
+      {
+       "img": "🏸"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc",
+   "activities": [
+    {
+     "id": "t-r1",
+     "type": "choice",
+     "prompt": "What does the school have?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r1.mp3",
+     "passage": "This is my school. It has a library and a gym. I have a blue bag and a red pen. At break time, I play badminton with my friends.",
+     "choices": [
+      {
+       "text": "a zoo and a farm"
+      },
+      {
+       "text": "a library and a gym"
+      },
+      {
+       "text": "a shop and a park"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r2",
+     "type": "choice",
+     "prompt": "What colour is the bag?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r2.mp3",
+     "passage": "This is my school. It has a library and a gym. I have a blue bag and a red pen. At break time, I play badminton with my friends.",
+     "choices": [
+      {
+       "text": "blue"
+      },
+      {
+       "text": "red"
+      },
+      {
+       "text": "green"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-r3",
+     "type": "choice",
+     "prompt": "What colour is the pen?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r3.mp3",
+     "passage": "This is my school. It has a library and a gym. I have a blue bag and a red pen. At break time, I play badminton with my friends.",
+     "choices": [
+      {
+       "text": "black"
+      },
+      {
+       "text": "yellow"
+      },
+      {
+       "text": "red"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r4",
+     "type": "choice",
+     "prompt": "What does the child do at break time?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r4.mp3",
+     "passage": "This is my school. It has a library and a gym. I have a blue bag and a red pen. At break time, I play badminton with my friends.",
+     "choices": [
+      {
+       "text": "plays chess"
+      },
+      {
+       "text": "plays badminton"
+      },
+      {
+       "text": "plays football"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r5",
+     "type": "choice",
+     "prompt": "The child plays with ___.",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r5.mp3",
+     "passage": "This is my school. It has a library and a gym. I have a blue bag and a red pen. At break time, I play badminton with my friends.",
+     "choices": [
+      {
+       "text": "friends"
+      },
+      {
+       "text": "Mum"
+      },
+      {
+       "text": "a teacher"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Viết",
+   "activities": [
+    {
+     "id": "t-w1",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ.",
+     "word": "bag",
+     "img": "🎒",
+     "vi": "cái cặp"
+    },
+    {
+     "id": "t-w2",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "book",
+     "frame": "Open your ___, please.",
+     "img": "📖",
+     "vi": "quyển sách"
+    },
+    {
+     "id": "t-w3",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới.",
+     "word": "pen",
+     "frame": "I have a ___.",
+     "accept": [
+      "pen",
+      "pencil",
+      "ruler",
+      "book"
+     ]
+    },
+    {
+     "id": "t-w4",
+     "type": "write",
+     "mode": "letters",
+     "prompt": "Spell the word.",
+     "promptVi": "Ghép chữ thành từ.",
+     "word": "blue",
+     "img": "🔵",
+     "vi": "màu xanh dương"
+    },
+    {
+     "id": "t-w5",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "gym",
+     "frame": "Let's go to the ___.",
+     "img": "🤸",
+     "vi": "phòng thể chất"
+    }
+   ]
+  },
+  {
+   "key": "speak",
+   "icon": "🎤",
+   "title": "Speaking",
+   "vi": "Nói",
+   "activities": [
+    {
+     "id": "t-s1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "May I come in?"
+    },
+    {
+     "id": "t-s2",
+     "type": "speak",
+     "prompt": "What colour do you like?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s2.mp3",
+     "say": "I like red.",
+     "accept": [
+      "I like blue.",
+      "I like yellow.",
+      "I like green."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "red",
+      "blue",
+      "yellow",
+      "green"
+     ]
+    },
+    {
+     "id": "t-s3",
+     "type": "speak",
+     "prompt": "What do you do at break time?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s3.mp3",
+     "say": "I play football.",
+     "accept": [
+      "I play badminton.",
+      "I play chess.",
+      "I read books."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "play football",
+      "play badminton",
+      "play chess",
+      "read books"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,3 +1,3 @@
 export * from './gifts';
-export { GiftRoom, DiligenceMeter, useGifts, GiftButton } from './ui';
+export { GiftRoom, DiligenceMeter, useGifts } from './ui';
 export { GiftsParent } from './parent';

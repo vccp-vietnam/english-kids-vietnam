@@ -1,0 +1,20 @@
+.fxburst { position: fixed; inset: 0; pointer-events: none; z-index: 19; overflow: hidden; }
+.fxburst i { position: absolute; font-style: normal; opacity: 0; }
+.fxburst.up i { bottom: -10%; animation: fxup 1.8s ease-out forwards; }
+.fxburst.down i { top: -10%; animation: fxdown 2s ease-in forwards; }
+@keyframes fxup { 0% { transform: translateY(0) rotate(0); opacity: 1; } 100% { transform: translateY(-85vh) rotate(40deg); opacity: 0; } }
+@keyframes fxdown { 0% { transform: translateY(0) rotate(0); opacity: 1; } 100% { transform: translateY(105vh) rotate(-40deg); opacity: .9; } }
+.reward { text-align: center; margin: 8px 0; }
+.reward .rbig { font-size: 84px; animation: starin .6s backwards; }
+.reward .rbig.big { font-size: 120px; animation: rbounce 1.2s ease-in-out infinite; }
+.reward .rtxt { font: 800 24px var(--font-title); color: var(--star-ink); }
+.reward .gift { font-size: 88px; background: none; border: 0; cursor: pointer; animation: rbounce 1.2s ease-in-out infinite; }
+.reward .gift.open { animation: starin .5s backwards; }
+@keyframes rbounce { 50% { transform: translateY(-10px) scale(1.06); } }
+.greet { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; background: rgba(35, 64, 110, .55); padding: 16px; }
+.greet > div { max-width: 420px; width: 100%; text-align: center; padding: 22px 18px; border-radius: 28px; animation: pop2 .5s; }
+.greet img.mascot { width: 96px; height: 96px; }
+.greet .g1 { font: 800 34px/1.15 var(--font-title); color: var(--lime-ink); }
+.greet .g2 { font: 700 22px var(--font-title); margin: 6px 0; }
+.greet .g3 { font: 800 24px/1.25 var(--font-title); color: var(--glow-ink); margin: 8px 0 16px; }
+@media (prefers-reduced-motion: reduce) { .fxburst i, .reward .rbig, .reward .gift { animation: none; opacity: 1; } .fxburst { display: none; } }

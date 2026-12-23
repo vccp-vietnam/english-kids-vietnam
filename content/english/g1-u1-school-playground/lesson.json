@@ -12,35 +12,222 @@
    "vi": "quả bóng",
    "img": "⚽",
    "audio": "audio/w-ball.mp3",
-   "tags": []
+   "tags": [
+    "play"
+   ]
   },
   {
    "word": "bike",
    "vi": "xe đạp",
    "img": "🚲",
    "audio": "audio/w-bike.mp3",
-   "tags": []
+   "tags": [
+    "play"
+   ]
+  },
+  {
+   "word": "kite",
+   "vi": "con diều",
+   "img": "🪁",
+   "audio": "audio/w-kite.mp3",
+   "tags": [
+    "play"
+   ]
+  },
+  {
+   "word": "slide",
+   "vi": "cầu trượt",
+   "img": "🛝",
+   "audio": "audio/w-slide.mp3",
+   "tags": [
+    "play"
+   ]
+  },
+  {
+   "word": "balloon",
+   "vi": "quả bóng bay",
+   "img": "🎈",
+   "audio": "audio/w-balloon.mp3",
+   "tags": [
+    "play"
+   ]
+  },
+  {
+   "word": "doll",
+   "vi": "búp bê",
+   "img": "🪆",
+   "audio": "audio/w-doll.mp3",
+   "tags": [
+    "play"
+   ]
+  },
+  {
+   "word": "robot",
+   "vi": "rô-bốt",
+   "img": "🤖",
+   "audio": "audio/w-robot.mp3",
+   "tags": [
+    "play"
+   ]
+  },
+  {
+   "word": "bag",
+   "vi": "cái túi",
+   "img": "👜",
+   "audio": "audio/w-bag.mp3",
+   "tags": [
+    "school"
+   ]
   },
   {
    "word": "book",
    "vi": "quyển sách",
    "img": "📘",
    "audio": "audio/w-book.mp3",
-   "tags": []
+   "tags": [
+    "school"
+   ]
   },
   {
-   "word": "bag",
-   "vi": "cái cặp",
-   "img": "🎒",
-   "audio": "audio/w-bag.mp3",
-   "tags": []
+   "word": "pen",
+   "vi": "bút mực",
+   "img": "🖊️",
+   "audio": "audio/w-pen.mp3",
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "word": "pencil",
+   "vi": "bút chì",
+   "img": "✏️",
+   "audio": "audio/w-pencil.mp3",
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "word": "ruler",
+   "vi": "cái thước",
+   "img": "📏",
+   "audio": "audio/w-ruler.mp3",
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "word": "scissors",
+   "vi": "cái kéo",
+   "img": "✂️",
+   "audio": "audio/w-scissors.mp3",
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "word": "crayon",
+   "vi": "bút sáp màu",
+   "img": "🖍️",
+   "audio": "audio/w-crayon.mp3",
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "word": "banana",
+   "vi": "quả chuối",
+   "img": "🍌",
+   "audio": "audio/w-banana.mp3",
+   "tags": [
+    "snack"
+   ]
+  },
+  {
+   "word": "bread",
+   "vi": "bánh mì",
+   "img": "🍞",
+   "audio": "audio/w-bread.mp3",
+   "tags": [
+    "snack"
+   ]
+  },
+  {
+   "word": "cookie",
+   "vi": "bánh quy",
+   "img": "🍪",
+   "audio": "audio/w-cookie.mp3",
+   "tags": [
+    "snack"
+   ]
+  },
+  {
+   "word": "milk",
+   "vi": "sữa",
+   "img": "🥛",
+   "audio": "audio/w-milk.mp3",
+   "tags": [
+    "snack"
+   ]
+  },
+  {
+   "word": "juice",
+   "vi": "nước ép",
+   "img": "🧃",
+   "audio": "audio/w-juice.mp3",
+   "tags": [
+    "snack"
+   ]
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3",
+   "tags": [
+    "snack"
+   ]
+  },
+  {
+   "word": "apple",
+   "vi": "quả táo",
+   "img": "🍎",
+   "audio": "audio/w-apple.mp3",
+   "tags": [
+    "snack"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "play",
+   "name": "Playground",
+   "vi": "Đồ chơi ở sân",
+   "img": "🎠",
+   "audio": "audio/k-playground.mp3"
+  },
+  {
+   "id": "school",
+   "name": "School things",
+   "vi": "Đồ dùng học tập",
+   "img": "🏫",
+   "audio": "audio/k-school-things.mp3"
+  },
+  {
+   "id": "snack",
+   "name": "Snack",
+   "vi": "Đồ ăn giờ ra chơi",
+   "img": "🥪",
+   "audio": "audio/k-snack.mp3"
   }
  ],
  "patterns": [
   "Hello. I'm ___.",
-  "I have a ___."
+  "I have a ___.",
+  "Can I have a ___?",
+  "Hi, I'm ___.",
+  "Bye, ___."
  ],
- "review": "Chỉ đồ vật có chữ b quanh nhà (ball, bag, book) và đọc cùng con.",
+ "review": "Ở sân trường hoặc công viên, chỉ đồ chơi, đồ dùng học tập và hỏi \"What's this?\"; con trả lời \"A ball!\". Giờ ăn nhẹ, nhờ con nói \"Milk, please!\" và \"Thank you!\".",
  "steps": [
   {
    "kind": "warmup",
@@ -54,6 +241,12 @@
      "Ride my bike around the hall!",
      "Read my book, open and look!",
      "B, b, bag, ball, bike and book!"
+    ],
+    "imgs": [
+     "⚽",
+     "🚲",
+     "📘",
+     "🎒"
     ]
    }
   },
@@ -64,39 +257,7 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-ball",
-     "type": "flashcard",
-     "word": "ball",
-     "vi": "quả bóng",
-     "img": "⚽",
-     "audio": "audio/w-ball.mp3"
-    },
-    {
-     "id": "fc-bike",
-     "type": "flashcard",
-     "word": "bike",
-     "vi": "xe đạp",
-     "img": "🚲",
-     "audio": "audio/w-bike.mp3"
-    },
-    {
-     "id": "fc-book",
-     "type": "flashcard",
-     "word": "book",
-     "vi": "quyển sách",
-     "img": "📘",
-     "audio": "audio/w-book.mp3"
-    },
-    {
-     "id": "fc-bag",
-     "type": "flashcard",
-     "word": "bag",
-     "vi": "cái cặp",
-     "img": "🎒",
-     "audio": "audio/w-bag.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-play",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -117,6 +278,35 @@
       },
       {
        "left": {
+        "img": "🪁"
+       },
+       "right": "kite",
+       "audio": "audio/w-kite.mp3"
+      },
+      {
+       "left": {
+        "img": "🛝"
+       },
+       "right": "slide",
+       "audio": "audio/w-slide.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-school",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👜"
+       },
+       "right": "bag",
+       "audio": "audio/w-bag.mp3"
+      },
+      {
+       "left": {
         "img": "📘"
        },
        "right": "book",
@@ -124,50 +314,112 @@
       },
       {
        "left": {
-        "img": "🎒"
+        "img": "🖊️"
        },
-       "right": "bag",
-       "audio": "audio/w-bag.mp3"
+       "right": "pen",
+       "audio": "audio/w-pen.mp3"
+      },
+      {
+       "left": {
+        "img": "✏️"
+       },
+       "right": "pencil",
+       "audio": "audio/w-pencil.mp3"
       }
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-snack",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍌"
+       },
+       "right": "banana",
+       "audio": "audio/w-banana.mp3"
+      },
+      {
+       "left": {
+        "img": "🍞"
+       },
+       "right": "bread",
+       "audio": "audio/w-bread.mp3"
+      },
+      {
+       "left": {
+        "img": "🍪"
+       },
+       "right": "cookie",
+       "audio": "audio/w-cookie.mp3"
+      },
+      {
+       "left": {
+        "img": "🥛"
+       },
+       "right": "milk",
+       "audio": "audio/w-milk.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-play",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-ball.mp3",
+     "audio": "audio/w-balloon.mp3",
      "choices": [
       {
-       "img": "🎒"
+       "img": "🍌"
       },
       {
-       "img": "📘"
+       "img": "🎈"
       },
       {
-       "img": "⚽"
+       "img": "🍪"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-school",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-crayon.mp3",
+     "choices": [
+      {
+       "img": "🥛"
+      },
+      {
+       "img": "🛝"
+      },
+      {
+       "img": "🖍️"
       }
      ],
      "answer": 2
     },
     {
-     "id": "li-2",
+     "id": "li-snack",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-bike.mp3",
+     "audio": "audio/w-water.mp3",
      "choices": [
-      {
-       "img": "⚽"
-      },
       {
        "img": "🚲"
       },
       {
-       "img": "📘"
+       "img": "✏️"
+      },
+      {
+       "img": "💧"
       }
      ],
-     "answer": 1
+     "answer": 2
     }
    ]
   },
@@ -176,30 +428,110 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky play at school.",
+    "vi": "Pu và Lucky chơi ở trường.",
+    "img": "img/t.webp",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "pu",
-     "text": "Hello! I'm Pu.",
-     "vi": "Xin chào! Mình là Pu.",
+     "text": "Hello, Lucky! Look at the slide!",
+     "vi": "Chào Lucky! Nhìn cầu trượt kìa!",
+     "img": "img/d00.webp",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "sam",
-     "text": "Hello, Pu! I'm Lucky.",
-     "vi": "Chào Pu! Mình là Lucky.",
+     "text": "Hello, Pu! I have a ball.",
+     "vi": "Chào Pu! Mình có quả bóng.",
+     "img": "img/d01.webp",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "pu",
-     "text": "Look! I have a ball.",
-     "vi": "Nhìn này! Mình có quả bóng.",
+     "text": "I have a bike.",
+     "vi": "Mình có xe đạp.",
+     "img": "img/d02.webp",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "sam",
-     "text": "I have a bike!",
-     "vi": "Mình có xe đạp!",
+     "text": "Look! A kite and a balloon!",
+     "vi": "Nhìn kìa! Diều và quả bóng bay!",
+     "img": "img/d03.webp",
      "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "The girl has a doll.",
+     "vi": "Bạn gái có búp bê.",
+     "img": "img/d04.webp",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "The boy has a robot.",
+     "vi": "Bạn trai có rô-bốt.",
+     "img": "img/d05.webp",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look! Our teacher!",
+     "vi": "Nhìn kìa! Cô giáo của mình!",
+     "img": "🧑‍🏫",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Hello, teacher! This is my friend.",
+     "vi": "Chào cô! Đây là bạn của em.",
+     "img": "👫",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I have a book and a pencil.",
+     "vi": "Mình có sách và bút chì.",
+     "img": "img/d08.webp",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Can I have a ruler?",
+     "vi": "Cho mình mượn cái thước nhé?",
+     "img": "📏",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Here you are.",
+     "vi": "Của bạn đây.",
+     "img": "🤲",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Thank you!",
+     "vi": "Cảm ơn bạn!",
+     "img": "🙏",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Snack time! Bread and milk.",
+     "vi": "Giờ ăn nhẹ! Bánh mì và sữa.",
+     "img": "img/d12.webp",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A banana and a cookie!",
+     "vi": "Một quả chuối và một cái bánh quy!",
+     "img": "img/d13.webp",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
@@ -211,13 +543,13 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🚲"
+       "img": "✏️"
       },
       {
-       "img": "📘"
+       "img": "📏"
       },
       {
-       "img": "⚽"
+       "img": "🖊️"
       }
      ],
      "answer": 2
@@ -230,13 +562,70 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🎒"
+       "img": "✂️"
       },
       {
-       "img": "📘"
+       "img": "🖍️"
       },
       {
-       "img": "⚽"
+       "img": "📏"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🖊️"
+      },
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "🖍️"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "💧"
+      },
+      {
+       "img": "🥛"
+      },
+      {
+       "img": "🧃"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🍌"
+      },
+      {
+       "img": "🍎"
+      },
+      {
+       "img": "🍪"
       }
      ],
      "answer": 1
@@ -291,11 +680,11 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-pen.mp3",
+     "audio": "audio/p-pig.mp3",
      "choices": [
       {
-       "img": "🖊️",
-       "text": "pen"
+       "img": "🐷",
+       "text": "pig"
       },
       {
        "img": "⚽",
@@ -309,15 +698,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-pig.mp3",
+     "audio": "audio/p-pink.mp3",
      "choices": [
       {
        "img": "🚲",
        "text": "bike"
       },
       {
-       "img": "🐷",
-       "text": "pig"
+       "img": "🩷",
+       "text": "pink"
       }
      ],
      "answer": 1
@@ -351,26 +740,110 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "👋",
+     "img": "🪁",
      "audio": "audio/s1.mp3",
-     "say": "Hello.",
-     "promptVi": "Chào bạn"
+     "say": "I like my kite.",
+     "promptVi": "Nói: Mình thích con diều của mình"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "⚽",
+     "img": "🧃",
      "audio": "audio/s2.mp3",
-     "say": "A ball.",
-     "promptVi": "Nói: Quả bóng"
+     "say": "Juice, please!",
+     "promptVi": "Nói: Cho mình nước ép!"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🚲",
+     "img": "👜",
      "audio": "audio/s3.mp3",
-     "say": "I have a bike.",
-     "promptVi": "Nói: Mình có xe đạp"
+     "say": "This is my bag.",
+     "promptVi": "Nói: Đây là túi của mình"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "👫",
+     "audio": "audio/s4.mp3",
+     "say": "Come and play, friend!",
+     "promptVi": "Nói: Đến chơi nào bạn ơi!"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🚲",
+     "audio": "audio/s5.mp3",
+     "say": "I ride my bike.",
+     "promptVi": "Nói: Mình đạp xe đạp"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "👋",
+     "audio": "audio/s6.mp3",
+     "say": "Hi, I'm Pu.",
+     "promptVi": "Nói: Chào, mình là Pu"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "👋",
+     "audio": "audio/s7.mp3",
+     "say": "Bye, Pu.",
+     "promptVi": "Nói: Tạm biệt Pu"
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-ball",
+     "type": "write",
+     "mode": "letters",
+     "word": "ball",
+     "vi": "quả bóng",
+     "img": "⚽",
+     "audio": "audio/w-ball.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-bike",
+     "type": "write",
+     "mode": "letters",
+     "word": "bike",
+     "vi": "xe đạp",
+     "img": "🚲",
+     "audio": "audio/w-bike.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-book",
+     "type": "write",
+     "mode": "letters",
+     "word": "book",
+     "vi": "quyển sách",
+     "img": "📘",
+     "audio": "audio/w-book.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-pen",
+     "type": "write",
+     "mode": "letters",
+     "word": "pen",
+     "vi": "bút mực",
+     "img": "🖊️",
+     "audio": "audio/w-pen.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
     }
    ]
   },
@@ -381,97 +854,296 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "Where's the book?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "choices": [
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
       {
-       "text": "📘"
+       "word": "kite",
+       "img": "🪁",
+       "audio": "audio/w-kite.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the kite!",
+        "audio": "audio/find-the-kite.mp3"
+       }
       },
       {
-       "text": "⚽"
+       "word": "balloon",
+       "img": "🎈",
+       "audio": "audio/w-balloon.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the balloon!",
+        "audio": "audio/find-the-balloon.mp3"
+       }
       },
       {
-       "text": "🚲"
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "Where's the bag?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "choices": [
-      {
-       "text": "🚲"
+       "word": "slide",
+       "img": "🛝",
+       "audio": "audio/w-slide.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the slide!",
+        "audio": "audio/find-the-slide.mp3"
+       }
       },
       {
-       "text": "🎒"
+       "word": "bike",
+       "img": "🚲",
+       "audio": "audio/w-bike.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the bike!",
+        "audio": "audio/find-the-bike.mp3"
+       }
       },
       {
-       "text": "📘"
-      }
-     ],
-     "answer": 1
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "⚽"
-       },
-       "right": "ball",
-       "audio": "audio/w-ball.mp3"
+       "word": "robot",
+       "img": "🤖",
+       "audio": "audio/w-robot.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the robot!",
+        "audio": "audio/find-the-robot.mp3"
+       }
       },
       {
-       "left": {
-        "img": "🚲"
-       },
-       "right": "bike",
-       "audio": "audio/w-bike.mp3"
+       "word": "ball",
+       "img": "⚽",
+       "audio": "audio/w-ball.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the ball!",
+        "audio": "audio/find-the-ball.mp3"
+       }
       },
       {
-       "left": {
-        "img": "📘"
-       },
-       "right": "book",
-       "audio": "audio/w-book.mp3"
+       "word": "crayon",
+       "img": "🖍️",
+       "audio": "audio/w-crayon.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the crayon!",
+        "audio": "audio/find-the-crayon.mp3"
+       }
       },
       {
-       "left": {
-        "img": "🎒"
-       },
-       "right": "bag",
-       "audio": "audio/w-bag.mp3"
+       "word": "bag",
+       "img": "👜",
+       "audio": "audio/w-bag.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the bag!",
+        "audio": "audio/find-the-bag.mp3"
+       }
+      },
+      {
+       "word": "book",
+       "img": "📘",
+       "audio": "audio/w-book.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the book!",
+        "audio": "audio/find-the-book.mp3"
+       }
+      },
+      {
+       "word": "apple",
+       "img": "🍎",
+       "audio": "audio/w-apple.mp3",
+       "x": 255,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the apple!",
+        "audio": "audio/find-the-apple.mp3"
+       }
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-book.mp3",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Pack your bag!",
+     "promptVi": "Soạn đồ bỏ vào túi nào!",
+     "seller": "🧑‍🏫",
+     "basket": "👜",
+     "stall": [
       {
-       "img": "🚲"
+       "word": "ball",
+       "img": "⚽",
+       "audio": "audio/w-ball.mp3"
       },
       {
-       "img": "📘"
+       "word": "kite",
+       "img": "🪁",
+       "audio": "audio/w-kite.mp3"
       },
       {
-       "img": "🎒"
+       "word": "doll",
+       "img": "🪆",
+       "audio": "audio/w-doll.mp3"
+      },
+      {
+       "word": "robot",
+       "img": "🤖",
+       "audio": "audio/w-robot.mp3"
+      },
+      {
+       "word": "book",
+       "img": "📘",
+       "audio": "audio/w-book.mp3"
+      },
+      {
+       "word": "pen",
+       "img": "🖊️",
+       "audio": "audio/w-pen.mp3"
+      },
+      {
+       "word": "pencil",
+       "img": "✏️",
+       "audio": "audio/w-pencil.mp3"
+      },
+      {
+       "word": "ruler",
+       "img": "📏",
+       "audio": "audio/w-ruler.mp3"
+      },
+      {
+       "word": "crayon",
+       "img": "🖍️",
+       "audio": "audio/w-crayon.mp3"
       }
      ],
-     "answer": 1
+     "orders": [
+      {
+       "say": "A book and a pen, please!",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "book",
+        "pen"
+       ]
+      },
+      {
+       "say": "A ball and a kite, please!",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "ball",
+        "kite"
+       ]
+      },
+      {
+       "say": "A ruler, a doll and a robot, please!",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "ruler",
+        "doll",
+        "robot"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Pack your bag!",
+     "promptVi": "Soạn đồ bỏ vào túi nào!",
+     "seller": "🧑‍🏫",
+     "basket": "👜",
+     "stall": [
+      {
+       "word": "balloon",
+       "img": "🎈",
+       "audio": "audio/w-balloon.mp3"
+      },
+      {
+       "word": "scissors",
+       "img": "✂️",
+       "audio": "audio/w-scissors.mp3"
+      },
+      {
+       "word": "banana",
+       "img": "🍌",
+       "audio": "audio/w-banana.mp3"
+      },
+      {
+       "word": "bread",
+       "img": "🍞",
+       "audio": "audio/w-bread.mp3"
+      },
+      {
+       "word": "cookie",
+       "img": "🍪",
+       "audio": "audio/w-cookie.mp3"
+      },
+      {
+       "word": "milk",
+       "img": "🥛",
+       "audio": "audio/w-milk.mp3"
+      },
+      {
+       "word": "juice",
+       "img": "🧃",
+       "audio": "audio/w-juice.mp3"
+      },
+      {
+       "word": "water",
+       "img": "💧",
+       "audio": "audio/w-water.mp3"
+      },
+      {
+       "word": "apple",
+       "img": "🍎",
+       "audio": "audio/w-apple.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "A balloon and scissors, please!",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "balloon",
+        "scissors"
+       ]
+      },
+      {
+       "say": "Milk and a cookie, please!",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "milk",
+        "cookie"
+       ]
+      },
+      {
+       "say": "Bread, juice and water, please!",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "bread",
+        "juice",
+        "water"
+       ]
+      }
+     ]
     }
    ]
   }

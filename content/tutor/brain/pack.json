@@ -1,0 +1,622 @@
+{
+ "id": "tutor-brain",
+ "strand": "B",
+ "level": "g5",
+ "title": "Mr. Mia · word sense",
+ "titleVi": "Thầy Mía · tủ nghĩa từ",
+ "version": "0.2.0",
+ "sources": [
+  "explosion-vectors",
+  "wordfreq",
+  "kokoro-82m"
+ ],
+ "note": "20.000 từ thông dụng × 128 số int8, giúp Thầy Mía đoán từ lạ thuộc chủ đề nào mà không cần mạng. Sinh bằng tools/gen/tutor_vectors.py.",
+ "tts": [
+  {
+   "file": "v/00370044.mp3",
+   "text": "What do you do at the weekend?",
+   "voice": "mia"
+  },
+  {
+   "file": "v/045061aa.mp3",
+   "text": "That word is not in our lesson.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/060ccfed.mp3",
+   "text": "Let's use kind words and talk about happy things.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/0c50946d.mp3",
+   "text": "Because it is fun.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/0cdb9c48.mp3",
+   "text": "Let's talk about something new today.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/0e763758.mp3",
+   "text": "Because it is good for me.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/0e8bde23.mp3",
+   "text": "Be careful with people you do not know.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/119ce868.mp3",
+   "text": "Good word.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/1248e249.mp3",
+   "text": "You are learning, and you are doing well.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/152f19e6.mp3",
+   "text": "Every day.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/1797385b.mp3",
+   "text": "Say this sentence with me!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/1f9a7239.mp3",
+   "text": "Excellent!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/2052db94.mp3",
+   "text": "Let me help you.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/22fd8bc9.mp3",
+   "text": "Talk to someone you love about it.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/23475804.mp3",
+   "text": "That's OK.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/276439ce.mp3",
+   "text": "First, a small warm-up.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/27cb3b23.mp3",
+   "text": "Close!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/27de33ef.mp3",
+   "text": "Let's go on.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/287e3ac0.mp3",
+   "text": "Thank you for telling me.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/28a3c751.mp3",
+   "text": "I am sorry to hear that.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/2a7ffd2e.mp3",
+   "text": "Now, back to you.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/2ce05e4b.mp3",
+   "text": "Listen to the song first.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/30c4179a.mp3",
+   "text": "Listen and guess the activity!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/32fbe358.mp3",
+   "text": "I am Mr. Mia.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/345161ee.mp3",
+   "text": "You can try the story next!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/352d64b5.mp3",
+   "text": "Oh no!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/37be17a1.mp3",
+   "text": "Please tell an adult you trust today.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/3934d6d1.mp3",
+   "text": "Please say it again.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/395824d2.mp3",
+   "text": "Oh, I see!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/3979c528.mp3",
+   "text": "You're welcome!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/39ad913a.mp3",
+   "text": "We say it like this.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/3b01d7aa.mp3",
+   "text": "Next riddle!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/3bd42137.mp3",
+   "text": "OK, no problem.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/3c694558.mp3",
+   "text": "Thank you!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/3c9de0f1.mp3",
+   "text": "Good try!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/3d2d4e0d.mp3",
+   "text": "Tell an adult you trust today.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/3f6a79b6.mp3",
+   "text": "Say one more sentence.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/4355096d.mp3",
+   "text": "You can use the sentences below.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/44fc5ee9.mp3",
+   "text": "Very close.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/46d72f50.mp3",
+   "text": "Goodbye!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/489e4cd4.mp3",
+   "text": "Good start!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/494c1bee.mp3",
+   "text": "I like talking with you, too.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/4a438aba.mp3",
+   "text": "So what do you like doing?",
+   "voice": "mia"
+  },
+  {
+   "file": "v/4e9f3590.mp3",
+   "text": "Yes!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/4edd1041.mp3",
+   "text": "Now YOU ask ME.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/4f9f2cab.mp3",
+   "text": "Hello!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/4fe5641e.mp3",
+   "text": "I can help you.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/5002e5ed.mp3",
+   "text": "Oh, things change!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/52060acb.mp3",
+   "text": "Do you want to play?",
+   "voice": "mia"
+  },
+  {
+   "file": "v/54cd35c9.mp3",
+   "text": "I do it alone.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/555c4581.mp3",
+   "text": "OK, slowly.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/56294978.mp3",
+   "text": "Talk to someone you love today.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/577ab9d6.mp3",
+   "text": "Wear a helmet and go with a careful adult.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/5d689621.mp3",
+   "text": "Sometimes.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/5df04aa4.mp3",
+   "text": "Twice a week.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/5e3705f3.mp3",
+   "text": "Good choice!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/5e610b51.mp3",
+   "text": "Start with.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/62366ffa.mp3",
+   "text": "No.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/64e03a42.mp3",
+   "text": "Very good!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/65bb23f7.mp3",
+   "text": "Please talk to an adult about it.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/663437af.mp3",
+   "text": "OK!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/6a0f1894.mp3",
+   "text": "Good question!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/6c828227.mp3",
+   "text": "I see.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/70e1a36e.mp3",
+   "text": "That is OK.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/712ef2ad.mp3",
+   "text": "Listen carefully.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/72ba176f.mp3",
+   "text": "Almost!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/76122013.mp3",
+   "text": "Hello again!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/816ca2c1.mp3",
+   "text": "One more time.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/8633342a.mp3",
+   "text": "Time for a riddle!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/8d49f005.mp3",
+   "text": "It is OK to feel sad.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/92a848c6.mp3",
+   "text": "We will practice again next time.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/94f54f75.mp3",
+   "text": "No problem!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/9aad9efa.mp3",
+   "text": "Let's try another question.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/9f5c5dc9.mp3",
+   "text": "Let's be kind to people and animals.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/9f7890bc.mp3",
+   "text": "Everyone makes mistakes!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/9fc428b5.mp3",
+   "text": "If you are hurt or sick now, please tell an adult.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/a01f2ca3.mp3",
+   "text": "Which one?",
+   "voice": "mia"
+  },
+  {
+   "file": "v/a23a7248.mp3",
+   "text": "That is not safe for children.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/a42c70e9.mp3",
+   "text": "That is hard.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/a52be289.mp3",
+   "text": "OK, let's go on.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/a8db785e.mp3",
+   "text": "Fun!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/aa094eaf.mp3",
+   "text": "Choose and say it.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/aa443429.mp3",
+   "text": "Always go with an adult.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/aa80b12c.mp3",
+   "text": "You can choose one sentence below and say it.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/ac39f577.mp3",
+   "text": "Water can be dangerous.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/ad19d7f5.mp3",
+   "text": "Try in English!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/b0691cf4.mp3",
+   "text": "Everyone needs a rest.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/b24b7975.mp3",
+   "text": "Now say the full sentence.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/b675af09.mp3",
+   "text": "OK, let's keep talking.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/b6e6a5ff.mp3",
+   "text": "Let's see!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/bb9095e7.mp3",
+   "text": "Sorry, I did not catch that.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/bcab73a3.mp3",
+   "text": "With my family.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/c0274633.mp3",
+   "text": "Not this time.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/c0937316.mp3",
+   "text": "Because it is relaxing!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/c0a55bf7.mp3",
+   "text": "Let's stop here today.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/c1e454a0.mp3",
+   "text": "Please be careful.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/c42b3c60.mp3",
+   "text": "You sang the whole song!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/c6d16dfc.mp3",
+   "text": "With my friends.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/c9032115.mp3",
+   "text": "See you next time.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/cb4d249a.mp3",
+   "text": "Now you ask me a question!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/cf9d3a35.mp3",
+   "text": "Stay safe on the road.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/d02170c4.mp3",
+   "text": "OK, my turn again!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/d2f4b20a.mp3",
+   "text": "How often do you...?",
+   "voice": "mia"
+  },
+  {
+   "file": "v/d3ad3ba8.mp3",
+   "text": "Choose a question below.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/d75a8172.mp3",
+   "text": "Let's talk.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/d77b1271.mp3",
+   "text": "Now listen to my question.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/d8a81d9b.mp3",
+   "text": "Can you say it again?",
+   "voice": "mia"
+  },
+  {
+   "file": "v/da5b2867.mp3",
+   "text": "Then sing after me!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/e365700c.mp3",
+   "text": "It is not your fault.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/e8a1ba84.mp3",
+   "text": "Look it up with your parents later.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/e9285389.mp3",
+   "text": "One more clue.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/eb231cf7.mp3",
+   "text": "Well done!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/ee6f625e.mp3",
+   "text": "Tell me something new.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/ef806761.mp3",
+   "text": "Hmm, listen to one more clue.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/f1c3ecfa.mp3",
+   "text": "Tell me a story.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/f39fc5e1.mp3",
+   "text": "How often, or with who?",
+   "voice": "mia"
+  },
+  {
+   "file": "v/f6875f6a.mp3",
+   "text": "In English.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/f77e01d4.mp3",
+   "text": "Super!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/fb1355ee.mp3",
+   "text": "Great!",
+   "voice": "mia"
+  },
+  {
+   "file": "v/fb290d95.mp3",
+   "text": "Listen again and say it.",
+   "voice": "mia"
+  },
+  {
+   "file": "v/fc760814.mp3",
+   "text": "That is not good for children.",
+   "voice": "mia"
+  }
+ ],
+ "bundle": "v"
+}

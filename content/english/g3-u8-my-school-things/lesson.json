@@ -8,60 +8,212 @@
  "emoji": "✏️",
  "words": [
   {
-   "word": "book",
-   "vi": "quyển sách",
-   "img": "📘",
-   "audio": "audio/w-book.mp3",
-   "tags": []
-  },
-  {
    "word": "pen",
    "vi": "bút mực",
    "img": "🖊️",
    "audio": "audio/w-pen.mp3",
-   "tags": []
+   "tags": [
+    "tools"
+   ]
   },
   {
    "word": "pencil",
    "vi": "bút chì",
    "img": "✏️",
    "audio": "audio/w-pencil.mp3",
-   "tags": []
-  },
-  {
-   "word": "ruler",
-   "vi": "thước kẻ",
-   "img": "📏",
-   "audio": "audio/w-ruler.mp3",
-   "tags": []
+   "tags": [
+    "tools"
+   ]
   },
   {
    "word": "eraser",
    "vi": "cục tẩy",
-   "img": "🧽",
+   "img": "🧼",
    "audio": "audio/w-eraser.mp3",
-   "tags": []
+   "tags": [
+    "tools"
+   ]
+  },
+  {
+   "word": "ruler",
+   "vi": "cái thước",
+   "img": "📏",
+   "audio": "audio/w-ruler.mp3",
+   "tags": [
+    "tools"
+   ]
+  },
+  {
+   "word": "marker",
+   "vi": "bút lông",
+   "img": "🖋️",
+   "audio": "audio/w-marker.mp3",
+   "tags": [
+    "tools"
+   ]
+  },
+  {
+   "word": "scissors",
+   "vi": "cái kéo",
+   "img": "✂️",
+   "audio": "audio/w-scissors.mp3",
+   "tags": [
+    "tools"
+   ]
+  },
+  {
+   "word": "book",
+   "vi": "quyển sách",
+   "img": "📘",
+   "audio": "audio/w-book.mp3",
+   "tags": [
+    "paper"
+   ]
+  },
+  {
+   "word": "dictionary",
+   "vi": "từ điển",
+   "img": "📙",
+   "audio": "audio/w-dictionary.mp3",
+   "tags": [
+    "paper"
+   ]
+  },
+  {
+   "word": "paper",
+   "vi": "tờ giấy",
+   "img": "📄",
+   "audio": "audio/w-paper.mp3",
+   "tags": [
+    "paper"
+   ]
+  },
+  {
+   "word": "folder",
+   "vi": "bìa hồ sơ",
+   "img": "📁",
+   "audio": "audio/w-folder.mp3",
+   "tags": [
+    "paper"
+   ]
+  },
+  {
+   "word": "paper clip",
+   "vi": "cái kẹp giấy",
+   "img": "📎",
+   "audio": "audio/w-paper-clip.mp3",
+   "tags": [
+    "paper"
+   ]
+  },
+  {
+   "word": "clipboard",
+   "vi": "bìa kẹp giấy",
+   "img": "📋",
+   "audio": "audio/w-clipboard.mp3",
+   "tags": [
+    "paper"
+   ]
   },
   {
    "word": "school bag",
    "vi": "cặp sách",
    "img": "🎒",
    "audio": "audio/w-school-bag.mp3",
-   "tags": []
+   "tags": [
+    "bag"
+   ]
   },
   {
    "word": "pencil case",
    "vi": "hộp bút",
    "img": "👝",
    "audio": "audio/w-pencil-case.mp3",
-   "tags": []
+   "tags": [
+    "bag"
+   ]
+  },
+  {
+   "word": "lunch box",
+   "vi": "hộp cơm trưa",
+   "img": "🍱",
+   "audio": "audio/w-lunch-box.mp3",
+   "tags": [
+    "bag"
+   ]
+  },
+  {
+   "word": "umbrella",
+   "vi": "cái ô",
+   "img": "☂️",
+   "audio": "audio/w-umbrella.mp3",
+   "tags": [
+    "bag"
+   ]
+  },
+  {
+   "word": "headphones",
+   "vi": "tai nghe",
+   "img": "🎧",
+   "audio": "audio/w-headphones.mp3",
+   "tags": [
+    "bag"
+   ]
+  },
+  {
+   "word": "magnifying glass",
+   "vi": "kính lúp",
+   "img": "🔍",
+   "audio": "audio/w-magnifying-glass.mp3",
+   "tags": [
+    "bag"
+   ]
+  },
+  {
+   "word": "notebook",
+   "vi": "quyển vở",
+   "img": "📓",
+   "audio": "audio/w-notebook.mp3",
+   "tags": [
+    "sgk"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "tools",
+   "name": "Pens and tools",
+   "vi": "Bút và dụng cụ",
+   "img": "✏️",
+   "audio": "audio/k-pens-and-tools.mp3"
+  },
+  {
+   "id": "paper",
+   "name": "Paper things",
+   "vi": "Giấy và sách",
+   "img": "📘",
+   "audio": "audio/k-paper-things.mp3"
+  },
+  {
+   "id": "bag",
+   "name": "In my bag",
+   "vi": "Trong cặp của em",
+   "img": "🎒",
+   "audio": "audio/k-in-my-bag.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "📗",
+   "audio": "audio/k-in-your-textbook.mp3"
   }
  ],
  "patterns": [
   "I have a ___.",
   "Do you have a ___? – Yes, I do. / No, I don't."
  ],
- "review": "Lúc soạn cặp, bố mẹ hỏi \"Do you have a pencil?\" và con trả lời \"Yes, I do / No, I don't\".",
+ "review": "Lúc soạn cặp, bố mẹ hỏi \"Do you have a pencil?\" và con trả lời \"Yes, I do / No, I don't\". Cho con đếm đồ trong cặp và nói \"I have a ...\".",
  "steps": [
   {
    "kind": "warmup",
@@ -75,6 +227,12 @@
      "Open my school bag, have a look!",
      "Do you have an eraser? Yes, I do!",
      "I have a pencil case, red and blue!"
+    ],
+    "imgs": [
+     "🖊️✏️📏📘",
+     "🎒👀",
+     "🧼",
+     "👝"
     ]
    }
   },
@@ -85,74 +243,11 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-book",
-     "type": "flashcard",
-     "word": "book",
-     "vi": "quyển sách",
-     "img": "📘",
-     "audio": "audio/w-book.mp3"
-    },
-    {
-     "id": "fc-pen",
-     "type": "flashcard",
-     "word": "pen",
-     "vi": "bút mực",
-     "img": "🖊️",
-     "audio": "audio/w-pen.mp3"
-    },
-    {
-     "id": "fc-pencil",
-     "type": "flashcard",
-     "word": "pencil",
-     "vi": "bút chì",
-     "img": "✏️",
-     "audio": "audio/w-pencil.mp3"
-    },
-    {
-     "id": "fc-ruler",
-     "type": "flashcard",
-     "word": "ruler",
-     "vi": "thước kẻ",
-     "img": "📏",
-     "audio": "audio/w-ruler.mp3"
-    },
-    {
-     "id": "fc-eraser",
-     "type": "flashcard",
-     "word": "eraser",
-     "vi": "cục tẩy",
-     "img": "🧽",
-     "audio": "audio/w-eraser.mp3"
-    },
-    {
-     "id": "fc-school-bag",
-     "type": "flashcard",
-     "word": "school bag",
-     "vi": "cặp sách",
-     "img": "🎒",
-     "audio": "audio/w-school-bag.mp3"
-    },
-    {
-     "id": "fc-pencil-case",
-     "type": "flashcard",
-     "word": "pencil case",
-     "vi": "hộp bút",
-     "img": "👝",
-     "audio": "audio/w-pencil-case.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-tools",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
      "pairs": [
-      {
-       "left": {
-        "img": "📘"
-       },
-       "right": "book",
-       "audio": "audio/w-book.mp3"
-      },
       {
        "left": {
         "img": "🖊️"
@@ -169,6 +264,13 @@
       },
       {
        "left": {
+        "img": "🧼"
+       },
+       "right": "eraser",
+       "audio": "audio/w-eraser.mp3"
+      },
+      {
+       "left": {
         "img": "📏"
        },
        "right": "ruler",
@@ -177,39 +279,149 @@
      ]
     },
     {
-     "id": "li-1",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-eraser.mp3",
-     "choices": [
+     "id": "ma-paper",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
       {
-       "img": "🧽"
+       "left": {
+        "img": "📘"
+       },
+       "right": "book",
+       "audio": "audio/w-book.mp3"
       },
       {
-       "img": "✏️"
+       "left": {
+        "img": "📙"
+       },
+       "right": "dictionary",
+       "audio": "audio/w-dictionary.mp3"
       },
       {
-       "img": "📘"
+       "left": {
+        "img": "📄"
+       },
+       "right": "paper",
+       "audio": "audio/w-paper.mp3"
+      },
+      {
+       "left": {
+        "img": "📁"
+       },
+       "right": "folder",
+       "audio": "audio/w-folder.mp3"
       }
-     ],
-     "answer": 0
+     ]
     },
     {
-     "id": "li-2",
+     "id": "ma-bag",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎒"
+       },
+       "right": "school bag",
+       "audio": "audio/w-school-bag.mp3"
+      },
+      {
+       "left": {
+        "img": "👝"
+       },
+       "right": "pencil case",
+       "audio": "audio/w-pencil-case.mp3"
+      },
+      {
+       "left": {
+        "img": "🍱"
+       },
+       "right": "lunch box",
+       "audio": "audio/w-lunch-box.mp3"
+      },
+      {
+       "left": {
+        "img": "☂️"
+       },
+       "right": "umbrella",
+       "audio": "audio/w-umbrella.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-tools",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-school-bag.mp3",
+     "audio": "audio/w-scissors.mp3",
      "choices": [
       {
        "img": "🎒"
       },
       {
-       "img": "📏"
+       "img": "✂️"
       },
       {
-       "img": "✏️"
+       "img": "📓"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-paper",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-clipboard.mp3",
+     "choices": [
+      {
+       "img": "✂️"
+      },
+      {
+       "img": "📋"
+      },
+      {
+       "img": "📄"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-bag",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-headphones.mp3",
+     "choices": [
+      {
+       "img": "👝"
+      },
+      {
+       "img": "🎒"
+      },
+      {
+       "img": "🎧"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-notebook.mp3",
+     "choices": [
+      {
+       "img": "📓"
+      },
+      {
+       "img": "👝"
+      },
+      {
+       "img": "🖋️"
       }
      ],
      "answer": 0
@@ -221,54 +433,210 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky pack their school things before class.",
+    "vi": "Pu và Lucky soạn đồ dùng học tập trước giờ học.",
+    "img": "img/t.webp",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "pu",
-     "text": "Do you have a pencil, Lucky?",
-     "vi": "Lucky có bút chì không?",
+     "text": "Do you have a school bag?",
+     "vi": "Bạn có cặp sách không?",
+     "img": "img/d00.webp",
      "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes, I do. I have a pencil case.",
+     "vi": "Có. Mình có hộp bút.",
+     "img": "img/d01.webp",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Do you have a pen and a pencil?",
+     "vi": "Bạn có bút mực và bút chì không?",
+     "img": "img/d02.webp",
+     "audio": "audio/d3.mp3"
     },
     {
      "who": "sam",
      "text": "Yes, I do. Here you are.",
      "vi": "Có. Của bạn đây.",
-     "audio": "audio/d2.mp3"
+     "img": "🤲🖊️",
+     "audio": "audio/d4.mp3"
     },
     {
      "who": "pu",
      "text": "Thank you! Do you have an eraser?",
      "vi": "Cảm ơn! Bạn có cục tẩy không?",
-     "audio": "audio/d3.mp3"
+     "img": "img/d04.webp",
+     "audio": "audio/d5.mp3"
     },
     {
      "who": "sam",
-     "text": "No, I don't.",
-     "vi": "Không, mình không có.",
-     "audio": "audio/d4.mp3"
+     "text": "No, I don't. Do you have a ruler?",
+     "vi": "Mình không có. Bạn có cái thước không?",
+     "img": "📏",
+     "audio": "audio/d6.mp3"
     },
     {
      "who": "pu",
-     "text": "That's OK. I have a ruler.",
-     "vi": "Không sao. Mình có thước kẻ.",
-     "audio": "audio/d5.mp3"
+     "text": "Yes, I do. I have a marker, too.",
+     "vi": "Có. Mình cũng có bút lông.",
+     "img": "img/d06.webp",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Great! I have scissors and paper.",
+     "vi": "Tuyệt! Mình có kéo và giấy.",
+     "img": "img/d07.webp",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Do you have a book or a dictionary?",
+     "vi": "Bạn có sách hay từ điển không?",
+     "img": "📘📙",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I have a dictionary. Look!",
+     "vi": "Mình có từ điển. Nhìn nè!",
+     "img": "📙",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Do you have a folder?",
+     "vi": "Bạn có bìa hồ sơ không?",
+     "img": "img/d10.webp",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes, I do. I have a paper clip, too.",
+     "vi": "Có. Mình cũng có kẹp giấy.",
+     "img": "📁📎",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Lunch time! Do you have a lunch box?",
+     "vi": "Đến giờ ăn trưa! Bạn có hộp cơm không?",
+     "img": "img/d12.webp",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes, I do. I have an umbrella, too.",
+     "vi": "Có. Mình cũng có cái ô.",
+     "img": "img/d13.webp",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
     {
-     "id": "or-1",
-     "type": "order",
-     "prompt": "Put the words in order.",
-     "promptVi": "Xếp từ thành câu.",
-     "words": [
-      "I",
-      "have",
-      "a",
-      "new",
-      "pen."
-     ]
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "📄"
+      },
+      {
+       "img": "📋"
+      },
+      {
+       "img": "📁"
+      }
+     ],
+     "answer": 1
     },
     {
-     "id": "or-2",
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🔍"
+      },
+      {
+       "img": "☂️"
+      },
+      {
+       "img": "🎧"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🎧"
+      },
+      {
+       "img": "🔍"
+      },
+      {
+       "img": "📏"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "✏️"
+      },
+      {
+       "img": "🖊️"
+      },
+      {
+       "img": "🖋️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "👝"
+      },
+      {
+       "img": "🎒"
+      },
+      {
+       "img": "🍱"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "or-1",
      "type": "order",
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
@@ -277,7 +645,30 @@
       "you",
       "have",
       "a",
-      "ruler?"
+      "clipboard?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "have",
+      "a",
+      "folder."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "I",
+      "have",
+      "headphones."
      ]
     },
     {
@@ -285,7 +676,7 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🧽",
+     "img": "🧼",
      "sentence": "Do you have ___ eraser?",
      "choices": [
       "a",
@@ -298,11 +689,24 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🎒",
-     "sentence": "I have a school ___.",
+     "img": "📁",
+     "sentence": "I put my papers in a ___.",
      "choices": [
-      "bag",
-      "book"
+      "folder",
+      "scissors"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🖊️",
+     "sentence": "Yes, I ___. I have a pen.",
+     "choices": [
+      "do",
+      "am"
      ],
      "answer": 0
     }
@@ -323,15 +727,15 @@
      "audio": "audio/p-pen.mp3",
      "choices": [
       {
-       "img": "📘",
-       "text": "book"
-      },
-      {
        "img": "🖊️",
        "text": "pen"
+      },
+      {
+       "img": "📘",
+       "text": "book"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-2",
@@ -356,15 +760,15 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-book.mp3",
+     "audio": "audio/p-bag.mp3",
      "choices": [
       {
        "img": "🖊️",
        "text": "pen"
       },
       {
-       "img": "📘",
-       "text": "book"
+       "img": "🎒",
+       "text": "bag"
       }
      ],
      "answer": 1
@@ -374,27 +778,27 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-bag.mp3",
+     "audio": "audio/p-blue.mp3",
      "choices": [
-      {
-       "img": "🎒",
-       "text": "bag"
-      },
       {
        "img": "✏️",
        "text": "pencil"
+      },
+      {
+       "img": "🔵",
+       "text": "blue"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
      "type": "speak",
      "prompt": "Listen and say.",
      "promptVi": "Nghe rồi nói theo.",
-     "img": "🩷",
-     "audio": "audio/p-pink.mp3",
-     "say": "pink"
+     "img": "🐷",
+     "audio": "audio/p-pig.mp3",
+     "say": "pig"
     },
     {
      "id": "ph-6",
@@ -416,34 +820,545 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "✏️",
+     "img": "🔍",
      "audio": "audio/s1.mp3",
-     "say": "I have a pencil.",
-     "promptVi": "Nói: Mình có bút chì"
+     "say": "Do you have a magnifying glass?",
+     "promptVi": "Hỏi: Bạn có kính lúp không?"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "📏",
+     "img": "🔍🎒",
      "audio": "audio/s2.mp3",
-     "say": "Do you have a ruler?",
-     "promptVi": "Hỏi: Bạn có thước không?"
+     "say": "Yes, I do. It's in my bag.",
+     "promptVi": "Trả lời: Có. Nó ở trong cặp mình"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "👍",
+     "img": "✂️🖊️",
      "audio": "audio/s3.mp3",
-     "say": "Yes, I do.",
-     "promptVi": "Trả lời: Có"
+     "say": "I have scissors and a pen.",
+     "promptVi": "Nói: Mình có kéo và bút mực"
     },
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "🤲",
+     "img": "🍱",
      "audio": "audio/s4.mp3",
-     "say": "Here you are.",
-     "promptVi": "Nói khi đưa đồ: Của bạn đây"
+     "say": "I don't have a lunch box.",
+     "promptVi": "Nói: Mình không có hộp cơm"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "📙",
+     "audio": "audio/s5.mp3",
+     "say": "Here is my dictionary.",
+     "promptVi": "Nói: Từ điển của mình đây"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "📎📋",
+     "audio": "audio/s6.mp3",
+     "say": "I have a paper clip and a clipboard.",
+     "promptVi": "Nói: Mình có kẹp giấy và bìa kẹp giấy"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What's in your school bag?",
+     "promptVi": "Trong cặp bạn có gì?",
+     "say": "I have a book.",
+     "accept": [
+      "I have a pencil case.",
+      "I have a folder.",
+      "I have a lunch box.",
+      "I have a ruler."
+     ],
+     "frame": "I have a ___.",
+     "bank": [
+      "book",
+      "pencil case",
+      "folder",
+      "lunch box",
+      "ruler"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What's in your pencil case?",
+     "promptVi": "Trong hộp bút của bạn có gì?",
+     "say": "I have a pen.",
+     "accept": [
+      "I have a pencil.",
+      "I have a ruler.",
+      "I have a marker.",
+      "I have a paper clip."
+     ],
+     "frame": "I have a ___.",
+     "bank": [
+      "pen",
+      "pencil",
+      "ruler",
+      "marker",
+      "paper clip"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Ha and Jack",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Jack, do you have a ruler?",
+       "vi": "Jack ơi, bạn có thước không?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "Yes, I do, Ha. Here you are.",
+       "vi": "Có, Ha. Đây này.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Thank you! Do you have an eraser?",
+       "vi": "Cảm ơn! Bạn có tẩy không?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "No, I don't. I have a marker.",
+       "vi": "Không có. Mình có bút lông.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "Jack, is that your school bag?",
+       "vi": "Jack ơi, kia là cặp của bạn à?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Yes, it is, Ha. It has a book.",
+       "vi": "Đúng rồi, Ha. Trong đó có sách.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What does Ha ask for first?",
+     "promptVi": "Đầu tiên Ha hỏi đồ gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A pen"
+      },
+      {
+       "text": "A ruler"
+      },
+      {
+       "text": "A folder"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What doesn't Jack have?",
+     "promptVi": "Jack không có gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "An eraser"
+      },
+      {
+       "text": "A marker"
+      },
+      {
+       "text": "A ruler"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is in Jack's bag?",
+     "promptVi": "Trong cặp Jack có gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "An umbrella"
+      },
+      {
+       "text": "A lunch box"
+      },
+      {
+       "text": "A book"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Lucy's school bag",
+     "img": "🎒",
+     "sentences": [
+      {
+       "text": "Hello, I'm Lucy.",
+       "vi": "Xin chào, mình là Lucy.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I have a new school bag.",
+       "vi": "Mình có một cái cặp sách mới.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I have a pencil case and two books.",
+       "vi": "Mình có một hộp bút và hai quyển sách.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I have a pen and a ruler.",
+       "vi": "Mình có một bút mực và một cái thước.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "I don't have an eraser.",
+       "vi": "Mình không có cục tẩy.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My umbrella is in my bag, too.",
+       "vi": "Cái ô của mình cũng ở trong cặp.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Lucy.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have a new school bag.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have a pencil case and two books.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I have a pen and a ruler.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I don't have an eraser.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My umbrella is in my bag, too.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "How many books does Lucy have?",
+     "promptVi": "Lucy có mấy quyển sách?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Lucy. I have a new school bag. I have a pencil case and two books. I have a pen and a ruler. I don't have an eraser. My umbrella is in my bag, too.",
+     "choices": [
+      {
+       "text": "one"
+      },
+      {
+       "text": "three"
+      },
+      {
+       "text": "two"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What doesn't Lucy have?",
+     "promptVi": "Lucy không có gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Lucy. I have a new school bag. I have a pencil case and two books. I have a pen and a ruler. I don't have an eraser. My umbrella is in my bag, too.",
+     "choices": [
+      {
+       "text": "An eraser"
+      },
+      {
+       "text": "A ruler"
+      },
+      {
+       "text": "A pen"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Where is the umbrella?",
+     "promptVi": "Cái ô ở đâu?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Lucy. I have a new school bag. I have a pencil case and two books. I have a pen and a ruler. I don't have an eraser. My umbrella is in my bag, too.",
+     "choices": [
+      {
+       "text": "In the pencil case"
+      },
+      {
+       "text": "In her bag"
+      },
+      {
+       "text": "In the lunch box"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-pen",
+     "type": "write",
+     "mode": "letters",
+     "word": "pen",
+     "vi": "bút mực",
+     "img": "🖊️",
+     "audio": "audio/w-pen.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-ruler",
+     "type": "write",
+     "mode": "letters",
+     "word": "ruler",
+     "vi": "cái thước",
+     "img": "📏",
+     "audio": "audio/w-ruler.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-book",
+     "type": "write",
+     "mode": "letters",
+     "word": "book",
+     "vi": "quyển sách",
+     "img": "📘",
+     "audio": "audio/w-book.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-paper",
+     "type": "write",
+     "mode": "type",
+     "word": "paper",
+     "vi": "tờ giấy",
+     "img": "📄",
+     "audio": "audio/w-paper.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-folder",
+     "type": "write",
+     "mode": "type",
+     "word": "folder",
+     "vi": "bìa hồ sơ",
+     "img": "📁",
+     "audio": "audio/w-folder.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-pencil",
+     "type": "write",
+     "mode": "type",
+     "word": "pencil",
+     "vi": "bút chì",
+     "img": "✏️",
+     "audio": "audio/w-pencil.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "umbrella",
+     "vi": "cái ô",
+     "img": "☂️",
+     "frame": "I have an ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "scissors",
+     "vi": "cái kéo",
+     "img": "✂️",
+     "frame": "I cut paper with ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "clipboard",
+     "vi": "bìa kẹp giấy",
+     "img": "📋",
+     "frame": "I have a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "pen",
+     "vi": "Mình có một ...",
+     "frame": "I have a ___.",
+     "accept": [
+      "pen",
+      "pencil",
+      "ruler",
+      "marker",
+      "book",
+      "school bag"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "dictionary",
+     "vi": "Mình không có ...",
+     "frame": "I don't have a ___.",
+     "accept": [
+      "dictionary",
+      "clipboard",
+      "lunch box",
+      "magnifying glass",
+      "paper clip"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "scissors",
+     "vi": "Trong cặp mình có ...",
+     "frame": "I have ___ in my bag.",
+     "accept": [
+      "scissors",
+      "paper",
+      "headphones",
+      "two books",
+      "three pens"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -454,93 +1369,296 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "Do you have a pen?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "🖊️",
-     "choices": [
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
       {
-       "text": "Yes, I do."
+       "word": "pen",
+       "img": "🖊️",
+       "audio": "audio/w-pen.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the pen!",
+        "audio": "audio/find-the-pen.mp3"
+       }
       },
       {
-       "text": "No, I don't."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "Do you have a book?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "📏",
-     "choices": [
-      {
-       "text": "Yes, I do."
+       "word": "pencil",
+       "img": "✏️",
+       "audio": "audio/w-pencil.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the pencil!",
+        "audio": "audio/find-the-pencil.mp3"
+       }
       },
       {
-       "text": "No, I don't."
-      }
-     ],
-     "answer": 1
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "🧽"
-       },
-       "right": "eraser",
-       "audio": "audio/w-eraser.mp3"
+       "word": "ruler",
+       "img": "📏",
+       "audio": "audio/w-ruler.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the ruler!",
+        "audio": "audio/find-the-ruler.mp3"
+       }
       },
       {
-       "left": {
-        "img": "🎒"
-       },
-       "right": "school bag",
-       "audio": "audio/w-school-bag.mp3"
+       "word": "scissors",
+       "img": "✂️",
+       "audio": "audio/w-scissors.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the scissors!",
+        "audio": "audio/find-the-scissors.mp3"
+       }
       },
       {
-       "left": {
-        "img": "👝"
-       },
-       "right": "pencil case",
-       "audio": "audio/w-pencil-case.mp3"
+       "word": "book",
+       "img": "📘",
+       "audio": "audio/w-book.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the book!",
+        "audio": "audio/find-the-book.mp3"
+       }
       },
       {
-       "left": {
-        "img": "📘"
-       },
-       "right": "book",
-       "audio": "audio/w-book.mp3"
+       "word": "folder",
+       "img": "📁",
+       "audio": "audio/w-folder.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the folder!",
+        "audio": "audio/find-the-folder.mp3"
+       }
+      },
+      {
+       "word": "school bag",
+       "img": "🎒",
+       "audio": "audio/w-school-bag.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the school bag!",
+        "audio": "audio/find-the-school-bag.mp3"
+       }
+      },
+      {
+       "word": "lunch box",
+       "img": "🍱",
+       "audio": "audio/w-lunch-box.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the lunch box!",
+        "audio": "audio/find-the-lunch-box.mp3"
+       }
+      },
+      {
+       "word": "umbrella",
+       "img": "☂️",
+       "audio": "audio/w-umbrella.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the umbrella!",
+        "audio": "audio/find-the-umbrella.mp3"
+       }
+      },
+      {
+       "word": "headphones",
+       "img": "🎧",
+       "audio": "audio/w-headphones.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the headphones!",
+        "audio": "audio/find-the-headphones.mp3"
+       }
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-pencil.mp3",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Lost and found!",
+     "promptVi": "Nghe tả đồ bị mất rồi chạm đúng đồ bỏ vào hộp đồ thất lạc!",
+     "seller": "🧑‍💼",
+     "basket": "📦",
+     "stall": [
       {
-       "img": "✏️"
+       "word": "pen",
+       "img": "🖊️",
+       "audio": "audio/w-pen.mp3"
       },
       {
-       "img": "👝"
+       "word": "pencil",
+       "img": "✏️",
+       "audio": "audio/w-pencil.mp3"
       },
       {
-       "img": "🧽"
+       "word": "eraser",
+       "img": "🧼",
+       "audio": "audio/w-eraser.mp3"
+      },
+      {
+       "word": "ruler",
+       "img": "📏",
+       "audio": "audio/w-ruler.mp3"
+      },
+      {
+       "word": "marker",
+       "img": "🖋️",
+       "audio": "audio/w-marker.mp3"
+      },
+      {
+       "word": "scissors",
+       "img": "✂️",
+       "audio": "audio/w-scissors.mp3"
+      },
+      {
+       "word": "book",
+       "img": "📘",
+       "audio": "audio/w-book.mp3"
+      },
+      {
+       "word": "dictionary",
+       "img": "📙",
+       "audio": "audio/w-dictionary.mp3"
+      },
+      {
+       "word": "paper",
+       "img": "📄",
+       "audio": "audio/w-paper.mp3"
       }
      ],
-     "answer": 0
+     "orders": [
+      {
+       "say": "I lost my pen and my ruler.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "pen",
+        "ruler"
+       ]
+      },
+      {
+       "say": "Do you have an eraser and a pencil?",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "eraser",
+        "pencil"
+       ]
+      },
+      {
+       "say": "My book, dictionary and scissors are lost.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "book",
+        "dictionary",
+        "scissors"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Lost and found!",
+     "promptVi": "Nghe tả đồ bị mất rồi chạm đúng đồ bỏ vào hộp đồ thất lạc!",
+     "seller": "🧑‍💼",
+     "basket": "📦",
+     "stall": [
+      {
+       "word": "folder",
+       "img": "📁",
+       "audio": "audio/w-folder.mp3"
+      },
+      {
+       "word": "paper clip",
+       "img": "📎",
+       "audio": "audio/w-paper-clip.mp3"
+      },
+      {
+       "word": "clipboard",
+       "img": "📋",
+       "audio": "audio/w-clipboard.mp3"
+      },
+      {
+       "word": "school bag",
+       "img": "🎒",
+       "audio": "audio/w-school-bag.mp3"
+      },
+      {
+       "word": "pencil case",
+       "img": "👝",
+       "audio": "audio/w-pencil-case.mp3"
+      },
+      {
+       "word": "lunch box",
+       "img": "🍱",
+       "audio": "audio/w-lunch-box.mp3"
+      },
+      {
+       "word": "umbrella",
+       "img": "☂️",
+       "audio": "audio/w-umbrella.mp3"
+      },
+      {
+       "word": "headphones",
+       "img": "🎧",
+       "audio": "audio/w-headphones.mp3"
+      },
+      {
+       "word": "magnifying glass",
+       "img": "🔍",
+       "audio": "audio/w-magnifying-glass.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "I lost my school bag and my umbrella.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "school bag",
+        "umbrella"
+       ]
+      },
+      {
+       "say": "Do you have a folder and a clipboard?",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "folder",
+        "clipboard"
+       ]
+      },
+      {
+       "say": "I lost my lunch box, pencil case and headphones.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "lunch box",
+        "pencil case",
+        "headphones"
+       ]
+      }
+     ]
     }
    ]
   }

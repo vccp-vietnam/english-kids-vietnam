@@ -5,7 +5,7 @@ import { ConsentAsk, ConsentSwitch, FeedbackTab } from '../m16-insights';
 import { GiftsParent } from '../m17-gifts/parent';
 import { TUTOR_URL } from '../m18-tutor';
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { updateSettings, setFlag, APP_VERSION } from '../../core';
+import { updateSettings, setFlag } from '../../core';
 import { useSettings, useFlag } from '../../core/preact';
 import { listProgress, type Progress } from '../m06-games';
 import { ProfileEditor, useChildren } from '../m07-profiles';
@@ -14,7 +14,7 @@ import { getRewards, BADGES, type Rewards } from '../m08-map';
 import { listCards, stats as vstats } from '../m12-vocab';
 import { STORIES } from '../m15-library/stories.gen';
 import { changePin, changeQuestion, regenerateRecovery, SECURITY_QUESTIONS, isValidPin } from '../m05-setup';
-import { weekReport, skills, weakLessons, tips, SKILL_VI, WHATS_NEW, ymd, type Week, type Skills } from './log';
+import { weekReport, skills, weakLessons, tips, SKILL_VI, ymd, type Week, type Skills } from './log';
 import { downloadBackup, restoreFromText, daysSince } from './backup';
 import { SendTransfer, ReceiveTransfer, WipeDevice } from './transfer-ui';
 import './book.css';
@@ -24,6 +24,7 @@ const DOW = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
 export function lessonName(id: string): string {
   let m;
   if ((m = id.match(/^g(\d)-review(\d)/))) return `Tiếng Anh lớp ${m[1]} · Review ${m[2]}`;
+  if ((m = id.match(/^g(\d)-test(\d)/))) return `Tiếng Anh lớp ${m[1]} · Kiểm tra ${m[2]}`;
   if ((m = id.match(/^g(\d)-u(\d+)/))) return `Tiếng Anh lớp ${m[1]} · Unit ${m[2]}`;
   if ((m = id.match(/^m-(k|g\d)-(.+)/))) return `Toán ${m[1] === 'k' ? 'Mầm non' : 'lớp ' + m[1].slice(1)} · ${m[2]}`;
   if ((m = id.match(/^k-(.+)/))) return `Mầm non · ${m[1]}`;
@@ -231,32 +232,17 @@ function MoveTab() {
       {recv ? <ReceiveTransfer replaceWarning onDone={() => restartApp()} />
         : <section class="bk-card"><h3>📥 Nhận dữ liệu từ máy khác</h3><p>Máy này sẽ nhận dữ liệu của máy khác (thay dữ liệu hiện có).</p><button class="bk-btn ghost" onClick={() => setRecv(true)}>Nhận dữ liệu vào máy này</button></section>}
       <WipeDevice onDone={() => restartApp('#/')} />
-      <p class="bk-muted" style={{ fontSize: '13px' }}>Đồng bộ tự động qua đám mây sẽ có ở bản sau.</p>
+      <p class="bk-muted" style={{ fontSize: '14px' }}>Đồng bộ tự động qua đám mây sẽ có ở bản sau.</p>
     </>
   );
 }
 
-function NewsTab() {
-  useEffect(() => { updateSettings({ whatsNewSeen: APP_VERSION }); }, []);
-  return (
-    <>
-      {WHATS_NEW.map((n) => (
-        <section class="bk-card">
-          <h3>Bản {n.version} · {n.date}</h3>
-          <ul>{n.items.map((i) => <li>{i}</li>)}</ul>
-        </section>
-      ))}
-    </>
-  );
-}
-
-export function hasNews(seen: string) { return seen !== APP_VERSION; }
 
 /** Sổ liên lạc. Gọi sau khi đã qua cổng PIN (M5). */
 export function ParentBook(p: { onExit: () => void; day?: string }) {
   const kids = useChildren();
   const s = useSettings();
-  const [tab, setTab] = useState<'kids' | 'settings' | 'move' | 'backup' | 'news' | 'feedback' | 'gifts' | 'share'>('kids');
+  const [tab, setTab] = useState<'kids' | 'settings' | 'move' | 'backup' | 'feedback' | 'gifts' | 'share'>('kids');
   const [kid, setKid] = useState<string | null>(null);
   const cur = kids?.find((c) => c.id === kid) ?? kids?.[0];
   return (
@@ -271,7 +257,6 @@ export function ParentBook(p: { onExit: () => void; day?: string }) {
         <button class={tab === 'settings' ? 'on' : ''} onClick={() => setTab('settings')}>Cài đặt</button>
         <button class={tab === 'move' ? 'on' : ''} onClick={() => setTab('move')}>Chuyển máy</button>
         <button class={tab === 'backup' ? 'on' : ''} onClick={() => setTab('backup')}>Sao lưu{daysSince(s.lastBackupAt) == null && <i class="dot" />}</button>
-        <button class={tab === 'news' ? 'on' : ''} onClick={() => setTab('news')}>Có gì mới{hasNews(s.whatsNewSeen) && <i class="dot" />}</button>
         <button class={tab === 'feedback' ? 'on' : ''} onClick={() => setTab('feedback')}>Góp ý</button>
         <button class={tab === 'share' ? 'on' : ''} onClick={() => setTab('share')}>Chia sẻ app</button>
       </nav>
@@ -290,7 +275,6 @@ export function ParentBook(p: { onExit: () => void; day?: string }) {
         {tab === 'settings' && <SettingsTab />}
         {tab === 'move' && <MoveTab />}
         {tab === 'backup' && <BackupTab />}
-        {tab === 'news' && <NewsTab />}
         {tab === 'feedback' && <FeedbackTab />}
         {tab === 'share' && <ShareCard />}
         <CopyrightNote light />

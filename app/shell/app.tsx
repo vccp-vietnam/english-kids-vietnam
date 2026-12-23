@@ -1,4 +1,5 @@
 /** M14 · Ghép: app hoàn chỉnh. Thiết lập → chọn hồ sơ → bản đồ → các mảng học; Sổ liên lạc sau cổng PIN. */
+import { Hello } from '../modules/m19-cheer/greeting';
 import '../security/guard';
 import { render } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
@@ -15,16 +16,17 @@ import { isSetUp, SetupWizard, PinGate } from '../modules/m05-setup';
 import { ProfilePicker, ProfileEditor, Placement, getChild, currentChildId, selectChild, type Child } from '../modules/m07-profiles';
 import { WorldMap, startRewards } from '../modules/m08-map';
 import { KinderVillage, KinderLesson, KinderListen } from '../modules/m09-kinder';
-import { LessonPlayer, UnitList, ReviewPlayer } from '../modules/m10-unit';
+import { LessonPlayer, UnitList, ReviewPlayer, ExamPlayer } from '../modules/m10-unit';
 import { MathIsland } from '../modules/m11-math';
 import { Library, StoryReader } from '../modules/m15-library';
 import { VocabBook, DailyReview, startVocab } from '../modules/m12-vocab';
 import { ParentBook, startLog, ReceiveTransfer, restartApp } from '../modules/m13-parent';
 import '../modules/m13-parent/book.css';
 import { startInsights } from '../modules/m16-insights';
-import { GiftRoom, GiftButton, startGifts } from '../modules/m17-gifts';
+import { GiftRoom, startGifts } from '../modules/m17-gifts';
 import { AskMia } from '../modules/m18-tutor';
-import { Labs } from './labs';
+import { PhonicsCorner, PhonicsLesson, PhonicsGate } from '../modules/m19-phonics';
+import { HomeDock } from './home-dock';
 import { About } from './about';
 import { SharePage } from './share';
 import { CopyrightNote, NotOriginalBanner } from './copyright';
@@ -34,7 +36,7 @@ import { OpenInBrowser, InAppBanner, IconTip } from './open-browser';
 import { usedToday, addUsed, grantExtra, overLimit } from './time';
 
 const base = import.meta.env.BASE_URL;
-const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/english/:grade', '/lesson/:pack', '/review/:grade/:k', '/math', '/library', '/library/:id', '/words', '/words/review', '/gifts', '/parent', '/labs', '/about', '/install', '/receive', '/share'];
+const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/phonics', '/phonics/:pack/:what', '/english/:grade', '/lesson/:pack', '/review/:grade/:k', '/exam/:grade/:k', '/math', '/library', '/library/:id', '/words', '/words/review', '/gifts', '/parent', '/about', '/install', '/receive', '/share'];
 ROUTES.forEach((r) => addRoute(r, null, 'm14'));
 
 /** Cổng PIN mở 5 phút cho mỗi lần vào Sổ liên lạc. */
@@ -90,7 +92,7 @@ function App(p: { info: CoreInfo }) {
     if (setUp && path === '/receive') return navigate('/parent', true);
     if (setUp && (path === '/' || path === '/setup')) return navigate(child ? '/map' : '/who', true);
     // Mở lại app (biểu tượng, tab cũ): luôn bắt đầu từ bản đồ, không nhảy thẳng vào bài đang dở.
-    if (setUp && !launched && !['/labs', '/about', '/install', '/parent', '/share'].includes(path)) navigate(child ? '/map' : '/who', true);
+    if (setUp && !launched && !['/about', '/install', '/parent', '/share'].includes(path)) navigate(child ? '/map' : '/who', true);
     launched = true;
   }, [setUp, child, path]);
   if (setUp === null || child === undefined) return <div class="scr"><p class="muted">Loading…</p></div>;
@@ -100,7 +102,7 @@ function App(p: { info: CoreInfo }) {
   const go = (to: string) => navigate(to);
   const pick = (c: Child) => { selectChild(c.id); setChild(c); go('/map'); };
   const needChild = (el: (c: Child) => any) => (child ? el(child) : (navigate('/who', true), null));
-  const kidArea = !['/receive', '/install', '/about', '/share', '/setup', '/who', '/add', '/parent', '/labs', '/place/:id'].includes(path);
+  const kidArea = !['/receive', '/install', '/about', '/share', '/setup', '/who', '/add', '/parent', '/place/:id'].includes(path);
   if (child && kidArea && overLimit(used, s.screenLimitMin)) return <Rest child={child} onMore={() => { grantExtra(child.id, 15, p.info.beta); setUsed(usedToday(child.id, p.info.beta)); }} />;
 
   switch (path) {
@@ -146,21 +148,25 @@ function App(p: { info: CoreInfo }) {
       return needChild((c) => (
         <div class="map-scr">
           <WorldMap child={c} onIsland={(d) => go(d.route)} onSwitch={() => go('/who')} />
-          <div class="dock">
-            <button class="btn star round" aria-label="Sổ từ vựng" onClick={() => go('/words')}>📒</button>
-            <GiftButton child={c} onOpen={() => go('/gifts')} />
-          </div>
+          <HomeDock child={c} onGo={go} />
           <InstallNudge floating onGuide={() => go('/install')} />
+          <Hello child={c} onGo={go} />
         </div>
       ));
+    case '/phonics':
+      return needChild((c) => <PhonicsCorner child={c} onBack={() => go('/map')} onOpen={(pack, what) => go(`/phonics/${pack}/${what}`)} />);
+    case '/phonics/:pack/:what':
+      return needChild((c) => <PhonicsLesson child={c} packId={prm.pack} what={prm.what} onExit={() => back('/phonics')} />);
     case '/kinder':
       return needChild((c) => <KinderVillage child={c} onBack={() => go('/map')} onOpen={(pack, mode) => go(`/kinder/${pack}/${mode}`)} />);
     case '/kinder/:pack/:mode':
-      return needChild((c) => (prm.mode === 'listen' ? <KinderListen child={c} packId={prm.pack} onExit={() => back('/kinder')} /> : <><KinderLesson child={c} packId={prm.pack} onExit={() => back('/kinder')} /><AskMia pack={prm.pack} /></>));
+      return needChild((c) => (prm.mode === 'listen' ? <KinderListen child={c} packId={prm.pack} onExit={() => back('/kinder')} /> : <PhonicsGate child={c} onBack={() => back('/kinder')}><KinderLesson child={c} packId={prm.pack} onExit={() => back('/kinder')} /><AskMia pack={prm.pack} /></PhonicsGate>));
     case '/english/:grade':
       return needChild((c) => <UnitList child={c} grade={prm.grade as any} onBack={() => go('/map')} onOpen={(pack) => go(`/lesson/${pack}`)} />);
     case '/lesson/:pack':
-      return needChild((c) => <><LessonPlayer child={c} packId={prm.pack} onExit={() => back('/map')} /><AskMia pack={prm.pack} /></>);
+      return needChild((c) => (/^g[12]-/.test(prm.pack) ? <PhonicsGate child={c} onBack={() => back('/map')}><LessonPlayer child={c} packId={prm.pack} onExit={() => back('/map')} /><AskMia pack={prm.pack} /></PhonicsGate> : <><LessonPlayer child={c} packId={prm.pack} onExit={() => back('/map')} /><AskMia pack={prm.pack} /></>));
+    case '/exam/:grade/:k':
+      return needChild((c) => <ExamPlayer child={c} grade={prm.grade as any} k={+prm.k} onExit={() => back(`/english/${prm.grade}`)} />);
     case '/review/:grade/:k':
       return needChild((c) => <ReviewPlayer child={c} grade={prm.grade as any} k={+prm.k} onExit={() => back(`/english/${prm.grade}`)} />);
     case '/math':
@@ -179,8 +185,6 @@ function App(p: { info: CoreInfo }) {
       return Date.now() < parentUntil
         ? <ParentBook onExit={() => { parentUntil = 0; go(child ? '/map' : '/who'); }} />
         : <div class="scr"><PinGate onUnlock={() => { parentUntil = Date.now() + 30 * 60_000; force((x) => x + 1); }} onCancel={() => back('/who')} /></div>;
-    case '/labs':
-      return <Labs />;
     default:
       return <div class="scr"><p>Không tìm thấy trang.</p><button class="btn" onClick={() => go('/')}>Về trang đầu</button></div>;
   }
@@ -202,5 +206,6 @@ function InAppBannerWhenSetUp() {
   // Tắt màn hình không đổi màn hình nên bài nghe nền vẫn phát tiếp.
   on('route:changed', () => stopAll());
   if (import.meta.env.PROD) registerOffline();
+  if (/Android/.test(navigator.userAgent)) document.documentElement.classList.add('android'); // máy cũ thiếu emoji mới: dùng phông kèm app (ui/emoji.css)
   render(<><NotOriginalBanner />{isEmbedded() && <InAppBannerWhenSetUp />}<App info={info} /></>, document.getElementById('app')!);
 })();

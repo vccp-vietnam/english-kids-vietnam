@@ -1,0 +1,345 @@
+{
+ "id": "g4-test3",
+ "grade": "g4",
+ "k": 3,
+ "units": "11–15",
+ "parts": [
+  {
+   "key": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "t-l1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🧑‍⚕️"
+      },
+      {
+       "img": "🧑‍🚒"
+      },
+      {
+       "img": "👮"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "👧"
+      },
+      {
+       "img": "👦"
+      },
+      {
+       "img": "👴"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-l3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🧹"
+      },
+      {
+       "img": "🍳"
+      },
+      {
+       "img": "🌷"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-l4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🛒"
+      },
+      {
+       "img": "🎣"
+      },
+      {
+       "img": "🎬"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-l5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe rồi chọn hình đúng (được nghe lại 1 lần).",
+     "replays": 1,
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🚗"
+      },
+      {
+       "img": "🌾"
+      },
+      {
+       "img": "⛵"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc",
+   "activities": [
+    {
+     "id": "t-r1",
+     "type": "choice",
+     "prompt": "Where does the family live?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r1.mp3",
+     "passage": "My family lives in a flat. My mother is a nurse. She works in a hospital. My father is tall and slim. In the morning, I clean the floor. On Sundays, we go to the park.",
+     "choices": [
+      {
+       "text": "in a villa"
+      },
+      {
+       "text": "in a village house"
+      },
+      {
+       "text": "in a flat"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r2",
+     "type": "choice",
+     "prompt": "Where does the mother work?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r2.mp3",
+     "passage": "My family lives in a flat. My mother is a nurse. She works in a hospital. My father is tall and slim. In the morning, I clean the floor. On Sundays, we go to the park.",
+     "choices": [
+      {
+       "text": "in a hospital"
+      },
+      {
+       "text": "in a school"
+      },
+      {
+       "text": "on a farm"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-r3",
+     "type": "choice",
+     "prompt": "What does the father look like?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r3.mp3",
+     "passage": "My family lives in a flat. My mother is a nurse. She works in a hospital. My father is tall and slim. In the morning, I clean the floor. On Sundays, we go to the park.",
+     "choices": [
+      {
+       "text": "short and big"
+      },
+      {
+       "text": "tall and slim"
+      },
+      {
+       "text": "old and short"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-r4",
+     "type": "choice",
+     "prompt": "What does the child do in the morning?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r4.mp3",
+     "passage": "My family lives in a flat. My mother is a nurse. She works in a hospital. My father is tall and slim. In the morning, I clean the floor. On Sundays, we go to the park.",
+     "choices": [
+      {
+       "text": "cooks dinner"
+      },
+      {
+       "text": "washes the car"
+      },
+      {
+       "text": "cleans the floor"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-r5",
+     "type": "choice",
+     "prompt": "When do they go to the park?",
+     "promptVi": "Đọc đoạn văn rồi chọn.",
+     "audio": "audio/r5.mp3",
+     "passage": "My family lives in a flat. My mother is a nurse. She works in a hospital. My father is tall and slim. In the morning, I clean the floor. On Sundays, we go to the park.",
+     "choices": [
+      {
+       "text": "on Sundays"
+      },
+      {
+       "text": "on Mondays"
+      },
+      {
+       "text": "every night"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "key": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Viết",
+   "activities": [
+    {
+     "id": "t-w1",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ.",
+     "word": "nurse",
+     "img": "🧑‍⚕️",
+     "vi": "y tá"
+    },
+    {
+     "id": "t-w2",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "farm",
+     "frame": "He works on a ___.",
+     "img": "🚜",
+     "vi": "nông trại"
+    },
+    {
+     "id": "t-w3",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới.",
+     "word": "go shopping",
+     "frame": "At the weekend, we ___.",
+     "accept": [
+      "go shopping",
+      "go swimming",
+      "go fishing",
+      "go to the zoo"
+     ]
+    },
+    {
+     "id": "t-w4",
+     "type": "write",
+     "mode": "letters",
+     "prompt": "Spell the word.",
+     "promptVi": "Ghép chữ thành từ.",
+     "word": "tall",
+     "img": "🦒",
+     "vi": "cao"
+    },
+    {
+     "id": "t-w5",
+     "type": "write",
+     "mode": "type",
+     "prompt": "Write the missing word.",
+     "promptVi": "Điền từ còn thiếu.",
+     "word": "dinner",
+     "frame": "My mother cooks ___ in the evening.",
+     "img": "🍲",
+     "vi": "bữa tối"
+    }
+   ]
+  },
+  {
+   "key": "speak",
+   "icon": "🎤",
+   "title": "Speaking",
+   "vi": "Nói",
+   "activities": [
+    {
+     "id": "t-s1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "What does your father do?"
+    },
+    {
+     "id": "t-s2",
+     "type": "speak",
+     "prompt": "What do you do in the evening?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s2.mp3",
+     "say": "I cook dinner.",
+     "accept": [
+      "I water the flowers.",
+      "I pick up toys.",
+      "I wash the dishes."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "cook dinner",
+      "water the flowers",
+      "pick up toys",
+      "wash the dishes"
+     ]
+    },
+    {
+     "id": "t-s3",
+     "type": "speak",
+     "prompt": "Where do you live?",
+     "promptVi": "Con trả lời câu hỏi.",
+     "audio": "audio/s3.mp3",
+     "say": "I live in a house.",
+     "accept": [
+      "I live in a flat.",
+      "I live in a village.",
+      "I live in a city."
+     ],
+     "frame": "I live in a ___.",
+     "bank": [
+      "house",
+      "flat",
+      "village",
+      "city"
+     ]
+    }
+   ]
+  }
+ ]
+}

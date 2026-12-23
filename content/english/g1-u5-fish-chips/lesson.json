@@ -9,38 +9,239 @@
  "words": [
   {
    "word": "fish",
-   "vi": "cá",
+   "vi": "cá chiên",
    "img": "🐟",
    "audio": "audio/w-fish.mp3",
-   "tags": []
+   "tags": [
+    "food"
+   ]
   },
   {
    "word": "chips",
    "vi": "khoai tây chiên",
    "img": "🍟",
    "audio": "audio/w-chips.mp3",
-   "tags": []
-  },
-  {
-   "word": "milk",
-   "vi": "sữa",
-   "img": "🥛",
-   "audio": "audio/w-milk.mp3",
-   "tags": []
+   "tags": [
+    "food"
+   ]
   },
   {
    "word": "chicken",
    "vi": "thịt gà",
    "img": "🍗",
    "audio": "audio/w-chicken.mp3",
-   "tags": []
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "burger",
+   "vi": "bánh hamburger",
+   "img": "🍔",
+   "audio": "audio/w-burger.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "pizza",
+   "vi": "bánh pizza",
+   "img": "🍕",
+   "audio": "audio/w-pizza.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "sandwich",
+   "vi": "bánh mì kẹp",
+   "img": "🥪",
+   "audio": "audio/w-sandwich.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "sausage",
+   "vi": "xúc xích",
+   "img": "🌭",
+   "audio": "audio/w-sausage.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "milk",
+   "vi": "sữa",
+   "img": "🥛",
+   "audio": "audio/w-milk.mp3",
+   "tags": [
+    "drink"
+   ]
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3",
+   "tags": [
+    "drink"
+   ]
+  },
+  {
+   "word": "juice",
+   "vi": "nước ép",
+   "img": "🧃",
+   "audio": "audio/w-juice.mp3",
+   "tags": [
+    "drink"
+   ]
+  },
+  {
+   "word": "tea",
+   "vi": "trà",
+   "img": "🍵",
+   "audio": "audio/w-tea.mp3",
+   "tags": [
+    "drink"
+   ]
+  },
+  {
+   "word": "soda",
+   "vi": "nước ngọt có ga",
+   "img": "🥤",
+   "audio": "audio/w-soda.mp3",
+   "tags": [
+    "drink"
+   ]
+  },
+  {
+   "word": "ice cream",
+   "vi": "cây kem",
+   "img": "🍦",
+   "audio": "audio/w-ice-cream.mp3",
+   "tags": [
+    "sweet"
+   ]
+  },
+  {
+   "word": "cake",
+   "vi": "bánh ngọt",
+   "img": "🍰",
+   "audio": "audio/w-cake.mp3",
+   "tags": [
+    "sweet"
+   ]
+  },
+  {
+   "word": "cookie",
+   "vi": "bánh quy",
+   "img": "🍪",
+   "audio": "audio/w-cookie.mp3",
+   "tags": [
+    "sweet"
+   ]
+  },
+  {
+   "word": "donut",
+   "vi": "bánh vòng",
+   "img": "🍩",
+   "audio": "audio/w-donut.mp3",
+   "tags": [
+    "sweet"
+   ]
+  },
+  {
+   "word": "candy",
+   "vi": "kẹo",
+   "img": "🍬",
+   "audio": "audio/w-candy.mp3",
+   "tags": [
+    "sweet"
+   ]
+  },
+  {
+   "word": "napkin",
+   "vi": "khăn giấy",
+   "img": "🧾",
+   "audio": "audio/w-napkin.mp3",
+   "tags": [
+    "shop"
+   ]
+  },
+  {
+   "word": "spoon",
+   "vi": "cái thìa",
+   "img": "🥄",
+   "audio": "audio/w-spoon.mp3",
+   "tags": [
+    "shop"
+   ]
+  },
+  {
+   "word": "fork",
+   "vi": "cái nĩa",
+   "img": "🍴",
+   "audio": "audio/w-fork.mp3",
+   "tags": [
+    "shop"
+   ]
+  },
+  {
+   "word": "box",
+   "vi": "cái hộp",
+   "img": "📦",
+   "audio": "audio/w-box.mp3",
+   "tags": [
+    "shop"
+   ]
+  },
+  {
+   "word": "money",
+   "vi": "tiền",
+   "img": "💵",
+   "audio": "audio/w-money.mp3",
+   "tags": [
+    "shop"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "food",
+   "name": "Food",
+   "vi": "Món ăn",
+   "img": "🍽️",
+   "audio": "audio/k-food.mp3"
+  },
+  {
+   "id": "drink",
+   "name": "Drinks",
+   "vi": "Đồ uống",
+   "img": "🧋",
+   "audio": "audio/k-drinks.mp3"
+  },
+  {
+   "id": "sweet",
+   "name": "Sweets",
+   "vi": "Đồ ngọt",
+   "img": "🧁",
+   "audio": "audio/k-sweets.mp3"
+  },
+  {
+   "id": "shop",
+   "name": "At the shop",
+   "vi": "Đồ dùng ở tiệm",
+   "img": "🛍️",
+   "audio": "audio/k-at-the-shop.mp3"
   }
  ],
  "patterns": [
   "I like ___.",
-  "I like ___ and ___."
+  "___ and ___, please!",
+  "Here you are."
  ],
- "review": "Trong bữa ăn hỏi con \"Do you like fish?\" để con nói \"I like fish!\".",
+ "review": "Giả vờ chơi tiệm đồ ăn: con làm người bán, bố mẹ gọi \"Fish and chips, please!\"; con đáp \"Here you are.\" Khi ăn hỏi \"Do you like fish?\" để con nói \"I like fish!\".",
  "steps": [
   {
    "kind": "warmup",
@@ -54,6 +255,12 @@
      "Milk, milk, little sips!",
      "Chicken, chicken, yum, yum, yum!",
      "Fish and chips in my tum!"
+    ],
+    "imgs": [
+     "🐟",
+     "🥛",
+     "🍗",
+     "🍟"
     ]
    }
   },
@@ -64,39 +271,7 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-fish",
-     "type": "flashcard",
-     "word": "fish",
-     "vi": "cá",
-     "img": "🐟",
-     "audio": "audio/w-fish.mp3"
-    },
-    {
-     "id": "fc-chips",
-     "type": "flashcard",
-     "word": "chips",
-     "vi": "khoai tây chiên",
-     "img": "🍟",
-     "audio": "audio/w-chips.mp3"
-    },
-    {
-     "id": "fc-milk",
-     "type": "flashcard",
-     "word": "milk",
-     "vi": "sữa",
-     "img": "🥛",
-     "audio": "audio/w-milk.mp3"
-    },
-    {
-     "id": "fc-chicken",
-     "type": "flashcard",
-     "word": "chicken",
-     "vi": "thịt gà",
-     "img": "🍗",
-     "audio": "audio/w-chicken.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-food",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
@@ -117,6 +292,28 @@
       },
       {
        "left": {
+        "img": "🍗"
+       },
+       "right": "chicken",
+       "audio": "audio/w-chicken.mp3"
+      },
+      {
+       "left": {
+        "img": "🍔"
+       },
+       "right": "burger",
+       "audio": "audio/w-burger.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-drink",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
         "img": "🥛"
        },
        "right": "milk",
@@ -124,50 +321,174 @@
       },
       {
        "left": {
-        "img": "🍗"
+        "img": "💧"
        },
-       "right": "chicken",
-       "audio": "audio/w-chicken.mp3"
+       "right": "water",
+       "audio": "audio/w-water.mp3"
+      },
+      {
+       "left": {
+        "img": "🧃"
+       },
+       "right": "juice",
+       "audio": "audio/w-juice.mp3"
+      },
+      {
+       "left": {
+        "img": "🍵"
+       },
+       "right": "tea",
+       "audio": "audio/w-tea.mp3"
       }
      ]
     },
     {
-     "id": "li-1",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-fish.mp3",
-     "choices": [
+     "id": "ma-sweet",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
       {
-       "img": "🐟"
+       "left": {
+        "img": "🍦"
+       },
+       "right": "ice cream",
+       "audio": "audio/w-ice-cream.mp3"
       },
       {
-       "img": "🍗"
+       "left": {
+        "img": "🍰"
+       },
+       "right": "cake",
+       "audio": "audio/w-cake.mp3"
       },
       {
-       "img": "🥛"
+       "left": {
+        "img": "🍪"
+       },
+       "right": "cookie",
+       "audio": "audio/w-cookie.mp3"
+      },
+      {
+       "left": {
+        "img": "🍩"
+       },
+       "right": "donut",
+       "audio": "audio/w-donut.mp3"
       }
-     ],
-     "answer": 0
+     ]
     },
     {
-     "id": "li-2",
+     "id": "ma-shop",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧾"
+       },
+       "right": "napkin",
+       "audio": "audio/w-napkin.mp3"
+      },
+      {
+       "left": {
+        "img": "🥄"
+       },
+       "right": "spoon",
+       "audio": "audio/w-spoon.mp3"
+      },
+      {
+       "left": {
+        "img": "🍴"
+       },
+       "right": "fork",
+       "audio": "audio/w-fork.mp3"
+      },
+      {
+       "left": {
+        "img": "📦"
+       },
+       "right": "box",
+       "audio": "audio/w-box.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-food",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-chips.mp3",
+     "audio": "audio/w-pizza.mp3",
      "choices": [
       {
-       "img": "🍗"
+       "img": "📦"
       },
       {
-       "img": "🐟"
+       "img": "🍕"
       },
       {
-       "img": "🍟"
+       "img": "🍵"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-drink",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-soda.mp3",
+     "choices": [
+      {
+       "img": "🥛"
+      },
+      {
+       "img": "🍩"
+      },
+      {
+       "img": "🥤"
       }
      ],
      "answer": 2
+    },
+    {
+     "id": "li-sweet",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-candy.mp3",
+     "choices": [
+      {
+       "img": "💵"
+      },
+      {
+       "img": "🥤"
+      },
+      {
+       "img": "🍬"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-shop",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-money.mp3",
+     "choices": [
+      {
+       "img": "💵"
+      },
+      {
+       "img": "🥤"
+      },
+      {
+       "img": "🍵"
+      }
+     ],
+     "answer": 0
     }
    ]
   },
@@ -176,30 +497,110 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky go to the chip shop.",
+    "vi": "Pu và Lucky đến tiệm khoai tây chiên.",
+    "img": "img/t.webp",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "pu",
-     "text": "I like fish.",
-     "vi": "Mình thích cá.",
+     "text": "Look, Lucky! The chip shop!",
+     "vi": "Nhìn kìa Lucky! Tiệm khoai tây chiên!",
+     "img": "🍟",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "sam",
-     "text": "I like chips.",
-     "vi": "Mình thích khoai tây chiên.",
+     "text": "I'm hungry! Fish and chips!",
+     "vi": "Mình đói rồi! Cá và khoai chiên!",
+     "img": "img/d01.webp",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "pu",
-     "text": "I like milk too!",
-     "vi": "Mình cũng thích sữa!",
+     "text": "I like chicken and pizza.",
+     "vi": "Mình thích gà và pizza.",
+     "img": "img/d02.webp",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "sam",
-     "text": "Me too!",
-     "vi": "Mình cũng vậy!",
+     "text": "I like burgers.",
+     "vi": "Mình thích bánh mì kẹp thịt.",
+     "img": "img/d03.webp",
      "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "A sandwich and a sausage, please!",
+     "vi": "Cho mình bánh mì kẹp và xúc xích!",
+     "img": "img/d04.webp",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Here you are.",
+     "vi": "Của bạn đây.",
+     "img": "🤲",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Thank you!",
+     "vi": "Cảm ơn bạn!",
+     "img": "🙏",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Milk and juice, please!",
+     "vi": "Cho mình sữa và nước ép!",
+     "img": "img/d07.webp",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Water for me.",
+     "vi": "Nước cho mình.",
+     "img": "💧",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A soda, please!",
+     "vi": "Cho mình nước ngọt!",
+     "img": "img/d09.webp",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Ice cream for dessert!",
+     "vi": "Kem tráng miệng!",
+     "img": "img/d10.webp",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I like cake and cookies.",
+     "vi": "Mình thích bánh ngọt và bánh quy.",
+     "img": "🍰🍪",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "A donut and candy!",
+     "vi": "Bánh vòng và kẹo!",
+     "img": "img/d12.webp",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A napkin, a spoon, a fork.",
+     "vi": "Khăn giấy, thìa và nĩa.",
+     "img": "img/d13.webp",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
@@ -211,16 +612,16 @@
      "audio": "audio/l1.mp3",
      "choices": [
       {
-       "img": "🐟"
-      },
-      {
        "img": "🥛"
       },
       {
-       "img": "🍟"
+       "img": "🧃"
+      },
+      {
+       "img": "🍵"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "ls-2",
@@ -230,13 +631,70 @@
      "audio": "audio/l2.mp3",
      "choices": [
       {
-       "img": "🥛"
+       "img": "🍬"
       },
+      {
+       "img": "🍩"
+      },
+      {
+       "img": "🍪"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
       {
        "img": "🍗"
       },
       {
        "img": "🐟"
+      },
+      {
+       "img": "🌭"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🧻"
+      },
+      {
+       "img": "💵"
+      },
+      {
+       "img": "📦"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🌭"
+      },
+      {
+       "img": "🍔"
+      },
+      {
+       "img": "🍕"
       }
      ],
      "answer": 0
@@ -276,26 +734,26 @@
      "audio": "audio/p-chips.mp3",
      "choices": [
       {
-       "img": "🍟",
-       "text": "chips"
-      },
-      {
        "img": "👒",
        "text": "hat"
+      },
+      {
+       "img": "🍟",
+       "text": "chips"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-3",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-apple.mp3",
+     "audio": "audio/p-hat.mp3",
      "choices": [
       {
-       "img": "🍎",
-       "text": "apple"
+       "img": "👒",
+       "text": "hat"
       },
       {
        "img": "🐟",
@@ -309,18 +767,18 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-hat.mp3",
+     "audio": "audio/p-cat.mp3",
      "choices": [
+      {
+       "img": "🐱",
+       "text": "cat"
+      },
       {
        "img": "🍟",
        "text": "chips"
-      },
-      {
-       "img": "👒",
-       "text": "hat"
       }
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "id": "ph-5",
@@ -351,26 +809,94 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "🐟",
-     "audio": "audio/s1.mp3",
-     "say": "I like fish.",
-     "promptVi": "Nói: Mình thích cá"
-    },
-    {
-     "id": "sp-2",
-     "type": "speak",
      "img": "🍟",
-     "audio": "audio/s2.mp3",
+     "audio": "audio/s1.mp3",
      "say": "I like chips.",
      "promptVi": "Nói: Mình thích khoai tây chiên"
     },
     {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "📦",
+     "audio": "audio/s2.mp3",
+     "say": "A box, please!",
+     "promptVi": "Nói: Cho mình cái hộp!"
+    },
+    {
      "id": "sp-3",
      "type": "speak",
-     "img": "🥛",
+     "img": "🐟",
      "audio": "audio/s3.mp3",
-     "say": "Milk, please.",
-     "promptVi": "Nói: Cho con sữa"
+     "say": "Fish, please!",
+     "promptVi": "Nói: Cho mình cá!"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🥛",
+     "audio": "audio/s4.mp3",
+     "say": "I like milk.",
+     "promptVi": "Nói: Mình thích sữa"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🍪",
+     "audio": "audio/s5.mp3",
+     "say": "A cookie, please!",
+     "promptVi": "Nói: Cho mình một cái bánh quy!"
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-fish",
+     "type": "write",
+     "mode": "letters",
+     "word": "fish",
+     "vi": "cá chiên",
+     "img": "🐟",
+     "audio": "audio/w-fish.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-chips",
+     "type": "write",
+     "mode": "letters",
+     "word": "chips",
+     "vi": "khoai tây chiên",
+     "img": "🍟",
+     "audio": "audio/w-chips.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-milk",
+     "type": "write",
+     "mode": "letters",
+     "word": "milk",
+     "vi": "sữa",
+     "img": "🥛",
+     "audio": "audio/w-milk.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-cake",
+     "type": "write",
+     "mode": "letters",
+     "word": "cake",
+     "vi": "bánh ngọt",
+     "img": "🍰",
+     "audio": "audio/w-cake.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
     }
    ]
   },
@@ -381,97 +907,296 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "Where's the chicken?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "choices": [
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
       {
-       "text": "🐟"
+       "word": "fish",
+       "img": "🐟",
+       "audio": "audio/w-fish.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the fish!",
+        "audio": "audio/find-the-fish.mp3"
+       }
       },
       {
-       "text": "🍗"
+       "word": "chips",
+       "img": "🍟",
+       "audio": "audio/w-chips.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the chips!",
+        "audio": "audio/find-the-chips.mp3"
+       }
       },
       {
-       "text": "🍟"
-      }
-     ],
-     "answer": 1
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "Where are the chips?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "choices": [
-      {
-       "text": "🍟"
+       "word": "chicken",
+       "img": "🍗",
+       "audio": "audio/w-chicken.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the chicken!",
+        "audio": "audio/find-the-chicken.mp3"
+       }
       },
       {
-       "text": "🥛"
+       "word": "burger",
+       "img": "🍔",
+       "audio": "audio/w-burger.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the burger!",
+        "audio": "audio/find-the-burger.mp3"
+       }
       },
       {
-       "text": "🐟"
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "🐟"
-       },
-       "right": "fish",
-       "audio": "audio/w-fish.mp3"
+       "word": "pizza",
+       "img": "🍕",
+       "audio": "audio/w-pizza.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the pizza!",
+        "audio": "audio/find-the-pizza.mp3"
+       }
       },
       {
-       "left": {
-        "img": "🍟"
-       },
-       "right": "chips",
-       "audio": "audio/w-chips.mp3"
+       "word": "sandwich",
+       "img": "🥪",
+       "audio": "audio/w-sandwich.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the sandwich!",
+        "audio": "audio/find-the-sandwich.mp3"
+       }
       },
       {
-       "left": {
-        "img": "🥛"
-       },
-       "right": "milk",
-       "audio": "audio/w-milk.mp3"
+       "word": "juice",
+       "img": "🧃",
+       "audio": "audio/w-juice.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the juice!",
+        "audio": "audio/find-the-juice.mp3"
+       }
       },
       {
-       "left": {
-        "img": "🍗"
-       },
-       "right": "chicken",
-       "audio": "audio/w-chicken.mp3"
+       "word": "ice cream",
+       "img": "🍦",
+       "audio": "audio/w-ice-cream.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the ice cream!",
+        "audio": "audio/find-the-ice-cream.mp3"
+       }
+      },
+      {
+       "word": "cake",
+       "img": "🍰",
+       "audio": "audio/w-cake.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the cake!",
+        "audio": "audio/find-the-cake.mp3"
+       }
+      },
+      {
+       "word": "donut",
+       "img": "🍩",
+       "audio": "audio/w-donut.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the donut!",
+        "audio": "audio/find-the-donut.mp3"
+       }
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-chips.mp3",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Order here!",
+     "promptVi": "Gọi món rồi bỏ vào túi mang đi nào!",
+     "seller": "🧑‍🍳",
+     "basket": "🛍️",
+     "stall": [
       {
-       "img": "🥛"
+       "word": "fish",
+       "img": "🐟",
+       "audio": "audio/w-fish.mp3"
       },
       {
-       "img": "🐟"
+       "word": "chips",
+       "img": "🍟",
+       "audio": "audio/w-chips.mp3"
       },
       {
-       "img": "🍟"
+       "word": "chicken",
+       "img": "🍗",
+       "audio": "audio/w-chicken.mp3"
+      },
+      {
+       "word": "burger",
+       "img": "🍔",
+       "audio": "audio/w-burger.mp3"
+      },
+      {
+       "word": "pizza",
+       "img": "🍕",
+       "audio": "audio/w-pizza.mp3"
+      },
+      {
+       "word": "sandwich",
+       "img": "🥪",
+       "audio": "audio/w-sandwich.mp3"
+      },
+      {
+       "word": "sausage",
+       "img": "🌭",
+       "audio": "audio/w-sausage.mp3"
+      },
+      {
+       "word": "milk",
+       "img": "🥛",
+       "audio": "audio/w-milk.mp3"
+      },
+      {
+       "word": "water",
+       "img": "💧",
+       "audio": "audio/w-water.mp3"
       }
      ],
-     "answer": 2
+     "orders": [
+      {
+       "say": "Fish and chips, please!",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "fish",
+        "chips"
+       ]
+      },
+      {
+       "say": "A burger and milk, please!",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "burger",
+        "milk"
+       ]
+      },
+      {
+       "say": "Chicken, pizza and water, please!",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "chicken",
+        "pizza",
+        "water"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Order here!",
+     "promptVi": "Gọi món rồi bỏ vào túi mang đi nào!",
+     "seller": "🧑‍🍳",
+     "basket": "🛍️",
+     "stall": [
+      {
+       "word": "juice",
+       "img": "🧃",
+       "audio": "audio/w-juice.mp3"
+      },
+      {
+       "word": "soda",
+       "img": "🥤",
+       "audio": "audio/w-soda.mp3"
+      },
+      {
+       "word": "ice cream",
+       "img": "🍦",
+       "audio": "audio/w-ice-cream.mp3"
+      },
+      {
+       "word": "cake",
+       "img": "🍰",
+       "audio": "audio/w-cake.mp3"
+      },
+      {
+       "word": "cookie",
+       "img": "🍪",
+       "audio": "audio/w-cookie.mp3"
+      },
+      {
+       "word": "donut",
+       "img": "🍩",
+       "audio": "audio/w-donut.mp3"
+      },
+      {
+       "word": "candy",
+       "img": "🍬",
+       "audio": "audio/w-candy.mp3"
+      },
+      {
+       "word": "napkin",
+       "img": "🧾",
+       "audio": "audio/w-napkin.mp3"
+      },
+      {
+       "word": "spoon",
+       "img": "🥄",
+       "audio": "audio/w-spoon.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "Juice and a donut, please!",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "juice",
+        "donut"
+       ]
+      },
+      {
+       "say": "Ice cream and candy, please!",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "ice cream",
+        "candy"
+       ]
+      },
+      {
+       "say": "A cookie, cake and soda, please!",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "cookie",
+        "cake",
+        "soda"
+       ]
+      }
+     ]
     }
    ]
   }

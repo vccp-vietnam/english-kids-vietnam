@@ -1,17 +1,24 @@
 """
 Sinh giọng đọc cho gói nội dung bằng Kokoro-82M (Apache 2.0).
 Chạy trên GitHub Actions (quy trình "Sinh giọng đọc"). Mỗi gói khai các câu cần đọc trong pack.json → "tts":
-  {"file": "audio/w-cat.mp3", "text": "cat", "voice": "pu" | "sam" | "narrator", "speed"?: 0.8, "pause"?: 0.9}
+  {"file": "audio/w-cat.mp3", "text": "cat", "voice": "pu" | "sam" | "narrator" | "mia", "speed"?: 0.8, "pause"?: 0.9}
 Chant/bài thơ: viết mỗi câu một dòng ("\n") và khai "pause" (giây) → mỗi dòng đọc riêng, nghỉ đúng nhịp giữa các dòng.
 Chỉ đọc câu mới hoặc câu đã sửa (so dấu vân tay trong audio/.tts.json).
 """
-import glob, hashlib, json, os, re, subprocess, sys
+import glob, hashlib, json, os, re, subprocess, sys, unicodedata
 
 VOICES = {  # giọng Kokoro (Anh-Mỹ) cho từng nhân vật, tốc độ mặc định
     'pu': ('am_puck', 0.95),        # Pu: bạn trai
     'sam': ('af_bella', 0.95),      # Lucky: bạn gái
     'narrator': ('af_heart', 0.9),  # Người kể: giọng nữ ấm
+    'mia': ('am_michael', 0.9),     # Thầy Mía: giọng đàn ông
 }
+LIGHT = {'mia': ('24k', 0.08)}  # nén nhẹ và lề ngắn (hàng nghìn câu); giọng khác 48k, lề 0,2 giây
+VOICE_LEX = {'mia': {  # tên riêng trong lời Thầy Mía (để riêng cho khỏi phải đọc lại các gói cũ)
+    'Linh': 'lˈɪŋ', 'Khoa': 'kwˈɑ', 'Kiet': 'kjˈɛt', 'Minh': 'mˈɪŋ', 'Binh': 'bˈɪŋ', 'Huong': 'hwˈɔŋ', 'Ngo': 'nˈO', 'Nha': 'njˈɑ', 'Nhi': 'njˈi',
+    'Phong': 'fˈɔŋ', 'Quan': 'kwˈɑn', 'Quoc': 'kwˈɔk', 'Vy': 'vˈi', 'Hoa': 'hwˈɑ', 'Hoan': 'hwˈɑn', 'Tuan': 'twˈɑn', 'Nam': 'nˈɑm', 'Lan': 'lˈɑn',
+    'Brr': 'bəɹɹˈɜɹ', 'Zzz': 'zˈɜz', 'Annyeong': 'ˈɑnjʌŋ', 'Ni hao': 'nˈi hˈW', 'Kiem': 'kˈiəm',
+}}
 SR = 24000
 
 # ---- Chuẩn hóa phát âm (đã soát bằng misaki G2P cho toàn bộ câu) ----
@@ -27,7 +34,7 @@ LETTER = dict(zip('ABCDEFGHIJKLMNOPQRSTUVWXYZ',
                   ['ˈA', 'bˈi', 'sˈi', 'dˈi', 'ˈi', 'ˈɛf', 'ʤˈi', 'ˈAʧ', 'ˈI', 'ʤˈA', 'kˈA', 'ˈɛl', 'ˈɛm', 'ˈɛn', 'ˈO',
                    'pˈi', 'kjˈu', 'ˈɑɹ', 'ˈɛs', 'tˈi', 'jˈu', 'vˈi', 'dˈʌbᵊlju', 'ˈɛks', 'wˈI', 'zˈi']))
 WORDS = {  # từ máy không có trong từ điển (tên nhân vật, từ ghép, tiếng động) → âm Mỹ; tự nhận số nhiều/sở hữu
-    'Pu': 'pˈu', 'Mai': 'mˈI', 'Tet': 'tˈɛt', 'Akio': 'ɑkˈiO', 'mooncake': 'mˈunkˌAk', 'starfruit': 'stˈɑɹfɹˌut',
+    'Pu': 'pˈu', 'Chi': 'ʧˈi', 'Mai': 'mˈI', 'Tet': 'tˈɛt', 'Akio': 'ɑkˈiO', 'mooncake': 'mˈunkˌAk', 'starfruit': 'stˈɑɹfɹˌut',
     'sandcastle': 'sˈændkˌæsᵊl', 'pictogram': 'pˈɪktəɡɹˌæm', 'decimetre': 'dˈɛsəmˌiTəɹ', 'café': 'kæfˈA',
     'tock': 'tˈɑk', 'choo': 'ʧˈu', 'blub': 'blˈʌb', 'plip': 'plˈɪp', 'wheee': 'wˈiː',
 }
@@ -35,22 +42,27 @@ SOLO = {  # từ chức năng đứng một mình (thẻ từ, câu một chữ)
     'go': 'ɡˈO', 'up': 'ˈʌp', 'on': 'ˈɔn', 'she': 'ʃˈi', "i'll": 'ˈIl', "we'll": 'wˈil', "she'll": 'ʃˈil', 'near': 'nˈɪɹ',
     'the': 'ðˈə', 'what': 'wˈʌt', 'not': 'nˈɑt', 'they': 'ðˈA', 'me': 'mˈi', 'why': 'wˈI', 'where': 'wˈɛɹ',
 }
+VIET = {'Cảm ơn': 'kˈɑm ˈʌn', 'bạn thân': 'bˈɑn tˈʌn', 'Ộp': 'ˈOp'}   # tiếng Việt còn dấu trong truyện
 PHRASE = [(r'^get up(?=\.?$)', 'get [up](/ˈʌp/)'), (r'\bAnd you(?=\?)', 'And [you](/jˈu/)'), (r'\bMe(?=!)', '[Me](/mˈi/)')]
 KEEP_CAPS = {'OK', 'ROAR', 'I'}
 UNIT = {'cm': 'centimetre', 'mm': 'millimetre', 'dm': 'decimetre', 'km': 'kilometre', 'm': 'metre',
-        'kg': 'kilogram', 'g': 'gram', 'ml': 'millilitre', 'l': 'litre'}
+        'kg': 'kilogram', 'g': 'gram', 'ml': 'millilitre', 'l': 'litre', 't': 'tonne'}
 
 
 def spell(word):
     return f'[{word}](/' + ' '.join(LETTER[c] for c in word) + '/)'
 
 
-def normalize(text):
+def normalize(text, voice=None):
     """Câu đưa vào máy đọc: sửa số, đơn vị, chữ viết tắt, tên riêng, từ đồng hình."""
     keep = []
     def stash(m):  # giữ nguyên phần [..](/../) đã ép âm
         keep.append(m.group(0)); return f'\x00{len(keep) - 1}\x00'
     t = re.sub(r'\[[^\]]+\]\(/[^)]+/\)', stash, text)
+    for k, v in VIET.items():
+        t = t.replace(k, stash_ph(k, v, keep)) if k in t else t
+    t = re.sub(r'\S*[ĂăĐđƠơƯưẠ-ỹ]\S*', lambda m: ''.join(c for c in unicodedata.normalize('NFD', m.group(0).replace('đ', 'd').replace('Đ', 'D'))
+               if not unicodedata.combining(c)), t)   # Tư → Tu (máy gặp chữ có dấu thì đọc "letter one E…")
     while re.search(r'(?<=\d) (?=\d{3}\b)', t):          # 45 300 → 45300 (cách nhóm số kiểu Việt)
         t = re.sub(r'(?<=\d) (?=\d{3}\b)', '', t)
     def thousands(m):  # 1500 → "1 thousand 500" (máy hay đọc "fifteen hundred"); năm 1900–2099 giữ nguyên
@@ -59,7 +71,7 @@ def normalize(text):
             return m.group(0)
         return f'{n // 1000} thousand' + (f' {n % 1000}' if n % 1000 else '')
     t = re.sub(r'(?<![\d.,])\d{4}(?![\d.,])', thousands, t)
-    t = re.sub(r'\b(\d+(?:\.\d+)?) ?(cm|mm|dm|km|kg|ml|m|g|l)\b(?![²³/])',
+    t = re.sub(r'\b(\d+(?:\.\d+)?) ?(cm|mm|dm|km|kg|ml|m|g|l|t)\b(?![²³/])',
                lambda m: m.group(1) + ' ' + UNIT[m.group(2)] + ('' if m.group(1) == '1' else 's'), t)
     t = re.sub(r'(?<=\d) : (?=\d)', ' to ', t)                                # tỉ số 3 : 4 → 3 to 4
     t = re.sub(r'\b(\d{1,2}):(\d\d)\b', lambda m: m.group(1) + (" o'clock" if m.group(2) == '00'
@@ -68,6 +80,8 @@ def normalize(text):
                lambda m: ' in ' + (m.group(1) or '') + UNIT[m.group(2)] + 's', t)   # (cm) → in centimetres
     t = re.sub(r"(?<![\w\[])(" + '|'.join(sorted(WORDS, key=len, reverse=True)) + r")(s|'s)?(?![\w\]])",
                lambda m: stash_ph(m.group(0), word_ph(m), keep), t, flags=re.I)
+    for k in VOICE_LEX.get(voice, {}):
+        t = re.sub(r'(?<![\w\[])' + k + r'(?![\w\]])', lambda m: stash_ph(m.group(0), VOICE_LEX[voice][k], keep), t)
     for k in sorted(LEX, key=len, reverse=True):
         t = re.sub(r'(?<![\w\[])' + re.escape(k) + r'(?![\w\]])', lambda m: stash_ph(m.group(0), LEX[k], keep), t)
     if not re.search(r'\b(yesterday|last|ago)\b', t):    # "read" hiện tại /riːd/
@@ -162,10 +176,80 @@ def trim_onset(results):
     return audio
 
 
+# Kokoro "vào hơi" hỏng ở đầu mỗi lượt đọc: chèn tiếng thừa ("egg" → "zeg", "In the day" → "s-in the day", "Hello" → "tello"),
+# từ đơn còn bị cả ở cuối ("six" → "sexa"). Đọc sau một câu dẫn có nghỉ rồi cắt bỏ câu dẫn thì sạch.
+LEAD_INS = ['Now listen...', 'One more time...', 'Look at this.', 'Say this word:', 'Okay.', 'Here it is:']
+
+
+def is_word(t):
+    return not t.get('pause') and not t.get('trim') and 'sound' not in t and len(t['text'].split()) == 1
+
+
+def read_after(pipe, text, voice, speed, lead=LEAD_INS[0]):
+    """Đọc '<câu dẫn> <lời>' rồi cắt từ quãng nghỉ ngay trước lời (chừa 30 ms). Không tìm được chỗ cắt chắc chắn → None."""
+    import numpy as np
+    res = list(pipe(f'{lead} {text}', voice=voice, speed=speed))
+    x = np.concatenate([np.asarray(r.audio, dtype=np.float32) for r in res])
+    toks = [k for k in (getattr(res[0], 'tokens', None) or []) if re.search(r'\w', k.text) and getattr(k, 'start_ts', None) is not None]
+    n = len(re.findall(r'\w+', lead))
+    if len(toks) <= n:
+        return None
+    h = SR // 200
+    e = np.array([np.sqrt((x[i:i + h] ** 2).mean()) for i in range(0, len(x) - h, h)])
+    a, b = max(0, int((toks[n].start_ts - 0.4) * 200)), min(len(e), int((toks[n].start_ts + 0.08) * 200))
+    quiet, run, best = e[a:b] < 0.012 * e.max(), 0, (0, 0)
+    for i, q in enumerate(quiet):
+        run = run + 1 if q else 0
+        best = max(best, (run, a + i + 1))
+    if best[0] >= 6:
+        start = best[1]
+    else:   # giọng nam hơi thở lấp quãng nghỉ: lấy chỗ nhỏ tiếng nhất ngay trước lời
+        start = a + int(e[a:b].argmin()) + 1
+        if e[start - 1] > 0.05 * e.max():
+            return None
+    x = x[max(0, start * h - int(0.03 * SR)):].copy()
+    m = int(0.01 * SR)
+    x[:m] *= np.linspace(0, 1, m, dtype=np.float32)
+    return x
+
+
+def speak(pipe, t, lead=LEAD_INS[0], voice=None, faster=0.0, plain=True):
+    """Đọc trọn một mục "tts" (từ, câu, chant), mỗi đoạn sau câu dẫn. Đoạn không cắt được: đọc thường nếu plain, không thì trả None."""
+    import numpy as np
+    v, sp = VOICES[t['voice']]
+    v, sp = voice or v, t.get('speed', sp)
+    if t.get('pause'):
+        texts, gap = [x for x in t['text'].split('\n') if x.strip()], float(t['pause'])
+    elif t.get('trim') or is_short(t):
+        texts, gap = [t['text']], 0
+    else:
+        sp, texts, gap = plan(t)
+    out = []
+    for text in texts:
+        text = normalize(text, t['voice'])
+        x = read_after(pipe, text, v, sp + faster, lead)
+        if x is None:
+            if not plain:
+                return None
+            res = list(pipe(text, voice=v, speed=sp + faster))
+            x = trim_onset(res) if is_short(t) else np.concatenate([np.asarray(r.audio, dtype=np.float32) for r in res])
+        out += [x, np.zeros(int(SR * gap), dtype=np.float32)]
+    x = np.concatenate(out[:-1])
+    if t.get('trim'):   # lời chào/khen nối nhau: cắt lặng đầu/đuôi còn ~60 ms để các mảnh nối liền
+        loud = np.where(np.abs(x) > 0.02 * (float(np.abs(x).max()) or 1.0))[0]
+        if len(loud):
+            keep = int(SR * 0.06)
+            x = x[max(0, loud[0] - keep):loud[-1] + keep]
+    return x
+
+
 def fingerprint(t):
     v, sp = VOICES[t['voice']]
-    key = [normalize(t['text']), v, t.get('speed', sp)] + ([t['pause']] if t.get('pause') else [])
+    key = [normalize(t['text'], t['voice']), v, t.get('speed', sp)] + ([t['pause']] if t.get('pause') else [])
+    if t.get('trim'):
+        key.append('cut1')
     if is_short(t):
+        # (22–23/12 đổi sang đọc sau câu dẫn nhưng cố ý giữ dấu cũ: bản đã soát trong tools/qa/words.json, phrases.json không bị đọc đè)
         key.append('trim2' if voiceless_start(t) else 'trim1')
     elif t.get('level') in LEVEL_SPEED and not t.get('pause'):
         sp2, parts, gap = plan(t)
@@ -194,30 +278,15 @@ def main(root='content'):
     from kokoro import KPipeline
     pipe = KPipeline(lang_code='a')
     for d, t, side, out in todo:
-        voice, sp = VOICES[t['voice']]
-        pad = np.zeros(int(SR * 0.2), dtype=np.float32)
-        if t.get('pause'):
-            gap = np.zeros(int(SR * float(t['pause'])), dtype=np.float32)
-            parts = []
-            for line in [normalize(x) for x in t['text'].split('\n') if x.strip()]:
-                parts += [np.asarray(a, dtype=np.float32) for _, _, a in pipe(line, voice=voice, speed=t.get('speed', sp))] + [gap]
-            chunks = parts[:-1]
-        else:
-            if is_short(t):
-                chunks = [trim_onset(list(pipe(normalize(t['text']), voice=voice, speed=t.get('speed', sp))))]
-            else:
-                sp2, texts, g = plan(t)
-                gap = np.zeros(int(SR * g), dtype=np.float32)
-                chunks = []
-                for x in texts:
-                    chunks += [np.asarray(r.audio, dtype=np.float32) for r in pipe(normalize(x), voice=voice, speed=sp2)] + [gap]
-                chunks = chunks[:-1]
+        kbps, lead = LIGHT.get(t['voice'], ('48k', 0.2))
+        pad = np.zeros(0 if t.get('trim') else int(SR * lead), dtype=np.float32)
+        chunks = [speak(pipe, t)]
         audio = np.concatenate([pad, *chunks, pad])
         peak = float(np.abs(audio).max()) or 1.0
         pcm = (audio / peak * 0.9 * 32767).astype(np.int16).tobytes()
         os.makedirs(os.path.dirname(out), exist_ok=True)
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-',
-                        '-codec:a', 'libmp3lame', '-b:a', '48k', out], input=pcm, check=True)
+                        '-codec:a', 'libmp3lame', '-b:a', kbps, out], input=pcm, check=True)
         prints = json.load(open(side)) if os.path.exists(side) else {}
         prints[os.path.basename(t['file'])] = fingerprint(t)
         json.dump(prints, open(side, 'w'), indent=1, sort_keys=True)

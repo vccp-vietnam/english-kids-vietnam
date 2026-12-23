@@ -1,5 +1,21 @@
 # Có gì mới
 
+## 23/12 — Sửa tiếng thừa ở đầu cụm từ và câu, chốt 12 từ chưa chắc (bản thử)
+- Soát đầu và cuối của gần 20.000 cụm từ, câu, chant. Khoảng 1.300 bản đọc nghe có tiếng thừa hoặc chưa rõ ("In the day" thành "s-in the day", "Hello" thành "tello") đã được đọc lại.
+- 12 từ chưa chắc (chick, wall, eagle, the, gram, hundredths, P.E., nis, Hue, Hot, Skip, Nuts): thử nhiều cách đọc, chọn bản tốt nhất, rồi cho máy nghe khác chấm lại. Riêng "gram" đã đúng nên giữ nguyên.
+- Tên "Chi" không còn bị đọc thành "Kai"; "Tư", "Cảm ơn, bạn thân" không còn bị đánh vần; "2 t" đọc là "2 tonnes".
+- Câu mới cũng được đọc và soát theo cách này (`tools/qa/words.py`, kết quả ở tools/qa/phrases.json).
+
+## 23/12 — Phonics: từ khó học thuộc và kệ sách phonics (bản thử)
+- Mỗi chặng phonics có thêm bài "🧠 Tricky words": các từ không đọc theo âm từng chữ (I, the, to, no, go, he, she, we, me, was, you, they, all, are, my, her). Bé nhìn cả từ, nghe từ và câu mẫu, rồi nghe chọn từ. Bài này nằm giữa phần ghép âm và kiểm tra cuối chặng.
+- Thư viện có kệ mới "📘 Phonics readers": 5 truyện ngắn (Stage 1–5) chỉ dùng âm bé đã học và các từ khó của chặng.
+- Âm riêng của Unit lớp 1–2 (âm, âm, từ) và chant lớp 1–2 dùng âm sạch cắt từ giọng thật, không còn "bə/mm".
+
+## 23/12 — Sửa phát âm từ đơn ("egg" và gần 2.000 bản đọc khác)
+- Máy đọc Kokoro hay chèn tiếng thừa khi đọc một từ đứng một mình: "egg" nghe thành "leg", "under" thành "thunder", "six" thành "sexa". Nay từ đơn được đọc sau một câu dẫn rồi cắt câu dẫn đi, nên từ sạch hơn.
+- Đã chấm từng âm 3.410 bản đọc từ đơn, đọc lại bản nghe sai hoặc chưa rõ. Từ chưa chắc ghi ở tools/qa/words-reviewed.json.
+- Bộ kiểm mới `tools/qa/words.py`: từ đơn mới sinh giọng được chấm từng âm, nghi ngờ thì tự đọc lại; `npm test` báo lỗi nếu còn từ nghi ngờ chưa ai xét.
+
 ## 14/12 — Chia sẻ app bằng mã QR
 - Nút mới "📤 Chia sẻ app cho bạn bè" ở màn chọn hồ sơ, trang Giới thiệu và Sổ liên lạc → tab Chia sẻ app: hiện mã QR (có Pu ở giữa) để bạn bè quét là vào học, nút gửi link qua Zalo/Facebook, gửi hoặc tải ảnh mã QR, sao chép link.
 - Mã QR luôn trỏ bản chính https://vccp-vietnam.github.io/english-kids-vietnam/, sinh ngay trên máy (không gọi dịch vụ ngoài).

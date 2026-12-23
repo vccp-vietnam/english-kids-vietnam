@@ -1,0 +1,1583 @@
+{
+ "id": "g5-u2",
+ "lesson": "g5-u2-our-homes",
+ "title": "Our homes",
+ "titleVi": "Nhà của chúng mình",
+ "topic": "homes",
+ "topicVi": "nhà cửa",
+ "unitActs": [
+  "house",
+  "apartment",
+  "flat",
+  "tower",
+  "building",
+  "villa",
+  "hotel",
+  "skyscraper",
+  "farmhouse",
+  "houseboat",
+  "palace",
+  "address",
+  "street",
+  "floor",
+  "town",
+  "neighborhood",
+  "neighbor",
+  "store",
+  "salon",
+  "firestation",
+  "police",
+  "icecream",
+  "parking",
+  "pool",
+  "gasstation",
+  "fountain"
+ ],
+ "acts": [
+  {
+   "id": "house",
+   "say": "a house",
+   "vi": "ngôi nhà",
+   "emoji": "🏠",
+   "cat": "home",
+   "kw": [
+    "house",
+    "houses"
+   ],
+   "c": "A house can be big or small.",
+   "cVi": "Ngôi nhà có thể to hoặc nhỏ.",
+   "q": "Do you help clean your house?",
+   "qVi": "Em có giúp dọn nhà không?",
+   "yes": "Great helper! Your home looks nice.",
+   "yesVi": "Em giỏi quá! Nhà cửa sẽ gọn đẹp.",
+   "no": "You can start with your own corner.",
+   "noVi": "Em có thể bắt đầu từ góc của mình.",
+   "what": "a building where a family lives",
+   "whatVi": "ngôi nhà nơi một gia đình ở"
+  },
+  {
+   "id": "apartment",
+   "say": "an apartment",
+   "vi": "căn hộ",
+   "emoji": "🏬",
+   "cat": "home",
+   "kw": [
+    "apartment*"
+   ],
+   "c": "An apartment is a home in a big building.",
+   "cVi": "Căn hộ là chỗ ở trong một tòa nhà lớn.",
+   "q": "Do you like looking out of windows?",
+   "qVi": "Em có thích nhìn ra cửa sổ không?",
+   "yes": "Me too! You can see many things.",
+   "yesVi": "Thầy cũng thế! Thấy được bao nhiêu thứ.",
+   "no": "That is OK. Home is nice inside, too.",
+   "noVi": "Không sao. Trong nhà cũng vui mà.",
+   "what": "a home inside a bigger building",
+   "whatVi": "chỗ ở nằm trong một tòa nhà lớn hơn"
+  },
+  {
+   "id": "flat",
+   "say": "a flat",
+   "vi": "căn hộ",
+   "emoji": "🛋️",
+   "cat": "home",
+   "kw": [
+    "flat",
+    "flats"
+   ],
+   "c": "Flat is another word for apartment.",
+   "cVi": "Flat là một cách nói khác của apartment.",
+   "what": "an apartment",
+   "whatVi": "căn hộ"
+  },
+  {
+   "id": "tower",
+   "say": "a tower",
+   "vi": "tòa tháp",
+   "emoji": "🗼",
+   "cat": "home",
+   "kw": [
+    "tower*"
+   ],
+   "c": "A tower is very tall.",
+   "cVi": "Tòa tháp rất cao.",
+   "what": "a very tall and thin building",
+   "whatVi": "công trình rất cao và hẹp"
+  },
+  {
+   "id": "building",
+   "say": "a building",
+   "vi": "tòa nhà",
+   "emoji": "🏢",
+   "cat": "home",
+   "kw": [
+    "building*"
+   ],
+   "c": "A building has walls and a roof.",
+   "cVi": "Tòa nhà có tường và mái.",
+   "what": "a thing with walls and a roof",
+   "whatVi": "công trình có tường và mái"
+  },
+  {
+   "id": "villa",
+   "say": "a villa",
+   "vi": "biệt thự",
+   "emoji": "🏡",
+   "cat": "home",
+   "kw": [
+    "villa*"
+   ],
+   "c": "A villa often has a garden.",
+   "cVi": "Biệt thự thường có vườn.",
+   "what": "a large house with a garden",
+   "whatVi": "ngôi nhà rộng có vườn"
+  },
+  {
+   "id": "hotel",
+   "say": "a hotel",
+   "vi": "khách sạn",
+   "emoji": "🏨",
+   "cat": "home",
+   "kw": [
+    "hotel*"
+   ],
+   "c": "A hotel has rooms for visitors.",
+   "cVi": "Khách sạn có phòng cho khách.",
+   "what": "a place where visitors sleep",
+   "whatVi": "nơi khách đến ngủ lại"
+  },
+  {
+   "id": "skyscraper",
+   "say": "a skyscraper",
+   "vi": "nhà chọc trời",
+   "emoji": "🌆",
+   "cat": "home",
+   "kw": [
+    "skyscraper*"
+   ],
+   "c": "A skyscraper seems to touch the sky.",
+   "cVi": "Nhà chọc trời như chạm tới bầu trời.",
+   "what": "a very, very tall building",
+   "whatVi": "tòa nhà cao thật là cao"
+  },
+  {
+   "id": "farmhouse",
+   "say": "a farmhouse",
+   "vi": "nhà ở nông trại",
+   "emoji": "🚜",
+   "cat": "home",
+   "kw": [
+    "farmhouse*",
+    "farm house"
+   ],
+   "c": "A farmhouse is near fields and animals.",
+   "cVi": "Nhà ở nông trại gần đồng ruộng và con vật.",
+   "q": "Do you like animals?",
+   "qVi": "Em có thích con vật không?",
+   "yes": "Good! You would like farm life.",
+   "yesVi": "Tốt! Em sẽ thích sống ở nông trại.",
+   "no": "That is OK. You may like the green fields.",
+   "noVi": "Không sao. Có thể em thích đồng xanh.",
+   "what": "a house on a farm",
+   "whatVi": "ngôi nhà ở nông trại"
+  },
+  {
+   "id": "houseboat",
+   "say": "a houseboat",
+   "vi": "nhà thuyền",
+   "emoji": "🛥️",
+   "cat": "home",
+   "kw": [
+    "houseboat*",
+    "house boat"
+   ],
+   "c": "A houseboat is a home on the water.",
+   "cVi": "Nhà thuyền là ngôi nhà trên mặt nước.",
+   "what": "a boat that people live in",
+   "whatVi": "chiếc thuyền người ta ở trên đó"
+  },
+  {
+   "id": "palace",
+   "say": "a palace",
+   "vi": "cung điện",
+   "emoji": "🏰",
+   "cat": "home",
+   "kw": [
+    "palace*",
+    "castle*"
+   ],
+   "c": "A palace is a home for a king or queen.",
+   "cVi": "Cung điện là nhà của vua hoặc hoàng hậu.",
+   "what": "a very big home for a king or queen",
+   "whatVi": "nhà rất lớn của vua hoặc hoàng hậu"
+  },
+  {
+   "id": "address",
+   "say": "an address",
+   "vi": "địa chỉ",
+   "emoji": "📮",
+   "cat": "where",
+   "kw": [
+    "address*"
+   ],
+   "c": "An address helps letters find a home.",
+   "cVi": "Địa chỉ giúp thư tìm đúng nhà.",
+   "what": "the number and street of a place",
+   "whatVi": "số nhà và tên đường của một nơi"
+  },
+  {
+   "id": "street",
+   "say": "a street",
+   "vi": "con phố",
+   "emoji": "🛣️",
+   "cat": "where",
+   "kw": [
+    "street*"
+   ],
+   "c": "Look left and right before you cross a street.",
+   "cVi": "Nhìn trái, nhìn phải trước khi qua đường nhé.",
+   "what": "a road with buildings on the sides",
+   "whatVi": "con đường có nhà hai bên"
+  },
+  {
+   "id": "floor",
+   "say": "a floor",
+   "vi": "tầng",
+   "emoji": "🔢",
+   "cat": "where",
+   "kw": [
+    "floor",
+    "floors"
+   ],
+   "c": "Count the floors from the bottom.",
+   "cVi": "Em đếm tầng từ dưới lên nhé.",
+   "what": "one level of a building",
+   "whatVi": "một tầng của tòa nhà"
+  },
+  {
+   "id": "town",
+   "say": "a town",
+   "vi": "thị trấn",
+   "emoji": "🏘️",
+   "cat": "where",
+   "kw": [
+    "town",
+    "towns"
+   ],
+   "c": "A town is smaller than a city.",
+   "cVi": "Thị trấn nhỏ hơn thành phố.",
+   "what": "a place with many homes and shops",
+   "whatVi": "nơi có nhiều nhà và cửa hàng"
+  },
+  {
+   "id": "neighborhood",
+   "say": "a neighborhood",
+   "vi": "khu phố",
+   "emoji": "🌇",
+   "cat": "where",
+   "kw": [
+    "neighborhood*",
+    "neighbourhood*"
+   ],
+   "c": "A good neighborhood is friendly and clean.",
+   "cVi": "Khu phố tốt thì thân thiện và sạch sẽ.",
+   "what": "the area near your home",
+   "whatVi": "vùng quanh nhà em"
+  },
+  {
+   "id": "neighbor",
+   "say": "a neighbor",
+   "vi": "hàng xóm",
+   "emoji": "👋",
+   "cat": "where",
+   "kw": [
+    "neighbor",
+    "neighbors",
+    "neighbour",
+    "neighbours"
+   ],
+   "c": "A good neighbor says hello and helps.",
+   "cVi": "Hàng xóm tốt biết chào hỏi và giúp đỡ.",
+   "what": "a person who lives near you",
+   "whatVi": "người sống gần em"
+  },
+  {
+   "id": "store",
+   "say": "a convenience store",
+   "vi": "cửa hàng tiện lợi",
+   "emoji": "🏪",
+   "cat": "near",
+   "kw": [
+    "convenience store*",
+    "store",
+    "stores"
+   ],
+   "c": "A convenience store sells many small things.",
+   "cVi": "Cửa hàng tiện lợi bán nhiều món nhỏ.",
+   "what": "a small shop that opens long hours",
+   "whatVi": "cửa hàng nhỏ mở nhiều giờ trong ngày"
+  },
+  {
+   "id": "salon",
+   "say": "a hair salon",
+   "vi": "tiệm cắt tóc",
+   "emoji": "💈",
+   "cat": "near",
+   "kw": [
+    "hair salon*",
+    "salon*",
+    "barber*"
+   ],
+   "c": "People get haircuts at a hair salon.",
+   "cVi": "Người ta cắt tóc ở tiệm cắt tóc.",
+   "what": "a shop where people cut hair",
+   "whatVi": "tiệm cắt tóc cho mọi người"
+  },
+  {
+   "id": "firestation",
+   "say": "a fire station",
+   "vi": "trạm cứu hỏa",
+   "emoji": "🚒",
+   "cat": "near",
+   "kw": [
+    "fire station*"
+   ],
+   "c": "Brave firefighters wait at a fire station.",
+   "cVi": "Các chú cứu hỏa dũng cảm trực ở trạm.",
+   "what": "a place for firefighters and fire trucks",
+   "whatVi": "nơi của lính cứu hỏa và xe cứu hỏa"
+  },
+  {
+   "id": "police",
+   "say": "a police station",
+   "vi": "đồn công an",
+   "emoji": "🚓",
+   "cat": "near",
+   "kw": [
+    "police station*",
+    "police"
+   ],
+   "c": "You can go to a police station for help.",
+   "cVi": "Em có thể đến đồn công an để nhờ giúp.",
+   "what": "a place where police officers work",
+   "whatVi": "nơi các chú công an làm việc"
+  },
+  {
+   "id": "icecream",
+   "say": "an ice cream shop",
+   "vi": "tiệm kem",
+   "emoji": "🍦",
+   "cat": "near",
+   "kw": [
+    "ice cream shop*",
+    "ice cream*"
+   ],
+   "c": "Ice cream is nice on a hot day.",
+   "cVi": "Ăn kem ngày nóng thật thích.",
+   "what": "a shop that sells ice cream",
+   "whatVi": "tiệm bán kem"
+  },
+  {
+   "id": "parking",
+   "say": "a parking lot",
+   "vi": "bãi đỗ xe",
+   "emoji": "🅿️",
+   "cat": "near",
+   "kw": [
+    "parking lot*",
+    "parking"
+   ],
+   "c": "Cars and bikes wait in a parking lot.",
+   "cVi": "Ô tô và xe máy đậu ở bãi đỗ xe.",
+   "what": "a place to leave cars",
+   "whatVi": "nơi để xe"
+  },
+  {
+   "id": "pool",
+   "say": "a swimming pool",
+   "vi": "bể bơi",
+   "emoji": "🏊",
+   "cat": "near",
+   "kw": [
+    "swimming pool*",
+    "pool"
+   ],
+   "c": "Always swim with an adult in a pool.",
+   "cVi": "Ở bể bơi, nhớ bơi cùng người lớn nhé.",
+   "q": "Can you swim?",
+   "qVi": "Em có biết bơi không?",
+   "yes": "Good! Still, swim with an adult.",
+   "yesVi": "Giỏi! Nhưng vẫn bơi cùng người lớn nhé.",
+   "no": "You can learn with a teacher one day.",
+   "noVi": "Một ngày nào đó em học bơi với thầy cô nhé.",
+   "what": "a place with water for swimming",
+   "whatVi": "nơi có nước để bơi"
+  },
+  {
+   "id": "gasstation",
+   "say": "a gas station",
+   "vi": "trạm xăng",
+   "emoji": "⛽",
+   "cat": "near",
+   "kw": [
+    "gas station*",
+    "petrol station*"
+   ],
+   "c": "Cars stop at a gas station to get gas.",
+   "cVi": "Xe dừng ở trạm xăng để đổ xăng.",
+   "what": "a place where cars get gas",
+   "whatVi": "nơi đổ xăng cho xe"
+  },
+  {
+   "id": "fountain",
+   "say": "a fountain",
+   "vi": "đài phun nước",
+   "emoji": "⛲",
+   "cat": "near",
+   "kw": [
+    "fountain*"
+   ],
+   "c": "Water jumps up from a fountain.",
+   "cVi": "Nước phun lên từ đài phun nước.",
+   "what": "a thing that shoots water into the air",
+   "whatVi": "công trình phun nước lên cao"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "home",
+   "q": [
+    {
+     "en": "Do you live in a house or an apartment?",
+     "vi": "Em sống trong nhà riêng hay căn hộ?"
+    },
+    {
+     "en": "Tell me about your home. What do you live in?",
+     "vi": "Kể thầy nghe về nhà em. Em ở loại nhà nào?"
+    }
+   ],
+   "hint": "I live in ___.",
+   "opts": [
+    {
+     "en": "I live in a house.",
+     "vi": "Em sống trong một ngôi nhà.",
+     "emoji": "🏠",
+     "kw": [
+      "house"
+     ],
+     "r": {
+      "en": "A house! Home is a nice word.",
+      "vi": "Nhà riêng! Nhà là một từ thật ấm."
+     },
+     "next": "yard"
+    },
+    {
+     "en": "I live in an apartment.",
+     "vi": "Em sống trong một căn hộ.",
+     "emoji": "🏬",
+     "kw": [
+      "apartment*",
+      "flat"
+     ],
+     "r": {
+      "en": "An apartment can be very cozy.",
+      "vi": "Căn hộ có thể rất ấm cúng."
+     },
+     "next": "floor"
+    },
+    {
+     "en": "I live in a farmhouse.",
+     "vi": "Em sống trong nhà ở nông trại.",
+     "emoji": "🚜",
+     "kw": [
+      "farmhouse*",
+      "farm"
+     ],
+     "r": {
+      "en": "Fields all around you. How nice!",
+      "vi": "Xung quanh là đồng ruộng. Thích quá!"
+     }
+    },
+    {
+     "en": "I live on a boat.",
+     "vi": "Em sống trên thuyền.",
+     "emoji": "🛥️",
+     "kw": [
+      "boat",
+      "houseboat*"
+     ],
+     "r": {
+      "en": "A home on the water! Stay safe there.",
+      "vi": "Nhà trên mặt nước! Em nhớ giữ an toàn nhé."
+     }
+    }
+   ],
+   "open": [
+    "i live",
+    "my home is",
+    "it is"
+   ],
+   "any": {
+    "en": "Every home can be a warm home.",
+    "vi": "Nhà nào cũng có thể ấm áp."
+   }
+  },
+  {
+   "id": "yard",
+   "q": [
+    {
+     "en": "Do you have a yard at your home?",
+     "vi": "Nhà em có sân không?"
+    }
+   ],
+   "sub": true,
+   "opts": [
+    {
+     "en": "Yes, I do.",
+     "vi": "Có ạ.",
+     "emoji": "🌳",
+     "kw": [
+      "yes"
+     ],
+     "r": {
+      "en": "A yard is good for playing and planting.",
+      "vi": "Có sân thì tha hồ chơi và trồng cây."
+     }
+    },
+    {
+     "en": "No, I don't.",
+     "vi": "Không ạ.",
+     "emoji": "🪟",
+     "kw": [
+      "no"
+     ],
+     "r": {
+      "en": "No problem. A window can hold a small plant.",
+      "vi": "Không sao. Cửa sổ cũng đặt được chậu cây nhỏ."
+     }
+    }
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể."
+   }
+  },
+  {
+   "id": "floor",
+   "q": [
+    {
+     "en": "Do you live on a high floor?",
+     "vi": "Em sống ở tầng cao không?"
+    }
+   ],
+   "sub": true,
+   "opts": [
+    {
+     "en": "Yes, I do.",
+     "vi": "Có ạ.",
+     "emoji": "🔝",
+     "kw": [
+      "yes",
+      "high",
+      "fifth"
+     ],
+     "r": {
+      "en": "You can see far from up there.",
+      "vi": "Ở trên đó em nhìn được xa lắm."
+     }
+    },
+    {
+     "en": "No, I don't.",
+     "vi": "Không ạ.",
+     "emoji": "⬇️",
+     "kw": [
+      "no",
+      "low",
+      "ground",
+      "first"
+     ],
+     "r": {
+      "en": "Low floors are easy. Not many stairs!",
+      "vi": "Tầng thấp tiện lắm. Ít phải leo cầu thang!"
+     }
+    }
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể."
+   }
+  },
+  {
+   "id": "area",
+   "q": [
+    {
+     "en": "Do you live in a city, a town or a village?",
+     "vi": "Em sống ở thành phố, thị trấn hay làng quê?"
+    }
+   ],
+   "hint": "I live in a ___.",
+   "opts": [
+    {
+     "en": "I live in a city.",
+     "vi": "Em sống ở thành phố.",
+     "emoji": "🏙️",
+     "kw": [
+      "city"
+     ],
+     "r": {
+      "en": "A city has tall buildings and busy streets.",
+      "vi": "Thành phố có nhà cao và phố đông."
+     }
+    },
+    {
+     "en": "I live in a town.",
+     "vi": "Em sống ở thị trấn.",
+     "emoji": "🏘️",
+     "kw": [
+      "town"
+     ],
+     "r": {
+      "en": "A town is not too big. Lovely!",
+      "vi": "Thị trấn không quá to. Hay quá!"
+     }
+    },
+    {
+     "en": "I live in a village.",
+     "vi": "Em sống ở làng.",
+     "emoji": "🌾",
+     "kw": [
+      "village",
+      "countryside"
+     ],
+     "r": {
+      "en": "A village has trees, fields and fresh air.",
+      "vi": "Làng quê có cây, đồng và không khí trong lành."
+     }
+    }
+   ],
+   "open": [
+    "i live",
+    "it is",
+    "in a",
+    "in the"
+   ],
+   "any": {
+    "en": "That sounds like a nice place.",
+    "vi": "Nghe như một nơi dễ chịu."
+   }
+  },
+  {
+   "id": "near",
+   "q": [
+    {
+     "en": "What is near your home?",
+     "vi": "Gần nhà em có gì?"
+    },
+    {
+     "en": "Walk out of your door. What can you see?",
+     "vi": "Bước ra khỏi cửa nhé. Em thấy gì?"
+    }
+   ],
+   "hint": "There is ___ near my home.",
+   "cat": "near",
+   "say": "There is {a} near my home.",
+   "you": {
+    "en": "There is {a} near your home.",
+    "vi": "gần nhà em có {a}."
+   },
+   "open": [
+    "there is",
+    "there are",
+    "i can see",
+    "i see"
+   ],
+   "any": {
+    "en": "Thank you! Now I can picture your street.",
+    "vi": "Cảm ơn em! Giờ thầy hình dung ra phố em rồi."
+   }
+  },
+  {
+   "id": "neighbor",
+   "q": [
+    {
+     "en": "Are your neighbors friendly?",
+     "vi": "Hàng xóm nhà em có thân thiện không?"
+    }
+   ],
+   "hint": "Yes, they are.",
+   "opts": [
+    {
+     "en": "Yes, they are.",
+     "vi": "Có ạ.",
+     "emoji": "😊",
+     "kw": [
+      "yes",
+      "friendly",
+      "kind",
+      "nice"
+     ],
+     "r": {
+      "en": "Good neighbors are like good friends.",
+      "vi": "Hàng xóm tốt như bạn tốt vậy."
+     }
+    },
+    {
+     "en": "Not very.",
+     "vi": "Không lắm ạ.",
+     "emoji": "🤔",
+     "kw": [
+      "no",
+      "not very"
+     ],
+     "r": {
+      "en": "You can still be polite and say hello.",
+      "vi": "Em vẫn có thể lễ phép chào hỏi."
+     }
+    }
+   ],
+   "open": [
+    "they are",
+    "my neighbors"
+   ],
+   "any": {
+    "en": "A kind hello helps every street.",
+    "vi": "Một lời chào tử tế làm khu phố vui hơn."
+   }
+  },
+  {
+   "id": "room",
+   "q": [
+    {
+     "en": "What is your favorite place at home?",
+     "vi": "Em thích chỗ nào nhất trong nhà?"
+    }
+   ],
+   "hint": "It's ___.",
+   "opts": [
+    {
+     "en": "It's my bedroom.",
+     "vi": "Phòng ngủ của em.",
+     "emoji": "🛏️",
+     "kw": [
+      "bedroom",
+      "bed"
+     ],
+     "r": {
+      "en": "A quiet place to rest and dream.",
+      "vi": "Chỗ yên tĩnh để nghỉ và mơ."
+     }
+    },
+    {
+     "en": "It's the kitchen.",
+     "vi": "Nhà bếp.",
+     "emoji": "🍳",
+     "kw": [
+      "kitchen",
+      "cook*"
+     ],
+     "r": {
+      "en": "The kitchen smells good at dinner time.",
+      "vi": "Đến giờ cơm, bếp thơm lắm."
+     }
+    },
+    {
+     "en": "It's the living room.",
+     "vi": "Phòng khách.",
+     "emoji": "🛋️",
+     "kw": [
+      "living room",
+      "sofa",
+      "tv"
+     ],
+     "r": {
+      "en": "The family can sit and talk there.",
+      "vi": "Cả nhà ngồi đó trò chuyện được."
+     }
+    },
+    {
+     "en": "It's the yard.",
+     "vi": "Cái sân.",
+     "emoji": "🌳",
+     "kw": [
+      "yard",
+      "garden"
+     ],
+     "r": {
+      "en": "Fresh air and room to play. Great!",
+      "vi": "Thoáng mát, rộng chỗ chơi. Tuyệt!"
+     }
+    }
+   ],
+   "open": [
+    "it is",
+    "my favorite place is",
+    "i like"
+   ],
+   "any": {
+    "en": "It is nice to have a favorite spot.",
+    "vi": "Có một góc yêu thích thật hay."
+   }
+  },
+  {
+   "id": "address",
+   "q": [
+    {
+     "en": "Mai lives at 23 Flower Street. What is her address?",
+     "vi": "Mai sống ở số 23 phố Flower. Địa chỉ của bạn ấy là gì?"
+    }
+   ],
+   "hint": "It's ___ Flower Street.",
+   "opts": [
+    {
+     "en": "It's 23 Flower Street.",
+     "vi": "Số 23 phố Flower.",
+     "emoji": "📮",
+     "kw": [
+      "twenty three"
+     ],
+     "r": {
+      "en": "Yes! You listened very well.",
+      "vi": "Đúng rồi! Em nghe giỏi lắm."
+     }
+    },
+    {
+     "en": "It's 32 Flower Street.",
+     "vi": "Số 32 phố Flower.",
+     "emoji": "📭",
+     "kw": [
+      "thirty two"
+     ],
+     "r": {
+      "en": "Almost! It is 23 Flower Street.",
+      "vi": "Gần đúng rồi! Là số 23 phố Flower."
+     }
+    }
+   ],
+   "open": [
+    "it is"
+   ],
+   "any": {
+    "en": "Listen again: 23 Flower Street.",
+    "vi": "Nghe lại nhé: số 23 phố Flower."
+   }
+  },
+  {
+   "id": "dream",
+   "q": [
+    {
+     "en": "What is your dream home?",
+     "vi": "Ngôi nhà mơ ước của em là gì?"
+    },
+    {
+     "en": "Close your eyes. What home do you see?",
+     "vi": "Nhắm mắt lại nhé. Em thấy ngôi nhà nào?"
+    }
+   ],
+   "hint": "My dream home is ___.",
+   "cat": "home",
+   "say": "My dream home is {a}.",
+   "you": {
+    "en": "Your dream home is {a}.",
+    "vi": "ngôi nhà mơ ước của em là {a}."
+   },
+   "open": [
+    "my dream home is",
+    "i would like",
+    "i want"
+   ],
+   "any": {
+    "en": "That is a nice dream.",
+    "vi": "Giấc mơ đẹp đấy."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Now tell me two things about your dream home.",
+     "vi": "Giờ em kể hai điều về ngôi nhà mơ ước nhé."
+    }
+   ],
+   "hint": "I'd like to live in ___ near ___.",
+   "cat": "home",
+   "say": "I would like to live in {a} near a park.",
+   "you": {
+    "en": "You'd like to live in {a}.",
+    "vi": "em muốn sống trong {a}."
+   },
+   "open": [
+    "i would like",
+    "i want",
+    "my dream"
+   ],
+   "any": {
+    "en": "Wonderful! Your dream home sounds happy.",
+    "vi": "Tuyệt vời! Ngôi nhà mơ ước nghe vui quá."
+   }
+  }
+ ],
+ "askme": [
+  "Do you live in a house?",
+  "What is your address?",
+  "What is your dream home?",
+  "Do you like tall buildings?",
+  "What is your favorite place?",
+  "Do you have neighbors?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "do you live in a house",
+    "do you live in an apartment"
+   ],
+   "a": "I live in this app. It is my little home.|Thầy ở trong app này. Đó là ngôi nhà nhỏ của thầy."
+  },
+  {
+   "q": [
+    "what is your address",
+    "where do you live"
+   ],
+   "a": "My home is this app. It has no street!|Nhà thầy là app này. Không có đường phố nào đâu!"
+  },
+  {
+   "q": [
+    "what is your dream home"
+   ],
+   "a": "A houseboat! I want to see fish every day.|Nhà thuyền! Thầy muốn ngày nào cũng thấy cá."
+  },
+  {
+   "q": [
+    "do you like tall buildings",
+    "do you like towers"
+   ],
+   "a": "Yes, I do. The view is wide from the top.|Có chứ. Trên đỉnh nhìn được rộng lắm."
+  },
+  {
+   "q": [
+    "what do you like at home",
+    "what is your favorite place"
+   ],
+   "a": "I like a quiet corner with many books.|Thầy thích một góc yên tĩnh nhiều sách."
+  },
+  {
+   "q": [
+    "do you have neighbors",
+    "who is your neighbor"
+   ],
+   "a": "My neighbors are the other lessons. Ha ha!|Hàng xóm của thầy là các bài học khác. Ha ha!"
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess what it is!",
+   "vi": "Nghe rồi đoán xem đó là gì nhé!"
+  },
+  "chip": "It is {a}.",
+  "hint": "It is ___."
+ },
+ "riddles": [
+  {
+   "a": "apartment",
+   "clues": [
+    {
+     "en": "I am a home inside a big building.",
+     "vi": "Tôi là chỗ ở trong một tòa nhà lớn."
+    },
+    {
+     "en": "My name starts with the letter A.",
+     "vi": "Tên tiếng Anh của tôi bắt đầu bằng chữ A."
+    },
+    {
+     "en": "Other families live above me and below me.",
+     "vi": "Các gia đình khác sống trên và dưới tôi."
+    }
+   ]
+  },
+  {
+   "a": "houseboat",
+   "clues": [
+    {
+     "en": "People cook and sleep in me.",
+     "vi": "Người ta nấu ăn và ngủ trong tôi."
+    },
+    {
+     "en": "Fish swim under my floor.",
+     "vi": "Cá bơi dưới sàn nhà tôi."
+    },
+    {
+     "en": "I am a home that floats on a river.",
+     "vi": "Tôi là ngôi nhà nổi trên sông."
+    }
+   ]
+  },
+  {
+   "a": "palace",
+   "clues": [
+    {
+     "en": "I am very big and beautiful.",
+     "vi": "Tôi rất to và đẹp."
+    },
+    {
+     "en": "I have golden rooms in many old stories.",
+     "vi": "Trong nhiều truyện xưa tôi có những phòng dát vàng."
+    },
+    {
+     "en": "A king and a queen live in me.",
+     "vi": "Vua và hoàng hậu sống trong tôi."
+    }
+   ]
+  },
+  {
+   "a": "skyscraper",
+   "clues": [
+    {
+     "en": "You can find me in big cities.",
+     "vi": "Em thấy tôi ở các thành phố lớn."
+    },
+    {
+     "en": "I have many, many floors and fast elevators.",
+     "vi": "Tôi có rất nhiều tầng và thang máy chạy nhanh."
+    },
+    {
+     "en": "I am so tall that I seem to touch the clouds.",
+     "vi": "Tôi cao đến mức như chạm vào mây."
+    }
+   ]
+  },
+  {
+   "a": "firestation",
+   "clues": [
+    {
+     "en": "Big red trucks sleep inside me.",
+     "vi": "Những chiếc xe to màu đỏ nghỉ trong tôi."
+    },
+    {
+     "en": "A loud bell can ring in me.",
+     "vi": "Trong tôi có thể vang tiếng chuông to."
+    },
+    {
+     "en": "Firefighters wait here for a call.",
+     "vi": "Lính cứu hỏa trực ở đây chờ điện gọi."
+    }
+   ]
+  },
+  {
+   "a": "police",
+   "clues": [
+    {
+     "en": "People come to me when they need help.",
+     "vi": "Người ta đến chỗ tôi khi cần giúp."
+    },
+    {
+     "en": "A lost child can be safe with me.",
+     "vi": "Trẻ đi lạc được an toàn ở chỗ tôi."
+    },
+    {
+     "en": "Police officers work inside me.",
+     "vi": "Các chú công an làm việc trong tôi."
+    }
+   ]
+  },
+  {
+   "a": "salon",
+   "clues": [
+    {
+     "en": "I have big mirrors and soft chairs.",
+     "vi": "Tôi có gương to và ghế êm."
+    },
+    {
+     "en": "I hear snip, snip all day.",
+     "vi": "Cả ngày tôi nghe tiếng xoẹt xoẹt."
+    },
+    {
+     "en": "People come here to cut their hair.",
+     "vi": "Người ta đến đây cắt tóc."
+    }
+   ]
+  },
+  {
+   "a": "icecream",
+   "clues": [
+    {
+     "en": "Children smile when they see me.",
+     "vi": "Trẻ em thấy tôi là cười."
+    },
+    {
+     "en": "Everything here is very cold.",
+     "vi": "Đồ ở đây đều rất lạnh."
+    },
+    {
+     "en": "I sell sweet scoops in cones.",
+     "vi": "Tôi bán những viên ngọt trên bánh ốc quế."
+    }
+   ]
+  },
+  {
+   "a": "pool",
+   "clues": [
+    {
+     "en": "I am full of clear blue water.",
+     "vi": "Tôi đầy nước xanh trong."
+    },
+    {
+     "en": "People wear caps and goggles here.",
+     "vi": "Người ta đội mũ và đeo kính ở đây."
+    },
+    {
+     "en": "You can swim in me with an adult.",
+     "vi": "Em có thể bơi trong tôi cùng người lớn."
+    }
+   ]
+  },
+  {
+   "a": "gasstation",
+   "clues": [
+    {
+     "en": "Cars and motorbikes stop at me.",
+     "vi": "Ô tô và xe máy dừng ở chỗ tôi."
+    },
+    {
+     "en": "They drink from my long pipes.",
+     "vi": "Chúng “uống” từ những ống dài của tôi."
+    },
+    {
+     "en": "You pay here to fill the tank.",
+     "vi": "Em trả tiền ở đây để đổ đầy bình."
+    }
+   ]
+  },
+  {
+   "a": "neighbor",
+   "clues": [
+    {
+     "en": "I am a person, not a place.",
+     "vi": "Tôi là người, không phải nơi chốn."
+    },
+    {
+     "en": "You can see me from your door.",
+     "vi": "Đứng ở cửa nhà, em có thể thấy tôi."
+    },
+    {
+     "en": "I live in the home next to yours.",
+     "vi": "Tôi sống ở nhà sát bên em."
+    }
+   ]
+  },
+  {
+   "a": "fountain",
+   "clues": [
+    {
+     "en": "I am often in a park or a square.",
+     "vi": "Tôi thường ở công viên hoặc quảng trường."
+    },
+    {
+     "en": "I am not a home or a shop.",
+     "vi": "Tôi không phải nhà ở hay cửa hàng."
+    },
+    {
+     "en": "I shoot water up into the air.",
+     "vi": "Tôi phun nước lên cao."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "What's your address? What's your address?",
+    "vi": "Địa chỉ của bạn là gì? Địa chỉ của bạn là gì?"
+   },
+   {
+    "en": "It's ten, Hoa Binh Street, the best!",
+    "vi": "Là số mười, phố Hòa Bình, tuyệt nhất!"
+   },
+   {
+    "en": "Do you live in an apartment? Yes, I do!",
+    "vi": "Bạn sống ở căn hộ phải không? Đúng vậy!"
+   },
+   {
+    "en": "On the fifth floor, with a view!",
+    "vi": "Ở tầng năm, ngắm cảnh đẹp!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Birthday Cake",
+  "titleVi": "Chiếc bánh sinh nhật",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🎂🚲",
+    "lines": [
+     {
+      "en": "Kiet takes cakes to people. Today he has a birthday cake.",
+      "vi": "Anh Kiệt đi giao bánh. Hôm nay anh mang một chiếc bánh sinh nhật."
+     },
+     {
+      "en": "Rain made the address wet. He cannot read the number!",
+      "vi": "Mưa làm ướt tờ địa chỉ. Anh không đọc được số nhà!"
+     }
+    ],
+    "q": {
+     "en": "Does he ask a neighbor or go to the police station?",
+     "vi": "Anh hỏi một người hàng xóm hay đến đồn công an?"
+    },
+    "opts": [
+     {
+      "en": "He asks a neighbor.",
+      "vi": "Anh hỏi một người hàng xóm.",
+      "emoji": "👋",
+      "kw": [
+       "neighbor*"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "He goes to the police station.",
+      "vi": "Anh đến đồn công an.",
+      "emoji": "🚓",
+      "kw": [
+       "police*"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "👵🌼",
+    "lines": [
+     {
+      "en": "An old neighbor, Mrs. Sau, is watering her flowers.",
+      "vi": "Một bác hàng xóm, bà Sáu, đang tưới hoa."
+     },
+     {
+      "en": "“A birthday today? Maybe Bi or Na,” she says.",
+      "vi": "Bà nói: Hôm nay sinh nhật à? Chắc là Bi hoặc Na."
+     }
+    ],
+    "q": {
+     "en": "Does he go to the tall building or the little house?",
+     "vi": "Anh đến tòa nhà cao hay ngôi nhà nhỏ?"
+    },
+    "opts": [
+     {
+      "en": "He goes to the tall building.",
+      "vi": "Anh đến tòa nhà cao.",
+      "emoji": "🏢",
+      "kw": [
+       "tall",
+       "building"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "He goes to the little house.",
+      "vi": "Anh đến ngôi nhà nhỏ.",
+      "emoji": "🏠",
+      "kw": [
+       "little",
+       "house"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "🚓👮",
+    "lines": [
+     {
+      "en": "A kind police officer looks at the wet paper.",
+      "vi": "Một cô công an tốt bụng xem tờ giấy ướt."
+     },
+     {
+      "en": "“I can read this: Na, Rose Street,” she says.",
+      "vi": "Cô nói: Tôi đọc được: Na, phố Rose."
+     }
+    ],
+    "q": {
+     "en": "Does Kiet walk or ride his bike to Rose Street?",
+     "vi": "Anh Kiệt đi bộ hay đạp xe đến phố Rose?"
+    },
+    "opts": [
+     {
+      "en": "He walks.",
+      "vi": "Anh đi bộ.",
+      "emoji": "🚶",
+      "kw": [
+       "walk*"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "He rides his bike.",
+      "vi": "Anh đạp xe.",
+      "emoji": "🚲",
+      "kw": [
+       "ride*",
+       "bike"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "🏢🔔",
+    "lines": [
+     {
+      "en": "In the building, Bi lives on the third floor.",
+      "vi": "Trong tòa nhà, Bi sống ở tầng ba."
+     },
+     {
+      "en": "Bi opens the door. “It is not my birthday,” he says.",
+      "vi": "Bi mở cửa. Bạn nói: Hôm nay không phải sinh nhật tớ."
+     }
+    ],
+    "q": {
+     "en": "Does Kiet ask Bi for help or call the cake shop?",
+     "vi": "Anh Kiệt nhờ Bi giúp hay gọi tiệm bánh?"
+    },
+    "opts": [
+     {
+      "en": "He asks Bi for help.",
+      "vi": "Anh nhờ Bi giúp.",
+      "emoji": "🙋",
+      "kw": [
+       "help",
+       "bi"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "He calls the cake shop.",
+      "vi": "Anh gọi tiệm bánh.",
+      "emoji": "📞",
+      "kw": [
+       "call*",
+       "shop"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "🏠🎈",
+    "lines": [
+     {
+      "en": "The little house has balloons on the door. It is Na's house!",
+      "vi": "Ngôi nhà nhỏ treo bóng bay ở cửa. Đó là nhà của Na!"
+     },
+     {
+      "en": "“My cake!” says Na. Her family claps and smiles.",
+      "vi": "Na reo: Bánh của em đây rồi! Cả nhà vỗ tay và cười."
+     }
+    ],
+    "end": {
+     "en": "Kiet gets the first piece of cake. The end.",
+     "vi": "Anh Kiệt được mời miếng bánh đầu tiên. Hết."
+    }
+   },
+   "f": {
+    "img": "🚶🍦",
+    "lines": [
+     {
+      "en": "Kiet walks past an ice cream shop. A girl waves at him.",
+      "vi": "Anh Kiệt đi ngang tiệm kem. Một bạn gái vẫy anh."
+     },
+     {
+      "en": "“I am Na, at 38 Rose Street. Is that my cake?”",
+      "vi": "Bạn nói: Em là Na, nhà số 38 phố Rose. Bánh của em ạ?"
+     }
+    ],
+    "q": {
+     "en": "Does he give her the cake here or at her house?",
+     "vi": "Anh đưa bánh ở đây hay ở nhà bạn?"
+    },
+    "opts": [
+     {
+      "en": "At her house.",
+      "vi": "Ở nhà bạn.",
+      "emoji": "🏠",
+      "kw": [
+       "house",
+       "home"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "Here, at the shop.",
+      "vi": "Ở đây, tại tiệm kem.",
+      "emoji": "🍦",
+      "kw": [
+       "here",
+       "shop",
+       "ice"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "🚲💨",
+    "lines": [
+     {
+      "en": "Kiet rides slowly and safely. Soon he sees a long street.",
+      "vi": "Anh Kiệt đạp xe chậm và an toàn. Chẳng mấy chốc anh thấy con phố dài."
+     },
+     {
+      "en": "He hears a birthday song from one window. It is Na's home!",
+      "vi": "Anh nghe bài hát sinh nhật vang ra từ một cửa sổ. Đó là nhà Na!"
+     }
+    ],
+    "end": {
+     "en": "The cake is just in time. The end.",
+     "vi": "Bánh đến vừa kịp lúc. Hết."
+    }
+   },
+   "h": {
+    "img": "🙋🗺️",
+    "lines": [
+     {
+      "en": "Bi knows everyone. “Na lives in the yellow house,” he says.",
+      "vi": "Bi biết mọi người. Bạn nói: Na ở ngôi nhà màu vàng."
+     },
+     {
+      "en": "Bi walks there with Kiet. Na is very happy.",
+      "vi": "Bi đi cùng anh Kiệt tới đó. Na vui lắm."
+     }
+    ],
+    "end": {
+     "en": "Na asks Bi to stay for cake, too. The end.",
+     "vi": "Na mời Bi ở lại ăn bánh cùng. Hết."
+    }
+   },
+   "i": {
+    "img": "📞🎂",
+    "lines": [
+     {
+      "en": "The cake shop says, “It is 38 Rose Street.”",
+      "vi": "Tiệm bánh bảo: Địa chỉ là số 38 phố Rose."
+     },
+     {
+      "en": "Kiet goes there and rings the bell. Na opens the door.",
+      "vi": "Anh Kiệt đến đó và bấm chuông. Na mở cửa."
+     }
+    ],
+    "end": {
+     "en": "Now Kiet writes addresses in a dry bag. The end.",
+     "vi": "Từ đó anh Kiệt cất địa chỉ trong túi khô ráo. Hết."
+    }
+   },
+   "j": {
+    "img": "🏠🕯️",
+    "lines": [
+     {
+      "en": "At the house, Na's family lights the candles.",
+      "vi": "Ở nhà, gia đình Na thắp nến."
+     },
+     {
+      "en": "Everyone sings. Kiet sings the loudest!",
+      "vi": "Mọi người cùng hát. Anh Kiệt hát to nhất!"
+     }
+    ],
+    "end": {
+     "en": "It is a happy birthday on Rose Street. The end.",
+     "vi": "Một sinh nhật vui trên phố Rose. Hết."
+    }
+   },
+   "k": {
+    "img": "🍦🎉",
+    "lines": [
+     {
+      "en": "Na calls her mom to the shop. Mom brings the friends, too.",
+      "vi": "Na gọi mẹ ra tiệm kem. Mẹ dẫn cả các bạn đến."
+     },
+     {
+      "en": "They have cake and ice cream together.",
+      "vi": "Mọi người cùng ăn bánh và ăn kem."
+     }
+    ],
+    "end": {
+     "en": "What a sweet birthday party! The end.",
+     "vi": "Một bữa tiệc sinh nhật thật ngọt ngào! Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "live-in",
+   "re": "\\bi live (a|an|the)",
+   "to": "i live in $1",
+   "tip": "Nói sống trong nhà nào thì có \"in\": I live in a house."
+  }
+ ]
+}

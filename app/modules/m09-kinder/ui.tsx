@@ -1,6 +1,7 @@
 /** Giao diện Mầm non (M9): Làng Mầm Non, bài 4 bước nghe – nhại – vận động – chơi, thư viện nghe phát liên tục. */
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { setTutorStep } from '../m18-tutor';
+import { PhonicsStep } from '../m19-phonics';
 import * as Audio from '../m02-audio';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
 import { Runner, finishLesson, saveStep, getProgress, summarize, type ActivityResult } from '../m06-games';
@@ -17,6 +18,8 @@ export async function loadTopic(packId: string): Promise<{ pack: PackInfo; lesso
   const pack = (await listPacks()).find((p) => p.id === packId);
   if (!pack) throw new Error('Chưa có gói ' + packId);
   const [lesson, tracks] = await Promise.all([readJson<KLesson>(pack, 'lesson.json'), readJson<Track[]>(pack, 'listening.json')]);
+  // Phonics là phần bắt buộc: mọi chủ đề Mầm non có thêm bước "Chữ & âm" cuối bài
+  if (!lesson.steps.some((x) => x.kind === 'phonics')) lesson.steps = [...lesson.steps, { kind: 'phonics', title: 'Letters', vi: 'Chữ & âm', activities: [] }];
   return { pack, lesson, tracks };
 }
 
@@ -40,7 +43,7 @@ function Top(props: { title: string; onBack: () => void; right?: any }) {
   return (
     <div class="play-top">
       <button class="xbtn" aria-label="Quay lại" onClick={props.onBack}>←</button>
-      <h2 style={{ flex: 1, fontSize: '26px', color: 'var(--glow)' }}>{props.title}</h2>
+      <h2 style={{ flex: 1, fontSize: '26px', color: 'var(--glow-ink)' }}>{props.title}</h2>
       {props.right}
     </div>
   );
@@ -85,7 +88,7 @@ export function KinderVillage(props: { child: Child; onBack: () => void; onOpen:
 }
 
 /** Vận động theo lệnh (TPR): hình to chuyển động + lời đọc, con làm theo rồi bấm Done. */
-export function TprView(props: { items: Tpr[]; resolve: (m: string) => string; onDone: () => void }) {
+export function TprView(props: { items: Tpr[]; resolve: (m: string) => string; onDone: () => void; onExit?: () => void }) {
   useEffect(() => () => Audio.stopClip(), []); // rời bước/màn hình: ngắt tiếng đang đọc
   const [i, setI] = useState(0);
   const t = props.items[i];
@@ -93,7 +96,10 @@ export function TprView(props: { items: Tpr[]; resolve: (m: string) => string; o
   if (!t) return null;
   return (
     <div class="play">
-      <div class="pbar"><i style={{ width: `${(i / props.items.length) * 100}%` }} /></div>
+      <div class="play-top">
+        {props.onExit && <button class="xbtn" aria-label="Thoát" onClick={props.onExit}>✕</button>}
+        <div class="pbar"><i style={{ width: `${(i / props.items.length) * 100}%` }} /></div>
+      </div>
       <div class="tpr glass">
         <span class={`big mv-${t.move}`}>{t.emoji}</span>
         <h2>{t.text}</h2>
@@ -114,8 +120,14 @@ export function KinderLesson(props: { child: Child; packId: string; onExit: () =
   const [end, setEnd] = useState<{ stars: number } | null>(null);
   const results = useRef<ActivityResult[]>([]);
   const t0 = useRef(Date.now());
-  const starting = useRef(false);
-  useEffect(() => { getProgress(props.child.id, props.packId).then((p) => p && setDone(p.steps)); }, [props.packId]);
+  const want = useRef<number | null>(null); // bước sắp vào, trong lúc Pu đọc tên bước
+  const [ready, setReady] = useState(false);
+  const autoStart = useRef<(() => void) | null>(null);
+  const gone = useRef(false);
+  useEffect(() => () => { gone.current = true; }, []);
+  useEffect(() => { getProgress(props.child.id, props.packId).then((p) => { if (p) setDone(p.steps); setReady(true); }); }, [props.packId]);
+  // Vừa mở bài: tự vào bước đang dở, bé khỏi bấm ▶ thêm lần nữa. Thoát ra thì vẫn thấy danh sách bước.
+  useEffect(() => { if (d && ready) autoStart.current?.(); }, [d, ready]);
   if (err) return <div class="play"><Top title="Oops" onBack={props.onExit} /><p class="msg">Chưa tải được bài: {err}</p></div>;
   if (!d) return <div class="play"><p class="muted" style={{ textAlign: 'center' }}>Loading… 🐾</p></div>;
   const L = d.lesson;
@@ -138,7 +150,7 @@ export function KinderLesson(props: { child: Child; packId: string; onExit: () =
       <div class="play">
         <div class="done-scr glass" style={{ borderRadius: '28px' }}>
           <img class="mascot" src={`${base}img/pu.svg`} alt="" />
-          <h2 style={{ fontSize: '34px', color: 'var(--glow)' }}>Super! {L.emoji}</h2>
+          <h2 style={{ fontSize: '34px', color: 'var(--glow-ink)' }}>Super! {L.emoji}</h2>
           <div class="stars">{[1, 2, 3].map((k) => <i class={k <= end.stars ? '' : 'off'} style={{ animationDelay: `${k * 0.2}s` }}>⭐</i>)}</div>
         </div>
         <div class="tip">
@@ -152,7 +164,8 @@ export function KinderLesson(props: { child: Child; packId: string; onExit: () =
   if (step != null) {
     const s = L.steps[step];
     setTutorStep(s.kind);
-    if (s.kind === 'move') return <TprView items={s.tpr} resolve={resolve} onDone={() => finishStep(s, 1)} />;
+    if (s.kind === 'move') return <TprView items={s.tpr} resolve={resolve} onDone={() => finishStep(s, 1)} onExit={() => setStep(null)} />;
+    if (s.kind === 'phonics') return <PhonicsStep child={props.child} onExit={() => setStep(null)} onFinish={(r, score) => { results.current.push(...r); finishStep(s, score); }} />;
     return (
       <Runner activities={s.activities} level="kinder" resolve={resolve} guide={s.kind === 'play' ? 'sam' : 'pu'} onExit={() => setStep(null)}
         onFinish={(r) => { results.current.push(...r.results); finishStep(s, r.score); }} />
@@ -162,12 +175,15 @@ export function KinderLesson(props: { child: Child; packId: string; onExit: () =
   const next = L.steps.findIndex((s) => done[s.kind] == null);
   // Pu đọc tên bước ("Let's listen!") rồi mới vào bước, để lời gọi không bị lời bài đầu tiên cắt ngang.
   const go = async (i: number) => {
-    if (starting.current) return;
-    starting.current = true;
-    await Promise.race([cue(props.packId, 'step-' + L.steps[i].kind), new Promise((r) => setTimeout(r, 2200))]);
-    starting.current = false;
-    setStep(i);
+    const busy = want.current != null;
+    want.current = i; // bé bấm bước khác khi app đang tự vào: theo bước bé chọn
+    if (busy) return;
+    await Promise.race([cue(props.packId, 'step-' + L.steps[i].kind), new Promise((r) => setTimeout(r, 1300))]); // tiếng lời gọi dứt ở ~1,1–1,45s, phần sau là im lặng
+    const w = want.current;
+    want.current = null;
+    if (!gone.current) setStep(w);
   };
+  autoStart.current = next >= 0 ? () => void go(next) : null;
   return (
     <div class="play">
       <Top title={`${L.emoji} ${L.title}`} onBack={props.onExit} />

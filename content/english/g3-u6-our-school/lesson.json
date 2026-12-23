@@ -8,53 +8,214 @@
  "emoji": "🏫",
  "words": [
   {
-   "word": "school",
-   "vi": "trường học",
-   "img": "🏫",
-   "audio": "audio/w-school.mp3",
-   "tags": []
-  },
-  {
    "word": "classroom",
    "vi": "lớp học",
-   "img": "🧑‍🏫",
+   "img": "🏫🪑",
    "audio": "audio/w-classroom.mp3",
-   "tags": []
+   "tags": [
+    "rooms"
+   ]
   },
   {
    "word": "library",
    "vi": "thư viện",
    "img": "📚",
    "audio": "audio/w-library.mp3",
-   "tags": []
-  },
-  {
-   "word": "playground",
-   "vi": "sân chơi",
-   "img": "🛝",
-   "audio": "audio/w-playground.mp3",
-   "tags": []
+   "tags": [
+    "rooms"
+   ]
   },
   {
    "word": "gym",
    "vi": "phòng thể dục",
    "img": "🤸",
    "audio": "audio/w-gym.mp3",
-   "tags": []
+   "tags": [
+    "rooms"
+   ]
   },
   {
    "word": "computer room",
    "vi": "phòng máy tính",
-   "img": "💻",
+   "img": "🖥️",
    "audio": "audio/w-computer-room.mp3",
-   "tags": []
+   "tags": [
+    "rooms"
+   ]
+  },
+  {
+   "word": "music room",
+   "vi": "phòng nhạc",
+   "img": "🎵",
+   "audio": "audio/w-music-room.mp3",
+   "tags": [
+    "rooms"
+   ]
+  },
+  {
+   "word": "art room",
+   "vi": "phòng mỹ thuật",
+   "img": "🎨",
+   "audio": "audio/w-art-room.mp3",
+   "tags": [
+    "rooms"
+   ]
+  },
+  {
+   "word": "cafeteria",
+   "vi": "căng tin",
+   "img": "🍽️",
+   "audio": "audio/w-cafeteria.mp3",
+   "tags": [
+    "rooms"
+   ]
+  },
+  {
+   "word": "restroom",
+   "vi": "nhà vệ sinh",
+   "img": "🚻",
+   "audio": "audio/w-restroom.mp3",
+   "tags": [
+    "rooms"
+   ]
+  },
+  {
+   "word": "school",
+   "vi": "trường học",
+   "img": "🏫",
+   "audio": "audio/w-school.mp3",
+   "tags": [
+    "outside"
+   ]
+  },
+  {
+   "word": "playground",
+   "vi": "sân chơi",
+   "img": "🏃",
+   "audio": "audio/w-playground.mp3",
+   "tags": [
+    "outside"
+   ]
+  },
+  {
+   "word": "flag",
+   "vi": "lá cờ",
+   "img": "🚩",
+   "audio": "audio/w-flag.mp3",
+   "tags": [
+    "outside"
+   ]
+  },
+  {
+   "word": "tree",
+   "vi": "cái cây",
+   "img": "🌳",
+   "audio": "audio/w-tree.mp3",
+   "tags": [
+    "outside"
+   ]
+  },
+  {
+   "word": "school bus",
+   "vi": "xe buýt của trường",
+   "img": "🚌",
+   "audio": "audio/w-school-bus.mp3",
+   "tags": [
+    "outside"
+   ]
+  },
+  {
+   "word": "clock",
+   "vi": "đồng hồ",
+   "img": "⏰",
+   "audio": "audio/w-clock.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "map",
+   "vi": "bản đồ",
+   "img": "🗺️",
+   "audio": "audio/w-map.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "computer",
+   "vi": "máy tính",
+   "img": "💻",
+   "audio": "audio/w-computer.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "globe",
+   "vi": "quả địa cầu",
+   "img": "🌍",
+   "audio": "audio/w-globe.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "bell",
+   "vi": "cái chuông",
+   "img": "🔔",
+   "audio": "audio/w-bell.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "trash can",
+   "vi": "thùng rác",
+   "img": "🗑️",
+   "audio": "audio/w-trash-can.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "calendar",
+   "vi": "tờ lịch",
+   "img": "📅",
+   "audio": "audio/w-calendar.mp3",
+   "tags": [
+    "things"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "rooms",
+   "name": "School rooms",
+   "vi": "Các phòng ở trường",
+   "img": "🚪",
+   "audio": "audio/k-school-rooms.mp3"
+  },
+  {
+   "id": "outside",
+   "name": "Outside",
+   "vi": "Ngoài sân trường",
+   "img": "🌳",
+   "audio": "audio/k-outside.mp3"
+  },
+  {
+   "id": "things",
+   "name": "In the room",
+   "vi": "Đồ trong phòng",
+   "img": "⏰",
+   "audio": "audio/k-in-the-room.mp3"
   }
  ],
  "patterns": [
   "Is this our ___? – Yes, it is. / No, it isn't.",
   "Let's go to the ___."
  ],
- "review": "Đi ngang trường, bố mẹ chỉ và hỏi \"Is this your school?\" để con trả lời \"Yes, it is!\".",
+ "review": "Đi ngang trường, bố mẹ chỉ và hỏi \"Is this your school?\" để con đáp \"Yes, it is!\". Ở nhà cho con chỉ đồng hồ, bản đồ, lịch và nói \"Let's go to the library!\".",
  "steps": [
   {
    "kind": "warmup",
@@ -68,6 +229,12 @@
      "Here's the library, the gym too!",
      "Let's go to the playground, run and play!",
      "I love my school every day!"
+    ],
+    "imgs": [
+     "🏫",
+     "📚🤸",
+     "🏃",
+     "❤️"
     ]
    }
   },
@@ -78,69 +245,14 @@
    "vi": "Từ vựng",
    "activities": [
     {
-     "id": "fc-school",
-     "type": "flashcard",
-     "word": "school",
-     "vi": "trường học",
-     "img": "🏫",
-     "audio": "audio/w-school.mp3"
-    },
-    {
-     "id": "fc-classroom",
-     "type": "flashcard",
-     "word": "classroom",
-     "vi": "lớp học",
-     "img": "🧑‍🏫",
-     "audio": "audio/w-classroom.mp3"
-    },
-    {
-     "id": "fc-library",
-     "type": "flashcard",
-     "word": "library",
-     "vi": "thư viện",
-     "img": "📚",
-     "audio": "audio/w-library.mp3"
-    },
-    {
-     "id": "fc-playground",
-     "type": "flashcard",
-     "word": "playground",
-     "vi": "sân chơi",
-     "img": "🛝",
-     "audio": "audio/w-playground.mp3"
-    },
-    {
-     "id": "fc-gym",
-     "type": "flashcard",
-     "word": "gym",
-     "vi": "phòng thể dục",
-     "img": "🤸",
-     "audio": "audio/w-gym.mp3"
-    },
-    {
-     "id": "fc-computer-room",
-     "type": "flashcard",
-     "word": "computer room",
-     "vi": "phòng máy tính",
-     "img": "💻",
-     "audio": "audio/w-computer-room.mp3"
-    },
-    {
-     "id": "ma-1",
+     "id": "ma-rooms",
      "type": "match",
      "prompt": "Match.",
      "promptVi": "Nối hình với từ.",
      "pairs": [
       {
        "left": {
-        "img": "🏫"
-       },
-       "right": "school",
-       "audio": "audio/w-school.mp3"
-      },
-      {
-       "left": {
-        "img": "🧑‍🏫"
+        "img": "🏫🪑"
        },
        "right": "classroom",
        "audio": "audio/w-classroom.mp3"
@@ -154,50 +266,148 @@
       },
       {
        "left": {
-        "img": "🛝"
+        "img": "🤸"
        },
-       "right": "playground",
-       "audio": "audio/w-playground.mp3"
+       "right": "gym",
+       "audio": "audio/w-gym.mp3"
+      },
+      {
+       "left": {
+        "img": "🖥️"
+       },
+       "right": "computer room",
+       "audio": "audio/w-computer-room.mp3"
       }
      ]
     },
     {
-     "id": "li-1",
+     "id": "ma-outside",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏫"
+       },
+       "right": "school",
+       "audio": "audio/w-school.mp3"
+      },
+      {
+       "left": {
+        "img": "🏃"
+       },
+       "right": "playground",
+       "audio": "audio/w-playground.mp3"
+      },
+      {
+       "left": {
+        "img": "🚩"
+       },
+       "right": "flag",
+       "audio": "audio/w-flag.mp3"
+      },
+      {
+       "left": {
+        "img": "🌳"
+       },
+       "right": "tree",
+       "audio": "audio/w-tree.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-things",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⏰"
+       },
+       "right": "clock",
+       "audio": "audio/w-clock.mp3"
+      },
+      {
+       "left": {
+        "img": "🗺️"
+       },
+       "right": "map",
+       "audio": "audio/w-map.mp3"
+      },
+      {
+       "left": {
+        "img": "💻"
+       },
+       "right": "computer",
+       "audio": "audio/w-computer.mp3"
+      },
+      {
+       "left": {
+        "img": "🌍"
+       },
+       "right": "globe",
+       "audio": "audio/w-globe.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-rooms",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-gym.mp3",
+     "audio": "audio/w-art-room.mp3",
      "choices": [
+      {
+       "img": "🚻"
+      },
       {
        "img": "🤸"
       },
       {
-       "img": "🏫"
-      },
-      {
-       "img": "💻"
+       "img": "🎨"
       }
      ],
-     "answer": 0
+     "answer": 2
     },
     {
-     "id": "li-2",
+     "id": "li-outside",
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-computer-room.mp3",
+     "audio": "audio/w-school-bus.mp3",
      "choices": [
       {
-       "img": "🛝"
+       "img": "🗺️"
+      },
+      {
+       "img": "⏰"
+      },
+      {
+       "img": "🚌"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-things",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-calendar.mp3",
+     "choices": [
+      {
+       "img": "📅"
       },
       {
        "img": "💻"
       },
       {
-       "img": "🧑‍🏫"
+       "img": "🤸"
       }
      ],
-     "answer": 1
+     "answer": 0
     }
    ]
   },
@@ -206,45 +416,208 @@
    "icon": "💬",
    "title": "Talk",
    "vi": "Mẫu câu",
+   "scene": {
+    "text": "Pu and Lucky visit their school on Open Day.",
+    "vi": "Pu và Lucky đi tham quan trường trong ngày hội trường.",
+    "img": "img/t.webp",
+    "audio": "audio/scene.mp3"
+   },
    "dialogue": [
     {
      "who": "pu",
-     "text": "Look, Lucky! This is our school.",
-     "vi": "Nhìn kìa Lucky! Đây là trường của chúng mình.",
+     "text": "This is our school! Look, a flag!",
+     "vi": "Đây là trường mình! Nhìn kìa, lá cờ!",
+     "img": "img/d00.webp",
      "audio": "audio/d1.mp3"
     },
     {
      "who": "sam",
      "text": "Wow! Is this our classroom?",
-     "vi": "Ồ! Đây là lớp học của chúng mình à?",
+     "vi": "Ồ! Đây là lớp học của mình à?",
+     "img": "img/d01.webp",
      "audio": "audio/d2.mp3"
     },
     {
      "who": "pu",
-     "text": "Yes, it is.",
-     "vi": "Đúng vậy.",
+     "text": "Yes, it is. Look at the clock.",
+     "vi": "Đúng vậy. Nhìn cái đồng hồ kìa.",
+     "img": "⏰",
      "audio": "audio/d3.mp3"
     },
     {
      "who": "sam",
      "text": "Is that the library?",
      "vi": "Kia là thư viện phải không?",
+     "img": "📚",
      "audio": "audio/d4.mp3"
     },
     {
      "who": "pu",
      "text": "No, it isn't. It's the gym.",
      "vi": "Không phải. Đó là phòng thể dục.",
+     "img": "img/d04.webp",
      "audio": "audio/d5.mp3"
     },
     {
      "who": "sam",
-     "text": "Let's go to the gym!",
-     "vi": "Cùng đến phòng thể dục nào!",
+     "text": "Let's go to the music room!",
+     "vi": "Cùng đến phòng nhạc nào!",
+     "img": "img/d05.webp",
      "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Wait! Is that the computer room?",
+     "vi": "Khoan! Kia là phòng máy tính à?",
+     "img": "🖥️",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes, it is. I like the computer.",
+     "vi": "Đúng vậy. Mình thích cái máy tính.",
+     "img": "img/d07.webp",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Is this the art room?",
+     "vi": "Đây là phòng mỹ thuật phải không?",
+     "img": "🎨",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "No, it isn't. It's the cafeteria.",
+     "vi": "Không phải. Đó là căng tin.",
+     "img": "img/d09.webp",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Is that the restroom?",
+     "vi": "Kia là nhà vệ sinh phải không?",
+     "img": "🚻",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes, it is. Then the playground!",
+     "vi": "Đúng vậy. Rồi đến sân chơi!",
+     "img": "img/d11.webp",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look! The school bus and a big tree.",
+     "vi": "Nhìn kìa! Xe buýt của trường và cái cây to.",
+     "img": "img/d12.webp",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "The bell! Let's go to our classroom!",
+     "vi": "Chuông rồi! Về lớp học của mình nào!",
+     "img": "img/d13.webp",
+     "audio": "audio/d14.mp3"
     }
    ],
    "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "⏰"
+      },
+      {
+       "img": "🗺️"
+      },
+      {
+       "img": "📅"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🎵"
+      },
+      {
+       "img": "📚"
+      },
+      {
+       "img": "🎨"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🗑️"
+      },
+      {
+       "img": "🔔"
+      },
+      {
+       "img": "🚻"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🚌"
+      },
+      {
+       "img": "🚗"
+      },
+      {
+       "img": "🏫"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🏫"
+      },
+      {
+       "img": "🌳"
+      },
+      {
+       "img": "🚩"
+      }
+     ],
+     "answer": 2
+    },
     {
      "id": "or-1",
      "type": "order",
@@ -252,9 +625,10 @@
      "promptVi": "Xếp từ thành câu.",
      "words": [
       "Is",
-      "this",
+      "that",
       "our",
-      "classroom?"
+      "art",
+      "room?"
      ]
     },
     {
@@ -263,11 +637,22 @@
      "prompt": "Put the words in order.",
      "promptVi": "Xếp từ thành câu.",
      "words": [
-      "Let's",
-      "go",
-      "to",
+      "It's",
       "the",
       "library."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Let's",
+      "play",
+      "on",
+      "the",
+      "playground."
      ]
     },
     {
@@ -275,11 +660,11 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "📚",
-     "sentence": "Let's go to the ___.",
+     "img": "🌳",
+     "sentence": "Look at the big ___.",
      "choices": [
-      "library",
-      "gym"
+      "tree",
+      "flag"
      ],
      "answer": 0
     },
@@ -288,11 +673,24 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "🛝",
-     "sentence": "Is this the playground? Yes, it ___.",
+     "img": "🏫",
+     "sentence": "Is this our ___? Yes, it is.",
      "choices": [
-      "is",
-      "isn't"
+      "school",
+      "globe"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🔔",
+     "sentence": "Listen! The ___ is ringing.",
+     "choices": [
+      "bell",
+      "map"
      ],
      "answer": 0
     }
@@ -346,11 +744,11 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-room.mp3",
+     "audio": "audio/p-run.mp3",
      "choices": [
       {
-       "img": "🚪",
-       "text": "room"
+       "img": "🏃",
+       "text": "run"
       },
       {
        "img": "📚",
@@ -364,18 +762,18 @@
      "type": "listen",
      "prompt": "Listen and choose.",
      "promptVi": "Nghe và chọn từ đúng.",
-     "audio": "audio/p-run.mp3",
+     "audio": "audio/p-red.mp3",
      "choices": [
-      {
-       "img": "🏃",
-       "text": "run"
-      },
       {
        "img": "👀",
        "text": "look"
+      },
+      {
+       "img": "🔴",
+       "text": "red"
       }
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "id": "ph-5",
@@ -406,34 +804,548 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "🏫",
+     "img": "🏫🚩",
      "audio": "audio/s1.mp3",
-     "say": "This is our school.",
-     "promptVi": "Giới thiệu: Đây là trường mình"
+     "say": "Welcome to our school!",
+     "promptVi": "Nói: Chào mừng đến trường mình!"
     },
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "📚",
+     "img": "🌍",
      "audio": "audio/s2.mp3",
-     "say": "Is this our library?",
-     "promptVi": "Hỏi: Đây là thư viện phải không?"
+     "say": "Is this the globe?",
+     "promptVi": "Hỏi: Đây là quả địa cầu phải không?"
     },
     {
      "id": "sp-3",
      "type": "speak",
-     "img": "🙅",
+     "img": "🗺️",
      "audio": "audio/s3.mp3",
-     "say": "No, it isn't.",
-     "promptVi": "Trả lời: Không phải"
+     "say": "No, it isn't. It's a map.",
+     "promptVi": "Trả lời: Không phải. Là bản đồ"
     },
     {
      "id": "sp-4",
      "type": "speak",
-     "img": "🛝",
+     "img": "🖥️",
      "audio": "audio/s4.mp3",
-     "say": "Let's go to the playground.",
-     "promptVi": "Rủ: Đi ra sân chơi nào"
+     "say": "Let's go to the computer room.",
+     "promptVi": "Rủ: Đến phòng máy tính nào"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🗑️",
+     "audio": "audio/s5.mp3",
+     "say": "Put it in the trash can.",
+     "promptVi": "Nói: Bỏ vào thùng rác"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "📅",
+     "audio": "audio/s6.mp3",
+     "say": "Look at the calendar.",
+     "promptVi": "Nói: Nhìn tờ lịch kìa"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What room do you like?",
+     "promptVi": "Bạn thích phòng nào?",
+     "say": "I like the library.",
+     "accept": [
+      "I like the gym.",
+      "I like the music room.",
+      "I like the computer room.",
+      "I like the art room."
+     ],
+     "frame": "I like the ___.",
+     "bank": [
+      "library",
+      "gym",
+      "music room",
+      "computer room",
+      "art room"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What's in your classroom?",
+     "promptVi": "Trong lớp bạn có gì?",
+     "say": "It has a clock.",
+     "accept": [
+      "It has a map.",
+      "It has a computer.",
+      "It has a globe.",
+      "It has a calendar.",
+      "It has a trash can."
+     ],
+     "frame": "It has a ___.",
+     "bank": [
+      "clock",
+      "map",
+      "computer",
+      "globe",
+      "calendar",
+      "trash can"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Thu and Peter",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Peter, is this our classroom?",
+       "vi": "Peter ơi, đây là lớp mình à?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "No, it isn't, Thu. It's the art room.",
+       "vi": "Không phải, Thu ạ. Đây là phòng mỹ thuật.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "Let's go to the library, Peter.",
+       "vi": "Peter ơi, mình đến thư viện đi.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "OK, Thu. Look! It has a globe.",
+       "vi": "Được, Thu. Nhìn kìa! Có quả địa cầu.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "Is that the gym?",
+       "vi": "Kia là phòng thể dục à?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Yes, it is. Let's go!",
+       "vi": "Đúng rồi. Đi thôi!",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What room are Thu and Peter in first?",
+     "promptVi": "Lúc đầu Thu và Peter ở phòng nào?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The classroom"
+      },
+      {
+       "text": "The music room"
+      },
+      {
+       "text": "The art room"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Where does Thu want to go?",
+     "promptVi": "Thu muốn đến đâu?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The library"
+      },
+      {
+       "text": "The cafeteria"
+      },
+      {
+       "text": "The playground"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is in the library?",
+     "promptVi": "Trong thư viện có gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "A clock"
+      },
+      {
+       "text": "A globe"
+      },
+      {
+       "text": "A bell"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Ben's school",
+     "img": "🏫",
+     "sentences": [
+      {
+       "text": "Hi, I'm Ben.",
+       "vi": "Chào bạn, mình là Ben.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "This is my school.",
+       "vi": "Đây là trường của mình.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "Our classroom has a clock and a map.",
+       "vi": "Lớp mình có đồng hồ và bản đồ.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "Let's go to the library.",
+       "vi": "Cùng đến thư viện nào.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "It has a globe and a computer.",
+       "vi": "Ở đó có quả địa cầu và máy tính.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "The playground has a big tree.",
+       "vi": "Sân chơi có một cái cây to.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Ben.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "This is my school.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Our classroom has a clock and a map.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Let's go to the library.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "It has a globe and a computer.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The playground has a big tree.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What is in Ben's classroom?",
+     "promptVi": "Trong lớp của Ben có gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Ben. This is my school. Our classroom has a clock and a map. Let's go to the library. It has a globe and a computer. The playground has a big tree.",
+     "choices": [
+      {
+       "text": "A globe and a bell"
+      },
+      {
+       "text": "A clock and a map"
+      },
+      {
+       "text": "A tree and a flag"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Where is the globe?",
+     "promptVi": "Quả địa cầu ở đâu?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Ben. This is my school. Our classroom has a clock and a map. Let's go to the library. It has a globe and a computer. The playground has a big tree.",
+     "choices": [
+      {
+       "text": "In the library"
+      },
+      {
+       "text": "In the gym"
+      },
+      {
+       "text": "In the cafeteria"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Where is the big tree?",
+     "promptVi": "Cái cây to ở đâu?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Ben. This is my school. Our classroom has a clock and a map. Let's go to the library. It has a globe and a computer. The playground has a big tree.",
+     "choices": [
+      {
+       "text": "In the classroom"
+      },
+      {
+       "text": "In the library"
+      },
+      {
+       "text": "On the playground"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-library",
+     "type": "write",
+     "mode": "letters",
+     "word": "library",
+     "vi": "thư viện",
+     "img": "📚",
+     "audio": "audio/w-library.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-school",
+     "type": "write",
+     "mode": "letters",
+     "word": "school",
+     "vi": "trường học",
+     "img": "🏫",
+     "audio": "audio/w-school.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-flag",
+     "type": "write",
+     "mode": "letters",
+     "word": "flag",
+     "vi": "lá cờ",
+     "img": "🚩",
+     "audio": "audio/w-flag.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-tree",
+     "type": "write",
+     "mode": "type",
+     "word": "tree",
+     "vi": "cái cây",
+     "img": "🌳",
+     "audio": "audio/w-tree.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-clock",
+     "type": "write",
+     "mode": "type",
+     "word": "clock",
+     "vi": "đồng hồ",
+     "img": "⏰",
+     "audio": "audio/w-clock.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-map",
+     "type": "write",
+     "mode": "type",
+     "word": "map",
+     "vi": "bản đồ",
+     "img": "🗺️",
+     "audio": "audio/w-map.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "globe",
+     "vi": "quả địa cầu",
+     "img": "🌍",
+     "frame": "This is a ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "bell",
+     "vi": "cái chuông",
+     "img": "🔔",
+     "frame": "Listen! The ___ is ringing.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "computer",
+     "vi": "máy tính",
+     "img": "💻",
+     "frame": "I like the ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "library",
+     "vi": "Mình thích ...",
+     "frame": "I like the ___.",
+     "accept": [
+      "library",
+      "gym",
+      "music room",
+      "computer room",
+      "art room",
+      "playground"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "library",
+     "vi": "Mình cùng đến ... nhé.",
+     "frame": "Let's go to the ___.",
+     "accept": [
+      "library",
+      "gym",
+      "playground",
+      "cafeteria",
+      "classroom"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "clock",
+     "vi": "Lớp mình có một ...",
+     "frame": "Our classroom has a ___.",
+     "accept": [
+      "clock",
+      "map",
+      "computer",
+      "globe",
+      "calendar",
+      "trash can"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
     }
    ]
   },
@@ -444,93 +1356,296 @@
    "vi": "Trò chơi ôn tập",
    "activities": [
     {
-     "id": "ga-1",
-     "type": "choice",
-     "prompt": "Is this the gym?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g1.mp3",
-     "img": "🤸",
-     "choices": [
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
       {
-       "text": "Yes, it is."
+       "word": "flag",
+       "img": "🚩",
+       "audio": "audio/w-flag.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the flag!",
+        "audio": "audio/find-the-flag.mp3"
+       }
       },
       {
-       "text": "No, it isn't."
-      }
-     ],
-     "answer": 0
-    },
-    {
-     "id": "ga-2",
-     "type": "choice",
-     "prompt": "Is this the library?",
-     "promptVi": "Nghe, nhìn hình rồi chọn.",
-     "audio": "audio/g2.mp3",
-     "img": "💻",
-     "choices": [
-      {
-       "text": "Yes, it is."
+       "word": "tree",
+       "img": "🌳",
+       "audio": "audio/w-tree.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the tree!",
+        "audio": "audio/find-the-tree.mp3"
+       }
       },
       {
-       "text": "No, it isn't."
-      }
-     ],
-     "answer": 1
-    },
-    {
-     "id": "ma-2",
-     "type": "match",
-     "prompt": "Match.",
-     "promptVi": "Nối hình với từ.",
-     "pairs": [
-      {
-       "left": {
-        "img": "🤸"
-       },
-       "right": "gym",
-       "audio": "audio/w-gym.mp3"
+       "word": "school bus",
+       "img": "🚌",
+       "audio": "audio/w-school-bus.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the school bus!",
+        "audio": "audio/find-the-school-bus.mp3"
+       }
       },
       {
-       "left": {
-        "img": "💻"
-       },
-       "right": "computer room",
-       "audio": "audio/w-computer-room.mp3"
+       "word": "clock",
+       "img": "⏰",
+       "audio": "audio/w-clock.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the clock!",
+        "audio": "audio/find-the-clock.mp3"
+       }
       },
       {
-       "left": {
-        "img": "🏫"
-       },
-       "right": "school",
-       "audio": "audio/w-school.mp3"
+       "word": "map",
+       "img": "🗺️",
+       "audio": "audio/w-map.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the map!",
+        "audio": "audio/find-the-map.mp3"
+       }
       },
       {
-       "left": {
-        "img": "🧑‍🏫"
-       },
-       "right": "classroom",
-       "audio": "audio/w-classroom.mp3"
+       "word": "computer",
+       "img": "💻",
+       "audio": "audio/w-computer.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the computer!",
+        "audio": "audio/find-the-computer.mp3"
+       }
+      },
+      {
+       "word": "globe",
+       "img": "🌍",
+       "audio": "audio/w-globe.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the globe!",
+        "audio": "audio/find-the-globe.mp3"
+       }
+      },
+      {
+       "word": "bell",
+       "img": "🔔",
+       "audio": "audio/w-bell.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the bell!",
+        "audio": "audio/find-the-bell.mp3"
+       }
+      },
+      {
+       "word": "trash can",
+       "img": "🗑️",
+       "audio": "audio/w-trash-can.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the trash can!",
+        "audio": "audio/find-the-trash-can.mp3"
+       }
+      },
+      {
+       "word": "calendar",
+       "img": "📅",
+       "audio": "audio/w-calendar.mp3",
+       "x": 255,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the calendar!",
+        "audio": "audio/find-the-calendar.mp3"
+       }
       }
      ]
     },
     {
-     "id": "li-3",
-     "type": "listen",
-     "prompt": "Listen and choose.",
-     "promptVi": "Nghe và chọn hình đúng.",
-     "audio": "audio/w-computer-room.mp3",
-     "choices": [
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Make a school poster!",
+     "promptVi": "Nghe lời cô rồi chạm đúng thẻ để dán lên áp phích về trường!",
+     "seller": "👩‍🏫",
+     "basket": "🪧",
+     "stall": [
       {
-       "img": "💻"
+       "word": "classroom",
+       "img": "🏫🪑",
+       "audio": "audio/w-classroom.mp3"
       },
       {
-       "img": "🧑‍🏫"
+       "word": "library",
+       "img": "📚",
+       "audio": "audio/w-library.mp3"
       },
       {
-       "img": "📚"
+       "word": "gym",
+       "img": "🤸",
+       "audio": "audio/w-gym.mp3"
+      },
+      {
+       "word": "computer room",
+       "img": "🖥️",
+       "audio": "audio/w-computer-room.mp3"
+      },
+      {
+       "word": "music room",
+       "img": "🎵",
+       "audio": "audio/w-music-room.mp3"
+      },
+      {
+       "word": "art room",
+       "img": "🎨",
+       "audio": "audio/w-art-room.mp3"
+      },
+      {
+       "word": "cafeteria",
+       "img": "🍽️",
+       "audio": "audio/w-cafeteria.mp3"
+      },
+      {
+       "word": "restroom",
+       "img": "🚻",
+       "audio": "audio/w-restroom.mp3"
+      },
+      {
+       "word": "school",
+       "img": "🏫",
+       "audio": "audio/w-school.mp3"
       }
      ],
-     "answer": 0
+     "orders": [
+      {
+       "say": "The library and the gym, please.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "library",
+        "gym"
+       ]
+      },
+      {
+       "say": "Now the music room and the art room.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "music room",
+        "art room"
+       ]
+      },
+      {
+       "say": "Add the school, the classroom and the cafeteria.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "school",
+        "classroom",
+        "cafeteria"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Make a school poster!",
+     "promptVi": "Nghe lời cô rồi chạm đúng thẻ để dán lên áp phích về trường!",
+     "seller": "👩‍🏫",
+     "basket": "🪧",
+     "stall": [
+      {
+       "word": "playground",
+       "img": "🏃",
+       "audio": "audio/w-playground.mp3"
+      },
+      {
+       "word": "flag",
+       "img": "🚩",
+       "audio": "audio/w-flag.mp3"
+      },
+      {
+       "word": "tree",
+       "img": "🌳",
+       "audio": "audio/w-tree.mp3"
+      },
+      {
+       "word": "school bus",
+       "img": "🚌",
+       "audio": "audio/w-school-bus.mp3"
+      },
+      {
+       "word": "clock",
+       "img": "⏰",
+       "audio": "audio/w-clock.mp3"
+      },
+      {
+       "word": "map",
+       "img": "🗺️",
+       "audio": "audio/w-map.mp3"
+      },
+      {
+       "word": "computer",
+       "img": "💻",
+       "audio": "audio/w-computer.mp3"
+      },
+      {
+       "word": "globe",
+       "img": "🌍",
+       "audio": "audio/w-globe.mp3"
+      },
+      {
+       "word": "bell",
+       "img": "🔔",
+       "audio": "audio/w-bell.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "A school bus and a tree, please.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "school bus",
+        "tree"
+       ]
+      },
+      {
+       "say": "Add the clock and the bell.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "clock",
+        "bell"
+       ]
+      },
+      {
+       "say": "Put up the map, the globe and the flag.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "map",
+        "globe",
+        "flag"
+       ]
+      }
+     ]
     }
    ]
   }

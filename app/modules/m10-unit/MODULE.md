@@ -1,7 +1,7 @@
 # M10 · Unit tiếng Anh (Mảng B) — `m10-v0.1` (đã duyệt 14/12, có trên bản chính)
 
 Bài học bám Global Success, mẫu đầu **Lớp 3 · Unit 16 My pets**. Có **trình chạy bài 7 bước dùng chung** (M11 Toán dùng lại).
-Cần: M1, M2, M3, M4, M6, M7. Trang thử: `/beta/lab/m10/` · Mã: `app/modules/m10-unit/` · Nội dung: `content/english/g3-u16-pets/` · Thử tự động: `tests/m10-unit.test.ts`
+Cần: M1, M2, M3, M4, M6, M7. Mã: `app/modules/m10-unit/` · Nội dung: `content/english/g3-u16-pets/` · Thử tự động: `tests/m10-unit.test.ts`
 
 ## Danh sách hàm cố định
 | Hàm | Ghi chú |
@@ -25,7 +25,7 @@ Một bước có thể có phần mở đầu `chant` / `dialogue` / `story` (�
 
 ## Cách thử trên điện thoại
 1. Ô 1 → Unit 16 → làm lần lượt 6 bước. Bước Talk: nghe hết hội thoại, chọn Pu hoặc Lucky rồi nói lời của vai đó.
-2. Ô 2 bật micro → bước Speak dùng micro (Chrome Android / Safari iPhone); tắt → nút "I said it!".
+2. Ô 2 bật micro → bước Speak dùng micro (Chrome Android / Safari iPhone); tắt → nút 🎤 vẫn hiện (bé nói, không chấm).
 3. Xong → Phiếu kết quả; có nút "Em ôn bài này cùng thầy Mía" (M18).
 
 ## Nội dung đầy đủ (13/12)
