@@ -39,3 +39,5 @@
 .sw-art { min-height: 120px; display: flex; align-items: center; justify-content: center; }
 @keyframes sw-hands { 0% { transform: scale(.6) rotate(-12deg); } 60% { transform: scale(1.35) rotate(8deg); } 100% { transform: scale(1) rotate(0); } }
 @media (prefers-reduced-motion: reduce) { .sw-hands { animation: none; } }
+.sw-mpic { display: flex; gap: 6px; justify-content: center; align-items: center; flex-wrap: nowrap; }
+.sw-mpic svg { height: auto; flex-shrink: 1; min-width: 0; }

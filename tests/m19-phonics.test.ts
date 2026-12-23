@@ -150,3 +150,12 @@ describe('chant của mẫu âm trong từ', () => {
     expect(d).toBeGreaterThan(9); expect(d).toBeLessThan(11);
   });
 });
+
+describe('khẩu hình mẫu pan', () => {
+  it('có chữ hướng dẫn cho từng âm, /p/ nói "mím môi" không nói "chụm môi"', async () => {
+    const { MOUTH_TIP } = await import('../app/modules/m19-phonics/mouths');
+    expect(Object.keys(MOUTH_TIP).sort()).toEqual(['a', 'n', 'p']);
+    expect(MOUTH_TIP.p).toContain('Mím');
+    for (const t of Object.values(MOUTH_TIP)) expect(t).not.toMatch(/chụm/i);
+  });
+});
