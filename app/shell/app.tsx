@@ -8,7 +8,7 @@ import '../ui/kit.css';
 import '../ui/play.css';
 import '../ui/map.css';
 import './shell.css';
-import { initCore, navigate, back, addRoute, on, type CoreInfo } from '../core';
+import { initCore, navigate, back, currentPath, addRoute, on, type CoreInfo } from '../core';
 import { useRoute, useSettings } from '../core/preact';
 import { registerSfx, setSfxEnabled, stopAll } from '../modules/m02-audio';
 import { registerOffline } from '../modules/m04-packs';
@@ -43,6 +43,8 @@ ROUTES.forEach((r) => addRoute(r, null, 'm14'));
 let parentUntil = 0;
 /** Đã qua lần điều hướng đầu tiên khi mở app. */
 let launched = false;
+/** Trang vừa mở bằng link, không phải tải lại hay trình duyệt khôi phục tab cũ. */
+const openedByLink = () => (performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined)?.type === 'navigate' && !(document as any).wasDiscarded;
 
 function useChild(): [Child | null | undefined, (c: Child | null) => void] {
   const [c, setC] = useState<Child | null | undefined>(undefined);
@@ -92,7 +94,13 @@ function App(p: { info: CoreInfo }) {
     if (setUp && path === '/receive') return navigate('/parent', true);
     if (setUp && (path === '/' || path === '/setup')) return navigate(child ? '/map' : '/who', true);
     // Mở lại app (biểu tượng, tab cũ): luôn bắt đầu từ bản đồ, không nhảy thẳng vào bài đang dở.
-    if (setUp && !launched && !['/about', '/install', '/parent', '/share'].includes(path)) navigate(child ? '/map' : '/who', true);
+    // Riêng bấm link tới một bài thì vào đúng bài đó (bản đồ nằm sau, để nút ← quay về).
+    if (setUp && !launched && !['/about', '/install', '/parent', '/share'].includes(path)) {
+      const to = child && path === '/lesson/:pack' && openedByLink() ? currentPath() : '';
+      launched = true;
+      navigate(child ? '/map' : '/who', true);
+      if (to) navigate(to);
+    }
     launched = true;
   }, [setUp, child, path]);
   if (setUp === null || child === undefined) return <div class="scr"><p class="muted">Loading…</p></div>;
