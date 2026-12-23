@@ -54,11 +54,11 @@ export function MouthFace(p: { sound: Snd; open?: boolean; size?: number }) {
       )}
       {sound === 'n' && (
         <g>
-          <ellipse cx="100" cy="152" rx="31" ry="14" fill={LIP} />
-          <ellipse cx="100" cy="152" rx="25" ry="9" fill={DARK} />
-          <rect x="80" y="144" width="40" height="7" rx="3" fill="#fff" />
-          <ellipse cx="100" cy="153" rx="11" ry="4.5" fill="#f08a96" />
-          <g fill="#bfe3f7" stroke="#2a8fd0" stroke-width="2.5"><circle cx="90" cy="122" r="3.5" /><circle cx="82" cy="128" r="4.5" /><circle cx="110" cy="122" r="3.5" /><circle cx="118" cy="128" r="4.5" /></g>
+          <ellipse cx="100" cy="153" rx="35" ry="18" fill={LIP} />
+          <ellipse cx="100" cy="153" rx="28" ry="12.5" fill={DARK} />
+          <rect x="78" y="142" width="44" height="8" rx="3" fill="#fff" />
+          <path d="M82 164 Q86 156 100 152 Q114 156 118 164 Q100 168 82 164 Z" fill="#f08a96" />
+          <ellipse cx="100" cy="152.5" rx="11" ry="3.5" fill="#f08a96" stroke="#c9566a" stroke-width="1.5" />
         </g>
       )}
     </svg>
