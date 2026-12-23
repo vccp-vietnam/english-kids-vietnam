@@ -1,5 +1,11 @@
 # Có gì mới
 
+## 23/12 — Sửa tiếng thừa ở đầu cụm từ và câu, chốt 12 từ chưa chắc (bản thử)
+- Soát đầu và cuối của gần 20.000 cụm từ, câu, chant. Khoảng 1.300 bản đọc nghe có tiếng thừa hoặc chưa rõ ("In the day" thành "s-in the day", "Hello" thành "tello") đã được đọc lại.
+- 12 từ chưa chắc (chick, wall, eagle, the, gram, hundredths, P.E., nis, Hue, Hot, Skip, Nuts): thử nhiều cách đọc, chọn bản tốt nhất, rồi cho máy nghe khác chấm lại. Riêng "gram" đã đúng nên giữ nguyên.
+- Tên "Chi" không còn bị đọc thành "Kai"; "Tư", "Cảm ơn, bạn thân" không còn bị đánh vần; "2 t" đọc là "2 tonnes".
+- Câu mới cũng được đọc và soát theo cách này (`tools/qa/words.py`, kết quả ở tools/qa/phrases.json).
+
 ## 23/12 — Phonics: từ khó học thuộc và kệ sách phonics (bản thử)
 - Mỗi chặng phonics có thêm bài "🧠 Tricky words": các từ không đọc theo âm từng chữ (I, the, to, no, go, he, she, we, me, was, you, they, all, are, my, her). Bé nhìn cả từ, nghe từ và câu mẫu, rồi nghe chọn từ. Bài này nằm giữa phần ghép âm và kiểm tra cuối chặng.
 - Thư viện có kệ mới "📘 Phonics readers": 5 truyện ngắn (Stage 1–5) chỉ dùng âm bé đã học và các từ khó của chặng.
