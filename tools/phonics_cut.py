@@ -118,19 +118,46 @@ def record_fixed(rec):
     json.dump(rec, open(FIXED, 'w', encoding='utf-8'), indent=1, sort_keys=True)
 
 
+def _cap_gaps(x, gap=0.45, thr=0.02):
+    """Khe lặng trong file dài hơn 0,5 s (máy tách câu ở dấu phẩy/chấm) → rút còn `gap` giây, để bé đọc theo liền mạch."""
+    n = int(0.01 * SR)
+    env = np.array([np.sqrt(np.mean(x[i:i + n] ** 2)) for i in range(0, len(x) - n, n)])
+    quiet = env < thr * float(np.abs(x).max())
+    out, i, first = [], 0, np.argmax(~quiet)
+    last = len(quiet) - 1 - np.argmax(~quiet[::-1])
+    while i < len(quiet):
+        if quiet[i] and first < i < last:
+            j = i
+            while j < len(quiet) and quiet[j]: j += 1
+            keep = min(j - i, int(gap * 100))
+            if j - i > 0.5 * 100:
+                out.append(x[i * n:(i + keep) * n])
+            else:
+                out.append(x[i * n:j * n])
+            i = j
+        else:
+            j = i
+            while j < len(quiet) and not (quiet[j] and first < j < last): j += 1
+            out.append(x[i * n:j * n]); i = max(j, i + 1)
+    out.append(x[len(quiet) * n:])
+    return np.concatenate(out)
+
+
 def trim_readers(lead=0.2):
     """Sách phonics trong Thư viện (content/library/ph-*): máy đọc để lặng đầu 0,3–0,6 s trước câu ngắn → bé chờ lâu và tô sáng từ lệch
-    (Thư viện giả định 0,2 s lặng đầu). Cắt lặng đầu về 0,2 s; không đụng phần đuôi."""
+    (Thư viện giả định 0,2 s lặng đầu). Cắt lặng đầu về 0,2 s (cả title, moral) và rút khe lặng trong câu về 0,45 s; không đụng phần đuôi."""
     base = os.path.join(ROOT, '..', 'library')
     for d in sorted(os.listdir(base)):
         if not d.startswith('ph-'): continue
         a = os.path.join(base, d, 'audio')
         for f in sorted(os.listdir(a)):
-            if not (f.startswith('l') and f.endswith('.mp3')): continue
+            if not ((f.startswith('l') or f in ('title.mp3', 'moral.mp3')) and f.endswith('.mp3')): continue
             x = load(os.path.join(a, f))
             i = np.where(np.abs(x) > 0.02 * float(np.abs(x).max()))[0]
-            if len(i) and i[0] > int((lead + 0.05) * SR):
-                save(x[i[0] - int(lead * SR):], os.path.join(a, f))
+            if not len(i): continue
+            y = x[i[0] - int(lead * SR):] if i[0] > int((lead + 0.05) * SR) else x
+            z = _cap_gaps(y)
+            if len(z) != len(x): save(z, os.path.join(a, f))
 
 
 def normalize_words(target=0.1):
