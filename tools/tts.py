@@ -46,7 +46,7 @@ VIET = {'Cảm ơn': 'kˈɑm ˈʌn', 'bạn thân': 'bˈɑn tˈʌn', 'Ộp': 'ˈ
 PHRASE = [(r'^get up(?=\.?$)', 'get [up](/ˈʌp/)'), (r'\bAnd you(?=\?)', 'And [you](/jˈu/)'), (r'\bMe(?=!)', '[Me](/mˈi/)')]
 KEEP_CAPS = {'OK', 'ROAR', 'I'}
 UNIT = {'cm': 'centimetre', 'mm': 'millimetre', 'dm': 'decimetre', 'km': 'kilometre', 'm': 'metre',
-        'kg': 'kilogram', 'g': 'gram', 'ml': 'millilitre', 'l': 'litre'}
+        'kg': 'kilogram', 'g': 'gram', 'ml': 'millilitre', 'l': 'litre', 't': 'tonne'}
 
 
 def spell(word):
@@ -71,7 +71,7 @@ def normalize(text, voice=None):
             return m.group(0)
         return f'{n // 1000} thousand' + (f' {n % 1000}' if n % 1000 else '')
     t = re.sub(r'(?<![\d.,])\d{4}(?![\d.,])', thousands, t)
-    t = re.sub(r'\b(\d+(?:\.\d+)?) ?(cm|mm|dm|km|kg|ml|m|g|l)\b(?![²³/])',
+    t = re.sub(r'\b(\d+(?:\.\d+)?) ?(cm|mm|dm|km|kg|ml|m|g|l|t)\b(?![²³/])',
                lambda m: m.group(1) + ' ' + UNIT[m.group(2)] + ('' if m.group(1) == '1' else 's'), t)
     t = re.sub(r'(?<=\d) : (?=\d)', ' to ', t)                                # tỉ số 3 : 4 → 3 to 4
     t = re.sub(r'\b(\d{1,2}):(\d\d)\b', lambda m: m.group(1) + (" o'clock" if m.group(2) == '00'

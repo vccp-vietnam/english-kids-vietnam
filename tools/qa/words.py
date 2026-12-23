@@ -257,7 +257,7 @@ def fix(part='0/1'):
             test = judge_phrase if phrases else judge
             good = lambda r: r[0] == 'ok' and (phrases or r[2] >= 1)
             best, how = test(ear, wh, files[0], t), 'cũ'
-            if not good(best):
+            if not good(best) and not (phrases and '/phonics/' in files[0]):   # câu trong gói phonics đã cắt, nối tay: chỉ chấm, không đọc đè
                 if pipe is None:
                     from kokoro import KPipeline
                     pipe = KPipeline(lang_code='a')
@@ -276,7 +276,7 @@ def fix(part='0/1'):
                 if keep is not None:
                     write(keep, t, files)
                 print(*best, how, sep=' | ', flush=True)
-            new[k] = [*best, how]
+            new[k] = ['ok'] if phrases and best[0] == 'ok' else [*best, how]   # câu đạt thì chỉ ghi 'ok' cho file nhẹ
             if len(new) % 20 == 0:
                 save(new if n > 1 else {**done, **new}, out)   # lưu dần: bị ngắt giữa chừng thì lượt sau soát tiếp
         save(new if n > 1 else {**done, **new}, out)

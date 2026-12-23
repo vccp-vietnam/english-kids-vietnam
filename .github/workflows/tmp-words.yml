@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        job: ['tts.py', 'tmp/final.py phr 0/12', 'tmp/final.py phr 1/12', 'tmp/final.py phr 2/12', 'tmp/final.py phr 3/12', 'tmp/final.py phr 4/12', 'tmp/final.py phr 5/12', 'tmp/final.py phr 6/12', 'tmp/final.py phr 7/12', 'tmp/final.py phr 8/12', 'tmp/final.py phr 9/12', 'tmp/final.py phr 10/12', 'tmp/final.py phr 11/12']
+        job: ['tts.py', 'tmp/last.py 0/6', 'tmp/last.py 1/6', 'tmp/last.py 2/6', 'tmp/last.py 3/6', 'tmp/last.py 4/6', 'tmp/last.py 5/6']
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with: { ref: claude/project-thread-smppe6 }

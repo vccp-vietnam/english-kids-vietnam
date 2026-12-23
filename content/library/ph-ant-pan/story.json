@@ -1,0 +1,203 @@
+{
+ "id": "ph-ant-pan",
+ "pack": "lib-ph-ant-pan",
+ "title": "The Ant and the Pan",
+ "titleVi": "Kiến và cái chảo",
+ "emoji": "🐜",
+ "level": "k",
+ "origin": "VietKids English Phonics Reader (original)",
+ "originVi": "Sách tập đọc phonics VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Tap, tap, tap! Nap, nap, nap!",
+  "vi": "Cộc, cộc, cộc! Ngủ, ngủ, ngủ!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "ant",
+   "vi": "con kiến",
+   "img": "🐜",
+   "audio": "audio/w-ant.mp3"
+  },
+  {
+   "word": "pan",
+   "vi": "cái chảo",
+   "img": "🍳",
+   "audio": "audio/w-pan.mp3"
+  },
+  {
+   "word": "pit",
+   "vi": "cái hố",
+   "img": "🕳️",
+   "audio": "audio/w-pit.mp3"
+  },
+  {
+   "word": "pin",
+   "vi": "cái ghim",
+   "img": "📌",
+   "audio": "audio/w-pin.mp3"
+  },
+  {
+   "word": "sat",
+   "vi": "đã ngồi",
+   "img": "🪑",
+   "audio": "audio/w-sat.mp3"
+  },
+  {
+   "word": "nap",
+   "vi": "ngủ trưa",
+   "img": "😴",
+   "audio": "audio/w-nap.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🕳️+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A pit.",
+     "vi": "Một cái hố.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "📌+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A pin.",
+     "vi": "Một cái ghim.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🍳+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A pan.",
+     "vi": "Một cái chảo.",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐜+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The ant!",
+     "vi": "Chú kiến này!",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐜 🍳+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The ant sat in the pan.",
+     "vi": "Kiến ngồi trong chảo.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐜 ~🔨 🍳+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tap, tap, tap!",
+     "vi": "Cộc, cộc, cộc!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "home",
+   "art": "🐜 ~😴 🍳+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nap, nap, nap!",
+     "vi": "Ngủ, ngủ, ngủ!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ph-ant-pan-q1",
+   "type": "choice",
+   "prompt": "Where did the ant sit?",
+   "promptVi": "Kiến ngồi ở đâu?",
+   "img": "🐜",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🕳️"
+    },
+    {
+     "img": "📌"
+    },
+    {
+     "img": "🍳"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ph-ant-pan-q2",
+   "type": "choice",
+   "prompt": "What did the ant do?",
+   "promptVi": "Kiến làm gì?",
+   "img": "🐜",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "😴"
+    },
+    {
+     "img": "🍽️"
+    },
+    {
+     "img": "🏃"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ph-ant-pan-q3",
+   "type": "choice",
+   "prompt": "Which one is a pin?",
+   "promptVi": "Cái nào là cái ghim?",
+   "img": "📌",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🕳️"
+    },
+    {
+     "img": "🍳"
+    },
+    {
+     "img": "📌"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "phonics"
+}

@@ -963,6 +963,19 @@ export const STORIES: StoryMeta[] = [
   "step": 1
  },
  {
+  "id": "ph-ant-pan",
+  "series": "phonics",
+  "pack": "lib-ph-ant-pan",
+  "title": "The Ant and the Pan",
+  "titleVi": "Kiến và cái chảo",
+  "emoji": "🐜",
+  "level": "k",
+  "originVi": "Sách tập đọc phonics VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 7,
+  "step": 1
+ },
+ {
   "id": "r-count",
   "series": "reader",
   "pack": "lib-r-count",
@@ -1103,6 +1116,19 @@ export const STORIES: StoryMeta[] = [
   "originVi": "Sách tập đọc VietKids English tự sáng tác",
   "pages": 6,
   "lines": 6,
+  "step": 2
+ },
+ {
+  "id": "ph-pig-dig",
+  "series": "phonics",
+  "pack": "lib-ph-pig-dig",
+  "title": "The Pig Can Dig",
+  "titleVi": "Chú heo biết đào",
+  "emoji": "🐷",
+  "level": "k",
+  "originVi": "Sách tập đọc phonics VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 7,
   "step": 2
  },
  {
@@ -1834,6 +1860,32 @@ export const STORIES: StoryMeta[] = [
   "step": 3
  },
  {
+  "id": "ph-red-hen",
+  "series": "phonics",
+  "pack": "lib-ph-red-hen",
+  "title": "The Red Hen",
+  "titleVi": "Chú gà mái đỏ",
+  "emoji": "🐔",
+  "level": "g1",
+  "originVi": "Sách tập đọc phonics VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 7,
+  "step": 3
+ },
+ {
+  "id": "ph-fox-box",
+  "series": "phonics",
+  "pack": "lib-ph-fox-box",
+  "title": "Fox in a Box",
+  "titleVi": "Cáo trong hộp",
+  "emoji": "🦊",
+  "level": "g1",
+  "originVi": "Sách tập đọc phonics VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 7,
+  "step": 4
+ },
+ {
   "id": "three-pigs",
   "series": "folk",
   "pack": "lib-three-pigs",
@@ -2471,6 +2523,19 @@ export const STORIES: StoryMeta[] = [
   "pages": 8,
   "lines": 8,
   "step": 3
+ },
+ {
+  "id": "ph-ship-moon",
+  "series": "phonics",
+  "pack": "lib-ph-ship-moon",
+  "title": "A Ship on the Moon",
+  "titleVi": "Con tàu trên mặt trăng",
+  "emoji": "🚢",
+  "level": "g2",
+  "originVi": "Sách tập đọc phonics VietKids English tự sáng tác",
+  "pages": 7,
+  "lines": 7,
+  "step": 5
  },
  {
   "id": "ant-grasshopper",

@@ -46,7 +46,7 @@ export function Library(props: { child: Child; onBack: () => void; onOpen: (id: 
   const read = STORIES.filter((s) => stars[s.pack]).length;
   const myLv = props.child.level ?? props.child.grade ?? 'k';
   const today = storyOfDay(STORIES, myLv, (s) => !!stars[s.pack]);
-  const order: Series[] = ['reader', 'values', 'science', 'why', 'nature', 'places', 'people', 'social', 'school', 'animal', 'fairy', 'fable', 'folk', 'vn', 'adventure'];
+  const order: Series[] = ['phonics', 'reader', 'values', 'science', 'why', 'nature', 'places', 'people', 'social', 'school', 'animal', 'fairy', 'fable', 'folk', 'vn', 'adventure'];
   const groups = order.map((g) => [g, list.filter((s) => s.series === g)] as const).filter(([, l]) => l.length);
   const open = (id: string) => { Audio.sfx('cham'); props.onOpen(id); };
   const Book = ({ s }: { s: StoryMeta }) => (
@@ -54,7 +54,7 @@ export function Library(props: { child: Child; onBack: () => void; onOpen: (id: 
       <span class="cover">{s.emoji}</span>
       <b>{s.title}</b>
       <small>{s.titleVi}</small>
-      {s.step ? <span class="tag step">Step {s.step}</span> : <span class="tag">{SERIES[s.series]}</span>}
+      {s.step ? <span class="tag step">{s.series === 'phonics' ? 'Stage' : 'Step'} {s.step}</span> : <span class="tag">{SERIES[s.series]}</span>}
       <span class="meta">{stars[s.pack] ? '⭐'.repeat(stars[s.pack]) : `${s.pages} pages`}</span>
     </button>
   );

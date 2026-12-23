@@ -1,0 +1,203 @@
+{
+ "id": "ph-pig-dig",
+ "pack": "lib-ph-pig-dig",
+ "title": "The Pig Can Dig",
+ "titleVi": "Chú heo biết đào",
+ "emoji": "🐷",
+ "level": "k",
+ "origin": "VietKids English Phonics Reader (original)",
+ "originVi": "Sách tập đọc phonics VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Dig, dig, dig!",
+  "vi": "Đào, đào, đào!",
+  "audio": "audio/l03.mp3"
+ },
+ "words": [
+  {
+   "word": "pig",
+   "vi": "con heo",
+   "img": "🐷",
+   "audio": "audio/w-pig.mp3"
+  },
+  {
+   "word": "dig",
+   "vi": "đào",
+   "img": "⛏️",
+   "audio": "audio/w-dig.mp3"
+  },
+  {
+   "word": "pot",
+   "vi": "cái nồi",
+   "img": "🍲",
+   "audio": "audio/w-pot.mp3"
+  },
+  {
+   "word": "cap",
+   "vi": "cái mũ",
+   "img": "🧢",
+   "audio": "audio/w-cap.mp3"
+  },
+  {
+   "word": "map",
+   "vi": "bản đồ",
+   "img": "🗺️",
+   "audio": "audio/w-map.mp3"
+  },
+  {
+   "word": "cat",
+   "vi": "con mèo",
+   "img": "🐱",
+   "audio": "audio/w-cat.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🐷+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A pig.",
+     "vi": "Một chú heo.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐷+ ⛏️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The pig can dig.",
+     "vi": "Chú heo biết đào.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐷+ ⛏️ ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Dig, dig, dig!",
+     "vi": "Đào, đào, đào!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐷 🍲+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The pig got a pot.",
+     "vi": "Chú heo có một cái nồi.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐷 ~😮 🧢 🗺️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "No cap! No map!",
+     "vi": "Không có mũ! Không có bản đồ!",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐷 🐱+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Go to the cat, pig!",
+     "vi": "Đi đến chỗ mèo nào, heo ơi!",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "field",
+   "art": "🐷 🐱+ ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The cat and the pig sit on a mat.",
+     "vi": "Mèo và heo ngồi trên tấm thảm.",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ph-pig-dig-q1",
+   "type": "choice",
+   "prompt": "What can the pig do?",
+   "promptVi": "Heo biết làm gì?",
+   "img": "🐷",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "⛏️"
+    },
+    {
+     "img": "🏊"
+    },
+    {
+     "img": "✈️"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ph-pig-dig-q2",
+   "type": "choice",
+   "prompt": "What did the pig get?",
+   "promptVi": "Heo có gì?",
+   "img": "🐷",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🗺️"
+    },
+    {
+     "img": "🍲"
+    },
+    {
+     "img": "🧢"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ph-pig-dig-q3",
+   "type": "choice",
+   "prompt": "Who sat with the pig?",
+   "promptVi": "Ai ngồi cùng heo?",
+   "img": "🐷",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐶"
+    },
+    {
+     "img": "🐸"
+    },
+    {
+     "img": "🐱"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "phonics"
+}

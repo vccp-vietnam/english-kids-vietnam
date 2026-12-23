@@ -1,0 +1,203 @@
+{
+ "id": "ph-red-hen",
+ "pack": "lib-ph-red-hen",
+ "title": "The Red Hen",
+ "titleVi": "Chú gà mái đỏ",
+ "emoji": "🐔",
+ "level": "g1",
+ "origin": "VietKids English Phonics Reader (original)",
+ "originVi": "Sách tập đọc phonics VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Run, run, run! Fun, fun, fun!",
+  "vi": "Chạy, chạy, chạy! Vui quá!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "hen",
+   "vi": "gà mái",
+   "img": "🐔",
+   "audio": "audio/w-hen.mp3"
+  },
+  {
+   "word": "red",
+   "vi": "màu đỏ",
+   "img": "🔴",
+   "audio": "audio/w-red.mp3"
+  },
+  {
+   "word": "bug",
+   "vi": "con bọ",
+   "img": "🐛",
+   "audio": "audio/w-bug.mp3"
+  },
+  {
+   "word": "rug",
+   "vi": "tấm thảm",
+   "img": "🟥",
+   "audio": "audio/w-rug.mp3"
+  },
+  {
+   "word": "sun",
+   "vi": "mặt trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3"
+  },
+  {
+   "word": "hug",
+   "vi": "ôm",
+   "img": "🤗",
+   "audio": "audio/w-hug.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "🐔+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A red hen.",
+     "vi": "Một chú gà mái đỏ.",
+     "audio": "audio/l01.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐔+ ~💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The hen can run.",
+     "vi": "Gà mái chạy được.",
+     "audio": "audio/l02.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "☀️ 🐔+ ~💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Run, run, run!",
+     "vi": "Chạy, chạy, chạy!",
+     "audio": "audio/l03.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐔 🟥+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The hen sat on a rug.",
+     "vi": "Gà mái ngồi trên tấm thảm.",
+     "audio": "audio/l04.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐔 🐛+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He got a bug.",
+     "vi": "Bạn ấy bắt được một con bọ.",
+     "audio": "audio/l05.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐔 ~😋 🐛+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She had a bug in a bed.",
+     "vi": "Gà mái có con bọ trong ổ.",
+     "audio": "audio/l06.mp3"
+    }
+   ]
+  },
+  {
+   "scene": "farm",
+   "art": "🐔+ 🤗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "We hug! Fun, fun, fun!",
+     "vi": "Chúng mình ôm nhau! Vui quá!",
+     "audio": "audio/l07.mp3"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ph-red-hen-q1",
+   "type": "choice",
+   "prompt": "What color is the hen?",
+   "promptVi": "Gà mái màu gì?",
+   "img": "🐔",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🟢"
+    },
+    {
+     "img": "🔵"
+    },
+    {
+     "img": "🔴"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ph-red-hen-q2",
+   "type": "choice",
+   "prompt": "What can the hen do?",
+   "promptVi": "Gà mái làm gì được?",
+   "img": "🐔",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "✈️"
+    },
+    {
+     "img": "🏃"
+    },
+    {
+     "img": "🏊"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ph-red-hen-q3",
+   "type": "choice",
+   "prompt": "What did the hen get?",
+   "promptVi": "Gà mái bắt được gì?",
+   "img": "🐔",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🐛"
+    },
+    {
+     "img": "🍎"
+    },
+    {
+     "img": "⭐"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "phonics"
+}
