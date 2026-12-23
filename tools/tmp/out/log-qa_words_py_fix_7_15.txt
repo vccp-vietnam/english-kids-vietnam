@@ -1,0 +1,123 @@
+3426 từ, 0 cần chấm
+19843 câu, 103 cần chấm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 9158.91it/s]
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 173.9 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+ok | A ball and a kite, please! | 4.1 |  | 1.0 | a ball and a kite please | Now listen... +0.00
+ok | A bus and a taxi, please! | 5.02 |  | 1.0 | a bus and a taxi please | Now listen... +0.00
+ok | I like the teddy bear. | -0.04 | chen ɹ@cuối | 1.0 | i like the teddy bear | Now listen... +0.00
+doubt | A TV and a radio, please! | -6.43 | thay eɪ→ə@đầu | 1.0 | a tv and a radio please | One more time... +0.00
+ok | Bread, an egg and a potato, please! | 3.93 |  | 1.0 | bread an egg and a potato please | Now listen... +0.00
+ok | A hat, a dress and slippers! | 4.49 |  | 1.0 | a hat a dress and slippers | Now listen... +0.00
+ok | Pu and Lucky play in the garden. | 5.29 |  | 0.938 | pooh and lucky play in the garden | Now listen... +0.00
+ok | A duck, a bird and a squirrel, please! | 5.58 |  | 1.0 | a duck a bird and a squirrel please | Now listen... +0.00
+ok | Hi, I'm Nam. | 5.83 |  | 0.9 | hi i'm nom | Now listen... +0.00
+ok | A table, a teapot and some milk, please! | 4.41 |  | 1.0 | a table a teapot and some milk please | Now listen... +0.00
+ok | Look! A crown and a ring! | 3.47 |  | 1.0 | look a crown and a ring | Now listen... +0.00
+ok | I have a bucket. | 4.76 |  | 1.0 | i have a bucket | Now listen... +0.00
+ok | Look at the road! | 7.71 |  | 1.0 | look at the road | Now listen... +0.00
+ok | Look at the cow! | 2.74 |  | 1.0 | look at the cow | Now listen... +0.00
+doubt | Hello! I'm Pu. | 2.71 |  | 0.846 | hello i'm pooh | cũ
+ok | Snack time | 5.13 |  | 1.0 | snack time | Now listen... +0.00
+ok | Is she a cook? | 0.63 |  | 1.0 | is she a cook | Now listen... +0.00
+ok | A bowl, a fork and chopsticks, please. | 5.34 |  | 0.958 | a bowl of fork and chopsticks please | Now listen... +0.00
+doubt | What is Chi doing? | 3.74 |  | 0.882 | what is kai doing | cũ
+ok | Pick an animal. What's it doing? | 4.15 |  | 1.0 | pick an animal what's it doing | Now listen... +0.00
+ok | Find the chess! | 3.94 |  | 1.0 | find the chess | Now listen... +0.00
+ok | What do they open? | 6.23 |  | 1.0 | what do they open | Now listen... +0.00
+ok | I'm from Viet Nam. | 5.68 |  | 0.97 | i'm from vietnam | Now listen... +0.00
+doubt | Hi, I'm Chi. | 3.71 |  | 0.8 | hi i'm kai | Now listen... +0.00
+doubt | You mustn't play with fire. | -1.4 | chen ɚ@cuối | 1.0 | you mustn't play with fire | cũ
+ok | Buy a toy there. | -0.87 | chen ɹ@cuối | 1.0 | buy a toy there | Look at this. +0.00
+ok | In the afternoon, I play football. | 5.66 |  | 1.0 | in the afternoon i play football | Now listen... +0.00
+ok | I can | 4.2 |  | 1.0 | i can | Now listen... +0.00
+ok | How did they go there? | 0.34 |  | 1.0 | how did they go there | Now listen... +0.00
+doubt | mowed the lawn | 6.03 |  | 0.889 | mode the lawn | Look at this. +0.00
+ok | eat mooncakes | 3.85 |  | 1.0 | eat mooncakes | Now listen... +0.00
+ok | Oh! You shouldn't eat candy. | 2.24 |  | 1.0 | oh you shouldn't eat candy | Now listen... +0.00
+doubt | Phong Nha Cave | 3.96 |  | 0.889 | fong nha cave | Look at this. +0.00
+ok | It might rain. | 5.03 |  | 1.0 | it might rain | Now listen... +0.00
+ok | I'd like to be a pilot, Ha. | 3.14 |  | 0.941 | i'd like to be a pilot huh | Now listen... +0.00
+doubt | It's Mai's. | 4.84 |  | 0.842 | it's my's | cũ
+ok | "Open, Barley! Open, Wheat!" he cried. The door stayed shut. | 3.77 |  | 1.0 | open barley open wheat he cried the door stayed shut | Now listen... +0.00
+ok | Paddle, paddle! "Look, Mama! I can swim!" | 5.75 |  | 1.0 | paddle paddle look mama i can swim | Now listen... +0.00
+ok | The dog helps. | 5.61 |  | 1.0 | the dog helps | Now listen... +0.00
+ok | I have a ruler. It is long. | 4.59 |  | 0.958 | have a ruler it is long | Now listen... +0.00
+ok | She eats it all up. | 4.3 |  | 1.0 | she eats it all up | Now listen... +0.00
+ok | Ben, let's help Mom! | 3.81 |  | 1.0 | ben let's help mom | Now listen... +0.00
+ok | Max is scared. Dad holds his hand. | 6.8 |  | 1.0 | max is scared dad holds his hand | Now listen... +0.00
+ok | Fox runs to the front. "Me first!" he shouts. | 4.36 |  | 1.0 | fox runs to the front me first he shouts | Now listen... +0.00
+ok | The dog says woof. | 4.74 |  | 1.0 | the dog says woof | Now listen... +0.00
+ok | Spin around and sit down! | 6.24 |  | 1.0 | spin around and sit down | Now listen... +0.00
+ok | Purr, purr. Now they are friends! | 4.07 |  | 1.0 | purr purr now they are friends | Now listen... +0.00
+ok | I take a bath. Splash! | 3.93 |  | 1.0 | i take a bath splash | Now listen... +0.00
+ok | At noon, they sit in the shade. | 4.34 |  | 1.0 | at noon they sit in the shade | Now listen... +0.00
+ok | Drink water every day. Your body will thank you! | 4.27 |  | 1.0 | drink water every day your body will thank you | Now listen... +0.00
+ok | Pop! Out comes a little caterpillar. | 5.44 |  | 1.0 | pop out comes a little caterpillar | Now listen... +0.00
+ok | Hello, owl! Hoo, hoo! You are awake at night. | 7.85 |  | 0.95 | hello owl who who you are awake at night | Now listen... +0.00
+ok | Who drinks the rain? | 6.99 |  | 1.0 | who drinks the rain | Now listen... +0.00
+ok | The Pied Piper of Hamelin. | 5.64 |  | 1.0 | the pied piper of hamelin | Now listen... +0.00
+ok | She was brown at first. Rain and air slowly turned her green! | 4.16 |  | 1.0 | she was brown at first rain and air slowly turned her green | Now listen... +0.00
+ok | "I didn't fail. I just found ways that don't work," he said. | 4.41 |  | 1.0 | i didn't fail i just found ways that don't work he said | Now listen... +0.00
+ok | Today, children all over the world learn Newton's ideas in science class. | 5.61 |  | 1.0 | today children all over the world learn newton's ideas in science class | Now listen... +0.00
+ok | Look at the monkey. It is funny. | 7.21 |  | 1.0 | look at the monkey it is funny | Now listen... +0.00
+ok | Which one is grapes? | 4.35 |  | 1.0 | which one is grapes | Now listen... +0.00
+doubt | Where is Pu? | -0.47 | chen l@cuối | 0.833 | where is pooh | Okay. +0.00
+ok | Fur, Feathers and Scales. | 5.31 |  | 1.0 | fur feathers and scales | Now listen... +0.00
+ok | Insects are small, but they are very important. Look, but don't hurt them. | 5.31 |  | 1.0 | insects are small but they are very important look but don't hurt them | Now listen... +0.00
+ok | She sits on the eggs. She keeps them warm. | 3.93 |  | 1.0 | she sits on the eggs she keeps them warm | Now listen... +0.00
+ok | The soup is hot. | 5.41 |  | 1.0 | the soup is hot | Now listen... +0.00
+ok | The cat walks. Shh. Very, very quiet. | 6.08 |  | 1.0 | the cat walks shh very very quiet | Now listen... +0.00
+ok | Is a kick a push? | 4.71 |  | 1.0 | is a kick a push | Now listen... +0.00
+ok | Now I will play quietly. Your ears are important too! | 4.04 |  | 1.0 | now i will play quietly your ears are important too | Now listen... +0.00
+ok | At home, Leo keeps the tooth in a little box. | 3.48 |  | 1.0 | at home leo keeps the tooth in a little box | Now listen... +0.00
+ok | Who lives with Grandpa and Grandma? | 7.88 |  | 1.0 | who lives with grandpa and grandma | Now listen... +0.00
+ok | At home, Leo reads with clean hands. He does not fold the pages. | 3.12 |  | 1.0 | at home leo reads with clean hands he does not fold the pages | Now listen... +0.00
+ok | "Every week, you get pocket money. You can save some and spend some." | 4.95 |  | 1.0 | every week you get pocket money you can save some and spend some | Now listen... +0.00
+ok | Splash! He falls into a pot of hot water. | 5.99 |  | 1.0 | splash he falls into a pot of hot water | Now listen... +0.00
+ok | A child laughs. "You are all a little right. An elephant has all those parts!" | 4.72 |  | 1.0 | a child laughs you are all a little right an elephant has all those parts | Now listen... +0.00
+ok | On an island, she makes fire with the flint. The eggs hatch into chickens. | 1.91 |  | 0.978 | an island she makes fire with the flint the eggs hatch into chickens | Now listen... +0.00
+ok | Wow! The sky is so big! | 5.92 |  | 1.0 | wow the sky is so big | Now listen... +0.00
+ok | My Chau and the Magic Crossbow. | 5.6 |  | 0.9 | me chow and the magic crossbow | Here it is: +0.00
+ok | Tiger roars. Cow moos. The sun does not come. | 5.44 |  | 1.0 | tiger roars cow moos the sun does not come | Now listen... +0.00
+ok | Tich Chu and Grandma. | 5.95 |  | 0.9 | tic choo and grandma | Look at this. +0.00
+ok | "Can I see one in Australia?" asked Mia. | -0.02 | chen ə@cuối | 1.0 | can i see one in australia asked mia | Here it is: +0.00
+ok | "Sunlight looks white, but it has many colors inside," says Dr. Kim. | 6.03 |  | 1.0 | sunlight looks white but it has many colors inside says dr kim | Now listen... +0.00
+ok | "When you are cold, tiny hairs on your skin stand up." | 6.3 |  | 1.0 | when you are cold tiny hairs on your skin stand up | Now listen... +0.00
+ok | A ball can roll. | 4.84 |  | 1.0 | a ball can roll | Now listen... +0.00
+ok | 20 children make groups of 5. | 6.58 |  | 1.0 | twenty children make groups of five | Now listen... +0.00
+doubt | What time is it? 7:15 | 5.85 |  | 0.769 | what time is it seven point one five | cũ
+ok | Six faces. All squares. | 5.51 |  | 1.0 | six faces all squares | Now listen... +0.00
+doubt | Ten percent of three hundred is thirty. | 5.55 |  | 0.882 | ten of three hundred is thirty | cũ
+ok | One more. How many now? | 3.55 |  | 1.0 | one more how many now | Now listen... +0.00
+ok | She has a hen. | 4.47 |  | 1.0 | she has a hen | Now listen... +0.00
+ok | Little Duck.
+This is Little Duck.
+Little Duck is yellow.
+Little Duck sees a cat. | 7.94 |  | 1.0 | little duck this is little duck little duck is yellow little duck sees a cat hel | Now listen... +0.00
+ok | teacher. teacher.
+friend. friend.
+book. book.
+crayon. crayon.
+bag. bag.
+chair. c | 3.66 |  | 1.0 | teacher teacher friend friend book book crayon crayon bag bag chair chair sing s | Now listen... +0.00
+ok | Ha ha! | 2.16 |  | 1.0 | ha ha | One more time... +0.00
+doubt | Rode a tractor! | 4.5 |  | 0.857 | road attractor | cũ
+ok | That is a nice idea. | 0.75 |  | 1.0 | that is a nice idea | Now listen... +0.00
+ok | Shiny teeth! | 4.13 |  | 1.0 | shiny teeth | Now listen... +0.00
+ok | It's colorful. | 5.13 |  | 1.0 | it's colorful | Now listen... +0.00
+ok | At a barbecue, adults take care of the fire. | -0.76 | chen ɚ@cuối | 1.0 | at a barbecue adults take care of the fire | Now listen... +0.00
+ok | Do you still do puzzles? | 5.92 |  | 1.0 | do you still do puzzles | Now listen... +0.00
+ok | Oh, you read books, too! | -2.32 | thay oʊ→aʊ@đầu | 1.0 | oh you read books too | Now listen... +0.00
+ok | Tap, tap, tap. | 5.03 |  | 1.0 | tap tap tap | Now listen... +0.00
