@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import * as Audio from '../m02-audio';
 import { Runner, listProgress, shuffle, type Activity, type ActivityResult } from '../m06-games';
 import type { Child } from '../m07-profiles';
-import { BlendLesson, CheckLesson, LetterLesson, loadPhonics } from './ui';
+import { BlendLesson, CheckLesson, LetterLesson, TrickyLesson, loadPhonics } from './ui';
 import { applyResult, getPhState, nextWork, passedCheck, pickReview, savePhState, split, today, usesPhonics, type PhState } from './engine';
 import { STAGES, type PLesson } from './data';
 import '../../ui/kit.css';
@@ -84,7 +84,7 @@ export function PhonicsWarmup(p: { child: Child; onDone: () => void; onExit: () 
   useEffect(() => { if (err) p.onDone(); }, [err]);
   if (err) return null;
   if (!c) return <div class="ph"><p>…</p></div>;
-  const next: ReturnType<typeof nextWork> = c.cur ? nextWork(c.cur.lesson.letters.map((l) => l.l), c.stars, c.stage, c.st.passed) : { kind: 'review-only' };
+  const next: ReturnType<typeof nextWork> = c.cur ? nextWork(c.cur.lesson.letters.map((l) => l.l), c.stars, c.stage, c.st.passed, !!c.cur.lesson.tricky?.length) : { kind: 'review-only' };
   const sp = split(8, next.kind !== 'review-only');
   const finishDay = async () => {
     const st = await getPhState(p.child.id);
@@ -119,6 +119,7 @@ export function PhonicsWarmup(p: { child: Child; onDone: () => void; onExit: () 
     return <LetterLesson child={p.child} d={c.cur!} letter={L} onExit={exit} onFinished={done} />;
   }
   if (next.kind === 'blend') return <BlendLesson child={p.child} d={c.cur!} onExit={exit} onFinished={done} />;
+  if (next.kind === 'tricky') return <TrickyLesson child={p.child} d={c.cur!} onExit={exit} onFinished={done} />;
   if (next.kind === 'check') return <CheckLesson child={p.child} d={c.cur!} onExit={exit} onFinished={done} />;
   return null;
 }

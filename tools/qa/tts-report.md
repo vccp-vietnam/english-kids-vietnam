@@ -1,10 +1,11 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 24076 file, 255 file khớp dưới 0.75 (cần nghe lại). Còn 2309 file chưa nghe (lượt sau).
+Đã nghe 26417 file, 272 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
 | 0.00 | content/english/g1-u13-canteen/audio/d4.mp3 | a sandwich please | yummy |
+| 0.00 | content/phonics/ph-3/audio/w-he.mp3 | he | p |
 | 0.09 | content/english/g5-u12-tet-holiday/audio/d5.mp3 | yes i do mom cooks sticky rice | what about you |
 | 0.10 | content/english/g1-u14-toy-shop/audio/d4.mp3 | a rabbit and an elephant | i like the tiger |
 | 0.12 | content/english/g3-u17-our-toys/audio/d5.mp3 | does your brother have a train | cool |
@@ -42,6 +43,7 @@
 | 0.29 | content/english/g1-u15-football-match/audio/d2.mp3 | father has the tickets | kick the bulb |
 | 0.29 | content/english/g5-u12-tet-holiday/audio/s2.mp3 | we eat sticky rice and candied fruit | i visit my relatives |
 | 0.29 | content/library/son-tinh/audio/l18.mp3 | won | sunting one |
+| 0.29 | content/tutor/g5-u4/v/a7b0389d.mp3 | zzz | zers |
 | 0.29 | content/english/g4-u7-timetables/audio/d2.mp3 | ok what subjects do you have today | i have maths english and art |
 | 0.29 | content/english/g4-u11-my-home/audio/s3.mp3 | i live in a big flat | what's it like |
 | 0.29 | content/english/g5-u12-tet-holiday/audio/d6.mp3 | we eat pickled onions and candied fruit | i make banchung with my grandma |
@@ -82,6 +84,12 @@
 | 0.33 | content/tutor/g5-u2/v/8b864c91.mp3 | ha ha | it was fun |
 | 0.33 | content/tutor/g5-u20/v/8b864c91.mp3 | ha ha | it was fun |
 | 0.33 | content/tutor/g5-u3/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u4/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u5/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u6/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u7/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u8/v/8b864c91.mp3 | ha ha | it was fun |
+| 0.33 | content/tutor/g5-u9/v/8b864c91.mp3 | ha ha | it was fun |
 | 0.35 | content/english/g1-u12-lake/audio/d3.mp3 | i see a duck | the leave falls |
 | 0.35 | content/english/g4-u15-family-weekend/audio/d6.mp3 | my mom goes shopping on saturdays | we go camping |
 | 0.36 | content/english/g4-u15-family-weekend/audio/d4.mp3 | what does your father do on sundays | he goes fishing |
@@ -106,9 +114,12 @@
 | 0.43 | content/english/g1-u12-lake/audio/s3.mp3 | water please | i look at the lake |
 | 0.43 | content/english/g4-u15-family-weekend/audio/s4.mp3 | we bake cookies at home | we go to the cinema |
 | 0.43 | content/library/tam-cam/audio/title.mp3 | and | tom and tom |
+| 0.43 | content/tutor/g5-u4/v/bbfee55e.mp3 | la la la | slide loud loud |
+| 0.43 | content/tutor/g5-u7/v/bbfee55e.mp3 | la la la | slide loud loud |
 | 0.44 | content/english/g5-u14-staying-healthy/audio/s3.mp3 | what do you do every day to stay strong | how often do you exercise |
 | 0.44 | content/english/g3-u19-outdoor/audio/s3.mp3 | is she picking flowers | she's flying a kite |
 | 0.44 | content/english/g1-u14-toy-shop/audio/l1.mp3 | look at the elephant | i see a teddy bear |
+| 0.44 | content/english/g2-u11-playground/audio/ps-kite.mp3 | kite | hi hi and kite |
 | 0.44 | content/english/g3-u13-my-house/audio/p-the.mp3 | the | though |
 | 0.44 | content/english/g4-u10-summer-holiday/audio/d2.mp3 | i was on an island | i was at the beach |
 | 0.44 | content/math/m-g2-time/audio/w-hour.mp3 | hour | tower |
@@ -127,6 +138,7 @@
 | 0.50 | content/english/g5-u6-school-rooms/audio/p-second.mp3 | second | two nd |
 | 0.50 | content/english/g5-u7-school-activities/audio/w-easy.mp3 | easy | busy |
 | 0.50 | content/math/m-g4-seconds-centuries/audio/w-second.mp3 | second | two nd |
+| 0.50 | content/phonics/ph-5/audio/w-are.mp3 | are | r |
 | 0.52 | content/english/g3-u18-playing-doing/audio/s2.mp3 | i'm writing a letter | i'm reading |
 | 0.52 | content/english/g3-u19-outdoor/audio/s2.mp3 | he's riding a horse | he's cycling |
 | 0.52 | content/english/g3-u20-at-the-zoo/audio/d4.mp3 | it's eating leaves | it's climbing |
@@ -153,6 +165,7 @@
 | 0.58 | content/english/g1-u14-toy-shop/audio/d3.mp3 | a tiger and a turtle | i see a turtle too |
 | 0.58 | content/english/g3-u19-outdoor/audio/s4.mp3 | yes she is | is she skating |
 | 0.58 | content/english/g4-u7-timetables/audio/d4.mp3 | i have vietnamese science and history | i have it on tuesdays and thursdays |
+| 0.58 | content/tutor/g5-u6/v/7ed6cde5.mp3 | nhi knows khoa | nino's qua |
 | 0.59 | content/english/g3-u17-our-toys/audio/d4.mp3 | yes she does and a teddy bear | yes he does he has two robots |
 | 0.59 | content/english/g1-u1-school-playground/audio/s7.mp3 | bye pu | bye bye poo |
 | 0.59 | content/english/g1-u12-lake/audio/ps-lemon.mp3 | lemon | please lemon |
@@ -214,6 +227,7 @@
 | 0.67 | content/phonics/ph-1/audio/w-sun.mp3 | sun | son |
 | 0.67 | content/tutor/g5-u17/v/ab2b3eb6.mp3 | a hare | i hear |
 | 0.67 | content/tutor/g5-u19/v/e38d6359.mp3 | hue | hui |
+| 0.67 | content/tutor/g5-u8/v/960f413f.mp3 | a sink | i sing |
 | 0.68 | content/english/g5-u14-staying-healthy/audio/d2.mp3 | i do morning exercise and take a walk | i do morning exercise every day |
 | 0.68 | content/english/g4-u10-summer-holiday/audio/n4.mp3 | i swam and ate seafood | i swam in eight c food |
 | 0.69 | content/library/vn-my-chau/audio/q2.mp3 | what did do | what did chong tui do |
@@ -228,6 +242,7 @@
 | 0.71 | content/english/g5-u14-staying-healthy/audio/d1.mp3 | you look strong pu what do you do to stay healthy | what do you do to stay healthy lucky |
 | 0.71 | content/library/k-bubbles/audio/l05.mp3 | the dog jumps pop pop pop | the dog jumps and pop and pop and pop |
 | 0.71 | content/library/vn-tich-chu/audio/title.mp3 | and grandma | tic choo and grandma |
+| 0.71 | content/english/g2-u12-cafe/audio/ps-table.mp3 | table | hey hey say table |
 | 0.71 | content/english/g3-u18-playing-doing/audio/r1.mp3 | i'm chi | i'm kai |
 | 0.71 | content/english/g3-u20-at-the-zoo/audio/s2.mp3 | it's a gorilla | it's a giraffe |
 | 0.71 | content/english/g4-u14-daily-activities/audio/s2.mp3 | i walk the dog | i make the bed |
@@ -240,7 +255,9 @@
 | 0.71 | content/tutor/g5-u10/v/c7cda952.mp3 | hoan kiem lake | juan tiam lake |
 | 0.71 | content/tutor/g5-u18/v/70d193a0.mp3 | a ferry | a fairy |
 | 0.71 | content/tutor/g5-u20/v/66b56579.mp3 | phu quoc island | fuquak island |
+| 0.71 | content/tutor/g5-u4/v/8e65c167.mp3 | tap tap | tab tab |
 | 0.72 | content/english/g4-u14-daily-activities/audio/s3.mp3 | what does your sister do | what does he do |
+| 0.72 | content/tutor/g5-u9/v/d7137799.mp3 | had a picnic | how to picnic |
 | 0.72 | content/english/g3-u17-our-toys/audio/d3.mp3 | does your sister have a unicorn | does your brother have a robot |
 | 0.72 | content/library/vn-trang-quynh/audio/q2.mp3 | what did cook | what did chongqing cook |
 | 0.73 | content/english/g1-u16-home/audio/ps-wash.mp3 | wash | we wash |

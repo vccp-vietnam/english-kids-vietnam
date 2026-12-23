@@ -57,13 +57,13 @@ describe('M19 Phonics ' + pid, () => {
 import subprocess,sys,numpy as np,os
 d=sys.argv[1];bad=[]
 for f in sorted(os.listdir(d)):
-    if not f.startswith(('w-','cue-','s-','b-')): continue
+    if not f.startswith(('w-','cue-','s-','b-','t-')): continue
     x=np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',os.path.join(d,f),'-f','s16le','-ac','1','-ar','24000','-']),dtype=np.int16).astype(float)/32768
     l=np.where(abs(x)>0.02*abs(x).max())[0]
     if l[0]/24000>0.1 or (len(x)-l[-1])/24000>0.12: bad.append(f)
 print('BAD',bad)`, join(dir, 'audio')], { encoding: 'utf8' });
     expect(r.stdout.trim()).toBe('BAD []');
-  });
+  }, 60000);
   it('có 5 chặng, chặng 1–2 có gói', () => { expect(STAGES.length).toBe(5); expect(STAGES[0].pack).toBe('ph-1'); expect(STAGES[1].pack).toBe('ph-2'); });
   const ff = spawnSync('ffmpeg', ['-version']);
   (ff.status === 0 && np.status === 0 ? it : it.skip)('đo âm đơn: phụ âm không dính nguyên âm, nguyên âm không trượt, không lặng thừa', () => {
@@ -91,4 +91,19 @@ describe('M19 Âm riêng của Unit lớp 1–2', () => {
     }
     expect(n).toBeGreaterThan(40);
   });
+});
+
+describe('M19 Từ khó học thuộc', () => {
+  for (const id of ['ph-1', 'ph-2', 'ph-3', 'ph-4', 'ph-5']) {
+    it(`${id}: mỗi từ khó có từ, nghĩa, câu mẫu và được khai giọng đọc (w-, t-)`, () => {
+      const dir = join(process.cwd(), 'content/phonics', id);
+      const lesson = JSON.parse(readFileSync(join(dir, 'lesson.json'), 'utf8'));
+      const files = new Set((JSON.parse(readFileSync(join(dir, 'pack.json'), 'utf8')).tts as { file: string }[]).map((t) => t.file));
+      expect(lesson.tricky.length).toBeGreaterThanOrEqual(2);
+      for (const t of lesson.tricky) {
+        expect(t.w && t.vi && t.s).toBeTruthy();
+        expect(files.has(`audio/w-${t.w}.mp3`) && files.has(`audio/t-${t.w}.mp3`), t.w).toBe(true);
+      }
+    });
+  }
 });

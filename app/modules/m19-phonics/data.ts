@@ -2,7 +2,9 @@
 export interface PLetter { l: string; word: string; emoji: string; vi: string; hint: string; strokes: string[]; /** gói chứa âm này (do bộ ôn gắn khi gộp các chặng) */ pk?: string }
 export interface PBlend { w: string; /** các âm của từ khi có cặp chữ (sh, ee…); không có thì mỗi chữ một âm */ g?: string[]; emoji: string; vi: string; real: boolean; pk?: string; /** mốc kết thúc (giây) của từng âm trong file b-<từ>.mp3 */ t?: number[] }
 export interface PNonsense { w: string; d: string; g?: string[]; dg?: string[] }
-export interface PLesson { id: string; stage: number; title: string; titleVi: string; letters: PLetter[]; blends: PBlend[]; nonsense: PNonsense[] }
+/** Từ khó học thuộc (tricky words): không đọc theo âm từng chữ. `s` = câu mẫu (file t-<từ>.mp3). */
+export interface PTricky { w: string; vi: string; s: string }
+export interface PLesson { id: string; stage: number; title: string; titleVi: string; letters: PLetter[]; blends: PBlend[]; nonsense: PNonsense[]; tricky?: PTricky[] }
 
 /** 5 chặng (Systematic Synthetic Phonics, thứ tự âm kiểu Anh). `pack` có giá trị khi đã làm nội dung. */
 export const STAGES: { n: number; sounds: string; vi: string; grade: string; pack?: string }[] = [
