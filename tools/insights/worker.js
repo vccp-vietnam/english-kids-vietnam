@@ -2,6 +2,7 @@
  * VietKids English · Nơi nhận tiến độ học tập + góp ý (Cloudflare Worker, kho D1 trong schema.sql).
  * - Chỉ nhận, không có đường đọc ra: muốn xem số liệu phải vào tài khoản Cloudflare của chủ app.
  * - Trả đúng chữ "ok" khi đã ghi vào kho; app chỉ xóa bản chờ gửi khi thấy chữ này.
+ * - Bản chạy thử trên máy và trình duyệt tự động (HeadlessChrome) nhận "skip", không ghi, để không lẫn vào số người dùng.
  * - Địa chỉ mạng (IP) chỉ dùng tức thời để chặn gửi dồn, không ghi vào kho.
  */
 const ORIGIN = 'https://vccp-vietnam.github.io';
@@ -26,8 +27,9 @@ function statements(db, b, at) {
 
 export default {
   async fetch(req, env) {
-    const out = (text, status = 200) => new Response(text, { status, headers: { 'Content-Type': 'text/plain;charset=utf-8', 'Access-Control-Allow-Origin': ORIGIN } });
+    const out = (text, status = 200) => new Response(text, { status, headers: { 'Content-Type': 'text/plain;charset=utf-8', 'Access-Control-Allow-Origin': '*' } });
     if (req.method !== 'POST') return out('VietKids English');
+    if (req.headers.get('Origin') !== ORIGIN || /Headless/.test(req.headers.get('User-Agent') ?? '')) return out('skip');
     try {
       const { success } = await env.LIMIT.limit({ key: req.headers.get('CF-Connecting-IP') ?? 'x' });
       if (!success) return out('slow', 429);
