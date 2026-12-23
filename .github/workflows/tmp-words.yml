@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        job: ['expert.py 0/4', 'expert.py 1/4', 'expert.py 2/4', 'expert.py 3/4', 'phr.py 0/14', 'phr.py 1/14', 'phr.py 2/14', 'phr.py 3/14', 'phr.py 4/14', 'phr.py 5/14', 'phr.py 6/14', 'phr.py 7/14', 'phr.py 8/14', 'phr.py 9/14', 'phr.py 10/14', 'phr.py 11/14', 'phr.py 12/14', 'phr.py 13/14']
+        job: ['tmp/expert2.py 0/4', 'tmp/expert2.py 1/4', 'tmp/expert2.py 2/4', 'tmp/expert2.py 3/4', 'qa/words.py fix 0/15', 'qa/words.py fix 1/15', 'qa/words.py fix 2/15', 'qa/words.py fix 3/15', 'qa/words.py fix 4/15', 'qa/words.py fix 5/15', 'qa/words.py fix 6/15', 'qa/words.py fix 7/15', 'qa/words.py fix 8/15', 'qa/words.py fix 9/15', 'qa/words.py fix 10/15', 'qa/words.py fix 11/15', 'qa/words.py fix 12/15', 'qa/words.py fix 13/15', 'qa/words.py fix 14/15']
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with: { ref: claude/project-thread-smppe6 }
@@ -21,10 +21,10 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
           pip install -q "torch==2.7.1" --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro>=0.9.4" soundfile numpy scipy faster-whisper num2words transformers phonemizer praat-parselmouth
-      - env: { JOB: '${{ matrix.job }}' }
+      - env: { QA_MINUTES: '65', JOB: '${{ matrix.job }}' }
         run: |
           mkdir -p tools/tmp/out; set -o pipefail
-          timeout 75m python tools/tmp/$JOB 2>&1 | tee "tools/tmp/out/log-${JOB//[^a-z0-9]/_}.txt"
+          timeout 75m python tools/$JOB 2>&1 | tee "tools/tmp/out/log-${JOB//[^a-z0-9]/_}.txt"
       - if: always()
         run: |
           git config user.name "VietKids English TTS"; git config user.email "actions@users.noreply.github.com"

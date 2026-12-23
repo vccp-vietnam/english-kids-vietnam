@@ -203,7 +203,7 @@ def judge_phrase(ear, wh, path, t):
     got = tts_qa.norm(wh.hear(path, 'small.en'))
     s = tts_qa.match(text, got)
     vowel = re.match(r'thay (\S+)→(\S+)@đầu', err)
-    soft = vowel and vowel.group(1)[0] in 'iɪɛæɑɔʌəɐʊuɚɜeaoᵻ' and m > -4   # nguyên âm đầu đọc nhẹ/mạnh khác nhau: không phải tiếng thừa
+    soft = vowel and all(x[0] in 'iɪɛæɑɔʌəɐʊuɚɜeaoᵻ' for x in vowel.groups()) and m > -4   # nguyên âm đầu đọc nhẹ/mạnh khác nhau: không phải tiếng thừa
     return ['ok' if (m >= -1 or soft) and s >= 0.9 else 'doubt', plain(t['text'])[:80], m, '' if m >= 0 else err, s, got[:80]]
 
 
