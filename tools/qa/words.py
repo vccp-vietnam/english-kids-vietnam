@@ -1,17 +1,18 @@
 """
-Soát phát âm TỪ ĐƠN (từ ngắn dễ sai nhất: không có câu xung quanh để đoán).
+Soát phát âm TỪ ĐƠN, và tiếng thừa ở đầu/cuối CỤM TỪ, CÂU (từ ngắn dễ sai nhất: không có câu xung quanh để đoán).
 Whisper chỉ so chữ nên lọt lỗi kiểu "egg" → "leg", "socks" → "sesocks". Ở đây máy nhận ÂM (wav2vec2, nhãn IPA của espeak)
 chấm trực tiếp chuỗi âm chuẩn Anh-Mỹ so với mọi chuỗi lệch 1 âm (chen âm, thay âm, mất âm).
   margin > 0: chuỗi chuẩn khớp nhất. margin < 0: máy nghe ra chuỗi khác (ghi ở "hear") → từ nghi ngờ.
 Tai thứ hai là Whisper (so theo âm, nên "sun/son" vẫn tính đúng). Từ nghi ngờ được đọc lại theo các câu dẫn khác nhau, giữ bản sạch nhất.
-Dùng:  python tools/qa/words.py fix [i/n]   chấm từ mới/đã đổi, từ nghi ngờ thì đọc lại; ghi tools/qa/words.json (máy i/n ghi words-<i>.json)
+Dùng:  python tools/qa/words.py fix [i/n]   chấm từ mới/đã đổi, từ nghi ngờ thì đọc lại; ghi tools/qa/words.json
+                                               và phrases.json (máy i/n ghi …-<i>.json)
        python tools/qa/words.py check       không cần máy nhận âm: báo lỗi nếu còn từ nghi ngờ chưa ai xét trong words-reviewed.json
 """
 import glob, json, os, re, subprocess, sys
 import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-from tts import LEAD_INS, LIGHT, SR, VOICES, fingerprint, is_word, normalize, read_word
+from tts import LEAD_INS, LIGHT, SR, VOICES, fingerprint, is_word, normalize, speak
 
 MODEL = 'facebook/wav2vec2-lv-60-espeak-cv-ft'
 PHONES = 'p b t d k ɡ f v θ ð s z ʃ ʒ tʃ dʒ m n ŋ l ɹ w j h i iː ɪ ɛ æ ɑː ɔː ʌ ə ʊ uː ɚ ɜː eɪ aɪ aʊ oʊ ɔɪ'.split()
@@ -31,6 +32,7 @@ VARIANTS = {  # cách đọc Mỹ khác cũng đúng (từ điển), espeak ch�
     'reuse': 'ɹ iː j uː s|ɹ iː j uː z', 'hundredths': 'h ʌ n d ɹ ə d θ s|h ʌ n d ɹ ə θ s', 'p.e': 'p iː iː', 'ms': 'm ɪ z',
 }
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'words.json')
+PHRASES = OUT.replace('words.json', 'phrases.json')
 REVIEWED = OUT.replace('words.json', 'words-reviewed.json')
 
 
@@ -117,8 +119,8 @@ class Ear:
         return round(float(ll[0] - ll[b]), 2), ' '.join(cand[b][0]), cand[b][1], round(float(ll[0]) / max(1, len(want)), 2)
 
 
-def jobs(root='content'):
-    """khóa → (từ, [các file cùng lời đọc]); gói phonics tách riêng vì cắt lặng và mức to khác."""
+def jobs(root='content', phrases=False):
+    """khóa → (mục tts, [các file cùng lời đọc]); gói phonics tách riêng vì cắt lặng và mức to khác."""
     out = {}
     for pj in sorted(glob.glob(f'{root}/**/pack.json', recursive=True)):
         d = os.path.dirname(pj)
@@ -126,11 +128,12 @@ def jobs(root='content'):
         for t in meta.get('tts', []):
             t = dict(t, level=meta.get('level'))
             f = os.path.join(d, t['file'])
+            if 'sound' in t or '/src-' in f or not os.path.exists(f) or is_word(t) == phrases:
+                continue
             if re.search(r'(.)\1\1|^brr', t['text'].lower()):   # tiếng động "Zzz", "Brr": không có chuẩn để chấm (và làm Whisper lặp mãi)
                 continue
-            if is_word(t) and '/src-' not in f and os.path.exists(f):
-                k = fingerprint(t) + ('p' if '/phonics/' in f else '')
-                out.setdefault(k, (t, []))[1].append(f)
+            k = fingerprint(t) + ('p' if '/phonics/' in f else '')
+            out.setdefault(k, (t, []))[1].append(f)
     return out
 
 
@@ -172,7 +175,41 @@ def judge(ear, wh, path, t):
     return ['ok' if ok and good or m >= 1.5 else 'doubt', word, m, '' if m >= 0 else err, ear.free(lp), got]
 
 
+def want_phrase(ear, t):
+    out = []
+    for seg in re.split(r'(\[[^\]]+\]\(/[^)]+/\))', normalize(t['text'].replace('\n', ' '), t['voice'])):
+        m = re.fullmatch(r'\[[^\]]+\]\(/([^)]+)/\)', seg)
+        out += [p for p in ear.misaki(m.group(1)) if p in ear.v] if m else ear.ipa(seg) if re.search(r'\w', seg) else []
+    return out
+
+
+def judge_phrase(ear, wh, path, t):
+    """Như judge() nhưng chỉ soát hai đầu câu (chỗ máy đọc hay chèn tiếng); lời ở giữa so chữ bằng Whisper."""
+    import tts_qa
+    w, lp, T = want_phrase(ear, t), ear.logp(load(path)), ear.t
+    cand = [(w, '')]
+    for p in PHONES:
+        if p in ear.v and not same(p, w[0]):
+            cand += [([p] + w, f'chen {p}@đầu'), ([p] + w[1:], f'thay {w[0]}→{p}@đầu')]
+        if p in ear.v and not same(p, w[-1]):
+            cand.append((w + [p], f'chen {p}@cuối'))
+    cand += [(['ð', 'ə'] + w, 'chen ðə@đầu')]
+    n, ids = lp.shape[0], [[ear.v[p] for p in c] for c, _ in cand]
+    ll = -T.nn.functional.ctc_loss(lp[:, None].expand(n, len(ids), lp.shape[1]), T.tensor(sum(ids, [])), T.full((len(ids),), n),
+                                   T.tensor([len(x) for x in ids]), blank=ear.blank, reduction='none')
+    b = int(ll[1:].argmax()) + 1
+    m, err = round(float(ll[0] - ll[b]), 2), cand[b][1]
+    text = tts_qa.norm(t['text'].replace('\n', ' '))
+    got = tts_qa.norm(wh.hear(path, 'small.en'))
+    s = tts_qa.match(text, got)
+    vowel = re.match(r'thay (\S+)→(\S+)@đầu', err)
+    soft = vowel and vowel.group(1)[0] in 'iɪɛæɑɔʌəɐʊuɚɜeaoᵻ' and m > -4   # nguyên âm đầu đọc nhẹ/mạnh khác nhau: không phải tiếng thừa
+    return ['ok' if (m >= -1 or soft) and s >= 0.9 else 'doubt', plain(t['text'])[:80], m, '' if m >= 0 else err, s, got[:80]]
+
+
 def rank(r):
+    if len(r) > 4 and isinstance(r[4], float):   # câu
+        return (r[0] == 'ok', min(r[2], 0) + 10 * min(r[4], 0.95))
     return (r[0] == 'ok', min(r[2], 2))
 
 
@@ -188,7 +225,7 @@ def write(x, t, files):
             y = y * lvl(old) / lvl(y)
             y = y * min(1, 0.95 / np.abs(y).max())
         else:
-            pad = np.zeros(int(SR * lead), dtype=np.float32)
+            pad = np.zeros(0 if t.get('trim') else int(SR * lead), dtype=np.float32)
             y = np.concatenate([pad, x, pad])
             y = y / np.abs(y).max() * 0.9
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-codec:a', 'libmp3lame', '-b:a', kbps, f],
@@ -198,44 +235,48 @@ def write(x, t, files):
 def fix(part='0/1'):
     import time
     i, n = map(int, part.split('/'))
-    done = json.load(open(OUT, encoding='utf-8')) if os.path.exists(OUT) else {}
-    all_jobs = jobs()
-    done = {k: v for k, v in done.items() if k in all_jobs}
-    todo = [k for k in all_jobs if k not in done][i::n]
-    print(len(all_jobs), 'từ,', len(todo), 'cần chấm', flush=True)
     stop_at = time.time() + 60 * float(os.environ.get('QA_MINUTES', '1e9'))
-    new, out = {}, OUT if n == 1 else OUT.replace('.json', f'-{i}.json')
-    if todo:
-        ear = Ear()
-        wh = Whisper(ear)
-        pipe = None
+    ear = wh = pipe = None
+    for phrases, store in ((False, OUT), (True, PHRASES)):
+        done = json.load(open(store, encoding='utf-8')) if os.path.exists(store) else {}
+        all_jobs = jobs(phrases=phrases)
+        done = {k: v for k, v in done.items() if k in all_jobs}
+        todo = [k for k in all_jobs if k not in done][i::n]
+        print(len(all_jobs), 'câu,' if phrases else 'từ,', len(todo), 'cần chấm', flush=True)
+        new, out = {}, store if n == 1 else store.replace('.json', f'-{i}.json')
         for k in todo:
             if time.time() > stop_at:
                 break
+            if ear is None:
+                ear = Ear()
+                wh = Whisper(ear)
             t, files = all_jobs[k]
-            best, how = judge(ear, wh, files[0], t), 'cũ'
-            if best[0] != 'ok' or best[2] < 1:
+            test = judge_phrase if phrases else judge
+            good = lambda r: r[0] == 'ok' and (phrases or r[2] >= 1)
+            best, how = test(ear, wh, files[0], t), 'cũ'
+            if not good(best):
                 if pipe is None:
                     from kokoro import KPipeline
                     pipe = KPipeline(lang_code='a')
-                voice, sp = VOICES[t['voice']]
-                sp = t.get('speed', sp)
                 tmp, keep = f'/tmp/word-{i}.mp3', None
-                for speed, lead in [(sp, x) for x in LEAD_INS] + [(min(1.05, sp + d), x) for d in (0.08, 0.16, 0.25) for x in LEAD_INS[:3]]:
-                    x = read_word(pipe, normalize(t['text'], t['voice']), voice, speed, lead)
+                plans = [(0.0, x) for x in LEAD_INS] + ([] if phrases else [(d, x) for d in (0.08, 0.16) for x in LEAD_INS[:4]])
+                for faster, lead in plans:
+                    x = speak(pipe, t, lead, faster=faster, plain=False)
                     if x is None or len(x) < 0.25 * SR:
                         continue
                     write(x, t, [tmp])
-                    r = judge(ear, wh, tmp, t)
+                    r = test(ear, wh, tmp, t)
                     if rank(r) > rank(best):
-                        best, how, keep = r, f'{lead} {speed:.2f}', x
-                    if best[0] == 'ok' and best[2] >= 1:
+                        best, how, keep = r, f'{lead} +{faster:.2f}', x
+                    if good(best):
                         break
                 if keep is not None:
                     write(keep, t, files)
+                print(*best, how, sep=' | ', flush=True)
             new[k] = [*best, how]
-            print(*new[k], sep=' | ', flush=True)
-            save(new if n > 1 else {**done, **new}, out)   # lưu từng từ: bị ngắt giữa chừng thì lượt sau soát tiếp
+            if len(new) % 20 == 0:
+                save(new if n > 1 else {**done, **new}, out)   # lưu dần: bị ngắt giữa chừng thì lượt sau soát tiếp
+        save(new if n > 1 else {**done, **new}, out)
 
 
 def save(d, out):
@@ -244,11 +285,13 @@ def save(d, out):
 
 
 def check():
-    d = json.load(open(OUT, encoding='utf-8'))
     reviewed = json.load(open(REVIEWED, encoding='utf-8'))
-    all_jobs = jobs()
-    bad = [f'{d[k][1]}: máy nghe "{d[k][5]}" / {d[k][4]} ({fs[0]})' for k, (_, fs) in all_jobs.items() if k in d and d[k][0] != 'ok' and k not in reviewed]
-    print(len(all_jobs), 'từ,', sum(k not in d for k in all_jobs), 'chưa chấm,', len(bad), 'nghi ngờ chưa xét')
+    bad, left = [], 0
+    for phrases, store in ((False, OUT), (True, PHRASES)):
+        d, all_jobs = json.load(open(store, encoding='utf-8')), jobs(phrases=phrases)
+        left += sum(k not in d for k in all_jobs)
+        bad += [f'{k} {d[k][1]}: máy nghe "{d[k][5]}" / {d[k][3]} ({fs[0]})' for k, (_, fs) in all_jobs.items() if k in d and d[k][0] != 'ok' and k not in reviewed]
+    print(left, 'chưa chấm,', len(bad), 'nghi ngờ chưa xét')
     print('\n'.join(bad))
     sys.exit(1 if bad else 0)
 

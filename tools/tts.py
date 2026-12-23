@@ -171,39 +171,70 @@ def trim_onset(results):
     return audio
 
 
-# Từ đơn: đứng một mình thì Kokoro "vào hơi" hỏng, chèn tiếng thừa đầu từ ("egg" → "zeg/leg", "under" → "thunder",
-# "bee" → "a-bee") và đôi khi cả cuối từ ("six" → "sexa"). Đọc sau một câu dẫn có nghỉ rồi cắt bỏ câu dẫn thì sạch.
-LEAD_INS = ['Now listen...', 'Look at this.', 'Say this word:', 'Okay.', 'Here it is:']
+# Kokoro "vào hơi" hỏng ở đầu mỗi lượt đọc: chèn tiếng thừa ("egg" → "zeg", "In the day" → "s-in the day", "Hello" → "tello"),
+# từ đơn còn bị cả ở cuối ("six" → "sexa"). Đọc sau một câu dẫn có nghỉ rồi cắt bỏ câu dẫn thì sạch.
+LEAD_INS = ['Now listen...', 'One more time...', 'Look at this.', 'Say this word:', 'Okay.', 'Here it is:']
 
 
 def is_word(t):
     return not t.get('pause') and not t.get('trim') and 'sound' not in t and len(t['text'].split()) == 1
 
 
-def read_word(pipe, text, voice, speed, lead=LEAD_INS[0]):
-    """Đọc '<câu dẫn> <từ>' rồi cắt lấy từ, từ sau quãng nghỉ dài nhất (chừa 30 ms). Không thấy quãng nghỉ → None."""
+def read_after(pipe, text, voice, speed, lead=LEAD_INS[0]):
+    """Đọc '<câu dẫn> <lời>' rồi cắt từ quãng nghỉ ngay trước lời (chừa 30 ms). Không tìm được chỗ cắt chắc chắn → None."""
     import numpy as np
     res = list(pipe(f'{lead} {text}', voice=voice, speed=speed))
     x = np.concatenate([np.asarray(r.audio, dtype=np.float32) for r in res])
+    toks = [k for k in (getattr(res[0], 'tokens', None) or []) if re.search(r'\w', k.text) and getattr(k, 'start_ts', None) is not None]
+    n = len(re.findall(r'\w+', lead))
+    if len(toks) <= n:
+        return None
     h = SR // 200
     e = np.array([np.sqrt((x[i:i + h] ** 2).mean()) for i in range(0, len(x) - h, h)])
-    on = np.where(e >= 0.012 * e.max())[0]
-    gaps = np.diff(on)
-    if len(gaps) and gaps.max() >= 13:
-        start = on[int(gaps.argmax()) + 1]
-    else:   # giọng nam hơi thở lấp quãng nghỉ: dùng mốc giờ của máy đọc, lấy chỗ nhỏ tiếng nhất ngay trước từ
-        toks = [k for k in (getattr(res[-1], 'tokens', None) or []) if re.search(r'\w', k.text) and getattr(k, 'start_ts', None) is not None]
-        if len(res) > 1 or len(toks) < 2:
-            return None
-        a, b = int((toks[-1].start_ts - 0.15) * 200), int((toks[-1].start_ts + 0.05) * 200)
-        if a < 0 or b >= len(e):
-            return None
+    a, b = max(0, int((toks[n].start_ts - 0.4) * 200)), min(len(e), int((toks[n].start_ts + 0.08) * 200))
+    quiet, run, best = e[a:b] < 0.012 * e.max(), 0, (0, 0)
+    for i, q in enumerate(quiet):
+        run = run + 1 if q else 0
+        best = max(best, (run, a + i + 1))
+    if best[0] >= 6:
+        start = best[1]
+    else:   # giọng nam hơi thở lấp quãng nghỉ: lấy chỗ nhỏ tiếng nhất ngay trước lời
         start = a + int(e[a:b].argmin()) + 1
         if e[start - 1] > 0.05 * e.max():
             return None
     x = x[max(0, start * h - int(0.03 * SR)):].copy()
-    n = int(0.01 * SR)
-    x[:n] *= np.linspace(0, 1, n, dtype=np.float32)
+    m = int(0.01 * SR)
+    x[:m] *= np.linspace(0, 1, m, dtype=np.float32)
+    return x
+
+
+def speak(pipe, t, lead=LEAD_INS[0], voice=None, faster=0.0, plain=True):
+    """Đọc trọn một mục "tts" (từ, câu, chant), mỗi đoạn sau câu dẫn. Đoạn không cắt được: đọc thường nếu plain, không thì trả None."""
+    import numpy as np
+    v, sp = VOICES[t['voice']]
+    v, sp = voice or v, t.get('speed', sp)
+    if t.get('pause'):
+        texts, gap = [x for x in t['text'].split('\n') if x.strip()], float(t['pause'])
+    elif t.get('trim') or is_short(t):
+        texts, gap = [t['text']], 0
+    else:
+        sp, texts, gap = plan(t)
+    out = []
+    for text in texts:
+        text = normalize(text, t['voice'])
+        x = read_after(pipe, text, v, sp + faster, lead)
+        if x is None:
+            if not plain:
+                return None
+            res = list(pipe(text, voice=v, speed=sp + faster))
+            x = trim_onset(res) if is_short(t) else np.concatenate([np.asarray(r.audio, dtype=np.float32) for r in res])
+        out += [x, np.zeros(int(SR * gap), dtype=np.float32)]
+    x = np.concatenate(out[:-1])
+    if t.get('trim'):   # lời chào/khen nối nhau: cắt lặng đầu/đuôi còn ~60 ms để các mảnh nối liền
+        loud = np.where(np.abs(x) > 0.02 * (float(np.abs(x).max()) or 1.0))[0]
+        if len(loud):
+            keep = int(SR * 0.06)
+            x = x[max(0, loud[0] - keep):loud[-1] + keep]
     return x
 
 
@@ -213,7 +244,7 @@ def fingerprint(t):
     if t.get('trim'):
         key.append('cut1')
     if is_short(t):
-        # (từ đơn đổi sang đọc sau câu dẫn 22/12 nhưng cố ý giữ dấu cũ: bản đã soát trong tools/qa/words.json không bị đọc đè)
+        # (22–23/12 đổi sang đọc sau câu dẫn nhưng cố ý giữ dấu cũ: bản đã soát trong tools/qa/words.json, phrases.json không bị đọc đè)
         key.append('trim2' if voiceless_start(t) else 'trim1')
     elif t.get('level') in LEVEL_SPEED and not t.get('pause'):
         sp2, parts, gap = plan(t)
@@ -242,35 +273,9 @@ def main(root='content'):
     from kokoro import KPipeline
     pipe = KPipeline(lang_code='a')
     for d, t, side, out in todo:
-        voice, sp = VOICES[t['voice']]
         kbps, lead = LIGHT.get(t['voice'], ('48k', 0.2))
-        pad = np.zeros(int(SR * lead), dtype=np.float32)
-        if t.get('pause'):
-            gap = np.zeros(int(SR * float(t['pause'])), dtype=np.float32)
-            parts = []
-            for line in [normalize(x, t['voice']) for x in t['text'].split('\n') if x.strip()]:
-                parts += [np.asarray(a, dtype=np.float32) for _, _, a in pipe(line, voice=voice, speed=t.get('speed', sp))] + [gap]
-            chunks = parts[:-1]
-        elif t.get('trim'):
-            # Lời chào/khen nối nhau: đọc một mạch (không tách câu, không hạ tốc theo cấp), cắt lặng đầu/đuôi còn ~60 ms để các mảnh nối liền.
-            audio = np.concatenate([np.asarray(r.audio, dtype=np.float32) for r in pipe(normalize(t['text'], t['voice']), voice=voice, speed=t.get('speed', sp))])
-            loud = np.where(np.abs(audio) > 0.02 * (float(np.abs(audio).max()) or 1.0))[0]
-            if len(loud):
-                keep = int(SR * 0.06)
-                audio = audio[max(0, loud[0] - keep):loud[-1] + keep]
-            pad = np.zeros(0, dtype=np.float32)
-            chunks = [audio]
-        else:
-            if is_short(t):
-                x = read_word(pipe, normalize(t['text'], t['voice']), voice, t.get('speed', sp)) if is_word(t) else None
-                chunks = [x if x is not None else trim_onset(list(pipe(normalize(t['text'], t['voice']), voice=voice, speed=t.get('speed', sp))))]
-            else:
-                sp2, texts, g = plan(t)
-                gap = np.zeros(int(SR * g), dtype=np.float32)
-                chunks = []
-                for x in texts:
-                    chunks += [np.asarray(r.audio, dtype=np.float32) for r in pipe(normalize(x, t['voice']), voice=voice, speed=sp2)] + [gap]
-                chunks = chunks[:-1]
+        pad = np.zeros(0 if t.get('trim') else int(SR * lead), dtype=np.float32)
+        chunks = [speak(pipe, t)]
         audio = np.concatenate([pad, *chunks, pad])
         peak = float(np.abs(audio).max()) or 1.0
         pcm = (audio / peak * 0.9 * 32767).astype(np.int16).tobytes()
