@@ -147,6 +147,7 @@
 | 0.52 | content/english/g4-u6-school-facilities/audio/d4.mp3 | yes there is every computer is new | yes there is |
 | 0.53 | content/english/g5-u15-our-health/audio/d2.mp3 | i have a headache and a sore throat | i have a toothache |
 | 0.54 | content/english/g3-u20-at-the-zoo/audio/d6.mp3 | it's a zebra it's running | it's dancing |
+| 0.55 | content/library/ph-ant-pan/audio/l01.mp3 | a pit | up hit |
 | 0.55 | content/library/red-hen/audio/w-seeds.mp3 | seeds | see ya |
 | 0.55 | content/library/vn-betel/audio/w-areca.mp3 | areca | eureka |
 | 0.55 | content/english/g5-u15-our-health/audio/s2.mp3 | i have sore eyes and a cold | i have a sore throat |
@@ -214,7 +215,6 @@
 | 0.67 | content/library/dragon-fairy/audio/w-sea.mp3 | sea | see |
 | 0.67 | content/library/k-in-on-under/audio/w-on.mp3 | on | john |
 | 0.67 | content/library/n-coral/audio/w-coral.mp3 | coral | coro |
-| 0.67 | content/library/ph-ant-pan/audio/w-tin.mp3 | tin | ten |
 | 0.67 | content/library/s-tides/audio/w-high.mp3 | high | hi |
 | 0.67 | content/library/s-water-cycle/audio/w-sea.mp3 | sea | see |
 | 0.67 | content/library/so-market-mom/audio/w-buy.mp3 | buy | bye |
