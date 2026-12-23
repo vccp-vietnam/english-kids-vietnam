@@ -204,15 +204,16 @@ export function TrickyLesson(p: { child: Child; d: Awaited<ReturnType<typeof loa
 
 export function CheckLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics>>; onExit: () => void; onFinished?: () => void }) {
   const { lesson, resolve } = p.d;
-  const qs = useRef(shuffle(lesson.nonsense).slice(0, 5).map((n) => ({ n, flip: Math.random() < 0.5 }))).current;
+  const qs = useRef(shuffle(lesson.nonsense).slice(0, 5)).current;
   const [i, setI] = useState(0);
-  const [bad, setBad] = useState<number | null>(null);
+  const [phase, setPhase] = useState<'read' | 'listen'>('read'); // bé tự đọc trước, rồi mới nghe để tự kiểm
+  const [heard, setHeard] = useState(false);
   const [end, setEnd] = useState<{ score: number; stars: 1 | 2 | 3 } | null>(null);
   const tries = useRef(0);
   const results = useRef<ActivityResult[]>([]);
   const t0 = useRef(Date.now());
   const q = qs[i];
-  useEffect(() => { tries.current = 0; setBad(null); }, [i]);
+  useEffect(() => { tries.current = 0; setPhase('read'); setHeard(false); }, [i]);
   if (end)
     return (
       <div class="ph">
@@ -220,14 +221,10 @@ export function CheckLesson(p: { child: Child; d: Awaited<ReturnType<typeof load
         <button class="btn lime wide" onClick={() => { p.onFinished?.(); p.onExit(); }}>Continue ➜</button>
       </div>
     );
-  const opts = q.flip ? [q.n.d, q.n.w] : [q.n.w, q.n.d];
-  const pick = async (k: number) => {
-    const ok = opts[k] === q.n.w;
-    play(resolve, `w-${opts[k]}`);
-    if (!ok) { tries.current++; setBad(k); return; }
-    results.current.push({ id: `ns-${i}`, type: 'listen', firstTry: tries.current === 0, tries: tries.current + 1 });
+  const next = async (firstTry: boolean) => {
+    results.current.push({ id: `ns-${i}`, type: 'listen', firstTry, tries: tries.current + 1 });
     Audio.sfx('sao');
-    await wait(900);
+    await wait(500);
     if (i + 1 < qs.length) return setI(i + 1);
     const sc = results.current.reduce((a, r) => a + (r.firstTry ? 1 : r.tries <= 2 ? 0.6 : 0.3), 0) / results.current.length;
     const stars = (sc >= 0.9 ? 3 : sc >= 0.6 ? 2 : 1) as 1 | 2 | 3;
@@ -235,14 +232,27 @@ export function CheckLesson(p: { child: Child; d: Awaited<ReturnType<typeof load
     await finishLesson({ childId: p.child.id, lessonId: `${lesson.id}-check`, strand: 'B', stars, score: sc, results: results.current, minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
     setEnd({ score: sc, stars });
   };
+  const again = () => { tries.current++; if (tries.current >= 3) return next(false); setHeard(false); setPhase('read'); }; // đọc lại tối đa 2 lần, rồi qua từ sau
+  const listen = async () => { await play(resolve, `w-${q.w}`); setHeard(true); };
   return (
     <div class="ph">
       <div class="play-top"><button class="xbtn" onClick={p.onExit}>←</button><div class="pbar"><i style={{ width: `${(i / qs.length) * 100}%` }} /></div></div>
-      <div class="tip">Read the word. Which one says it?</div>
-      <div class="big" style={{ fontSize: '96px' }}>{q.n.w}</div>
-      <div class="opts">
-        {opts.map((w, k) => <button key={w + k} class={'opt' + (bad === k ? ' bad' : '')} aria-label={`Nghe ${k + 1}`} onClick={() => pick(k)}>🔊 {k + 1}</button>)}
-      </div>
+      {phase === 'read' ? (
+        <>
+          <div class="tip">1 · Read the word. Say it out loud!<br /><small>Con tự đọc to nhé. Chạm từng chữ để nghe âm nếu cần.</small></div>
+          <div class="big" style={{ fontSize: '96px' }}>{q.w}</div>
+          <div class="tiles">{(q.g ?? [...q.w]).map((c, k) => <button key={k} class="tile" onClick={() => play(resolve, `s-${c}`)}>{c}</button>)}</div>
+          <button class="btn lime wide" onClick={() => setPhase('listen')}>✅ I read it! ➜</button>
+        </>
+      ) : (
+        <>
+          <div class="tip">2 · Listen. Did you say it like this?<br /><small>Nghe đáp án, rồi con tự chấm.</small></div>
+          <div class="big" style={{ fontSize: '96px' }}>{q.w}</div>
+          <button class="btn star wide" onClick={listen}>🔊 Listen</button>
+          {heard && <button class="btn lime wide" onClick={() => next(tries.current === 0)}>👍 Yes, I did!</button>}
+          {heard && <button class="btn pink wide" onClick={again}>🔁 Not yet, again</button>}
+        </>
+      )}
     </div>
   );
 }

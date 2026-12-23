@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 23/12 — Phonics: màn "Read new words" đổi cách làm
+- Trước đây bé phải bấm hai nút loa 1 và 2 rồi đoán cái nào đọc đúng từ đang hiện. Nay bé tự đọc từ trước (chạm từng chữ nghe âm nếu cần), bấm "I read it!", nghe từ đúng, rồi tự chấm "Yes, I did!" hoặc "Not yet, again". Nút "Yes" chỉ hiện sau khi bé đã nghe; đọc lại tối đa 2 lần mỗi từ.
+
 ## 23/12 — Thư viện truyện có tranh màu nước từng trang
 - 372 truyện có tranh vẽ riêng cho từng trang (2.311 tranh), thay cảnh ghép từ biểu tượng. Còn vài tranh có chữ giả nhỏ, sẽ vẽ lại dần.
 - Bản thử dùng chung các gói giống bản chính để trang đăng nhẹ hơn (dưới 1 GB).
