@@ -1,5 +1,9 @@
 # Có gì mới
 
+## 23/12 — Bật trên bản chính: Kiểm tra 4 kỹ năng, Ngữ pháp, Thầy Mía 2.0
+- Anh Phúc duyệt bật cả ba phần đã chạy ở bản thử: bài kiểm tra 4 kỹ năng lớp 2–5, bước Ngữ pháp lớp 4–5, Thầy Mía 2.0 chạy trong máy (lớp 5).
+- Thầy Mía mới chưa thử micro và giọng trên điện thoại thật; bố mẹ nên ngồi cạnh bé lúc đầu.
+
 ## 23/12 — Sửa tiếng thừa ở đầu cụm từ và câu, chốt 12 từ chưa chắc (bản thử)
 - Soát đầu và cuối của gần 20.000 cụm từ, câu, chant. Khoảng 1.300 bản đọc nghe có tiếng thừa hoặc chưa rõ ("In the day" thành "s-in the day", "Hello" thành "tello") đã được đọc lại.
 - 12 từ chưa chắc (chick, wall, eagle, the, gram, hundredths, P.E., nis, Hue, Hot, Skip, Nuts): thử nhiều cách đọc, chọn bản tốt nhất, rồi cho máy nghe khác chấm lại. Riêng "gram" đã đúng nên giữ nguyên.
