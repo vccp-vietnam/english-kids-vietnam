@@ -3,6 +3,7 @@
 ## 23/12 — Phonics: từ khó học thuộc và kệ sách phonics (bản thử)
 - Mỗi chặng phonics có thêm bài "🧠 Tricky words": các từ không đọc theo âm từng chữ (I, the, to, no, go, he, she, we, me, was, you, they, all, are, my, her). Bé nhìn cả từ, nghe từ và câu mẫu, rồi nghe chọn từ. Bài này nằm giữa phần ghép âm và kiểm tra cuối chặng.
 - Thư viện có kệ mới "📘 Phonics readers": 5 truyện ngắn (Stage 1–5) chỉ dùng âm bé đã học và các từ khó của chặng.
+- Chữ hoa: bài học từng âm hiện cả chữ hoa lẫn chữ thường (Aa), có câu "nghe âm, chọn chữ HOA". Khởi động và bước "Chữ & âm" ôn cả từ khó đã học (từ hay sai quay lại nhiều hơn).
 - Âm riêng của Unit lớp 1–2 (âm, âm, từ) và chant lớp 1–2 dùng âm sạch cắt từ giọng thật, không còn "bə/mm".
 
 ## 23/12 — Sửa phát âm từ đơn ("egg" và gần 2.000 bản đọc khác)

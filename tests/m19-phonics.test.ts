@@ -107,3 +107,24 @@ describe('M19 Từ khó học thuộc', () => {
     });
   }
 });
+
+describe('M19 Chữ hoa và ôn từ khó', () => {
+  it('cap viết hoa chữ đầu (cả cặp chữ)', async () => {
+    const { cap } = await import('../app/modules/m19-phonics/data');
+    expect(cap('a')).toBe('A');
+    expect(cap('sh')).toBe('Sh');
+  });
+  it('ôn từ khó: chỉ lấy từ đã học, có 2 lựa chọn, đáp án đúng, khóa hộp nhớ là w:<từ>', async () => {
+    const { trickyReview } = await import('../app/modules/m19-phonics/session');
+    const t = (w: string) => ({ w, vi: w, s: w, pk: 'ph-2' });
+    const all = [t('to'), t('no'), t('go')];
+    const acts = trickyReview({ tricky: all, learnedTricky: [all[0], all[1]], st: { box: {} } as any }, 2);
+    expect(acts.length).toBe(2);
+    for (const a of acts as any[]) {
+      expect(['w:to', 'w:no']).toContain(a.id.split('|')[1]);
+      expect(a.choices.length).toBe(2);
+      expect(a.choices[a.answer].text).toBe(a.id.split('|')[1].slice(2));
+    }
+    expect(trickyReview({ tricky: all, learnedTricky: [], st: { box: {} } as any }, 2)).toEqual([]);
+  });
+});

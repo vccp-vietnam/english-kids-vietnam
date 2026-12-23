@@ -4,7 +4,7 @@ import * as Audio from '../m02-audio';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
 import { Runner, finishLesson, saveStep, getProgress, shuffle, type Activity, type ActivityResult, type PlayLevel } from '../m06-games';
 import type { Child } from '../m07-profiles';
-import { STAGES, type PLesson, type PLetter } from './data';
+import { STAGES, cap, type PLesson, type PLetter } from './data';
 import { getPhState } from './engine';
 import { Trace } from './trace';
 import '../../ui/kit.css';
@@ -84,7 +84,8 @@ export function LetterLesson(p: { child: Child; d: Awaited<ReturnType<typeof loa
   const acts: Activity[] = [
     ...asks.map((q, i) => {
       const opts = shuffle([q, ...shuffle(lesson.letters.filter((x) => x.l !== q.l)).slice(0, 2)]);
-      return { id: `pick-${i}`, type: 'listen' as const, prompt: 'Which sound?', promptVi: 'Nghe âm, chọn chữ đúng.', audio: `audio/s-${q.l}.mp3`, choices: opts.map((x) => ({ text: x.l })), answer: opts.indexOf(q) };
+      const big = i === 2; // câu cuối: chọn chữ HOA
+      return { id: `pick-${i}`, type: 'listen' as const, prompt: big ? 'Which big letter?' : 'Which sound?', promptVi: big ? 'Nghe âm, chọn chữ HOA đúng.' : 'Nghe âm, chọn chữ đúng.', audio: `audio/s-${q.l}.mp3`, choices: opts.map((x) => ({ text: big ? cap(x.l) : x.l })), answer: opts.indexOf(q) };
     }),
     { id: 'say', type: 'speak', prompt: 'Say it!', promptVi: 'Nói theo.', img: L.emoji, audio: `audio/w-${L.word}.mp3`, say: L.word },
   ];
@@ -92,7 +93,7 @@ export function LetterLesson(p: { child: Child; d: Awaited<ReturnType<typeof loa
     return (
       <div class="ph">
         <div class="play-top"><button class="xbtn" onClick={p.onExit}>←</button><div class="pbar"><i style={{ width: '25%' }} /></div></div>
-        <div class="big" onClick={() => play(resolve, `s-${L.l}`)}>{L.l}</div>
+        <div class="big" onClick={() => play(resolve, `s-${L.l}`)}>{cap(L.l)} {L.l}</div>
         <div class="pic" onClick={() => play(resolve, `w-${L.word}`)}>{L.emoji}</div>
         <div class="cap" onClick={() => play(resolve, `w-${L.word}`)}>{L.word} <small style={{ color: 'var(--muted)' }}>· {L.vi}</small></div>
         <div class="tip">👨‍👩‍👧 {L.hint}</div>
