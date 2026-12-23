@@ -35,3 +35,7 @@
 @keyframes sw-pop { 0% { transform: scale(1); } 35% { transform: scale(.55, .8); } 70% { transform: scale(1.25); } 100% { transform: scale(1); } }
 @keyframes sw-puff { 0% { opacity: 0; transform: translateX(-10px) scale(.5); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateX(18px) scale(1.2); } }
 @media (prefers-reduced-motion: reduce) { .sw-lips, .sw-puff { animation: none; } }
+.sw-hands { font-size: 56px; margin-left: 8px; animation: sw-hands .45s ease-out; }
+.sw-art { min-height: 120px; display: flex; align-items: center; justify-content: center; }
+@keyframes sw-hands { 0% { transform: scale(.6) rotate(-12deg); } 60% { transform: scale(1.35) rotate(8deg); } 100% { transform: scale(1) rotate(0); } }
+@media (prefers-reduced-motion: reduce) { .sw-hands { animation: none; } }

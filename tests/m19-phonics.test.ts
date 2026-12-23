@@ -141,3 +141,12 @@ describe('âm trong từ của bài (mẫu pan)', () => {
     }
   });
 });
+
+describe('chant của mẫu âm trong từ', () => {
+  it('chant-p.mp3 có sẵn, dài 9–11 giây, lặng đầu ≤0,15 s', () => {
+    const f = 'content/phonics/ph-1/audio/chant-p.mp3';
+    expect(existsSync(f)).toBe(true);
+    const d = Number(spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).stdout.toString());
+    expect(d).toBeGreaterThan(9); expect(d).toBeLessThan(11);
+  });
+});

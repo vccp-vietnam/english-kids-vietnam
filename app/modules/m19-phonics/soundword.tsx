@@ -28,6 +28,9 @@ export function PanArt(p: { size?: number }) {
   );
 }
 
+/** Mốc của chant-p.mp3 (tools/soundword_chant.py): [giây, p = bật môi | w = nói từ | pop, từ]. */
+const CHANT_BEATS: [number, 'p' | 'w' | 'pop', string][] = [[0.1, 'p', 'pan'], [0.72, 'p', 'pan'], [1.34, 'p', 'pan'], [1.96, 'w', 'pan'], [3.2, 'p', 'pot'], [3.82, 'p', 'pot'], [4.44, 'p', 'pot'], [5.06, 'w', 'pot'], [6.3, 'p', 'pig'], [6.92, 'p', 'pig'], [7.54, 'p', 'pig'], [8.16, 'w', 'pig'], [9.4, 'pop', 'pop']];
+const CHANT_ART: Record<string, any> = { pan: <PanArt size={110} />, pot: <span style={{ fontSize: '84px' }}>🍲</span>, pig: <span style={{ fontSize: '84px' }}>🐷</span>, pop: <span style={{ fontSize: '84px' }}>🎈</span> };
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 export function SoundWordView(p: { def: SoundWordDef; resolveWord: (m: string) => string; onDone: () => void; onExit: () => void }) {
@@ -43,11 +46,17 @@ export function SoundWordView(p: { def: SoundWordDef; resolveWord: (m: string) =
   const row = useRef<HTMLDivElement>(null);
   const snd = (l: string) => { if (rs) return Audio.playClip(rs(`audio/s-${l}.mp3`)).catch(() => {}); };
   const sayWord = () => Audio.playClip(p.resolveWord(`audio/w-${def.word}.mp3`)).catch(() => {});
-  useEffect(() => { loadPhonics('ph-1').then((d) => setRs(() => d.resolve), () => setRs(null)); return () => { run.current++; Audio.stopClip(); }; }, []);
+  useEffect(() => { loadPhonics('ph-1').then((d) => setRs(() => d.resolve), () => setRs(null)); return () => { run.current++; timers.current.forEach(clearTimeout); Audio.stopClip(); }; }, []);
+  const [cur, setCur] = useState<{ w: string; hit: boolean }>({ w: '', hit: false });
+  const timers = useRef<number[]>([]);
   const song = async () => {
     const id = ++run.current;
-    for (let i = 0; i < 3 && run.current === id; i++) { setPop((n) => n + 1); await snd(def.lead); await wait(450); }
-    if (run.current === id) { await wait(200); await sayWord(); }
+    timers.current.forEach(clearTimeout); timers.current = [];
+    setCur({ w: '', hit: false });
+    if (!rs) return;
+    Audio.playClip(rs('audio/chant-p.mp3')).catch(() => {});
+    for (const [t, k, w] of CHANT_BEATS) timers.current.push(window.setTimeout(() => { if (run.current !== id) return; setCur({ w, hit: k !== 'w' }); if (k !== 'w') setPop((n) => n + 1); }, t * 1000));
+    timers.current.push(window.setTimeout(() => { if (run.current === id) setCur({ w: '', hit: false }); }, 9900));
   };
   useEffect(() => { if (rs && step === 0) song(); }, [rs, step]);
   const tap = (i: number) => { setLit(i); snd(def.letters[i]); setTapped((t) => (t.includes(i) ? t : [...t, i])); setTimeout(() => setLit(-1), 500); };
@@ -68,9 +77,10 @@ export function SoundWordView(p: { def: SoundWordDef; resolveWord: (m: string) =
     return (
       <div class="ph sw">
         {bar(20)}
-        <div class="sw-mouth" key={pop}><span class="sw-lips">👄</span><span class="sw-puff">💨</span></div>
-        <div class="sw-big">/{def.lead}/ /{def.lead}/ /{def.lead}/</div>
-        <div class="sw-tip">🙌 {def.viLead}</div>
+        <div class="sw-mouth" key={pop}><span class="sw-lips">👄</span>{cur.hit && <span class="sw-puff">💨</span>}<span class="sw-hands">🙌</span></div>
+        <div class="sw-art">{cur.w ? CHANT_ART[cur.w] : null}</div>
+        <div class="sw-big">{cur.w && !cur.hit ? `${cur.w}!` : `/${def.lead}/ /${def.lead}/ /${def.lead}/`}</div>
+        <div class="sw-tip">🙌 {def.viLead} Hát: pan, pot, pig!</div>
         <div class="row" style={{ justifyContent: 'center' }}>
           <button class="btn" onClick={song}>🔁 Again</button>
           <button class="btn lime" onClick={() => { run.current++; Audio.stopClip(); setStep(1); }}>Next ➜</button>
