@@ -4,7 +4,7 @@ name: Vẽ tranh
 on:
   push:
     branches: ['claude/project-thread-wpee9d']
-    paths: ['tools/art/pics.json', 'tools/art/mascots.json', 'tools/art/pics-g1.json', 'tools/art/run.txt', 'tools/art/pics.py', '.github/workflows/pics.yml']
+    paths: ['tools/art/pics.json', 'tools/art/mascots.json', 'tools/art/pics-g1.json', 'tools/art/run.txt', 'tools/art/redo.txt', 'tools/art/pics.py', '.github/workflows/pics.yml']
 
 permissions:
   contents: write
@@ -40,7 +40,7 @@ jobs:
         run: |
           git config user.name "VietKids English Art"
           git config user.email "actions@users.noreply.github.com"
-          git add content design/mascot-draft tools/gen
+          git add content design/mascot-draft tools/gen tools/art/redo.txt
           if git diff --cached --quiet; then echo "Không có tranh mới"; exit 0; fi
           git commit -m "Tranh vẽ tự động (Cloudflare)"
           for i in 1 2 3 4 5; do

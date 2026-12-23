@@ -7,7 +7,13 @@ SPEC = os.path.join(ROOT, 'tools/gen/english/g1.txt')
 P = json.load(open(os.path.join(ROOT, 'tools/art/g1-prompts.json')))
 STYLE = json.load(open(os.path.join(ROOT, 'tools/art/pics.json')))['style']
 
-NOTEXT = ' Absolutely no writing: no signboards, banners, labels, calendars, clock numbers, book text, letters or numbers anywhere in the picture.'
+NOTEXT = ' Clean illustration with plain unmarked surfaces.'
+
+def clean(t):
+    t = re.sub(r'\b(?:with )?no (?:signs?|signboards?|labels?|posters?)\b[,.]?', '', t, flags=re.I)
+    t = re.sub(r'\b(?:signs?|signboards?|(?:black|white|score)?boards?|posters?|menus?|labels?|calendars?|clocks?|banners?)\b', 'plain wall', t, flags=re.I)
+    t = re.sub(r'\b(?:picture |story |school )?books?\b', 'toy box', t, flags=re.I)
+    return re.sub(r'\s+', ' ', t).replace(' ,', ',').replace(' .', '.')
 
 def pack_dir(n):
     return glob.glob(os.path.join(ROOT, f'content/english/g1-u{n}-*'))[0]
@@ -20,7 +26,7 @@ if sys.argv[1] == 'cfg':
     for n in sorted(P, key=int):
         d = os.path.relpath(pack_dir(n), ROOT) + '/img'
         for key, f in names(P[n]):
-            pics.append({'dir': d, 'file': f, 'prompt': (P[n]['T'] if key == 'T' else P[n]['D'][key[1:]]) + NOTEXT})
+            pics.append({'dir': d, 'file': f, 'prompt': clean(P[n]['T'] if key == 'T' else P[n]['D'][key[1:]]) + NOTEXT})
     json.dump({'dir': 'content/english', 'style': STYLE, 'pics': pics}, open(os.path.join(ROOT, 'tools/art/pics-g1.json'), 'w'), ensure_ascii=False, indent=1)
     print(len(pics), 'tranh')
 else:

@@ -53,13 +53,15 @@ def to_43(img):
         img = img.crop((0, top, w, top + nh))
     return img.resize((1024, 768))
 
+REDO = 'tools/art/redo.txt'
+redo = set(open(REDO).read().split()) if os.path.exists(REDO) else set()
 fail = 0
 made = 0
 LIMIT = int(os.environ.get('PICS_MAX', '100000'))
 for n, p in enumerate(cfg['pics']):
     path = os.path.join(p.get('dir', cfg['dir']), p['file'])
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    if os.path.exists(path) and p['file'] not in force:
+    if os.path.exists(path) and p['file'] not in force and path not in redo:
         continue
     seed = p.get('seed', 1000 + n * 7) + (int(time.time()) % 1000 if p['file'] in force else 0)
     if made >= LIMIT:
@@ -70,6 +72,7 @@ for n, p in enumerate(cfg['pics']):
         img = Image.open(io.BytesIO(fetch(p.get('style', cfg['style']) + ' ' + p['prompt'], seed))).convert('RGB')
         (to_43(img) if cfg.get('crop43', True) else img).save(path, 'WEBP', quality=82)
         made += 1
+        redo.discard(path)
     except QuotaOut as e:
         print('HẾT HẠN MỨC MIỄN PHÍ HÔM NAY, dừng, mai vẽ tiếp:', e)
         break
@@ -77,4 +80,6 @@ for n, p in enumerate(cfg['pics']):
         fail += 1
         print('KHÔNG VẼ ĐƯỢC', path, '|', p['prompt'], '|', str(e)[:200])
     time.sleep(3)
+if os.path.exists(REDO):
+    open(REDO, 'w').write('\n'.join(sorted(redo)) + ('\n' if redo else ''))
 sys.exit(1 if fail else 0)
