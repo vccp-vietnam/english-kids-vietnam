@@ -1,12 +1,13 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 21966 file, 66 file khớp dưới 0.75 (cần nghe lại). Còn 4539 file chưa nghe (lượt sau).
+Đã nghe 24865 file, 69 file khớp dưới 0.75 (cần nghe lại). Còn 1640 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
 | 0.00 | content/phonics/ph-3/audio/w-he.mp3 | he | p |
 | 0.25 | content/library/vn-weigh-elephant/audio/w-weigh.mp3 | weigh | way |
 | 0.25 | content/math/m-g2-kg-litres/audio/w-weigh.mp3 | weigh | way |
+| 0.29 | content/tutor/g5-u4/v/a7b0389d.mp3 | zzz | zers |
 | 0.33 | content/english/g3-u6-our-school/audio/w-gym.mp3 | gym | jim |
 | 0.33 | content/english/g4-u15-family-weekend/audio/w-gym.mp3 | gym | jim |
 | 0.33 | content/english/g4-u6-school-facilities/audio/w-gym.mp3 | gym | jim |
@@ -17,12 +18,14 @@
 | 0.44 | content/math/m-g2-time/audio/w-hour.mp3 | hour | tower |
 | 0.44 | content/math/m-g3-minutes-months/audio/w-hour.mp3 | hour | tower |
 | 0.44 | content/math/m-g5-speed/audio/w-hour.mp3 | hour | tower |
+| 0.44 | content/tutor/g5-u3/v/4c7d5fc6.mp3 | indian | in the end |
 | 0.50 | content/english/g5-u6-school-rooms/audio/p-second.mp3 | second | two nd |
 | 0.50 | content/english/g5-u7-school-activities/audio/w-easy.mp3 | easy | busy |
 | 0.50 | content/library/ph-ship-moon/audio/w-bee.mp3 | bee | b |
 | 0.50 | content/math/m-g4-seconds-centuries/audio/w-second.mp3 | second | two nd |
 | 0.50 | content/phonics/ph-5/audio/w-are.mp3 | are | r |
 | 0.53 | content/tutor/g5-u15/v/8cc484f4.mp3 | huh huh huh | ho ho ho |
+| 0.55 | content/library/ph-ant-pan/audio/l01.mp3 | a pit | up hit |
 | 0.55 | content/library/red-hen/audio/w-seeds.mp3 | seeds | see ya |
 | 0.55 | content/library/vn-betel/audio/w-areca.mp3 | areca | eureka |
 | 0.57 | content/english/g1-u9-shop/audio/ps-pot.mp3 | pot | a part |
@@ -63,10 +66,10 @@
 | 0.67 | content/math/m-k-in-on-under/audio/w-on.mp3 | on | none |
 | 0.67 | content/phonics/ph-1/audio/w-sun.mp3 | sun | son |
 | 0.67 | content/tutor/brain/v/663437af.mp3 | ok | okay |
-| 0.71 | content/library/ph-ant-pan/audio/l01.mp3 | the pit | with a pit |
-| 0.71 | content/library/ph-ant-pan/audio/l02.mp3 | the pin | with a pin |
+| 0.67 | content/tutor/g5-u19/v/e38d6359.mp3 | hue | hui |
 | 0.71 | content/english/g2-u12-cafe/audio/ps-table.mp3 | table | hey hey say table |
 | 0.71 | content/math/m-g2-metres-money/audio/q-fi-1.mp3 | one m | one meter |
+| 0.71 | content/tutor/g5-u18/v/70d193a0.mp3 | a ferry | a fairy |
 | 0.73 | content/english/g1-u16-home/audio/ps-wash.mp3 | wash | we wash |
 | 0.73 | content/english/g2-u9-grocery-store/audio/ps-yellow.mp3 | yellow | hey you're hello |
 | 0.74 | content/tutor/g5-u12/v/31976b14.mp3 | an ao dai | an owl die |
