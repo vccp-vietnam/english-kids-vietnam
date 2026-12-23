@@ -36,9 +36,9 @@ CAST = 'narrator'
 TRICKY = {
     1: [('I', 'tôi', 'I sit.'), ('the', 'cái/con (đã biết)', 'The ant sat in the pan.')],
     2: [('to', 'đến, để', 'Tap to dig.'), ('no', 'không', 'No pot, no cap.'), ('go', 'đi', 'Go and dig.')],
-    3: [('he', 'cậu ấy', 'He is a kid.'), ('she', 'cô ấy', 'She has a hen.'), ('we', 'chúng tôi', 'We run and hug.'), ('me', 'tôi (tân ngữ)', 'Help me, please.')],
+    3: [('he', 'cậu ấy', 'Look, he is a kid.'), ('she', 'cô ấy', 'Look, she has a hen.'), ('we', 'chúng tôi', 'We run and hug.'), ('me', 'tôi (tân ngữ)', 'Help me, please.')],
     4: [('was', 'đã là', 'It was a van.'), ('you', 'bạn', 'You can jump.'), ('they', 'họ', 'They can zip.')],
-    5: [('all', 'tất cả', 'I see all the ships.'), ('are', 'là (số nhiều)', 'We are in the car.'), ('my', 'của tôi', 'My fork and my ring.'), ('her', 'của cô ấy', 'Her moon is big.')],
+    5: [('all', 'tất cả', 'I see all the ships.'), ('are', 'là (số nhiều)', 'We are in the car.'), ('my', 'của tôi', 'My fork and my ring.'), ('her', 'của cô ấy', 'Look, her moon is big.')],
 }
 
 LETTERS2 = [
