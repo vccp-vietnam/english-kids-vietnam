@@ -1,5 +1,9 @@
 # Có gì mới
 
+## 23/12 — Phonics: mở hết các chặng ở màn Âm chữ
+- Màn Âm chữ (Góc chữ cái) mở cả 5 chặng để bé tập tự do, không cần đạt sao. Phần khởi động hằng ngày vẫn đi theo thứ tự âm.
+- Bài kiểm tra cuối chặng đạt từ 2 sao ở bất kỳ chỗ nào đều tính là đã qua chặng (trước đây chỉ tính khi làm trong khởi động), kể cả sao đã có từ trước.
+
 ## 23/12 — Phonics: màn "Read new words" đổi cách làm
 - Trước đây bé phải bấm hai nút loa 1 và 2 rồi đoán cái nào đọc đúng từ đang hiện. Nay bé tự đọc từ trước (chạm từng chữ nghe âm nếu cần), bấm "I read it!", nghe từ đúng, rồi tự chấm "Yes, I did!" hoặc "Not yet, again". Nút "Yes" chỉ hiện sau khi bé đã nghe; đọc lại tối đa 2 lần mỗi từ.
 

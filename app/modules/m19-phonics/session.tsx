@@ -63,6 +63,10 @@ async function load(child: Child) {
   const learnedTricky = tricky.filter((t) => stars(`${t.pk}-tricky`) > 0);
   const learned = lesson.letters.filter((l) => stars(`${l.pk}-${l.l}`) > 0).map((l) => l.l);
   const resolve = (m: string) => { const i = m.indexOf(':'); return i > 0 && ds[m.slice(0, i)] ? ds[m.slice(0, i)].resolve(m.slice(i + 1)) : ds['ph-1'].resolve(m); };
+  // Bài kiểm tra cuối chặng đã đạt 2 sao ở đâu đó (vd màn Âm chữ, trước khi sửa lỗi này) thì tính là đã qua chặng
+  let healed = false;
+  while (ds[`ph-${st.passed + 1}`] && passedCheck(stars(`ph-${st.passed + 1}-check`))) { st.passed++; healed = true; }
+  if (healed) await savePhState(st);
   const stage = st.passed + 1;
   const cur = ds[`ph-${stage}`] ?? null; // null: đã qua hết các chặng có nội dung → chỉ ôn
   return { ds, lesson, resolve, st, stars, learned, tricky, learnedTricky, stage, cur };

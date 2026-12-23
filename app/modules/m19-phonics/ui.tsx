@@ -5,7 +5,7 @@ import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
 import { Runner, finishLesson, saveStep, getProgress, shuffle, type Activity, type ActivityResult, type PlayLevel } from '../m06-games';
 import type { Child } from '../m07-profiles';
 import { STAGES, cap, type PLesson, type PLetter } from './data';
-import { getPhState } from './engine';
+import { getPhState, savePhState, passedCheck } from './engine';
 import { Trace } from './trace';
 import '../../ui/kit.css';
 import '../../ui/play.css';
@@ -25,7 +25,6 @@ const levelFor = (c: Child): PlayLevel => (c.level === 'k' ? 'kinder' : 'easy');
 export function PhonicsCorner(props: { child: Child; onBack: () => void; onOpen: (pack: string, what: string) => void }) {
   const [ds, setDs] = useState<Record<string, Awaited<ReturnType<typeof loadPhonics>>>>({});
   const [done, setDone] = useState<Record<string, number>>({});
-  const [passed, setPassed] = useState(0);
   useEffect(() => {
     (async () => {
       const o: Record<string, number> = {};
@@ -38,7 +37,6 @@ export function PhonicsCorner(props: { child: Child; onBack: () => void; onOpen:
         for (const id of [...x.lesson.letters.map((l) => `${s.pack}-${l.l}`), `${s.pack}-blend`, `${s.pack}-tricky`, `${s.pack}-check`]) o[id] = (await getProgress(props.child.id, id))?.stars ?? 0;
       }
       setDs(m); setDone(o);
-      setPassed((await getPhState(props.child.id)).passed);
     })();
   }, []);
   return (
@@ -46,10 +44,10 @@ export function PhonicsCorner(props: { child: Child; onBack: () => void; onOpen:
       <div class="play-top"><button class="xbtn" aria-label="Về bản đồ" onClick={props.onBack}>←</button><h2>🔤 Letters & Sounds</h2></div>
       {STAGES.map((s) => {
         const d = s.pack ? ds[s.pack] : undefined;
-        const open = !!d && s.n <= passed + 1; // chặng sau chỉ mở khi qua kiểm tra cuối chặng trước
+        const open = !!d; // Góc chữ cái mở hết các chặng để bé tập tự do; thứ tự âm chỉ áp cho phần khởi động hằng ngày
         return (
           <div class={'stage glass' + (open ? '' : ' lock')} key={s.n}>
-            <div><b>{s.vi}</b> {!s.pack ? <small>🔒 sắp có</small> : !open && <small>🔒 làm xong kiểm tra chặng trước</small>}</div>
+            <div><b>{s.vi}</b> {!s.pack && <small>🔒 sắp có</small>}</div>
             <div class="sounds">{s.sounds}</div>
             {open && (
               <>
@@ -229,6 +227,10 @@ export function CheckLesson(p: { child: Child; d: Awaited<ReturnType<typeof load
     const sc = results.current.reduce((a, r) => a + (r.firstTry ? 1 : r.tries <= 2 ? 0.6 : 0.3), 0) / results.current.length;
     const stars = (sc >= 0.9 ? 3 : sc >= 0.6 ? 2 : 1) as 1 | 2 | 3;
     await saveStep(p.child.id, `${lesson.id}-check`, 'B', 'check', sc);
+    if (passedCheck(stars)) { // đạt 2 sao ở đâu cũng tính là qua chặng (khởi động hằng ngày đi tiếp chặng sau)
+      const st = await getPhState(p.child.id);
+      if (lesson.stage <= st.passed + 1 && st.passed < lesson.stage) { st.passed = lesson.stage; await savePhState(st); }
+    }
     await finishLesson({ childId: p.child.id, lessonId: `${lesson.id}-check`, strand: 'B', stars, score: sc, results: results.current, minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
     setEnd({ score: sc, stars });
   };
