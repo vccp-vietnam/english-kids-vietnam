@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 26505 file, 70 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 26505 file, 69 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -41,7 +41,6 @@
 | 0.60 | content/english/g5-u18-transport/audio/w-ferry.mp3 | ferry | sorry |
 | 0.60 | content/library/s-gravity/audio/w-weight.mp3 | weight | wait |
 | 0.60 | content/library/vn-plough/audio/w-plough.mp3 | plough | plow |
-| 0.61 | content/english/g1-u1-school-playground/audio/s7.mp3 | bye pu | buy poo |
 | 0.62 | content/english/g2-u13-maths-class/audio/k-numbers-16-20.mp3 | numbers sixteen twenty | number one thousand six hundred and twenty |
 | 0.67 | content/english/g1-u13-canteen/audio/ps-nine.mp3 | nine | ten nine |
 | 0.67 | content/english/g1-u2-dining-room/audio/ps-cup.mp3 | cup | and cup it |
