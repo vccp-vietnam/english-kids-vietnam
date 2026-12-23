@@ -1,10 +1,11 @@
-"""Lớp 1: (1) `python3 tools/art/g1.py cfg` sinh tools/art/pics-g1.json từ g1-prompts.json;
-(2) `python3 tools/art/g1.py patch` gắn tranh đã vẽ xong vào g1.txt (chỉ Unit có đủ tranh) rồi chạy lại bộ sinh bài."""
+"""Tranh Unit tiếng Anh lớp G (1–5): (1) `python3 tools/art/gen.py G cfg` sinh tools/art/pics-gG.json từ gG-prompts.json;
+(2) `python3 tools/art/gen.py G patch` gắn tranh đã vẽ xong vào gG.txt (chỉ Unit có đủ tranh) rồi chạy lại bộ sinh bài."""
 import glob, json, os, re, subprocess, sys
 
 ROOT = os.path.join(os.path.dirname(__file__), '..', '..')
-SPEC = os.path.join(ROOT, 'tools/gen/english/g1.txt')
-P = json.load(open(os.path.join(ROOT, 'tools/art/g1-prompts.json')))
+G = sys.argv[1]
+SPEC = os.path.join(ROOT, f'tools/gen/english/g{G}.txt')
+P = json.load(open(os.path.join(ROOT, f'tools/art/g{G}-prompts.json')))
 STYLE = json.load(open(os.path.join(ROOT, 'tools/art/pics.json')))['style']
 
 NOTEXT = ' Clean illustration with plain unmarked surfaces.'
@@ -16,24 +17,24 @@ def clean(t):
     return re.sub(r'\s+', ' ', t).replace(' ,', ',').replace(' .', '.')
 
 def pack_dir(n):
-    return glob.glob(os.path.join(ROOT, f'content/english/g1-u{n}-*'))[0]
+    return glob.glob(os.path.join(ROOT, f'content/english/g{G}-u{n}-*'))[0]
 
 def names(u):
-    return [('T', 't.webp')] + [('D' + k, f'd{int(k):02d}.webp') for k in sorted(u['D'], key=int)]
+    return ([('T', 't.webp')] if 'T' in u else []) + [('D' + k, f'd{int(k):02d}.webp') for k in sorted(u['D'], key=int)]
 
-if sys.argv[1] == 'cfg':
+if sys.argv[2] == 'cfg':
     pics = []
     for n in sorted(P, key=int):
         d = os.path.relpath(pack_dir(n), ROOT) + '/img'
         for key, f in names(P[n]):
             pics.append({'dir': d, 'file': f, 'prompt': clean(P[n]['T'] if key == 'T' else P[n]['D'][key[1:]]) + NOTEXT})
-    json.dump({'dir': 'content/english', 'style': STYLE, 'pics': pics}, open(os.path.join(ROOT, 'tools/art/pics-g1.json'), 'w'), ensure_ascii=False, indent=1)
+    json.dump({'dir': 'content/english', 'style': STYLE, 'pics': pics}, open(os.path.join(ROOT, f'tools/art/pics-g{G}.json'), 'w'), ensure_ascii=False, indent=1)
     print(len(pics), 'tranh')
 else:
     lines = open(SPEC, encoding='utf8').read().split('\n')
     unit = None; d_i = 0; done = []
     for n in sorted(P, key=int):
-        ready = all(os.path.exists(os.path.join(pack_dir(n), 'img', f)) for _, f in names(P[n]))
+        ready = bool(names(P[n])) and all(os.path.exists(os.path.join(pack_dir(n), 'img', f)) for _, f in names(P[n]))
         if not ready:
             continue
         d_i = 0; cur = None
@@ -43,7 +44,7 @@ else:
                 cur = int(m.group(1)); d_i = 0; continue
             if cur != int(n):
                 continue
-            if l.startswith('T: '):
+            if l.startswith('T: ') and 'T' in P[n]:
                 lines[i] = re.sub(r' = [^=]*$', ' = img/t.webp', l)
             elif l.startswith('D: '):
                 if str(d_i) in P[n]['D']:
@@ -51,5 +52,5 @@ else:
                 d_i += 1
         done.append(n)
     open(SPEC, 'w', encoding='utf8').write('\n'.join(lines))
-    print('đã gắn tranh cho Unit', done)
+    print(f'lớp {G}: đã gắn tranh cho Unit', done)
     subprocess.run([sys.executable, '-P', os.path.join(ROOT, 'tools/gen/english.py')], check=True, stdout=subprocess.DEVNULL)
