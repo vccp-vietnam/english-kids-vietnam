@@ -11,9 +11,11 @@ VOICES = {  # giọng Kokoro (Anh-Mỹ) cho từng nhân vật, tốc độ mặ
     'pu': ('am_puck', 0.95),        # Pu: bạn trai
     'sam': ('af_bella', 0.95),      # Lucky: bạn gái
     'narrator': ('af_heart', 0.9),  # Người kể: giọng nữ ấm
-    'mia': ('am_michael', 0.9),     # Thầy Mía: giọng đàn ông
+    'mia': ('am_michael', 0.864),   # Thầy Mía: giọng đàn ông trẻ, trong sáng (mẫu 2, anh Phúc chọn 23/12), nâng giọng ở PITCH
 }
-LIGHT = {'mia': ('24k', 0.08)}  # nén nhẹ và lề ngắn (hàng nghìn câu); giọng khác 48k, lề 0,2 giây
+PITCH = {'mia': 1.1}  # đọc xong nén thời gian 1,1 lần: giọng cao và sáng hơn (tốc độ nghe được = 0,864 × 1,1 = 0,95)
+ENC = {'mia': (['-abr', '1', '-b:a', '30k'], 0.08)}  # nén nhẹ và lề ngắn (hàng nghìn câu)
+ENC_DEFAULT = (['-b:a', '48k'], 0.2)
 VOICE_LEX = {'mia': {  # tên riêng trong lời Thầy Mía (để riêng cho khỏi phải đọc lại các gói cũ)
     'Linh': 'lˈɪŋ', 'Khoa': 'kwˈɑ', 'Kiet': 'kjˈɛt', 'Minh': 'mˈɪŋ', 'Binh': 'bˈɪŋ', 'Huong': 'hwˈɔŋ', 'Ngo': 'nˈO', 'Nha': 'njˈɑ', 'Nhi': 'njˈi',
     'Phong': 'fˈɔŋ', 'Quan': 'kwˈɑn', 'Quoc': 'kwˈɔk', 'Vy': 'vˈi', 'Hoa': 'hwˈɑ', 'Hoan': 'hwˈɑn', 'Tuan': 'twˈɑn', 'Nam': 'nˈɑm', 'Lan': 'lˈɑn',
@@ -240,7 +242,17 @@ def speak(pipe, t, lead=LEAD_INS[0], voice=None, faster=0.0, plain=True):
         if len(loud):
             keep = int(SR * 0.06)
             x = x[max(0, loud[0] - keep):loud[-1] + keep]
+    if t['voice'] in PITCH:
+        x = raise_pitch(x, PITCH[t['voice']])
+        x = x[:np.where(np.abs(x) > 0.015 * np.abs(x).max())[0][-1] + int(0.25 * SR)]   # Kokoro để lặng cuối 0,6 giây: cắt bớt cho nhẹ và nối câu tự nhiên
     return x
+
+
+def raise_pitch(x, up):
+    """Lấy mẫu lại (FFT): ngắn đi và cao lên `up` lần."""
+    import numpy as np
+    n = int(len(x) / up)
+    return (np.fft.irfft(np.fft.rfft(x)[:n // 2 + 1], n) * n / len(x)).astype(np.float32)
 
 
 def fingerprint(t):
@@ -278,7 +290,7 @@ def main(root='content'):
     from kokoro import KPipeline
     pipe = KPipeline(lang_code='a')
     for d, t, side, out in todo:
-        kbps, lead = LIGHT.get(t['voice'], ('48k', 0.2))
+        enc, lead = ENC.get(t['voice'], ENC_DEFAULT)
         pad = np.zeros(0 if t.get('trim') else int(SR * lead), dtype=np.float32)
         chunks = [speak(pipe, t)]
         audio = np.concatenate([pad, *chunks, pad])
@@ -286,7 +298,7 @@ def main(root='content'):
         pcm = (audio / peak * 0.9 * 32767).astype(np.int16).tobytes()
         os.makedirs(os.path.dirname(out), exist_ok=True)
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-',
-                        '-codec:a', 'libmp3lame', '-b:a', kbps, out], input=pcm, check=True)
+                        '-codec:a', 'libmp3lame', *enc, out], input=pcm, check=True)
         prints = json.load(open(side)) if os.path.exists(side) else {}
         prints[os.path.basename(t['file'])] = fingerprint(t)
         json.dump(prints, open(side, 'w'), indent=1, sort_keys=True)

@@ -6,7 +6,7 @@ import glob, json, os, re, itertools
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 T = os.path.join(ROOT, 'content/tutor')
-VERSION = '0.2.0'
+VERSION = '0.3.0'
 
 
 def split(s):

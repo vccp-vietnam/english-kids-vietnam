@@ -1,5 +1,7 @@
 # Có gì mới
 
+## 23/12 — Thầy Mía giọng trẻ, trong sáng hơn (bản thử)
+- Đọc lại cả 7.689 câu của Thầy Mía lớp 5 bằng giọng nam Mỹ trẻ và sáng hơn (anh Phúc chọn mẫu 2), nén rõ hơn. Mở lại Unit nào thì app tự tải giọng mới của Unit đó.
 ## 23/12 — Không còn mất số liệu và góp ý khi nơi nhận bị lỗi (bản thử)
 - App chỉ xóa số liệu chờ gửi khi nơi nhận báo đã nhận. Nơi nhận lỗi hay mất mạng thì giữ lại, lần sau gửi tiếp.
 - Nơi nhận chuyển từ Google sang kho riêng trên Cloudflare, vì nơi nhận cũ bị lỗi và không lưu được dòng nào. Loại số liệu gửi đi không đổi.

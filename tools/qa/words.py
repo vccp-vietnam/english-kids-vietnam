@@ -12,7 +12,7 @@ import glob, json, os, re, subprocess, sys
 import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-from tts import LEAD_INS, LIGHT, SR, VOICES, fingerprint, is_word, normalize, speak
+from tts import ENC, ENC_DEFAULT, LEAD_INS, SR, VOICES, fingerprint, is_word, normalize, speak
 
 MODEL = 'facebook/wav2vec2-lv-60-espeak-cv-ft'
 PHONES = 'p b t d k ɡ f v θ ð s z ʃ ʒ tʃ dʒ m n ŋ l ɹ w j h i iː ɪ ɛ æ ɑː ɔː ʌ ə ʊ uː ɚ ɜː eɪ aɪ aʊ oʊ ɔɪ'.split()
@@ -218,7 +218,7 @@ def rank(r):
 
 def write(x, t, files):
     """Lưu bản đọc mới; gói phonics giữ đúng lề lặng và mức to của file cũ."""
-    kbps, lead = LIGHT.get(t['voice'], ('48k', 0.2))
+    enc, lead = ENC.get(t['voice'], ENC_DEFAULT)
     for f in files:
         if '/phonics/' in f and os.path.exists(f):
             old = load(f, SR)
@@ -231,7 +231,7 @@ def write(x, t, files):
             pad = np.zeros(0 if t.get('trim') else int(SR * lead), dtype=np.float32)
             y = np.concatenate([pad, x, pad])
             y = y / np.abs(y).max() * 0.9
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-codec:a', 'libmp3lame', '-b:a', kbps, f],
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-codec:a', 'libmp3lame', *enc, f],
                        input=(y * 32767).astype(np.int16).tobytes(), check=True)
 
 
