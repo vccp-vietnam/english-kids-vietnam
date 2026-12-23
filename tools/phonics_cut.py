@@ -56,7 +56,7 @@ def ensure_sources():
 def trim_silence(keep=0.06):
     """Từ và câu nhắc đọc kèm 0,2 s lặng đầu và ~0,8 s lặng cuối → trễ khi bé bấm. Cắt còn ~60 ms mỗi đầu (làm lặp lại được)."""
     for f in sorted(os.listdir(AUD)):
-        if not f.endswith('.mp3') or not f.startswith(('w-', 'cue-')): continue
+        if not f.endswith('.mp3') or not f.startswith(('w-', 'cue-', 't-')): continue
         x = load(os.path.join(AUD, f))
         loud = np.where(np.abs(x) > 0.02 * float(np.abs(x).max()))[0]
         if not len(loud): continue
@@ -69,7 +69,7 @@ def trim_silence(keep=0.06):
 def normalize_words(target=0.1):
     """Từ mẫu và câu nhắc do máy đọc to hơn âm cắt 4–7 dB: đưa về cùng mức (rms cả file ≈ -20 dB) để nghe nối nhau không chênh. Làm lặp lại được."""
     for f in sorted(os.listdir(AUD)):
-        if not f.endswith('.mp3') or not f.startswith(('w-', 'cue-')): continue
+        if not f.endswith('.mp3') or not f.startswith(('w-', 'cue-', 't-')): continue
         x = load(os.path.join(AUD, f))
         if rms(x) > 0 and abs(20 * np.log10(target / rms(x))) > 0.5:
             save(level(x, target), os.path.join(AUD, f))

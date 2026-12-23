@@ -35,7 +35,7 @@ export function PhonicsCorner(props: { child: Child; onBack: () => void; onOpen:
         const x = await loadPhonics(s.pack).catch(() => null);
         if (!x) continue;
         m[s.pack] = x;
-        for (const id of [...x.lesson.letters.map((l) => `${s.pack}-${l.l}`), `${s.pack}-blend`, `${s.pack}-check`]) o[id] = (await getProgress(props.child.id, id))?.stars ?? 0;
+        for (const id of [...x.lesson.letters.map((l) => `${s.pack}-${l.l}`), `${s.pack}-blend`, `${s.pack}-tricky`, `${s.pack}-check`]) o[id] = (await getProgress(props.child.id, id))?.stars ?? 0;
       }
       setDs(m); setDone(o);
       setPassed((await getPhState(props.child.id)).passed);
@@ -59,6 +59,7 @@ export function PhonicsCorner(props: { child: Child; onBack: () => void; onOpen:
                   ))}
                 </div>
                 <button class="btn lime wide" onClick={() => props.onOpen(s.pack!, 'blend')}>🧩 Blend sounds {done[`${s.pack}-blend`] ? '⭐'.repeat(done[`${s.pack}-blend`]) : ''}</button>
+                {!!d!.lesson.tricky?.length && <button class="btn star wide" onClick={() => props.onOpen(s.pack!, 'tricky')}>🧠 Tricky words {done[`${s.pack}-tricky`] ? '⭐'.repeat(done[`${s.pack}-tricky`]) : ''}</button>}
                 <button class="btn pink wide" onClick={() => props.onOpen(s.pack!, 'check')}>🎯 Read new words {done[`${s.pack}-check`] ? '⭐'.repeat(done[`${s.pack}-check`]) : ''}</button>
               </>
             )}
@@ -165,6 +166,41 @@ export function BlendLesson(p: { child: Child; d: Awaited<ReturnType<typeof load
 }
 
 /** Kiểm tra cuối chặng: bé tự ĐỌC chữ viết sẵn (từ vô nghĩa) rồi chọn đúng tiếng đọc trong hai tiếng; kết quả ghi vào Sổ liên lạc. */
+/** Từ khó học thuộc: nhìn cả từ, nghe từ và câu mẫu, rồi nghe chọn từ (không ghép âm). */
+export function TrickyLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics>>; onExit: () => void; onFinished?: () => void }) {
+  const { lesson, resolve } = p.d;
+  const words = lesson.tricky ?? [];
+  const [i, setI] = useState(0);
+  const [quiz, setQuiz] = useState(false);
+  const t0 = useRef(Date.now());
+  const w = words[i];
+  if (!quiz && w)
+    return (
+      <div class="ph">
+        <div class="play-top"><button class="xbtn" onClick={p.onExit}>←</button><div class="pbar"><i style={{ width: `${(i / (words.length + 1)) * 100}%` }} /></div></div>
+        <div class="big" style={{ fontSize: '96px' }}>{w.w}</div>
+        <div class="cap">{w.vi}</div>
+        <div class="tip">🧠 Từ khó: không đánh vần từng chữ, nhìn và nhớ cả từ nhé!</div>
+        <button class="btn star wide" onClick={() => play(resolve, `w-${w.w}`)}>🔊 {w.w}</button>
+        <button class="btn lime wide" onClick={() => play(resolve, `t-${w.w}`)}>🔊 {w.s}</button>
+        <button class="btn pink wide" onClick={() => (i + 1 < words.length ? setI(i + 1) : setQuiz(true))}>Next ➜</button>
+      </div>
+    );
+  const acts: Activity[] = shuffle([...words, ...words]).slice(0, Math.max(4, words.length)).map((q, k) => {
+    const opts = shuffle([q, ...shuffle(words.filter((x) => x.w !== q.w)).slice(0, 1)]);
+    return { id: `tr-${k}`, type: 'listen' as const, prompt: 'Which word?', promptVi: 'Nghe từ, chọn từ đúng.', audio: `audio/w-${q.w}.mp3`, choices: opts.map((o) => ({ text: o.w })), answer: opts.indexOf(q) };
+  });
+  return (
+    <Runner activities={acts} level={levelFor(p.child)} showText resolve={resolve} guide="sam" onExit={p.onExit}
+      onFinish={async (r) => {
+        await saveStep(p.child.id, `${lesson.id}-tricky`, 'B', 'tricky', r.score);
+        await finishLesson({ childId: p.child.id, lessonId: `${lesson.id}-tricky`, strand: 'B', stars: r.stars, score: r.score, results: r.results, minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
+        p.onFinished?.();
+        p.onExit();
+      }} />
+  );
+}
+
 export function CheckLesson(p: { child: Child; d: Awaited<ReturnType<typeof loadPhonics>>; onExit: () => void; onFinished?: () => void }) {
   const { lesson, resolve } = p.d;
   const qs = useRef(shuffle(lesson.nonsense).slice(0, 5).map((n) => ({ n, flip: Math.random() < 0.5 }))).current;
@@ -217,6 +253,7 @@ export function PhonicsLesson(props: { child: Child; packId: string; what: strin
   if (err) return <div class="ph"><p>{err}</p><button class="btn" onClick={props.onExit}>←</button></div>;
   if (!d) return <div class="ph"><p>…</p></div>;
   if (props.what === 'blend') return <BlendLesson child={props.child} d={d} onExit={props.onExit} />;
+  if (props.what === 'tricky') return <TrickyLesson child={props.child} d={d} onExit={props.onExit} />;
   if (props.what === 'check') return <CheckLesson child={props.child} d={d} onExit={props.onExit} />;
   const L = d.lesson.letters.find((x) => x.l === props.what);
   if (!L) return <div class="ph"><p>?</p><button class="btn" onClick={props.onExit}>←</button></div>;
