@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 24865 file, 69 file khớp dưới 0.75 (cần nghe lại). Còn 1640 file chưa nghe (lượt sau).
+Đã nghe 26505 file, 70 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -25,7 +25,6 @@
 | 0.50 | content/math/m-g4-seconds-centuries/audio/w-second.mp3 | second | two nd |
 | 0.50 | content/phonics/ph-5/audio/w-are.mp3 | are | r |
 | 0.53 | content/tutor/g5-u15/v/8cc484f4.mp3 | huh huh huh | ho ho ho |
-| 0.55 | content/library/ph-ant-pan/audio/l01.mp3 | a pit | up hit |
 | 0.55 | content/library/red-hen/audio/w-seeds.mp3 | seeds | see ya |
 | 0.55 | content/library/vn-betel/audio/w-areca.mp3 | areca | eureka |
 | 0.57 | content/english/g1-u9-shop/audio/ps-pot.mp3 | pot | a part |
@@ -34,6 +33,7 @@
 | 0.57 | content/math/m-g1-add-sub-100/audio/w-sum.mp3 | sum | some |
 | 0.57 | content/math/m-g5-ratio/audio/w-sum.mp3 | sum | some |
 | 0.57 | content/tutor/g5-u16/v/68e6c545.mp3 | brr | bora |
+| 0.58 | content/tutor/g5-u6/v/7ed6cde5.mp3 | nhi knows khoa | nino's qua |
 | 0.59 | content/english/g1-u12-lake/audio/ps-lemon.mp3 | lemon | please lemon |
 | 0.60 | content/english/g2-u16-campsite/audio/w-kebab.mp3 | kebab | kabob |
 | 0.60 | content/english/g3-u7-classroom-instructions/audio/w-write.mp3 | write | right |
@@ -73,3 +73,4 @@
 | 0.73 | content/english/g1-u16-home/audio/ps-wash.mp3 | wash | we wash |
 | 0.73 | content/english/g2-u9-grocery-store/audio/ps-yellow.mp3 | yellow | hey you're hello |
 | 0.74 | content/tutor/g5-u12/v/31976b14.mp3 | an ao dai | an owl die |
+| 0.74 | content/tutor/g5-u6/v/fc8d30bf.mp3 | it is khoa | it is qua |
