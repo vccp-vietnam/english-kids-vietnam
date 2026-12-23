@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 23/12 — Thầy Mía giọng trẻ, trong sáng hơn (bản thử)
+- Đọc lại cả 7.689 câu của Thầy Mía lớp 5 bằng giọng nam Mỹ trẻ và sáng hơn (anh Phúc chọn mẫu 2), nén rõ hơn. Mở lại Unit nào thì app tự tải giọng mới của Unit đó.
+
 ## 23/12 — Bật trên bản chính: Kiểm tra 4 kỹ năng, Ngữ pháp, Thầy Mía 2.0
 - Anh Phúc duyệt bật cả ba phần đã chạy ở bản thử: bài kiểm tra 4 kỹ năng lớp 2–5, bước Ngữ pháp lớp 4–5, Thầy Mía 2.0 chạy trong máy (lớp 5).
 - Thầy Mía mới chưa thử micro và giọng trên điện thoại thật; bố mẹ nên ngồi cạnh bé lúc đầu.

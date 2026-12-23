@@ -242,7 +242,10 @@ def speak(pipe, t, lead=LEAD_INS[0], voice=None, faster=0.0, plain=True):
         if len(loud):
             keep = int(SR * 0.06)
             x = x[max(0, loud[0] - keep):loud[-1] + keep]
-    return raise_pitch(x, PITCH[t['voice']]) if t['voice'] in PITCH else x
+    if t['voice'] in PITCH:
+        x = raise_pitch(x, PITCH[t['voice']])
+        x = x[:np.where(np.abs(x) > 0.015 * np.abs(x).max())[0][-1] + int(0.25 * SR)]   # Kokoro để lặng cuối 0,6 giây: cắt bớt cho nhẹ và nối câu tự nhiên
+    return x
 
 
 def raise_pitch(x, up):
