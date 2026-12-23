@@ -33,24 +33,27 @@ def words(art):
             out.append(n)
     return ', '.join(out)
 
-def prompt(pg, title=''):
+def prompt(pg, title='', custom=None):
+    if custom:
+        return 'Picture book scene: ' + custom + ', no speech bubbles.' + TAIL
     what = words(pg['art'])
     return f"Picture book scene in a {pg['scene']} setting with {what}, characters doing a simple friendly action, no speech bubbles." + TAIL
 
 if sys.argv[1] == 'cfg':
     ids = sys.argv[2].split(',') if len(sys.argv) > 2 else None
     pics = []
+    cp = json.load(open(os.path.join(ROOT, 'tools/art/story-prompts.json')))
     for d, f in stories(ids):
         s = json.load(open(f, encoding='utf8'))
         for i, pg in enumerate(s['pages']):
-            pics.append({'dir': os.path.relpath(d, ROOT) + '/img', 'file': f'u{i:02d}.webp', 'prompt': prompt(pg, s['title'])})
+            pics.append({'dir': os.path.relpath(d, ROOT) + '/img', 'file': f'v{i:02d}.webp', 'prompt': prompt(pg, s['title'], (cp.get(s['id']) or [None] * 99)[i])})
     json.dump({'dir': 'content/library', 'style': STYLE, 'pics': pics}, open(os.path.join(ROOT, 'tools/art/pics-x-story.json'), 'w'), ensure_ascii=False, indent=1)
     print(len(pics), 'tranh truyện')
 else:
     done = []
     for d, f in stories():
         s = json.load(open(f, encoding='utf8'))
-        files = [f'u{i:02d}.webp' for i in range(len(s['pages']))]
+        files = [f'v{i:02d}.webp' for i in range(len(s['pages']))]
         if not all(os.path.exists(os.path.join(d, 'img', n)) for n in files):
             continue
         for pg, n in zip(s['pages'], files):
