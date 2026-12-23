@@ -74,6 +74,9 @@ def _frames(x, ms=10):
     return [(i, 20 * np.log10(float(np.sqrt(np.mean(x[i:i + n] ** 2))) + 1e-9)) for i in range(0, len(x) - n, n)]
 
 
+BREATH_CUT = {'t-we': 0.115, 't-no': 0.115, 't-was': 0.145}  # giây tính từ đầu file (đã có 0,04 s lặng đầu)
+
+
 def fix_tricky():
     """Sửa các file từ khó mà máy đọc hỏng đầu từ (người kiểm: ngân giả/thở trước từ, "I" và "are" rè). Chỉ làm một lần cho mỗi bản
     file (md5 ghi ở content/phonics/tricky-fixed.json); sinh lại bằng máy thì tự sửa lại."""
@@ -99,6 +102,8 @@ def fix_tricky():
             fr = _frames(x)
             b = next(i for i, (a, d) in enumerate(fr) if d > -36)
             y = np.concatenate([np.zeros(int(0.04 * SR), dtype=np.float32), x[max(0, fr[b][0] - int(0.01 * SR)):]])
+            if name in BREATH_CUT:  # tiếng thở −28…−32 dB trên ngưỡng −36: cắt thẳng theo mốc người kiểm đo (tính sau bước cắt trên)
+                y = np.concatenate([np.zeros(int(0.04 * SR), dtype=np.float32), y[int(BREATH_CUT[name] * SR):]])
         else: continue
         save(fade(y, 0.004, 0.02), fn)
         rec[key] = None  # ghi md5 sau khi chuẩn hóa mức
