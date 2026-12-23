@@ -74,7 +74,14 @@ for n, p in enumerate(cfg['pics']):
     print('Vẽ', p['file'], flush=True)
     try:
         img = Image.open(io.BytesIO(fetch(p.get('style', cfg['style']) + ' ' + p['prompt'], seed))).convert('RGB')
-        (to_43(img) if cfg.get('crop43', True) else img).save(path, 'WEBP', quality=82)
+        if cfg.get('cutout'):
+            from rembg import remove
+            img = remove(img.resize((512, 512)))
+            img = img.crop(img.getbbox() or (0, 0, 512, 512))
+            img.thumbnail((384, 384))
+            img.save(path, 'WEBP', quality=85)
+        else:
+            (to_43(img) if cfg.get('crop43', True) else img).save(path, 'WEBP', quality=82)
         made += 1
         redo.discard(path)
     except QuotaOut as e:
