@@ -18,9 +18,12 @@ def hexname(v):
 def packs(pattern):
     return [d for d in sorted(glob.glob(os.path.join(ROOT, pattern))) if os.path.isdir(d)]
 
+def packs_multi(patterns):
+    return [d for p in patterns.split(',') for d in packs(p.strip())]
+
 if sys.argv[1] == 'cfg':
     names, seen = {}, []
-    for d in packs(sys.argv[2]):
+    for d in packs_multi(sys.argv[2]):
         for fn in FILES:
             f = os.path.join(d, fn)
             if not os.path.exists(f):
@@ -36,8 +39,11 @@ if sys.argv[1] == 'cfg':
                         seen.append(e)
                     if mw and e not in names:
                         names[e] = mw.group(1)
+    SKIP = re.compile(r'sign|mark|arrow|button|symbol|square|circle|keycap|flag|digit|plus|minus|multiplication|division|heavy|exclamation|question|triangle|diamond|tick|cross|speaker|speech|bullseye', re.I)
     pics = []
     for e in seen:
+        if SKIP.search(unicodedata.name(e[0], '')):
+            continue
         nm = names.get(e) or unicodedata.name(e[0], 'object').lower()
         pics.append({'dir': 'art/emoji', 'file': hexname(e), 'prompt': f'A single cute {nm}, whole object centered, simple friendly children\'s book style, on a plain pure white background, no shadow, nothing else in the picture.'})
     style = "Children's picture book illustration, soft watercolor and ink, gentle pastel colors, warm sunny light."
@@ -48,7 +54,7 @@ else:
     for f in glob.glob(os.path.join(ART, 'e-*.webp')):
         have[os.path.basename(f)] = f
     changed = 0
-    for d in packs(sys.argv[2]):
+    for d in packs_multi(sys.argv[2]):
         used = set()
         for fn in FILES:
             f = os.path.join(d, fn)
