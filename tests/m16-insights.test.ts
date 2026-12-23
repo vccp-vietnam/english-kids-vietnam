@@ -6,7 +6,7 @@ import * as I from '../app/modules/m16-insights/insights';
 const posts: any[] = [];
 beforeEach(() => {
   localStorage.clear(); posts.length = 0; _resetEvents();
-  I._setUrl('https://script.google.com/macros/s/x/exec');
+  I._setUrl('https://vietkids-english-insights.tsphuc.workers.dev');
   (globalThis as any).fetch = vi.fn(async (_u: string, o: any) => { posts.push(JSON.parse(o.body)); return new Response('ok'); });
 });
 
@@ -55,6 +55,11 @@ describe('Thống kê ẩn danh', () => {
 });
 
 describe('Đếm máy dùng', () => {
+  it('máy mới: mã gửi đi lần đầu là mã được giữ lại cho các lần sau', async () => {
+    await I.sendFeedback({ rating: 5, text: 'Con thích' });
+    await I.ping();
+    expect(new Set([...posts.map((p) => p.inst), I.load().inst]).size).toBe(1);
+  });
   it('gửi mỗi ngày một lần kể cả khi chưa bật chia sẻ, kèm tỉnh, không kèm dữ liệu con', async () => {
     I.setProvince('Thái Nguyên');
     await new Promise((r) => setTimeout(r, 10));
@@ -64,4 +69,29 @@ describe('Đếm máy dùng', () => {
     expect(posts[0].events).toBeUndefined();
     expect(I.PROVINCES).toHaveLength(35);
   });
+});
+
+describe('Nơi nhận không báo đã nhận', () => {
+  for (const [name, reply] of [
+    ['trang lỗi của Google (mã 200)', async () => new Response('<title>Error</title>Script function not found: doPost')],
+    ['nơi nhận báo bận', async () => new Response('slow')],
+    ['mất mạng', async () => { throw new TypeError('Failed to fetch'); }],
+  ] as const) {
+    it(`${name}: giữ nguyên số liệu, gửi lại được`, async () => {
+      const good = globalThis.fetch;
+      (globalThis as any).fetch = vi.fn(reply);
+      I.setConsent(true);
+      I.track('open', {});
+      await I.flush(); await I.ping();
+      expect(I.load()).toMatchObject({ sent: 0 });
+      expect(I.load().q).toHaveLength(2);
+      expect(I.load().pinged).toBeUndefined();
+      expect(await I.sendFeedback({ rating: 5, text: 'Con thích' })).toBe(false);
+      expect(I.feedbackWait()).toBe(0);
+      (globalThis as any).fetch = good;
+      await I.flush(); await I.ping();
+      expect(I.load().q).toHaveLength(0);
+      expect(posts.map((p) => p.kind)).toEqual(['events', 'ping']);
+    });
+  }
 });

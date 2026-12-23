@@ -2,6 +2,7 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { INSIGHTS_URL } from '../app/modules/m16-insights/insights';
 // @ts-ignore: file .mjs dùng chung với vite.config
 import { cspFor } from '../tools/security.mjs';
 
@@ -17,7 +18,7 @@ describe('A3 chặn mã lạ', () => {
   });
   it('chỉ kết nối ra ngoài tới máy nhận Góp ý', () => {
     const connect = csp.split('; ').find((d) => d.startsWith('connect-src'))!;
-    expect(connect.split(' ').slice(1).sort()).toEqual(["'self'", 'https://script.google.com', 'https://script.googleusercontent.com']);
+    expect(connect.split(' ').slice(1).sort()).toEqual(["'self'", INSIGHTS_URL]);
   });
   it('không dùng innerHTML, eval, new Function trong mã app', () => {
     const bad = walk('app')
