@@ -14,7 +14,7 @@ import './talk.css';
 
 const base = import.meta.env.BASE_URL;
 
-/** Tải trước (một lần, khoảng 5 MB) để lần sau không cần mạng; không lưu được thì vẫn dùng khi có mạng. */
+/** Tải trước (một lần, khoảng 6 MB) để lần sau không cần mạng; không lưu được thì vẫn dùng khi có mạng. */
 async function load(unit: string): Promise<{ data: TutorData | UnitData; brain: Brain; voice: Voice }> {
   const packs = (await listPacks()).filter((p) => p.id === 'tutor-brain' || p.id === `tutor-${unit}`);
   await Promise.all(packs.map(async (p) => { if ((await status(p)) !== 'ready') await download(p); })).catch(() => {});
@@ -129,7 +129,7 @@ export function LocalMia(p: { unit: string; onClose: () => void }) {
 
       <div class="mia-log" ref={box} aria-live="polite">
         {err && <p class="msg">Thầy Mía chưa mở được: {err}. Em bật mạng rồi thử lại nhé.</p>}
-        {!turn && !err && <p class="muted" style={{ textAlign: 'center' }}>Thầy Mía đang đến… (lần đầu tải khoảng 5 MB)</p>}
+        {!turn && !err && <p class="muted" style={{ textAlign: 'center' }}>Thầy Mía đang đến… (lần đầu tải khoảng 6 MB)</p>}
         {log.map((x) => 'me' in x ? <p class="b me">{x.me}</p> : (
           <div class={`b ${x.say.kind ?? ''} ${now === x.n ? 'now' : ''}`}>
             <button class="line" aria-label={`Nghe lại: ${x.say.en}`} onClick={() => { stopAll(); quiet(); const me = turnNo.current, c = ctx.current!; setNow(x.n); void say(c.voice, x.say.en, true, c.name).then(() => { if (me === turnNo.current) setNow(-1); }); }}>{x.say.en} <i>🔊</i></button>

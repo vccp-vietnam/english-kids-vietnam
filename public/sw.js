@@ -117,11 +117,13 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== location.origin || !url.pathname.startsWith(SCOPE)) return;
+  // Bản thử dùng chung gói y hệt bản chính (đường dẫn ../../content/...): vẫn lấy từ bộ nhớ đệm gói của bản thử.
+  const shared = BETA && url.pathname.startsWith(SCOPE.replace(/beta\/$/, '') + 'content/');
+  if (url.origin !== location.origin || !(url.pathname.startsWith(SCOPE) || shared)) return;
   // Bản chính không đụng tới phần /beta/.
   if (!BETA && url.pathname.startsWith(SCOPE + 'beta/')) return;
   // Âm thanh được trình duyệt xin từng đoạn (Range): để mạng/bộ nhớ đệm trình duyệt lo nếu chưa tải trước.
-  if (url.pathname.startsWith(SCOPE + 'content/')) {
+  if (shared || url.pathname.startsWith(SCOPE + 'content/')) {
     e.respondWith(caches.open(PACKS).then(async (c) => {
       const hit = await c.match(url.pathname);
       if (hit) return req.headers.get('range') ? rangeOf(hit, req.headers.get('range')) : hit;

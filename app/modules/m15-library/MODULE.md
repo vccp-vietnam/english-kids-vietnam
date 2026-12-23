@@ -41,3 +41,8 @@ Cần: M2, M4, M6, M7, M12 (M8 nghe `story:read`). Màn: `/#/library`, `/#/libra
 2. Bấm ⏸, lật ❮ ❯, chạm một câu bất kỳ → đọc từ câu đó. Thử Aa, 🇻🇳, 🐢.
 3. Tắt màn hình giữa truyện → vẫn nghe tiếp; màn hình khóa có tên truyện.
 4. Hết truyện → trang "The End" có bài học → "Quiz time!" → 3 câu → sao → kệ sách hiện sao, Sổ từ vựng có từ mới.
+
+## Tranh màu nước theo trang (23/12)
+- Mỗi trang truyện có thể có `img` (file webp 640×480 trong `img/` của gói truyện); có thì reader hiện tranh đó thay cho cảnh ghép từ emoji (`art`).
+- Sinh bằng `tools/art/story.py` (lời nhắc từng trang ở `tools/art/sp/*.json`, `story-prompts.json`), vẽ bằng workflow "Vẽ tranh". `python3 tools/art/story.py apply` gắn `img` vào `story.json`: PHẢI chạy lại sau mỗi lần `tools/gen/library.py` sinh lại truyện (library.py ghi đè story.json).
+- Gói truyện nặng: giữ tranh nhỏ (640×480), vì cả bản chính và bản thử đăng chung dưới 1 GB.

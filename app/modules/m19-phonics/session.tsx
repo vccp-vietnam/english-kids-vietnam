@@ -4,8 +4,8 @@ import * as Audio from '../m02-audio';
 import { Runner, listProgress, shuffle, type Activity, type ActivityResult } from '../m06-games';
 import type { Child } from '../m07-profiles';
 import { BlendLesson, CheckLesson, LetterLesson, TrickyLesson, loadPhonics } from './ui';
-import { applyResult, getPhState, nextWork, passedCheck, pickReview, savePhState, split, today, usesPhonics, type PhState } from './engine';
-import { STAGES, type PLesson } from './data';
+import { applyResult, getPhState, nextWork, passedCheck, pickReview, priority, savePhState, split, today, usesPhonics, type PhState } from './engine';
+import { STAGES, cap, type PLesson, type PTricky } from './data';
 import '../../ui/kit.css';
 import '../../ui/play.css';
 import './phonics.css';
@@ -24,7 +24,8 @@ export function reviewActivities(sounds: string[], lesson: PLesson, learned: str
     const kind = i % 3;
     if (kind === 0) {
       const o = shuffle([L, ...others]);
-      return { id: ['r', x, 'letter', i].join(SEP), type: 'listen', prompt: 'Which sound?', promptVi: 'Nghe âm, chọn chữ đúng.', audio: `${L.pk}:audio/s-${x}.mp3`, choices: o.map((q) => ({ text: q.l })), answer: o.indexOf(L) };
+      const big = i % 2 === 1; // xen câu chọn chữ HOA
+      return { id: ['r', x, 'letter', i].join(SEP), type: 'listen', prompt: big ? 'Which big letter?' : 'Which sound?', promptVi: big ? 'Nghe âm, chọn chữ HOA đúng.' : 'Nghe âm, chọn chữ đúng.', audio: `${L.pk}:audio/s-${x}.mp3`, choices: o.map((q) => ({ text: big ? cap(q.l) : q.l })), answer: o.indexOf(L) };
     }
     if (kind === 1 || blends.length < 2) {
       if (kind === 2) return { id: ['r', x, 'say', i].join(SEP), type: 'speak', prompt: 'Say it!', promptVi: 'Nói theo.', img: L.emoji, audio: `${L.pk}:audio/w-${L.word}.mp3`, say: L.word };
@@ -34,6 +35,16 @@ export function reviewActivities(sounds: string[], lesson: PLesson, learned: str
     const w = shuffle(blends.filter((b) => b.w.includes(x)).length ? blends.filter((b) => b.w.includes(x)) : blends)[0];
     const o = shuffle([w, ...shuffle(blends.filter((b) => b.w !== w.w)).slice(0, 1)]);
     return { id: ['r', x, 'blend', i].join(SEP), type: 'listen', prompt: 'Which word?', promptVi: 'Nghe từ ghép, chọn hình đúng.', audio: `${w.pk}:audio/b-${w.w}.mp3`, choices: o.map((q) => ({ img: q.emoji })), answer: o.indexOf(w) };
+  });
+}
+
+/** Ôn từ khó đã học: nghe từ chọn từ; từ hay sai / lâu chưa gặp lên trước (hộp nhớ khóa `w:<từ>`). */
+export function trickyReview(c: { tricky: PTricky[]; learnedTricky: PTricky[]; st: PhState }, n: number): Activity[] {
+  const pool = c.learnedTricky.map((t) => ({ t, p: priority(c.st.box['w:' + t.w]) + Math.random() * 8 })).sort((a, b) => b.p - a.p).slice(0, n).map((x) => x.t);
+  return pool.map((t, i) => {
+    const others = shuffle(c.tricky.filter((o) => o.w !== t.w && (c.learnedTricky.length > 2 ? c.learnedTricky.includes(o) : true))).slice(0, 1);
+    const o = shuffle([t, ...others]);
+    return { id: ['r', 'w:' + t.w, 'tricky', i].join(SEP), type: 'listen' as const, prompt: 'Which word?', promptVi: 'Nghe từ khó, chọn từ đúng.', audio: `${t.pk}:audio/w-${t.w}.mp3`, choices: o.map((q) => ({ text: q.w })), answer: o.indexOf(t) };
   });
 }
 
@@ -48,11 +59,13 @@ async function load(child: Child) {
   const lesson: PLesson = { id: 'ph-all', stage: 0, title: 'All', titleVi: 'Tất cả', nonsense: [],
     letters: Object.values(ds).flatMap((d) => d.lesson.letters.map((l) => ({ ...l, pk: d.lesson.id }))),
     blends: Object.values(ds).flatMap((d) => d.lesson.blends.map((b) => ({ ...b, pk: d.lesson.id }))) };
+  const tricky: PTricky[] = Object.values(ds).flatMap((d) => (d.lesson.tricky ?? []).map((t) => ({ ...t, pk: d.lesson.id })));
+  const learnedTricky = tricky.filter((t) => stars(`${t.pk}-tricky`) > 0);
   const learned = lesson.letters.filter((l) => stars(`${l.pk}-${l.l}`) > 0).map((l) => l.l);
   const resolve = (m: string) => { const i = m.indexOf(':'); return i > 0 && ds[m.slice(0, i)] ? ds[m.slice(0, i)].resolve(m.slice(i + 1)) : ds['ph-1'].resolve(m); };
   const stage = st.passed + 1;
   const cur = ds[`ph-${stage}`] ?? null; // null: đã qua hết các chặng có nội dung → chỉ ôn
-  return { ds, lesson, resolve, st, stars, learned, stage, cur };
+  return { ds, lesson, resolve, st, stars, learned, tricky, learnedTricky, stage, cur };
 }
 
 const levelOf = (c: Child) => (c.level === 'k' ? 'kinder' : 'easy') as 'kinder' | 'easy';
@@ -61,7 +74,7 @@ const levelOf = (c: Child) => (c.level === 'k' ? 'kinder' : 'easy') as 'kinder' 
 function ReviewRun(p: { child: Child; ctx: Awaited<ReturnType<typeof load>>; size: number; fresh: number; onDone: (score: number) => void; onExit: () => void; title?: string }) {
   const { st, learned, lesson, resolve } = p.ctx;
   const sounds = useRef(pickReview(learned, st.box, p.size - p.fresh)).current;
-  const acts = useRef(reviewActivities(sounds, lesson, learned)).current;
+  const acts = useRef([...reviewActivities(sounds, lesson, learned), ...trickyReview(p.ctx, 2)]).current;
   if (!acts.length) { setTimeout(() => p.onDone(1), 0); return null; }
   return (
     <Runner activities={acts} level={levelOf(p.child)} showText resolve={resolve} guide="pu" title={p.title} onExit={p.onExit}
@@ -134,7 +147,7 @@ export function PhonicsStep(p: { child: Child; onFinish: (r: ActivityResult[], s
   useEffect(() => { if (c && !c.learned.length && !skipped.current) { skipped.current = true; p.onFinish([], 1); } }, [c]);
   if (!c || !c.learned.length) return <div class="ph"><p>…</p></div>;
   const { st, learned, lesson, resolve } = c;
-  if (!acts.current) acts.current = reviewActivities(pickReview(learned, st.box, 4), lesson, learned);
+  if (!acts.current) acts.current = [...reviewActivities(pickReview(learned, st.box, 4), lesson, learned), ...trickyReview(c, 1)];
   return (
     <Runner activities={acts.current} level={levelOf(p.child)} showText resolve={resolve} guide="pu" title="Letters & Sounds" onExit={p.onExit}
       onFinish={async (r) => {

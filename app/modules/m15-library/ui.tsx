@@ -236,7 +236,7 @@ export function StoryReader(props: { child: Child; storyId: string; onExit: () =
 
       {pg && (
         <div class="pg glass">
-          <div class="pic"><SceneView scene={pg.scene} art={pg.art} active={playing} /></div>
+          <div class="pic">{pg.img ? <img class="scene photo" src={fileUrl(d.pack, pg.img)} alt="" /> : <SceneView scene={pg.scene} art={pg.art} active={playing} />}</div>
           <div class={`lines ${text ? '' : 'hide'}`}>
             {pg.lines.map((l, li) => {
               const idx = items.findIndex((it) => it.page === page && it.line === li);

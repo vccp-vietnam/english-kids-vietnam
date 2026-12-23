@@ -114,7 +114,7 @@ export async function download(pack: PackInfo, onProgress?: (done: number, total
   const queue = [...manifest.files];
   const worker = async () => {
     for (let f = queue.shift(); f; f = queue.shift()) {
-      const url = fileUrl(manifest, f.path);
+      const url = fileUrl(pack, f.path); // dùng đường dẫn trong danh mục gói (bản thử có thể trỏ sang gói dùng chung của bản chính)
       const r = await fetch(url, { cache: 'no-cache', signal });
       if (!r.ok) throw new Error(`Thiếu file ${f.path} (${r.status})`);
       const blob = await r.blob();
@@ -135,7 +135,7 @@ export async function download(pack: PackInfo, onProgress?: (done: number, total
 /** Xóa gói khỏi máy (bài vẫn học được khi có mạng). */
 export async function remove(pack: { id: string; path: string }): Promise<void> {
   const c = await caches.open(PACK_CACHE);
-  const prefix = contentUrl(pack.path + '/');
+  const prefix = new URL(contentUrl(pack.path + '/'), location.href).pathname;
   for (const k of await c.keys()) if (new URL(k.url).pathname.startsWith(prefix)) await c.delete(k);
   await c.delete(MARK + pack.id);
   manifests.delete(pack.id);

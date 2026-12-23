@@ -1,5 +1,12 @@
 # Có gì mới
 
+## 23/12 — Thư viện truyện có tranh màu nước từng trang
+- 372 truyện có tranh vẽ riêng cho từng trang (2.311 tranh), thay cảnh ghép từ biểu tượng. Còn vài tranh có chữ giả nhỏ, sẽ vẽ lại dần.
+- Bản thử dùng chung các gói giống bản chính để trang đăng nhẹ hơn (dưới 1 GB).
+
+## 23/12 — Thầy Mía giọng trẻ, trong sáng hơn
+- Đọc lại cả 7.689 câu của Thầy Mía lớp 5 bằng giọng nam Mỹ trẻ và sáng hơn (anh Phúc chọn mẫu 2), nén rõ hơn. Mở lại Unit nào thì app tự tải giọng mới của Unit đó.
+
 ## 23/12 — Không còn mất số liệu và góp ý khi nơi nhận bị lỗi
 - App chỉ xóa số liệu chờ gửi khi nơi nhận báo đã nhận. Nơi nhận lỗi hay mất mạng thì giữ lại, lần sau gửi tiếp.
 - Nơi nhận chuyển từ Google sang kho riêng trên Cloudflare, vì nơi nhận cũ bị lỗi và không lưu được dòng nào. Loại số liệu gửi đi không đổi.
@@ -19,6 +26,7 @@
 ## 23/12 — Phonics: từ khó học thuộc và kệ sách phonics (bản thử)
 - Mỗi chặng phonics có thêm bài "🧠 Tricky words": các từ không đọc theo âm từng chữ (I, the, to, no, go, he, she, we, me, was, you, they, all, are, my, her). Bé nhìn cả từ, nghe từ và câu mẫu, rồi nghe chọn từ. Bài này nằm giữa phần ghép âm và kiểm tra cuối chặng.
 - Thư viện có kệ mới "📘 Phonics readers": 5 truyện ngắn (Stage 1–5) chỉ dùng âm bé đã học và các từ khó của chặng.
+- Chữ hoa: bài học từng âm hiện cả chữ hoa lẫn chữ thường (Aa), có câu "nghe âm, chọn chữ HOA". Khởi động và bước "Chữ & âm" ôn cả từ khó đã học (từ hay sai quay lại nhiều hơn).
 - Âm riêng của Unit lớp 1–2 (âm, âm, từ) và chant lớp 1–2 dùng âm sạch cắt từ giọng thật, không còn "bə/mm".
 
 ## 23/12 — Sửa phát âm từ đơn ("egg" và gần 2.000 bản đọc khác)
