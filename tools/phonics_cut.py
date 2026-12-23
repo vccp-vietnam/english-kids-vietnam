@@ -118,6 +118,21 @@ def record_fixed(rec):
     json.dump(rec, open(FIXED, 'w', encoding='utf-8'), indent=1, sort_keys=True)
 
 
+def trim_readers(lead=0.2):
+    """Sách phonics trong Thư viện (content/library/ph-*): máy đọc để lặng đầu 0,3–0,6 s trước câu ngắn → bé chờ lâu và tô sáng từ lệch
+    (Thư viện giả định 0,2 s lặng đầu). Cắt lặng đầu về 0,2 s; không đụng phần đuôi."""
+    base = os.path.join(ROOT, '..', 'library')
+    for d in sorted(os.listdir(base)):
+        if not d.startswith('ph-'): continue
+        a = os.path.join(base, d, 'audio')
+        for f in sorted(os.listdir(a)):
+            if not (f.startswith('l') and f.endswith('.mp3')): continue
+            x = load(os.path.join(a, f))
+            i = np.where(np.abs(x) > 0.02 * float(np.abs(x).max()))[0]
+            if len(i) and i[0] > int((lead + 0.05) * SR):
+                save(x[i[0] - int(lead * SR):], os.path.join(a, f))
+
+
 def normalize_words(target=0.1):
     """Từ mẫu và câu nhắc do máy đọc to hơn âm cắt 4–7 dB: đưa về cùng mức (rms cả file ≈ -20 dB) để nghe nối nhau không chênh. Làm lặp lại được."""
     for f in sorted(os.listdir(AUD)):
@@ -417,6 +432,7 @@ def main(stage=1):
         save(x, os.path.join(AUD, f'b-{b["w"]}.mp3'))
         b['t'] = t
     json.dump(lesson, open(lesson_f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if stage == 5: trim_readers()
     trim_silence()
     rec = fix_tricky()
     normalize_words()
