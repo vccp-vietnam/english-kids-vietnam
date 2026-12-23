@@ -18,7 +18,7 @@ class QuotaOut(Exception):
 
 def call(model, prompt, seed):
     body = {'prompt': prompt[:2000], 'steps': 4}
-    resp = urllib.request.urlopen(urllib.request.Request(BASE + model, json.dumps(body).encode(), H), timeout=180).read()
+    resp = urllib.request.urlopen(urllib.request.Request(BASE + model, json.dumps(body).encode(), H), timeout=75).read()
     if resp[:1] == b'{':
         return base64.b64decode(json.loads(resp)['result']['image'])
     return resp  # SDXL trả thẳng ảnh
@@ -51,7 +51,7 @@ def to_43(img):
     if nh < h:
         top = (h - nh) // 2
         img = img.crop((0, top, w, top + nh))
-    return img.resize((1024, 768))
+    return img.resize((640, 480))
 
 REDO = 'tools/art/redo.txt'
 redo = set(open(REDO).read().split()) if os.path.exists(REDO) else set()
@@ -74,7 +74,14 @@ for n, p in enumerate(cfg['pics']):
     print('Vẽ', p['file'], flush=True)
     try:
         img = Image.open(io.BytesIO(fetch(p.get('style', cfg['style']) + ' ' + p['prompt'], seed))).convert('RGB')
-        (to_43(img) if cfg.get('crop43', True) else img).save(path, 'WEBP', quality=82)
+        if cfg.get('cutout'):
+            from rembg import remove
+            img = remove(img.resize((512, 512)))
+            img = img.crop(img.getbbox() or (0, 0, 512, 512))
+            img.thumbnail((384, 384))
+            img.save(path, 'WEBP', quality=85)
+        else:
+            (to_43(img) if cfg.get('crop43', True) else img).save(path, 'WEBP', quality=82)
         made += 1
         redo.discard(path)
     except QuotaOut as e:

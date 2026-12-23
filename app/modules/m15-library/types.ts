@@ -7,7 +7,7 @@ export interface StoryLine { who: Voice; en: string; vi: string; audio: string }
 export type Scene = 'field' | 'forest' | 'home' | 'river' | 'night' | 'snow' | 'sea' | 'island' | 'palace' | 'hill' | 'sky'
   | 'school' | 'town' | 'bath' | 'kitchen' | 'beach' | 'zoo' | 'space' | 'ocean' | 'ship' | 'desert' | 'cave' | 'farm';
 /** art: hình cách nhau dấu cách; hậu tố + to, - nhỏ; tiền tố ^ bay trên trời, ~ bong bóng trên đầu hình trước. @pu, @lucky = tranh linh vật thật. */
-export interface StoryPage { scene: Scene; art: string; lines: StoryLine[] }
+export interface StoryPage { scene: Scene; art: string; lines: StoryLine[]; /** Tranh màu nước của trang (file trong gói); không có thì vẽ cảnh ghép từ art */ img?: string }
 export interface StoryWord { word: string; vi: string; img: string; audio: string }
 export interface Story {
   id: string;
@@ -91,7 +91,7 @@ export function compactForLevel(s: Story): Story {
     const grp = s.pages.slice(i, i + k);
     // Trang có hình đã chỉnh màu cho khớp chữ (hậu tố %) thì giữ hình đó, để gộp trang không làm tranh lệch chữ.
     const pick = grp.find((q) => /%(\d+|[kbnp])/.test(q.art)) ?? grp[0];
-    pages.push({ scene: pick.scene, art: pick.art, lines: grp.flatMap((p) => p.lines) });
+    pages.push({ scene: pick.scene, art: pick.art, lines: grp.flatMap((p) => p.lines), ...(pick.img ? { img: pick.img } : {}) });
   }
   return { ...s, pages };
 }
