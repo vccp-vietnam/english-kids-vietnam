@@ -65,3 +65,28 @@ describe('Đếm máy dùng', () => {
     expect(I.PROVINCES).toHaveLength(35);
   });
 });
+
+describe('Nơi nhận không báo đã nhận', () => {
+  for (const [name, reply] of [
+    ['trang lỗi của Google (mã 200)', async () => new Response('<title>Error</title>Script function not found: doPost')],
+    ['nơi nhận báo bận', async () => new Response('slow')],
+    ['mất mạng', async () => { throw new TypeError('Failed to fetch'); }],
+  ] as const) {
+    it(`${name}: giữ nguyên số liệu, gửi lại được`, async () => {
+      const good = globalThis.fetch;
+      (globalThis as any).fetch = vi.fn(reply);
+      I.setConsent(true);
+      I.track('open', {});
+      await I.flush(); await I.ping();
+      expect(I.load()).toMatchObject({ sent: 0 });
+      expect(I.load().q).toHaveLength(2);
+      expect(I.load().pinged).toBeUndefined();
+      expect(await I.sendFeedback({ rating: 5, text: 'Con thích' })).toBe(false);
+      expect(I.feedbackWait()).toBe(0);
+      (globalThis as any).fetch = good;
+      await I.flush(); await I.ping();
+      expect(I.load().q).toHaveLength(0);
+      expect(posts.map((p) => p.kind)).toEqual(['events', 'ping']);
+    });
+  }
+});

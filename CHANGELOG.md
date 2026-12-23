@@ -1,5 +1,9 @@
 # Có gì mới
 
+## 23/12 — Không còn mất số liệu và góp ý khi nơi nhận bị lỗi (bản thử)
+- App chỉ xóa số liệu chờ gửi khi nơi nhận báo đã nhận. Nơi nhận lỗi hay mất mạng thì giữ lại, lần sau gửi tiếp.
+- Góp ý chưa tới nơi thì app báo "Chưa gửi được" để bố mẹ gửi lại, không báo nhầm là đã gửi.
+
 ## 23/12 — Bật trên bản chính: Kiểm tra 4 kỹ năng, Ngữ pháp, Thầy Mía 2.0
 - Anh Phúc duyệt bật cả ba phần đã chạy ở bản thử: bài kiểm tra 4 kỹ năng lớp 2–5, bước Ngữ pháp lớp 4–5, Thầy Mía 2.0 chạy trong máy (lớp 5).
 - Thầy Mía mới chưa thử micro và giọng trên điện thoại thật; bố mẹ nên ngồi cạnh bé lúc đầu.

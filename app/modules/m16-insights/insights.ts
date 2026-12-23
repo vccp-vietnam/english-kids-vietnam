@@ -75,14 +75,15 @@ export function device(): Record<string, string | number> {
 async function post(body: unknown): Promise<boolean> {
   if (!url) return false;
   try {
-    // text/plain + no-cors: Apps Script nhận được mà không cần CORS.
-    await fetch(url, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) });
-    return true;
+    // text/plain: trình duyệt không hỏi trước (preflight), điều Apps Script không trả lời được.
+    // Phải đọc được chữ "ok" mới coi là đã nhận; trang báo lỗi của Google cũng trả mã 200.
+    const r = await fetch(url, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) });
+    return (await r.text()).trim() === 'ok';
   } catch { return false; }
 }
 
 let flushing = false;
-/** Gửi hàng đợi (khi mở app, khi ẩn app). Mất mạng thì để lần sau. */
+/** Gửi hàng đợi (khi mở app, khi ẩn app). Mất mạng hay nơi nhận chưa báo "ok" thì giữ lại, để lần sau. */
 export async function flush(): Promise<void> {
   const s = load();
   if (flushing || !s.consent || !enabled() || !s.q.length || !navigator.onLine) return;

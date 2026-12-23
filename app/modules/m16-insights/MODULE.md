@@ -10,4 +10,4 @@ Bố mẹ đồng ý (Sổ liên lạc) thì app gửi tiến độ học tập 
 | `sendFeedback({rating,text,contact})` | Gửi góp ý ngay |
 | `<ConsentAsk/>`, `<ConsentSwitch/>`, `<FeedbackTab/>` | Thẻ hỏi đồng ý (đầu tab Các con), công tắc + xem trước dữ liệu (Cài đặt), tab Góp ý |
 
-Không gửi tên, ngày sinh, giọng nói, chữ con gõ. Máy = mã ngẫu nhiên lưu localStorage (`vk[-beta]-insights`), con = c1, c2… Gửi bằng fetch no-cors text/plain (CSP connect-src cho script.google.com, script.googleusercontent.com).
+Không gửi tên, ngày sinh, giọng nói, chữ con gõ. Máy = mã ngẫu nhiên lưu localStorage (`vk[-beta]-insights`), con = c1, c2… Gửi bằng fetch text/plain; chỉ khi nơi nhận trả đúng chữ `ok` mới xóa hàng đợi, ghi đã đếm máy hôm nay hay báo góp ý đã gửi. App bị đóng trước khi đọc được trả lời thì lần sau gửi lại, nên bảng có thể có dòng trùng (cùng `inst` + `ts`) (CSP connect-src cho script.google.com, script.googleusercontent.com).
