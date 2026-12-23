@@ -17,6 +17,7 @@ concurrency:
 jobs:
   draw:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
@@ -34,8 +35,8 @@ jobs:
           SHARD: ${{ matrix.shard }}/6
         continue-on-error: true
         run: |
-          for c in tools/art/pics-g1.json tools/art/pics-g2.json tools/art/pics-g3.json tools/art/pics-g4.json tools/art/pics-g5.json $(ls tools/art/pics-x-*.json 2>/dev/null); do
-            python tools/art/pics.py $c || true
+          for c in tools/art/pics-x-mia.json tools/art/pics-x-story.json tools/art/pics-g1.json tools/art/pics-g2.json tools/art/pics-g3.json tools/art/pics-g4.json tools/art/pics-g5.json $(ls tools/art/pics-x-*.json 2>/dev/null); do
+            timeout 1500 python tools/art/pics.py $c || true
           done
       - name: Lưu tranh
         if: always()

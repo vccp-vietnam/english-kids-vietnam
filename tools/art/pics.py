@@ -18,7 +18,7 @@ class QuotaOut(Exception):
 
 def call(model, prompt, seed):
     body = {'prompt': prompt[:2000], 'steps': 4}
-    resp = urllib.request.urlopen(urllib.request.Request(BASE + model, json.dumps(body).encode(), H), timeout=180).read()
+    resp = urllib.request.urlopen(urllib.request.Request(BASE + model, json.dumps(body).encode(), H), timeout=75).read()
     if resp[:1] == b'{':
         return base64.b64decode(json.loads(resp)['result']['image'])
     return resp  # SDXL trả thẳng ảnh
