@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 26417 file, 272 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 26505 file, 274 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -137,6 +137,7 @@
 | 0.50 | content/english/g5-u19-places-of-interest/audio/w-hoi-an.mp3 | hoi an | toy on |
 | 0.50 | content/english/g5-u6-school-rooms/audio/p-second.mp3 | second | two nd |
 | 0.50 | content/english/g5-u7-school-activities/audio/w-easy.mp3 | easy | busy |
+| 0.50 | content/library/ph-ship-moon/audio/w-bee.mp3 | bee | b |
 | 0.50 | content/math/m-g4-seconds-centuries/audio/w-second.mp3 | second | two nd |
 | 0.50 | content/phonics/ph-5/audio/w-are.mp3 | are | r |
 | 0.52 | content/english/g3-u18-playing-doing/audio/s2.mp3 | i'm writing a letter | i'm reading |
@@ -146,6 +147,7 @@
 | 0.52 | content/english/g4-u6-school-facilities/audio/d4.mp3 | yes there is every computer is new | yes there is |
 | 0.53 | content/english/g5-u15-our-health/audio/d2.mp3 | i have a headache and a sore throat | i have a toothache |
 | 0.54 | content/english/g3-u20-at-the-zoo/audio/d6.mp3 | it's a zebra it's running | it's dancing |
+| 0.55 | content/library/ph-ant-pan/audio/l01.mp3 | a pit | up hit |
 | 0.55 | content/library/red-hen/audio/w-seeds.mp3 | seeds | see ya |
 | 0.55 | content/library/vn-betel/audio/w-areca.mp3 | areca | eureka |
 | 0.55 | content/english/g5-u15-our-health/audio/s2.mp3 | i have sore eyes and a cold | i have a sore throat |
