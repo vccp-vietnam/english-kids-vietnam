@@ -6,13 +6,13 @@
  * - Không gửi tên, ngày sinh, giọng nói, chữ con gõ. Máy và con chỉ là mã ngẫu nhiên (inst, c1, c2…).
  * - Chỉ gửi: bài nào mở/xong, điểm, số phút, chỗ con bỏ cuộc, loại máy, phiên bản app.
  * - Góp ý chỉ gửi khi bố mẹ tự bấm Gửi (có thể để lại liên hệ nếu muốn được trả lời).
- * Dữ liệu đổ về Google Sheets của chủ app qua Google Apps Script (xem tools/insights/Code.gs).
+ * Dữ liệu đổ về kho riêng của chủ app trên Cloudflare (xem tools/insights/).
  */
 import { on, coreInfo, APP_VERSION } from '../../core';
 import { getChild } from '../m07-profiles';
 
-/** Địa chỉ nhận dữ liệu (Apps Script web app). Trống = chưa mở, app không gửi gì. */
-export const INSIGHTS_URL = 'https://script.google.com/macros/s/AKfycbwWEppMKUj25wkWY6EMyoYsrvBkdWfBQbH22BL6QdAW06FVs-TJvldjmTHmiy2uTQ98/exec';
+/** Địa chỉ nhận dữ liệu (Cloudflare Worker). Trống = chưa mở, app không gửi gì. */
+export const INSIGHTS_URL = 'https://vietkids-english-insights.tsphuc.workers.dev';
 let url = INSIGHTS_URL;
 /** Chỉ dùng khi thử. */
 export function _setUrl(u: string) { url = u; }
@@ -30,7 +30,10 @@ export function load(): Store {
     const s = JSON.parse(localStorage.getItem(KEY()) ?? 'null');
     if (s && typeof s.inst === 'string') return { consent: false, asked: false, kids: {}, q: [], sent: 0, ...s };
   } catch { /* hỏng thì làm lại */ }
-  return { consent: false, asked: false, inst: rid(), kids: {}, q: [], sent: 0, first: new Date().toISOString().slice(0, 10) };
+  // Lưu ngay: chưa lưu thì lần gọi sau ra mã khác, một máy bị đếm thành hai.
+  const s: Store = { consent: false, asked: false, inst: rid(), kids: {}, q: [], sent: 0, first: new Date().toISOString().slice(0, 10) };
+  save(s);
+  return s;
 }
 function save(s: Store) { try { localStorage.setItem(KEY(), JSON.stringify(s)); } catch { /* đầy bộ nhớ */ } }
 
@@ -75,14 +78,15 @@ export function device(): Record<string, string | number> {
 async function post(body: unknown): Promise<boolean> {
   if (!url) return false;
   try {
-    // text/plain + no-cors: Apps Script nhận được mà không cần CORS.
-    await fetch(url, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) });
-    return true;
+    // text/plain: trình duyệt gửi thẳng, không hỏi trước (preflight).
+    // Phải đọc được chữ "ok" mới coi là đã nhận.
+    const r = await fetch(url, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) });
+    return (await r.text()).trim() === 'ok';
   } catch { return false; }
 }
 
 let flushing = false;
-/** Gửi hàng đợi (khi mở app, khi ẩn app). Mất mạng thì để lần sau. */
+/** Gửi hàng đợi (khi mở app, khi ẩn app). Mất mạng hay nơi nhận chưa báo "ok" thì giữ lại, để lần sau. */
 export async function flush(): Promise<void> {
   const s = load();
   if (flushing || !s.consent || !enabled() || !s.q.length || !navigator.onLine) return;
