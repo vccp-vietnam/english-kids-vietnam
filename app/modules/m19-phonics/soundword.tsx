@@ -12,7 +12,7 @@ import './phonics.css';
 export interface SoundWordDef { word: string; letters: string[]; lead: string; viLead: string }
 /** Bài nào có mẫu này (khóa = id bài học). */
 export const SOUND_WORDS: Record<string, SoundWordDef> = {
-  'g1-u9': { word: 'pan', letters: ['p', 'a', 'n'], lead: 'p', viLead: 'Mím chặt hai môi, rồi bật mở nhẹ cho hơi phụt ra. Đặt tay trước miệng: thấy hơi chạm tay.' },
+  'g1-u9': { word: 'pan', letters: ['p', 'a', 'n'], lead: 'p', viLead: 'Mím môi, rồi bật: p!' },
 };
 
 /** Cái chảo vẽ rõ: thân tròn, lòng chảo, cán dài, lỗ treo. */
@@ -81,10 +81,10 @@ export function SoundWordView(p: { def: SoundWordDef; resolveWord: (m: string) =
     return (
       <div class="ph sw">
         {bar(20)}
-        <div class="sw-mouth"><MouthPic sound="p" open={mOpen} size={160} /></div>
+        <div class="sw-mouth"><MouthPic sound="p" open={mOpen} size={185} /></div>
         <div class="sw-art">{cur.w ? CHANT_ART[cur.w] : null}</div>
         <div class="sw-big">{cur.w && !cur.hit ? `${cur.w}!` : `/${def.lead}/ /${def.lead}/ /${def.lead}/`}</div>
-        <div class="sw-tip">👄 {def.viLead} Hát: pan, pot, pig!</div>
+        <div class="sw-tip">{def.viLead}</div>
         <div class="row" style={{ justifyContent: 'center' }}>
           <button class="btn" onClick={song}>🔁 Again</button>
           <button class="btn lime" onClick={() => { run.current++; Audio.stopClip(); setStep(1); }}>Next ➜</button>
@@ -95,8 +95,8 @@ export function SoundWordView(p: { def: SoundWordDef; resolveWord: (m: string) =
     return (
       <div class="ph sw">
         {bar(55)}
-        <div class="sw-pic">{shown ? <MouthPic sound={shown as Snd} size={160} /> : <PanArt size={150} />}</div>
-        <div class="sw-tip">{shown ? MOUTH_TIP[shown as Snd] : '👆 Touch each letter. Chạm từng chữ để nghe âm và xem miệng.'}</div>
+        <div class="sw-pic">{shown ? <MouthPic sound={shown as Snd} size={165} /> : <PanArt size={100} />}</div>
+        <div class="sw-tip">{shown ? MOUTH_TIP[shown as Snd] : '👆 Chạm từng chữ'}</div>
         <div class="tiles">{def.letters.map((c, i) => <button key={i} class={'tile' + (lit === i ? ' lit' : '')} data-i={i} onClick={() => tap(i)}>{c}</button>)}</div>
         {tapped.length === def.letters.length ? <button class="btn lime wide" onClick={() => { Audio.sfx('sao'); setStep(2); }}>Next ➜</button> : <p class="sw-tip">{tapped.length}/{def.letters.length}</p>}
       </div>
@@ -105,7 +105,7 @@ export function SoundWordView(p: { def: SoundWordDef; resolveWord: (m: string) =
     <div class="ph sw">
       {bar(85)}
       <div class="sw-pic" style={{ opacity: whole ? 1 : 0.25 }} onClick={whole ? sayWord : undefined}><PanArt /></div>
-      <div class="sw-tip">{whole ? `${def.word}!` : '👉 Slide your finger under the letters. Trượt ngón tay dưới các chữ.'}</div>
+      <div class="sw-tip">{whole ? `${def.word}!` : '👉 Trượt ngón tay dưới các chữ'}</div>
       <div class={'tiles sw-slide' + (whole ? ' merged' : '')} ref={row} onPointerMove={onMove} onPointerDown={onMove}>
         {def.letters.map((c, i) => <button key={i} class={'tile' + (lit === i || (whole && true) ? ' lit' : '')} data-i={i} style={{ touchAction: 'none' }}>{c}</button>)}
       </div>
