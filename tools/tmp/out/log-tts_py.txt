@@ -5,46 +5,47 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   WeightNorm.apply(module, name, dim)
 Collecting en-core-web-sm==3.8.0
   Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 219.5 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 30.1 MB/s  0:00:00
 Installing collected packages: en-core-web-sm
 Successfully installed en-core-web-sm-3.8.0
-26422 câu, cần đọc 32
+26510 câu, cần đọc 1
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 [38;5;2m✔ Download and installation successful[0m
 You can now load the package via spacy.load('en_core_web_sm')
-✓ content/english/g3-u18-playing-doing/audio/r1.mp3 · narrator · I'm Chi.
-✓ content/english/g3-u18-playing-doing/audio/q1.mp3 · narrator · What is Chi doing?
-✓ content/english/g3-u18-playing-doing/audio/q3.mp3 · narrator · What is Chi's brother doing?
-✓ content/english/g4-u12-jobs/audio/r1.mp3 · narrator · Hi, I'm Chi.
-✓ content/english/g4-u12-jobs/audio/q1.mp3 · narrator · What does Chi's father do?
-✓ content/english/g4-u12-jobs/audio/q2.mp3 · narrator · Where does Chi's mother work?
-✓ content/english/g4-u2-time-routines/audio/n2.mp3 · pu · Good morning, Chi! I get up at six o'clock.
-✓ content/english/g4-u2-time-routines/audio/n4.mp3 · pu · At half past six. What about you, Chi?
-✓ content/english/g4-u2-time-routines/audio/lq2.mp3 · narrator · What time does Chi go to school?
-✓ content/english/g4-u2-time-routines/audio/lq3.mp3 · narrator · What time does Chi go to bed?
-✓ content/english/g5-u12-tet-holiday/audio/r1.mp3 · narrator · My name is Chi. I love Tet.
-✓ content/english/g5-u12-tet-holiday/audio/q1.mp3 · narrator · What flowers are in Chi's house at Tet?
-✓ content/english/g5-u12-tet-holiday/audio/q3.mp3 · narrator · When will Chi watch fireworks?
-✓ content/english/g5-u18-transport/audio/w-ho-chi-minh-city-museum.mp3 · narrator · Ho Chi Minh City Museum
-✓ content/english/g5-u2-our-homes/audio/n4.mp3 · pu · It's 16 Hai Ba Trung Street. And you, Chi?
-✓ content/english/g5-u2-our-homes/audio/lq2.mp3 · narrator · Which floor does Chi live on?
-✓ content/english/g5-u2-our-homes/audio/lq3.mp3 · narrator · What is near Chi's building?
-✓ content/library/k-dress-myself/audio/l06.mp3 · narrator · "I did it!" Grandma Tư claps. "Well done, An!"
-✓ content/library/k-wait/audio/l01.mp3 · narrator · Grandma Tư makes a cake. An wants some now!
-✓ content/library/sch-new-class/audio/l16.mp3 · narrator · At the end of the month, Mia gave Lan a card. It said "Cảm ơ
-✓ content/library/so-countryside/audio/l01.mp3 · narrator · Lan takes the bus to the countryside to see Grandma Tư.
-✓ content/library/so-vietnam/audio/l09.mp3 · narrator · Leo pointed to the south. "Ho Chi [Minh](/mˈɪŋ/) City is the
-✓ content/library/vn-frog-well/audio/l03.mp3 · narrator · "I am the king of the world!" he croaks. Ộp!
-✓ content/library/wh-food-bad/audio/l02.mp3 · narrator · "That is mold," said Grandma Tư. "The bread has gone bad."
-✓ content/library/wh-onion/audio/l01.mp3 · narrator · Grandma Tư cuts an onion. Tears roll down her cheeks. "Are y
-✓ content/library/wh-sleep/audio/l02.mp3 · narrator · "Sleep helps your body grow," says Grandma Tư.
-✓ content/tutor/g5-u18/v/0236041c.mp3 · mia · You want to visit Ho Chi Minh City Museum.
-✓ content/tutor/g5-u18/v/836a1784.mp3 · mia · I want to visit Ho Chi Minh City Museum.
-✓ content/tutor/g5-u18/v/8ad76ffb.mp3 · mia · A museum about Ho Chi Minh City.
-✓ content/tutor/g5-u18/v/98f1d577.mp3 · mia · Ho Chi Minh City Museum!
-✓ content/tutor/g5-u20/v/dce9984e.mp3 · mia · A place in Ho Chi Minh City to see fish.
-✓ content/tutor/g5-u20/v/eff382bf.mp3 · mia · I am a building for fish in Ho Chi Minh City.
-3426 từ, 0 cần chấm
-19843 câu, 32 cần chấm
+✓ content/math/m-g4-tonnes-m2/audio/q-fi-1.mp3 · sam · 2 t
+3444 từ, 0 cần chấm
+19901 câu, 62 cần chấm
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 42930.23it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 30328.72it/s]
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+ok | The Ant and the Pan. | 5.61 |  | 1.0 | the ant and the pan | Now listen... +0.00
+ok | A pit. | 3.97 |  | 1.0 | a pit | Now listen... +0.00
+ok | A pin. | 3.71 |  | 1.0 | a pin | Now listen... +0.00
+ok | A pan. | 5.18 |  | 1.0 | a pan | Now listen... +0.00
+ok | The ant! | 3.84 |  | 1.0 | the ant | Now listen... +0.00
+ok | The ant sat in the pan. | 5.85 |  | 1.0 | the ant sat in the pan | Now listen... +0.00
+ok | Tap, tap, tap! Nap, nap, nap! | 5.5 |  | 1.0 | tap tap tap nap nap nap | Now listen... +0.00
+ok | Fox in a Box. | 3.76 |  | 1.0 | fox in a box | Now listen... +0.00
+ok | A fox. | 5.25 |  | 1.0 | a fox | Now listen... +0.00
+ok | The fox got in a box. | 6.29 |  | 1.0 | the fox got in a box | Now listen... +0.00
+ok | The fox was quick. | 4.75 |  | 1.0 | the fox was quick | Now listen... +0.00
+ok | Yes, yes, yes! You can win! | 5.06 |  | 1.0 | yes yes yes you can win | Now listen... +0.00
+ok | The Pig Can Dig. | 5.27 |  | 1.0 | the pig can dig | Now listen... +0.00
+ok | The pig can dig. | 4.96 |  | 1.0 | the pig can dig | Now listen... +0.00
+ok | The pig got a pot. | 5.57 |  | 1.0 | the pig got a pot | Now listen... +0.00
+ok | No cap! No map! | 7.56 |  | 1.0 | no cap no map | Now listen... +0.00
+ok | The cat and the pig sit on a mat. | 6.07 |  | 1.0 | the cat and the pig sit on a mat | Now listen... +0.00
+ok | What did the pig get? | 5.3 |  | 1.0 | what did the pig get | Now listen... +0.00
+ok | The Red Hen. | 5.89 |  | 1.0 | the red hen | Now listen... +0.00
+ok | The hen can run. | 5.19 |  | 1.0 | the hen can run | Now listen... +0.00
+ok | The hen sat on a rug. | 5.9 |  | 1.0 | the hen sat on a rug | Now listen... +0.00
+ok | He got a bug. | 7.1 |  | 1.0 | he got a bug | Now listen... +0.00
+ok | We hug! Fun, fun, fun! | 4.67 |  | 1.0 | we hug fun fun fun | Now listen... +0.00
+ok | Run, run, run! Fun, fun, fun! | 4.85 |  | 1.0 | run run run fun fun fun | Now listen... +0.00
+ok | What did the hen get? | 6.38 |  | 1.0 | what did the hen get | Now listen... +0.00
+ok | A Ship on the Moon. | 4.81 |  | 1.0 | a ship on the moon | Now listen... +0.00
+doubt | 2 t | 4.96 |  | 0.769 | two tons | cũ
