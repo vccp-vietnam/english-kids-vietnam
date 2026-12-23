@@ -5,7 +5,7 @@ Chạy trên GitHub Actions (quy trình "Sinh giọng đọc"). Mỗi gói khai 
 Chant/bài thơ: viết mỗi câu một dòng ("\n") và khai "pause" (giây) → mỗi dòng đọc riêng, nghỉ đúng nhịp giữa các dòng.
 Chỉ đọc câu mới hoặc câu đã sửa (so dấu vân tay trong audio/.tts.json).
 """
-import glob, hashlib, json, os, re, subprocess, sys
+import glob, hashlib, json, os, re, subprocess, sys, unicodedata
 
 VOICES = {  # giọng Kokoro (Anh-Mỹ) cho từng nhân vật, tốc độ mặc định
     'pu': ('am_puck', 0.95),        # Pu: bạn trai
@@ -34,7 +34,7 @@ LETTER = dict(zip('ABCDEFGHIJKLMNOPQRSTUVWXYZ',
                   ['ˈA', 'bˈi', 'sˈi', 'dˈi', 'ˈi', 'ˈɛf', 'ʤˈi', 'ˈAʧ', 'ˈI', 'ʤˈA', 'kˈA', 'ˈɛl', 'ˈɛm', 'ˈɛn', 'ˈO',
                    'pˈi', 'kjˈu', 'ˈɑɹ', 'ˈɛs', 'tˈi', 'jˈu', 'vˈi', 'dˈʌbᵊlju', 'ˈɛks', 'wˈI', 'zˈi']))
 WORDS = {  # từ máy không có trong từ điển (tên nhân vật, từ ghép, tiếng động) → âm Mỹ; tự nhận số nhiều/sở hữu
-    'Pu': 'pˈu', 'Mai': 'mˈI', 'Tet': 'tˈɛt', 'Akio': 'ɑkˈiO', 'mooncake': 'mˈunkˌAk', 'starfruit': 'stˈɑɹfɹˌut',
+    'Pu': 'pˈu', 'Chi': 'ʧˈi', 'Mai': 'mˈI', 'Tet': 'tˈɛt', 'Akio': 'ɑkˈiO', 'mooncake': 'mˈunkˌAk', 'starfruit': 'stˈɑɹfɹˌut',
     'sandcastle': 'sˈændkˌæsᵊl', 'pictogram': 'pˈɪktəɡɹˌæm', 'decimetre': 'dˈɛsəmˌiTəɹ', 'café': 'kæfˈA',
     'tock': 'tˈɑk', 'choo': 'ʧˈu', 'blub': 'blˈʌb', 'plip': 'plˈɪp', 'wheee': 'wˈiː',
 }
@@ -42,6 +42,7 @@ SOLO = {  # từ chức năng đứng một mình (thẻ từ, câu một chữ)
     'go': 'ɡˈO', 'up': 'ˈʌp', 'on': 'ˈɔn', 'she': 'ʃˈi', "i'll": 'ˈIl', "we'll": 'wˈil', "she'll": 'ʃˈil', 'near': 'nˈɪɹ',
     'the': 'ðˈə', 'what': 'wˈʌt', 'not': 'nˈɑt', 'they': 'ðˈA', 'me': 'mˈi', 'why': 'wˈI', 'where': 'wˈɛɹ',
 }
+VIET = {'Cảm ơn': 'kˈɑm ˈʌn', 'bạn thân': 'bˈɑn tˈʌn', 'Ộp': 'ˈOp'}   # tiếng Việt còn dấu trong truyện
 PHRASE = [(r'^get up(?=\.?$)', 'get [up](/ˈʌp/)'), (r'\bAnd you(?=\?)', 'And [you](/jˈu/)'), (r'\bMe(?=!)', '[Me](/mˈi/)')]
 KEEP_CAPS = {'OK', 'ROAR', 'I'}
 UNIT = {'cm': 'centimetre', 'mm': 'millimetre', 'dm': 'decimetre', 'km': 'kilometre', 'm': 'metre',
@@ -58,6 +59,10 @@ def normalize(text, voice=None):
     def stash(m):  # giữ nguyên phần [..](/../) đã ép âm
         keep.append(m.group(0)); return f'\x00{len(keep) - 1}\x00'
     t = re.sub(r'\[[^\]]+\]\(/[^)]+/\)', stash, text)
+    for k, v in VIET.items():
+        t = t.replace(k, stash_ph(k, v, keep)) if k in t else t
+    t = re.sub(r'\S*[ĂăĐđƠơƯưẠ-ỹ]\S*', lambda m: ''.join(c for c in unicodedata.normalize('NFD', m.group(0).replace('đ', 'd').replace('Đ', 'D'))
+               if not unicodedata.combining(c)), t)   # Tư → Tu (máy gặp chữ có dấu thì đọc "letter one E…")
     while re.search(r'(?<=\d) (?=\d{3}\b)', t):          # 45 300 → 45300 (cách nhóm số kiểu Việt)
         t = re.sub(r'(?<=\d) (?=\d{3}\b)', '', t)
     def thousands(m):  # 1500 → "1 thousand 500" (máy hay đọc "fifteen hundred"); năm 1900–2099 giữ nguyên

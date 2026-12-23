@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        job: ['tmp/final.py words 0/4', 'tmp/final.py words 1/4', 'tmp/final.py words 2/4', 'tmp/final.py words 3/4']
+        job: ['tts.py', 'tmp/final.py phr 0/12', 'tmp/final.py phr 1/12', 'tmp/final.py phr 2/12', 'tmp/final.py phr 3/12', 'tmp/final.py phr 4/12', 'tmp/final.py phr 5/12', 'tmp/final.py phr 6/12', 'tmp/final.py phr 7/12', 'tmp/final.py phr 8/12', 'tmp/final.py phr 9/12', 'tmp/final.py phr 10/12', 'tmp/final.py phr 11/12']
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with: { ref: claude/project-thread-smppe6 }
@@ -24,7 +24,7 @@ jobs:
       - env: { QA_MINUTES: '65', JOB: '${{ matrix.job }}' }
         run: |
           mkdir -p tools/tmp/out; set -o pipefail
-          timeout 75m python tools/$JOB 2>&1 | tee "tools/tmp/out/log-${JOB//[^a-z0-9]/_}.txt"
+          { timeout 75m python tools/$JOB && if [ "$JOB" = tts.py ]; then timeout 60m python tools/qa/words.py fix; fi; } 2>&1 | tee "tools/tmp/out/log-${JOB//[^a-z0-9]/_}.txt"
       - if: always()
         run: |
           git config user.name "VietKids English TTS"; git config user.email "actions@users.noreply.github.com"

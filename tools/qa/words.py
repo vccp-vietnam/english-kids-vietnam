@@ -175,6 +175,9 @@ def judge(ear, wh, path, t):
     return ['ok' if ok and good or m >= 1.5 else 'doubt', word, m, '' if m >= 0 else err, ear.free(lp), got]
 
 
+TAILS = [('ɹ', 'ɹɚə'), ('ɚ', 'ɹɚə'), ('ə', 'əɚɹ'), ('n̩', 'n'), ('ɑ̃', 'n')]   # âm cuối tự nó đã có âm này: "hair", "Mia", "kitten"
+
+
 def want_phrase(ear, t):
     out = []
     for seg in re.split(r'(\[[^\]]+\]\(/[^)]+/\))', normalize(t['text'].replace('\n', ' '), t['voice'])):
@@ -191,7 +194,7 @@ def judge_phrase(ear, wh, path, t):
     for p in PHONES:
         if p in ear.v and not same(p, w[0]):
             cand += [([p] + w, f'chen {p}@đầu'), ([p] + w[1:], f'thay {w[0]}→{p}@đầu')]
-        if p in ear.v and not same(p, w[-1]):
+        if p in ear.v and not same(p, w[-1]) and not any(x in w[-1] and p in q for x, q in TAILS):
             cand.append((w + [p], f'chen {p}@cuối'))
     cand += [(['ð', 'ə'] + w, 'chen ðə@đầu')]
     n, ids = lp.shape[0], [[ear.v[p] for p in c] for c, _ in cand]
