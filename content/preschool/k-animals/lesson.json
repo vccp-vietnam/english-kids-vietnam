@@ -16,7 +16,7 @@
      "type": "flashcard",
      "word": "cat",
      "vi": "con mèo",
-     "img": "🐱",
+     "img": "img/e-1f431.webp",
      "audio": "audio/w-cat.mp3"
     },
     {
@@ -24,7 +24,7 @@
      "type": "flashcard",
      "word": "dog",
      "vi": "con chó",
-     "img": "🐶",
+     "img": "img/e-1f436.webp",
      "audio": "audio/w-dog.mp3"
     },
     {
@@ -32,7 +32,7 @@
      "type": "flashcard",
      "word": "bird",
      "vi": "con chim",
-     "img": "🐦",
+     "img": "img/e-1f426.webp",
      "audio": "audio/w-bird.mp3"
     },
     {
@@ -40,7 +40,7 @@
      "type": "flashcard",
      "word": "fish",
      "vi": "con cá",
-     "img": "🐟",
+     "img": "img/e-1f41f.webp",
      "audio": "audio/w-fish.mp3"
     },
     {
@@ -48,7 +48,7 @@
      "type": "flashcard",
      "word": "duck",
      "vi": "con vịt",
-     "img": "🦆",
+     "img": "img/e-1f986.webp",
      "audio": "audio/w-duck.mp3"
     },
     {
@@ -56,7 +56,7 @@
      "type": "flashcard",
      "word": "chicken",
      "vi": "con gà",
-     "img": "🐔",
+     "img": "img/e-1f414.webp",
      "audio": "audio/w-chicken.mp3"
     },
     {
@@ -64,7 +64,7 @@
      "type": "flashcard",
      "word": "cow",
      "vi": "con bò",
-     "img": "🐄",
+     "img": "img/e-1f404.webp",
      "audio": "audio/w-cow.mp3"
     },
     {
@@ -72,7 +72,7 @@
      "type": "flashcard",
      "word": "pig",
      "vi": "con lợn",
-     "img": "🐷",
+     "img": "img/e-1f437.webp",
      "audio": "audio/w-pig.mp3"
     }
    ]
@@ -88,7 +88,7 @@
      "prompt": "Say it!",
      "say": "A cat.",
      "audio": "audio/s-cat.mp3",
-     "img": "🐱"
+     "img": "img/e-1f431.webp"
     },
     {
      "id": "sp-dog",
@@ -96,7 +96,7 @@
      "prompt": "Say it!",
      "say": "A dog.",
      "audio": "audio/s-dog.mp3",
-     "img": "🐶"
+     "img": "img/e-1f436.webp"
     },
     {
      "id": "sp-duck",
@@ -104,7 +104,7 @@
      "prompt": "Say it!",
      "say": "A duck.",
      "audio": "audio/s-duck.mp3",
-     "img": "🦆"
+     "img": "img/e-1f986.webp"
     },
     {
      "id": "sp-cow",
@@ -112,7 +112,7 @@
      "prompt": "Say it!",
      "say": "A cow.",
      "audio": "audio/s-cow.mp3",
-     "img": "🐄"
+     "img": "img/e-1f404.webp"
     },
     {
      "id": "sp-snd",
@@ -169,13 +169,13 @@
      "audio": "audio/w-dog.mp3",
      "choices": [
       {
-       "img": "🐶"
+       "img": "img/e-1f436.webp"
       },
       {
-       "img": "🐱"
+       "img": "img/e-1f431.webp"
       },
       {
-       "img": "🐟"
+       "img": "img/e-1f41f.webp"
       }
      ],
      "answer": 0
@@ -188,13 +188,13 @@
      "audio": "audio/q-cow.mp3",
      "choices": [
       {
-       "img": "🐷"
+       "img": "img/e-1f437.webp"
       },
       {
-       "img": "🐄"
+       "img": "img/e-1f404.webp"
       },
       {
-       "img": "🐔"
+       "img": "img/e-1f414.webp"
       }
      ],
      "answer": 1
@@ -205,10 +205,10 @@
      "audio": "audio/w-duck.mp3",
      "choices": [
       {
-       "img": "🐦"
+       "img": "img/e-1f426.webp"
       },
       {
-       "img": "🦆"
+       "img": "img/e-1f986.webp"
       }
      ],
      "answer": 1
@@ -220,19 +220,19 @@
      "pairs": [
       {
        "left": {
-        "img": "🐱"
+        "img": "img/e-1f431.webp"
        },
        "right": "cat"
       },
       {
        "left": {
-        "img": "🐷"
+        "img": "img/e-1f437.webp"
        },
        "right": "pig"
       },
       {
        "left": {
-        "img": "🐦"
+        "img": "img/e-1f426.webp"
        },
        "right": "bird"
       }
@@ -244,7 +244,7 @@
      "prompt": "How many ducks?",
      "promptVi": "Có mấy con vịt?",
      "audio": "audio/q-count-ducks.mp3",
-     "thing": "🦆",
+     "thing": "img/e-1f986.webp",
      "n": 4,
      "choices": [
       3,
@@ -264,19 +264,19 @@
      ],
      "items": [
       {
-       "img": "🐄",
+       "img": "img/e-1f404.webp",
        "bin": 0
       },
       {
-       "img": "🐟",
+       "img": "img/e-1f41f.webp",
        "bin": 1
       },
       {
-       "img": "🐷",
+       "img": "img/e-1f437.webp",
        "bin": 0
       },
       {
-       "img": "🐳",
+       "img": "img/e-1f433.webp",
        "bin": 1
       }
      ]
