@@ -1,5 +1,9 @@
 # Có gì mới
 
+## 23/12 — Gỡ 133 tranh bài học vẽ sai, sửa 9 tranh lệch câu
+- Soát từng tranh bài tiếng Anh lớp 1–5 với câu đi kèm: 133 tranh sai vật, sai số lượng hoặc có chữ giả được đổi tạm về hình biểu tượng cũ. Sẽ vẽ lại và đưa trở lại sau khi soát đạt.
+- Unit 14 lớp 1 (Cửa hàng đồ chơi): 9 tranh bị gắn lệch một câu, đã gắn lại đúng.
+
 ## 23/12 — Thư viện truyện có tranh màu nước từng trang
 - 372 truyện có tranh vẽ riêng cho từng trang (2.311 tranh), thay cảnh ghép từ biểu tượng. Còn vài tranh có chữ giả nhỏ, sẽ vẽ lại dần.
 - Bản thử dùng chung các gói giống bản chính để trang đăng nhẹ hơn (dưới 1 GB).
