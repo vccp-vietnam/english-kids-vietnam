@@ -1,5 +1,10 @@
 # Có gì mới
 
+## 23/12 — Tranh vẽ lại đúng lời, hình vật, tên em bé Việt
+- Soát từng tranh bài và truyện với câu đi kèm (hai lượt, có kiểm lại tranh vẽ mới). Tranh sai vật, sai số, có chữ giả được vẽ lại; tranh bài học đã đủ trở lại, 11 trang truyện chưa vẽ đúng được thì dùng cảnh biểu tượng.
+- Hình vật màu nước thay biểu tượng ở Mầm non, Toán và từ vựng (bỏ 11 hình không rõ).
+- Các câu có hình em bé không còn tên Pu và Lucky mà dùng tên em bé Việt (Nam, Mai, Phong, Quân, Hoa, Vy, Lan…); giọng đọc đã đọc lại.
+
 ## 23/12 — Gỡ 133 tranh bài học vẽ sai, sửa 9 tranh lệch câu
 - Soát từng tranh bài tiếng Anh lớp 1–5 với câu đi kèm: 133 tranh sai vật, sai số lượng hoặc có chữ giả được đổi tạm về hình biểu tượng cũ. Sẽ vẽ lại và đưa trở lại sau khi soát đạt.
 - Unit 14 lớp 1 (Cửa hàng đồ chơi): 9 tranh bị gắn lệch một câu, đã gắn lại đúng.
