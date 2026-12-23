@@ -178,6 +178,22 @@ def cut_reader_heads():
     json.dump(rec, open(FIXED, 'w', encoding='utf-8'), indent=1, sort_keys=True)
 
 
+COMPOSE = {'ph-ant-pan/audio/l01.mp3': 'pit', 'ph-ant-pan/audio/l02.mp3': 'pin'}  # "The <từ>." máy đọc hỏng 3 lần → ghép từ file đã đạt
+
+
+def compose_readers():
+    """l01 = w-the (ph-1) + 60 ms lặng + w-<từ> của chính truyện; lặng đầu 0,2 s, đuôi 0,8 s như các câu máy đọc. Ghép lại từ nguồn nên chạy lại cho cùng kết quả."""
+    core = lambda x: x[np.where(np.abs(x) > 0.02 * float(np.abs(x).max()))[0][[0, -1]][0]:np.where(np.abs(x) > 0.02 * float(np.abs(x).max()))[0][-1] + 1]
+    the = core(load(os.path.join(ROOT, 'ph-1', 'audio', 'w-the.mp3')))
+    for k, w in COMPOSE.items():
+        d = os.path.join(ROOT, '..', 'library', k.split('/')[0], 'audio')
+        word = core(load(os.path.join(d, f'w-{w}.mp3')))
+        word = word * (0.89 * rms(the) / rms(word))  # từ thứ hai nhỏ hơn "the" ~1 dB
+        z = lambda t: np.zeros(int(t * SR), dtype=np.float32)
+        y = np.concatenate([z(0.2), the, z(0.06), word.astype(np.float32), z(0.8)])
+        save(fade(y, 0.004, 0.02), os.path.join(ROOT, '..', 'library', k))
+
+
 def normalize_words(target=0.1):
     """Từ mẫu và câu nhắc do máy đọc to hơn âm cắt 4–7 dB: đưa về cùng mức (rms cả file ≈ -20 dB) để nghe nối nhau không chênh. Làm lặp lại được."""
     for f in sorted(os.listdir(AUD)):
@@ -477,7 +493,7 @@ def main(stage=1):
         save(x, os.path.join(AUD, f'b-{b["w"]}.mp3'))
         b['t'] = t
     json.dump(lesson, open(lesson_f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    if stage == 5: trim_readers(); cut_reader_heads()
+    if stage == 5: trim_readers(); cut_reader_heads(); compose_readers()
     trim_silence()
     rec = fix_tricky()
     normalize_words()
