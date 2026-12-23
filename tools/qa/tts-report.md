@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 26505 file, 274 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 26505 file, 275 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -147,7 +147,6 @@
 | 0.52 | content/english/g4-u6-school-facilities/audio/d4.mp3 | yes there is every computer is new | yes there is |
 | 0.53 | content/english/g5-u15-our-health/audio/d2.mp3 | i have a headache and a sore throat | i have a toothache |
 | 0.54 | content/english/g3-u20-at-the-zoo/audio/d6.mp3 | it's a zebra it's running | it's dancing |
-| 0.55 | content/library/ph-ant-pan/audio/l01.mp3 | a pit | up hit |
 | 0.55 | content/library/red-hen/audio/w-seeds.mp3 | seeds | see ya |
 | 0.55 | content/library/vn-betel/audio/w-areca.mp3 | areca | eureka |
 | 0.55 | content/english/g5-u15-our-health/audio/s2.mp3 | i have sore eyes and a cold | i have a sore throat |
@@ -242,6 +241,8 @@
 | 0.70 | content/library/vn-ly-ong-trong/audio/q1.mp3 | what could do | what could leongchong do |
 | 0.70 | content/library/jungle-book/audio/q1.mp3 | who saved baby from | who saved baby mowgli from sharecon |
 | 0.71 | content/english/g5-u14-staying-healthy/audio/d1.mp3 | you look strong pu what do you do to stay healthy | what do you do to stay healthy lucky |
+| 0.71 | content/library/ph-ant-pan/audio/l01.mp3 | the pit | with a pit |
+| 0.71 | content/library/ph-ant-pan/audio/l02.mp3 | the pin | with a pin |
 | 0.71 | content/library/k-bubbles/audio/l05.mp3 | the dog jumps pop pop pop | the dog jumps and pop and pop and pop |
 | 0.71 | content/library/vn-tich-chu/audio/title.mp3 | and grandma | tic choo and grandma |
 | 0.71 | content/english/g2-u12-cafe/audio/ps-table.mp3 | table | hey hey say table |

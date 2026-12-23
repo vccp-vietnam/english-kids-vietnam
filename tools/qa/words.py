@@ -257,7 +257,7 @@ def fix(part='0/1'):
             test = judge_phrase if phrases else judge
             good = lambda r: r[0] == 'ok' and (phrases or r[2] >= 1)
             best, how = test(ear, wh, files[0], t), 'cũ'
-            if not good(best) and not (phrases and '/phonics/' in files[0]):   # câu trong gói phonics đã cắt, nối tay: chỉ chấm, không đọc đè
+            if not good(best) and not (phrases and re.search('/phonics/|/ph-', files[0])):   # câu trong gói, sách phonics đã cắt, nối tay: chỉ chấm, không đọc đè
                 if pipe is None:
                     from kokoro import KPipeline
                     pipe = KPipeline(lang_code='a')
@@ -293,7 +293,8 @@ def check():
     for phrases, store in ((False, OUT), (True, PHRASES)):
         d, all_jobs = json.load(open(store, encoding='utf-8')), jobs(phrases=phrases)
         left += sum(k not in d for k in all_jobs)
-        bad += [f'{k} {d[k][1]}: máy nghe "{d[k][5]}" / {d[k][3]} ({fs[0]})' for k, (_, fs) in all_jobs.items() if k in d and d[k][0] != 'ok' and k not in reviewed]
+        bad += [f'{k} {d[k][1]}: máy nghe "{d[k][5]}" / {d[k][3]} ({fs[0]})' for k, (_, fs) in all_jobs.items() if k in d and d[k][0] != 'ok' and k not in reviewed
+                and not (phrases and (d[k][2] >= -1 or d[k][4] >= 0.9))]   # câu: chỉ chặn khi cả hai máy cùng nghi (tên riêng Việt Whisper hay viết khác)
     print(left, 'chưa chấm,', len(bad), 'nghi ngờ chưa xét')
     print('\n'.join(bad))
     sys.exit(1 if bad else 0)

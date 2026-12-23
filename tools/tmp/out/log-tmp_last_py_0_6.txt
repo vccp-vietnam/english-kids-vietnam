@@ -1,19 +1,0 @@
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 33541.14it/s]
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 21968.12it/s]
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  warnings.warn(
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-Collecting en-core-web-sm==3.8.0
-  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 31.1 MB/s  0:00:00
-Installing collected packages: en-core-web-sm
-Successfully installed en-core-web-sm-3.8.0
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-[38;5;2m✔ Download and installation successful[0m
-You can now load the package via spacy.load('en_core_web_sm')
-["Snack time! Bread and milk.", ["content/english/g1-u1-school-playground/audio/d13.mp3"], 7.74, 9.7, ["ok", "Snack time! Bread and milk.", 1.03, "", 1.0, "snack time bread and milk"], ["ok", "Snack time! Bread and milk.", 2.77, "", 1.0, "snack time bread and milk"], "Now listen... +0.00"]
-["Is Teachers' Day on the twentieth of November?", ["content/english/g5-u13-special-days/audio/d8.mp3"], 4.98, 6.48, ["doubt", "Is Teachers' Day on the twentieth of November?", -1.96, "chen h@đầu", 0.978, "is teacher's day on the twentieth of november"], ["doubt", "Is Teachers' Day on the twentieth of November?", -1.26, "chen h@đầu", 0.978, "is teacher's day on the twentieth of november"], "Now listen... +0.00"]
-["In 1609, Galileo heard about a new Dutch invention that made far things look close.", ["content/library/pp-galileo/audio/l04.mp3"], 7.38, 7.92, ["ok", "In 1609, Galileo heard about a new Dutch invention that made far things look clo", -0.98, "thay ɪ→n@đầu", 1.0, "in one thousand six hundred and nine galileo heard about a new dutch invention t"], ["ok", "In 1609, Galileo heard about a new Dutch invention that made far things look clo", -0.8, "thay ɪ→j@đầu", 1.0, "in one thousand six hundred and nine galileo heard about a new dutch invention t"], "Now listen... +0.00"]
-["Line up the decimal points. It's 3.8.", ["content/math/m-g5-decimal-operations/audio/d2.mp3"], 5.27, 8.44, ["doubt", "Line up the decimal points. It's 3.8.", -1.26, "chen eɪ@cuối", 1.0, "line up the decimal points it's three point eight"], ["ok", "Line up the decimal points. It's 3.8.", 0.75, "", 1.0, "line up the decimal points it's three point eight"], "Okay. +0.00"]

@@ -55,10 +55,14 @@ def to_43(img):
 
 REDO = 'tools/art/redo.txt'
 redo = set(open(REDO).read().split()) if os.path.exists(REDO) else set()
+SHARD = os.environ.get('SHARD')
+si, sn = (int(x) for x in SHARD.split('/')) if SHARD else (0, 1)
 fail = 0
 made = 0
 LIMIT = int(os.environ.get('PICS_MAX', '100000'))
 for n, p in enumerate(cfg['pics']):
+    if n % sn != si:
+        continue
     path = os.path.join(p.get('dir', cfg['dir']), p['file'])
     os.makedirs(os.path.dirname(path), exist_ok=True)
     if os.path.exists(path) and p['file'] not in force and path not in redo:
@@ -80,6 +84,6 @@ for n, p in enumerate(cfg['pics']):
         fail += 1
         print('KHÔNG VẼ ĐƯỢC', path, '|', p['prompt'], '|', str(e)[:200])
     time.sleep(3)
-if os.path.exists(REDO):
+if os.path.exists(REDO) and not SHARD:
     open(REDO, 'w').write('\n'.join(sorted(redo)) + ('\n' if redo else ''))
 sys.exit(1 if fail else 0)

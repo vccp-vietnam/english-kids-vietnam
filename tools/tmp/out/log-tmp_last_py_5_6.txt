@@ -1,18 +1,0 @@
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 20608.68it/s]
-Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 25176.39it/s]
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  warnings.warn(
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-Collecting en-core-web-sm==3.8.0
-  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 41.6 MB/s  0:00:00
-Installing collected packages: en-core-web-sm
-Successfully installed en-core-web-sm-3.8.0
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-[38;5;2m✔ Download and installation successful[0m
-You can now load the package via spacy.load('en_core_web_sm')
-["I'll visit my relatives, Lan.", ["content/english/g5-u12-tet-holiday/audio/n2.mp3"], 5.05, 6.46, ["ok", "I'll visit my relatives, Lan.", -0.78, "thay aɪ→ɑː@đầu", 0.964, "i'll visit my relative's land"], ["doubt", "I'll visit my relatives, Lan.", -2.4, "chen d@cuối", 0.982, "i'll visit my relative's lan"], "Look at this. +0.00"]
-["Shh! An walks into the forest.", ["content/library/n-forest/audio/l01.mp3"], 6.83, 9.06, ["ok", "Shh! An walks into the forest.", 1.44, "", 0.933, "shishi and walks into the forest"], ["ok", "Shh! An walks into the forest.", 0.42, "", 0.906, "and walks into the forest"], "Look at this. +0.00"]
-["in all add", ["content/math/m-g1-word-problems/audio/q-fi-1.mp3"], 6.87, 7.78, ["doubt", "in all add", 2.55, "", 0.778, "and i'll add"], ["doubt", "in all add", 3.33, "", 0.778, "and i'll add"], "Now listen... +0.00"]
