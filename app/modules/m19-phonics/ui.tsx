@@ -44,12 +44,13 @@ export function PhonicsCorner(props: { child: Child; onBack: () => void; onOpen:
       <div class="play-top"><button class="xbtn" aria-label="Về bản đồ" onClick={props.onBack}>←</button><h2>🔤 Letters & Sounds</h2></div>
       {STAGES.map((s) => {
         const d = s.pack ? ds[s.pack] : undefined;
-        const open = !!d; // Góc chữ cái mở hết các chặng để bé tập tự do; thứ tự âm chỉ áp cho phần khởi động hằng ngày
+        const open = !!s.pack; // Góc chữ cái mở hết các chặng để bé tập tự do; thứ tự âm chỉ áp cho phần khởi động hằng ngày
         return (
           <div class={'stage glass' + (open ? '' : ' lock')} key={s.n}>
             <div><b>{s.vi}</b> {!s.pack && <small>🔒 sắp có</small>}</div>
             <div class="sounds">{s.sounds}</div>
-            {open && (
+            {open && !d && <div class="sounds">…</div>}
+            {open && d && (
               <>
                 <div class="letters">
                   {d!.lesson.letters.map((l) => (
