@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import * as Audio from '../m02-audio';
 import { chantLineAt } from './player-util';
 import { ChantPics, MindMapView, Img, chantImages, sayAlong } from './lively';
-import { PhonicsStep } from '../m19-phonics';
+import { PhonicsStep, SoundWordView, SOUND_WORDS } from '../m19-phonics';
 import { isOn } from '../../core/flags';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
 import { Runner, finishLesson, saveStep, getProgress, summarize, type ActivityResult, type Media } from '../m06-games';
@@ -140,8 +140,11 @@ function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Me
   const isMind = s.kind === 'vocab' && (p.lesson.words?.length ?? 0) >= 3;
   const [stage, setStage] = useState<'intro' | 'acts'>(s.chant || s.dialogue || s.story || isMind ? 'intro' : 'acts');
   const [extra, setExtra] = useState<any[]>([]);
+  const sw = s.kind === 'vocab' && isOn('soundWords') ? SOUND_WORDS[p.lesson.id] : undefined; // mẫu: âm trong từ của bài
+  const [swDone, setSwDone] = useState(false);
   const acts = [...extra, ...(s.activities ?? [])];
   const finish = (r: ActivityResult[], score: number) => p.onFinish(r, score);
+  if (sw && !swDone) return <SoundWordView def={sw} resolveWord={(m) => p.resolve(m)} onExit={p.onExit} onDone={() => setSwDone(true)} />;
   if (stage === 'intro') {
     if (s.chant) return <ChantView chant={s.chant} words={p.lesson.words} resolve={p.resolve} onExit={p.onExit} onDone={() => { const sa = sayAlong(s.chant!.lines, 'c', 3, chantImages(s.chant!, p.lesson.words)); if (!acts.length && sa.length) setExtra(sa); acts.length || sa.length ? setStage('acts') : finish([], 1); }} />;
     if (s.dialogue) return <DialogueView lines={s.dialogue} scene={s.scene} resolve={p.resolve} onExit={p.onExit} onRole={(r) => { setExtra(rolePlay(s.dialogue!, r)); setStage('acts'); }} />;

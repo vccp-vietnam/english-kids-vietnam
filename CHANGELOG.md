@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 23/12 — Phonics trong bài học: mẫu "pan" (chỉ bản thử)
+- Bài lớp 1 "In the shop", bước Words: trước khi xem từ, bé hát bật môi /p/, chạm từng chữ p-a-n nghe âm, rồi trượt ngón tay để ghép thành "pan". Có cờ `soundWords` (bản chính tắt).
+
 ## 23/12 — Phonics: mở hết các chặng ở màn Âm chữ
 - Màn Âm chữ (Góc chữ cái) mở cả 5 chặng để bé tập tự do, không cần đạt sao. Phần khởi động hằng ngày vẫn đi theo thứ tự âm.
 - Bài kiểm tra cuối chặng đạt từ 2 sao ở bất kỳ chỗ nào đều tính là đã qua chặng (trước đây chỉ tính khi làm trong khởi động), kể cả sao đã có từ trước.

@@ -1,0 +1,102 @@
+/**
+ * Âm trong từ của bài (mẫu "pan", Unit lớp 1 "In the shop"): 3 màn ngắn đặt đầu bước Words.
+ * 1) môi bật /p/ + động tác tay  2) chạm từng chữ nghe âm  3) trượt ngón tay dưới 3 chữ để ghép thành từ.
+ * Âm lấy từ gói ph-1 (đã cắt sạch, đã kiểm); tiếng cả từ lấy từ gói của bài.
+ */
+import { useEffect, useRef, useState } from 'preact/hooks';
+import * as Audio from '../m02-audio';
+import { loadPhonics } from './ui';
+import './phonics.css';
+
+export interface SoundWordDef { word: string; letters: string[]; lead: string; viLead: string }
+/** Bài nào có mẫu này (khóa = id bài học). */
+export const SOUND_WORDS: Record<string, SoundWordDef> = {
+  'g1-u9': { word: 'pan', letters: ['p', 'a', 'n'], lead: 'p', viLead: 'Chụm môi, bật thật nhẹ /p/, xòe tay như bong bóng vỡ!' },
+};
+
+/** Cái chảo vẽ rõ: thân tròn, lòng chảo, cán dài, lỗ treo. */
+export function PanArt(p: { size?: number }) {
+  return (
+    <svg viewBox="0 0 240 150" width={p.size ?? 220} role="img" aria-label="pan">
+      <rect x="130" y="62" width="104" height="26" rx="13" fill="#7b4a2a" />
+      <circle cx="222" cy="75" r="4" fill="#d9b38c" />
+      <ellipse cx="96" cy="78" rx="88" ry="62" fill="#2b2f36" />
+      <ellipse cx="96" cy="74" rx="74" ry="50" fill="#4b525c" />
+      <ellipse cx="96" cy="74" rx="56" ry="36" fill="#3a4049" />
+      <ellipse cx="74" cy="58" rx="22" ry="8" fill="#fff" opacity=".18" transform="rotate(-18 74 58)" />
+    </svg>
+  );
+}
+
+const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+export function SoundWordView(p: { def: SoundWordDef; resolveWord: (m: string) => string; onDone: () => void; onExit: () => void }) {
+  const { def } = p;
+  const [rs, setRs] = useState<((m: string) => string) | null>(null);
+  const [step, setStep] = useState<0 | 1 | 2>(0);
+  const [lit, setLit] = useState(-1);
+  const [tapped, setTapped] = useState<number[]>([]);
+  const [pop, setPop] = useState(0);
+  const [reach, setReach] = useState(-1);
+  const [whole, setWhole] = useState(false);
+  const run = useRef(0);
+  const row = useRef<HTMLDivElement>(null);
+  const snd = (l: string) => { if (rs) return Audio.playClip(rs(`audio/s-${l}.mp3`)).catch(() => {}); };
+  const sayWord = () => Audio.playClip(p.resolveWord(`audio/w-${def.word}.mp3`)).catch(() => {});
+  useEffect(() => { loadPhonics('ph-1').then((d) => setRs(() => d.resolve), () => setRs(null)); return () => { run.current++; Audio.stopClip(); }; }, []);
+  const song = async () => {
+    const id = ++run.current;
+    for (let i = 0; i < 3 && run.current === id; i++) { setPop((n) => n + 1); await snd(def.lead); await wait(450); }
+    if (run.current === id) { await wait(200); await sayWord(); }
+  };
+  useEffect(() => { if (rs && step === 0) song(); }, [rs, step]);
+  const tap = (i: number) => { setLit(i); snd(def.letters[i]); setTapped((t) => (t.includes(i) ? t : [...t, i])); setTimeout(() => setLit(-1), 500); };
+  const reachTo = (i: number) => {
+    if (i <= reach) return;
+    setReach(i); setLit(i); snd(def.letters[i]);
+    if (i === def.letters.length - 1) setTimeout(async () => { setLit(-1); setWhole(true); await sayWord(); }, 650);
+  };
+  const onMove = (e: PointerEvent) => {
+    if (!(e.buttons || e.pointerType === 'touch') || whole) return;
+    const el = document.elementFromPoint(e.clientX, e.clientY) as HTMLElement | null;
+    const i = el?.dataset?.i;
+    if (i !== undefined) reachTo(Number(i));
+  };
+  const auto = async () => { for (let i = 0; i < def.letters.length; i++) { reachTo(i); await wait(900); } };
+  const bar = (n: number) => <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><div class="pbar"><i style={{ width: `${n}%` }} /></div></div>;
+  if (step === 0)
+    return (
+      <div class="ph sw">
+        {bar(20)}
+        <div class="sw-mouth" key={pop}><span class="sw-lips">👄</span><span class="sw-puff">💨</span></div>
+        <div class="sw-big">/{def.lead}/ /{def.lead}/ /{def.lead}/</div>
+        <div class="sw-tip">🙌 {def.viLead}</div>
+        <div class="row" style={{ justifyContent: 'center' }}>
+          <button class="btn" onClick={song}>🔁 Again</button>
+          <button class="btn lime" onClick={() => { run.current++; Audio.stopClip(); setStep(1); }}>Next ➜</button>
+        </div>
+      </div>
+    );
+  if (step === 1)
+    return (
+      <div class="ph sw">
+        {bar(55)}
+        <div class="sw-pic"><PanArt /></div>
+        <div class="sw-tip">👆 Touch each letter. Chạm từng chữ để nghe âm.</div>
+        <div class="tiles">{def.letters.map((c, i) => <button key={i} class={'tile' + (lit === i ? ' lit' : '')} data-i={i} onClick={() => tap(i)}>{c}</button>)}</div>
+        {tapped.length === def.letters.length ? <button class="btn lime wide" onClick={() => { Audio.sfx('sao'); setStep(2); }}>Next ➜</button> : <p class="sw-tip">{tapped.length}/{def.letters.length}</p>}
+      </div>
+    );
+  return (
+    <div class="ph sw">
+      {bar(85)}
+      <div class="sw-pic" style={{ opacity: whole ? 1 : 0.25 }} onClick={whole ? sayWord : undefined}><PanArt /></div>
+      <div class="sw-tip">{whole ? `${def.word}!` : '👉 Slide your finger under the letters. Trượt ngón tay dưới các chữ.'}</div>
+      <div class={'tiles sw-slide' + (whole ? ' merged' : '')} ref={row} onPointerMove={onMove} onPointerDown={onMove}>
+        {def.letters.map((c, i) => <button key={i} class={'tile' + (lit === i || (whole && true) ? ' lit' : '')} data-i={i} style={{ touchAction: 'none' }}>{c}</button>)}
+      </div>
+      {!whole && <button class="btn" onClick={auto}>▶ Show me</button>}
+      {whole && <div class="row" style={{ justifyContent: 'center' }}><button class="btn" onClick={() => { setWhole(false); setReach(-1); }}>🔁 Again</button><button class="btn lime" onClick={() => { Audio.sfx('sao'); p.onDone(); }}>Next ➜</button></div>}
+    </div>
+  );
+}

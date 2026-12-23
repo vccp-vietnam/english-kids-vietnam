@@ -128,3 +128,16 @@ describe('M19 Chữ hoa và ôn từ khó', () => {
     expect(trickyReview({ tricky: all, learnedTricky: [], st: { box: {} } as any }, 2)).toEqual([]);
   });
 });
+
+describe('âm trong từ của bài (mẫu pan)', () => {
+  it('chữ của từ đều có file âm trong gói ph-1 và từ có tiếng trong gói bài', async () => {
+    const { SOUND_WORDS } = await import('../app/modules/m19-phonics/soundword');
+    const fs = await import('node:fs');
+    for (const [lesson, d] of Object.entries(SOUND_WORDS)) {
+      expect(d.letters.join('')).toBe(d.word);
+      for (const l of [...d.letters, d.lead]) expect(fs.existsSync(`content/phonics/ph-1/audio/s-${l}.mp3`), `s-${l}`).toBe(true);
+      const dir = fs.readdirSync('content/english').find((x) => x.startsWith(lesson + '-'))!;
+      expect(fs.existsSync(`content/english/${dir}/audio/w-${d.word}.mp3`)).toBe(true);
+    }
+  });
+});

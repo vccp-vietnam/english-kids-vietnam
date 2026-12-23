@@ -22,3 +22,16 @@
 .trace .ink { fill: none; stroke: var(--lime); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
 .trace .pen { fill: var(--star); filter: drop-shadow(0 0 4px var(--star)); }
 .trace-row { display: flex; justify-content: center; gap: 12px; margin-top: 10px; }
+
+/* Âm trong từ của bài (soundword.tsx) */
+.ph.sw { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; min-height: 80vh; }
+.sw-mouth { font-size: 96px; line-height: 1; display: flex; align-items: center; min-height: 110px; }
+.sw-lips { display: inline-block; animation: sw-pop .45s ease-out; }
+.sw-puff { font-size: 56px; animation: sw-puff .6s ease-out both; }
+.sw-big { font: 800 44px/1.1 var(--font-title); color: var(--glow-ink); text-align: center; }
+.sw-tip { font-size: 16px; text-align: center; color: var(--text); padding: 0 12px; }
+.sw-pic { display: flex; justify-content: center; margin: 8px 0; transition: opacity .3s; }
+.sw-slide { touch-action: none; padding: 10px; }
+@keyframes sw-pop { 0% { transform: scale(1); } 35% { transform: scale(.55, .8); } 70% { transform: scale(1.25); } 100% { transform: scale(1); } }
+@keyframes sw-puff { 0% { opacity: 0; transform: translateX(-10px) scale(.5); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateX(18px) scale(1.2); } }
+@media (prefers-reduced-motion: reduce) { .sw-lips, .sw-puff { animation: none; } }

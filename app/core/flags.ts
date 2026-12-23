@@ -24,6 +24,7 @@ export const FLAGS = {
   step8: { on: true, label: 'Trò Tìm hình (Unit lớp 1–5, rương ôn tập, Sổ từ)' },
   mia2: { on: true, label: 'Thầy Mía 2.0 chạy trong máy (lớp 5 Unit 4)' },
   exam: { on: true, label: 'Bài kiểm tra 4 kỹ năng lớp 2–5' },
+  soundWords: { on: false, betaOn: true, label: 'Âm trong từ của bài (mẫu "pan", lớp 1 In the shop)' },
   grammar: { on: true, label: 'Bước Ngữ pháp lớp 4–5' },
 } satisfies Record<string, FlagDef>;
 
