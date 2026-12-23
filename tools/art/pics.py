@@ -51,7 +51,7 @@ def to_43(img):
     if nh < h:
         top = (h - nh) // 2
         img = img.crop((0, top, w, top + nh))
-    return img.resize((1024, 768))
+    return img.resize((640, 480))
 
 REDO = 'tools/art/redo.txt'
 redo = set(open(REDO).read().split()) if os.path.exists(REDO) else set()
