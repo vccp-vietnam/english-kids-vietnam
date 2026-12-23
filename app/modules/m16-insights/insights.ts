@@ -6,13 +6,13 @@
  * - Không gửi tên, ngày sinh, giọng nói, chữ con gõ. Máy và con chỉ là mã ngẫu nhiên (inst, c1, c2…).
  * - Chỉ gửi: bài nào mở/xong, điểm, số phút, chỗ con bỏ cuộc, loại máy, phiên bản app.
  * - Góp ý chỉ gửi khi bố mẹ tự bấm Gửi (có thể để lại liên hệ nếu muốn được trả lời).
- * Dữ liệu đổ về Google Sheets của chủ app qua Google Apps Script (xem tools/insights/Code.gs).
+ * Dữ liệu đổ về kho riêng của chủ app trên Cloudflare (xem tools/insights/).
  */
 import { on, coreInfo, APP_VERSION } from '../../core';
 import { getChild } from '../m07-profiles';
 
-/** Địa chỉ nhận dữ liệu (Apps Script web app). Trống = chưa mở, app không gửi gì. */
-export const INSIGHTS_URL = 'https://script.google.com/macros/s/AKfycbwWEppMKUj25wkWY6EMyoYsrvBkdWfBQbH22BL6QdAW06FVs-TJvldjmTHmiy2uTQ98/exec';
+/** Địa chỉ nhận dữ liệu (Cloudflare Worker). Trống = chưa mở, app không gửi gì. */
+export const INSIGHTS_URL = 'https://vietkids-english-insights.tsphuc.workers.dev';
 let url = INSIGHTS_URL;
 /** Chỉ dùng khi thử. */
 export function _setUrl(u: string) { url = u; }
@@ -75,8 +75,8 @@ export function device(): Record<string, string | number> {
 async function post(body: unknown): Promise<boolean> {
   if (!url) return false;
   try {
-    // text/plain: trình duyệt không hỏi trước (preflight), điều Apps Script không trả lời được.
-    // Phải đọc được chữ "ok" mới coi là đã nhận; trang báo lỗi của Google cũng trả mã 200.
+    // text/plain: trình duyệt gửi thẳng, không hỏi trước (preflight).
+    // Phải đọc được chữ "ok" mới coi là đã nhận.
     const r = await fetch(url, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) });
     return (await r.text()).trim() === 'ok';
   } catch { return false; }

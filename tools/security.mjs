@@ -13,7 +13,7 @@ import { readFileSync, readdirSync, existsSync, writeFileSync } from 'node:fs';
 const sri = (buf) => 'sha384-' + createHash('sha384').update(buf).digest('base64');
 const sha256 = (buf) => createHash('sha256').update(buf).digest('hex');
 
-/** Chính sách: chỉ chạy mã của chính app; chỉ kết nối tới app + máy nhận Góp ý (Google Apps Script). */
+/** Chính sách: chỉ chạy mã của chính app; chỉ kết nối tới app + nơi nhận số liệu và Góp ý (Cloudflare Worker). */
 export function cspFor(importMapHash) {
   return [
     "default-src 'self'",
@@ -22,7 +22,7 @@ export function cspFor(importMapHash) {
     "img-src 'self' data: blob:",
     "media-src 'self' blob:",
     "font-src 'self'",
-    "connect-src 'self' https://script.google.com https://script.googleusercontent.com",
+    "connect-src 'self' https://vietkids-english-insights.tsphuc.workers.dev",
     "worker-src 'self'",
     "manifest-src 'self'",
     "frame-src 'none'",

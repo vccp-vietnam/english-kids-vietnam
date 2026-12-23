@@ -6,7 +6,7 @@ import * as I from '../app/modules/m16-insights/insights';
 const posts: any[] = [];
 beforeEach(() => {
   localStorage.clear(); posts.length = 0; _resetEvents();
-  I._setUrl('https://script.google.com/macros/s/x/exec');
+  I._setUrl('https://vietkids-english-insights.tsphuc.workers.dev');
   (globalThis as any).fetch = vi.fn(async (_u: string, o: any) => { posts.push(JSON.parse(o.body)); return new Response('ok'); });
 });
 
