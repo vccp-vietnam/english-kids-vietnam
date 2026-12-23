@@ -17,7 +17,7 @@
      "type": "flashcard",
      "word": "head",
      "vi": "cái đầu",
-     "img": "🙆",
+     "img": "img/e-1f646.webp",
      "audio": "audio/w-head.mp3"
     },
     {
@@ -25,7 +25,7 @@
      "type": "flashcard",
      "word": "eyes",
      "vi": "đôi mắt",
-     "img": "👀",
+     "img": "img/e-1f440.webp",
      "audio": "audio/w-eyes.mp3"
     },
     {
@@ -33,7 +33,7 @@
      "type": "flashcard",
      "word": "nose",
      "vi": "cái mũi",
-     "img": "👃",
+     "img": "img/e-1f443.webp",
      "audio": "audio/w-nose.mp3"
     },
     {
@@ -41,7 +41,7 @@
      "type": "flashcard",
      "word": "mouth",
      "vi": "cái miệng",
-     "img": "👄",
+     "img": "img/e-1f444.webp",
      "audio": "audio/w-mouth.mp3"
     },
     {
@@ -49,7 +49,7 @@
      "type": "flashcard",
      "word": "ears",
      "vi": "đôi tai",
-     "img": "👂",
+     "img": "img/e-1f442.webp",
      "audio": "audio/w-ears.mp3"
     },
     {
@@ -57,7 +57,7 @@
      "type": "flashcard",
      "word": "hands",
      "vi": "đôi tay",
-     "img": "🙌",
+     "img": "img/e-1f64c.webp",
      "audio": "audio/w-hands.mp3"
     },
     {
@@ -65,7 +65,7 @@
      "type": "flashcard",
      "word": "feet",
      "vi": "đôi chân",
-     "img": "🦶",
+     "img": "img/e-1f9b6.webp",
      "audio": "audio/w-feet.mp3"
     }
    ]
@@ -81,7 +81,7 @@
      "prompt": "Say it!",
      "say": "My nose!",
      "audio": "audio/s1.mp3",
-     "img": "👃"
+     "img": "img/e-1f443.webp"
     },
     {
      "id": "sp-2",
@@ -89,7 +89,7 @@
      "prompt": "Say it!",
      "say": "My eyes!",
      "audio": "audio/s2.mp3",
-     "img": "👀"
+     "img": "img/e-1f440.webp"
     },
     {
      "id": "sp-3",
@@ -105,7 +105,7 @@
      "prompt": "Say it!",
      "say": "Touch your head.",
      "audio": "audio/s4.mp3",
-     "img": "🙆"
+     "img": "img/e-1f646.webp"
     },
     {
      "id": "sp-5",
@@ -113,7 +113,7 @@
      "prompt": "Say it!",
      "say": "I have two ears.",
      "audio": "audio/s5.mp3",
-     "img": "👂"
+     "img": "img/e-1f442.webp"
     }
    ]
   },
@@ -163,13 +163,13 @@
      "audio": "audio/w-eyes.mp3",
      "choices": [
       {
-       "img": "👀"
+       "img": "img/e-1f440.webp"
       },
       {
-       "img": "🙆"
+       "img": "img/e-1f646.webp"
       },
       {
-       "img": "👂"
+       "img": "img/e-1f442.webp"
       }
      ],
      "answer": 0
@@ -180,10 +180,10 @@
      "audio": "audio/w-feet.mp3",
      "choices": [
       {
-       "img": "🦶"
+       "img": "img/e-1f9b6.webp"
       },
       {
-       "img": "👀"
+       "img": "img/e-1f440.webp"
       }
      ],
      "answer": 0
@@ -196,13 +196,13 @@
      "audio": "audio/q-where.mp3",
      "choices": [
       {
-       "img": "🦶"
+       "img": "img/e-1f9b6.webp"
       },
       {
-       "img": "👃"
+       "img": "img/e-1f443.webp"
       },
       {
-       "img": "👀"
+       "img": "img/e-1f440.webp"
       }
      ],
      "answer": 1
@@ -214,21 +214,21 @@
      "pairs": [
       {
        "left": {
-        "img": "👄"
+        "img": "img/e-1f444.webp"
        },
        "right": "mouth",
        "audio": "audio/w-mouth.mp3"
       },
       {
        "left": {
-        "img": "👂"
+        "img": "img/e-1f442.webp"
        },
        "right": "ears",
        "audio": "audio/w-ears.mp3"
       },
       {
        "left": {
-        "img": "🙌"
+        "img": "img/e-1f64c.webp"
        },
        "right": "hands",
        "audio": "audio/w-hands.mp3"
@@ -241,7 +241,7 @@
      "prompt": "How many eyes?",
      "promptVi": "Đếm xem có mấy?",
      "audio": "audio/q-count.mp3",
-     "thing": "👀",
+     "thing": "img/e-1f440.webp",
      "n": 2,
      "choices": [
       1,
@@ -261,15 +261,15 @@
      ],
      "items": [
       {
-       "img": "👃",
+       "img": "img/e-1f443.webp",
        "bin": 0
       },
       {
-       "img": "👀",
+       "img": "img/e-1f440.webp",
        "bin": 1
       },
       {
-       "img": "👄",
+       "img": "img/e-1f444.webp",
        "bin": 0
       },
       {

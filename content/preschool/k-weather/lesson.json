@@ -17,7 +17,7 @@
      "type": "flashcard",
      "word": "sunny",
      "vi": "nắng",
-     "img": "☀️",
+     "img": "img/e-2600.webp",
      "audio": "audio/w-sunny.mp3"
     },
     {
@@ -25,7 +25,7 @@
      "type": "flashcard",
      "word": "rainy",
      "vi": "mưa",
-     "img": "🌧️",
+     "img": "img/e-1f327.webp",
      "audio": "audio/w-rainy.mp3"
     },
     {
@@ -33,7 +33,7 @@
      "type": "flashcard",
      "word": "windy",
      "vi": "có gió",
-     "img": "🌬️",
+     "img": "img/e-1f32c.webp",
      "audio": "audio/w-windy.mp3"
     },
     {
@@ -41,7 +41,7 @@
      "type": "flashcard",
      "word": "cloudy",
      "vi": "nhiều mây",
-     "img": "☁️",
+     "img": "img/e-2601.webp",
      "audio": "audio/w-cloudy.mp3"
     },
     {
@@ -49,7 +49,7 @@
      "type": "flashcard",
      "word": "hot",
      "vi": "nóng",
-     "img": "🥵",
+     "img": "img/e-1f975.webp",
      "audio": "audio/w-hot.mp3"
     },
     {
@@ -57,7 +57,7 @@
      "type": "flashcard",
      "word": "cold",
      "vi": "lạnh",
-     "img": "🥶",
+     "img": "img/e-1f976.webp",
      "audio": "audio/w-cold.mp3"
     },
     {
@@ -65,7 +65,7 @@
      "type": "flashcard",
      "word": "umbrella",
      "vi": "cái ô",
-     "img": "☂️",
+     "img": "img/e-2602.webp",
      "audio": "audio/w-umbrella.mp3"
     }
    ]
@@ -81,7 +81,7 @@
      "prompt": "Say it!",
      "say": "It's sunny!",
      "audio": "audio/s1.mp3",
-     "img": "☀️"
+     "img": "img/e-2600.webp"
     },
     {
      "id": "sp-2",
@@ -89,7 +89,7 @@
      "prompt": "Say it!",
      "say": "It's rainy.",
      "audio": "audio/s2.mp3",
-     "img": "🌧️"
+     "img": "img/e-1f327.webp"
     },
     {
      "id": "sp-3",
@@ -97,7 +97,7 @@
      "prompt": "Say it!",
      "say": "I'm hot!",
      "audio": "audio/s3.mp3",
-     "img": "🥵"
+     "img": "img/e-1f975.webp"
     },
     {
      "id": "sp-4",
@@ -105,7 +105,7 @@
      "prompt": "Say it!",
      "say": "I'm cold!",
      "audio": "audio/s4.mp3",
-     "img": "🥶"
+     "img": "img/e-1f976.webp"
     },
     {
      "id": "sp-5",
@@ -113,7 +113,7 @@
      "prompt": "Say it!",
      "say": "My umbrella.",
      "audio": "audio/s5.mp3",
-     "img": "☂️"
+     "img": "img/e-2602.webp"
     }
    ]
   },
@@ -163,13 +163,13 @@
      "audio": "audio/w-rainy.mp3",
      "choices": [
       {
-       "img": "☂️"
+       "img": "img/e-2602.webp"
       },
       {
-       "img": "☀️"
+       "img": "img/e-2600.webp"
       },
       {
-       "img": "🌧️"
+       "img": "img/e-1f327.webp"
       }
      ],
      "answer": 2
@@ -180,10 +180,10 @@
      "audio": "audio/w-umbrella.mp3",
      "choices": [
       {
-       "img": "☂️"
+       "img": "img/e-2602.webp"
       },
       {
-       "img": "☀️"
+       "img": "img/e-2600.webp"
       }
      ],
      "answer": 0
@@ -196,13 +196,13 @@
      "audio": "audio/q-where.mp3",
      "choices": [
       {
-       "img": "☀️"
+       "img": "img/e-2600.webp"
       },
       {
-       "img": "☁️"
+       "img": "img/e-2601.webp"
       },
       {
-       "img": "🌬️"
+       "img": "img/e-1f32c.webp"
       }
      ],
      "answer": 2
@@ -214,21 +214,21 @@
      "pairs": [
       {
        "left": {
-        "img": "☁️"
+        "img": "img/e-2601.webp"
        },
        "right": "cloudy",
        "audio": "audio/w-cloudy.mp3"
       },
       {
        "left": {
-        "img": "🥵"
+        "img": "img/e-1f975.webp"
        },
        "right": "hot",
        "audio": "audio/w-hot.mp3"
       },
       {
        "left": {
-        "img": "🥶"
+        "img": "img/e-1f976.webp"
        },
        "right": "cold",
        "audio": "audio/w-cold.mp3"
@@ -241,7 +241,7 @@
      "prompt": "How many clouds?",
      "promptVi": "Đếm xem có mấy?",
      "audio": "audio/q-count.mp3",
-     "thing": "☁️",
+     "thing": "img/e-2601.webp",
      "n": 3,
      "choices": [
       2,
@@ -261,19 +261,19 @@
      ],
      "items": [
       {
-       "img": "☀️",
+       "img": "img/e-2600.webp",
        "bin": 0
       },
       {
-       "img": "❄️",
+       "img": "img/e-2744.webp",
        "bin": 1
       },
       {
-       "img": "🔥",
+       "img": "img/e-1f525.webp",
        "bin": 0
       },
       {
-       "img": "⛄",
+       "img": "img/e-26c4.webp",
        "bin": 1
       }
      ]

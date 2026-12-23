@@ -17,7 +17,7 @@
      "type": "flashcard",
      "word": "apple",
      "vi": "quả táo",
-     "img": "🍎",
+     "img": "img/e-1f34e.webp",
      "audio": "audio/w-apple.mp3"
     },
     {
@@ -25,7 +25,7 @@
      "type": "flashcard",
      "word": "banana",
      "vi": "quả chuối",
-     "img": "🍌",
+     "img": "img/e-1f34c.webp",
      "audio": "audio/w-banana.mp3"
     },
     {
@@ -33,7 +33,7 @@
      "type": "flashcard",
      "word": "rice",
      "vi": "cơm",
-     "img": "🍚",
+     "img": "img/e-1f35a.webp",
      "audio": "audio/w-rice.mp3"
     },
     {
@@ -41,7 +41,7 @@
      "type": "flashcard",
      "word": "milk",
      "vi": "sữa",
-     "img": "🥛",
+     "img": "img/e-1f95b.webp",
      "audio": "audio/w-milk.mp3"
     },
     {
@@ -49,7 +49,7 @@
      "type": "flashcard",
      "word": "egg",
      "vi": "quả trứng",
-     "img": "🥚",
+     "img": "img/e-1f95a.webp",
      "audio": "audio/w-egg.mp3"
     },
     {
@@ -57,7 +57,7 @@
      "type": "flashcard",
      "word": "bread",
      "vi": "bánh mì",
-     "img": "🍞",
+     "img": "img/e-1f35e.webp",
      "audio": "audio/w-bread.mp3"
     },
     {
@@ -65,7 +65,7 @@
      "type": "flashcard",
      "word": "water",
      "vi": "nước",
-     "img": "💧",
+     "img": "img/e-1f4a7.webp",
      "audio": "audio/w-water.mp3"
     }
    ]
@@ -81,7 +81,7 @@
      "prompt": "Say it!",
      "say": "Apple!",
      "audio": "audio/s1.mp3",
-     "img": "🍎"
+     "img": "img/e-1f34e.webp"
     },
     {
      "id": "sp-2",
@@ -89,7 +89,7 @@
      "prompt": "Say it!",
      "say": "Yummy!",
      "audio": "audio/s2.mp3",
-     "img": "😋"
+     "img": "img/e-1f60b.webp"
     },
     {
      "id": "sp-3",
@@ -97,7 +97,7 @@
      "prompt": "Say it!",
      "say": "I like bananas.",
      "audio": "audio/s3.mp3",
-     "img": "🍌"
+     "img": "img/e-1f34c.webp"
     },
     {
      "id": "sp-4",
@@ -105,7 +105,7 @@
      "prompt": "Say it!",
      "say": "Milk, please.",
      "audio": "audio/s4.mp3",
-     "img": "🥛"
+     "img": "img/e-1f95b.webp"
     },
     {
      "id": "sp-5",
@@ -113,7 +113,7 @@
      "prompt": "Say it!",
      "say": "Thank you!",
      "audio": "audio/s5.mp3",
-     "img": "🙏"
+     "img": "img/e-1f64f.webp"
     }
    ]
   },
@@ -163,13 +163,13 @@
      "audio": "audio/w-banana.mp3",
      "choices": [
       {
-       "img": "🍚"
+       "img": "img/e-1f35a.webp"
       },
       {
-       "img": "🍞"
+       "img": "img/e-1f35e.webp"
       },
       {
-       "img": "🍌"
+       "img": "img/e-1f34c.webp"
       }
      ],
      "answer": 2
@@ -180,10 +180,10 @@
      "audio": "audio/w-water.mp3",
      "choices": [
       {
-       "img": "💧"
+       "img": "img/e-1f4a7.webp"
       },
       {
-       "img": "🍌"
+       "img": "img/e-1f34c.webp"
       }
      ],
      "answer": 0
@@ -196,13 +196,13 @@
      "audio": "audio/q-where.mp3",
      "choices": [
       {
-       "img": "🍚"
+       "img": "img/e-1f35a.webp"
       },
       {
-       "img": "🍌"
+       "img": "img/e-1f34c.webp"
       },
       {
-       "img": "🍎"
+       "img": "img/e-1f34e.webp"
       }
      ],
      "answer": 0
@@ -214,21 +214,21 @@
      "pairs": [
       {
        "left": {
-        "img": "🥛"
+        "img": "img/e-1f95b.webp"
        },
        "right": "milk",
        "audio": "audio/w-milk.mp3"
       },
       {
        "left": {
-        "img": "🥚"
+        "img": "img/e-1f95a.webp"
        },
        "right": "egg",
        "audio": "audio/w-egg.mp3"
       },
       {
        "left": {
-        "img": "🍞"
+        "img": "img/e-1f35e.webp"
        },
        "right": "bread",
        "audio": "audio/w-bread.mp3"
@@ -241,7 +241,7 @@
      "prompt": "How many bananas?",
      "promptVi": "Đếm xem có mấy?",
      "audio": "audio/q-count.mp3",
-     "thing": "🍌",
+     "thing": "img/e-1f34c.webp",
      "n": 3,
      "choices": [
       2,
@@ -261,19 +261,19 @@
      ],
      "items": [
       {
-       "img": "🍎",
+       "img": "img/e-1f34e.webp",
        "bin": 0
       },
       {
-       "img": "🥛",
+       "img": "img/e-1f95b.webp",
        "bin": 1
       },
       {
-       "img": "🍞",
+       "img": "img/e-1f35e.webp",
        "bin": 0
       },
       {
-       "img": "💧",
+       "img": "img/e-1f4a7.webp",
        "bin": 1
       }
      ]
