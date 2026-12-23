@@ -160,6 +160,24 @@ def trim_readers(lead=0.2):
             if len(z) != len(x): save(z, os.path.join(a, f))
 
 
+HEAD_CUT = {'ph-ant-pan/audio/moral.mp3': (0.19, 0.34), 'ph-red-hen/audio/moral.mp3': (0.19, 0.31)}  # giây: nguyên âm chèn / tiếng xì thừa đầu moral
+
+
+def cut_reader_heads():
+    """Cắt đoạn thừa đầu vài file sách phonics theo mốc người kiểm; ghi md5 để chạy lại không cắt thêm (sinh lại bằng máy thì tự cắt lại)."""
+    import hashlib
+    rec = json.load(open(FIXED, encoding='utf-8')) if os.path.exists(FIXED) else {}
+    md5 = lambda f: hashlib.md5(open(f, 'rb').read()).hexdigest()
+    for k, (a, b) in HEAD_CUT.items():
+        f = os.path.join(ROOT, '..', 'library', k)
+        key = 'library/' + k
+        if rec.get(key) == md5(f): continue
+        x = load(f)
+        save(fade(np.concatenate([x[:int(a * SR)], x[int(b * SR):]]), 0.004, 0.02), f)
+        rec[key] = md5(f)
+    json.dump(rec, open(FIXED, 'w', encoding='utf-8'), indent=1, sort_keys=True)
+
+
 def normalize_words(target=0.1):
     """Từ mẫu và câu nhắc do máy đọc to hơn âm cắt 4–7 dB: đưa về cùng mức (rms cả file ≈ -20 dB) để nghe nối nhau không chênh. Làm lặp lại được."""
     for f in sorted(os.listdir(AUD)):
@@ -459,7 +477,7 @@ def main(stage=1):
         save(x, os.path.join(AUD, f'b-{b["w"]}.mp3'))
         b['t'] = t
     json.dump(lesson, open(lesson_f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    if stage == 5: trim_readers()
+    if stage == 5: trim_readers(); cut_reader_heads()
     trim_silence()
     rec = fix_tricky()
     normalize_words()
