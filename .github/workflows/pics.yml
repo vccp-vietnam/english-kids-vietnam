@@ -66,6 +66,7 @@ jobs:
         run: |
           for g in 1 2 3 4 5; do python3 tools/art/gen.py $g patch; done
           python3 tools/art/emoji.py apply 'content/preschool/*,content/math/*,content/english/*'
+          python3 tools/art/story.py apply
       - name: Lưu
         run: |
           git config user.name "VietKids English Art"
