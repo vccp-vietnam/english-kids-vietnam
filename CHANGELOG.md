@@ -1,8 +1,13 @@
 # Có gì mới
 
-## 23/12 — Thầy Mía giọng trẻ, trong sáng hơn (bản thử)
+## 23/12 — Thư viện truyện có tranh màu nước từng trang
+- 372 truyện có tranh vẽ riêng cho từng trang (2.311 tranh), thay cảnh ghép từ biểu tượng. Còn vài tranh có chữ giả nhỏ, sẽ vẽ lại dần.
+- Bản thử dùng chung các gói giống bản chính để trang đăng nhẹ hơn (dưới 1 GB).
+
+## 23/12 — Thầy Mía giọng trẻ, trong sáng hơn
 - Đọc lại cả 7.689 câu của Thầy Mía lớp 5 bằng giọng nam Mỹ trẻ và sáng hơn (anh Phúc chọn mẫu 2), nén rõ hơn. Mở lại Unit nào thì app tự tải giọng mới của Unit đó.
-## 23/12 — Không còn mất số liệu và góp ý khi nơi nhận bị lỗi (bản thử)
+
+## 23/12 — Không còn mất số liệu và góp ý khi nơi nhận bị lỗi
 - App chỉ xóa số liệu chờ gửi khi nơi nhận báo đã nhận. Nơi nhận lỗi hay mất mạng thì giữ lại, lần sau gửi tiếp.
 - Nơi nhận chuyển từ Google sang kho riêng trên Cloudflare, vì nơi nhận cũ bị lỗi và không lưu được dòng nào. Loại số liệu gửi đi không đổi.
 - Sửa lỗi một máy mới cài có thể bị đếm thành hai máy.
