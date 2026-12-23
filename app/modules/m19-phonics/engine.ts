@@ -56,12 +56,13 @@ export function applyResult(box: Record<string, SoundBox>, sound: string, firstT
 }
 
 /** Việc kế tiếp của bé trong chặng: học âm mới, ghép âm, kiểm tra cuối chặng, hay chỉ ôn. */
-export type Next = { kind: 'letter'; letter: string } | { kind: 'blend' } | { kind: 'check' } | { kind: 'review-only' };
-export function nextWork(letters: string[], starsOf: (id: string) => number, stage: number, passed: number): Next {
+export type Next = { kind: 'letter'; letter: string } | { kind: 'blend' } | { kind: 'tricky' } | { kind: 'check' } | { kind: 'review-only' };
+export function nextWork(letters: string[], starsOf: (id: string) => number, stage: number, passed: number, hasTricky = false): Next {
   if (passed >= stage) return { kind: 'review-only' };
   const fresh = letters.find((l) => !starsOf(`ph-${stage}-${l}`));
   if (fresh) return { kind: 'letter', letter: fresh };
   if (!starsOf(`ph-${stage}-blend`)) return { kind: 'blend' };
+  if (hasTricky && !starsOf(`ph-${stage}-tricky`)) return { kind: 'tricky' };
   return { kind: 'check' };
 }
 /** Qua kiểm tra cuối chặng khi được từ 2 sao trở lên. */

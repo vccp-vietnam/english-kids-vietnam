@@ -32,6 +32,14 @@ NONSENSE = [dict(w='tas', ph='tˈæs', d='pas'), dict(w='pas', ph='pˈæs', d='t
 CUT_WORDS = ['tas']  # đọc bằng cách ghép âm đã đạt (tools/phonics_cut.py): máy đọc 'tas' ra nguyên âm lệch /ɛ/
 SOURCE_WORDS = ['sat']  # chỉ để cắt âm /s/
 CAST = 'narrator'
+# Từ khó học thuộc (tricky words) theo chặng, kiểu Letters & Sounds: w = từ, vi = nghĩa, s = câu mẫu
+TRICKY = {
+    1: [('I', 'tôi', 'I sit.'), ('the', 'cái/con (đã biết)', 'The ant sat in the pan.')],
+    2: [('to', 'đến, để', 'Tap to dig.'), ('no', 'không', 'No pot, no cap.'), ('go', 'đi', 'Go and dig.')],
+    3: [('he', 'cậu ấy', 'He is a kid.'), ('she', 'cô ấy', 'She has a hen.'), ('we', 'chúng tôi', 'We run and hug.'), ('me', 'tôi (tân ngữ)', 'Help me, please.')],
+    4: [('was', 'đã là', 'It was a van.'), ('you', 'bạn', 'You can jump.'), ('they', 'họ', 'They can zip.')],
+    5: [('all', 'tất cả', 'I see all the ships.'), ('are', 'là (số nhiều)', 'We are in the car.'), ('my', 'của tôi', 'My fork and my ring.'), ('her', 'của cô ấy', 'Her moon is big.')],
+}
 
 LETTERS2 = [
     dict(l='m', word='moon', emoji='🌙', vi='mặt trăng', hint='Khép hai môi, ngân qua mũi: mmmm (không đọc "mờ").',
@@ -148,6 +156,7 @@ def main(stage):
     for w in source_words: add(f'w-{w}', w)
     for n in nonsense:
         if n['w'] not in cut_words: add(f'w-{n["w"]}', f'[{n["w"]}](/{n["ph"]}/)')
+    for w, vi, sen in TRICKY[stage]: add(f'w-{w}', w); add(f't-{w}', sen)
     add('cue-hear', 'Listen to the sound!'); add('cue-trace', 'Trace the letter!'); add('cue-pick', 'Which sound?'); add('cue-blend', "Let's blend!")
     seen, uniq = set(), []
     for t in tts:
@@ -160,7 +169,7 @@ def main(stage):
     old = {b['w']: b.get('t') for b in json.load(open(lf, encoding='utf-8')).get('blends', [])} if os.path.exists(lf) else {}
     for b in blends:
         if old.get(b['w']): b['t'] = old[b['w']]  # mốc thời gian do tools/phonics_cut.py ghi
-    lesson = dict(id=f'ph-{stage}', stage=stage, title=f'Stage {stage}', titleVi=f'Chặng {stage}', letters=letters, blends=blends, nonsense=nonsense)
+    lesson = dict(id=f'ph-{stage}', stage=stage, title=f'Stage {stage}', titleVi=f'Chặng {stage}', letters=letters, blends=blends, nonsense=nonsense, tricky=[dict(w=w, vi=vi, s=sen) for w, vi, sen in TRICKY[stage]])
     json.dump(pack, open(f'{out}/pack.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump(lesson, open(lf, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(stage, len(uniq), 'câu')

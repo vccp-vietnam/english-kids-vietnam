@@ -92,3 +92,18 @@ describe('M19 Âm riêng của Unit lớp 1–2', () => {
     expect(n).toBeGreaterThan(40);
   });
 });
+
+describe('M19 Từ khó học thuộc', () => {
+  for (const id of ['ph-1', 'ph-2', 'ph-3', 'ph-4', 'ph-5']) {
+    it(`${id}: mỗi từ khó có từ, nghĩa, câu mẫu và được khai giọng đọc (w-, t-)`, () => {
+      const dir = join(process.cwd(), 'content/phonics', id);
+      const lesson = JSON.parse(readFileSync(join(dir, 'lesson.json'), 'utf8'));
+      const files = new Set((JSON.parse(readFileSync(join(dir, 'pack.json'), 'utf8')).tts as { file: string }[]).map((t) => t.file));
+      expect(lesson.tricky.length).toBeGreaterThanOrEqual(2);
+      for (const t of lesson.tricky) {
+        expect(t.w && t.vi && t.s).toBeTruthy();
+        expect(files.has(`audio/w-${t.w}.mp3`) && files.has(`audio/t-${t.w}.mp3`), t.w).toBe(true);
+      }
+    });
+  }
+});
