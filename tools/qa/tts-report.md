@@ -1,6 +1,6 @@
 # Báo cáo máy nghe lại giọng đọc
 
-Đã nghe 26417 file, 272 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
+Đã nghe 26505 file, 274 file khớp dưới 0.75 (cần nghe lại). Còn 0 file chưa nghe (lượt sau).
 
 | Điểm | File | Câu gốc | Máy nghe được |
 |---|---|---|---|
@@ -137,6 +137,7 @@
 | 0.50 | content/english/g5-u19-places-of-interest/audio/w-hoi-an.mp3 | hoi an | toy on |
 | 0.50 | content/english/g5-u6-school-rooms/audio/p-second.mp3 | second | two nd |
 | 0.50 | content/english/g5-u7-school-activities/audio/w-easy.mp3 | easy | busy |
+| 0.50 | content/library/ph-ship-moon/audio/w-bee.mp3 | bee | b |
 | 0.50 | content/math/m-g4-seconds-centuries/audio/w-second.mp3 | second | two nd |
 | 0.50 | content/phonics/ph-5/audio/w-are.mp3 | are | r |
 | 0.52 | content/english/g3-u18-playing-doing/audio/s2.mp3 | i'm writing a letter | i'm reading |
@@ -213,6 +214,7 @@
 | 0.67 | content/library/dragon-fairy/audio/w-sea.mp3 | sea | see |
 | 0.67 | content/library/k-in-on-under/audio/w-on.mp3 | on | john |
 | 0.67 | content/library/n-coral/audio/w-coral.mp3 | coral | coro |
+| 0.67 | content/library/ph-ant-pan/audio/w-tin.mp3 | tin | ten |
 | 0.67 | content/library/s-tides/audio/w-high.mp3 | high | hi |
 | 0.67 | content/library/s-water-cycle/audio/w-sea.mp3 | sea | see |
 | 0.67 | content/library/so-market-mom/audio/w-buy.mp3 | buy | bye |
