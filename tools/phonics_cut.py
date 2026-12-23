@@ -66,6 +66,53 @@ def trim_silence(keep=0.06):
             save(fade(x[a:b], 0.005, 0.02), os.path.join(AUD, f))
 
 
+FIXED = os.path.join(ROOT, 'tricky-fixed.json')
+
+
+def _frames(x, ms=10):
+    n = int(ms / 1000 * SR)
+    return [(i, 20 * np.log10(float(np.sqrt(np.mean(x[i:i + n] ** 2))) + 1e-9)) for i in range(0, len(x) - n, n)]
+
+
+def fix_tricky():
+    """Sửa các file từ khó mà máy đọc hỏng đầu từ (người kiểm: ngân giả/thở trước từ, "I" và "are" rè). Chỉ làm một lần cho mỗi bản
+    file (md5 ghi ở content/phonics/tricky-fixed.json); sinh lại bằng máy thì tự sửa lại."""
+    import hashlib
+    rec = json.load(open(FIXED, encoding='utf-8')) if os.path.exists(FIXED) else {}
+    pad = lambda a, b=0.04: np.concatenate([np.zeros(int(a * SR), dtype=np.float32), b if isinstance(b, np.ndarray) else np.zeros(0, dtype=np.float32)])
+    def md5(f): return hashlib.md5(open(f, 'rb').read()).hexdigest()
+    for f in sorted(os.listdir(AUD)):
+        if not f.endswith('.mp3'): continue
+        fn = os.path.join(AUD, f); key = os.path.relpath(fn, ROOT)
+        if rec.get(key) == md5(fn): continue
+        x = load(fn)
+        name = f[:-4]
+        if name in ('w-I', 'w-are'):  # âm dài của chặng 5 (đã đạt kiểm) thay cho bản máy đọc rè
+            src = load(os.path.join(ROOT, 'ph-5', 'audio', 's-ai.mp3' if name == 'w-I' else 's-ar.mp3'))
+            y = np.concatenate([np.zeros(int(0.06 * SR), dtype=np.float32), src, np.zeros(int(0.06 * SR), dtype=np.float32)])
+        elif name in ('w-go', 't-go'):  # bỏ ngân giả 60 ms đầu: giữ ~15 ms ngân sát tiếng bật
+            fr = _frames(x)
+            b = next(i for i, (a, d) in enumerate(fr) if i > 3 and d > -30 and np.mean(np.abs(np.diff(np.sign(x[a:a + 240])))) / 2 > 0.15)
+            a0 = fr[b][0]
+            y = np.concatenate([np.zeros(int(0.04 * SR), dtype=np.float32), x[a0 - int(0.035 * SR):]])
+        elif name in ('t-we', 't-no', 't-are', 't-was', 'w-all'):  # bỏ tiếng thở/rè trước từ
+            fr = _frames(x)
+            b = next(i for i, (a, d) in enumerate(fr) if d > -36)
+            y = np.concatenate([np.zeros(int(0.04 * SR), dtype=np.float32), x[max(0, fr[b][0] - int(0.01 * SR)):]])
+        else: continue
+        save(fade(y, 0.004, 0.02), fn)
+        rec[key] = None  # ghi md5 sau khi chuẩn hóa mức
+    return rec
+
+
+def record_fixed(rec):
+    import hashlib
+    for k in [k for k, v in rec.items() if v is None]:
+        f = os.path.join(ROOT, k)
+        rec[k] = hashlib.md5(open(f, 'rb').read()).hexdigest()
+    json.dump(rec, open(FIXED, 'w', encoding='utf-8'), indent=1, sort_keys=True)
+
+
 def normalize_words(target=0.1):
     """Từ mẫu và câu nhắc do máy đọc to hơn âm cắt 4–7 dB: đưa về cùng mức (rms cả file ≈ -20 dB) để nghe nối nhau không chênh. Làm lặp lại được."""
     for f in sorted(os.listdir(AUD)):
@@ -366,7 +413,9 @@ def main(stage=1):
         b['t'] = t
     json.dump(lesson, open(lesson_f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     trim_silence()
+    rec = fix_tricky()
     normalize_words()
+    record_fixed(rec)
     cut_words = ['tas'] if stage == 1 else [(n[k], n.get('g' if k == 'w' else 'dg')) for n in lesson['nonsense'] for k in ('w', 'd')]  # kể cả đáp án nhiễu (bé bấm nghe)
     for w in cut_words:  # từ vô nghĩa đọc bằng đúng các âm đã đạt
         w, units = (w, None) if isinstance(w, str) else w
