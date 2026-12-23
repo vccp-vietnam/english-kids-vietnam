@@ -30,7 +30,10 @@ export function load(): Store {
     const s = JSON.parse(localStorage.getItem(KEY()) ?? 'null');
     if (s && typeof s.inst === 'string') return { consent: false, asked: false, kids: {}, q: [], sent: 0, ...s };
   } catch { /* hỏng thì làm lại */ }
-  return { consent: false, asked: false, inst: rid(), kids: {}, q: [], sent: 0, first: new Date().toISOString().slice(0, 10) };
+  // Lưu ngay: chưa lưu thì lần gọi sau ra mã khác, một máy bị đếm thành hai.
+  const s: Store = { consent: false, asked: false, inst: rid(), kids: {}, q: [], sent: 0, first: new Date().toISOString().slice(0, 10) };
+  save(s);
+  return s;
 }
 function save(s: Store) { try { localStorage.setItem(KEY(), JSON.stringify(s)); } catch { /* đầy bộ nhớ */ } }
 

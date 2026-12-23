@@ -55,6 +55,11 @@ describe('Thống kê ẩn danh', () => {
 });
 
 describe('Đếm máy dùng', () => {
+  it('máy mới: mã gửi đi lần đầu là mã được giữ lại cho các lần sau', async () => {
+    await I.sendFeedback({ rating: 5, text: 'Con thích' });
+    await I.ping();
+    expect(new Set([...posts.map((p) => p.inst), I.load().inst]).size).toBe(1);
+  });
   it('gửi mỗi ngày một lần kể cả khi chưa bật chia sẻ, kèm tỉnh, không kèm dữ liệu con', async () => {
     I.setProvince('Thái Nguyên');
     await new Promise((r) => setTimeout(r, 10));

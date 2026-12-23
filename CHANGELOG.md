@@ -3,6 +3,7 @@
 ## 23/12 — Không còn mất số liệu và góp ý khi nơi nhận bị lỗi (bản thử)
 - App chỉ xóa số liệu chờ gửi khi nơi nhận báo đã nhận. Nơi nhận lỗi hay mất mạng thì giữ lại, lần sau gửi tiếp.
 - Nơi nhận chuyển từ Google sang kho riêng trên Cloudflare, vì nơi nhận cũ bị lỗi và không lưu được dòng nào. Loại số liệu gửi đi không đổi.
+- Sửa lỗi một máy mới cài có thể bị đếm thành hai máy.
 - Góp ý chưa tới nơi thì app báo "Chưa gửi được" để bố mẹ gửi lại, không báo nhầm là đã gửi.
 
 ## 23/12 — Bật trên bản chính: Kiểm tra 4 kỹ năng, Ngữ pháp, Thầy Mía 2.0
