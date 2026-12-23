@@ -10,6 +10,8 @@ from num2words import num2words
 def norm(s):
     s = re.sub(r'\[([^\]]+)\]\(/[^)]+/\)', r'\1', s)          # [chữ](/âm/) → chữ
     s = re.sub(r'(?<=\d)[ ,](?=\d{3}\b)', '', s)
+    s = re.sub(r'(?<=\d) ?%', ' percent', s)
+    s = re.sub(r'\b(\d+)(st|nd|rd|th)\b', lambda m: num2words(int(m.group(1)), to='ordinal'), s)
     s = re.sub(r'\d+(\.\d+)?', lambda m: ' ' + num2words(float(m.group(0)) if '.' in m.group(0) else int(m.group(0))) + ' ', s)
     s = s.lower().replace('-', ' ').replace('’', "'")
     s = re.sub(r"[^a-z' ]+", ' ', s)
@@ -53,6 +55,9 @@ def main(root='content', out='tools/qa/tts-report.md'):
                 continue
             fp = fingerprint(t)
             seen.add(f)
+            side = os.path.join(os.path.dirname(f), '.tts.json')
+            if os.path.exists(side) and json.load(open(side)).get(os.path.basename(f), fp) != fp:   # MP3 còn là bản cũ, chưa đọc lại: đừng ghi điểm của nó cho lời mới
+                continue
             if f in cache and cache[f][0] == fp:
                 score, got = cache[f][1], cache[f][2]
             elif time.time() > stop_at:
