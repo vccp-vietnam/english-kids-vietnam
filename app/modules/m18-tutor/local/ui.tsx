@@ -65,8 +65,8 @@ export function LocalMia(p: { unit: string; onClose: () => void }) {
   const quiet = () => { turnNo.current++; hush(); };
   const box = useRef<HTMLDivElement>(null);
   const mic = Speech.canUse();
-  // Mẫu lớp 4: nhãn trên màn là tiếng Anh; tiếng Việt chỉ hiện khi bé chạm 🇻🇳, khi bí, khi được sửa lỗi hoặc lời an toàn. Lớp 5 giữ như đã duyệt.
-  const en = isOn('enUI') && p.unit.startsWith('g4');
+  // Nhãn trên màn là tiếng Anh; tiếng Việt chỉ hiện khi bé chạm 🇻🇳, khi bí, khi được sửa lỗi, micro trục trặc hoặc lời an toàn.
+  const en = isOn('enUI');
   const T = (e: string, v: string) => (en ? e : v);
 
   const show = async (t: Turn, mine?: string) => {

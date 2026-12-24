@@ -2,7 +2,8 @@
 
 ## 24/12 — Thầy Mía: ẩn nút Ask ở bài chưa có thầy, mẫu một Unit lớp 4 (chỉ bản thử)
 - Bài chưa có thầy trong máy không còn nút Ask (trước đây nút mở trang claude.ai, đòi tài khoản). Phiếu kết quả cũng bỏ nút đó; bật lại bằng cờ `aiTutor`.
-- Lớp 4 Unit 19 (The animal world) có Thầy Mía trong máy: câu ngắn hơn lớp 5, nhãn trên màn bằng tiếng Anh, tiếng Việt chạm 🇻🇳 mới hiện hoặc khi bé bí. Lớp 5 giữ nguyên.
+- Lớp 4 Unit 19 (The animal world) có Thầy Mía trong máy: câu ngắn hơn lớp 5.
+- Màn Thầy Mía (lớp 4 và lớp 5) dùng nhãn tiếng Anh; tiếng Việt chạm 🇻🇳 mới hiện, hoặc khi bé bí, được sửa lỗi, micro trục trặc, lời an toàn.
 - An toàn: thầy nhắc cẩn thận khi bé nói chạm thú dữ, mở chuồng, vào rừng một mình; an ủi khi bé kể vật nuôi đã mất.
 
 ## 24/12 — Phonics trong bài: thêm 3 bài lớp 1 (chỉ bản thử)

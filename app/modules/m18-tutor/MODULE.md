@@ -18,4 +18,4 @@
 - Micro dùng nhận dạng giọng của trình duyệt: nhiều máy cần mạng cho riêng phần này; không mạng thì chạm câu gợi ý hoặc gõ chữ.
 - Bé nói điều đáng lo (bị đánh, bắt nạt…): thầy không hỏi tiếp, khuyên kể với người lớn tin cậy và số 111.
 - 24/12: nút Ask và nút ở phiếu kết quả chỉ hiện khi bài có trong `LOCAL_UNITS`; phần mở trang claude.ai chỉ chạy khi bật cờ `aiTutor`.
-- 24/12: mẫu lớp 4 `g4-u19`: lời thầy tối đa khoảng 8 từ mỗi câu; nhãn màn hình tiếng Anh khi cờ `enUI` bật (điều kiện `g4` trong `ui.tsx`), lớp 5 giữ nhãn tiếng Việt. Chưa nhân ra Unit khác khi anh Phúc chưa duyệt.
+- 24/12: mẫu lớp 4 `g4-u19`: lời thầy tối đa khoảng 8 từ mỗi câu; nhãn màn hình tiếng Anh khi cờ `enUI` bật (cả lớp 4 và lớp 5). Chưa nhân ra Unit khác khi anh Phúc chưa duyệt.
