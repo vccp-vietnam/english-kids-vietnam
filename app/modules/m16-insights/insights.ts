@@ -9,6 +9,7 @@
  * Dữ liệu đổ về kho riêng của chủ app trên Cloudflare (xem tools/insights/).
  */
 import { on, coreInfo, APP_VERSION } from '../../core';
+import { isOn } from '../../core/flags';
 import { getChild } from '../m07-profiles';
 
 /** Địa chỉ nhận dữ liệu (Cloudflare Worker). Trống = chưa mở, app không gửi gì. */
@@ -18,7 +19,7 @@ let url = INSIGHTS_URL;
 export function _setUrl(u: string) { url = u; }
 
 export interface Ev { t: string; ts: string; [k: string]: string | number | boolean | null | undefined }
-interface Store { consent: boolean; asked: boolean; inst: string; kids: Record<string, string>; q: Ev[]; sent: number; prov?: string; first?: string; pinged?: string }
+interface Store { consent: boolean; asked: boolean; inst: string; kids: Record<string, string>; q: Ev[]; sent: number; prov?: string; first?: string; pinged?: string; counted?: string }
 
 const MAX_Q = 400;
 const beta = () => coreInfo()?.beta ?? /\/beta\//.test(location.pathname);
@@ -145,12 +146,28 @@ export function setProvince(p: string) { const s = load(); s.prov = p || undefin
  */
 let pinging = false;
 export async function ping(): Promise<void> {
+  if (isOn('anonCount')) return count();
   const s = load();
   const day = new Date().toISOString().slice(0, 10);
   if (pinging || !enabled() || s.pinged === day || !navigator.onLine) return;
   pinging = true;
   const ok = await post({ kind: 'ping', inst: s.inst, v: APP_VERSION, beta: beta() ? 1 : 0, ...device(), first: s.first ?? day, prov: s.prov ?? '', share: s.consent ? 1 : 0, day });
   if (ok) { const n = load(); n.pinged = day; n.first ??= day; save(n); }
+  pinging = false;
+}
+
+/**
+ * Đếm không mã máy (cờ `anonCount`): mỗi máy mỗi ngày gửi một lần đúng ngày, máy mới hay cũ,
+ * Android/iPhone, ngôn ngữ, bản. Không gửi mã máy, tên, tuổi, bài học, điểm.
+ */
+async function count(): Promise<void> {
+  const s = load();
+  const day = new Date().toISOString().slice(0, 10);
+  if (pinging || !enabled() || s.counted === day || !navigator.onLine) return;
+  pinging = true;
+  const { os, lang } = device();
+  const ok = await post({ kind: 'count', day, isnew: s.counted || s.pinged ? 0 : 1, os, lang, v: APP_VERSION, beta: beta() ? 1 : 0 });
+  if (ok) { const n = load(); n.counted = day; save(n); }
   pinging = false;
 }
 

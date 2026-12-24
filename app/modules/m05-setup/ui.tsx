@@ -1,4 +1,5 @@
 /** Giao diện M5: thiết lập lần đầu, cổng PIN, quên PIN 3 lớp. Tiếng Việt (dành cho phụ huynh). */
+import { isOn } from '../../core/flags';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { updateSettings } from '../../core';
 import * as P from './pin';
@@ -72,7 +73,7 @@ export function SetupWizard(props: { onDone: () => void }) {
         <img class="mascot" src={`${base}img/pu.svg`} alt="" />
         <p class="kick">Dành cho phụ huynh</p>
         <h1>Chào mừng đến VietKids English</h1>
-        <p>Bố mẹ dành 2 phút thiết lập: đặt mã PIN cho Sổ liên lạc và tạo hồ sơ cho con. Mọi dữ liệu chỉ lưu trên máy này.</p>
+        <p>Bố mẹ dành 2 phút thiết lập: đặt mã PIN cho Sổ liên lạc và tạo hồ sơ cho con.{isOn('anonCount') ? '' : ' Mọi dữ liệu chỉ lưu trên máy này.'}</p>
         <button class="btn wide" onClick={() => setStep('pin')}>Bắt đầu thiết lập</button>
         <p class="note">Không cần tài khoản · Miễn phí đầy đủ</p>
       </div>

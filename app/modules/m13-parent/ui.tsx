@@ -1,4 +1,5 @@
 /** Sổ liên lạc (M13): khu phụ huynh, nền sáng, tiếng Việt. Theo dõi từng con, cài đặt, sao lưu, có gì mới. */
+import { isOn } from '../../core/flags';
 import { CopyrightNote } from '../../shell/copyright';
 import { ShareCard } from '../../shell/share';
 import { ConsentAsk, ConsentSwitch, FeedbackTab } from '../m16-insights';
@@ -206,7 +207,7 @@ function BackupTab() {
     <>
       <section class="bk-card">
         <h3>💾 Sao lưu</h3>
-        <p>Dữ liệu cả nhà chỉ nằm trong máy này. Sao lưu ra file để chuyển máy hoặc phòng khi xóa trình duyệt.</p>
+        <p>{isOn('anonCount') ? '' : 'Dữ liệu cả nhà chỉ nằm trong máy này. '}Sao lưu ra file để chuyển máy hoặc phòng khi xóa trình duyệt.</p>
         <p class={ago == null || ago > 30 ? 'bk-warn' : 'bk-muted'}>{ago == null ? '⚠️ Chưa sao lưu lần nào.' : `Lần gần nhất: ${ago === 0 ? 'hôm nay' : ago + ' ngày trước'}.`}</p>
         <button class="bk-btn" onClick={async () => { try { setMsg(`✅ Đã tạo file ${await downloadBackup()}. Hãy cất vào Google Drive/Zalo của bố mẹ.`); } catch { setMsg('Đã hủy.'); } }}>Tải file sao lưu</button>
       </section>

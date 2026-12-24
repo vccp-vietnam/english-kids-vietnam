@@ -29,6 +29,7 @@ export const FLAGS = {
   writeAll: { on: true, label: 'Bước Viết đủ mọi từ đơn, chia lượt (lớp 1–5)' },
   unitStars: { on: false, betaOn: true, label: 'Sao của Unit tính theo điểm mọi bước' },
   autoSave: { on: false, betaOn: true, label: 'Mở bài thì tự tải về máy (bài đang học và Unit kế tiếp)' },
+  anonCount: { on: false, betaOn: true, label: 'Đếm máy không kèm mã máy' },
 } satisfies Record<string, FlagDef>;
 
 export type FlagName = keyof typeof FLAGS;
