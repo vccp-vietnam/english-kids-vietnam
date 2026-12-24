@@ -23,7 +23,7 @@ Lời, hội thoại, chant, bài tập đều tự soạn (không chép sách);
   G: câu hỏi | hình | lựa chọn / lựa chọn | đáp án                (trò chơi, nhiều dòng G)
   R: gợi ý ôn ở nhà cho bố mẹ
 """
-import json, os, random, re, sys
+import json, os, random, re, subprocess, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SPEC = os.path.join(os.path.dirname(__file__), 'english')
@@ -507,6 +507,8 @@ def main():
           + json.dumps(index, ensure_ascii=False, indent=1) + ';\n')
     open(os.path.join(ROOT, 'app', 'modules', 'm10-unit', 'units.gen.ts'), 'w', encoding='utf-8').write(ts)
     print('tổng câu tts', total)
+    # Bộ sinh chỉ xuất emoji: gắn lại tranh màu nước, nếu không sẽ mất tranh của cả app.
+    subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'art', 'emoji.py'), 'apply', 'content/english/*'], check=True)
 
 
 if __name__ == '__main__':
