@@ -25,6 +25,7 @@ Dạng `write` (ghép chữ / gõ từ): cờ `enUI` bật thì chỉ hiện ti�
 | `<Runner activities level resolve guide? showText? title? onFinish onExit?>` | `level`: `kinder` / `easy` / `normal`. `onFinish({results, score, stars})` |
 | `<ActivityView a ctx>` | Vẽ một hoạt động lẻ |
 | `graded(results)`, `saveStep(..., isGraded)` | Cờ `fairSpeak`: bước toàn câu nói khi chưa bật micro là "đã luyện, chưa chấm" (`Progress.ungraded`), không tính sao |
+| Màn nói (`SpeakV`) | Cờ `fairSpeak`: hai lần chưa được (đọc chưa đúng hoặc máy nghe không ra) thì nghe mẫu rồi đi tiếp; lần cuối là máy nghe không ra thì câu đó không chấm |
 | `summarize(results)` → `{score, stars 1..3}` | Luôn ít nhất 1 sao |
 | `validateActivity(a)` → lỗi[] | Dùng khi đóng gói nội dung |
 | `ActivityResult = {id, type, firstTry, tries, missedWords?}` | `missedWords` cho M12 |
