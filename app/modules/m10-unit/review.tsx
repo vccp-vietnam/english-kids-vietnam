@@ -4,6 +4,7 @@
  * Không cần gói riêng: lấy hoạt động có sẵn của các Unit trong cụm (từ vựng, âm, mẫu câu, trò chơi),
  * trộn lại thành một lượt ôn ~12 câu, có tiếng và hình của chính Unit đó.
  */
+import { isOn } from '../../core/flags';
 import { useEffect, useState } from 'preact/hooks';
 import { fileUrl } from '../m04-packs';
 import { Runner, finishLesson, shuffle, type Activity } from '../m06-games';
@@ -83,7 +84,7 @@ export function ReviewPlayer(p: { child: Child; grade: Grade; k: number; onExit:
         <div class="glass" style={{ padding: '20px', borderRadius: '24px', textAlign: 'center' }}>
           <img class="mascot" src={`${base}img/pu.svg`} alt="" />
           <h3 style={{ margin: '6px 0' }}>Treasure chest! Let's review.</h3>
-          <p class="muted">Ôn lại Unit {units[0]}–{units[units.length - 1]}: từ vựng, âm, mẫu câu · {acts.length} câu</p>
+          <p class="muted">{isOn('enUI') ? `Units ${units[0]}–${units[units.length - 1]}: words, sounds, sentences · ${acts.length} questions` : `Ôn lại Unit ${units[0]}–${units[units.length - 1]}: từ vựng, âm, mẫu câu · ${acts.length} câu`}</p>
         </div>
         <button class="btn lime wide" style={{ fontSize: '24px' }} onClick={() => setGo(true)}>▶ Start</button>
       </div>

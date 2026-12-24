@@ -1,4 +1,5 @@
 /** M19 · Phonics (Chữ & âm): Góc chữ cái — chặng, bài từng âm (nghe → tô → chọn → nói), ghép âm, đọc từ lạ. */
+import { isOn } from '../../core/flags';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import * as Audio from '../m02-audio';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
@@ -10,6 +11,14 @@ import { Trace } from './trace';
 import '../../ui/kit.css';
 import '../../ui/play.css';
 import './phonics.css';
+
+/** Nghĩa tiếng Việt của từ; màn tiếng Anh (enUI) thì ẩn sau cờ 🇻🇳, chạm mới hiện. */
+function Vi({ t, bare }: { t: string; bare?: boolean }) {
+  const [on, setOn] = useState(false);
+  useEffect(() => setOn(false), [t]);
+  const en = isOn('enUI');
+  return <small style={{ color: 'var(--muted)' }} onClick={(e) => { e.stopPropagation(); setOn(!on); }}>{bare ? '' : '· '}{en && !on ? '🇻🇳' : t}</small>;
+}
 
 export async function loadPhonics(packId: string): Promise<{ pack: PackInfo; lesson: PLesson; resolve: (m: string) => string }> {
   const pack = (await listPacks()).find((p) => p.id === packId);
@@ -94,7 +103,7 @@ export function LetterLesson(p: { child: Child; d: Awaited<ReturnType<typeof loa
         <div class="play-top"><button class="xbtn" onClick={p.onExit}>←</button><div class="pbar"><i style={{ width: '25%' }} /></div></div>
         <div class="big" onClick={() => play(resolve, `s-${L.l}`)}>{cap(L.l)} {L.l}</div>
         <div class="pic" onClick={() => play(resolve, `w-${L.word}`)}>{L.emoji}</div>
-        <div class="cap" onClick={() => play(resolve, `w-${L.word}`)}>{L.word} <small style={{ color: 'var(--muted)' }}>· {L.vi}</small></div>
+        <div class="cap" onClick={() => play(resolve, `w-${L.word}`)}>{L.word} <Vi t={L.vi} /></div>
         <div class="tip">👨‍👩‍👧 {L.hint}</div>
         <button class="btn lime wide" onClick={() => { saveStep(p.child.id, lid, 'B', 'hear', 1); setStep(1); }}>Next ➜</button>
       </div>
@@ -145,7 +154,7 @@ export function BlendLesson(p: { child: Child; d: Awaited<ReturnType<typeof load
         <div class={'tiles' + (merged ? ' merged' : '')}>
           {(b.g ?? [...b.w]).map((c, k) => <button key={k} class={'tile' + (lit === k ? ' lit' : '')} onClick={() => play(resolve, `s-${c}`)}>{c}</button>)}
         </div>
-        <div class="cap">{merged ? <>{b.w} <small style={{ color: 'var(--muted)' }}>· {b.vi}</small></> : '…'}</div>
+        <div class="cap">{merged ? <>{b.w} <Vi t={b.vi} /></> : '…'}</div>
         <button class="btn star wide" onClick={blend}>🧩 Blend!</button>
         <button class="btn lime wide" disabled={!merged} onClick={() => (i + 1 < words.length ? setI(i + 1) : setQuiz(true))}>Next ➜</button>
       </div>
@@ -179,8 +188,8 @@ export function TrickyLesson(p: { child: Child; d: Awaited<ReturnType<typeof loa
       <div class="ph">
         <div class="play-top"><button class="xbtn" onClick={p.onExit}>←</button><div class="pbar"><i style={{ width: `${(i / (words.length + 1)) * 100}%` }} /></div></div>
         <div class="big" style={{ fontSize: '96px' }}>{w.w}</div>
-        <div class="cap">{w.vi}</div>
-        <div class="tip">🧠 Từ khó: không đánh vần từng chữ, nhìn và nhớ cả từ nhé!</div>
+        <div class="cap"><Vi t={w.vi} bare /></div>
+        <div class="tip">{isOn('enUI') ? '🧠 Tricky words: look and remember!' : '🧠 Từ khó: không đánh vần từng chữ, nhìn và nhớ cả từ nhé!'}</div>
         <button class="btn star wide" onClick={() => play(resolve, `w-${w.w}`)}>🔊 {w.w}</button>
         <button class="btn lime wide" onClick={() => play(resolve, `t-${w.w}`)}>🔊 {w.s}</button>
         <button class="btn pink wide" onClick={() => (i + 1 < words.length ? setI(i + 1) : setQuiz(true))}>Next ➜</button>

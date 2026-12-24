@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { fileUrl, listPacks, readJson } from '../m04-packs';
 import { Runner, finishLesson, saveStep, type Activity, type ActivityResult } from '../m06-games';
 import * as Speech from '../m03-speech';
+import { isOn } from '../../core/flags';
 import type { Child, Grade } from '../m07-profiles';
 import { absolutize } from './review';
 import { levelOf, showTextOf } from './types';
@@ -36,6 +37,7 @@ export function ExamPlayer(p: { child: Child; grade: Grade; k: number; onExit: (
   const t0 = useRef(Date.now());
   const kept = useRef<Record<string, ActivityResult[]>>({});
   const speak = Speech.canUse();
+  const en = isOn('enUI');
 
   useEffect(() => {
     listPacks().then(async (l) => {
@@ -76,23 +78,23 @@ export function ExamPlayer(p: { child: Child; grade: Grade; k: number; onExit: (
   const weak = parts.filter((x) => scores[x.key] && starsOf(scores[x.key]) < 3).sort((a, b) => scores[a.key].right / scores[a.key].total - scores[b.key].right / scores[b.key].total)[0];
   return (
     <div class="play">
-      <div class="play-top"><button class="xbtn" aria-label="Quay lại" onClick={p.onExit}>←</button><h2 style={{ flex: 1, fontSize: '22px' }}>📝 Kiểm tra Unit {exam.units}</h2></div>
+      <div class="play-top"><button class="xbtn" aria-label="Quay lại" onClick={p.onExit}>←</button><h2 style={{ flex: 1, fontSize: '22px' }}>📝 {en ? 'Test · Units' : 'Kiểm tra Unit'} {exam.units}</h2></div>
       <div class="glass" style={{ padding: '14px 16px', borderRadius: '22px' }}>
         {exam.parts.map((x) => (
-          <div class="srow"><span>{x.icon} {x.title} · {x.vi}</span>
-            <b>{!speak && x.key === 'speak' ? 'Chưa dùng được micro' : scores[x.key] ? `${scores[x.key].right}/${scores[x.key].total} ${'⭐'.repeat(starsOf(scores[x.key]))}` : `${x.activities.length} câu`}</b></div>
+          <div class="srow"><span>{x.icon} {x.title}{en ? '' : ` · ${x.vi}`}</span>
+            <b>{!speak && x.key === 'speak' ? (en ? 'No mic' : 'Chưa dùng được micro') : scores[x.key] ? `${scores[x.key].right}/${scores[x.key].total} ${'⭐'.repeat(starsOf(scores[x.key]))}` : `${x.activities.length} ${en ? 'questions' : 'câu'}`}</b></div>
         ))}
       </div>
       {done ? (
         <>
-          <p style={{ textAlign: 'center', fontWeight: 800 }}>{weak ? `Con cần luyện thêm: ${weak.vi}` : 'Con làm tốt tất cả các phần!'}</p>
-          {weak && <button class="btn star wide" onClick={() => { setRedo(true); setAt(parts.indexOf(weak)); }}>🔁 Làm lại phần {weak.vi}</button>}
-          <p class="muted" style={{ textAlign: 'center' }}>Điểm từng kỹ năng đã ghi vào Sổ liên lạc.</p>
-          <button class="btn lime wide" onClick={p.onExit}>Xong ➜</button>
+          <p style={{ textAlign: 'center', fontWeight: 800 }}>{weak ? (en ? `Practise more: ${weak.title}` : `Con cần luyện thêm: ${weak.vi}`) : en ? 'Great work on every part!' : 'Con làm tốt tất cả các phần!'}</p>
+          {weak && <button class="btn star wide" onClick={() => { setRedo(true); setAt(parts.indexOf(weak)); }}>🔁 {en ? `Try ${weak.title} again` : `Làm lại phần ${weak.vi}`}</button>}
+          <p class="muted" style={{ textAlign: 'center' }}>{en ? 'Your scores are saved for your parents.' : 'Điểm từng kỹ năng đã ghi vào Sổ liên lạc.'}</p>
+          <button class="btn lime wide" onClick={p.onExit}>{en ? 'Done ➜' : 'Xong ➜'}</button>
         </>
       ) : (
         <>
-          <p class="muted" style={{ textAlign: 'center' }}>Không tính giờ, làm lại được. Điểm tính câu đúng ngay lần đầu.</p>
+          <p class="muted" style={{ textAlign: 'center' }}>{en ? 'No time limit. You can try again.' : 'Không tính giờ, làm lại được. Điểm tính câu đúng ngay lần đầu.'}</p>
           <button class="btn lime wide" style={{ fontSize: '24px' }} onClick={() => { t0.current = Date.now(); setAt(Math.max(0, parts.findIndex((x) => !scores[x.key]))); }}>▶ Start</button>
         </>
       )}

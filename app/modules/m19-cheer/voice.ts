@@ -41,6 +41,12 @@ export async function say(key: string, text: string, cancelled: () => boolean = 
   return ok ? playClip(url) : machineSay(text);
 }
 
+/** Đọc file tiếng ở đường dẫn url; chưa có file thì dùng giọng máy đọc text. */
+export async function sayUrl(url: string, text: string): Promise<void> {
+  if (!sfxEnabled()) return;
+  return (await hasClip(url)) ? playClip(url) : machineSay(text);
+}
+
 /** Dừng hẳn mọi lời đang đọc và hủy các câu đang chờ phát. */
 export function stopVoice() {
   try { speechSynthesis?.cancel(); } catch { /* không có giọng máy */ }
