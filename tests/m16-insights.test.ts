@@ -59,14 +59,15 @@ describe('Đếm máy dùng', () => {
   it('máy mới: mã gửi đi lần đầu là mã được giữ lại cho các lần sau', async () => {
     await I.sendFeedback({ rating: 5, text: 'Con thích' });
     await I.ping();
-    expect(new Set([...posts.map((p) => p.inst), I.load().inst]).size).toBe(1);
+    expect(new Set([...posts.filter((p) => p.inst).map((p) => p.inst), I.load().inst]).size).toBe(1);
   });
-  it('gửi mỗi ngày một lần kể cả khi chưa bật chia sẻ, kèm tỉnh, không kèm dữ liệu con', async () => {
+  it('gửi mỗi ngày một lần kể cả khi chưa bật chia sẻ, không kèm mã máy, tỉnh hay dữ liệu con', async () => {
     I.setProvince('Thái Nguyên');
     await new Promise((r) => setTimeout(r, 10));
     await I.ping(); await I.ping();
     expect(posts).toHaveLength(1);
-    expect(posts[0]).toMatchObject({ kind: 'ping', prov: 'Thái Nguyên', share: 0 });
+    expect(posts[0]).toMatchObject({ kind: 'count' });
+    expect(posts[0].inst ?? posts[0].prov).toBeUndefined();
     expect(posts[0].events).toBeUndefined();
     expect(I.PROVINCES).toHaveLength(35);
   });
@@ -92,7 +93,7 @@ describe('Nơi nhận không báo đã nhận', () => {
       (globalThis as any).fetch = good;
       await I.flush(); await I.ping();
       expect(I.load().q).toHaveLength(0);
-      expect(posts.map((p) => p.kind)).toEqual(['events', 'ping']);
+      expect(posts.map((p) => p.kind)).toEqual(['events', 'count']);
     });
   }
 });

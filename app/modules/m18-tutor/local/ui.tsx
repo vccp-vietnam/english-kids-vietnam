@@ -1,6 +1,6 @@
 /** Màn trò chuyện với Thầy Mía 2.0: phủ lên bài đang học (đóng lại là học tiếp đúng chỗ). */
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { db } from '../../../core';
+import { db, isOn } from '../../../core';
 import { playClip, sfx, stopAll } from '../../m02-audio';
 import * as Speech from '../../m03-speech';
 import { contentUrl, download, listPacks, status } from '../../m04-packs';
