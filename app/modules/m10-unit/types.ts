@@ -60,7 +60,7 @@ export function unitStars(scores: Record<string, number>, steps: Step[]): { scor
 /** Bước nên học lại khi chưa đủ 3 sao: bước chưa học hoặc dưới 0.6; không có thì bước thấp điểm nhất. */
 export function redoSteps(scores: Record<string, number>, steps: Step[]): Step[] {
   const low = steps.filter((s) => (scores[s.kind] ?? 0) < 0.6);
-  if (low.length || unitStars(scores, steps).stars === 3) return low;
+  if (low.length || !steps.length || unitStars(scores, steps).stars === 3) return low;
   return [steps.reduce((a, b) => (scores[b.kind] < scores[a.kind] ? b : a))];
 }
 

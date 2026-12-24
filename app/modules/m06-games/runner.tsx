@@ -2,11 +2,12 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { sfx, stopClip } from '../m02-audio';
 import { emit } from '../../core';
+import { isOn } from '../../core/flags';
 import { cheerRight, resetStreak } from '../m19-cheer/cheer';
 import { MiniFireworks, Reward } from '../m19-cheer/fx';
 import { currentChildId } from '../m07-profiles';
 import { ActivityView, type Ctx } from './activities';
-import { summarize, type Activity, type ActivityResult, type Media, type PlayLevel } from './types';
+import { summarize, graded, type Activity, type ActivityResult, type Media, type PlayLevel } from './types';
 import '../../ui/kit.css';
 import '../../ui/play.css';
 
@@ -40,6 +41,7 @@ export function Runner(p: RunnerProps) {
     guide: p.guide ?? 'pu',
     activityId: a?.id,
     activityType: a?.type,
+    exam: p.noEnd,
     done: (firstTry, tries, missedWords, noMic) => {
       if (results.current.some((r) => r.id === a.id)) return; // chạm 2 lần
       results.current.push({ id: a.id, type: a.type, firstTry, tries, missedWords, ...(noMic && { noMic }) });
@@ -53,11 +55,24 @@ export function Runner(p: RunnerProps) {
       const next = () => wait.then(() => new Promise((r) => setTimeout(r, a.type === 'flashcard' ? 0 : 250)));
       if (i + 1 < p.activities.length) next().then(() => setI(i + 1));
       else {
-        const s = summarize(results.current);
+        // Câu không chấm được (chưa bật micro) không tính vào sao.
+        const s = summarize(isOn('fairSpeak') ? results.current.filter((r) => !r.noMic) : results.current);
         next().then(() => { if (p.noEnd) return alive.current && p.onFinish({ results: results.current, ...s }); sfx('sao'); setEnd(s); });
       }
     },
   };
+
+  if (end && isOn('fairSpeak') && !graded(results.current))
+    return (
+      <div class="play">
+        <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={() => p.onFinish({ results: results.current, ...end })}>✕</button></div>
+        <div class="done-scr glass" style={{ borderRadius: '28px' }}>
+          <img class="mascot" src={`${import.meta.env.BASE_URL}img/${ctx.guide}.svg`} alt="" />
+          <h2 style={{ fontSize: '34px', color: 'var(--glow-ink)' }}>Well practised!</h2>
+          <button class="btn lime wide" onClick={() => p.onFinish({ results: results.current, ...end })}>Continue ➜</button>
+        </div>
+      </div>
+    );
 
   if (end)
     return (
