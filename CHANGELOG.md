@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 24/12 — Tính sao của Unit đúng sức học (chỉ bản thử)
+- Sao tính theo điểm của mọi bước, kể cả bước học hôm trước; làm lại lấy điểm cao nhất. Cúp vàng chỉ khi đủ 3 sao; sao đã có giữ nguyên.
+
 ## 24/12 — Thầy Mía: ẩn nút Ask ở bài chưa có thầy, mẫu một Unit lớp 4 (chỉ bản thử)
 - Bài chưa có thầy trong máy không còn nút Ask (trước đây nút mở trang claude.ai, đòi tài khoản). Phiếu kết quả cũng bỏ nút đó; bật lại bằng cờ `aiTutor`.
 - Lớp 4 Unit 19 (The animal world) có Thầy Mía trong máy: câu ngắn hơn lớp 5.
