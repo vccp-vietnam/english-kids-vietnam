@@ -1,4 +1,5 @@
 /** Trò "Tìm hình" cho Sổ từ: xếp các từ con đã học lên kệ, dùng giọng "Find the …!" có sẵn của Unit. */
+import { toUS } from '../m04-packs/spelling';
 import { isOn } from '../../core/flags';
 import { listPacks, readJson, fileUrl } from '../m04-packs';
 import { shuffle, type Activity, type Find } from '../m06-games';
@@ -12,13 +13,13 @@ const ALIKE = ['computer,laptop,tablet,tv', 'hat,cap,straw hat', 'ball,basketbal
 
 /** Chọn tối đa 10 vật khác hình, khác từ; từ con còn yếu được lấy trước. Chưa đủ 6 vật thì trả null. */
 export function makeFind(cards: Pick<Card, 'wordId' | 'box' | 'img'>[], items: Find['items'], rnd = Math.random): Find | null {
-  const box = new Map(cards.map((c) => [c.wordId, c.box]));
-  const learned = new Set(cards.map((c) => `${c.wordId} ${c.img}`)); // ưu tiên đúng hình con đã học
-  const rank = (it: Find['items'][number]) => (box.get(wordId(it.word)) ?? 99) + (learned.has(`${wordId(it.word)} ${it.img}`) ? 0 : 0.5);
+  const box = new Map(cards.map((c) => [toUS(c.wordId), c.box]));
+  const learned = new Set(cards.map((c) => `${toUS(c.wordId)} ${c.img}`)); // ưu tiên đúng hình con đã học
+  const rank = (it: Find['items'][number]) => (box.get(toUS(wordId(it.word))) ?? 99) + (learned.has(`${toUS(wordId(it.word))} ${it.img}`) ? 0 : 0.5);
   const words = new Set<string>(), imgs = new Set<string>();
   const picked: Find['items'] = [];
   for (const it of shuffle(items, rnd).sort((a, b) => rank(a) - rank(b))) {
-    const w = wordId(it.word);
+    const w = toUS(wordId(it.word));
     const key = ALIKE.find((g) => g.includes(w))?.[0] ?? w;
     if (picked.length === SLOTS.length || !box.has(w) || w === 'toy' || words.has(key) || imgs.has(it.img)) continue;
     words.add(key); imgs.add(it.img); picked.push(it);

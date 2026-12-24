@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 24/12 — Chữ trong bài viết theo sách Global Success (chỉ bản thử)
+- colour, favourite, neighbour… Bé gõ kiểu Anh hay Mỹ đều đúng; giọng đọc vẫn giọng Mỹ.
+
 ## 24/12 — Chấm nói công bằng hơn (chỉ bản thử)
 - Thừa hoặc thiếu "not", "can't", "never" thì mời bé nói lại; nói hai lần chưa đúng thì nghe lại mẫu rồi đi tiếp.
 - Từ ngắn dễ nhầm (bat/cat, he/she): lần đầu mời nghe mẫu và nói lại.
