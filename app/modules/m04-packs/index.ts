@@ -119,15 +119,18 @@ export async function download(pack: PackInfo, onProgress?: (done: number, total
   onProgress?.(0, total);
   // File .json tải sau cùng, để bài không trỏ tới hình, tiếng chưa có.
   const isJson = (f: PackFile) => f.path.endsWith('.json');
+  const sha = async (b: Blob) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', await b.arrayBuffer())).slice(0, 8)].map((x) => x.toString(16).padStart(2, '0')).join('');
   const get = async (f: PackFile) => {
     const url = fileUrl(pack, f.path); // dùng đường dẫn trong danh mục gói (bản thử có thể trỏ sang gói dùng chung của bản chính)
-    if ((await c.match(url))?.headers.get('x-sha') !== f.sha) {
+    const old = await c.match(url);
+    // Bản đã tải trước đây chưa ghi mã: nội dung còn đúng thì giữ, khỏi tải lại tốn 3G.
+    const kept = old && (old.headers.get('x-sha') ?? (await sha(await old.blob())));
+    if (!kept?.startsWith(f.sha)) {
       const r = await net(url);
       if (!r.ok) throw new Error(`Thiếu file ${f.path} (${r.status})`);
       const blob = await r.blob();
       // Sai mã (máy chủ còn trả file cũ) thì không lưu, lần sau tải lại.
-      const sum = new Uint8Array(await crypto.subtle.digest('SHA-256', await blob.arrayBuffer()));
-      if (![...sum.slice(0, 8)].map((x) => x.toString(16).padStart(2, '0')).join('').startsWith(f.sha)) throw new Error(`File ${f.path} chưa đúng bản`);
+      if (!(await sha(blob)).startsWith(f.sha)) throw new Error(`File ${f.path} chưa đúng bản`);
       await c.put(url, new Response(blob, { headers: { 'Content-Type': r.headers.get('Content-Type') ?? '', 'x-sha': f.sha } }));
       changed++;
     }
