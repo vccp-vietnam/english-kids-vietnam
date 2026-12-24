@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 24/12 — Đếm máy không kèm mã máy (chỉ bản thử)
+- App chỉ gửi số đếm: ngày, máy mới hay cũ, Android/iPhone, ngôn ngữ, bản. Bỏ hai câu không còn đúng trong app.
+
 ## 24/12 — Mất mạng không còn kẹt bài (chỉ bản thử phần tự tải)
 - Mở bài nào thì máy tự tải bài đó và một Unit kế tiếp, không cần bấm gì.
 - Chưa tải mà mất mạng: báo "Con cần có mạng để mở bài này" kèm nút Thử lại; có mạng lại mở được ngay.

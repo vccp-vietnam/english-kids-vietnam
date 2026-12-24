@@ -5,6 +5,11 @@ CREATE TABLE IF NOT EXISTS pings (
   v TEXT, os TEXT, w INTEGER, installed INTEGER, lang TEXT, at TEXT,
   PRIMARY KEY (inst, day, beta)
 );
+-- Đếm máy không mã máy: mỗi dòng là một số đếm trong ngày.
+CREATE TABLE IF NOT EXISTS counts (
+  day TEXT, beta INTEGER, isnew INTEGER, os TEXT, lang TEXT, v TEXT, n INTEGER,
+  PRIMARY KEY (day, beta, isnew, os, lang, v)
+);
 CREATE TABLE IF NOT EXISTS events (
   inst TEXT, ts TEXT, t TEXT, c TEXT, beta INTEGER, prov TEXT, v TEXT, os TEXT,
   data TEXT, at TEXT,

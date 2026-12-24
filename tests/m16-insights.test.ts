@@ -2,6 +2,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { emit } from '../app/core';
 import { _resetEvents } from '../app/core/events';
 import * as I from '../app/modules/m16-insights/insights';
+import { setBetaMode } from '../app/core/flags';
 
 const posts: any[] = [];
 beforeEach(() => {
@@ -94,4 +95,15 @@ describe('Nơi nhận không báo đã nhận', () => {
       expect(posts.map((p) => p.kind)).toEqual(['events', 'ping']);
     });
   }
+});
+
+describe('Đếm không mã máy', () => {
+  it('gửi mỗi ngày một lần, không có mã máy; lần đầu là máy mới', async () => {
+    setBetaMode(true);
+    await I.ping(); await I.ping();
+    expect(posts).toHaveLength(1);
+    expect(Object.keys(posts[0]).sort()).toEqual(['beta', 'day', 'isnew', 'kind', 'lang', 'os', 'v']);
+    expect(posts[0]).toMatchObject({ kind: 'count', isnew: 1 });
+    setBetaMode(false);
+  });
 });
