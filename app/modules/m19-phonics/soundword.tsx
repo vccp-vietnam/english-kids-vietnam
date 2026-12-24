@@ -14,7 +14,7 @@ export interface SoundWordDef { word: string; letters: string[]; lead: string; v
 /** Bài nào có mẫu này (khóa = id bài học). */
 export const SOUND_WORDS: Record<string, SoundWordDef> = {
   'g1-u9': { word: 'pan', letters: ['p', 'a', 'n'], lead: 'p', viLead: 'Mím môi, rồi bật: p!', art: 'pan', chant: true },
-  'g1-u16': { word: 'tap', letters: ['t', 'a', 'p'], lead: 't', viLead: 'Đầu lưỡi gõ sau răng trên: t!', art: '🚰' },
+  'g1-u16': { word: 'tap', letters: ['t', 'a', 'p'], lead: 't', viLead: 'Đầu lưỡi gõ sau răng trên: t!', art: 'tap' },
   'g1-u10': { word: 'map', letters: ['m', 'a', 'p'], lead: 'm', viLead: 'Mím môi, ngân: mmm!', art: '🗺️' },
   'g1-u7': { word: 'sun', letters: ['s', 'u', 'n'], lead: 's', viLead: 'Răng khít, thổi hơi: sss!', art: '☀️' },
 };
@@ -33,10 +33,28 @@ export function PanArt(p: { size?: number }) {
   );
 }
 
+/** Vòi nước đang chảy: vòi cong, tay vặn, dòng nước và chậu. */
+export function TapArt(p: { size?: number }) {
+  return (
+    <svg viewBox="0 -10 200 180" width={p.size ?? 200} role="img" aria-label="tap">
+      <rect x="20" y="22" width="40" height="30" rx="8" fill="#9aa5b1" />
+      <rect x="30" y="50" width="22" height="46" rx="6" fill="#b6c0cb" />
+      <path d="M41 60 L41 30 Q41 14 70 14 L130 14 Q158 14 158 40 L158 62" stroke="#b6c0cb" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+      <rect x="146" y="56" width="24" height="16" rx="5" fill="#8793a0" />
+      <rect x="84" y="-2" width="14" height="22" rx="4" fill="#e0457b" />
+      <rect x="66" y="-4" width="50" height="10" rx="5" fill="#e0457b" />
+      <path d="M158 74 L158 118" stroke="#4aa8e8" stroke-width="12" stroke-linecap="round" />
+      <g fill="#8fd0f5"><circle cx="152" cy="132" r="4" /><circle cx="166" cy="128" r="3.5" /></g>
+      <path d="M96 138 L220 138 L204 166 L112 166 Z" fill="#cfd8e0" transform="translate(-34 0)" />
+      <path d="M70 152 Q130 144 190 152" stroke="#4aa8e8" stroke-width="7" stroke-linecap="round" fill="none" />
+    </svg>
+  );
+}
+
 /** Mốc của chant-p.mp3 (tools/soundword_chant.py): [giây, p = bật môi | w = nói từ | pop, từ]. */
 const CHANT_BEATS: [number, 'p' | 'w' | 'pop', string][] = [[0.1, 'p', 'pan'], [0.72, 'p', 'pan'], [1.34, 'p', 'pan'], [1.96, 'w', 'pan'], [3.2, 'p', 'pot'], [3.82, 'p', 'pot'], [4.44, 'p', 'pot'], [5.06, 'w', 'pot'], [6.3, 'p', 'pig'], [6.92, 'p', 'pig'], [7.54, 'p', 'pig'], [8.16, 'w', 'pig'], [9.4, 'pop', 'pop']];
 const CHANT_ART: Record<string, any> = { pan: <PanArt size={110} />, pot: <span style={{ fontSize: '84px' }}>🍲</span>, pig: <span style={{ fontSize: '84px' }}>🐷</span>, pop: <span style={{ fontSize: '84px' }}>🎈</span> };
-const Art = (p: { a: string; size?: number }) => (p.a === 'pan' ? <PanArt size={p.size ?? 220} /> : <span style={{ fontSize: `${Math.round((p.size ?? 220) * 0.62)}px`, lineHeight: 1 }}>{p.a}</span>);
+const Art = (p: { a: string; size?: number }) => (p.a === 'pan' ? <PanArt size={p.size ?? 220} /> : p.a === 'tap' ? <TapArt size={p.size ?? 200} /> : <span style={{ fontSize: `${Math.round((p.size ?? 220) * 0.62)}px`, lineHeight: 1 }}>{p.a}</span>);
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 export function SoundWordView(p: { def: SoundWordDef; resolveWord: (m: string) => string; onDone: () => void; onExit: () => void }) {
