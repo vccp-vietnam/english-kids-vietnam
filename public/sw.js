@@ -117,6 +117,8 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  // App đang tải gói về máy: đi thẳng ra mạng, không trả bản đã lưu.
+  if (url.search === '?dl') return;
   // Bản thử dùng chung gói y hệt bản chính (đường dẫn ../../content/...): vẫn lấy từ bộ nhớ đệm gói của bản thử.
   const shared = BETA && url.pathname.startsWith(SCOPE.replace(/beta\/$/, '') + 'content/');
   if (url.origin !== location.origin || !(url.pathname.startsWith(SCOPE) || shared)) return;
