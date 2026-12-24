@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 24/12 — Phonics trong bài: thêm 3 bài lớp 1 (chỉ bản thử)
+- Bài At home (tap), At the zoo (map) và In the garden (sun) có thêm màn ngắn ở đầu bước Letters & Sounds: nhìn miệng bé làm âm đầu, chạm từng chữ nghe âm, trượt ngón tay để ghép từ. Mỗi bài một âm đầu khác (t, m, s) nên động tác miệng khác nhau. Có thêm khẩu hình t, m, s, u. Dùng chung cờ `soundWords` (bản chính tắt).
+
 ## 24/12 — Sửa trò Tìm hình hiện tên file thay cho hình
 - Trò Tìm hình vẽ được tranh (không chỉ emoji).
 

@@ -10,10 +10,13 @@ import { MouthPic, MOUTH_TIP, MOUTH_TIP_EN, type Snd } from './mouths';
 import { isOn } from '../../core/flags';
 import './phonics.css';
 
-export interface SoundWordDef { word: string; letters: string[]; lead: string; viLead: string }
+export interface SoundWordDef { word: string; letters: string[]; lead: string; viLead: string; /** 'pan' = hình chảo vẽ sẵn; còn lại là emoji của từ */ art: string; /** chỉ bài pan có bài chant 10 giây */ chant?: boolean }
 /** Bài nào có mẫu này (khóa = id bài học). */
 export const SOUND_WORDS: Record<string, SoundWordDef> = {
-  'g1-u9': { word: 'pan', letters: ['p', 'a', 'n'], lead: 'p', viLead: 'Mím môi, rồi bật: p!' },
+  'g1-u9': { word: 'pan', letters: ['p', 'a', 'n'], lead: 'p', viLead: 'Mím môi, rồi bật: p!', art: 'pan', chant: true },
+  'g1-u16': { word: 'tap', letters: ['t', 'a', 'p'], lead: 't', viLead: 'Đầu lưỡi gõ sau răng trên: t!', art: '🚰' },
+  'g1-u10': { word: 'map', letters: ['m', 'a', 'p'], lead: 'm', viLead: 'Mím môi, ngân: mmm!', art: '🗺️' },
+  'g1-u7': { word: 'sun', letters: ['s', 'u', 'n'], lead: 's', viLead: 'Răng khít, thổi hơi: sss!', art: '☀️' },
 };
 
 /** Cái chảo vẽ rõ: thân tròn, lòng chảo, cán dài, lỗ treo. */
@@ -33,11 +36,13 @@ export function PanArt(p: { size?: number }) {
 /** Mốc của chant-p.mp3 (tools/soundword_chant.py): [giây, p = bật môi | w = nói từ | pop, từ]. */
 const CHANT_BEATS: [number, 'p' | 'w' | 'pop', string][] = [[0.1, 'p', 'pan'], [0.72, 'p', 'pan'], [1.34, 'p', 'pan'], [1.96, 'w', 'pan'], [3.2, 'p', 'pot'], [3.82, 'p', 'pot'], [4.44, 'p', 'pot'], [5.06, 'w', 'pot'], [6.3, 'p', 'pig'], [6.92, 'p', 'pig'], [7.54, 'p', 'pig'], [8.16, 'w', 'pig'], [9.4, 'pop', 'pop']];
 const CHANT_ART: Record<string, any> = { pan: <PanArt size={110} />, pot: <span style={{ fontSize: '84px' }}>🍲</span>, pig: <span style={{ fontSize: '84px' }}>🐷</span>, pop: <span style={{ fontSize: '84px' }}>🎈</span> };
+const Art = (p: { a: string; size?: number }) => (p.a === 'pan' ? <PanArt size={p.size ?? 220} /> : <span style={{ fontSize: `${Math.round((p.size ?? 220) * 0.62)}px`, lineHeight: 1 }}>{p.a}</span>);
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 export function SoundWordView(p: { def: SoundWordDef; resolveWord: (m: string) => string; onDone: () => void; onExit: () => void }) {
   const { def } = p;
-  const [rs, setRs] = useState<((m: string) => string) | null>(null);
+  const [rs, setRs] = useState<((m: string) => string) | null>(null); // âm lẻ lấy từ ngân hàng ph-5
+  const [rsChant, setRsChant] = useState<((m: string) => string) | null>(null);
   const [step, setStep] = useState<0 | 1 | 2>(0);
   const [lit, setLit] = useState(-1);
   const [tapped, setTapped] = useState<number[]>([]);
@@ -48,7 +53,7 @@ export function SoundWordView(p: { def: SoundWordDef; resolveWord: (m: string) =
   const row = useRef<HTMLDivElement>(null);
   const snd = (l: string) => { if (rs) return Audio.playClip(rs(`audio/s-${l}.mp3`)).catch(() => {}); };
   const sayWord = () => Audio.playClip(p.resolveWord(`audio/w-${def.word}.mp3`)).catch(() => {});
-  useEffect(() => { loadPhonics('ph-1').then((d) => setRs(() => d.resolve), () => setRs(null)); return () => { run.current++; timers.current.forEach(clearTimeout); Audio.stopClip(); }; }, []);
+  useEffect(() => { loadPhonics('ph-5').then((d) => setRs(() => d.resolve), () => setRs(null)); if (def.chant) loadPhonics('ph-1').then((d) => setRsChant(() => d.resolve), () => setRsChant(null)); return () => { run.current++; timers.current.forEach(clearTimeout); Audio.stopClip(); }; }, []);
   const [cur, setCur] = useState<{ w: string; hit: boolean }>({ w: '', hit: false });
   const [mOpen, setMOpen] = useState(false);
   const timers = useRef<number[]>([]);
@@ -57,11 +62,20 @@ export function SoundWordView(p: { def: SoundWordDef; resolveWord: (m: string) =
     timers.current.forEach(clearTimeout); timers.current = [];
     setCur({ w: '', hit: false });
     if (!rs) return;
-    Audio.playClip(rs('audio/chant-p.mp3')).catch(() => {});
-    for (const [t, k, w] of CHANT_BEATS) timers.current.push(window.setTimeout(() => { if (run.current !== id) return; setCur({ w, hit: k !== 'w' }); if (k !== 'w') { setPop((n) => n + 1); setMOpen(true); timers.current.push(window.setTimeout(() => setMOpen(false), 260)); } }, t * 1000));
-    timers.current.push(window.setTimeout(() => { if (run.current === id) setCur({ w: '', hit: false }); }, 9900));
+    const at = (t: number, f: () => void) => timers.current.push(window.setTimeout(() => { if (run.current === id) f(); }, t));
+    if (def.chant) {
+      if (!rsChant) return;
+      Audio.playClip(rsChant('audio/chant-p.mp3')).catch(() => {});
+      for (const [t, k, w] of CHANT_BEATS) at(t * 1000, () => { setCur({ w, hit: k !== 'w' }); if (k !== 'w') { setPop((n) => n + 1); setMOpen(true); timers.current.push(window.setTimeout(() => setMOpen(false), 260)); } });
+      at(9900, () => setCur({ w: '', hit: false }));
+      return;
+    }
+    // bài ngắn: nhìn miệng, nghe âm 3 lần, rồi nghe cả từ
+    for (let k = 0; k < 3; k++) at(300 + k * 1100, () => { setCur({ w: '', hit: true }); setMOpen(true); snd(def.lead); timers.current.push(window.setTimeout(() => setMOpen(false), 700)); });
+    at(3800, () => { setCur({ w: def.word, hit: false }); sayWord(); });
+    at(5600, () => setCur({ w: '', hit: false }));
   };
-  useEffect(() => { if (rs && step === 0) song(); }, [rs, step]);
+  useEffect(() => { if (rs && (!def.chant || rsChant) && step === 0) song(); }, [rs, rsChant, step]);
   const [shown, setShown] = useState('');
   const tap = (i: number) => { setShown(def.letters[i]); setLit(i); snd(def.letters[i]); setTapped((t) => (t.includes(i) ? t : [...t, i])); setTimeout(() => setLit(-1), 500); };
   const reachTo = (i: number) => {
@@ -82,8 +96,8 @@ export function SoundWordView(p: { def: SoundWordDef; resolveWord: (m: string) =
     return (
       <div class="ph sw">
         {bar(20)}
-        <div class="sw-mouth"><MouthPic sound="p" open={mOpen} size={185} /></div>
-        <div class="sw-art">{cur.w ? CHANT_ART[cur.w] : null}</div>
+        <div class="sw-mouth"><MouthPic sound={def.lead as Snd} open={mOpen} size={185} /></div>
+        <div class="sw-art">{cur.w ? (def.chant ? CHANT_ART[cur.w] : <Art a={def.art} size={110} />) : null}</div>
         <div class="sw-big">{cur.w && !cur.hit ? `${cur.w}!` : `/${def.lead}/ /${def.lead}/ /${def.lead}/`}</div>
         <div class="sw-tip">{isOn('enUI') ? MOUTH_TIP_EN[def.lead as Snd] : def.viLead}</div>
         <div class="row" style={{ justifyContent: 'center' }}>
@@ -96,7 +110,7 @@ export function SoundWordView(p: { def: SoundWordDef; resolveWord: (m: string) =
     return (
       <div class="ph sw">
         {bar(55)}
-        <div class="sw-pic">{shown ? <MouthPic sound={shown as Snd} size={165} /> : <PanArt size={100} />}</div>
+        <div class="sw-pic">{shown ? <MouthPic sound={shown as Snd} size={165} /> : <Art a={def.art} size={100} />}</div>
         <div class="sw-tip">{isOn('enUI') ? (shown ? MOUTH_TIP_EN[shown as Snd] : '👆 Tap each letter') : shown ? MOUTH_TIP[shown as Snd] : '👆 Chạm từng chữ'}</div>
         <div class="tiles">{def.letters.map((c, i) => <button key={i} class={'tile' + (lit === i ? ' lit' : '')} data-i={i} onClick={() => tap(i)}>{c}</button>)}</div>
         {tapped.length === def.letters.length ? <button class="btn lime wide" onClick={() => { Audio.sfx('sao'); setStep(2); }}>Next ➜</button> : <p class="sw-tip">{tapped.length}/{def.letters.length}</p>}
@@ -105,7 +119,7 @@ export function SoundWordView(p: { def: SoundWordDef; resolveWord: (m: string) =
   return (
     <div class="ph sw">
       {bar(85)}
-      <div class="sw-pic" style={{ opacity: whole ? 1 : 0.25 }} onClick={whole ? sayWord : undefined}><PanArt /></div>
+      <div class="sw-pic" style={{ opacity: whole ? 1 : 0.25 }} onClick={whole ? sayWord : undefined}><Art a={def.art} size={190} /></div>
       <div class="sw-tip">{whole ? `${def.word}!` : isOn('enUI') ? '👉 Slide your finger under the letters' : '👉 Trượt ngón tay dưới các chữ'}</div>
       <div class={'tiles sw-slide' + (whole ? ' merged' : '')} ref={row} onPointerMove={onMove} onPointerDown={onMove}>
         {def.letters.map((c, i) => <button key={i} class={'tile' + (lit === i || (whole && true) ? ' lit' : '')} data-i={i} style={{ touchAction: 'none' }}>{c}</button>)}

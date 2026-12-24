@@ -135,7 +135,7 @@ describe('âm trong từ của bài (mẫu pan)', () => {
     const fs = await import('node:fs');
     for (const [lesson, d] of Object.entries(SOUND_WORDS)) {
       expect(d.letters.join('')).toBe(d.word);
-      for (const l of [...d.letters, d.lead]) expect(fs.existsSync(`content/phonics/ph-1/audio/s-${l}.mp3`), `s-${l}`).toBe(true);
+      for (const l of [...d.letters, d.lead]) expect(fs.existsSync(`content/phonics/ph-5/audio/s-${l}.mp3`), `s-${l}`).toBe(true);
       const dir = fs.readdirSync('content/english').find((x) => x.startsWith(lesson + '-'))!;
       expect(fs.existsSync(`content/english/${dir}/audio/w-${d.word}.mp3`)).toBe(true);
     }
@@ -158,7 +158,7 @@ describe('chant của mẫu âm trong từ', () => {
 describe('khẩu hình mẫu pan', () => {
   it('có chữ hướng dẫn cho từng âm, /p/ nói "mím môi" không nói "chụm môi"', async () => {
     const { MOUTH_TIP } = await import('../app/modules/m19-phonics/mouths');
-    expect(Object.keys(MOUTH_TIP).sort()).toEqual(['a', 'n', 'p']);
+    expect(Object.keys(MOUTH_TIP).sort()).toEqual(['a', 'm', 'n', 'p', 's', 't', 'u']);
     expect(MOUTH_TIP.p).toContain('Mím môi');
     for (const t of Object.values(MOUTH_TIP)) expect(t).not.toMatch(/chụm/i);
   });
