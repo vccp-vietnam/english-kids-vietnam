@@ -11,7 +11,7 @@ import { isOn } from '../../core/flags';
 import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
 import { Runner, finishLesson, saveStep, getProgress, summarize, type ActivityResult, type Media } from '../m06-games';
 import type { Child } from '../m07-profiles';
-import { levelOf, showTextOf, PRAISE, weakSteps, rolePlay, type Lesson7, type Step, type Line } from './types';
+import { levelOf, showTextOf, PRAISE, weakSteps, unitStars, redoSteps, rolePlay, type Lesson7, type Step, type Line } from './types';
 import '../../ui/kit.css';
 import '../../ui/play.css';
 import '../../ui/map.css';
@@ -166,14 +166,14 @@ function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Me
 /** Phiếu kết quả: sao, lời khen, bước còn yếu, từ cần ôn, gợi ý cho bố mẹ, nút Thầy Mía. */
 export function ResultCard(p: { lesson: Lesson7; stars: 1 | 2 | 3; scores: Record<string, number>; missed: string[]; onAgain: (k: string) => void; onExit: () => void }) {
   const praise = PRAISE[p.stars][Math.floor(Math.random() * 3)];
-  const weak = weakSteps(p.scores, p.lesson.steps);
+  const weak = (isOn('unitStars') ? redoSteps : weakSteps)(p.scores, p.lesson.steps);
   return (
     <div class="play">
       <div class="done-scr glass" style={{ borderRadius: '28px' }}>
         <img class="mascot" src={`${base}img/${p.lesson.strand === 'C' ? 'sam' : 'pu'}.svg`} alt="" />
         <h2 style={{ fontSize: '34px', color: 'var(--glow-ink)' }}>{praise}</h2>
         <div class="stars">{[1, 2, 3].map((k) => <i class={k <= p.stars ? '' : 'off'} style={{ animationDelay: `${k * 0.2}s` }}>⭐</i>)}</div>
-        <Reward childId={currentChildId()} stars={p.stars} big />
+        <Reward childId={currentChildId()} stars={p.stars} big={!isOn('unitStars') || p.stars === 3} />
       </div>
       <div class="glass" style={{ padding: '14px 16px', borderRadius: '22px' }}>
         {p.lesson.steps.map((s) => (
@@ -231,14 +231,16 @@ export function LessonPlayer(p: { child: Child; packId: string; onExit: () => vo
 
   const done = async (s: Step, r: ActivityResult[], score: number) => {
     results.current[s.kind] = r;
-    const ns = { ...scores, [s.kind]: score };
+    // Làm lại một bước thì giữ điểm cao nhất
+    const ns = { ...scores, [s.kind]: isOn('unitStars') ? Math.max(scores[s.kind] ?? 0, score) : score };
     setScores(ns);
     setStep(null);
     await saveStep(p.child.id, L.id, L.strand, s.kind, score);
     if (L.steps.every((x) => ns[x.kind] != null) && Object.keys(results.current).length) {
-      const { stars, score: total } = summarize(all());
+      const { stars, score: total } = isOn('unitStars') ? unitStars(ns, L.steps) : summarize(all());
+      const saved = isOn('unitStars') ? (await getProgress(p.child.id, L.id))?.stars ?? 0 : 0;
       await finishLesson({ childId: p.child.id, lessonId: L.id, strand: L.strand, stars, score: total, results: all(), minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
-      setEnd({ stars });
+      setEnd({ stars: Math.max(stars, saved) as 1 | 2 | 3 }); // sao đã có thì giữ, không trừ
     }
   };
 
@@ -248,6 +250,11 @@ export function LessonPlayer(p: { child: Child; packId: string; onExit: () => vo
   const next = L.steps.findIndex((s) => scores[s.kind] == null);
   const cover = d.pack.cover && resolve(d.pack.cover);
   const openResult = async () => {
+    if (isOn('unitStars')) {
+      const pr = await getProgress(p.child.id, L.id);
+      setEnd({ stars: Math.max(unitStars(scores, L.steps).stars, Math.min(3, pr?.stars ?? 0)) as 1 | 2 | 3 });
+      return;
+    }
     // Bài đã xong từ lần trước (lần này chưa làm bước nào): hiện số sao đã lưu, không tự cho 3 sao.
     if (!all().length) { const pr = await getProgress(p.child.id, L.id); setEnd({ stars: (Math.min(3, Math.max(1, pr?.stars ?? 1)) as 1 | 2 | 3) }); return; }
     setEnd({ stars: summarize(all()).stars });
