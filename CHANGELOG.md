@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 25/12 — App nhẹ hơn
+- Giọng đọc các câu dài được nén nhẹ, tải bài và truyện nhanh hơn. Từ đơn, cụm ngắn và phần Âm chữ giữ nguyên.
+
 ## 24/12 — Địa chỉ mới
 - App chuyển sang https://vietkids-english.github.io/english-kids-vietnam/ ; mã QR và link chia sẻ theo địa chỉ mới.
 
