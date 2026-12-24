@@ -1,10 +1,5 @@
 -- Kho số liệu của VietKids English (Cloudflare D1, tên kho: vietkids-english-insights).
--- Khóa chính giúp app gửi lại cùng số liệu thì không bị tính hai lần.
-CREATE TABLE IF NOT EXISTS pings (
-  inst TEXT, day TEXT, beta INTEGER, first TEXT, prov TEXT, share INTEGER,
-  v TEXT, os TEXT, w INTEGER, installed INTEGER, lang TEXT, at TEXT,
-  PRIMARY KEY (inst, day, beta)
-);
+-- events, feedback: khóa chính giúp app gửi lại cùng số liệu thì không bị tính hai lần.
 -- Đếm máy không mã máy: mỗi dòng là một số đếm trong ngày.
 CREATE TABLE IF NOT EXISTS counts (
   day TEXT, beta INTEGER, isnew INTEGER, os TEXT, lang TEXT, v TEXT, n INTEGER,
