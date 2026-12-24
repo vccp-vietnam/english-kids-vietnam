@@ -25,7 +25,6 @@ const levelFor = (c: Child): PlayLevel => (c.level === 'k' ? 'kinder' : 'easy');
 export function PhonicsCorner(props: { child: Child; onBack: () => void; onOpen: (pack: string, what: string) => void }) {
   const [ds, setDs] = useState<Record<string, Awaited<ReturnType<typeof loadPhonics>>>>({});
   const [done, setDone] = useState<Record<string, number>>({});
-  const [passed, setPassed] = useState(0);
   useEffect(() => {
     (async () => {
       const o: Record<string, number> = {};
@@ -38,7 +37,6 @@ export function PhonicsCorner(props: { child: Child; onBack: () => void; onOpen:
         for (const id of [...x.lesson.letters.map((l) => `${s.pack}-${l.l}`), `${s.pack}-blend`, `${s.pack}-tricky`, `${s.pack}-check`]) o[id] = (await getProgress(props.child.id, id))?.stars ?? 0;
       }
       setDs(m); setDone(o);
-      setPassed((await getPhState(props.child.id)).passed);
     })();
   }, []);
   return (
@@ -46,12 +44,13 @@ export function PhonicsCorner(props: { child: Child; onBack: () => void; onOpen:
       <div class="play-top"><button class="xbtn" aria-label="Về bản đồ" onClick={props.onBack}>←</button><h2>🔤 Letters & Sounds</h2></div>
       {STAGES.map((s) => {
         const d = s.pack ? ds[s.pack] : undefined;
-        const open = !!d && s.n <= passed + 1; // chặng sau chỉ mở khi qua kiểm tra cuối chặng trước
+        const open = !!s.pack; // Góc chữ cái mở hết các chặng để bé tập tự do; thứ tự âm chỉ áp cho phần khởi động hằng ngày
         return (
           <div class={'stage glass' + (open ? '' : ' lock')} key={s.n}>
-            <div><b>{s.vi}</b> {!s.pack ? <small>🔒 sắp có</small> : !open && <small>🔒 làm xong kiểm tra chặng trước</small>}</div>
+            <div><b>{s.vi}</b> {!s.pack && <small>🔒 sắp có</small>}</div>
             <div class="sounds">{s.sounds}</div>
-            {open && (
+            {open && !d && <div class="sounds">…</div>}
+            {open && d && (
               <>
                 <div class="letters">
                   {d!.lesson.letters.map((l) => (
