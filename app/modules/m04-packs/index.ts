@@ -3,7 +3,8 @@
  * "Tải trước" cả gói vào bộ nhớ đệm để học không mạng, xóa gói, xem dung lượng.
  * Trạng thái gói đã tải nằm ngay trong Cache Storage (không cần kho IndexedDB mới).
  */
-import { emit } from '../../core';
+import { emit, isOn } from '../../core';
+import { britishLesson } from './spelling';
 
 export const M04_VERSION = 'm04-v0.1';
 
@@ -71,7 +72,9 @@ async function loadManifestById(id: string): Promise<Manifest | null> {
 
 /** Đọc một file JSON trong gói, ví dụ readJson(pack, 'words.json'). */
 export async function readJson<T = unknown>(pack: { path: string }, file: string): Promise<T> {
-  return getJson<T>(fileUrl(pack, file));
+  const data = await getJson<T>(fileUrl(pack, file));
+  // Truyện giữ nguyên chữ; bài học viết theo sách (cờ britSpell).
+  return file !== 'story.json' && isOn('britSpell') ? britishLesson(data) : data;
 }
 
 async function readMark(id: string): Promise<(Installed & { path: string }) | null> {

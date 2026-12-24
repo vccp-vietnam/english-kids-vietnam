@@ -20,6 +20,7 @@ Cần: M1. Mã: `app/modules/m04-packs/`, `public/sw.js`, `tools/pack.mjs` · Th
 | `registerOffline()` | Bật service worker theo phần app (bản thử chỉ quản /beta/) |
 
 ## Quy tắc
+- Cờ `britSpell`: `readJson` đổi chữ bài học sang kiểu Anh (`spelling.ts`), trừ truyện. File bài và giọng đọc không đổi.
 - Trạng thái gói đã tải lưu ngay trong Cache Storage (`vk-packs-v1`, bản thử `vk-beta-packs-v1`), không thêm kho vào M1.
 - Service worker: gói = lấy bộ nhớ đệm trước (trả đúng đoạn 206 cho Safari phát MP3); khung app = mạng trước, mất mạng dùng bản đã lưu.
 - Gói trong trang thử là gói giả (hình tự vẽ, tiếng chuông thay giọng đọc).

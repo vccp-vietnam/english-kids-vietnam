@@ -1,6 +1,7 @@
 /** Sổ từ vựng (M12): mỗi từ một thẻ, ôn ngắt quãng 1 → 2 → 4 → 7 → 14 ngày; sai thì ôn lại từ đầu. */
 import { db, emit, on } from '../../core';
 import { listPacks, readJson, type PackInfo } from '../m04-packs';
+import { toUK, toUS } from '../m04-packs/spelling';
 
 export const INTERVALS = [1, 2, 4, 7, 14];
 /** Ô cuối: đã thuộc (ôn lại sau 30 ngày cho chắc). */
@@ -63,7 +64,9 @@ export async function addWords(childId: string, words: WordIn[], o: { strand: Ca
   const byId = new Map(words.map((w) => [wordId(w.word), w]));
   for (const m of missed) if (!byId.has(m)) byId.set(m, { word: m });
   for (const [id, w] of byId) {
-    const old = await db.get<Card>('vocab', [childId, id]);
+    // Thẻ cũ có thể viết kiểu Anh hoặc Mỹ: vẫn là một từ, giữ tiến độ.
+    let old: Card | undefined;
+    for (const k of new Set([id, toUS(id), toUK(id)])) old ??= await db.get<Card>('vocab', [childId, k]);
     if (old) {
       if (missed.has(id)) await db.put('vocab', { ...old, box: 0, due: day, missed: true });
       continue;
