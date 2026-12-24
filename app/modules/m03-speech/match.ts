@@ -1,3 +1,4 @@
+import { toUS } from '../m04-packs/spelling';
 /** So khớp câu con nói với câu mẫu (thuần, dễ thử tự động). */
 export type Level = 'easy' | 'normal';
 
@@ -29,7 +30,7 @@ export function normalize(s: string): string[] {
   let t = s.toLowerCase().replace(/[’‘`]/g, "'").replace(/\+/g, ' plus ').replace(/=/g, ' is ').replace(/(\d)\s*-\s*(\d)/g, '$1 minus $2');
   t = t.replace(/[a-z]+'[a-z]+/g, (w) => CONTRACT[w] ?? w.replace(/'s$/, 's').replace("'", ''));
   t = t.replace(/\d+/g, (d) => ` ${numWords(+d)} `);
-  return t.replace(/[^a-z\s]/g, ' ').split(/\s+/).filter(Boolean);
+  return toUS(t.replace(/[^a-z\s]/g, ' ')).split(/\s+/).filter(Boolean);
 }
 
 export function similarity(a: string, b: string): number {

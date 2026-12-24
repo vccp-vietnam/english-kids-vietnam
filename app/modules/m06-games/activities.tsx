@@ -7,6 +7,7 @@ import type { ComponentChildren } from 'preact';
 import { playClip, sfx, stopClip } from '../m02-audio';
 import { emit } from '../../core';
 import { FindV } from './find';
+import { toUS, toUK } from '../m04-packs/spelling';
 import * as Speech from '../m03-speech';
 import { shuffle, shuffleDifferent, type Activity, type Media, type PlayLevel } from './types';
 
@@ -356,7 +357,7 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
         <div class="sentence">{a.frame ?? a.say}</div>
         {a.bank && <p class="bank">{a.bank.map((w) => <span>{w}</span>)}</p>}
         {res && !res.reason && !a.frame && (
-          <p style={{ fontSize: '22px' }}>{res.words.map((w) => <span style={{ color: w.ok ? 'var(--lime-ink)' : 'var(--pink-ink)', marginRight: '6px' }}>{w.word}</span>)}</p>
+          <p style={{ fontSize: '22px' }}>{res.words.map((w) => <span style={{ color: w.ok ? 'var(--lime-ink)' : 'var(--pink-ink)', marginRight: '6px' }}>{isOn('britSpell') ? toUK(w.word) : w.word}</span>)}</p>
         )}
         {res?.reason && <p class="muted">{isOn('enUI') ? (res.reason === 'no-speech' ? "I can't hear you. Say it louder!" : res.reason === 'error' || res.reason === 'busy' ? 'Oops! Try again.' : "The mic doesn't work. Ask a parent.") : Speech.REASON_VI[res.reason]}</p>}
       </div>
@@ -475,7 +476,8 @@ function ReadV({ a, ctx }: { a: Extract<Activity, { type: 'read' }>; ctx: Ctx })
   );
 }
 
-const norm = (s: string) => s.toLowerCase().replace(/[.!?,]+/g, '').replace(/\s+/g, ' ').trim();
+// colour hay color đều đúng.
+const norm = (s: string) => toUS(s.toLowerCase()).replace(/[.!?,]+/g, '').replace(/\s+/g, ' ').trim();
 
 /** Từ cùng nghĩa: câu chỉ nhìn hình (không nghe đọc) thì viết từ nào cũng đúng. */
 const SAME = ['mother mom mum', 'father dad', 'grandmother grandma', 'grandfather grandpa', 'bike bicycle', 'plane airplane aeroplane', 'cook chef', 'present gift', 'rabbit bunny', 'sick ill',
@@ -493,7 +495,7 @@ function WriteV({ a, ctx }: { a: Extract<Activity, { type: 'write' }>; ctx: Ctx 
   // Lời đề không có tiếng thì đọc bằng giọng máy
   useEffect(() => { if (en && !a.audio && a.prompt) void machineSay(a.prompt); }, [a.id]);
   // Câu không có tiếng và không cho sẵn ý: bé bấm nghe từ cần viết thay cho nghĩa tiếng Việt
-  const hear = () => void sayUrl(ctx.resolve(`audio/w-${word.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.mp3`), word);
+  const hear = () => void sayUrl(ctx.resolve(`audio/w-${toUS(word).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.mp3`), word);
   // Nút nổi 'Ask' đè lên câu và nút Check khi bàn phím mở: ẩn trong lúc viết
   useEffect(() => { document.body.classList.add('in-write'); return () => document.body.classList.remove('in-write'); }, []);
   const finish = () => { setOk(true); setTimeout(() => t.right(), 800); };
