@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 24/12 — Sửa trò Tìm hình hiện tên file thay cho hình
+- Trò Tìm hình vẽ được tranh (không chỉ emoji).
+
 ## 24/12 — Thêm 3 tranh truyện vẽ đúng lời
 - Truyện "Các pha của trăng", "Bạch Tuyết" và "Hạt giống nhỏ" có thêm tranh đúng số lượng, thay cảnh biểu tượng.
 

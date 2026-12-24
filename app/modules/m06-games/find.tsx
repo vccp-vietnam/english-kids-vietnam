@@ -154,7 +154,10 @@ export function FindV({ a, ctx }: { a: Find; ctx: Ctx }) {
             {hit === it.word && <circle cx={it.x} cy={it.y} r={it.size * 0.66} fill="#fff" fill-opacity=".55" stroke="#22a447" stroke-width="5" />}
             {rWrong >= 2 && !hit && it.word === want.word && <circle class="find-hint" cx={it.x} cy={it.y} r={it.size * 0.66} fill="none" stroke="#ff8a00" stroke-width="5" />}
             <circle cx={it.x} cy={it.y} r={it.size * 0.55} fill="transparent" />
-            <text x={it.x} y={it.y} font-size={it.size} text-anchor="middle" dominant-baseline="central">{it.img}</text>
+            {/* Hình trong bài có thể là emoji hoặc tranh (đường dẫn file trong gói) */}
+            {/\.(svg|png|jpe?g|webp)$/i.test(it.img)
+              ? <image href={ctx.resolve(it.img)} x={it.x - it.size / 2} y={it.y - it.size / 2} width={it.size} height={it.size} />
+              : <text x={it.x} y={it.y} font-size={it.size} text-anchor="middle" dominant-baseline="central">{it.img}</text>}
           </g>
         ))}
         {[hit, bad].map((w) => { const it = a.items.find((i) => i.word === w); return it ? <text class="find-word" x={Math.min(310, Math.max(50, it.x))} y={it.y + it.size * 0.66 + 12} text-anchor="middle">{it.word}</text> : null; })}
