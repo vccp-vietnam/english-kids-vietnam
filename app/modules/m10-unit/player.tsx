@@ -8,7 +8,7 @@ import { RoundsStep, hasRounds } from './rounds';
 import { ChantPics, MindMapView, Img, chantImages, sayAlong } from './lively';
 import { PhonicsStep } from '../m19-phonics';
 import { isOn } from '../../core/flags';
-import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
+import { listPacks, readJson, fileUrl, type PackInfo, prefetch, status } from '../m04-packs';
 import { Runner, finishLesson, saveStep, getProgress, summarize, type ActivityResult, type Media } from '../m06-games';
 import type { Child } from '../m07-profiles';
 import { levelOf, showTextOf, PRAISE, weakSteps, unitStars, redoSteps, rolePlay, type Lesson7, type Step, type Line } from './types';
@@ -24,6 +24,8 @@ export const AI_TUTOR_URL = TUTOR_URL;
 export async function loadLesson(packId: string): Promise<{ pack: PackInfo; lesson: Lesson7 }> {
   const pack = (await listPacks()).find((p) => p.id === packId);
   if (!pack) throw new Error('Chưa có gói ' + packId);
+  // Mất mạng mà bài mới tải dở thì không mở (thiếu hình, tiếng).
+  if (isOn('autoSave') && !navigator.onLine && (await status(pack)) === 'none') throw new Error('Chưa tải ' + packId);
   const lesson = await readJson<Lesson7>(pack, 'lesson.json');
   // Lớp 1–2: bước âm của Unit thành bước "Chữ & âm" dùng bộ phonics chung (xem StepRun)
   if (lesson.strand === 'B' && (lesson.grade === 'g1' || lesson.grade === 'g2'))
@@ -32,6 +34,14 @@ export async function loadLesson(packId: string): Promise<{ pack: PackInfo; less
   if (!isOn('grammar')) lesson.steps = lesson.steps.filter((x) => x.kind !== 'grammar');
   if (!isOn('step8')) lesson.steps = lesson.steps.map((x) => (x.activities?.some((a) => a.type === 'find') ? { ...x, activities: x.activities.filter((a) => a.type !== 'find') } : x));
   return { pack, lesson };
+}
+
+/** Tải sẵn: âm chữ (lớp 1–2, tải trước để bài đã đánh dấu là đủ), bài đang mở, lời khen, rồi một Unit kế tiếp. */
+async function saveForOffline(id: string) {
+  const u = /^(g[1-5])-u(\d+)-/.exec(id);
+  const next = u && (await listPacks()).find((x) => x.id.startsWith(`${u[1]}-u${+u[2] + 1}-`));
+  const sounds = /^g[12]-/.test(id) ? ['ph-1', 'ph-2', 'ph-3', 'ph-4', 'ph-5'] : [];
+  await prefetch([...sounds, id, 'ui-praise', ...(next ? [next.id] : [])]);
 }
 
 export { chantLineAt };
@@ -214,15 +224,16 @@ function Road({ n }: { n: number }) {
 export function LessonPlayer(p: { child: Child; packId: string; onExit: () => void }) {
   const [d, setD] = useState<{ pack: PackInfo; lesson: Lesson7 } | null>(null);
   const [err, setErr] = useState('');
+  const [again, setAgain] = useState(0);
   const [step, setStep] = useState<number | null>(null);
   const [scores, setScores] = useState<Record<string, number>>({});
   const [end, setEnd] = useState<{ stars: 1 | 2 | 3 } | null>(null);
   const results = useRef<Record<string, ActivityResult[]>>({});
   const t0 = useRef(Date.now());
   useEffect(() => {
-    loadLesson(p.packId).then(async (x) => { setD(x); const pr = await getProgress(p.child.id, x.lesson.id); if (pr) setScores(pr.steps); }, (e) => setErr(e.message));
-  }, [p.packId, p.child.id]);
-  if (err) return <div class="play"><p class="msg">Chưa tải được bài: {err}</p><button class="btn" onClick={p.onExit}>←</button></div>;
+    loadLesson(p.packId).then(async (x) => { setD(x); const pr = await getProgress(p.child.id, x.lesson.id); if (pr) setScores(pr.steps); if (isOn('autoSave')) void saveForOffline(x.pack.id); }, (e) => setErr(e.message));
+  }, [p.packId, p.child.id, again]);
+  if (err) return <div class="play"><div class="play-top"><button class="xbtn" aria-label="Quay lại" onClick={p.onExit}>←</button></div><p class="msg">📶 Con cần có mạng để mở bài này</p><button class="btn lime wide" onClick={() => { setErr(''); setAgain(again + 1); }}>Thử lại</button></div>;
   if (!d) return <div class="play"><p class="muted" style={{ textAlign: 'center' }}>Loading…</p></div>;
   const L = d.lesson;
   const resolve = (m: Media) => fileUrl(d.pack, m);
