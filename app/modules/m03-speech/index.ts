@@ -5,7 +5,7 @@
 import { getSetting, isOn } from '../../core';
 import { bestMatch, type Level, type MatchResult } from './match';
 
-export { bestMatch, normalize, scoreOne, PASS, type Level, type MatchResult } from './match';
+export { bestMatch, normalize, scoreOne, samePolarity, shortWordsHeard, PASS, type Level, type MatchResult } from './match';
 export const M03_VERSION = 'm03-v0.1';
 
 export type Reason = 'unsupported' | 'no-consent' | 'off' | 'denied' | 'no-speech' | 'busy' | 'error';

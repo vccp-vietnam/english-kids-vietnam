@@ -78,6 +78,7 @@ export function skills(list: Progress[]): Skills {
   const acc = { listen: [] as number[], speak: [] as number[], read: [] as number[], write: [] as number[], math: [] as number[] };
   for (const p of list) {
     for (const [k, v] of Object.entries(p.steps ?? {})) {
+      if (p.ungraded?.includes(k)) continue;
       if (p.strand === 'C') { if (k !== 'warmup') acc.math.push(v); continue; }
       for (const s of ['listen', 'speak', 'read', 'write'] as const) if (SKILL_STEPS[s].includes(k)) acc[s].push(v);
     }

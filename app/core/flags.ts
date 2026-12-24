@@ -30,6 +30,7 @@ export const FLAGS = {
   unitStars: { on: false, betaOn: true, label: 'Sao của Unit tính theo điểm mọi bước' },
   autoSave: { on: false, betaOn: true, label: 'Mở bài thì tự tải về máy (bài đang học và Unit kế tiếp)' },
   anonCount: { on: false, betaOn: true, label: 'Đếm máy không kèm mã máy' },
+  fairSpeak: { on: false, betaOn: true, label: 'Chấm nói: bắt sai phủ định, không micro thì không tính sao' },
 } satisfies Record<string, FlagDef>;
 
 export type FlagName = keyof typeof FLAGS;

@@ -82,3 +82,14 @@ export function bestMatch(heard: string[], expected: string | string[], level: L
   }
   return best;
 }
+
+const isNeg = (s: string) => normalize(s).some((w) => w === 'not' || w === 'never' || w === 'no' || w === 'cannot');
+/** Phương án máy nghe rõ nhất phải cùng ý khẳng định/phủ định với một câu mẫu ("can't" khác "can"). */
+export function samePolarity(heard: string, expected: string[]): boolean {
+  return expected.some((e) => isNeg(e) === isNeg(heard));
+}
+/** Từ ngắn (2–3 chữ) của câu mẫu phải nghe đúng y ở ít nhất một phương án ("bat" khác "cat", "he" khác "she"). */
+export function shortWordsHeard(alternatives: string[], expected: string[]): boolean {
+  const heard = new Set(alternatives.flatMap(normalize));
+  return expected.some((e) => normalize(e).every((w) => w.length < 2 || w.length > 3 || w === 'the' || w === 'and' || heard.has(w)));
+}
