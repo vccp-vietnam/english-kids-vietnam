@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 24/12 — Sửa trò Tìm hình hiện tên file thay cho hình
+- Trò Tìm hình vẽ được tranh (không chỉ emoji).
+
 ## 24/12 — Bài học của bé bằng tiếng Anh, viết đủ từ ở mọi Unit (chỉ bản thử)
 - Lớp 1–5: bước Writing viết đủ mọi từ đơn của bước Words, chia lượt tối đa 8 từ (cờ `writeAll`).
 - Tên bước, hướng dẫn, nút trong bài dùng tiếng Anh; nghĩa tiếng Việt chạm mới hiện. Phần cho phụ huynh giữ tiếng Việt (cờ `enUI`).
