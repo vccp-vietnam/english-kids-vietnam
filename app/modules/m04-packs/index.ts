@@ -39,21 +39,22 @@ let indexCache: PackInfo[] | null = null;
 /** Danh sách gói có trên máy chủ (cần mạng lần đầu). */
 export async function listPacks(fresh = false): Promise<PackInfo[]> {
   if (indexCache && !fresh) return indexCache;
+  let packs: PackInfo[];
   try {
     const res = await fetch(contentUrl('index.json'), { cache: 'no-cache' });
     if (!res.ok) throw new Error(String(res.status));
-    indexCache = (await res.json()).packs;
+    packs = indexCache = (await res.json()).packs;
   } catch {
-    // Không mạng: chỉ còn các gói đã tải.
+    // Không mạng: chỉ còn các gói đã tải. Không nhớ danh sách này, để có mạng lại thì tải được ngay.
     const inst = await listInstalled();
     const out: PackInfo[] = [];
     for (const i of inst) {
       const m = await loadManifestById(i.id).catch(() => null);
       if (m) out.push({ ...m, files: m.files.length });
     }
-    indexCache = out;
+    return out;
   }
-  return indexCache!;
+  return packs;
 }
 
 const manifests = new Map<string, Manifest>();
@@ -97,39 +98,73 @@ export async function status(pack: PackInfo): Promise<PackStatus> {
 }
 
 /**
- * Tải trước cả gói. Tải đủ hết mới đánh dấu "đã tải"; lỗi giữa chừng thì
- * không đánh dấu, file cũ (nếu có) vẫn dùng được.
+ * Tải cả gói về máy. File nào đã có đúng mã thì bỏ qua, nên đứt mạng giữa chừng lần sau tải tiếp,
+ * gói đổi nội dung thì chỉ tải file đổi. Tải đủ hết mới đánh dấu "đã tải".
  */
 export async function download(pack: PackInfo, onProgress?: (done: number, total: number) => void, signal?: AbortSignal): Promise<void> {
   if (typeof caches === 'undefined') throw new Error('Trình duyệt này không lưu được để học không mạng');
   const c = await caches.open(PACK_CACHE);
-  const mres = await fetch(contentUrl(`${pack.path}/manifest.json`), { cache: 'no-cache', signal });
+  // ?dl: service worker cho đi thẳng ra mạng, không trả bản đã lưu.
+  const net = (url: string) => fetch(url + '?dl', { cache: 'no-cache', signal });
+  const murl = contentUrl(`${pack.path}/manifest.json`);
+  const mres = await net(murl);
   if (!mres.ok) throw new Error('Không tải được danh sách file của gói');
   const manifest: Manifest = await mres.clone().json();
   const total = manifest.bytes;
-  let done = 0;
+  let done = 0, changed = 0;
   onProgress?.(0, total);
-  const fetched: [string, Response][] = [];
-  // Tải 3 file cùng lúc cho nhanh mà không nghẽn mạng 3G.
-  const queue = [...manifest.files];
-  const worker = async () => {
-    for (let f = queue.shift(); f; f = queue.shift()) {
-      const url = fileUrl(pack, f.path); // dùng đường dẫn trong danh mục gói (bản thử có thể trỏ sang gói dùng chung của bản chính)
-      const r = await fetch(url, { cache: 'no-cache', signal });
+  // File .json tải sau cùng, để bài không trỏ tới hình, tiếng chưa có.
+  const isJson = (f: PackFile) => f.path.endsWith('.json');
+  const get = async (f: PackFile) => {
+    const url = fileUrl(pack, f.path); // dùng đường dẫn trong danh mục gói (bản thử có thể trỏ sang gói dùng chung của bản chính)
+    if ((await c.match(url))?.headers.get('x-sha') !== f.sha) {
+      const r = await net(url);
       if (!r.ok) throw new Error(`Thiếu file ${f.path} (${r.status})`);
       const blob = await r.blob();
-      fetched.push([url, new Response(blob, { headers: { 'Content-Type': r.headers.get('Content-Type') ?? '' } })]);
-      done += f.bytes;
-      onProgress?.(done, total);
+      // Sai mã (máy chủ còn trả file cũ) thì không lưu, lần sau tải lại.
+      const sum = new Uint8Array(await crypto.subtle.digest('SHA-256', await blob.arrayBuffer()));
+      if (![...sum.slice(0, 8)].map((x) => x.toString(16).padStart(2, '0')).join('').startsWith(f.sha)) throw new Error(`File ${f.path} chưa đúng bản`);
+      await c.put(url, new Response(blob, { headers: { 'Content-Type': r.headers.get('Content-Type') ?? '', 'x-sha': f.sha } }));
+      changed++;
     }
+    done += f.bytes;
+    onProgress?.(done, total);
   };
-  await Promise.all([worker(), worker(), worker()]);
-  for (const [url, r] of fetched) await c.put(url, r);
-  await c.put(contentUrl(`${pack.path}/manifest.json`), mres);
+  // Tải 3 file cùng lúc cho nhanh mà không nghẽn mạng 3G.
+  for (const queue of [manifest.files.filter((f) => !isJson(f)), manifest.files.filter(isJson)]) {
+    const worker = async () => { for (let f = queue.shift(); f; f = queue.shift()) await get(f); };
+    await Promise.all([worker(), worker(), worker()]);
+  }
+  if (!changed && (await status(pack)) === 'ready') return;
+  await c.put(murl, mres);
   const mark: Installed & { path: string } = { id: pack.id, path: pack.path, version: manifest.version, bytes: total, at: new Date().toISOString() };
   await c.put(MARK + pack.id, new Response(JSON.stringify(mark), { headers: { 'Content-Type': 'application/json' } }));
   manifests.set(pack.id, manifest);
   emit('pack:installed', { id: pack.id, version: manifest.version });
+}
+
+let wanted: string[] = [];
+let running = false;
+/** Âm thầm tải lần lượt các gói (bài đang mở trước). Lỗi mạng thì chờ có mạng lại rồi tải tiếp. */
+export async function prefetch(ids: string[]): Promise<void> {
+  wanted = [...new Set([...ids, ...wanted])];
+  if (running) return;
+  running = true;
+  const failed: string[] = [];
+  // Gói nào lỗi thì để lại, tải tiếp các gói sau.
+  while (wanted.length) {
+    const id = wanted[0];
+    try {
+      const pack = (await listPacks()).find((p) => p.id === id);
+      if (!pack) throw new Error('Chưa có gói ' + id);
+      await download(pack);
+    } catch {
+      failed.push(id);
+    }
+    wanted = wanted.filter((x) => x !== id); // bài mới có thể vừa chen lên đầu hàng
+  }
+  running = false;
+  if (failed.length) addEventListener('online', () => void prefetch(failed), { once: true });
 }
 
 /** Xóa gói khỏi máy (bài vẫn học được khi có mạng). */
