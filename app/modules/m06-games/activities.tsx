@@ -310,7 +310,8 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
   const [tries, setTries] = useState(0);
   const [live, setLive] = useState(false);
   const [res, setRes] = useState<Speech.ListenResult | null>(null);
-  useEffect(() => { setTries(0); setRes(null); }, [a.id]);
+  const fails = useRef(0); // số lần chưa được: nói chưa đúng hoặc máy nghe không ra
+  useEffect(() => { setTries(0); setRes(null); fails.current = 0; }, [a.id]);
   const idle = useRef<any>(0);
   useEffect(() => () => { Speech.stop(); clearTimeout(idle.current); }, []); // thoát giữa chừng: tắt micro, hủy hẹn giờ
   // Mầm non: không chấm, chỉ nhại rồi khen. Máy không có micro / chưa đồng ý: cũng vậy.
@@ -325,6 +326,7 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
       return;
     }
     if (live) return Speech.stop();
+    if (isOn('fairSpeak') && fails.current >= 2) return; // đã cho qua, đang chuyển câu
     setLive(true); setRes(null);
     const expected = [a.say, ...(a.accept ?? [])];
     const r = await Speech.listen({ expected, level: ctx.level === 'easy' ? 'easy' : 'normal' });
@@ -339,12 +341,16 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
     // Bài kiểm tra chỉ tính lần đầu nên không bắt nói lại.
     if (fair && r.ok && !a.frame && !ctx.exam && tries === 0 && !Speech.shortWordsHeard(r.alternatives, expected)) r.ok = false;
     setLive(false); setRes(r);
-    if (r.reason) return;
+    if (r.reason) {
+      // Lần thứ hai chưa được mà là do máy không nghe ra: nghe lại mẫu rồi đi tiếp, coi như chưa chấm (không trừ sao).
+      if (fair && r.reason !== 'busy' && ++fails.current >= 2) { sfx('cham'); void Promise.resolve(a.audio ? say(ctx, a.audio) : machineSay(a.say)).catch(() => {}).then(() => ctx.done(false, Math.max(1, tries), undefined, true)); }
+      return;
+    }
     const n = tries + 1;
     setTries(n);
     const missed = a.frame ? undefined : r.words.filter((w) => !w.ok).map((w) => w.word);
-    // Nói chưa đúng hai lần: nghe lại mẫu rồi cho qua, không chê.
-    if (fair && !r.ok && n >= 2) { void Promise.resolve(a.audio ? say(ctx, a.audio) : machineSay(a.say)).catch(() => {}).then(() => ctx.done(false, n, missed)); return; }
+    // Hai lần chưa được: nghe lại mẫu rồi cho qua, không chê, không bắt nói lần ba.
+    if (fair && !r.ok && ++fails.current >= 2) { void Promise.resolve(a.audio ? say(ctx, a.audio) : machineSay(a.say)).catch(() => {}).then(() => ctx.done(false, n, missed)); return; }
     if (r.ok) { sfx('dung'); setTimeout(() => ctx.done(n === 1, n, a.frame ? undefined : r.words.filter((w) => !w.ok).map((w) => w.word)), 900); }
     else if (n >= 3) { sfx('cham'); setTimeout(() => ctx.done(false, n, a.frame ? undefined : r.words.filter((w) => !w.ok).map((w) => w.word)), 1200); }
     else { cheerWrong().then(() => { if (!a.frame) say(ctx, a.audio); }); }
@@ -363,7 +369,7 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
       </div>
       {/* Micro lỗi / máy không nghe được / con nói mãi chưa được: luôn có lối đi tiếp, không kẹt bài. */}
       {scored && !live && (res?.reason || tries > 0) && (
-        <button class="link" style={{ alignSelf: 'center' }} onClick={() => { sfx('cham'); ctx.done(false, Math.max(1, tries), res && !res.reason && !a.frame ? res.words.filter((w) => !w.ok).map((w) => w.word) : undefined, res?.reason === 'denied' || res?.reason === 'error' || res?.reason === 'unsupported'); }}>{isOn('enUI') ? 'Skip ➜' : 'Skip ➜ · Bỏ qua câu này'}</button>
+        <button class="link" style={{ alignSelf: 'center' }} onClick={() => { sfx('cham'); ctx.done(false, Math.max(1, tries), res && !res.reason && !a.frame ? res.words.filter((w) => !w.ok).map((w) => w.word) : undefined, res?.reason === 'denied' || res?.reason === 'error' || res?.reason === 'unsupported' || (isOn('fairSpeak') && res?.reason === 'no-speech')); }}>{isOn('enUI') ? 'Skip ➜' : 'Skip ➜ · Bỏ qua câu này'}</button>
       )}
       <div class="row" style={{ justifyContent: 'center' }}>
         {a.audio && <button class="btn" onClick={() => say(ctx, a.audio)}>🔊 Listen</button>}

@@ -1,5 +1,9 @@
 # Có gì mới
 
+## 24/12 — Máy nghe kém thì bé không phải đọc đi đọc lại (bản thử)
+- Đọc chưa đúng hoặc máy nghe không ra hai lần thì nghe lại mẫu rồi đi tiếp; máy nghe không ra không bị trừ sao.
+- Thầy Mía: câu nói theo mà máy nghe không ra hai lần thì sang câu khác.
+
 ## 24/12 — Mất mạng không còn ảnh bìa hỏng (bản thử)
 - Bài đã tải vẫn có ảnh bìa; bài chưa tải hiện biểu tượng.
 
