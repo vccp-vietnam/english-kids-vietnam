@@ -15,7 +15,8 @@ VOICES = {  # giọng Kokoro (Anh-Mỹ) cho từng nhân vật, tốc độ mặ
 }
 PITCH = {'mia': 1.1}  # đọc xong nén thời gian 1,1 lần: giọng cao và sáng hơn (tốc độ nghe được = 0,864 × 1,1 = 0,95)
 ENC = {'mia': (['-abr', '1', '-b:a', '30k'], 0.08)}  # nén nhẹ và lề ngắn (hàng nghìn câu)
-ENC_DEFAULT = (['-b:a', '48k'], 0.2)
+ENC_DEFAULT = (['-b:a', '32k'], 0.2)   # câu dài: nén nhẹ (anh Phúc nghe mẫu, duyệt 24/12) để dành chỗ cho Thư viện
+ENC_SHORT = (['-b:a', '48k'], 0.2)     # từ đơn, cụm ngắn, mảnh nối câu: giữ rõ âm
 VOICE_LEX = {'mia': {  # tên riêng trong lời Thầy Mía (để riêng cho khỏi phải đọc lại các gói cũ)
     'Linh': 'lˈɪŋ', 'Khoa': 'kwˈɑ', 'Kiet': 'kjˈɛt', 'Minh': 'mˈɪŋ', 'Binh': 'bˈɪŋ', 'Huong': 'hwˈɔŋ', 'Ngo': 'nˈO', 'Nha': 'njˈɑ', 'Nhi': 'njˈi',
     'Phong': 'fˈɔŋ', 'Quan': 'kwˈɑn', 'Quoc': 'kwˈɔk', 'Vy': 'vˈi', 'Hoa': 'hwˈɑ', 'Hoan': 'hwˈɑn', 'Tuan': 'twˈɑn', 'Nam': 'nˈɑm', 'Lan': 'lˈɑn',
@@ -290,7 +291,7 @@ def main(root='content'):
     from kokoro import KPipeline
     pipe = KPipeline(lang_code='a')
     for d, t, side, out in todo:
-        enc, lead = ENC.get(t['voice'], ENC_DEFAULT)
+        enc, lead = ENC.get(t['voice'], ENC_SHORT if is_short(t) or t.get('trim') else ENC_DEFAULT)
         pad = np.zeros(0 if t.get('trim') else int(SR * lead), dtype=np.float32)
         chunks = [speak(pipe, t)]
         audio = np.concatenate([pad, *chunks, pad])
