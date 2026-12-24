@@ -60,6 +60,7 @@ export function LocalMia(p: { unit: string; onClose: () => void }) {
   const talk = useRef<Talk | null>(null);
   const ctx = useRef<{ childId: string; name: string; data: TutorData | UnitData; brain: Brain; voice: Voice; mem: Mem } | null>(null);
   const count = useRef(0);
+  const deaf = useRef(0); // số lần máy nghe không ra ở lượt này
   /** Tăng mỗi lần thầy nói lượt mới hoặc bị ngắt lời: lượt cũ tự dừng. */
   const turnNo = useRef(0);
   const quiet = () => { turnNo.current++; hush(); };
@@ -68,6 +69,7 @@ export function LocalMia(p: { unit: string; onClose: () => void }) {
 
   const show = async (t: Turn, mine?: string) => {
     const from = count.current;
+    deaf.current = 0;
     count.current += t.say.length;
     const items: Item[] = t.say.map((say, i) => ({ say, n: from + i, showVi: t.showVi }));
     setLog((l) => [...l, ...(mine ? [{ me: mine }] : []), ...items]);
@@ -111,6 +113,8 @@ export function LocalMia(p: { unit: string; onClose: () => void }) {
     const r = await Speech.listen({ expected: turn?.target ?? '', timeoutMs: 10000 });
     setLive(false);
     if (!box.current) return; // đã đóng trong lúc nghe
+    // Câu nói theo mà máy nghe không ra hai lần thì đi tiếp.
+    if (r.reason && r.reason !== 'busy' && isOn('fairSpeak') && turn?.target && ++deaf.current >= 2) return void show(talk.current!.skip());
     if (r.reason) { setNote(MIC_MSG[r.reason] ?? 'Em thử lại nhé.'); return; }
     answer(r.alternatives);
   };
