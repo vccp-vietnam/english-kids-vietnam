@@ -15,6 +15,8 @@ export interface Ctx {
   /** Đổi đường dẫn trong gói thành URL (M4 fileUrl). */
   resolve: (m: Media) => string;
   /** Báo xong hoạt động: đúng ngay lần đầu?, số lần thử, từ phát âm chưa đúng. */
+  /** Đang làm bài kiểm tra. */
+  exam?: boolean;
   done: (firstTry: boolean, tries: number, missedWords?: string[], noMic?: boolean) => void;
   /** Hiện chữ tiếng Anh trên lời đề (lớp 3–5) hay chỉ đọc (Mầm non, lớp 1–2). */
   showText: boolean;
@@ -317,7 +319,8 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
     if (!scored) {
       if (live) return;
       setLive(true); sfx('cham');
-      idle.current = setTimeout(() => { setLive(false); sfx('sao'); ctx.done(true, 1); }, 2500);
+      // Chưa bật micro thì ghi "đã luyện, chưa chấm" (cờ fairSpeak); Mầm non vốn không chấm.
+      idle.current = setTimeout(() => { setLive(false); sfx('sao'); ctx.done(true, 1, undefined, isOn('fairSpeak') && ctx.level !== 'kinder'); }, 2500);
       return;
     }
     if (live) return Speech.stop();
@@ -326,10 +329,21 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
     const r = await Speech.listen({ expected, level: ctx.level === 'easy' ? 'easy' : 'normal' });
     // Trả lời tự do: máy bỏ qua từ thừa, nên "I never ..." khi câu gợi ý không phủ định thì không tính đúng
     if (a.frame && r.ok && r.alternatives.length && r.alternatives.every((x) => negated(x)) && !expected.some(negated)) r.ok = false;
+    const fair = isOn('fairSpeak');
+    // Thừa hoặc thiếu "not", "can't", "never" là chưa đúng.
+    // Máy nghe ra nhiều phương án ngang điểm thì chỉ cần một phương án đúng ý.
+    const level = ctx.level === 'easy' ? 'easy' : 'normal';
+    if (fair && r.ok && !a.frame && !r.alternatives.some((h) => expected.some((e) => Speech.samePolarity(h, [e]) && Speech.scoreOne(h, e, level).score >= r.score))) r.ok = false;
+    // Từ ngắn dễ nghe nhầm: lần đầu mời nghe mẫu và nói lại, lần sau nương tay.
+    // Bài kiểm tra chỉ tính lần đầu nên không bắt nói lại.
+    if (fair && r.ok && !a.frame && !ctx.exam && tries === 0 && !Speech.shortWordsHeard(r.alternatives, expected)) r.ok = false;
     setLive(false); setRes(r);
     if (r.reason) return;
     const n = tries + 1;
     setTries(n);
+    const missed = a.frame ? undefined : r.words.filter((w) => !w.ok).map((w) => w.word);
+    // Nói chưa đúng hai lần: nghe lại mẫu rồi cho qua, không chê.
+    if (fair && !r.ok && n >= 2) { void Promise.resolve(a.audio ? say(ctx, a.audio) : machineSay(a.say)).catch(() => {}).then(() => ctx.done(false, n, missed)); return; }
     if (r.ok) { sfx('dung'); setTimeout(() => ctx.done(n === 1, n, a.frame ? undefined : r.words.filter((w) => !w.ok).map((w) => w.word)), 900); }
     else if (n >= 3) { sfx('cham'); setTimeout(() => ctx.done(false, n, a.frame ? undefined : r.words.filter((w) => !w.ok).map((w) => w.word)), 1200); }
     else { cheerWrong().then(() => { if (!a.frame) say(ctx, a.audio); }); }

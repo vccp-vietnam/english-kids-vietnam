@@ -1,5 +1,10 @@
 # Có gì mới
 
+## 24/12 — Chấm nói công bằng hơn (chỉ bản thử)
+- Thừa hoặc thiếu "not", "can't", "never" thì mời bé nói lại; nói hai lần chưa đúng thì nghe lại mẫu rồi đi tiếp.
+- Từ ngắn dễ nhầm (bat/cat, he/she): lần đầu mời nghe mẫu và nói lại.
+- Chưa bật micro: ghi "đã luyện, chưa chấm", không tính vào sao.
+
 ## 24/12 — Đếm máy không kèm mã máy (chỉ bản thử)
 - App chỉ gửi số đếm: ngày, máy mới hay cũ, Android/iPhone, ngôn ngữ, bản. Bỏ hai câu không còn đúng trong app.
 

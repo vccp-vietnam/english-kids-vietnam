@@ -1,3 +1,4 @@
+import { samePolarity, shortWordsHeard } from '../app/modules/m03-speech/match';
 import { describe, expect, it } from 'vitest';
 import { normalize, scoreOne, bestMatch } from '../app/modules/m03-speech/match';
 
@@ -42,5 +43,19 @@ describe('Chấm câu nói', () => {
     const r = bestMatch(['I half a dock', 'I have a dog'], ['I have a dog.', "I've got a dog."], 'normal');
     expect(r.ok).toBe(true);
     expect(r.heard).toBe('I have a dog');
+  });
+});
+
+describe('chấm nói công bằng', () => {
+  it('thừa hoặc thiếu phủ định là khác ý', () => {
+    expect(samePolarity("I can't swim", ['I can swim'])).toBe(false);
+    expect(samePolarity('I can swim', ["I can't swim"])).toBe(false);
+    expect(samePolarity('I cannot swim', ["I can't swim"])).toBe(true);
+    expect(samePolarity('no I can not', ["No, I can't."])).toBe(true);
+  });
+  it('từ ngắn phải nghe đúng ở ít nhất một phương án', () => {
+    expect(shortWordsHeard(['bat'], ['cat'])).toBe(false);
+    expect(shortWordsHeard(['bat', 'cat'], ['cat'])).toBe(true);
+    expect(shortWordsHeard(['he is a teacher'], ['She is a teacher'])).toBe(false);
   });
 });

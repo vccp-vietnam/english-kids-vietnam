@@ -11,6 +11,8 @@ export interface Progress {
   tries: number;
   /** Điểm từng bước (tên bước → 0..1). */
   steps: Record<string, number>;
+  /** Bước đã luyện nhưng chưa chấm (chưa bật micro): không tính sao, không tính kỹ năng. */
+  ungraded?: string[];
   /** Từ còn phát âm chưa chuẩn lần gần nhất. */
   missedWords: string[];
   firstDoneAt: string;
@@ -25,11 +27,18 @@ export async function listProgress(childId: string): Promise<Progress[]> {
 }
 
 /** Lưu một bước (để con nghỉ giữa chừng không mất tiến độ). */
-export async function saveStep(childId: string, lessonId: string, strand: Progress['strand'], step: string, score: number): Promise<void> {
+export async function saveStep(childId: string, lessonId: string, strand: Progress['strand'], step: string, score: number, isGraded = true): Promise<void> {
   const now = new Date().toISOString();
   const p = (await getProgress(childId, lessonId)) ?? { childId, lessonId, strand, stars: 0, bestScore: 0, tries: 0, steps: {}, missedWords: [], firstDoneAt: '', lastDoneAt: '' };
   const first = p.steps[step] == null;
-  p.steps[step] = Math.max(p.steps[step] ?? 0, score);
+  const was = p.ungraded?.includes(step) ?? false;
+  if (isGraded) {
+    p.steps[step] = was ? score : Math.max(p.steps[step] ?? 0, score);
+    if (was) p.ungraded = p.ungraded!.filter((x) => x !== step);
+  } else if (first) {
+    p.steps[step] = 1;
+    p.ungraded = [...(p.ungraded ?? []), step];
+  }
   await db.put('progress', { ...p, lastDoneAt: p.stars ? p.lastDoneAt : now });
   emit('step:done', { childId, lessonId, step, first });
 }
@@ -45,7 +54,7 @@ export async function finishLesson(o: {
   const p: Progress = {
     childId: o.childId, lessonId: o.lessonId, strand: o.strand,
     stars: Math.max(old?.stars ?? 0, o.stars), bestScore: Math.max(old?.bestScore ?? 0, o.score),
-    tries: (old?.tries ?? 0) + 1, steps: old?.steps ?? {}, missedWords: missed,
+    tries: (old?.tries ?? 0) + 1, steps: old?.steps ?? {}, ungraded: old?.ungraded, missedWords: missed,
     firstDoneAt: old?.firstDoneAt || now, lastDoneAt: now,
   };
   await db.put('progress', p);
