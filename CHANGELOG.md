@@ -1,5 +1,9 @@
 # Có gì mới
 
+## 24/12 — 1.1.0: sửa lỗi nhẹ
+- Bỏ chữ "(bản thử)" còn sót ở bài kiểm tra.
+- Nút chọn hình có nhãn "Hình 1", "Hình 2" cho máy đọc màn hình.
+
 ## 24/12 — Máy nghe kém thì bé không phải đọc đi đọc lại (bản thử)
 - Đọc chưa đúng hoặc máy nghe không ra hai lần thì nghe lại mẫu rồi đi tiếp; máy nghe không ra không bị trừ sao.
 - Thầy Mía: câu nói theo mà máy nghe không ra hai lần thì sang câu khác.

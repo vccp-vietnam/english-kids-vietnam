@@ -137,10 +137,10 @@ function ChoiceV({ a, ctx }: { a: Extract<Activity, { type: 'choice' | 'listen' 
       {a.type === 'choice' && a.passage && <div class="glass passage small">{a.passage}</div>}
       {a.img && <div class="fig"><Pic m={a.img} ctx={ctx} size={110} /></div>}
       <div class={`opts${a.type === 'choice' && (a.passage || a.again) ? ' long' : ''}`}>
-        {order.map((i) => {
+        {order.map((i, k) => {
           const c = a.choices[i];
           return (
-            <button class={`opt ${ok === i ? 'ok' : ''} ${bad.includes(i) ? 'bad done' : ''} ${t.hint && i === a.answer && ok < 0 ? 'hint' : ''}`} onClick={() => pick(i)}>
+            <button class={`opt ${ok === i ? 'ok' : ''} ${bad.includes(i) ? 'bad done' : ''} ${t.hint && i === a.answer && ok < 0 ? 'hint' : ''}`} onClick={() => pick(i)} aria-label={c.img && !c.text ? `Hình ${k + 1}` : undefined}>
               <Pic m={c.img ?? (onlyEmoji(c.text) ? c.text : undefined)} ctx={ctx} />
               {c.text && !(!c.img && onlyEmoji(c.text)) && <span>{c.text}</span>}
             </button>
@@ -172,7 +172,7 @@ function MatchV({ a, ctx }: { a: Extract<Activity, { type: 'match' }>; ctx: Ctx 
       <Ask a={a} ctx={ctx}>{!a.prompt && <span>Match! 🔗</span>}</Ask>
       <div class="matchgrid">
         <div class="col">{a.pairs.map((p, i) => (
-          <button class={`opt ${done.includes(i) ? 'ok done' : ''} ${sel === i ? 'sel' : ''}`} onClick={() => { setSel(i); hear(i); }}><Pic m={p.left.img} ctx={ctx} size={56} />{p.left.text && <span>{p.left.text}</span>}</button>
+          <button class={`opt ${done.includes(i) ? 'ok done' : ''} ${sel === i ? 'sel' : ''}`} onClick={() => { setSel(i); hear(i); }} aria-label={p.left.img && !p.left.text ? `Hình ${i + 1}` : undefined}><Pic m={p.left.img} ctx={ctx} size={56} />{p.left.text && <span>{p.left.text}</span>}</button>
         ))}</div>
         <div class="col">{right.map((i) => (
           <button class={`opt ${done.includes(i) ? 'ok done' : ''} ${bad === i ? 'bad' : ''} ${t.hint && sel === i ? 'hint' : ''}`} onClick={() => tapRight(i)}>{a.pairs[i].audio && !ctx.showText ? '🔊 ' : ''}{a.pairs[i].right}</button>
@@ -285,7 +285,7 @@ function SortV({ a, ctx }: { a: Extract<Activity, { type: 'sort' }>; ctx: Ctx })
       <Ask a={a} ctx={ctx}>{!a.prompt && <span>Put them in the right place 🧺</span>}</Ask>
       <div class="pool">
         {items.filter((i) => placed[i] == null).map((i) => (
-          <button class={`opt ${sel === i ? 'sel' : ''}`} style={{ minHeight: '80px', minWidth: '80px' }} draggable
+          <button aria-label={a.items[i].img && !a.items[i].text ? `Hình ${items.indexOf(i) + 1}` : undefined} class={`opt ${sel === i ? 'sel' : ''}`} style={{ minHeight: '80px', minWidth: '80px' }} draggable
             onDragStart={(e) => e.dataTransfer?.setData('text', String(i))} onClick={() => setSel(i)}>
             <Pic m={a.items[i].img} ctx={ctx} size={56} />{a.items[i].text && <span style={{ fontSize: '18px' }}>{a.items[i].text}</span>}
           </button>
