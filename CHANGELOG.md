@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 24/12 — Đổi dòng đề tặng
+- Trang Giới thiệu, màn chọn con và Sổ liên lạc ghi "© 2026 VietKids English. Mến yêu tặng các cháu học sinh."
+
 ## 24/12 — Sẵn sàng cho địa chỉ mới vietkids-english
 - App chạy đúng ở cả địa chỉ cũ và địa chỉ mới; mã QR và link chia sẻ tự theo địa chỉ đang mở.
 - Chuyển máy: dán cả tin nhắn có mã sao lưu vẫn nhận được, không cần cắt dòng tiêu đề.
