@@ -1,5 +1,9 @@
 # Có gì mới
 
+## 24/12 — 1.1.0: sửa lỗi nhẹ
+- Bỏ chữ "(bản thử)" còn sót ở bài kiểm tra.
+- Nút chọn hình có nhãn "Hình 1", "Hình 2" cho máy đọc màn hình.
+
 ## 24/12 — Sao, mất mạng, chấm nói, chính tả
 - Sao của Unit tính theo điểm mọi bước; cúp vàng chỉ khi 3 sao; sao đã có giữ nguyên.
 - Mở bài thì tự tải về máy; mất mạng không còn kẹt bài, không còn ảnh bìa hỏng.
