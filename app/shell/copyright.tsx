@@ -7,19 +7,22 @@ import { useState } from 'preact/hooks';
 export const COPYRIGHT = '© 2026 Trần Sỹ Phúc – VietKids English';
 export const DEDICATION = 'Dành tặng miễn phí các em học sinh Việt Nam.';
 export const LEGAL = 'VietKids English được bảo hộ theo Luật Sở hữu trí tuệ Việt Nam. Mọi hành vi sao chép, kinh doanh trái phép sẽ bị xử lý theo pháp luật.';
-export const ORIGINAL = 'https://vccp-vietnam.github.io/english-kids-vietnam/';
+/** Tên GitHub đổi từ vccp-vietnam sang vietkids-english: chạy ở tên nào thì ghi link tên đó (nơi khác ghi tên mới). */
+const OLD_HOST = 'vccp-vietnam.github.io', NEW_HOST = 'vietkids-english.github.io';
+export const originalUrl = (host: string) => `https://${host.toLowerCase() === OLD_HOST ? OLD_HOST : NEW_HOST}/english-kids-vietnam/`;
+export const ORIGINAL = originalUrl(location.hostname);
 
 /** Mã băm ngắn (FNV-1a) của tên máy chủ: so mã băm thay vì so chữ, để khó gỡ bằng tìm-thay thế. */
 const h = (s: string) => { let x = 0x811c9dc5; for (const c of s.toLowerCase()) x = Math.imul(x ^ c.charCodeAt(0), 0x01000193) >>> 0; return x; };
-/** Địa chỉ được phép: bản chính GitHub Pages, máy chạy thử (localhost, 127.0.0.1). */
-const OK_HOSTS = [h('vccp-vietnam.github.io'), h('localhost'), h('127.0.0.1')];
+/** Địa chỉ được phép: bản chính GitHub Pages (tên cũ, tên mới), máy chạy thử (localhost, 127.0.0.1). */
+const OK_HOSTS = [h(OLD_HOST), h(NEW_HOST), h('localhost'), h('127.0.0.1')];
 const OK_PATH = /^\/english-kids-vietnam\//;
 
 /** true khi app chạy ở địa chỉ gốc (hoặc máy chạy thử). */
 export function isOriginal(loc: { hostname: string; pathname: string } = location): boolean {
   const host = h(loc.hostname);
-  if (host !== OK_HOSTS[0]) return OK_HOSTS.includes(host);
-  return OK_PATH.test(loc.pathname);
+  if (OK_HOSTS.indexOf(host) > 1) return true;
+  return OK_HOSTS.includes(host) && OK_PATH.test(loc.pathname);
 }
 
 /** Khối bản quyền nổi bật: câu bảo hộ chữ đậm trong khung, dòng © bên dưới. */

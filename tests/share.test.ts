@@ -4,8 +4,8 @@ import { qrMatrix, SHARE_URL, SHARE_SHORT } from '../app/shell/share';
 
 describe('Chia sẻ app: mã QR', () => {
   it('trỏ tới bản chính, link ngắn đúng', () => {
-    expect(SHARE_URL).toBe('https://vccp-vietnam.github.io/english-kids-vietnam/');
-    expect(SHARE_SHORT).toBe('vccp-vietnam.github.io/english-kids-vietnam');
+    expect(SHARE_URL).toBe('https://vietkids-english.github.io/english-kids-vietnam/');
+    expect(SHARE_SHORT).toBe('vietkids-english.github.io/english-kids-vietnam');
   });
 
   it('chừa ô linh vật ≤ 20% mà vẫn quét được', () => {
