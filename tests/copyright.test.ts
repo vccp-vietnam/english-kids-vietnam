@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { isOriginal, originalUrl } from '../app/shell/copyright';
+import { COPYRIGHT, DEDICATION, isOriginal, originalUrl } from '../app/shell/copyright';
 import { BANNER } from '../tools/brand.mjs';
 
 describe('Bản quyền + kiểm tra địa chỉ gốc', () => {
@@ -22,6 +22,9 @@ describe('Bản quyền + kiểm tra địa chỉ gốc', () => {
     expect(originalUrl('Vccp-vietnam.github.io')).toBe('https://vccp-vietnam.github.io/english-kids-vietnam/');
     expect(originalUrl('vietkids-english.github.io')).toBe('https://vietkids-english.github.io/english-kids-vietnam/');
     expect(originalUrl('someone.github.io')).toBe('https://vietkids-english.github.io/english-kids-vietnam/');
+  });
+  it('dòng hiện trong app không ghi tên riêng', () => {
+    expect(`${COPYRIGHT}. ${DEDICATION}`).toBe('© 2026 VietKids English. Mến yêu tặng các cháu học sinh.');
   });
   it('dòng bản quyền đầy đủ tên VietKids English, giữ được sau khi nén', () => {
     expect(BANNER.startsWith('/*!')).toBe(true);
