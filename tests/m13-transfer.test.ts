@@ -42,6 +42,8 @@ describe('Chuyển máy bằng QR', () => {
     expect(await T.importFamily(c.join(), code)).toBe(1);
     expect(await db.get('vocab', ['c1', 'cat'])).toMatchObject({ box: 2 });
     expect(packed).toBe(c.join());
+    // Dán cả tin nhắn Zalo/email (có dòng tiêu đề) vẫn nhận được.
+    expect(await T.importFamily(`Mã sao lưu VietKids English (mã ghép gửi riêng):\n${packed}`, code)).toBe(1);
   });
 });
 

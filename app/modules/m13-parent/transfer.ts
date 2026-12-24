@@ -47,7 +47,8 @@ export async function seal(obj: unknown, code: string): Promise<string> {
 }
 export async function open<T = unknown>(packed: string, code: string): Promise<T> {
   let b: Uint8Array;
-  try { b = unb64url(packed.replace(/\s+/g, '')); } catch { throw new Error('Mã sao lưu không đúng định dạng.'); }
+  // Bố mẹ hay dán cả tin nhắn: bỏ dòng tiêu đề "Mã sao lưu … :" đứng trước mã.
+  try { b = unb64url(packed.replace(/^[^]*:/, '').replace(/\s+/g, '')); } catch { throw new Error('Mã sao lưu không đúng định dạng.'); }
   if (b[0] !== 1 || b.length < 31) throw new Error('Mã sao lưu không đúng định dạng.');
   let raw: Uint8Array;
   try { raw = new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.subarray(18, 30) as BufferSource }, await keyFrom(code, b.subarray(2, 18)), b.subarray(30) as BufferSource)); }

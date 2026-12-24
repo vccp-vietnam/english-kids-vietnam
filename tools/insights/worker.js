@@ -5,7 +5,7 @@
  * - Bản chạy thử trên máy và trình duyệt tự động (HeadlessChrome) nhận "skip", không ghi, để không lẫn vào số người dùng.
  * - Địa chỉ mạng (IP) chỉ dùng tức thời để chặn gửi dồn, không ghi vào kho.
  */
-const ORIGIN = 'https://vccp-vietnam.github.io';
+const ORIGINS = ['https://vccp-vietnam.github.io', 'https://vietkids-english.github.io']; // tên GitHub cũ và mới
 const str = (x, max) => String(x ?? '').slice(0, max);
 const int = (x) => Math.trunc(Number(x)) || 0;
 
@@ -33,7 +33,7 @@ export default {
   async fetch(req, env) {
     const out = (text, status = 200) => new Response(text, { status, headers: { 'Content-Type': 'text/plain;charset=utf-8', 'Access-Control-Allow-Origin': '*' } });
     if (req.method !== 'POST') return out('VietKids English');
-    if (req.headers.get('Origin') !== ORIGIN || /Headless/.test(req.headers.get('User-Agent') ?? '')) return out('skip');
+    if (!ORIGINS.includes(req.headers.get('Origin')) || /Headless/.test(req.headers.get('User-Agent') ?? '')) return out('skip');
     try {
       const { success } = await env.LIMIT.limit({ key: req.headers.get('CF-Connecting-IP') ?? 'x' });
       if (!success) return out('slow', 429);
