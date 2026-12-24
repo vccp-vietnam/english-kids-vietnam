@@ -17,7 +17,7 @@ Cần: M2 (tiếng, đọc), M3 (nói). Mã: `app/modules/m06-games/`, `app/ui/p
 | `number` | `answer` | Bàn phím số |
 | `fill` | `sentence` có `___`, `choices, answer` | |
 Mọi dạng có chung: `id, prompt?, promptVi? (chạm để xem), audio?, img?`. Hình là đường dẫn trong gói hoặc emoji.
-Dạng `write` (ghép chữ / gõ từ): cờ `writeEn` bật thì chỉ hiện tiếng Anh (không `vi`, không `promptVi`); câu không có `audio` thì có nút 🔊 Listen đọc từ cần viết.
+Dạng `write` (ghép chữ / gõ từ): cờ `enUI` bật thì chỉ hiện tiếng Anh (không `vi`, không `promptVi`); câu không có `audio` thì có nút 🔊 Listen đọc từ cần viết.
 
 ## Danh sách hàm cố định
 | Hàm | Ghi chú |

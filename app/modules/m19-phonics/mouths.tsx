@@ -11,6 +11,12 @@ export const MOUTH_TIP: Record<Snd, string> = {
   a: 'Há miệng to: a!',
   n: 'Lưỡi chạm sau răng trên: n!',
 };
+/** Cùng câu nhắc bằng tiếng Anh (cờ enUI). */
+export const MOUTH_TIP_EN: Record<Snd, string> = {
+  p: 'Lips together, then pop: p!',
+  a: 'Open wide: a!',
+  n: 'Tongue behind your top teeth: n!',
+};
 
 const LIP = '#e0457b';
 const DARK = '#5a1630';

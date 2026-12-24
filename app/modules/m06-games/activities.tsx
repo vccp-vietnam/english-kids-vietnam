@@ -58,8 +58,8 @@ export function Ask({ a, ctx, children }: { a: Activity; ctx: Ctx; children?: Co
   const base = import.meta.env.BASE_URL;
   // Đọc hiểu / tự đọc to: lớp nhỏ cũng phải thấy chữ lời đề, không thay bằng "Listen!"
   const show = ctx.showText || (a.type === 'choice' && !!a.passage) || (a.type === 'speak' && !!a.silent);
-  // Màn viết (đang thử): chỉ tiếng Anh
-  const en = a.type === 'write' && isOn('writeEn');
+  // Màn tiếng Anh (đang thử): nghĩa tiếng Việt chỉ hiện khi bé chạm; màn viết thì không hiện
+  const en = isOn('enUI');
   return (
     <div class="ask glass">
       <img class="guide" src={`${base}img/${ctx.guide === 'pu' ? 'pu' : 'sam'}.svg`} alt="" />
@@ -68,7 +68,8 @@ export function Ask({ a, ctx, children }: { a: Activity; ctx: Ctx; children?: Co
         {!show && a.audio && a.prompt && !children && <span>👂 Listen!</span>}
         {children}
         {/* Bé chưa đọc được (Mầm non, lớp 1–2) mà lời đề không có tiếng: hiện luôn nghĩa tiếng Việt để bố mẹ đọc giúp. */}
-        {!en && a.promptVi && (vi || !a.prompt || (!show && !a.audio)) && <span class="vi">{a.promptVi}</span>}
+        {en && !a.prompt && !children && <span>{a.type === 'speak' ? 'Your turn!' : a.type === 'read' ? 'Read. Tap here: 🇻🇳' : "Let's go!"}</span>}
+        {a.promptVi && (en ? vi && a.type !== 'write' : vi || !a.prompt || (!show && !a.audio)) && <span class="vi">{a.promptVi}</span>}
       </div>
       {a.audio && <button class="btn spk" aria-label="Nghe lại" disabled={a.replays != null && used >= a.replays} onClick={() => { seqRun++; setUsed(used + 1); void say(ctx, a.audio); }}>🔊</button>}
     </div>
@@ -129,7 +130,7 @@ function ChoiceV({ a, ctx }: { a: Extract<Activity, { type: 'choice' | 'listen' 
   return (
     <>
       <Ask a={a} ctx={ctx}>{a.type === 'listen' && !a.prompt && <span>Listen and choose 👂</span>}</Ask>
-      {a.type === 'choice' && a.again && <button class="btn" style={{ alignSelf: 'center' }} onClick={() => playSeq(ctx, a.again!)}>🔁 Nghe lại cả đoạn</button>}
+      {a.type === 'choice' && a.again && <button class="btn" style={{ alignSelf: 'center' }} onClick={() => playSeq(ctx, a.again!)}>{isOn('enUI') ? '🔁 Listen again' : '🔁 Nghe lại cả đoạn'}</button>}
       {a.type === 'choice' && a.passage && <div class="glass passage small">{a.passage}</div>}
       {a.img && <div class="fig"><Pic m={a.img} ctx={ctx} size={110} /></div>}
       <div class={`opts${a.type === 'choice' && (a.passage || a.again) ? ' long' : ''}`}>
@@ -343,11 +344,11 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
         {res && !res.reason && !a.frame && (
           <p style={{ fontSize: '22px' }}>{res.words.map((w) => <span style={{ color: w.ok ? 'var(--lime-ink)' : 'var(--pink-ink)', marginRight: '6px' }}>{w.word}</span>)}</p>
         )}
-        {res?.reason && <p class="muted">{Speech.REASON_VI[res.reason]}</p>}
+        {res?.reason && <p class="muted">{isOn('enUI') ? (res.reason === 'no-speech' ? "I can't hear you. Say it louder!" : res.reason === 'error' || res.reason === 'busy' ? 'Oops! Try again.' : "The mic doesn't work. Ask a parent.") : Speech.REASON_VI[res.reason]}</p>}
       </div>
       {/* Micro lỗi / máy không nghe được / con nói mãi chưa được: luôn có lối đi tiếp, không kẹt bài. */}
       {scored && !live && (res?.reason || tries > 0) && (
-        <button class="link" style={{ alignSelf: 'center' }} onClick={() => { sfx('cham'); ctx.done(false, Math.max(1, tries), res && !res.reason && !a.frame ? res.words.filter((w) => !w.ok).map((w) => w.word) : undefined, res?.reason === 'denied' || res?.reason === 'error' || res?.reason === 'unsupported'); }}>Skip ➜ · Bỏ qua câu này</button>
+        <button class="link" style={{ alignSelf: 'center' }} onClick={() => { sfx('cham'); ctx.done(false, Math.max(1, tries), res && !res.reason && !a.frame ? res.words.filter((w) => !w.ok).map((w) => w.word) : undefined, res?.reason === 'denied' || res?.reason === 'error' || res?.reason === 'unsupported'); }}>{isOn('enUI') ? 'Skip ➜' : 'Skip ➜ · Bỏ qua câu này'}</button>
       )}
       <div class="row" style={{ justifyContent: 'center' }}>
         {a.audio && <button class="btn" onClick={() => say(ctx, a.audio)}>🔊 Listen</button>}
@@ -447,7 +448,7 @@ function ReadV({ a, ctx }: { a: Extract<Activity, { type: 'read' }>; ctx: Ctx })
     <>
       <Ask a={a} ctx={ctx} />
       {a.img && <div class="fig" style={{ fontSize: '56px' }}><Pic m={a.img} ctx={ctx} size={56} /></div>}
-      {a.hidden ? <div class="glass passage" style={{ textAlign: 'center' }}>{a.title && <h3>{a.title}</h3>}{cur < 0 ? '🎧 Bấm Listen rồi nghe nhé' : `🔊 ${cur + 1}/${a.sentences.length}`}</div> : <div class="glass passage">
+      {a.hidden ? <div class="glass passage" style={{ textAlign: 'center' }}>{a.title && <h3>{a.title}</h3>}{cur < 0 ? isOn('enUI') ? '🎧 Tap Listen!' : '🎧 Bấm Listen rồi nghe nhé' : `🔊 ${cur + 1}/${a.sentences.length}`}</div> : <div class="glass passage">
         {a.title && <h3>{a.title}</h3>}
         {a.sentences.map((s, i) => <span class={cur === i ? 'now' : ''} onClick={() => one(i)}>{s.text} </span>)}
         {vi >= 0 && a.sentences[vi].vi && <small>🇻🇳 {a.sentences[vi].vi}</small>}
@@ -474,7 +475,7 @@ function WriteV({ a, ctx }: { a: Extract<Activity, { type: 'write' }>; ctx: Ctx 
   const [text, setText] = useState('');
   const [bad, setBad] = useState(false);
   const [ok, setOk] = useState(false);
-  const en = isOn('writeEn');
+  const en = isOn('enUI');
   // Lời đề không có tiếng thì đọc bằng giọng máy
   useEffect(() => { if (en && !a.audio && a.prompt) void machineSay(a.prompt); }, [a.id]);
   // Câu không có tiếng và không cho sẵn ý: bé bấm nghe từ cần viết thay cho nghĩa tiếng Việt
