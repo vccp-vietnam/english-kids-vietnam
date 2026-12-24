@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 24/12 — Mất mạng không còn ảnh bìa hỏng (bản thử)
+- Bài đã tải vẫn có ảnh bìa; bài chưa tải hiện biểu tượng.
+
 ## 24/12 — Chữ trong bài viết theo sách Global Success (chỉ bản thử)
 - colour, favourite, neighbour… Bé gõ kiểu Anh hay Mỹ đều đúng; giọng đọc vẫn giọng Mỹ.
 

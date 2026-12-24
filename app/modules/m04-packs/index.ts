@@ -51,7 +51,8 @@ export async function listPacks(fresh = false): Promise<PackInfo[]> {
     const out: PackInfo[] = [];
     for (const i of inst) {
       const m = await loadManifestById(i.id).catch(() => null);
-      if (m) out.push({ ...m, files: m.files.length });
+      // Ảnh bìa chọn như tools/pack.mjs.
+      if (m) out.push({ ...m, files: m.files.length, cover: ['img/t.webp', 'img/p01.webp'].find((c) => m.files.some((f) => f.path === c)) });
     }
     return out;
   }
