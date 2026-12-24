@@ -61,7 +61,8 @@ export const MATH_PACKS: Record<string, Record<string, string>> = {
   "Tonnes, square metres": "m-g4-tonnes-m2",
   "Seconds and centuries": "m-g4-seconds-centuries",
   "Coordinates": "m-g4-coordinates",
-  "Bar charts": "m-g4-bar-charts"
+  "Bar charts": "m-g4-bar-charts",
+  "Multiplying and dividing fractions": "m-g4-fraction-times-divide"
  },
  "g5": {
   "Place value review": "m-g5-place-value",

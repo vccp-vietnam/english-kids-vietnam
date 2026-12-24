@@ -63,7 +63,7 @@ export const CURRICULUM: Record<Grade, Topic[]> = {
   g4: [
     T('numbers', 'Big numbers to millions', 'Số có nhiều chữ số, lớp triệu'),
     T('calc', 'Four operations', 'Bốn phép tính'), T('calc', 'Average', 'Trung bình cộng'),
-    T('fractions', 'Fractions', 'Phân số', 'm-g4-fractions'), T('fractions', 'Adding and subtracting fractions', 'Cộng, trừ phân số'),
+    T('fractions', 'Fractions', 'Phân số', 'm-g4-fractions'), T('fractions', 'Adding and subtracting fractions', 'Cộng, trừ phân số'), T('fractions', 'Multiplying and dividing fractions', 'Nhân, chia phân số'),
     T('shapes', 'Angles, parallel and perpendicular lines', 'Góc, đường song song, vuông góc'), T('shapes', 'Parallelograms and rhombuses', 'Hình bình hành, hình thoi'),
     T('measures', 'Tonnes, square metres', 'Tấn, mét vuông'),
     T('time', 'Seconds and centuries', 'Giây, thế kỷ'),
