@@ -103,6 +103,6 @@ if (errors.length) {
   process.exit(1);
 }
 packs.sort((a, b) => a.id.localeCompare(b.id));
-writeFileSync(join(ROOT, 'index.json'), JSON.stringify({ generatedBy: 'tools/pack.mjs', copyright: COPYRIGHT, origin: 'https://vccp-vietnam.github.io/english-kids-vietnam/', packs }, null, 2) + '\n');
+writeFileSync(join(ROOT, 'index.json'), JSON.stringify({ generatedBy: 'tools/pack.mjs', copyright: COPYRIGHT, origin: 'https://vietkids-english.github.io/english-kids-vietnam/', packs }, null, 2) + '\n');
 console.log(`✅ Đóng gói ${packs.length} gói nội dung`);
 if (pending.size) console.log(`⏳ ${pending.size} file âm thanh đang chờ máy đọc (chạy quy trình "Sinh giọng đọc")`);

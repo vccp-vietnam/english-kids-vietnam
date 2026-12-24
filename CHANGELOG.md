@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 24/12 — Địa chỉ mới
+- App chuyển sang https://vietkids-english.github.io/english-kids-vietnam/ ; mã QR và link chia sẻ theo địa chỉ mới.
+
 ## 24/12 — Đổi dòng đề tặng
 - Trang Giới thiệu, màn chọn con và Sổ liên lạc ghi "© 2026 VietKids English. Mến yêu tặng các cháu học sinh."
 
