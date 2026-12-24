@@ -26,8 +26,8 @@ export const FLAGS = {
   exam: { on: true, label: 'Bài kiểm tra 4 kỹ năng lớp 2–5' },
   soundWords: { on: false, betaOn: true, label: 'Âm trong từ của bài (mẫu "pan", lớp 1 In the shop)' },
   grammar: { on: true, label: 'Bước Ngữ pháp lớp 4–5' },
-  enUI: { on: false, betaOn: true, label: 'Màn học của bé dùng tiếng Anh' },
-  writeAll: { on: false, betaOn: true, label: 'Bước Viết đủ mọi từ đơn, chia lượt (lớp 1–5)' },
+  enUI: { on: true, label: 'Màn học của bé dùng tiếng Anh' },
+  writeAll: { on: true, label: 'Bước Viết đủ mọi từ đơn, chia lượt (lớp 1–5)' },
 } satisfies Record<string, FlagDef>;
 
 export type FlagName = keyof typeof FLAGS;
