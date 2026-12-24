@@ -4,6 +4,7 @@ import { currentChildId } from '../m07-profiles';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import * as Audio from '../m02-audio';
 import { chantLineAt } from './player-util';
+import { RoundsStep, WRITE_ALL } from './rounds';
 import { ChantPics, MindMapView, Img, chantImages, sayAlong } from './lively';
 import { PhonicsStep, SoundWordView, SOUND_WORDS } from '../m19-phonics';
 import { isOn } from '../../core/flags';
@@ -152,6 +153,8 @@ function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Me
     if (s.story) return <StoryView story={s.story} resolve={p.resolve} onExit={p.onExit} onDone={() => setStage('acts')} />;
   }
   setTutorStep(s.kind);
+  // Đang thử: bước Viết gồm mọi từ của bài, chia lượt
+  if (s.kind === 'writing' && isOn('writeAll') && WRITE_ALL.includes(p.lesson.id)) return <RoundsStep {...p} />;
   if (!acts.length) { finish([], 1); return null; }
   return (
     <Runner activities={acts} level={levelOf(p.lesson.grade)} showText={showTextOf(p.lesson.grade)} resolve={p.resolve} title={s.title}
