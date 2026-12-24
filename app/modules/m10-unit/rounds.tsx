@@ -69,7 +69,7 @@ export function RoundsStep(p: { step: Step; child: Child; lesson: Lesson7; resol
       {rounds.map((r) => (
         <button class={`btn wide ${done[r.key] != null ? 'ghost' : r === next ? 'lime' : ''}`} onClick={() => setCur(r)}>
           {r.img && <span class="rimg"><Img m={r.img} resolve={p.resolve} /></span>}
-          {r.name} · {r.activities.length} words {done[r.key] != null && '✅'}
+          {r.name} · {r.activities.length} {r.activities.length > 1 ? 'words' : 'word'} {done[r.key] != null && '✅'}
         </button>
       ))}
     </div>
