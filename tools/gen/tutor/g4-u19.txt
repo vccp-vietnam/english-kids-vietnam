@@ -1,0 +1,216 @@
+# Unit g4-u19: Thế giới động vật (lớp 4). Biên dịch: python3 tools/gen/tutor_unit.py g4-u19
+topic: animals | động vật
+riddle: Listen and guess the animals!|Nghe rồi đoán xem đó là con gì nhé!
+chip: They are {a}.
+
+[fix]
+animal-s ~ \bi (?:really )?like (cheetah|koala|otter|eagle|lion|giraffe|owl|bee|hamster|lizard|peacock|bird|spider|hippo|whale|bat|crocodile|orangutan|sloth|snail|dog|cat|elephant|monkey|tiger|rabbit)\b(?! bears?\b) ~ i like $1s ~ Nói mình thích một loài vật thì thêm "s": I like lions.
+fox-es ~ \bi (?:really )?like fox\b ~ i like foxes ~ Một con là fox, nhiều con là foxes: I like foxes.
+they-are ~ \bthey (fast|slow|cute|clever|beautiful|funny|strong|small|big)\b ~ they are $1 ~ Nói loài vật thế nào cần có "are": They are cute.
+can-verb ~ \bcan (run|swim|climb|sing|dance|jump|roar)s\b ~ can $1 ~ Sau "can" để nguyên động từ: They can run.
+
+[words]
+# id|say|nghĩa|hình|nhóm|từ khóa|thầy đáp|dịch|câu hỏi có/không|dịch|đáp nếu có|dịch|đáp nếu không|dịch|nghĩa tiếng Anh|dịch
+cheetah|cheetahs|báo săn|🐆|animal|cheetah*|Cheetahs can run very fast.|Báo săn chạy rất nhanh.|Do you like running?|Em có thích chạy không?|Great! Run in a safe place.|Tuyệt! Em chạy ở chỗ an toàn nhé.|That is OK. Walking is fun, too.|Không sao. Đi bộ cũng vui.|big cats with black spots|loài mèo lớn có đốm đen
+fox|foxes|cáo|🦊|animal|fox;foxes|Foxes have long, soft tails.|Cáo có đuôi dài và mềm.|Can you draw a fox?|Em vẽ được con cáo không?|Nice! Draw a big tail.|Hay quá! Em vẽ cái đuôi to nhé.|Start with two pointed ears.|Em bắt đầu với hai tai nhọn nhé.|wild animals that look like dogs|loài vật hoang trông giống chó
+hamster|hamsters|chuột hamster|🐹|animal|hamster*|Hamsters are small and like running.|Chuột hamster nhỏ và thích chạy.|Do you think hamsters are cute?|Em thấy chuột hamster có dễ thương không?|Me too! They have round cheeks.|Thầy cũng vậy! Má chúng tròn lắm.|That is OK. Pick another animal.|Không sao. Em chọn con khác nhé.|very small animals with soft fur|loài vật rất nhỏ, lông mềm
+koala|koalas|gấu túi|🐨|animal|koala*|Koalas eat leaves. They are not bears.|Gấu túi ăn lá. Chúng không phải là gấu.|Do you like to sleep a lot?|Em có thích ngủ nhiều không?|Koalas sleep a lot, too!|Gấu túi cũng ngủ nhiều lắm!|Great! You have lots of energy.|Tuyệt! Em tràn đầy năng lượng.|gray animals that live in trees|loài vật màu xám sống trên cây
+sloth|sloths|con lười|🦥|animal|sloth*|Sloths move very slowly.|Con lười di chuyển rất chậm.|Are you slow in the morning?|Buổi sáng em có chậm chạp không?|That is OK. Slow is fine.|Không sao. Chậm cũng được mà.|Great! You are ready for school.|Tuyệt! Em sẵn sàng đi học rồi.|very slow animals that hang in trees|loài vật rất chậm, treo mình trên cây
+orangutan|orangutans|đười ươi|🦧|animal|orangutan*;orang utan*|Orangutans have very long arms.|Đười ươi có cánh tay rất dài.|Can you open your arms wide?|Em dang rộng hai tay được không?|Lovely! Now give a big hug.|Hay quá! Giờ em ôm một cái thật chặt nhé.|That is OK. Just smile.|Không sao. Em cười là được.|big orange animals that climb trees|loài vượn lớn màu cam biết leo cây
+eagle|eagles|đại bàng|🦅|animal|eagle*|Eagles have very good eyes.|Đại bàng có đôi mắt rất tinh.|Do you like looking at the sky?|Em có thích ngắm trời không?|Lovely! Do not look at the sun.|Hay quá! Đừng nhìn thẳng mặt trời nhé.|Try it. Clouds have funny shapes.|Em thử nhé. Mây có hình ngộ lắm.|big birds with strong wings|loài chim lớn có đôi cánh khỏe
+otter|otters|rái cá|🦦|animal|otter*|Otters are very good swimmers.|Rái cá bơi rất giỏi.|Can you swim?|Em có biết bơi không?|Good! Always swim with an adult.|Giỏi! Luôn bơi cùng người lớn nhé.|You can learn with an adult.|Em có thể học cùng người lớn.|animals that swim and eat fish|loài vật biết bơi và ăn cá
+squid|squid|mực|🦑|animal|squid*|Squid live in the sea.|Mực sống ở biển.|Can you count to ten?|Em đếm đến mười được không?|Great! A squid has ten arms.|Tuyệt! Con mực có mười cái tay.|Let's count: one, two, three...|Mình cùng đếm: một, hai, ba...|sea animals with long arms|loài vật biển có tay dài
+spider|spiders|nhện|🕷️|animal|spider*|Spiders have eight legs.|Nhện có tám chân.|Do you have a book about spiders?|Em có sách nào về nhện không?|Good! Read and learn about them.|Hay! Em đọc để biết về chúng nhé.|That is OK. Ask your teacher.|Không sao. Em hỏi thầy cô nhé.|small animals with eight legs|loài vật nhỏ có tám chân
+giraffe|giraffes|hươu cao cổ|🦒|animal|giraffe*|Giraffes have very long necks.|Hươu cao cổ có cổ rất dài.|Do you like looking at tall trees?|Em có thích ngắm cây cao không?|Me too! Giraffes eat their leaves.|Thầy cũng vậy! Hươu cao cổ ăn lá cây cao.|That is OK. Small plants are nice.|Không sao. Cây nhỏ cũng đẹp.|very tall animals with long necks|loài vật rất cao, cổ dài
+hippo|hippos|hà mã|🦛|animal|hippo*;hippopotamus*|Hippos like to stay in water.|Hà mã thích ngâm mình trong nước.|Can you open your mouth wide?|Em há miệng to được không?|Wow! Just like a hippo!|Ồ! Giống hà mã ghê!|A small smile is nice, too.|Một nụ cười nhỏ cũng đẹp.|very big animals with huge mouths|loài vật rất to, miệng rộng
+lion|lions|sư tử|🦁|animal|lion*|Lions can roar very loudly.|Sư tử gầm rất to.|Can you roar like a lion?|Em gầm như sư tử được không?|Roar! That was great!|Gừ! Hay quá!|Try a small one: roar!|Em thử gầm nhỏ nhé: gừ!|big cats that live in groups|loài mèo lớn sống theo đàn
+peacock|peacocks|con công|🦚|animal|peacock*|Peacocks have beautiful tails.|Con công có cái đuôi đẹp.|Do you like bright colors?|Em có thích màu sặc sỡ không?|Me too! They look happy.|Thầy cũng vậy! Trông vui mắt lắm.|That is OK. Soft colors are nice.|Không sao. Màu nhẹ cũng đẹp.|big birds with colorful tails|loài chim lớn có đuôi nhiều màu
+bird|birds|chim|🐦|animal|bird*|Many birds sing in the morning.|Nhiều loài chim hót vào buổi sáng.|Do you hear birds in the morning?|Buổi sáng em có nghe chim hót không?|Lovely! What a nice morning song.|Thích quá! Bài hát buổi sáng thật hay.|Listen tomorrow. You may hear one.|Mai em lắng nghe. Có thể em nghe được.|animals with wings and feathers|loài vật có cánh và lông vũ
+whale|whales|cá voi|🐋|animal|whale*|Whales are big, but not fish.|Cá voi to, nhưng không phải cá.|Do you like the sea?|Em có thích biển không?|The sea is big and blue.|Biển rộng và xanh.|That is OK. Rivers are nice, too.|Không sao. Sông cũng đẹp.|very big animals in the sea|loài vật rất to sống ở biển
+bat|bats|dơi|🦇|animal|bat;bats|Bats can fly at night.|Dơi bay được vào ban đêm.|Do you sleep at night?|Ban đêm em có ngủ không?|Good! Bats are busy then.|Tốt! Lúc đó dơi đang bận rộn.|Try to sleep early tonight.|Tối nay em cố ngủ sớm nhé.|small animals that fly at night|loài vật nhỏ bay ban đêm
+owl|owls|cú|🦉|animal|owl*|Owls are awake at night.|Cú thức vào ban đêm.|Can you turn your head left?|Em quay đầu sang trái được không?|Good! Owls can turn much more.|Giỏi! Cú còn quay được nhiều hơn.|That is OK. Look in front of you.|Không sao. Em cứ nhìn phía trước nhé.|night birds with big round eyes|loài chim đêm có mắt tròn to
+bee|bees|ong|🐝|animal|bee;bees|Bees make sweet honey.|Ong làm ra mật ngọt.|Do you like honey?|Em có thích mật ong không?|Yum! Say thank you to bees.|Ngon! Em cảm ơn các chú ong nhé.|That is OK. Bees like flowers.|Không sao. Ong thì thích hoa.|small flying animals that make honey|loài vật nhỏ biết bay, làm mật
+snail|snails|ốc sên|🐌|animal|snail*|Snails carry their shells with them.|Ốc sên mang vỏ theo mình.|Do you see snails after rain?|Sau mưa em có thấy ốc sên không?|Nice! Look, but do not touch.|Hay đấy! Chỉ nhìn, đừng chạm nhé.|Look in a book, then.|Vậy em xem trong sách nhé.|slow animals with shells|loài vật chậm chạp có vỏ
+dog|dogs|chó|🐕|animal|dog;dogs;puppy;puppies|Dogs are good friends.|Chó là những người bạn tốt.|||||||friendly animals that bark|loài vật thân thiện biết sủa
+cat|cats|mèo|🐈|animal|cat;cats;kitten*|Cats are quiet and clever.|Mèo thì nhẹ nhàng và thông minh.|||||||small animals that say meow|loài vật nhỏ kêu meo meo
+elephant|elephants|voi|🐘|animal|elephant*|Elephants have long noses.|Voi có cái mũi dài.|||||||very big gray animals with long noses|loài vật rất to màu xám có mũi dài
+monkey|monkeys|khỉ|🐒|animal|monkey*|Monkeys climb trees very well.|Khỉ leo cây rất giỏi.|||||||funny animals that climb trees|loài vật vui nhộn biết leo cây
+tiger|tigers|hổ|🐅|animal|tiger*|Tigers have black stripes.|Hổ có vằn đen.|||||||big orange cats with black stripes|loài mèo lớn màu cam có vằn đen
+rabbit|rabbits|thỏ|🐇|animal|rabbit*;bunny;bunnies|Rabbits have long, soft ears.|Thỏ có tai dài và mềm.|||||||small animals with long ears|loài vật nhỏ có tai dài
+run|run fast|chạy nhanh|🏃|can|run;runs;running;run fast|Running fast is fun.|Chạy nhanh thật vui.|||||||to move very quickly on legs|di chuyển thật nhanh bằng chân
+swim|swim|bơi|🏊|can|swim*|Swimming is good with an adult.|Bơi cùng người lớn thì tốt.|||||||to move in water|di chuyển trong nước
+fly|fly|bay|🕊️|can|fly;flies;flying|Flying high looks wonderful.|Bay cao trông thật tuyệt.|||||||to move in the air|di chuyển trên không
+climb|climb trees|leo cây|🌳|can|climb*|Climbing trees needs strong arms.|Leo cây cần đôi tay khỏe.|||||||to go up a tree|trèo lên cây
+sing|sing beautifully|hát hay|🎶|can|sing*|A beautiful song makes us happy.|Bài hát hay làm ta vui.|||||||to make nice music with your voice|dùng giọng tạo ra âm nhạc hay
+dance|dance merrily|nhảy múa vui vẻ|💃|can|dance*;dancing|Dancing merrily is so much fun.|Nhảy múa vui vẻ thật thích.|||||||to move your body to music|chuyển động cơ thể theo nhạc
+roar|roar loudly|gầm to|📢|can|roar*|A roar is very loud.|Tiếng gầm rất to.|||||||to make a big, loud sound|phát ra tiếng to và vang
+jump|jump high|nhảy cao|🦘|can|jump*|Jumping high is great exercise.|Nhảy cao là bài tập hay.|||||||to push up into the air|bật người lên không
+
+[beats]
+@animal
+q: What animal do you like?|Em thích con vật nào?
+q: Tell me. What animal do you like?|Kể thầy nghe. Em thích con vật nào?
+hint: I like ___.
+cat: animal
+say: I like {a}.
+you: You like {a}.|em thích {a}.
+open: i like;i love;my favorite
+any: Thank you for telling me!|Cảm ơn em đã kể cho thầy!
+@why
+q: Why do you like them?|Vì sao em thích chúng?
+q: Tell me why you like them.|Nói thầy nghe vì sao em thích chúng.
+hint: Because they can ___.
+cat: can
+say: Because they can {a}.
+you: They can {a}.|chúng biết {a}.
+open: because;they can;they are
+any: I see. Thank you!|Thầy hiểu rồi. Cảm ơn em!
+@near
+q: What animals can you see near home?|Em thấy con vật nào ở gần nhà?
+q: Look around your home. What animals are there?|Nhìn quanh nhà. Có những con vật nào?
+hint: I can see ___.
+- I can see birds.|Em thấy chim.|🐦|bird*|Listen to them. They may sing.|Em nghe nhé. Có thể chúng đang hót.
+- I can see dogs and cats.|Em thấy chó và mèo.|🐕|dog;dogs;cat;cats|Ask an adult before you touch one.|Hỏi người lớn trước khi chạm vào nhé.
+- I can see chickens.|Em thấy gà.|🐔|chicken*;hen;hens;duck*|Chickens wake up very early.|Gà dậy rất sớm.
+- I can see cows.|Em thấy bò.|🐄|cow;cows;buffalo*|They are big and strong.|Chúng to và khỏe.
+open: i can see;i see;there are;i have
+any: Thank you. Look, but stay safe.|Cảm ơn em. Ngắm thôi, nhớ an toàn nhé.
+@sing
+q: How do birds sing?|Chim hót thế nào?
+q: Think of a bird. How does it sing?|Nghĩ về một chú chim. Nó hót thế nào?
+hint: They sing ___.
+- They sing beautifully.|Chúng hót hay.|🎶|beautiful*;good;nice;well;great|Yes! Their songs are lovely.|Đúng vậy! Tiếng hót của chúng thật hay.
+- They sing loudly.|Chúng hót to.|📢|loud*|Some small birds are very loud!|Có chim bé mà hót rất to!
+- They sing merrily.|Chúng hót vui vẻ.|😊|merrily;merry;happ*|A happy song for a new day.|Bài hát vui cho ngày mới.
+open: they sing;they are
+any: Thank you. Listen to birds today.|Cảm ơn em. Hôm nay nghe chim hót nhé.
+@size
+q: Do you like big or small animals?|Em thích con vật to hay nhỏ?
+q: Big animals or small animals? You choose.|Con vật to hay nhỏ? Em chọn nhé.
+hint: I like ___ animals.
+- I like big animals.|Em thích con vật to.|🐘|big;large|Wow! Giraffes and whales are big.|Ồ! Hươu cao cổ và cá voi to lắm.|see
+- I like small animals.|Em thích con vật nhỏ.|🐹|small;little|Nice! Bees and snails are small.|Hay đấy! Ong và ốc sên nhỏ xíu.
+- I like all animals.|Em thích mọi con vật.|🌍|all;both;every*|Wonderful! All animals are special.|Tuyệt vời! Con vật nào cũng đặc biệt.
+open: i like;i love
+any: Big or small, animals are interesting.|To hay nhỏ, con vật nào cũng thú vị.
+@see sub
+q: How can you see big animals safely?|Làm sao em ngắm thú lớn an toàn?
+hint: I can see them ___.
+- In books.|Trong sách.|📚|book*|Books are a safe way. Good!|Xem sách thì an toàn. Hay lắm!
+- On TV.|Trên ti vi.|📺|tv;television;video*;phone*|You can watch them at home.|Em có thể xem chúng ở nhà.
+- At the zoo.|Ở sở thú.|🦁|zoo*|Stay behind the fence there.|Ở đó nhớ đứng sau hàng rào nhé.
+open: in;on;at;i can
+any: Good. Always stay safe.|Tốt. Luôn giữ an toàn nhé.
+@spider
+q: Are you afraid of spiders?|Em có sợ nhện không?
+q: Spiders have eight legs. Are you afraid?|Nhện có tám chân. Em có sợ không?
+hint: Yes, I am. / No, I am not.
+- Yes, I am.|Có, em sợ.|😨|yes;a little;afraid;scared;do not like;hate|That is OK. Just look, do not touch.|Không sao. Chỉ nhìn, đừng chạm nhé.
+- No, I am not.|Không, em không sợ.|🙂|no;not;like|Brave! Just look, do not touch.|Dũng cảm! Chỉ nhìn, đừng chạm nhé.
+open: i;they
+any: Thank you. Just look, do not touch.|Cảm ơn em. Chỉ nhìn, đừng chạm nhé.
+@kind
+q: How can we be kind to animals?|Làm sao để đối tốt với loài vật?
+q: What can you do to help animals?|Em làm gì để giúp các con vật?
+hint: I can ___.
+- I can give birds water.|Em có thể cho chim uống nước.|💧|water|A little water helps on hot days.|Một chút nước giúp ích ngày nóng.
+- I will not hurt them.|Em sẽ không làm đau chúng.|🤗|hurt*|That is very kind of you.|Em thật tốt bụng.
+- I can keep the forest clean.|Em có thể giữ rừng sạch.|🌳|forest*;clean;trash;rubbish|A clean forest is a good home.|Rừng sạch là ngôi nhà tốt.
+open: i;we;do not;give;love;feed;help;plant
+any: Thank you for caring about animals.|Cảm ơn em đã quan tâm đến loài vật.
+@tell
+q: Tell me about your favorite animal.|Kể thầy nghe về con vật em thích nhất.
+q: Say two sentences about your animal.|Nói hai câu về con vật của em.
+hint: I like ___. They can ___.
+cat: animal
+say: I like {a}. They are great.
+you: You like {a}.|em thích {a}.
+open: i like;i love;they can;they are;my favorite
+any: Thank you! You told me a lot.|Cảm ơn em! Em kể được nhiều lắm.
+
+[faq]
+# câu bé có thể hỏi (;)|thầy trả lời|dịch|câu gợi ý cho bé bấm (nếu có)
+what animal do you like;what is your favorite animal|I like otters. They swim very well.|Thầy thích rái cá. Chúng bơi rất giỏi.|What animal do you like?
+why do you like otters;why do you like them|Because they can swim and play.|Vì chúng biết bơi và chơi đùa.|Why do you like otters?
+what is the biggest animal;which animal is the biggest|The blue whale is the biggest.|Cá voi xanh là con to nhất.|What is the biggest animal?
+do you like spiders;are you afraid of spiders|I like them, but I only look.|Thầy thích, nhưng thầy chỉ ngắm thôi.|Do you like spiders?
+is a whale a fish;are whales fish|No. A whale breathes air.|Không. Cá voi thở bằng không khí.
+is a koala a bear;are koalas bears|No. Koalas are not bears.|Không. Gấu túi không phải là gấu.
+which animal is very slow;what animal is slow|Sloths are very, very slow.|Con lười chậm ơi là chậm.|Which animal is very slow?
+
+[riddles]
+cheetah|They are big cats.=Chúng là loài mèo lớn.|They have many black spots.=Chúng có nhiều đốm đen.|They run faster than other land animals.=Chúng chạy nhanh hơn mọi loài trên cạn.
+sloth|They live in trees.=Chúng sống trên cây.|They sleep for many hours.=Chúng ngủ nhiều giờ liền.|They hang there and move very slowly.=Chúng treo mình ở đó và đi rất chậm.
+owl|They are birds.=Chúng là loài chim.|They have big, round eyes.=Chúng có đôi mắt tròn to.|They are awake at night.=Chúng thức vào ban đêm.
+peacock|They are birds.=Chúng là loài chim.|They can be blue and green.=Chúng có thể có màu xanh lam và xanh lá.|They open a very big, beautiful tail.=Chúng xòe cái đuôi rất to và đẹp.
+giraffe|They eat leaves.=Chúng ăn lá cây.|They have long legs.=Chúng có chân dài.|Their necks are very, very long.=Cổ của chúng dài ơi là dài.
+whale|They live in the sea.=Chúng sống ở biển.|They are not fish. They breathe air.=Chúng không phải cá. Chúng thở không khí.|Some are the biggest animals on Earth.=Có con là động vật to nhất Trái Đất.
+squid|They live in the sea.=Chúng sống ở biển.|Their bodies are soft.=Cơ thể chúng mềm.|They have ten long arms.=Chúng có mười cái tay dài.
+spider|They are small.=Chúng nhỏ.|They have eight legs.=Chúng có tám chân.|Many of them make webs.=Nhiều con trong số đó giăng tơ.
+bat|They are busy at night.=Chúng bận rộn vào ban đêm.|They sleep upside down.=Chúng ngủ treo ngược.|They can fly, but are not birds.=Chúng biết bay nhưng không phải chim.
+snail|They are small and slow.=Chúng nhỏ và chậm.|They have no legs.=Chúng không có chân.|They carry shells on their backs.=Chúng cõng vỏ trên lưng.
+hippo|They are very big.=Chúng rất to.|They like water on hot days.=Chúng thích ngâm nước ngày nóng.|They have round bodies and huge mouths.=Chúng có thân tròn và miệng rất rộng.
+lion|They are big cats.=Chúng là loài mèo lớn.|They live in family groups.=Chúng sống theo đàn gia đình.|Dads have long hair around their heads.=Con bố có bờm dài quanh đầu.
+
+[song]
+Bạn thích con vật nào? Mình thích báo săn!
+Chúng biết chạy, chúng biết chạy, nhanh như làn gió!
+Bạn thích con vật nào? Mình thích rái cá!
+Chúng biết bơi, chúng biết bơi, trên sông và biển!
+
+[story]
+The Animal Concert|Buổi hòa nhạc của muông thú
+@a 🎪🐾
+Linh visits an animal park with Uncle Bao.|Linh đi chơi công viên động vật cùng chú Bảo.
+They want a star for a concert.|Hai chú cháu tìm một ngôi sao cho buổi hòa nhạc.
+? Do they go to the birds or lions?|Hai chú cháu đến chỗ chim hay chỗ sư tử?
+> They go to the birds.|Hai chú cháu đến chỗ chim.|🐦|bird*|b
+> They go to the lions.|Hai chú cháu đến chỗ sư tử.|🦁|lion*|c
+@b 🐦🌺
+They walk into a big bird garden.|Hai chú cháu bước vào vườn chim rộng.
+A peacock and a yellow bird live here.|Ở đây có một con công và một chim vàng.
+? Do they watch the peacock or yellow bird?|Hai chú cháu xem công hay chim vàng?
+> They watch the peacock.|Hai chú cháu xem con công.|🦚|peacock*|d
+> They watch the yellow bird.|Hai chú cháu xem chim vàng.|🐤|yellow|e
+@c 🦁🚧
+The lions are behind a strong fence.|Đàn sư tử ở sau hàng rào chắc chắn.
+A big lion and a baby play.|Một sư tử lớn đang chơi với sư tử con.
+? Do they wait here or see otters?|Hai chú cháu đợi ở đây hay xem rái cá?
+> They wait here.|Hai chú cháu đợi ở đây.|⏳|wait*|f
+> They see the otters.|Hai chú cháu đi xem rái cá.|🦦|otter*|g
+@d 🦚✨
+The peacock opens its big, beautiful tail.|Con công xòe cái đuôi to và đẹp.
+Then it turns around very slowly.|Rồi nó xoay một vòng thật chậm.
+? Does Linh clap or dance like it?|Linh vỗ tay hay múa giống con công?
+> Linh claps.|Linh vỗ tay.|👏|clap*|h
+> Linh dances like it.|Linh múa giống con công.|💃|dance*;dancing|i
+@e 🐤🎶
+The yellow bird sings beautifully.|Chú chim vàng hót thật hay.
+Linh sings too, and they sing together.|Linh cũng hát, cả hai cùng hát.
+! The concert has a singer now! The end.|Buổi hòa nhạc có ca sĩ rồi! Hết.
+@f 🦁📢
+The lion opens its mouth. ROAR!|Sư tử há miệng. GỪ!
+It is very loud. Linh laughs.|Tiếng gầm to quá. Linh bật cười.
+? Does Linh roar back or sing softly?|Linh gầm đáp lại hay hát khe khẽ?
+> Linh roars back.|Linh gầm đáp lại.|📢|roar*|j
+> Linh sings softly.|Linh hát khe khẽ.|🎵|sing*;soft*|k
+@g 🦦💦
+The otters swim and play in the water.|Đàn rái cá bơi và đùa trong nước.
+One otter turns round and round.|Một chú rái cá xoay tròn, xoay tròn.
+! The otter is their water dancer! The end.|Chú rái cá là vũ công dưới nước! Hết.
+@h 👏🦚
+Linh and Uncle Bao clap and clap.|Linh và chú Bảo vỗ tay mãi.
+The peacock shows its beautiful tail again.|Con công lại khoe cái đuôi đẹp.
+! The peacock can open the concert! The end.|Công có thể mở màn buổi hòa nhạc! Hết.
+@i 💃🦚
+Linh dances like a peacock.|Linh múa như một con công.
+She opens her arms like a tail.|Bạn dang tay như xòe đuôi.
+! Linh is the new dancer! The end.|Linh là vũ công mới! Hết.
+@j 🦁🥱
+Linh and Uncle Bao say, “Roar!”|Linh và chú Bảo cùng kêu: Gừ!
+The lion looks at them and yawns.|Sư tử nhìn hai chú cháu rồi ngáp.
+! What a funny concert! The end.|Buổi hòa nhạc vui quá! Hết.
+@k 🎵😴
+Linh sings a soft, sweet song.|Linh hát một bài êm dịu.
+The lion closes its eyes and sleeps.|Sư tử nhắm mắt ngủ.
+! The lion likes her song. The end.|Sư tử thích bài hát của Linh. Hết.

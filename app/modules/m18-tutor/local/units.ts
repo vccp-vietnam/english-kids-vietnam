@@ -5,4 +5,6 @@ export const LOCAL_UNITS: Record<string, string> = {
   'g5-u9-outdoor-activities': 'g5-u9', 'g5-u10-school-trip': 'g5-u10', 'g5-u11-family-time': 'g5-u11', 'g5-u12-tet-holiday': 'g5-u12',
   'g5-u13-special-days': 'g5-u13', 'g5-u14-staying-healthy': 'g5-u14', 'g5-u15-our-health': 'g5-u15', 'g5-u16-seasons': 'g5-u16',
   'g5-u17-stories': 'g5-u17', 'g5-u18-transport': 'g5-u18', 'g5-u19-places-of-interest': 'g5-u19', 'g5-u20-summer-holiday': 'g5-u20',
+  // Mẫu lớp 4 (24/12), chưa nhân ra Unit khác.
+  'g4-u19-animal-world': 'g4-u19',
 };

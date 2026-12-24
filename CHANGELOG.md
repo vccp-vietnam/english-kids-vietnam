@@ -1,5 +1,11 @@
 # Có gì mới
 
+## 24/12 — Thầy Mía: ẩn nút Ask ở bài chưa có thầy, mẫu một Unit lớp 4 (chỉ bản thử)
+- Bài chưa có thầy trong máy không còn nút Ask (trước đây nút mở trang claude.ai, đòi tài khoản). Phiếu kết quả cũng bỏ nút đó; bật lại bằng cờ `aiTutor`.
+- Lớp 4 Unit 19 (The animal world) có Thầy Mía trong máy: câu ngắn hơn lớp 5.
+- Màn Thầy Mía (lớp 4 và lớp 5) dùng nhãn tiếng Anh; tiếng Việt chạm 🇻🇳 mới hiện, hoặc khi bé bí, được sửa lỗi, micro trục trặc, lời an toàn.
+- An toàn: thầy nhắc cẩn thận khi bé nói chạm thú dữ, mở chuồng, vào rừng một mình; an ủi khi bé kể vật nuôi đã mất.
+
 ## 24/12 — Phonics trong bài: thêm 3 bài lớp 1 (chỉ bản thử)
 - Bài At home (tap), At the zoo (map) và In the garden (sun) có thêm màn ngắn ở đầu bước Letters & Sounds: nhìn miệng bé làm âm đầu, chạm từng chữ nghe âm, trượt ngón tay để ghép từ. Mỗi bài một âm đầu khác (t, m, s) nên động tác miệng khác nhau. Có thêm khẩu hình t, m, s, u. Dùng chung cờ `soundWords` (bản chính tắt).
 

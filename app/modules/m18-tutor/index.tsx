@@ -1,5 +1,6 @@
 /**
- * M18 · Gia sư AI "Thầy Mía" (14/12 thay cô Lucky): nút luôn có trong mọi bài học (Unit, bài Toán, Mầm non, truyện).
+ * M18 · Gia sư AI "Thầy Mía" (14/12 thay cô Lucky): nút chỉ hiện ở bài đã có thầy trong máy (LOCAL_UNITS).
+ * Phần mở trang claude.ai dưới đây chỉ chạy khi bật cờ aiTutor.
  * Bấm → nhắc bố mẹ ngồi cùng → mở trang Thầy Mía trên claude.ai, đã nạp đúng bài + bước đang học (qua #<pack>--<bước>).
  * Xưng hô (14/12, anh Phúc chốt): THẦY Mía xưng "thầy", gọi bé là "em" (không "anh"/"cô"/"con"/"bạn"). Giọng: giọng Claude (nam), bố mẹ chọn trên trang.
  * Trang chạy bằng tài khoản Claude của bố mẹ; lời nhắc khóa chặt trong bài, tối đa 12 lượt/buổi.
@@ -28,9 +29,12 @@ export function tutorLink(pack: string, s: string | null = step): string {
 export function AskMia(p: { pack: string }) {
   const [open, setOpen] = useState(false);
   // Trong bài: nút nằm trên thanh đầu (CSS chừa sẵn chỗ) để không bao giờ che đáp án
-  useEffect(() => { document.body.classList.add('has-ask'); return () => document.body.classList.remove('has-ask'); }, []);
   // Thầy Mía 2.0: Unit đã soạn thì nói chuyện ngay trong app, không cần mạng, không cần tài khoản.
   const unit = isOn('mia2') ? LOCAL_UNITS[p.pack] : undefined;
+  // Bài chưa có thầy trong máy: trang claude.ai đòi tài khoản nên ẩn nút (bật lại bằng cờ aiTutor).
+  const show = !!unit || isOn('aiTutor');
+  useEffect(() => { if (!show) return; document.body.classList.add('has-ask'); return () => document.body.classList.remove('has-ask'); }, [show]);
+  if (!show) return null;
   if (unit && open) return <LocalMia unit={unit} onClose={() => setOpen(false)} />;
   return (
     <>

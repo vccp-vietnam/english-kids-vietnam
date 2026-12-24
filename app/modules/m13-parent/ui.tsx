@@ -3,7 +3,6 @@ import { CopyrightNote } from '../../shell/copyright';
 import { ShareCard } from '../../shell/share';
 import { ConsentAsk, ConsentSwitch, FeedbackTab } from '../m16-insights';
 import { GiftsParent } from '../m17-gifts/parent';
-import { TUTOR_URL } from '../m18-tutor';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { updateSettings, setFlag } from '../../core';
 import { useSettings, useFlag } from '../../core/preact';
@@ -177,7 +176,7 @@ function SettingsTab() {
         <Switch on={s.micConsent} label="Cho phép dùng micro" sub="Để con luyện nói; VietKids English không ghi âm, không lưu giọng con (NĐ 13/2023)" onChange={(v) => updateSettings({ micConsent: v })} />
         <Switch on={bg} label="Nghe khi tắt màn hình" sub="Bài nghe tiếp tục phát khi khóa máy" onChange={(v) => setFlag('backgroundAudio', v)} />
         <Switch on={s.leaderboard} label="Bảng vinh danh trong nhà" sub="Mặc định tắt; chỉ so các con trong nhà" onChange={(v) => updateSettings({ leaderboard: v })} />
-        <p class="bk-muted">🎤 <b>Gia sư AI Thầy Mía</b> luôn có trong mọi bài học: nút tròn "Ask" ở góc màn bài. Bố mẹ ngồi cùng con, đăng nhập Claude một lần; thầy Mía chỉ nói về đúng bài đang học. <a class="bk-link" href={TUTOR_URL} target="_blank" rel="noopener">Mở thử trang Thầy Mía</a></p>
+        <p class="bk-muted">🎤 <b>Thầy Mía</b> có trong các bài tiếng Anh lớp 5 và một Unit mẫu lớp 4 (Unit 19): nút "Ask" ở góc trên màn bài. Thầy chạy ngay trong app, không cần tài khoản; lúc đầu bố mẹ nên ngồi cùng con. Các lớp khác sẽ có sau.</p>
         <ConsentSwitch />
         <label class="bk-row">
           <span><b>Giới hạn thời gian mỗi ngày</b><small>Hết giờ, app nhắc con nghỉ</small></span>
