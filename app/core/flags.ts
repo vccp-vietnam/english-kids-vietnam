@@ -25,6 +25,8 @@ export const FLAGS = {
   mia2: { on: true, label: 'Thầy Mía 2.0 chạy trong máy (lớp 5 Unit 4)' },
   exam: { on: true, label: 'Bài kiểm tra 4 kỹ năng lớp 2–5' },
   grammar: { on: true, label: 'Bước Ngữ pháp lớp 4–5' },
+  enUI: { on: true, label: 'Màn học của bé dùng tiếng Anh' },
+  writeAll: { on: true, label: 'Bước Viết đủ mọi từ đơn, chia lượt (lớp 1–5)' },
 } satisfies Record<string, FlagDef>;
 
 export type FlagName = keyof typeof FLAGS;

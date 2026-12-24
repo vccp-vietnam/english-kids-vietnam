@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { spread } from './spread';
 import * as Audio from '../m02-audio';
+import { isOn } from '../../core/flags';
 import type { Media } from '../m06-games';
 import type { Lesson7, Step, Word } from './types';
 
@@ -102,7 +103,7 @@ function MindPage(p: { title: string; emoji?: Media; audio?: Media; words: Word[
   const tap = (i: number) => { const id = ++run.current; setAuto(false); setNow(i); hear(i).then(() => alive.current && run.current === id && setNow(-1)); };
   return (
     <div class="play">
-      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">{auto ? 'Từ nào sáng, nghe từ đó nhé!' : 'Chạm vào từng hình để nghe lại'}{p.note && ` · ${p.note}`}</span></div>
+      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">{isOn('enUI') ? (auto ? 'Listen to the words!' : 'Tap a picture to hear it.') : auto ? 'Từ nào sáng, nghe từ đó nhé!' : 'Chạm vào từng hình để nghe lại'}{p.note && ` · ${p.note}`}</span></div>
       <div ref={box} class={`mm mm-${layout}${dense ? ' dense' : ''}${now >= 0 ? ' focus' : ''}`}>
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
           {pos.map((q, i) => <line x1={cx} y1={50} x2={q.x} y2={q.y} class={i === now ? 'on' : ''} />)}
