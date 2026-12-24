@@ -1,7 +1,7 @@
 # Có gì mới
 
 ## 23/12 — Phonics trong bài học: mẫu "pan" (chỉ bản thử)
-- Bài lớp 1 "In the shop", bước Words: trước khi xem từ, bé hát bật môi /p/, chạm từng chữ p-a-n nghe âm, rồi trượt ngón tay để ghép thành "pan". Có cờ `soundWords` (bản chính tắt). Màn đầu có bài chant 10 giây "p p p – pan! / pot! / pig!" (ghép từ âm đã đạt, `tools/soundword_chant.py`) với miệng vẽ riêng: môi mím kín rồi bật mở đúng nhịp /p/. Chạm chữ p, a, n thì hiện khuôn mặt bé với khẩu hình đúng của âm đó và một câu hướng dẫn ngắn. Trượt ngón tay phải đi từ trái sang phải mới ghép được từ.
+- Bài lớp 1 "In the shop", bước Words: trước khi xem từ, bé hát bật môi /p/, chạm từng chữ p-a-n nghe âm, rồi trượt ngón tay để ghép thành "pan". Có cờ `soundWords` (bản chính tắt). Màn đầu có bài chant 10 giây "p p p – pan! / pot! / pig!" (ghép từ âm đã đạt, `tools/soundword_chant.py`) với miệng vẽ riêng: môi mím kín rồi bật mở đúng nhịp /p/. Khung bật của /p/ là khe môi hẹp dẹt theo chiều ngang (không tròn như âm o). Chạm chữ p, a, n thì hiện khuôn mặt bé với khẩu hình đúng của âm đó và một câu hướng dẫn ngắn. Trượt ngón tay phải đi từ trái sang phải mới ghép được từ.
 
 ## 23/12 — Phonics: mở hết các chặng ở màn Âm chữ
 - Màn Âm chữ (Góc chữ cái) mở cả 5 chặng để bé tập tự do, không cần đạt sao. Phần khởi động hằng ngày vẫn đi theo thứ tự âm.

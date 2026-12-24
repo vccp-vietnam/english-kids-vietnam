@@ -38,9 +38,11 @@ export function MouthFace(p: { sound: Snd; open?: boolean; size?: number }) {
       )}
       {sound === 'p' && open && (
         <g>
-          <ellipse cx="100" cy="152" rx="23" ry="17" fill={LIP} />
-          <ellipse cx="100" cy="152" rx="13" ry="9" fill={DARK} />
-          <g fill="#bfe3f7" stroke="#8ec9ea" stroke-width="2"><circle cx="146" cy="168" r="7" /><circle cx="164" cy="178" r="9" /><circle cx="184" cy="170" r="6" /></g>
+          {/* môi thả lỏng, vừa tách ra thành một khe hẹp dẹt theo chiều ngang (không chu, không tròn); hơi phụt ra phía trước */}
+          <path d="M68 150 Q84 138 100 144 Q116 138 132 150 L132 149 Q100 142 68 149 Z" fill={LIP} />
+          <path d="M68 154 L132 154 Q100 178 68 154 Z" fill="#d03a6e" />
+          <path d="M68 150 Q100 143 132 150 L132 154 Q100 158 68 154 Z" fill={DARK} />
+          <g fill="none" stroke="#2a8fd0" stroke-width="3.5" stroke-linecap="round"><path d="M86 184 L80 196" /><path d="M100 186 L100 198" /><path d="M114 184 L120 196" /></g>
         </g>
       )}
       {sound === 'a' && (
