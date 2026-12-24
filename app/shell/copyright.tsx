@@ -4,8 +4,8 @@
  */
 import { useState } from 'preact/hooks';
 
-export const COPYRIGHT = '© 2026 Trần Sỹ Phúc – VietKids English';
-export const DEDICATION = 'Dành tặng miễn phí các em học sinh Việt Nam.';
+export const COPYRIGHT = '© 2026 VietKids English';
+export const DEDICATION = 'Mến yêu tặng các cháu học sinh.';
 export const LEGAL = 'VietKids English được bảo hộ theo Luật Sở hữu trí tuệ Việt Nam. Mọi hành vi sao chép, kinh doanh trái phép sẽ bị xử lý theo pháp luật.';
 /** Tên GitHub đổi từ vccp-vietnam sang vietkids-english: chạy ở tên nào thì ghi link tên đó (nơi khác ghi tên mới). */
 const OLD_HOST = 'vccp-vietnam.github.io', NEW_HOST = 'vietkids-english.github.io';
