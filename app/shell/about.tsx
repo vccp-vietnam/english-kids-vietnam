@@ -1,4 +1,5 @@
 /** Trang giới thiệu cho phụ huynh và giáo viên: VietKids English bám sát chương trình của Bộ GD&ĐT. */
+import { isOn } from '../core/flags';
 import '../modules/m13-parent/book.css';
 import { COPYRIGHT, DEDICATION, LEGAL, ORIGINAL, CopyrightNote } from './copyright';
 
@@ -22,7 +23,7 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
           <img src={`${base}img/pu.svg`} alt="" width={84} height={84} />
           <div>
             <h3>Học tiếng Anh và Toán tiếng Anh song hành cùng chương trình của Bộ GD&amp;ĐT</h3>
-            <p>Dành cho trẻ 5–11 tuổi, phụ huynh và giáo viên. Miễn phí, không cần tài khoản, dữ liệu chỉ lưu trên máy của gia đình.</p>
+            <p>Dành cho trẻ 5–11 tuổi, phụ huynh và giáo viên. Miễn phí, không cần tài khoản{isOn('anonCount') ? '.' : ', dữ liệu chỉ lưu trên máy của gia đình.'}</p>
           </div>
         </section>
 
@@ -45,7 +46,7 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
             <li><b>Luyện toàn diện:</b> nghe, nói (luyện bằng micro), đọc – nhận biết, và sửa các âm trẻ Việt hay đọc sai (âm cuối s, t, k; th, sh).</li>
             <li><b>Ôn đúng lúc:</b> sổ từ vựng tự nhắc ôn sau 1, 2, 4, 7, 14 ngày để con nhớ lâu.</li>
             <li><b>Phụ huynh theo dõi được:</b> Sổ liên lạc (khóa PIN) báo cáo từng tuần, kỹ năng còn yếu và gợi ý cách học cùng con.</li>
-            <li><b>An toàn:</b> không quảng cáo, không thu thập dữ liệu, micro chỉ dùng khi bố mẹ đồng ý (Nghị định 13/2023/NĐ-CP).</li>
+            <li><b>An toàn:</b> không quảng cáo, {isOn('anonCount') ? '' : 'không thu thập dữ liệu, '}micro chỉ dùng khi bố mẹ đồng ý (Nghị định 13/2023/NĐ-CP).</li>
             <li><b>Giáo viên dùng được:</b> có thể giao học sinh ôn đúng Unit, đúng bài Toán đang dạy trên lớp.</li>
           </ul>
         </section>
