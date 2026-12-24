@@ -1,5 +1,7 @@
 /** 10 dạng hoạt động dùng chung cho Mầm non, Unit tiếng Anh và Toán (M6). */
 import { cheerWrong } from '../m19-cheer/cheer';
+import { machineSay, sayUrl } from '../m19-cheer/voice';
+import { isOn } from '../../core/flags';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { playClip, sfx, stopClip } from '../m02-audio';
@@ -56,6 +58,8 @@ export function Ask({ a, ctx, children }: { a: Activity; ctx: Ctx; children?: Co
   const base = import.meta.env.BASE_URL;
   // Đọc hiểu / tự đọc to: lớp nhỏ cũng phải thấy chữ lời đề, không thay bằng "Listen!"
   const show = ctx.showText || (a.type === 'choice' && !!a.passage) || (a.type === 'speak' && !!a.silent);
+  // Màn viết (đang thử): chỉ tiếng Anh
+  const en = a.type === 'write' && isOn('writeEn');
   return (
     <div class="ask glass">
       <img class="guide" src={`${base}img/${ctx.guide === 'pu' ? 'pu' : 'sam'}.svg`} alt="" />
@@ -64,7 +68,7 @@ export function Ask({ a, ctx, children }: { a: Activity; ctx: Ctx; children?: Co
         {!show && a.audio && a.prompt && !children && <span>👂 Listen!</span>}
         {children}
         {/* Bé chưa đọc được (Mầm non, lớp 1–2) mà lời đề không có tiếng: hiện luôn nghĩa tiếng Việt để bố mẹ đọc giúp. */}
-        {a.promptVi && (vi || !a.prompt || (!show && !a.audio)) && <span class="vi">{a.promptVi}</span>}
+        {!en && a.promptVi && (vi || !a.prompt || (!show && !a.audio)) && <span class="vi">{a.promptVi}</span>}
       </div>
       {a.audio && <button class="btn spk" aria-label="Nghe lại" disabled={a.replays != null && used >= a.replays} onClick={() => { seqRun++; setUsed(used + 1); void say(ctx, a.audio); }}>🔊</button>}
     </div>
@@ -470,6 +474,11 @@ function WriteV({ a, ctx }: { a: Extract<Activity, { type: 'write' }>; ctx: Ctx 
   const [text, setText] = useState('');
   const [bad, setBad] = useState(false);
   const [ok, setOk] = useState(false);
+  const en = isOn('writeEn');
+  // Lời đề không có tiếng thì đọc bằng giọng máy
+  useEffect(() => { if (en && !a.audio && a.prompt) void machineSay(a.prompt); }, [a.id]);
+  // Câu không có tiếng và không cho sẵn ý: bé bấm nghe từ cần viết thay cho nghĩa tiếng Việt
+  const hear = () => void sayUrl(ctx.resolve(`audio/w-${word.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.mp3`), word);
   // Nút nổi 'Ask' đè lên câu và nút Check khi bàn phím mở: ẩn trong lúc viết
   useEffect(() => { document.body.classList.add('in-write'); return () => document.body.classList.remove('in-write'); }, []);
   const finish = () => { setOk(true); setTimeout(() => t.right(), 800); };
@@ -494,7 +503,8 @@ function WriteV({ a, ctx }: { a: Extract<Activity, { type: 'write' }>; ctx: Ctx 
     <>
       <Ask a={a} ctx={ctx} />
       {a.img && <div class="fig"><Pic m={a.img} ctx={ctx} size={80} /></div>}
-      {a.vi && <p class="muted" style={{ margin: 0, textAlign: 'center' }}>{a.vi}</p>}
+      {!en && a.vi && <p class="muted" style={{ margin: 0, textAlign: 'center' }}>{a.vi}</p>}
+      {en && !a.audio && !a.accept && <div class="row" style={{ justifyContent: 'center' }}><button class="btn" onClick={hear}>🔊 Listen</button></div>}
       {a.frame && <div class="sentence glass" style={{ padding: '16px', borderRadius: '22px' }}>{pre}<u>{ok ? (a.accept ? norm(text) : a.word) : '______'}</u>{post}</div>}
       {a.accept && <p class="bank">{a.accept.map((w) => <span>{w}</span>)}</p>}
       {a.mode === 'letters' ? (
@@ -506,7 +516,7 @@ function WriteV({ a, ctx }: { a: Extract<Activity, { type: 'write' }>; ctx: Ctx 
         </>
       ) : (
         <form class="writebox" onSubmit={(e) => { e.preventDefault(); check(); }}>
-          <input value={text} onInput={(e) => setText((e.target as HTMLInputElement).value)} aria-label="Gõ từ tiếng Anh" placeholder="…" enterkeyhint="done"
+          <input value={text} onInput={(e) => setText((e.target as HTMLInputElement).value)} aria-label={en ? 'Type the word' : 'Gõ từ tiếng Anh'} placeholder="…" enterkeyhint="done"
             autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck={false} style={bad ? { animation: 'shake .4s', borderColor: 'var(--pink)' } : ok ? { borderColor: 'var(--lime)' } : undefined} />
           <button class="btn lime" type="submit">✓ Check</button>
         </form>
