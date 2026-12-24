@@ -1,5 +1,9 @@
 # Có gì mới
 
+## 24/12 — Bài học của bé bằng tiếng Anh, viết đủ từ ở mọi Unit (chỉ bản thử)
+- Lớp 1–5: bước Writing viết đủ mọi từ đơn của bước Words, chia lượt tối đa 8 từ (cờ `writeAll`).
+- Tên bước, hướng dẫn, nút trong bài dùng tiếng Anh; nghĩa tiếng Việt chạm mới hiện. Phần cho phụ huynh giữ tiếng Việt (cờ `enUI`).
+
 ## 24/12 — Màn Writing dùng tiếng Anh, viết đủ từ (chỉ bản thử)
 - Các màn viết bỏ nghĩa tiếng Việt: bé nhìn hình, nghe từ (nút Listen) và đọc lời đề tiếng Anh. Cờ `writeEn` (bản chính tắt).
 - Mẫu lớp 1 "In the shop": bước Writing viết đủ 25 từ, chia 4 lượt theo nhóm từ. Cờ `writeAll` (bản chính tắt).

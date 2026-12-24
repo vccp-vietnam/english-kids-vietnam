@@ -4,7 +4,7 @@ import { currentChildId } from '../m07-profiles';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import * as Audio from '../m02-audio';
 import { chantLineAt } from './player-util';
-import { RoundsStep, WRITE_ALL } from './rounds';
+import { RoundsStep, hasRounds } from './rounds';
 import { ChantPics, MindMapView, Img, chantImages, sayAlong } from './lively';
 import { PhonicsStep, SoundWordView, SOUND_WORDS } from '../m19-phonics';
 import { isOn } from '../../core/flags';
@@ -49,7 +49,7 @@ function ChantView(p: { chant: NonNullable<Step['chant']>; words?: Lesson7['word
   }, [on]);
   return (
     <div class="play">
-      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">Nghe, rồi đọc theo từng dòng nhé!</span></div>
+      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">{isOn('enUI') ? 'Listen and say!' : 'Nghe, rồi đọc theo từng dòng nhé!'}</span></div>
       <div class="glass" style={{ padding: '20px', borderRadius: '28px', textAlign: 'center' }}>
         <ChantPics lines={p.chant.lines} imgs={chantImages(p.chant, p.words)} cur={cur} resolve={p.resolve} />
         {p.chant.lines.map((l, i) => <p class={`chant-line${i === cur ? ' now' : ''}`}>{l}</p>)}
@@ -64,23 +64,27 @@ function ChantView(p: { chant: NonNullable<Step['chant']>; words?: Lesson7['word
 
 function DialogueView(p: { lines: Line[]; scene?: Step['scene']; resolve: (m: Media) => string; onRole: (r: 'pu' | 'sam') => void; onExit: () => void }) {
   const [n, setN] = useState(1);
+  // Màn tiếng Anh: nghĩa tiếng Việt ẩn, chạm câu mới hiện (-1 là câu mở cảnh)
+  const en = isOn('enUI');
+  const [seen, setSeen] = useState<number[]>([]);
+  const see = (i: number) => setSeen((x) => (x.includes(i) ? x.filter((k) => k !== i) : [...x, i]));
   const box = useRef<HTMLDivElement>(null);
   const hear = (l: Line) => l.audio && Audio.playClip(p.resolve(l.audio)).catch(() => {});
   useEffect(() => { if (p.scene?.audio && n === 1) Audio.playClip(p.resolve(p.scene.audio)).then(() => { hear(p.lines[0]); }).catch(() => { hear(p.lines[0]); }); else hear(p.lines[n - 1]); box.current?.lastElementChild?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, [n]);
   return (
     <div class="play">
-      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">Chạm câu để nghe lại · nghĩa tiếng Việt ở dưới</span></div>
+      <div class="play-top"><button class="xbtn" aria-label="Thoát" onClick={p.onExit}>✕</button><span class="muted">{en ? 'Tap a line to hear it.' : 'Chạm câu để nghe lại · nghĩa tiếng Việt ở dưới'}</span></div>
       {p.scene && (
-        <div class="scene" onClick={() => p.scene!.audio && Audio.playClip(p.resolve(p.scene!.audio)).catch(() => {})}>
+        <div class="scene" onClick={() => { see(-1); p.scene!.audio && Audio.playClip(p.resolve(p.scene!.audio)).catch(() => {}); }}>
           {p.scene.img && <span class="scene-i"><Img m={p.scene.img} resolve={p.resolve} /></span>}
-          <div><b>{p.scene.text}</b>{p.scene.vi && <small>{p.scene.vi}</small>}</div>
+          <div><b>{p.scene.text}</b>{p.scene.vi && (!en || seen.includes(-1)) && <small>{p.scene.vi}</small>}</div>
         </div>
       )}
       <div class="chat" ref={box}>
-        {p.lines.slice(0, n).map((l) => (
-          <div class={`bub ${l.who}`} onClick={() => hear(l)}>
+        {p.lines.slice(0, n).map((l, i) => (
+          <div class={`bub ${l.who}`} onClick={() => { see(i); hear(l); }}>
             <img src={`${base}img/${l.who}.svg`} alt={l.who === 'pu' ? 'Pu' : 'Lucky'} />
-            <div>{l.img && <span class="bub-i"><Img m={l.img} resolve={p.resolve} /></span>}<b>{l.text}</b>{l.vi && <small>{l.vi}</small>}</div>
+            <div>{l.img && <span class="bub-i"><Img m={l.img} resolve={p.resolve} /></span>}<b>{l.text}</b>{l.vi && (!en || seen.includes(i)) && <small>{l.vi}</small>}</div>
           </div>
         ))}
       </div>
@@ -113,7 +117,7 @@ function StoryView(p: { story: NonNullable<Step['story']>; resolve: (m: Media) =
       </div>
       <div class="row" style={{ justifyContent: 'center' }}>
         <button class="btn" onClick={hear}>🔊 Listen</button>
-        {p.story.vi && <button class="btn ghost" onClick={() => setVi(!vi)}>🇻🇳 Nghĩa</button>}
+        {p.story.vi && <button class="btn ghost" onClick={() => setVi(!vi)}>{isOn('enUI') ? '🇻🇳' : '🇻🇳 Nghĩa'}</button>}
         <button class="btn lime" onClick={p.onDone}>Let's solve ➜</button>
       </div>
     </div>
@@ -154,7 +158,7 @@ function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Me
   }
   setTutorStep(s.kind);
   // Đang thử: bước Viết gồm mọi từ của bài, chia lượt
-  if (s.kind === 'writing' && isOn('writeAll') && WRITE_ALL.includes(p.lesson.id)) return <RoundsStep {...p} />;
+  if (s.kind === 'writing' && isOn('writeAll') && hasRounds(p.lesson)) return <RoundsStep {...p} />;
   if (!acts.length) { finish([], 1); return null; }
   return (
     <Runner activities={acts} level={levelOf(p.lesson.grade)} showText={showTextOf(p.lesson.grade)} resolve={p.resolve} title={s.title}
@@ -192,7 +196,7 @@ export function ResultCard(p: { lesson: Lesson7; stars: 1 | 2 | 3; scores: Recor
           {p.lesson.review}
         </p>
       </div>
-      <a class="btn pink wide" href={tutorLink(p.lesson.id, null)} target="_blank" rel="noopener">🎤 Em ôn bài này cùng thầy Mía nhé (AI, bố mẹ ngồi cùng)</a>
+      <a class="btn pink wide" href={tutorLink(p.lesson.id, null)} target="_blank" rel="noopener">{isOn('enUI') ? '🎤 Review with Teacher Mía (ask a parent)' : '🎤 Em ôn bài này cùng thầy Mía nhé (AI, bố mẹ ngồi cùng)'}</a>
       <button class="btn lime wide" onClick={p.onExit}>Back to map ➜</button>
     </div>
   );
@@ -258,7 +262,7 @@ export function LessonPlayer(p: { child: Child; packId: string; onExit: () => vo
         <button class="xbtn" aria-label="Quay lại" onClick={p.onExit}>←</button>
       </div>
       <div class="hero-t">
-        <div><small>{L.unit ? `Unit ${L.unit}` : ''}{L.unit && L.titleVi ? ': ' : ''}{L.titleVi}</small><h2>{L.title}</h2></div>
+        <div><small>{L.unit ? `Unit ${L.unit}` : ''}{isOn('enUI') ? '' : `${L.unit && L.titleVi ? ': ' : ''}${L.titleVi}`}</small><h2>{L.title}</h2></div>
         <b>{L.steps.filter((s) => scores[s.kind] != null).length}/{L.steps.length}</b>
       </div>
       <div class="steps7">
@@ -266,17 +270,17 @@ export function LessonPlayer(p: { child: Child; packId: string; onExit: () => vo
         {L.steps.map((s, i) => (
           <button class={`step7 ${scores[s.kind] != null ? 'done' : ''} ${i === next ? 'next' : ''}`} onClick={() => { Audio.sfx('cham'); setStep(i); }}>
             <span class="c">{STEP_ART[s.kind] ? <img src={`${base}img/ui/i-${STEP_ART[s.kind]}.webp`} alt="" /> : s.icon}{scores[s.kind] != null && <i>✓</i>}</span>
-            <span class="l"><b>{s.title}</b><small>{s.vi}</small></span>
+            <span class="l"><b>{s.title}</b>{!isOn('enUI') && <small>{s.vi}</small>}</span>
           </button>
         ))}
         <button class={`step7 chest ${next < 0 ? 'next' : 'locked'}`} disabled={next >= 0 && !Object.keys(results.current).length}
           onClick={openResult}>
-          <span class="c"><img src={`${base}img/ui/i-chest.webp`} alt="" /></span><span class="l"><b>Result</b><small>Phiếu kết quả</small></span>
+          <span class="c"><img src={`${base}img/ui/i-chest.webp`} alt="" /></span><span class="l"><b>Result</b>{!isOn('enUI') && <small>Phiếu kết quả</small>}</span>
         </button>
       </div>
       {L.patterns && (
         <div class="glass patterns">
-          <small class="muted">Mẫu câu của bài</small>
+          <small class="muted">{isOn('enUI') ? 'Key sentences' : 'Mẫu câu của bài'}</small>
           {L.patterns.map((x) => <p style={{ margin: '4px 0', fontWeight: 700 }}>{x}</p>)}
         </div>
       )}
