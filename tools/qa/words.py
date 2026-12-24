@@ -12,7 +12,7 @@ import glob, json, os, re, subprocess, sys
 import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-from tts import ENC, ENC_DEFAULT, LEAD_INS, SR, VOICES, fingerprint, is_word, normalize, speak
+from tts import ENC, ENC_SHORT, LEAD_INS, SR, VOICES, fingerprint, is_word, normalize, speak
 
 MODEL = 'facebook/wav2vec2-lv-60-espeak-cv-ft'
 PHONES = 'p b t d k ɡ f v θ ð s z ʃ ʒ tʃ dʒ m n ŋ l ɹ w j h i iː ɪ ɛ æ ɑː ɔː ʌ ə ʊ uː ɚ ɜː eɪ aɪ aʊ oʊ ɔɪ'.split()
@@ -218,7 +218,7 @@ def rank(r):
 
 def write(x, t, files):
     """Lưu bản đọc mới; gói phonics giữ đúng lề lặng và mức to của file cũ."""
-    enc, lead = ENC.get(t['voice'], ENC_DEFAULT)
+    enc, lead = ENC.get(t['voice'], ENC_SHORT)
     for f in files:
         if '/phonics/' in f and os.path.exists(f):
             old = load(f, SR)
