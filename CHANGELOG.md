@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 24/12 — Thêm 3 tranh truyện vẽ đúng lời
+- Truyện "Các pha của trăng", "Bạch Tuyết" và "Hạt giống nhỏ" có thêm tranh đúng số lượng, thay cảnh biểu tượng.
+
 ## 24/12 — Âm chữ: mở hết các chặng
 - Màn Âm chữ (Góc chữ cái) mở cả 5 chặng để bé tập tự do, không cần đạt sao. Phần khởi động hằng ngày vẫn đi theo thứ tự âm.
 
