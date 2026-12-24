@@ -10,15 +10,17 @@ Cần: M1. Mã: `app/modules/m04-packs/`, `public/sw.js`, `tools/pack.mjs` · Th
 ## Danh sách hàm cố định
 | Hàm | Ghi chú |
 |---|---|
-| `listPacks(fresh?)` → `PackInfo[]` | Không mạng: chỉ trả các gói đã tải |
+| `listPacks(fresh?)` → `PackInfo[]` | Không mạng: chỉ trả các gói đã tải (không nhớ lại, có mạng là thấy đủ) |
 | `loadManifest(pack)`, `readJson(pack, file)`, `fileUrl(pack, file)` | `fileUrl` dùng cho img/audio, không mạng vẫn lấy được nếu đã tải |
 | `status(pack)` → `none \| ready \| update` | |
-| `download(pack, onProgress?, signal?)` | Tải đủ mới đánh dấu đã tải; lỗi giữa chừng không hỏng gì. Báo `pack:installed` |
+| `download(pack, onProgress?, signal?)` | Tải đủ mới đánh dấu đã tải; file đã đúng mã thì bỏ qua (đứt mạng tải tiếp). Báo `pack:installed` |
+| `prefetch(ids)` | Tải lần lượt, âm thầm (cờ `autoSave`); mất mạng thì có mạng lại tải tiếp |
 | `remove(pack)` | Báo `pack:removed` |
 | `listInstalled()`, `storage()`, `fmtBytes()` | |
 | `registerOffline()` | Bật service worker theo phần app (bản thử chỉ quản /beta/) |
 
 ## Quy tắc
+- Cờ `britSpell`: `readJson` đổi chữ bài học sang kiểu Anh (`spelling.ts`), trừ truyện. File bài và giọng đọc không đổi.
 - Trạng thái gói đã tải lưu ngay trong Cache Storage (`vk-packs-v1`, bản thử `vk-beta-packs-v1`), không thêm kho vào M1.
 - Service worker: gói = lấy bộ nhớ đệm trước (trả đúng đoạn 206 cho Safari phát MP3); khung app = mạng trước, mất mạng dùng bản đã lưu.
 - Gói trong trang thử là gói giả (hình tự vẽ, tiếng chuông thay giọng đọc).

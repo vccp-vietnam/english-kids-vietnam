@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { levelOf, showTextOf, rolePlay, weakSteps } from '../app/modules/m10-unit/types';
+import { levelOf, showTextOf, rolePlay, weakSteps, unitStars, redoSteps } from '../app/modules/m10-unit/types';
 import { checkPack } from './lesson-pack';
 import { UNITS } from '../app/modules/m10-unit/units';
 
@@ -25,5 +25,19 @@ describe('M10 Unit tiếng Anh', () => {
     const steps = [{ kind: 'warmup', icon: '', title: '', vi: '' }, { kind: 'game', icon: '', title: '', vi: '', activities: [{ id: 'x', type: 'number' as const, answer: 1 }] }];
     expect(weakSteps({ warmup: 0, game: 0.5 }, steps).map((s) => s.kind)).toEqual(['game']);
     expect(weakSteps({ game: 0.8 }, steps)).toEqual([]);
+  });
+});
+
+describe('sao của Unit', () => {
+  const steps = ['a', 'b', 'c', 'd'].map((kind) => ({ kind, title: kind, vi: kind, icon: '' })) as never;
+  it('tính theo mọi bước: làm tốt một bước không đủ 3 sao', () => {
+    expect(unitStars({ a: 0.1, b: 0.1, c: 0.1, d: 1 }, steps).stars).toBe(1);
+    expect(unitStars({ d: 1 }, steps).stars).toBe(1);
+    expect(unitStars({ a: 1, b: 1, c: 0.8, d: 0.8 }, steps).stars).toBe(3);
+  });
+  it('chưa đủ 3 sao thì luôn chỉ ra bước nên học lại', () => {
+    expect(redoSteps({ a: 1, b: 0.3, c: 1 }, steps).map((s) => s.kind)).toEqual(['b', 'd']);
+    expect(redoSteps({ a: 0.7, b: 0.65, c: 0.8, d: 0.8 }, steps).map((s) => s.kind)).toEqual(['b']);
+    expect(redoSteps({ a: 1, b: 1, c: 1, d: 1 }, steps)).toEqual([]);
   });
 });

@@ -54,10 +54,12 @@ export function ExamPlayer(p: { child: Child; grade: Grade; k: number; onExit: (
   const finishPart = async (i: number, results: ActivityResult[]) => {
     const part = parts[i];
     // Micro bị chặn/lỗi nên phải bỏ qua: không tính điểm phần đó
-    const noMic = results.some((r) => r.noMic) && results.every((r) => !r.firstTry);
+    // Câu máy không nghe được thì không tính vào điểm.
+    const heard = results.filter((r) => !r.noMic);
+    const noMic = !heard.length || (results.some((r) => r.noMic) && results.every((r) => !r.firstTry));
     const all = { ...scores };
     if (!noMic) {
-      const s = partScore(results, part.activities.length);
+      const s = partScore(heard, part.activities.length - (results.length - heard.length));
       all[part.key] = s; kept.current[part.key] = results;
       setScores(all);
       await saveStep(p.child.id, exam.id, 'B', part.key, s.right / s.total);

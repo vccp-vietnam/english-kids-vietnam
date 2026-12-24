@@ -1,8 +1,11 @@
 /** Giao diện M16 trong Sổ liên lạc: hỏi đồng ý chia sẻ tiến độ học tập, công tắc, xem trước dữ liệu, form góp ý. */
+import { isOn } from '../../core/flags';
 import { useState } from 'preact/hooks';
 import * as I from './insights';
 
-const WHAT = 'Gửi tiến độ học tập của con: bài đã học, điểm, số phút, chỗ con còn khó hoặc bỏ dở, lớp của con. Không gửi tên, ảnh, giọng nói của con. Bố mẹ tắt lúc nào cũng được. (App luôn đếm số máy đang dùng bằng một mã ngẫu nhiên, không kèm thông tin của con.)';
+const WHAT_OLD = 'Gửi tiến độ học tập của con: bài đã học, điểm, số phút, chỗ con còn khó hoặc bỏ dở, lớp của con. Không gửi tên, ảnh, giọng nói của con. Bố mẹ tắt lúc nào cũng được. (App luôn đếm số máy đang dùng bằng một mã ngẫu nhiên, không kèm thông tin của con.)';
+// Đếm không mã máy thì bỏ câu trong ngoặc (không còn đúng).
+const what = () => (isOn('anonCount') ? WHAT_OLD.slice(0, WHAT_OLD.indexOf(' (App')) : WHAT_OLD);
 
 /** Thẻ hỏi một lần ở đầu Sổ liên lạc (chỉ khi đã mở nơi nhận dữ liệu và bố mẹ chưa trả lời). */
 export function ConsentAsk() {
@@ -13,7 +16,7 @@ export function ConsentAsk() {
     <section class="bk-card bk-tip">
       <h3>📈 Chia sẻ tiến độ học tập với VietKids English?</h3>
       <p>Khi bố mẹ đồng ý, app gửi <b>tiến độ học tập</b> của con về đội ngũ VietKids English. Nhờ đó đội ngũ biết bài nào con thích, bài nào còn khó, để làm các bài tiếp theo hợp với các con hơn.</p>
-      <p class="bk-muted">{WHAT}</p>
+      <p class="bk-muted">{what()}</p>
       <ProvincePick />
       <div class="bk-row2">
         <button class="bk-btn" onClick={() => pick(true)}>Đồng ý</button>
@@ -31,7 +34,7 @@ export function ConsentSwitch() {
   return (
     <>
       <label class="bk-row">
-        <span><b>Chia sẻ tiến độ học tập</b><small>{WHAT}</small></span>
+        <span><b>Chia sẻ tiến độ học tập</b><small>{what()}</small></span>
         <input type="checkbox" role="switch" checked={on} onChange={(e) => { const v = (e.target as HTMLInputElement).checked; I.setConsent(v); setOn(v); }} />
       </label>
       <ProvincePick />

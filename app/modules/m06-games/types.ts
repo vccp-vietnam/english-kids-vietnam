@@ -68,6 +68,11 @@ export interface ActivityResult {
 }
 
 /** Điểm 0..1 và số sao (luôn ít nhất 1 sao để con không nản). */
+/** Bước có chấm được không: toàn câu nói khi chưa bật micro thì chỉ là "đã luyện". */
+export function graded(results: ActivityResult[]): boolean {
+  return !results.some((r) => r.noMic) || results.some((r) => !r.noMic && r.type !== 'flashcard' && r.type !== 'read');
+}
+
 export function summarize(results: ActivityResult[]): { score: number; stars: 1 | 2 | 3 } {
   const scored = results.filter((r) => r.type !== 'flashcard' && r.type !== 'read');
   const score = scored.length ? scored.reduce((s, r) => s + (r.firstTry ? 1 : r.tries <= 2 ? 0.6 : 0.3), 0) / scored.length : 1;

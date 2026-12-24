@@ -7,6 +7,7 @@ import type { ComponentChildren } from 'preact';
 import { playClip, sfx, stopClip } from '../m02-audio';
 import { emit } from '../../core';
 import { FindV } from './find';
+import { toUS, toUK } from '../m04-packs/spelling';
 import * as Speech from '../m03-speech';
 import { shuffle, shuffleDifferent, type Activity, type Media, type PlayLevel } from './types';
 
@@ -15,6 +16,8 @@ export interface Ctx {
   /** Đổi đường dẫn trong gói thành URL (M4 fileUrl). */
   resolve: (m: Media) => string;
   /** Báo xong hoạt động: đúng ngay lần đầu?, số lần thử, từ phát âm chưa đúng. */
+  /** Đang làm bài kiểm tra. */
+  exam?: boolean;
   done: (firstTry: boolean, tries: number, missedWords?: string[], noMic?: boolean) => void;
   /** Hiện chữ tiếng Anh trên lời đề (lớp 3–5) hay chỉ đọc (Mầm non, lớp 1–2). */
   showText: boolean;
@@ -307,7 +310,8 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
   const [tries, setTries] = useState(0);
   const [live, setLive] = useState(false);
   const [res, setRes] = useState<Speech.ListenResult | null>(null);
-  useEffect(() => { setTries(0); setRes(null); }, [a.id]);
+  const fails = useRef(0); // số lần chưa được: nói chưa đúng hoặc máy nghe không ra
+  useEffect(() => { setTries(0); setRes(null); fails.current = 0; }, [a.id]);
   const idle = useRef<any>(0);
   useEffect(() => () => { Speech.stop(); clearTimeout(idle.current); }, []); // thoát giữa chừng: tắt micro, hủy hẹn giờ
   // Mầm non: không chấm, chỉ nhại rồi khen. Máy không có micro / chưa đồng ý: cũng vậy.
@@ -317,19 +321,36 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
     if (!scored) {
       if (live) return;
       setLive(true); sfx('cham');
-      idle.current = setTimeout(() => { setLive(false); sfx('sao'); ctx.done(true, 1); }, 2500);
+      // Chưa bật micro thì ghi "đã luyện, chưa chấm" (cờ fairSpeak); Mầm non vốn không chấm.
+      idle.current = setTimeout(() => { setLive(false); sfx('sao'); ctx.done(true, 1, undefined, isOn('fairSpeak') && ctx.level !== 'kinder'); }, 2500);
       return;
     }
     if (live) return Speech.stop();
+    if (isOn('fairSpeak') && fails.current >= 2) return; // đã cho qua, đang chuyển câu
     setLive(true); setRes(null);
     const expected = [a.say, ...(a.accept ?? [])];
     const r = await Speech.listen({ expected, level: ctx.level === 'easy' ? 'easy' : 'normal' });
     // Trả lời tự do: máy bỏ qua từ thừa, nên "I never ..." khi câu gợi ý không phủ định thì không tính đúng
     if (a.frame && r.ok && r.alternatives.length && r.alternatives.every((x) => negated(x)) && !expected.some(negated)) r.ok = false;
+    const fair = isOn('fairSpeak');
+    // Thừa hoặc thiếu "not", "can't", "never" là chưa đúng.
+    // Máy nghe ra nhiều phương án ngang điểm thì chỉ cần một phương án đúng ý.
+    const level = ctx.level === 'easy' ? 'easy' : 'normal';
+    if (fair && r.ok && !a.frame && !r.alternatives.some((h) => expected.some((e) => Speech.samePolarity(h, [e]) && Speech.scoreOne(h, e, level).score >= r.score))) r.ok = false;
+    // Từ ngắn dễ nghe nhầm: lần đầu mời nghe mẫu và nói lại, lần sau nương tay.
+    // Bài kiểm tra chỉ tính lần đầu nên không bắt nói lại.
+    if (fair && r.ok && !a.frame && !ctx.exam && tries === 0 && !Speech.shortWordsHeard(r.alternatives, expected)) r.ok = false;
     setLive(false); setRes(r);
-    if (r.reason) return;
+    if (r.reason) {
+      // Lần thứ hai chưa được mà là do máy không nghe ra: nghe lại mẫu rồi đi tiếp, coi như chưa chấm (không trừ sao).
+      if (fair && r.reason !== 'busy' && ++fails.current >= 2) { sfx('cham'); void Promise.resolve(a.audio ? say(ctx, a.audio) : machineSay(a.say)).catch(() => {}).then(() => ctx.done(false, Math.max(1, tries), undefined, true)); }
+      return;
+    }
     const n = tries + 1;
     setTries(n);
+    const missed = a.frame ? undefined : r.words.filter((w) => !w.ok).map((w) => w.word);
+    // Hai lần chưa được: nghe lại mẫu rồi cho qua, không chê, không bắt nói lần ba.
+    if (fair && !r.ok && ++fails.current >= 2) { void Promise.resolve(a.audio ? say(ctx, a.audio) : machineSay(a.say)).catch(() => {}).then(() => ctx.done(false, n, missed)); return; }
     if (r.ok) { sfx('dung'); setTimeout(() => ctx.done(n === 1, n, a.frame ? undefined : r.words.filter((w) => !w.ok).map((w) => w.word)), 900); }
     else if (n >= 3) { sfx('cham'); setTimeout(() => ctx.done(false, n, a.frame ? undefined : r.words.filter((w) => !w.ok).map((w) => w.word)), 1200); }
     else { cheerWrong().then(() => { if (!a.frame) say(ctx, a.audio); }); }
@@ -342,13 +363,13 @@ function SpeakV({ a, ctx }: { a: Extract<Activity, { type: 'speak' }>; ctx: Ctx 
         <div class="sentence">{a.frame ?? a.say}</div>
         {a.bank && <p class="bank">{a.bank.map((w) => <span>{w}</span>)}</p>}
         {res && !res.reason && !a.frame && (
-          <p style={{ fontSize: '22px' }}>{res.words.map((w) => <span style={{ color: w.ok ? 'var(--lime-ink)' : 'var(--pink-ink)', marginRight: '6px' }}>{w.word}</span>)}</p>
+          <p style={{ fontSize: '22px' }}>{res.words.map((w) => <span style={{ color: w.ok ? 'var(--lime-ink)' : 'var(--pink-ink)', marginRight: '6px' }}>{isOn('britSpell') ? toUK(w.word) : w.word}</span>)}</p>
         )}
         {res?.reason && <p class="muted">{isOn('enUI') ? (res.reason === 'no-speech' ? "I can't hear you. Say it louder!" : res.reason === 'error' || res.reason === 'busy' ? 'Oops! Try again.' : "The mic doesn't work. Ask a parent.") : Speech.REASON_VI[res.reason]}</p>}
       </div>
       {/* Micro lỗi / máy không nghe được / con nói mãi chưa được: luôn có lối đi tiếp, không kẹt bài. */}
       {scored && !live && (res?.reason || tries > 0) && (
-        <button class="link" style={{ alignSelf: 'center' }} onClick={() => { sfx('cham'); ctx.done(false, Math.max(1, tries), res && !res.reason && !a.frame ? res.words.filter((w) => !w.ok).map((w) => w.word) : undefined, res?.reason === 'denied' || res?.reason === 'error' || res?.reason === 'unsupported'); }}>{isOn('enUI') ? 'Skip ➜' : 'Skip ➜ · Bỏ qua câu này'}</button>
+        <button class="link" style={{ alignSelf: 'center' }} onClick={() => { sfx('cham'); ctx.done(false, Math.max(1, tries), res && !res.reason && !a.frame ? res.words.filter((w) => !w.ok).map((w) => w.word) : undefined, res?.reason === 'denied' || res?.reason === 'error' || res?.reason === 'unsupported' || (isOn('fairSpeak') && res?.reason === 'no-speech')); }}>{isOn('enUI') ? 'Skip ➜' : 'Skip ➜ · Bỏ qua câu này'}</button>
       )}
       <div class="row" style={{ justifyContent: 'center' }}>
         {a.audio && <button class="btn" onClick={() => say(ctx, a.audio)}>🔊 Listen</button>}
@@ -461,7 +482,8 @@ function ReadV({ a, ctx }: { a: Extract<Activity, { type: 'read' }>; ctx: Ctx })
   );
 }
 
-const norm = (s: string) => s.toLowerCase().replace(/[.!?,]+/g, '').replace(/\s+/g, ' ').trim();
+// colour hay color đều đúng.
+const norm = (s: string) => toUS(s.toLowerCase()).replace(/[.!?,]+/g, '').replace(/\s+/g, ' ').trim();
 
 /** Từ cùng nghĩa: câu chỉ nhìn hình (không nghe đọc) thì viết từ nào cũng đúng. */
 const SAME = ['mother mom mum', 'father dad', 'grandmother grandma', 'grandfather grandpa', 'bike bicycle', 'plane airplane aeroplane', 'cook chef', 'present gift', 'rabbit bunny', 'sick ill',
@@ -479,7 +501,7 @@ function WriteV({ a, ctx }: { a: Extract<Activity, { type: 'write' }>; ctx: Ctx 
   // Lời đề không có tiếng thì đọc bằng giọng máy
   useEffect(() => { if (en && !a.audio && a.prompt) void machineSay(a.prompt); }, [a.id]);
   // Câu không có tiếng và không cho sẵn ý: bé bấm nghe từ cần viết thay cho nghĩa tiếng Việt
-  const hear = () => void sayUrl(ctx.resolve(`audio/w-${word.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.mp3`), word);
+  const hear = () => void sayUrl(ctx.resolve(`audio/w-${toUS(word).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.mp3`), word);
   // Nút nổi 'Ask' đè lên câu và nút Check khi bàn phím mở: ẩn trong lúc viết
   useEffect(() => { document.body.classList.add('in-write'); return () => document.body.classList.remove('in-write'); }, []);
   const finish = () => { setOk(true); setTimeout(() => t.right(), 800); };

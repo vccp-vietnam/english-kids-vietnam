@@ -50,6 +50,20 @@ export const PRAISE: Record<1 | 2 | 3, string[]> = {
   1: ['Good try!', 'Keep going!', 'You can do it!'],
 };
 
+/** Sao của cả Unit: trung bình điểm cao nhất của mọi bước (cả bước học hôm trước); bước chưa học tính 0. */
+export function unitStars(scores: Record<string, number>, steps: Step[]): { score: number; stars: 1 | 2 | 3 } {
+  const score = steps.length ? steps.reduce((t, s) => t + (scores[s.kind] ?? 0), 0) / steps.length : 0;
+  const n = score + 1e-9; // tránh 0.8999999… bị mất sao
+  return { score, stars: n >= 0.9 ? 3 : n >= 0.6 ? 2 : 1 };
+}
+
+/** Bước nên học lại khi chưa đủ 3 sao: bước chưa học hoặc dưới 0.6; không có thì bước thấp điểm nhất. */
+export function redoSteps(scores: Record<string, number>, steps: Step[]): Step[] {
+  const low = steps.filter((s) => (scores[s.kind] ?? 0) < 0.6);
+  if (low.length || !steps.length || unitStars(scores, steps).stars === 3) return low;
+  return [steps.reduce((a, b) => (scores[b.kind] < scores[a.kind] ? b : a))];
+}
+
 /** Bước còn yếu: điểm dưới 0.6 (gợi ý ôn). */
 export function weakSteps(scores: Record<string, number>, steps: Step[]): Step[] {
   return steps.filter((s) => s.activities?.some((a) => a.type !== 'flashcard' && a.type !== 'read') && (scores[s.kind] ?? 1) < 0.6);

@@ -20,6 +20,7 @@ Một bước có thể có phần mở đầu `chant` / `dialogue` / `story` (�
 
 ## Quy tắc
 - Lớp 1–2: không hiện chữ lời đề, chấm dễ; lớp 3–5 hiện chữ, chấm thường.
+- Cờ `unitStars`: sao = trung bình điểm cao nhất của mọi bước (chưa học tính 0); sao đã có không trừ; cúp chỉ khi 3 sao.
 - Mỗi bước lưu điểm ngay; đủ bước → `finishLesson` (sao cho M8, `study:done` có từ nói chưa rõ cho M12/M13).
 - Lời, hội thoại, chant tự soạn, không chép sách. **Từ vựng, mẫu câu Unit 16 cần anh đối chiếu sách.**
 

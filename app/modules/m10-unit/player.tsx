@@ -8,10 +8,10 @@ import { RoundsStep, hasRounds } from './rounds';
 import { ChantPics, MindMapView, Img, chantImages, sayAlong } from './lively';
 import { PhonicsStep } from '../m19-phonics';
 import { isOn } from '../../core/flags';
-import { listPacks, readJson, fileUrl, type PackInfo } from '../m04-packs';
-import { Runner, finishLesson, saveStep, getProgress, summarize, type ActivityResult, type Media } from '../m06-games';
+import { listPacks, readJson, fileUrl, type PackInfo, prefetch, status } from '../m04-packs';
+import { Runner, finishLesson, saveStep, getProgress, summarize, graded, type ActivityResult, type Media } from '../m06-games';
 import type { Child } from '../m07-profiles';
-import { levelOf, showTextOf, PRAISE, weakSteps, rolePlay, type Lesson7, type Step, type Line } from './types';
+import { levelOf, showTextOf, PRAISE, weakSteps, unitStars, redoSteps, rolePlay, type Lesson7, type Step, type Line } from './types';
 import '../../ui/kit.css';
 import '../../ui/play.css';
 import '../../ui/map.css';
@@ -24,6 +24,8 @@ export const AI_TUTOR_URL = TUTOR_URL;
 export async function loadLesson(packId: string): Promise<{ pack: PackInfo; lesson: Lesson7 }> {
   const pack = (await listPacks()).find((p) => p.id === packId);
   if (!pack) throw new Error('Chưa có gói ' + packId);
+  // Mất mạng mà bài mới tải dở thì không mở (thiếu hình, tiếng).
+  if (isOn('autoSave') && !navigator.onLine && (await status(pack)) === 'none') throw new Error('Chưa tải ' + packId);
   const lesson = await readJson<Lesson7>(pack, 'lesson.json');
   // Lớp 1–2: bước âm của Unit thành bước "Chữ & âm" dùng bộ phonics chung (xem StepRun)
   if (lesson.strand === 'B' && (lesson.grade === 'g1' || lesson.grade === 'g2'))
@@ -32,6 +34,14 @@ export async function loadLesson(packId: string): Promise<{ pack: PackInfo; less
   if (!isOn('grammar')) lesson.steps = lesson.steps.filter((x) => x.kind !== 'grammar');
   if (!isOn('step8')) lesson.steps = lesson.steps.map((x) => (x.activities?.some((a) => a.type === 'find') ? { ...x, activities: x.activities.filter((a) => a.type !== 'find') } : x));
   return { pack, lesson };
+}
+
+/** Tải sẵn: âm chữ (lớp 1–2, tải trước để bài đã đánh dấu là đủ), bài đang mở, lời khen, rồi một Unit kế tiếp. */
+async function saveForOffline(id: string) {
+  const u = /^(g[1-5])-u(\d+)-/.exec(id);
+  const next = u && (await listPacks()).find((x) => x.id.startsWith(`${u[1]}-u${+u[2] + 1}-`));
+  const sounds = /^g[12]-/.test(id) ? ['ph-1', 'ph-2', 'ph-3', 'ph-4', 'ph-5'] : [];
+  await prefetch([...sounds, id, 'ui-praise', ...(next ? [next.id] : [])]);
 }
 
 export { chantLineAt };
@@ -164,20 +174,20 @@ function StepRun(p: { step: Step; child: Child; lesson: Lesson7; resolve: (m: Me
 }
 
 /** Phiếu kết quả: sao, lời khen, bước còn yếu, từ cần ôn, gợi ý cho bố mẹ, nút Thầy Mía. */
-export function ResultCard(p: { lesson: Lesson7; stars: 1 | 2 | 3; scores: Record<string, number>; missed: string[]; onAgain: (k: string) => void; onExit: () => void }) {
+export function ResultCard(p: { lesson: Lesson7; stars: 1 | 2 | 3; scores: Record<string, number>; ungraded?: string[]; missed: string[]; onAgain: (k: string) => void; onExit: () => void }) {
   const praise = PRAISE[p.stars][Math.floor(Math.random() * 3)];
-  const weak = weakSteps(p.scores, p.lesson.steps);
+  const weak = (isOn('unitStars') ? redoSteps : weakSteps)(p.scores, p.lesson.steps.filter((s) => !p.ungraded?.includes(s.kind)));
   return (
     <div class="play">
       <div class="done-scr glass" style={{ borderRadius: '28px' }}>
         <img class="mascot" src={`${base}img/${p.lesson.strand === 'C' ? 'sam' : 'pu'}.svg`} alt="" />
         <h2 style={{ fontSize: '34px', color: 'var(--glow-ink)' }}>{praise}</h2>
         <div class="stars">{[1, 2, 3].map((k) => <i class={k <= p.stars ? '' : 'off'} style={{ animationDelay: `${k * 0.2}s` }}>⭐</i>)}</div>
-        <Reward childId={currentChildId()} stars={p.stars} big />
+        <Reward childId={currentChildId()} stars={p.stars} big={!isOn('unitStars') || p.stars === 3} />
       </div>
       <div class="glass" style={{ padding: '14px 16px', borderRadius: '22px' }}>
         {p.lesson.steps.map((s) => (
-          <div class="srow"><span>{s.icon} {s.title}</span><i class="meter"><b style={{ width: `${Math.round((p.scores[s.kind] ?? 0) * 100)}%` }} /></i></div>
+          <div class="srow"><span>{s.icon} {s.title}</span>{p.ungraded?.includes(s.kind) ? <small class="muted">đã luyện, chưa chấm</small> : <i class="meter"><b style={{ width: `${Math.round((p.scores[s.kind] ?? 0) * 100)}%` }} /></i>}</div>
         ))}
       </div>
       {weak.length > 0 && (
@@ -214,40 +224,57 @@ function Road({ n }: { n: number }) {
 export function LessonPlayer(p: { child: Child; packId: string; onExit: () => void }) {
   const [d, setD] = useState<{ pack: PackInfo; lesson: Lesson7 } | null>(null);
   const [err, setErr] = useState('');
+  const [again, setAgain] = useState(0);
   const [step, setStep] = useState<number | null>(null);
   const [scores, setScores] = useState<Record<string, number>>({});
+  const [ungraded, setUngraded] = useState<string[]>([]);
   const [end, setEnd] = useState<{ stars: 1 | 2 | 3 } | null>(null);
   const results = useRef<Record<string, ActivityResult[]>>({});
   const t0 = useRef(Date.now());
   useEffect(() => {
-    loadLesson(p.packId).then(async (x) => { setD(x); const pr = await getProgress(p.child.id, x.lesson.id); if (pr) setScores(pr.steps); }, (e) => setErr(e.message));
-  }, [p.packId, p.child.id]);
-  if (err) return <div class="play"><p class="msg">Chưa tải được bài: {err}</p><button class="btn" onClick={p.onExit}>←</button></div>;
+    loadLesson(p.packId).then(async (x) => { setD(x); const pr = await getProgress(p.child.id, x.lesson.id); if (pr) { setScores(pr.steps); setUngraded(pr.ungraded ?? []); } if (isOn('autoSave')) void saveForOffline(x.pack.id); }, (e) => setErr(e.message));
+  }, [p.packId, p.child.id, again]);
+  if (err) return <div class="play"><div class="play-top"><button class="xbtn" aria-label="Quay lại" onClick={p.onExit}>←</button></div><p class="msg">📶 Con cần có mạng để mở bài này</p><button class="btn lime wide" onClick={() => { setErr(''); setAgain(again + 1); }}>Thử lại</button></div>;
   if (!d) return <div class="play"><p class="muted" style={{ textAlign: 'center' }}>Loading…</p></div>;
   const L = d.lesson;
   const resolve = (m: Media) => fileUrl(d.pack, m);
   const all = () => Object.values(results.current).flat();
   const missed = () => [...new Set(all().flatMap((r) => r.missedWords ?? []))];
 
+  const marked = (un: string[]) => L.steps.filter((s) => !un.includes(s.kind));
+
   const done = async (s: Step, r: ActivityResult[], score: number) => {
     results.current[s.kind] = r;
-    const ns = { ...scores, [s.kind]: score };
+    // Làm lại một bước thì giữ điểm cao nhất
+    // Bước toàn câu nói khi chưa bật micro: đã luyện, chưa chấm, không tính vào sao.
+    const ok = !isOn('fairSpeak') || graded(r);
+    const was = ungraded.includes(s.kind);
+    const first = scores[s.kind] == null;
+    const ns = { ...scores, [s.kind]: !ok && !first ? scores[s.kind] : !ok ? 1 : isOn('unitStars') && !was ? Math.max(scores[s.kind] ?? 0, score) : score };
+    const un = ok ? ungraded.filter((k) => k !== s.kind) : first ? [...ungraded, s.kind] : ungraded;
     setScores(ns);
+    setUngraded(un);
     setStep(null);
-    await saveStep(p.child.id, L.id, L.strand, s.kind, score);
+    await saveStep(p.child.id, L.id, L.strand, s.kind, score, ok);
     if (L.steps.every((x) => ns[x.kind] != null) && Object.keys(results.current).length) {
-      const { stars, score: total } = summarize(all());
+      const { stars, score: total } = isOn('unitStars') ? unitStars(ns, marked(un)) : summarize(all());
+      const saved = isOn('unitStars') ? (await getProgress(p.child.id, L.id))?.stars ?? 0 : 0;
       await finishLesson({ childId: p.child.id, lessonId: L.id, strand: L.strand, stars, score: total, results: all(), minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
-      setEnd({ stars });
+      setEnd({ stars: Math.max(stars, saved) as 1 | 2 | 3 }); // sao đã có thì giữ, không trừ
     }
   };
 
   if (step != null) return <StepRun step={L.steps[step]} child={p.child} lesson={L} resolve={resolve} onExit={() => setStep(null)} onFinish={(r, sc) => done(L.steps[step], r, sc)} />;
-  if (end) return <ResultCard lesson={L} stars={end.stars} scores={scores} missed={missed()} onExit={p.onExit} onAgain={(k) => { setEnd(null); setStep(L.steps.findIndex((s) => s.kind === k)); }} />;
+  if (end) return <ResultCard lesson={L} stars={end.stars} scores={scores} ungraded={ungraded} missed={missed()} onExit={p.onExit} onAgain={(k) => { setEnd(null); setStep(L.steps.findIndex((s) => s.kind === k)); }} />;
 
   const next = L.steps.findIndex((s) => scores[s.kind] == null);
   const cover = d.pack.cover && resolve(d.pack.cover);
   const openResult = async () => {
+    if (isOn('unitStars')) {
+      const pr = await getProgress(p.child.id, L.id);
+      setEnd({ stars: Math.max(unitStars(scores, marked(ungraded)).stars, Math.min(3, pr?.stars ?? 0)) as 1 | 2 | 3 });
+      return;
+    }
     // Bài đã xong từ lần trước (lần này chưa làm bước nào): hiện số sao đã lưu, không tự cho 3 sao.
     if (!all().length) { const pr = await getProgress(p.child.id, L.id); setEnd({ stars: (Math.min(3, Math.max(1, pr?.stars ?? 1)) as 1 | 2 | 3) }); return; }
     setEnd({ stars: summarize(all()).stars });

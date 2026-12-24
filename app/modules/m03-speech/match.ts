@@ -1,3 +1,4 @@
+import { toUS } from '../m04-packs/spelling';
 /** So khớp câu con nói với câu mẫu (thuần, dễ thử tự động). */
 export type Level = 'easy' | 'normal';
 
@@ -29,7 +30,7 @@ export function normalize(s: string): string[] {
   let t = s.toLowerCase().replace(/[’‘`]/g, "'").replace(/\+/g, ' plus ').replace(/=/g, ' is ').replace(/(\d)\s*-\s*(\d)/g, '$1 minus $2');
   t = t.replace(/[a-z]+'[a-z]+/g, (w) => CONTRACT[w] ?? w.replace(/'s$/, 's').replace("'", ''));
   t = t.replace(/\d+/g, (d) => ` ${numWords(+d)} `);
-  return t.replace(/[^a-z\s]/g, ' ').split(/\s+/).filter(Boolean);
+  return toUS(t.replace(/[^a-z\s]/g, ' ')).split(/\s+/).filter(Boolean);
 }
 
 export function similarity(a: string, b: string): number {
@@ -81,4 +82,15 @@ export function bestMatch(heard: string[], expected: string | string[], level: L
     if (r.score > best.score) best = r;
   }
   return best;
+}
+
+const isNeg = (s: string) => normalize(s).some((w) => w === 'not' || w === 'never' || w === 'no' || w === 'cannot');
+/** Phương án máy nghe rõ nhất phải cùng ý khẳng định/phủ định với một câu mẫu ("can't" khác "can"). */
+export function samePolarity(heard: string, expected: string[]): boolean {
+  return expected.some((e) => isNeg(e) === isNeg(heard));
+}
+/** Từ ngắn (2–3 chữ) của câu mẫu phải nghe đúng y ở ít nhất một phương án ("bat" khác "cat", "he" khác "she"). */
+export function shortWordsHeard(alternatives: string[], expected: string[]): boolean {
+  const heard = new Set(alternatives.flatMap(normalize));
+  return expected.some((e) => normalize(e).every((w) => w.length < 2 || w.length > 3 || w === 'the' || w === 'and' || heard.has(w)));
 }

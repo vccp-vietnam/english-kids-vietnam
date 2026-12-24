@@ -27,6 +27,11 @@ export const FLAGS = {
   grammar: { on: true, label: 'Bước Ngữ pháp lớp 4–5' },
   enUI: { on: true, label: 'Màn học của bé dùng tiếng Anh' },
   writeAll: { on: true, label: 'Bước Viết đủ mọi từ đơn, chia lượt (lớp 1–5)' },
+  unitStars: { on: true, label: 'Sao của Unit tính theo điểm mọi bước' },
+  autoSave: { on: true, label: 'Mở bài thì tự tải về máy (bài đang học và Unit kế tiếp)' },
+  anonCount: { on: true, label: 'Đếm máy không kèm mã máy' },
+  fairSpeak: { on: true, label: 'Chấm nói: bắt sai phủ định, không micro thì không tính sao' },
+  britSpell: { on: true, label: 'Chữ trong bài viết theo sách (colour, favourite)' },
 } satisfies Record<string, FlagDef>;
 
 export type FlagName = keyof typeof FLAGS;

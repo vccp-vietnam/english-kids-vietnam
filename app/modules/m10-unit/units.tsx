@@ -43,6 +43,8 @@ export function UnitList(p: { child: Child; grade: Grade; onOpen: (packId: strin
   useEffect(() => { listProgress(p.child.id).then(setProg); }, [p.child.id]);
   const stars: Record<string, number> = Object.fromEntries(prog.map((x) => [x.lessonId, x.stars]));
   const covers = useCovers();
+  // Ảnh bìa không tải được (mất mạng, bài chưa tải) thì hiện biểu tượng.
+  const [lost, setLost] = useState<string[]>([]);
   // ⭐ = lớp con đang học trên trường (Unit bám sách giáo khoa của lớp đó).
   const mine = p.child.grade ?? p.child.level;
   const [g, setG0] = useState<Grade>(p.grade);
@@ -62,7 +64,7 @@ export function UnitList(p: { child: Child; grade: Grade; onOpen: (packId: strin
         {list.map((u) => (
           <>
             <button class={`unit ${u.pack ? 'open' : 'soon'} ${u.n === cur ? 'now' : ''}`} onClick={() => { if (u.pack) { Audio.sfx('cham'); p.onOpen(u.pack); } }}>
-              <span class="cov">{u.pack && covers[u.pack] ? <img src={covers[u.pack]} alt="" loading="lazy" /> : u.emoji ?? '📘'}</span>
+              <span class="cov">{u.pack && covers[u.pack] && !lost.includes(u.pack) ? <img src={covers[u.pack]} alt="" loading="lazy" onError={() => setLost((x) => [...x, u.pack!])} /> : u.emoji ?? '📘'}</span>
               <span class="tx"><small>Unit {u.n}{u.vi ? `: ${u.vi}` : ''}</small><b>{u.title}</b>
                 {!u.pack ? <small class="st">Coming soon</small> : u.n === cur ? <span class="go">▶ Học tiếp</span> : <Stars n={stars[`${g}-u${u.n}`] ?? 0} />}
               </span>

@@ -1,5 +1,13 @@
 # Có gì mới
 
+## 24/12 — Sao, mất mạng, chấm nói, chính tả
+- Sao của Unit tính theo điểm mọi bước; cúp vàng chỉ khi 3 sao; sao đã có giữ nguyên.
+- Mở bài thì tự tải về máy; mất mạng không còn kẹt bài, không còn ảnh bìa hỏng.
+- Đọc chưa đúng hoặc máy nghe không ra hai lần thì nghe lại mẫu rồi đi tiếp. Chưa bật micro thì không tính sao.
+- Chữ trong bài theo sách Global Success (colour, favourite); bé gõ kiểu Anh hay Mỹ đều đúng.
+- Đếm máy dùng app chỉ còn gửi số đếm, không kèm mã máy.
+- Hình "cái nồi" đổi đúng cái nồi.
+
 ## 24/12 — Bài học của bé bằng tiếng Anh, viết đủ từ ở mọi Unit
 - Lớp 1–5: bước Writing viết đủ mọi từ đơn của bước Words, chia lượt tối đa 8 từ.
 - Tên bước, hướng dẫn, nút trong bài dùng tiếng Anh; nghĩa tiếng Việt chạm mới hiện. Phần cho phụ huynh giữ tiếng Việt.
