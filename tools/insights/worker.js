@@ -11,14 +11,13 @@ const int = (x) => Math.trunc(Number(x)) || 0;
 
 function statements(db, b, at) {
   const inst = str(b.inst, 20), beta = int(b.beta), prov = str(b.prov, 40), v = str(b.v, 20), os = str(b.os, 10);
-  // Đếm không mã máy: chỉ cộng vào số đếm của ngày.
-  if (b.kind === 'count')
+  // Đếm máy: chỉ cộng vào số đếm của ngày. App chưa cập nhật còn gửi kiểu cũ (ping) kèm mã máy: đếm như thường, bỏ mã máy.
+  if (b.kind === 'count' || b.kind === 'ping') {
+    const isnew = b.kind === 'ping' ? b.first === b.day : int(b.isnew);
     return /^\d{4}-\d\d-\d\d$/.test(b.day) ? [db.prepare('INSERT INTO counts VALUES (?,?,?,?,?,?,1) ON CONFLICT(day,beta,isnew,os,lang,v) DO UPDATE SET n=n+1')
-      .bind(b.day, beta, int(b.isnew) ? 1 : 0, os, str(b.lang, 5), v)] : null;
+      .bind(b.day, beta, isnew ? 1 : 0, os, str(b.lang, 5), v)] : null;
+  }
   if (!/^[a-z0-9]{6,20}$/.test(inst)) return null;
-  if (b.kind === 'ping')
-    return [db.prepare('INSERT OR REPLACE INTO pings VALUES (?,?,?,?,?,?,?,?,?,?,?,?)')
-      .bind(inst, str(b.day, 10), beta, str(b.first, 10), prov, int(b.share), v, os, int(b.w), int(b.installed), str(b.lang, 5), at)];
   if (b.kind === 'feedback')
     return [db.prepare('INSERT OR IGNORE INTO feedback VALUES (?,?,?,?,?,?,?,?,?,?,?)')
       .bind(inst, str(b.ts, 30), beta, int(b.rating), str(b.text, 2100), str(b.contact, 130), str(b.kids, 70), prov, v, os, at)];

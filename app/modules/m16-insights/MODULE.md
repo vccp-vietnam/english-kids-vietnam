@@ -10,6 +10,6 @@ Bố mẹ đồng ý (Sổ liên lạc) thì app gửi tiến độ học tập 
 | `sendFeedback({rating,text,contact})` | Gửi góp ý ngay |
 | `<ConsentAsk/>`, `<ConsentSwitch/>`, `<FeedbackTab/>` | Thẻ hỏi đồng ý (đầu tab Các con), công tắc + xem trước dữ liệu (Cài đặt), tab Góp ý |
 
-Đếm máy (cờ `anonCount`): mỗi máy mỗi ngày một lần, chỉ ngày, máy mới hay cũ, hệ điều hành, ngôn ngữ, bản; không mã máy. Nơi nhận cộng vào bảng `counts`.
+Đếm máy (cờ `anonCount`): mỗi máy mỗi ngày một lần, chỉ ngày, máy mới hay cũ, hệ điều hành, ngôn ngữ, bản; không mã máy. Nơi nhận cộng vào bảng `counts`; máy chưa cập nhật còn gửi kiểu cũ (`ping`) thì nơi nhận bỏ mã máy rồi đếm chung.
 
-Không gửi tên, ngày sinh, giọng nói, chữ con gõ. Máy = mã ngẫu nhiên lưu localStorage (`vk[-beta]-insights`), con = c1, c2… Gửi bằng fetch text/plain; chỉ khi nơi nhận trả đúng chữ `ok` mới xóa hàng đợi, ghi đã đếm máy hôm nay hay báo góp ý đã gửi. App bị đóng trước khi đọc được trả lời thì lần sau gửi lại, kho tự bỏ dòng trùng. CSP `connect-src` trong `tools/security.mjs` phải có địa chỉ này.
+Không gửi tên, ngày sinh, giọng nói, chữ con gõ. Máy = mã ngẫu nhiên lưu localStorage (`vk[-beta]-insights`), con = c1, c2… Gửi bằng fetch text/plain; chỉ khi nơi nhận trả đúng chữ `ok` mới xóa hàng đợi, ghi đã đếm máy hôm nay hay báo góp ý đã gửi. App bị đóng trước khi đọc được trả lời thì lần sau gửi lại: tiến độ và góp ý kho tự bỏ dòng trùng, còn số đếm máy có thể dư chút ít. CSP `connect-src` trong `tools/security.mjs` phải có địa chỉ này.
