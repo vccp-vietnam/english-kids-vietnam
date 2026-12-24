@@ -56,7 +56,7 @@ export function RoundsStep(p: { step: Step; child: Child; lesson: Lesson7; resol
       <Runner activities={cur.activities} level={levelOf(p.lesson.grade)} showText={showTextOf(p.lesson.grade)} resolve={p.resolve} title={cur.name} guide="pu" onExit={() => setCur(null)}
         onFinish={(r) => {
           const d = { ...done, [cur.key]: r.score };
-          const all = [...saved.results, ...r.results];
+          const all = [...saved.results.filter((x) => !r.results.some((y) => y.id === x.id)), ...r.results]; // làm lại lượt thì không cộng trùng
           localStorage.setItem(store, JSON.stringify({ done: d, results: all }));
           setSaved({ done: d, results: all }); setCur(null);
           if (rounds.every((x) => d[x.key] != null)) p.onFinish(all, rounds.reduce((s, x) => s + d[x.key], 0) / rounds.length);
