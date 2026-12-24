@@ -1,6 +1,6 @@
 /** Màn trò chuyện với Thầy Mía 2.0: phủ lên bài đang học (đóng lại là học tiếp đúng chỗ). */
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { db } from '../../../core';
+import { db, isOn } from '../../../core';
 import { playClip, sfx, stopAll } from '../../m02-audio';
 import * as Speech from '../../m03-speech';
 import { contentUrl, download, listPacks, status } from '../../m04-packs';
@@ -65,6 +65,9 @@ export function LocalMia(p: { unit: string; onClose: () => void }) {
   const quiet = () => { turnNo.current++; hush(); };
   const box = useRef<HTMLDivElement>(null);
   const mic = Speech.canUse();
+  // Mẫu lớp 4: nhãn trên màn là tiếng Anh; tiếng Việt chỉ hiện khi bé chạm 🇻🇳, khi bí, khi được sửa lỗi hoặc lời an toàn. Lớp 5 giữ như đã duyệt.
+  const en = isOn('enUI') && p.unit.startsWith('g4');
+  const T = (e: string, v: string) => (en ? e : v);
 
   const show = async (t: Turn, mine?: string) => {
     const from = count.current;
@@ -121,32 +124,33 @@ export function LocalMia(p: { unit: string; onClose: () => void }) {
       <header>
         <button class="xbtn" aria-label="Quay lại bài học" onClick={p.onClose}>←</button>
         <img class={now >= 0 ? 'talking' : ''} src={`${base}img/mia-face.svg`} alt="" />
-        <div><b>Thầy Mía</b><small>{ctx.current ? ctx.current.data.titleVi : 'Đang chuẩn bị…'}</small></div>
+        <div><b>{T('Teacher Mía', 'Thầy Mía')}</b><small>{ctx.current ? T(ctx.current.data.title, ctx.current.data.titleVi) : T('Getting ready…', 'Đang chuẩn bị…')}</small></div>
       </header>
       <nav>
-        {MODES.map((x) => <button class={turn?.mode === x.m ? 'on' : ''} disabled={!turn} onClick={() => begin(x.m)}><i>{x.icon}</i>{x.vi}</button>)}
+        {MODES.map((x) => <button class={turn?.mode === x.m ? 'on' : ''} disabled={!turn} onClick={() => begin(x.m)}><i>{x.icon}</i>{T(x.en, x.vi)}</button>)}
       </nav>
 
       <div class="mia-log" ref={box} aria-live="polite">
         {err && <p class="msg">Thầy Mía chưa mở được: {err}. Em bật mạng rồi thử lại nhé.</p>}
-        {!turn && !err && <p class="muted" style={{ textAlign: 'center' }}>Thầy Mía đang đến… (lần đầu tải khoảng 6 MB)</p>}
+        {!turn && !err && <p class="muted" style={{ textAlign: 'center' }}>{T('Teacher Mía is coming…', 'Thầy Mía đang đến… (lần đầu tải khoảng 6 MB)')}</p>}
         {log.map((x) => 'me' in x ? <p class="b me">{x.me}</p> : (
           <div class={`b ${x.say.kind ?? ''} ${now === x.n ? 'now' : ''}`}>
             <button class="line" aria-label={`Nghe lại: ${x.say.en}`} onClick={() => { stopAll(); quiet(); const me = turnNo.current, c = ctx.current!; setNow(x.n); void say(c.voice, x.say.en, true, c.name).then(() => { if (me === turnNo.current) setNow(-1); }); }}>{x.say.en} <i>🔊</i></button>
             {x.say.vi && (x.say.kind || x.showVi || vi.has(x.n)
               ? <em>{x.say.vi}</em>
-              : <button class="tr" aria-label="Xem tiếng Việt" onClick={() => setVi(new Set([...vi, x.n]))}>Dịch</button>)}
+              : <button class="tr" aria-label="Xem tiếng Việt" onClick={() => setVi(new Set([...vi, x.n]))}>{T('🇻🇳', 'Dịch')}</button>)}
           </div>
         ))}
         {turn?.pic && !end && <div class="mia-pic">{turn.pic}</div>}
         {end && (
           <div class="mia-end">
-            <h3>🌟 Em giỏi lắm!</h3>
-            <p>Em đã trả lời <b>{end.turns}</b> lượt, <b>{end.words}</b> từ tiếng Anh.{end.riddles && <> Đoán đúng <b>{end.riddles.right}/{end.riddles.total}</b> câu đố.</>}</p>
-            {end.facts.length > 0 && <><h4>Điều em kể với thầy</h4><ul>{end.facts.map((f) => <li>{f.en}</li>)}</ul></>}
-            {end.fixes.length > 0 && <><h4>Câu nên nhớ</h4><ul>{end.fixes.map((f) => <li><b>{f.right}</b><small>{f.tip}</small></li>)}</ul></>}
-            <button class="btn lime wide" onClick={p.onClose}>Học tiếp ➜</button>
-            <button class="btn ghost wide" onClick={() => begin('chat')}>Nói chuyện nữa</button>
+            <h3>🌟 {T('Great job!', 'Em giỏi lắm!')}</h3>
+            {en ? <p>You said <b>{end.words}</b> English words.{end.riddles && <> Riddles: <b>{end.riddles.right}/{end.riddles.total}</b>.</>}</p>
+              : <p>Em đã trả lời <b>{end.turns}</b> lượt, <b>{end.words}</b> từ tiếng Anh.{end.riddles && <> Đoán đúng <b>{end.riddles.right}/{end.riddles.total}</b> câu đố.</>}</p>}
+            {end.facts.length > 0 && <><h4>{T('You told me', 'Điều em kể với thầy')}</h4><ul>{end.facts.map((f) => <li>{f.en}</li>)}</ul></>}
+            {end.fixes.length > 0 && <><h4>{T('Remember', 'Câu nên nhớ')}</h4><ul>{end.fixes.map((f) => <li><b>{f.right}</b><small>{f.tip}</small></li>)}</ul></>}
+            <button class="btn lime wide" onClick={p.onClose}>{T('Back to lesson ➜', 'Học tiếp ➜')}</button>
+            <button class="btn ghost wide" onClick={() => begin('chat')}>{T('Talk again', 'Nói chuyện nữa')}</button>
           </div>
         )}
       </div>
@@ -158,17 +162,17 @@ export function LocalMia(p: { unit: string; onClose: () => void }) {
           {!turn.target && turn.hint && <p class="mia-hint">{turn.hint}</p>}
           {typing ? (
             <form onSubmit={(e) => { e.preventDefault(); if (text.trim()) answer([text]); }}>
-              <input class="field" value={text} maxLength={160} autoFocus autocomplete="off" aria-label="Gõ câu trả lời" placeholder="Gõ tiếng Anh, ví dụ: I like reading." onInput={(e) => setText(e.currentTarget.value)} />
-              <button class="btn star" type="submit">Gửi</button>
+              <input class="field" value={text} maxLength={160} autoFocus autocomplete="off" aria-label="Gõ câu trả lời" placeholder={T('Type here', 'Gõ tiếng Anh, ví dụ: I like reading.')} onInput={(e) => setText(e.currentTarget.value)} />
+              <button class="btn star" type="submit">{T('Send', 'Gửi')}</button>
               <button class="btn ghost" type="button" onClick={() => setTyping(false)}>✕</button>
             </form>
           ) : (
             <div class="mia-bar">
-              <button class="side" onClick={() => setTyping(true)}><i>⌨️</i>Gõ chữ</button>
+              <button class="side" onClick={() => setTyping(true)}><i>⌨️</i>{T('Type', 'Gõ chữ')}</button>
               {mic ? <button class={`mic ${live ? 'live' : ''}`} aria-label={live ? 'Đang nghe, bấm để dừng' : 'Bấm rồi nói'} onClick={listen}>{live ? '👂' : '🎤'}</button>
-                : turn.target ? <button class="btn star" onClick={() => answer([turn.target!])}>Em nói rồi ✔</button>
-                : <span class="mia-hint">Nói to rồi chạm câu em chọn</span>}
-              <button class="side" onClick={() => { stopAll(); void show(talk.current!.skip()); }}><i>⏭️</i>Bỏ qua</button>
+                : turn.target ? <button class="btn star" onClick={() => answer([turn.target!])}>{T('I said it ✔', 'Em nói rồi ✔')}</button>
+                : <span class="mia-hint">{T('Say it, then tap it', 'Nói to rồi chạm câu em chọn')}</span>}
+              <button class="side" onClick={() => { stopAll(); void show(talk.current!.skip()); }}><i>⏭️</i>{T('Skip', 'Bỏ qua')}</button>
             </div>
           )}
         </footer>

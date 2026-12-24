@@ -196,7 +196,7 @@ export function ResultCard(p: { lesson: Lesson7; stars: 1 | 2 | 3; scores: Recor
           {p.lesson.review}
         </p>
       </div>
-      <a class="btn pink wide" href={tutorLink(p.lesson.id, null)} target="_blank" rel="noopener">{isOn('enUI') ? '🎤 Review with Teacher Mía (ask a parent)' : '🎤 Em ôn bài này cùng thầy Mía nhé (AI, bố mẹ ngồi cùng)'}</a>
+      {isOn('aiTutor') && <a class="btn pink wide" href={tutorLink(p.lesson.id, null)} target="_blank" rel="noopener">{isOn('enUI') ? '🎤 Review with Teacher Mía (ask a parent)' : '🎤 Em ôn bài này cùng thầy Mía nhé (AI, bố mẹ ngồi cùng)'}</a>}
       <button class="btn lime wide" onClick={p.onExit}>Back to map ➜</button>
     </div>
   );

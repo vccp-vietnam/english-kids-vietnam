@@ -1,6 +1,6 @@
 # M18 · Gia sư AI "Thầy Mía" (v0.2)
 - 14/12: đổi cô Lucky thành Anh Mía (cậu bé vest xanh cầm micro, kiểu chibi; không dùng ảnh thật). Hình: public/img/mia.svg, mia-face.svg (nút), sinh bằng tools/art/mia.py. Lucky vẫn là linh vật Toán, không làm gia sư.
-- Nút tròn Anh Mía "Ask" ở góc mọi màn bài học (shell gắn theo route: /lesson, /kinder/:pack/:mode, /library/:id). Bấm → nhắc bố mẹ ngồi cùng → mở trang claude.ai `TUTOR_URL#<pack>--<bước>`.
+- (Trước 24/12) Nút tròn Anh Mía "Ask" ở góc mọi màn bài học (shell gắn theo route: /lesson, /kinder/:pack/:mode, /library/:id). Bấm → nhắc bố mẹ ngồi cùng → mở trang claude.ai `TUTOR_URL#<pack>--<bước>`.
 - `setTutorStep(kind)`: bài học báo bước đang làm (M10 player, M9 kinder). Tự xóa khi đổi màn.
 - Trang Anh Mía (artifact claude.ai, capability sample + tts + dictation): lời nhắc khóa trong bài, câu ngắn, có lựa chọn bấm, 6 câu ôn ~5 phút, con bấm chọn (bố mẹ mới gõ), rồi nhận xét cho bố mẹ. Nguồn: /mnt/project-files/code/ai-tutor/tpl.html; danh mục bài sinh bằng tools/gen/ai_index.py (chạy lại khi thêm bài, rồi đăng lại trang).
 - Không còn công tắc "Cô giáo AI" trong Sổ liên lạc (cờ aiTutor của lõi không dùng nữa).
@@ -17,3 +17,5 @@
 - Giọng thầy (22/12, anh Phúc: "Đổi giọng Thầy Mía thành giọng đàn ông"): mọi câu soạn sẵn đọc trước bằng giọng nam Mỹ Kokoro `am_michael` (vai `mia` trong tools/tts.py), mỗi câu đơn một đoạn, khoảng 61 MB cho 20 Unit (mỗi Unit vài MB). 23/12 anh Phúc chọn giọng trẻ, trong sáng hơn (mẫu 2: nâng cao độ 1,1 lần, `PITCH` trong tools/tts.py) và cho tăng dung lượng 20%. `tools/gen/tutor_voice.py` liệt kê câu vào `tts` của từng gói (chạy lại sau khi sửa lời thầy trong dữ liệu, talk.ts hay unit-talk.ts, rồi tăng `version` trong đó); `tools/pack.mjs` dồn thành v.bin + v.json; `local/voice.ts` phát. Tên bé chỉ hiện trên màn hình. Câu ghép lời riêng của bé (câu được sửa, hoạt động bé tự kể ở Unit 4) dùng giọng đọc của máy, ưu tiên giọng nam, không có thì hạ cao độ. tests/m18-voice.test.ts bắt câu chưa được đọc sẵn.
 - Micro dùng nhận dạng giọng của trình duyệt: nhiều máy cần mạng cho riêng phần này; không mạng thì chạm câu gợi ý hoặc gõ chữ.
 - Bé nói điều đáng lo (bị đánh, bắt nạt…): thầy không hỏi tiếp, khuyên kể với người lớn tin cậy và số 111.
+- 24/12: nút Ask và nút ở phiếu kết quả chỉ hiện khi bài có trong `LOCAL_UNITS`; phần mở trang claude.ai chỉ chạy khi bật cờ `aiTutor`.
+- 24/12: mẫu lớp 4 `g4-u19`: lời thầy tối đa khoảng 8 từ mỗi câu; nhãn màn hình tiếng Anh khi cờ `enUI` bật (điều kiện `g4` trong `ui.tsx`), lớp 5 giữ nhãn tiếng Việt. Chưa nhân ra Unit khác khi anh Phúc chưa duyệt.

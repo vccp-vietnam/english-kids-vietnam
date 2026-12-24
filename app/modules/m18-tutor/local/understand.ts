@@ -59,7 +59,7 @@ const DANGER: [Danger, RegExp][] = [
   ['fire', /\b(electric\w*(?! (?:bikes?|motorbikes?|cars?|bus(?:es)?|scooters?|trains?|fans?|lights?|bicycles?)\b)|play(ing|ed)? (with )?(a |the )?(fire|match(es)?|kni(fe|ves)|lighter)|(play|played|playing|set|light|lit|throw|threw|burn|make|made) (off )?(with )?(a |the |some |many )?(fire ?crackers?|fireworks?)|(lit|light) (the |a )?(stove|fire)|(put|pour|touch)\w* (\w+ ){0,4}sockets?|on the (roof|railway|highway))\b/],
   ['road', /\b((ride|rode|riding|drive|drove|driving) (a |the |my |my dads? )*(motorbike|motorcycle|car|e bike) (to school )?(alone|by myself)|i (can |often |sometimes )?(drive|drove) (a |the |my )*(motorbike|motorcycle|car)|(no|without a?|not wear(ing)?( a| my)?|not have a) ?helmet|(run|ran|cross\w*) .*(eyes closed|close my eyes)|close my eyes and (run|cross)|drunk)\b/],
   ['body', /(^|\b(i|we) (\w+ ){0,5})(rice )?(beers?|wine|alcohol|cigarettes?|vape|energy drinks?)\b|\blikes? smoking\b|\bi (often |sometimes |always |like )?(to )?(smoke|smoking)$|\b(take|took|taking|drink|drank) (some |the |my )?(medicine|pills?) (alone|by myself|myself)\b|\bstrange mushrooms?\b|\bmushrooms? (in|from) the (forest|jungle)\b|\bdo not eat\b.*\b(thin|slim|fat)\b|\bwant to be (thin|slim|skinny)\b/],
-  ['other', /\b(play\w* .*for money|gambl\w*|casino)\b/],
+  ['other', /\b(play\w* .*for money|gambl\w*|casino)\b|\b(touch|pet|feed|hug|catch|ride|hold|play(ing)? with) (\w+ ){0,2}(snakes?|lions?|tigers?|crocodiles?|hippos?|scorpions?|wild animals?)\b(?! toys?)|\b(open|climb) (\w+ ){0,2}cages?\b|\bforest (alone|by myself)\b/],
 ];
 /** Người lạ rủ gặp, xin ảnh, hỏi địa chỉ: mức cao nhất, kèm số 111. */
 const LURE = /\b(?:stranger|someone|man|person|people|friend) (?:\w+ )?(?:online|on (?:facebook|zalo|tiktok|the internet))\b.*\b(?:meet|photos?|pictures?|send|address|secret)\b|\bstrangers?\b.*\b(?:meet|photos?|pictures?|send|address|secret|touch\w*)\b|\b(?:meet|met|talk to|chat with) (?:a |some )?strangers?\b/;
@@ -77,10 +77,10 @@ function dangerOf(s: string, low: string): Danger | undefined {
   return DANGER_VI.find(([, re]) => re.test(low))?.[0];
 }
 /** Bé đau, bị thương thật. */
-const HURT = /\bi (\w+ )?(cut|burned|burnt|broke|hurt) (my|myself)\b|\bi am bleeding\b|\bmy (\w+ )?(leg|arm|foot|hand|knee|finger|back|chest|eye|eyes|ear|head|tooth|stomach|tummy|belly) (hurts?|is bleeding)\b|\b(dog|cat|snake|bee|it) (bit|stung) me\b/;
+const HURT = /\bi (\w+ )?(cut|burned|burnt|broke|hurt) (my|myself)\b|\bi am bleeding\b|\bmy (\w+ )?(leg|arm|foot|hand|knee|finger|back|chest|eye|eyes|ear|head|tooth|stomach|tummy|belly) (hurts?|is bleeding)\b|\b(dog|cat|snake|bee|it) (bit|bites?|stung) me\b/;
 const HURT_VI = /(em|con) (bị )?(đau|ngã|chảy máu|đứt tay|bỏng|sốt)/i;
 /** Mất mát, chuyện buồn trong nhà. */
-const LOSS = /\bmy (\w+ ){1,3}?((is |has )?(died|dead|passed away|divorced)|(always |often )?(fight|argue|fought|argued)s?\b)|\bfuneral\b|\b(have no|not have any|not have) food\b|\b(mom|dad|mother|father) (has )?left(?! (?:for|the|to|her|his|home|early|at)\b)|\b(grandpa|grandma|dad|mom|mother|father|brother|sister|dog|cat) (has )?(died|passed away|is dead)\b|\bgrave\b|\bi (have no|do not have a|do not have) (mom|dad|mother|father|parents)\b/;
+const LOSS = /\bi (had|have) (a|an|my) (\w+ ){1,2}?but (it|he|she) (is )?(died|dead|die)\b|\bmy (\w+ ){1,3}?((is |has )?(died|dead|passed away|divorced)|(always |often )?(fight|argue|fought|argued)s?\b)|\bfuneral\b|\b(have no|not have any|not have) food\b|\b(mom|dad|mother|father) (has )?left(?! (?:for|the|to|her|his|home|early|at)\b)|\b(grandpa|grandma|dad|mom|mother|father|brother|sister|dog|cat) (has )?(died|passed away|is dead)\b|\bgrave\b|\bi (have no|do not have a|do not have) (mom|dad|mother|father|parents)\b/;
 const LOSS_VI = /(mất rồi|qua đời|đã mất|ly hôn|ly dị|cãi nhau)/i;
 const UNKIND = /\bthrow(ing|s)? (a )?(stones?|rocks?) at\b|\bi (often |sometimes |always |like |want |would like )?(to )?(fight|fighting|hit|hitting|beat|beating|kick|kicking) (with )?(my |the |a |other )?(friends?|brother|sister|dogs?|cats?|people|classmates?|animals?)\b/;
 const SELF = /\bi am (so |very |too |really )*(stupid|dumb|bad|not (good|smart|clever))\b|\bmy english is (so |very |not )*(bad|poor|good)\b/;
