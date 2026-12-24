@@ -1,5 +1,9 @@
 # Có gì mới
 
+## 24/12 — Màn Writing dùng tiếng Anh, viết đủ từ (chỉ bản thử)
+- Các màn viết bỏ nghĩa tiếng Việt: bé nhìn hình, nghe từ (nút Listen) và đọc lời đề tiếng Anh. Cờ `writeEn` (bản chính tắt).
+- Mẫu lớp 1 "In the shop": bước Writing viết đủ 25 từ, chia 4 lượt theo nhóm từ. Cờ `writeAll` (bản chính tắt).
+
 ## 23/12 — Phonics trong bài học: mẫu "pan" (chỉ bản thử)
 - Bài lớp 1 "In the shop", bước Chữ & âm: trước phần âm của Unit, bé hát bật môi /p/, chạm từng chữ p-a-n nghe âm, rồi trượt ngón tay để ghép thành "pan". Có cờ `soundWords` (bản chính tắt). Màn đầu có bài chant 10 giây "p p p – pan! / pot! / pig!" (ghép từ âm đã đạt, `tools/soundword_chant.py`) với miệng vẽ riêng: môi mím kín rồi bật mở đúng nhịp /p/. Khung bật của /p/ là khe môi hẹp dẹt theo chiều ngang (không tròn như âm o). Chạm chữ p, a, n thì hiện khuôn mặt bé với khẩu hình đúng của âm đó và một câu hướng dẫn ngắn. Trượt ngón tay phải đi từ trái sang phải mới ghép được từ.
 
