@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 24/12 — Âm chữ: mở hết các chặng
+- Màn Âm chữ (Góc chữ cái) mở cả 5 chặng để bé tập tự do, không cần đạt sao. Phần khởi động hằng ngày vẫn đi theo thứ tự âm.
+
 ## 23/12 — Tranh vẽ lại đúng lời, hình vật, tên em bé Việt
 - Soát từng tranh bài và truyện với câu đi kèm (hai lượt, có kiểm lại tranh vẽ mới). Tranh sai vật, sai số, có chữ giả được vẽ lại; tranh bài học đã đủ trở lại, 11 trang truyện chưa vẽ đúng được thì dùng cảnh biểu tượng.
 - Hình vật màu nước thay biểu tượng ở Mầm non, Toán và từ vựng (bỏ 11 hình không rõ).
