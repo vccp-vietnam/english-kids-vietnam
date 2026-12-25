@@ -1,5 +1,6 @@
 /** Trang giới thiệu cho phụ huynh và giáo viên: VietKids English bám sát chương trình của Bộ GD&ĐT. */
 import { isOn } from '../core/flags';
+import { school } from './school';
 import '../modules/m13-parent/book.css';
 
 const base = import.meta.env.BASE_URL;
@@ -18,6 +19,14 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
         <h2>Giới thiệu VietKids English</h2>
       </header>
       <main>
+        {school && (
+          <section class="bk-card about-school">
+            <img src={school.logo} alt="" width={150} height={150} />
+            <p>Bản dành tặng thầy và trò<br /><b>{school.name}</b></p>
+            <img src={school.art} alt="Tranh cô giáo đọc sách cho các bạn nhỏ" width={300} />
+          </section>
+        )}
+
         <section class="bk-card about-hero">
           <img src={`${base}img/pu.svg`} alt="" width={84} height={84} />
           <div>

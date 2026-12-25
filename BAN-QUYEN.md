@@ -27,6 +27,7 @@ Mã phát hành, tranh và gói nội dung có gắn dấu ấn nhận diện Vi
 | Tài nguyên | Tác giả | Giấy phép |
 |---|---|---|
 | Giọng đọc Kokoro-82M (sinh file MP3) | hexgrad | Apache 2.0 |
+| Logo `public/img/truong/nguyen-tuan/logo.webp` | Trường TH&THCS Nguyễn Tuân | Của nhà trường, chỉ dùng cho bản tặng trường; không thuộc giấy phép của app |
 | Tranh trang chủ `public/img/home.webp` (vẽ bằng FLUX.2 dev trên Cloudflare) | VietKids English | như nội dung của app |
 | Phông chữ Baloo 2, Nunito (qua @fontsource) | Ek Type; Vernon Adams và cộng sự | SIL Open Font License 1.1 |
 | Noto Color Emoji (rút gọn, `app/ui/emoji.woff2`) | Google Inc. | SIL Open Font License 1.1 |

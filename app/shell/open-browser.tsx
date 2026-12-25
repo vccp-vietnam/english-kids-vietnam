@@ -9,7 +9,7 @@ import { useEffect, useState } from 'preact/hooks';
 import { isAndroid, isIOS, chromeIntent, safariUrl, embeddedName, shouldTipIcon, hideTipIcon } from './install';
 
 const base = import.meta.env.BASE_URL;
-const appLink = () => location.origin + base;
+const appLink = () => location.origin + base + location.search;
 
 function useCopy(): [boolean, () => void] {
   const [copied, setCopied] = useState(false);

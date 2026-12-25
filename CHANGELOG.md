@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 25/12 — Bản tặng Trường TH&THCS Nguyễn Tuân
+- Link riêng `?truong=nguyen-tuan`: trang chủ và Giới thiệu có logo, tên trường và tranh của trường. Link chung không đổi.
+
 ## 25/12 — Trang chủ mới
 - Mở app thấy tranh thư viện trên cây đa, tên VietKids English, nút "Bắt đầu học" và chữ "Giới thiệu".
 - Màn chọn con bỏ các dòng chữ ở cuối; trang Giới thiệu gọn hơn, bỏ mục bản quyền dài, chỉ giữ một dòng bảo hộ sở hữu trí tuệ.
