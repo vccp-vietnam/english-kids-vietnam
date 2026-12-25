@@ -34,7 +34,8 @@ Trước khi báo xong: `npm test`, `npm run typecheck` và `npm run build` đ�
 
 - `staging` → bản thử `/beta/`. Mọi thay đổi vào đây trước.
 - `main` → bản chính, trẻ em đang dùng thật. Chỉ gộp khi anh Phúc duyệt.
-- Mỗi lần đăng đều build cả hai nhánh. Một nhánh hỏng thì cả hai bản không đăng được.
+- Từ 25/12 bản thử tạm tắt để dành chỗ cho Thư viện. Cần thử thì đổi `BAN_THU` thành `'bat'` trong `.github/workflows/deploy.yml` (nhánh `main`), thử xong đổi lại `'tat'`.
+- Khi bản thử bật, mỗi lần đăng đều build cả hai nhánh. Một nhánh hỏng thì cả hai bản không đăng được.
 - Tính năng chưa duyệt đặt sau một cờ trong `app/core/flags.ts` (`on: false, betaOn: true`). Khi lên bản chính, nhớ bật cờ.
 - Thay đổi người dùng thấy được thì ghi vào đầu `CHANGELOG.md`.
 

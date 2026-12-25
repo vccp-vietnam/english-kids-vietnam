@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 25/12 — Thêm hình vẽ
+- 42 hình đồ vật, món ăn, cây cối thay cho biểu tượng; tranh bìa cho Unit 16 lớp 3 và Unit 1 lớp 5.
+
 ## 25/12 — App nhẹ hơn
 - Giọng đọc các câu dài được nén nhẹ, tải bài và truyện nhanh hơn. Từ đơn, cụm ngắn và phần Âm chữ giữ nguyên.
 
