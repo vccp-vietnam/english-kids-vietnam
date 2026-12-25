@@ -4,9 +4,6 @@
  */
 import { useState } from 'preact/hooks';
 
-export const COPYRIGHT = '© 2026 VietKids English';
-export const DEDICATION = 'Mến yêu tặng các cháu học sinh.';
-export const LEGAL = 'VietKids English được bảo hộ theo Luật Sở hữu trí tuệ Việt Nam. Mọi hành vi sao chép, kinh doanh trái phép sẽ bị xử lý theo pháp luật.';
 /** Tên GitHub đổi từ vccp-vietnam sang vietkids-english: chạy ở tên nào thì ghi link tên đó (nơi khác ghi tên mới). */
 const OLD_HOST = 'vccp-vietnam.github.io', NEW_HOST = 'vietkids-english.github.io';
 export const originalUrl = (host: string) => `https://${host.toLowerCase() === OLD_HOST ? OLD_HOST : NEW_HOST}/english-kids-vietnam/`;
@@ -23,16 +20,6 @@ export function isOriginal(loc: { hostname: string; pathname: string } = locatio
   const host = h(loc.hostname);
   if (OK_HOSTS.indexOf(host) > 1) return true;
   return OK_HOSTS.includes(host) && OK_PATH.test(loc.pathname);
-}
-
-/** Khối bản quyền nổi bật: câu bảo hộ chữ đậm trong khung, dòng © bên dưới. */
-export function CopyrightNote(p: { light?: boolean }) {
-  return (
-    <div class={'vk-legal' + (p.light ? ' light' : '')}>
-      <p class="vk-legal-main">⚖️ {LEGAL}</p>
-      <p class="vk-legal-sub">{COPYRIGHT}. {DEDICATION}</p>
-    </div>
-  );
 }
 
 /** Băng cảnh báo khi app bị đưa lên địa chỉ khác. Thu nhỏ được, không tắt được. */

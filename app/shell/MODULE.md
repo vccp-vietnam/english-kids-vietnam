@@ -37,7 +37,7 @@ Mở `/beta/` → thiết lập (PIN tự chọn) → tạo hồ sơ → chơi x
 Mỗi trình duyệt/ứng dụng có kho dữ liệu riêng, không máy chủ thì không gộp được. Vì vậy trên máy chưa có dữ liệu, nếu mở trong Zalo, Facebook, Messenger, Claude, TikTok… hoặc WebView (`isEmbedded()` trong `install.ts`), app không cho tạo dữ liệu mà hiện `<OpenInBrowser>`: Android tự mở bằng Chrome (`intent://…;package=com.android.chrome`), iPhone hướng dẫn mở Safari, có nút sao chép link. Nơi đã có dữ liệu thì để nguyên. Lỡ học ở hai trình duyệt: chuyển bằng mã sao lưu dạng chữ.
 
 ## Bản quyền + địa chỉ gốc (14/12)
-- `copyright.tsx`: dòng © (Sổ liên lạc), `isOriginal()` so mã băm tên máy chủ với danh sách cho phép (vccp-vietnam.github.io/english-kids-vietnam/ và tên mới vietkids-english.github.io/english-kids-vietnam/, localhost, 127.0.0.1). Sai địa chỉ thì `NotOriginalBanner` hiện băng đỏ "Bản gốc miễn phí tại …". **Đổi tên repo/tài khoản hay dùng tên miền riêng thì phải thêm vào `OK_HOSTS`/`OK_PATH`**, nếu không bản chính cũng hiện băng.
+- `copyright.tsx`: `isOriginal()` so mã băm tên máy chủ với danh sách cho phép (vccp-vietnam.github.io/english-kids-vietnam/ và tên mới vietkids-english.github.io/english-kids-vietnam/, localhost, 127.0.0.1). Sai địa chỉ thì `NotOriginalBanner` hiện băng đỏ "Bản gốc miễn phí tại …". **Đổi tên repo/tài khoản hay dùng tên miền riêng thì phải thêm vào `OK_HOSTS`/`OK_PATH`**, nếu không bản chính cũng hiện băng.
 - Dấu ấn build: `tools/brand.mjs` (dòng /*! … VKE-2026-TSP */ đầu mọi file JS/CSS, sửa ở generateBundle để mã băm SRI tính đúng); `tools/pack.mjs` ghi `copyright` vào mọi manifest; SVG có chú thích ©. Giấy phép: LICENSE (code), LICENSE-CONTENT.txt (nội dung), BAN-QUYEN.md.
 
 ## Kiểm thử theo vai (14/12)
