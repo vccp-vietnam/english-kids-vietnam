@@ -10,7 +10,7 @@ for p in P['pics']:
     path = f"out/{p['id']}.webp"
     if os.path.exists(path):
         continue
-    files = {'prompt': (None, P['style'] + ' ' + p['prompt']), 'width': (None, '768'), 'height': (None, '1344'), 'steps': (None, '25')}
+    files = {'prompt': (None, P[p.get('style', 'style')] + ' ' + p['prompt']), 'width': (None, '768'), 'height': (None, '1344'), 'steps': (None, '25')}
     for n, r in enumerate(p.get('refs', [])):
         b = io.BytesIO()
         im = Image.open(f'refs/{r}.webp').convert('RGB')
