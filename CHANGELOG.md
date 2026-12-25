@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 25/12 — Bỏ khăn quàng đỏ trên tranh
+- Rà các tranh bài học và truyện, bỏ khăn quàng đỏ ở cổ các bạn nhỏ trên 9 tranh (khăn mùa đông, nơ, áo đỏ giữ nguyên).
+
 ## 25/12 — Thêm hình vẽ
 - 42 hình đồ vật, món ăn, cây cối thay cho biểu tượng; tranh bìa cho Unit 16 lớp 3 và Unit 1 lớp 5.
 
