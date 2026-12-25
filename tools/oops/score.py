@@ -9,4 +9,4 @@ for f in sorted(glob.glob('takes/*.wav')):
     f0 = librosa.pyin(y, fmin=80, fmax=700, sr=sr)[0]; f0 = f0[~np.isnan(f0)]
     out[os.path.basename(f)] = dict(want=LINES[i][2], heard=txt.strip(), dur=round(len(y) / sr, 2), f0=float(np.median(f0)) if len(f0) else 0,
                                     var=float(np.std(12 * np.log2(f0 / np.median(f0)))) if len(f0) else 0)
-json.dump(out, open(f"out/score-s{os.environ['SHARD'][0]}.json", 'w'), ensure_ascii=False, indent=1)
+json.dump(out, open(f"out/score-t{os.environ['SHARD'][0]}.json", 'w'), ensure_ascii=False, indent=1)

@@ -7,6 +7,7 @@ def load(f):
     r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', f, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse,loudnorm=I=-18:TP=-2', '-ar', str(SR), '-ac', '1', '-f', 'f32le', '-'], capture_output=True, check=True)
     return np.frombuffer(r.stdout, np.float32).copy()
 T = lambda d: np.arange(int(d * SR)) / SR
+def shift(a, r): return np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', f'asetrate={int(SR * r)},aresample={SR},atempo={1 / r}', '-f', 'f32le', '-'], input=a.astype('<f4').tobytes(), capture_output=True, check=True).stdout, np.float32).copy()
 def sweep(f, d, dec): return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-T(d) * dec)
 def fx(k):
     if k == 'boing': t = T(.8); return .35 * sweep(180 + 90 * np.sin(2 * np.pi * 11 * t) * np.exp(-3 * t) + 160 * t, .8, 4)
@@ -53,6 +54,8 @@ if __name__ == '__main__':
             else:
                 best = FORCE.get(str(n)) or min(c, key=lambda k: (round(sc[k], 2), S[k]['dur'] < .5, S[k]['f0'] > 0 and abs(np.log2(S[k]['f0'] / MED[who])) > .3, abs(S[k]['dur'] / max(.8, len(en.split()) * .36 + .3) - 1) > .6, -S[k]['var']))
                 pick[n] = best; a = load('out/takes/' + best[:-4] + '.mp3')
+                f = S[best]['f0']
+                if who in ('bao', 'ti', 'khoa') and 0 < f < .8 * MED[who]: a = shift(a, min(1.4, MED[who] / f))   # câu lỡ đọc trầm: nâng về giọng quen
                 print(n, who, best, f"sai {sc[best]:.2f} dài {S[best]['dur']} giọng {S[best]['f0']:.0f}Hz ±{S[best]['var']:.1f}", '| nghe:', S[best]['heard'] if sc[best] else 'đúng')
             t0 = sum(map(len, bits)) / SR
             bits += [a, np.zeros(int(gap * .35 * SR) if sfx else int(gap * SR))]
