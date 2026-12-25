@@ -45,6 +45,23 @@ export function InstallScreen(p: { onDone: () => void; light?: boolean }) {
   );
 }
 
+/** Hỏi một câu sau khi tạo hồ sơ: "Có" thì bật bảng cài (máy không bật được thì xem hướng dẫn), "Không" thì vào học. */
+export function AskInstall(p: { onDone: () => void; onGuide: () => void }) {
+  const skip = () => { snooze(); p.onDone(); };
+  const yes = async () => {
+    if (platform() !== 'prompt') return p.onGuide();
+    if (await promptInstall()) p.onDone(); else skip();
+  };
+  return (
+    <div class="panel glass" style={{ textAlign: 'center' }}>
+      <img src={`${base}img/icon-192.png`} alt="" width={96} height={96} style={{ borderRadius: '22px' }} />
+      <h2>Tạo biểu tượng VietKids English ngoài màn hình?</h2>
+      <button class="btn lime wide" onClick={yes}>Có</button>
+      <button class="btn ghost wide" onClick={skip}>Không</button>
+    </div>
+  );
+}
+
 /** Hướng dẫn máy tính khi trình duyệt chưa cho nút cài một chạm. */
 function DesktopSteps() {
   const b = desktopBrowser();
