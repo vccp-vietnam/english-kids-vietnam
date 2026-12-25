@@ -1,5 +1,9 @@
 # Có gì mới
 
+## 25/12 — Hỏi tạo biểu tượng sau khi tạo hồ sơ
+- Tạo hồ sơ bé xong, app hỏi một câu. Bấm "Có": Android hiện bảng cài, iPhone hiện hướng dẫn.
+- Bỏ nút "Thêm ra màn hình" ở trang chủ.
+
 ## 25/12 — Nút "Thêm ra màn hình" ở trang chủ
 - Máy chưa cài thấy nút này dưới "Bắt đầu học"; cài rồi thì nút tự ẩn.
 

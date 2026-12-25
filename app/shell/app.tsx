@@ -31,8 +31,8 @@ import { About } from './about';
 import { Home } from './home';
 import { SharePage } from './share';
 import { NotOriginalBanner } from './copyright';
-import { InstallScreen, InstallNudge } from './install-ui';
-import { asked as installAsked, platform, isEmbedded } from './install';
+import { InstallScreen, InstallNudge, AskInstall } from './install-ui';
+import { KEY as INSTALL_KEY, platform, isEmbedded } from './install';
 import { OpenInBrowser, InAppBanner, IconTip } from './open-browser';
 import { usedToday, addUsed, grantExtra, overLimit } from './time';
 
@@ -78,6 +78,7 @@ function App(p: { info: CoreInfo }) {
   const [, force] = useState(0);
   const s = useSettings();
   const [used, setUsed] = useState(0);
+  const [ask, setAsk] = useState(false);
   useEffect(() => { isSetUp().then(setSetUp); }, []);
 
   // Đếm phút dùng app (chỉ khi đang mở và đang ở khu của con).
@@ -115,7 +116,7 @@ function App(p: { info: CoreInfo }) {
 
   switch (path) {
     case '/':
-      return <Home onStart={() => go(!setUp ? '/setup' : child ? '/map' : '/who')} onAbout={() => go('/about')} onInstall={() => go('/install')} />;
+      return <Home onStart={() => go(!setUp ? '/setup' : child ? '/map' : '/who')} onAbout={() => go('/about')} />;
     case '/setup':
       return <div class="scr"><SetupWizard onDone={() => { setSetUp(true); navigate('/add', true); }} /></div>;
     case '/about':
@@ -151,7 +152,10 @@ function App(p: { info: CoreInfo }) {
         </div>
       );
     case '/place/:id':
-      return needChild((c) => <div class="scr"><Placement child={c} onDone={async () => { setChild((await getChild(c.id)) ?? c); navigate(!installAsked() && platform() !== 'installed' ? '/install' : '/map', true); }} /></div>);
+      return needChild((c) => <div class="scr">{ask ? <AskInstall onDone={() => { setAsk(false); navigate('/map', true); }} onGuide={() => { setAsk(false); navigate('/install', true); }} /> : <Placement child={c} onDone={async () => {
+        setChild((await getChild(c.id)) ?? c);
+        if (platform() === 'installed' || localStorage.getItem(INSTALL_KEY) === 'installed') navigate('/map', true); else setAsk(true);
+      }} />}</div>);
     case '/map':
       return needChild((c) => (
         <div class="map-scr">

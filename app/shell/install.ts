@@ -73,8 +73,6 @@ export async function promptInstall(): Promise<boolean> {
   return r.outcome === 'accepted';
 }
 export function onInstallChange(f: () => void) { subs.add(f); return () => subs.delete(f); }
-/** Đã hỏi sau thiết lập chưa (màn hướng dẫn to chỉ tự hiện một lần). */
-export const asked = () => !!localStorage.getItem(KEY);
 export const markAsked = () => { if (!localStorage.getItem(KEY)) localStorage.setItem(KEY, 'asked'); };
 
 /** Bố mẹ bấm "Để sau": nhắc lại sau ngần này ngày. */

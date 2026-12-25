@@ -6,10 +6,10 @@ Mã: `app/shell/` (`app.tsx` điều hướng, `time.ts` giới hạn giờ) · 
 ## Luồng màn hình
 | Đường dẫn | Màn | Module |
 |---|---|---|
-| `#/` | Trang chủ (hiện mỗi lần mở app; link thẳng tới bài học thì vào bài): Bắt đầu học → thiết lập / bản đồ / chọn hồ sơ; Thêm ra màn hình (ẩn khi đã cài; Android Chrome cài luôn, máy khác sang `#/install`); Giới thiệu. Mã `home.tsx`, tranh `public/img/home.webp` | — |
+| `#/` | Trang chủ (hiện mỗi lần mở app; link thẳng tới bài học thì vào bài): Bắt đầu học → thiết lập / bản đồ / chọn hồ sơ; Giới thiệu. Mã `home.tsx`, tranh `public/img/home.webp` | — |
 | `?truong=nguyen-tuan` | Bản tặng trường (`school.ts`): trang chủ, Giới thiệu có logo, tên, tranh trường; cài ra màn hình chính dùng `manifest-nguyen-tuan.webmanifest` | — |
 | `#/about` | Giới thiệu cho phụ huynh, giáo viên: bám chương trình Bộ GD&ĐT, chia sẻ app, nhận dữ liệu từ máy khác (link ở trang chủ và màn chọn hồ sơ) | — |
-| `#/install` | Thêm ra màn hình chính: tự hiện một lần sau khi tạo hồ sơ đầu tiên; Android Chrome có nút cài 1 chạm, iPhone hướng dẫn Safari → Chia sẻ → Thêm vào MH chính, Zalo/Facebook hướng dẫn mở bằng trình duyệt; mở lại được từ Sổ liên lạc → Cài đặt. Máy tính: hướng dẫn theo Chrome/Edge/Safari/Firefox (`desktopBrowser()`), kéo ổ khóa ra Desktop. Thẻ nhắc `<InstallNudge>` ở `#/who` và đáy `#/map` khi chưa cài; "Để sau" lưu `later:<thời điểm>`, nhắc lại sau `SNOOZE_DAYS`=3 ngày (`shouldNudge()`, thử ở `tests/install.test.ts`) | — |
+| `#/install` | Thêm ra màn hình chính: máy chưa cài thì sau mỗi lần tạo hồ sơ app hỏi "Tạo biểu tượng ngoài màn hình?" (`<AskInstall>`): Có → Android Chrome bật bảng cài, máy khác sang màn này; Không → vào bản đồ; Android Chrome có nút cài 1 chạm, iPhone hướng dẫn Safari → Chia sẻ → Thêm vào MH chính, Zalo/Facebook hướng dẫn mở bằng trình duyệt; mở lại được từ Sổ liên lạc → Cài đặt. Máy tính: hướng dẫn theo Chrome/Edge/Safari/Firefox (`desktopBrowser()`), kéo ổ khóa ra Desktop. Thẻ nhắc `<InstallNudge>` ở `#/who` và đáy `#/map` khi chưa cài; "Để sau" lưu `later:<thời điểm>`, nhắc lại sau `SNOOZE_DAYS`=3 ngày (`shouldNudge()`, thử ở `tests/install.test.ts`) | — |
 | `#/setup` | Lần đầu: chào mừng → PIN → câu hỏi bảo mật → mã khôi phục → micro | M5 |
 | `#/add` → `#/place/:id` | Tạo hồ sơ con → trò chơi xếp trình độ (từ con thứ 2 cần PIN) | M7 |
 | `#/who` | "Who's playing today?" mỗi con một đảo; nút Sổ liên lạc | M7 |
