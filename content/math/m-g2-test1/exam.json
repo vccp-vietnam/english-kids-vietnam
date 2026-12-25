@@ -1,0 +1,194 @@
+{
+ "id": "m-g2-test1",
+ "grade": "g2",
+ "strand": "C",
+ "title": "Grade 2 Math Test",
+ "titleVi": "Kiểm tra Toán lớp 2",
+ "parts": [
+  {
+   "key": "numbers",
+   "icon": "🔢",
+   "title": "Numbers",
+   "vi": "Số và phép tính",
+   "activities": [
+    {
+     "id": "t-q1",
+     "prompt": "Which number is three hundred and eight?",
+     "audio": "audio/q1.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "380"
+      },
+      {
+       "text": "308"
+      },
+      {
+       "text": "38"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-q2",
+     "prompt": "Which number is odd?",
+     "audio": "audio/q2.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "24"
+      },
+      {
+       "text": "37"
+      },
+      {
+       "text": "50"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-q3",
+     "prompt": "47 plus 35 equals…",
+     "audio": "audio/q3.mp3",
+     "type": "number",
+     "answer": 82,
+     "img": "47 + 35 = ?"
+    },
+    {
+     "id": "t-q4",
+     "prompt": "425 plus 248 equals…",
+     "audio": "audio/q4.mp3",
+     "type": "number",
+     "answer": 673,
+     "img": "425 + 248 = ?"
+    },
+    {
+     "id": "t-q5",
+     "prompt": "762 minus 431 equals…",
+     "audio": "audio/q5.mp3",
+     "type": "number",
+     "answer": 331,
+     "img": "762 − 431 = ?"
+    },
+    {
+     "id": "t-q6",
+     "prompt": "5 times 7 equals…",
+     "audio": "audio/q6.mp3",
+     "type": "number",
+     "answer": 35,
+     "img": "5 × 7 = ?"
+    }
+   ]
+  },
+  {
+   "key": "measures",
+   "icon": "📐",
+   "title": "Shapes and measures",
+   "vi": "Hình và đo lường",
+   "activities": [
+    {
+     "id": "t-q7",
+     "prompt": "How many sides does a quadrilateral have?",
+     "audio": "audio/q7.mp3",
+     "type": "number",
+     "answer": 4,
+     "img": "▱"
+    },
+    {
+     "id": "t-q8",
+     "prompt": "How many centimetres are in 1 metre?",
+     "audio": "audio/q8.mp3",
+     "type": "number",
+     "answer": 100,
+     "img": "📏"
+    },
+    {
+     "id": "t-q9",
+     "prompt": "What time is it?",
+     "audio": "audio/q9.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "half past seven"
+      },
+      {
+       "text": "half past eight"
+      },
+      {
+       "text": "seven o'clock"
+      }
+     ],
+     "answer": 0,
+     "img": "🕢"
+    },
+    {
+     "id": "t-q10",
+     "prompt": "Which month comes after May?",
+     "audio": "audio/q10.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "April"
+      },
+      {
+       "text": "July"
+      },
+      {
+       "text": "June"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-q11",
+     "prompt": "8 litres minus 5 litres equals how many litres?",
+     "audio": "audio/q11.mp3",
+     "type": "number",
+     "answer": 3,
+     "img": "🧴"
+    }
+   ]
+  },
+  {
+   "key": "problems",
+   "icon": "🧩",
+   "title": "Story problems",
+   "vi": "Toán có lời văn",
+   "activities": [
+    {
+     "id": "t-q12",
+     "prompt": "A shop has 350 apples. It sells 120 apples. How many apples are left?",
+     "audio": "audio/q12.mp3",
+     "type": "number",
+     "answer": 230,
+     "img": "🍎"
+    },
+    {
+     "id": "t-q13",
+     "prompt": "There are 20 cakes. 5 friends share them equally. How many cakes does each friend get?",
+     "audio": "audio/q13.mp3",
+     "type": "number",
+     "answer": 4,
+     "img": "🍰"
+    },
+    {
+     "id": "t-q14",
+     "prompt": "There are 2 bikes in each row. There are 6 rows. How many bikes are there?",
+     "audio": "audio/q14.mp3",
+     "type": "number",
+     "answer": 12,
+     "img": "🚲"
+    },
+    {
+     "id": "t-q15",
+     "prompt": "A pen costs 7 thousand dong. A book costs 9 thousand dong. How many thousand dong in all?",
+     "audio": "audio/q15.mp3",
+     "type": "number",
+     "answer": 16,
+     "img": "🖊️ 📘"
+    }
+   ]
+  }
+ ]
+}

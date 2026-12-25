@@ -10,6 +10,9 @@ export * from './curriculum';
 
 export const M11_VERSION = 'm11-v0.2';
 
+/** Lớp đã có đề kiểm tra Toán (gói content/math/m-<lớp>-test1). */
+export const MATH_TESTS: Grade[] = ['g1', 'g2', 'g3', 'g4', 'g5'];
+
 export interface Region { id: string; name: string; vi: string; grade: Grade; emoji: string; color: string; lessons: { pack: string; id: string; title: string; vi: string }[] }
 
 /** 6 vùng của Đảo Toán theo giáo trình Toán tiếng Anh đã duyệt; bài xếp theo thứ tự bài Toán Kết nối tri thức. */
@@ -28,7 +31,7 @@ export function lessonsOf(g: Grade) { return CURRICULUM[g].filter((t) => t.pack)
 export const regionFor = (g: Grade) => REGIONS.find((r) => r.grade === g) ?? REGIONS[0];
 
 /** Đảo Toán: chọn vùng (mỗi lớp một vùng, mặc định vùng của con) → các mạch chủ đề → bài. Mọi vùng đều mở. */
-export function MathIsland(p: { child: Child; onOpen: (packId: string) => void; onBack: () => void }) {
+export function MathIsland(p: { child: Child; onOpen: (packId: string) => void; onTest: (g: Grade) => void; onBack: () => void }) {
   const [stars, setStars] = useState<Record<string, number>>({});
   useEffect(() => { listProgress(p.child.id).then((l) => setStars(Object.fromEntries(l.filter((x) => x.strand === 'C').map((x) => [x.lessonId, x.stars])))); }, [p.child.id]);
   const mine = regionFor(p.child.level ?? p.child.grade);
@@ -63,6 +66,14 @@ export function MathIsland(p: { child: Child; onOpen: (packId: string) => void; 
             ))}
           </div>
         ))}
+        {MATH_TESTS.includes(r.grade) && (
+          <div class="strand">
+            <button class="rles" onClick={() => { Audio.sfx('cham'); p.onTest(r.grade); }}>
+              <span>📝 Math test<small> · Bài kiểm tra</small></span>
+              <span class="st">{stars[`m-${r.grade}-test1`] ? '⭐'.repeat(stars[`m-${r.grade}-test1`]) : '▶'}</span>
+            </button>
+          </div>
+        )}
       </div>
     </div>
   );

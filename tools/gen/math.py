@@ -182,6 +182,43 @@ def build(g, u, vi):
     return pid, len(tts)
 
 
+def build_test(g):
+    """Đề kiểm tra Toán của một lớp: tools/gen/math-test/<lớp>.txt → content/math/m-<lớp>-test1/{exam,pack}.json."""
+    pid = f'm-{g}-test1'
+    parts, tts = [], []
+    for line in open(os.path.join(os.path.dirname(__file__), 'math-test', g + '.txt'), encoding='utf-8'):
+        line = line.strip()
+        if not line or line.startswith('#!'):
+            continue
+        if line.startswith('## '):
+            key, icon, title, vi = [x.strip() for x in line[3:].split('|')]
+            parts.append({'key': key, 'icon': icon, 'title': title, 'vi': vi, 'activities': []})
+            continue
+        kind, _, v = line.partition(':')
+        pr, im, *rest = [x.strip() for x in v.split('|')]
+        n = sum(len(p['activities']) for p in parts) + 1
+        f = f'audio/q{n}.mp3'
+        tts.append({'file': f, 'text': speakable(pr), 'voice': 'narrator', 'speed': 0.8})
+        a = {'id': f't-q{n}', 'prompt': pr, 'audio': f}
+        if kind == 'N':
+            a.update(type='number', answer=int(rest[0]))
+        else:
+            cs, ans = opts(rest[0]), int(rest[1])
+            assert len(set(cs)) == 3 and 0 <= ans < 3, f'{pid} câu {n}: cần 3 lựa chọn khác nhau, đáp án 0–2'
+            a.update(type='choice', choices=[{'text': c} for c in cs], answer=ans)
+        if im:
+            a['img'] = im
+        parts[-1]['activities'].append(a)
+    title, vi = f'Grade {g[1]} Math Test', f'Kiểm tra Toán lớp {g[1]}'
+    exam = {'id': pid, 'grade': g, 'strand': 'C', 'title': title, 'titleVi': vi, 'parts': parts}
+    pack = {'id': pid, 'strand': 'C', 'level': g, 'title': title, 'titleVi': vi, 'version': '0.1.0', 'sources': ['vk-self-001', 'kokoro-82m'],
+            'region': REGION[g], 'note': 'Đề kiểm tra Toán tiếng Anh, tự soạn (không chép sách).', 'tts': tts}
+    out = os.path.join(ROOT, 'content', 'math', pid)
+    os.makedirs(out, exist_ok=True)
+    for name, x in (('exam.json', exam), ('pack.json', pack)):
+        json.dump(x, open(os.path.join(out, name), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+
 def curriculum_vi():
     """Tên tiếng Việt của chủ đề lấy từ curriculum.ts."""
     src = open(os.path.join(ROOT, 'app', 'modules', 'm11-math', 'curriculum.ts'), encoding='utf-8').read()
@@ -215,6 +252,9 @@ def main():
           'export const MATH_PACKS: Record<string, Record<string, string>> = ' + json.dumps(packs, ensure_ascii=False, indent=1) + ';\n')
     open(os.path.join(ROOT, 'app', 'modules', 'm11-math', 'packs.gen.ts'), 'w', encoding='utf-8').write(ts)
     print('tổng tts', total)
+    for f in sorted(os.listdir(os.path.join(os.path.dirname(__file__), 'math-test'))):
+        build_test(f[:-4])
+        print('đề kiểm tra Toán', f[:-4])
 
 
 if __name__ == '__main__':

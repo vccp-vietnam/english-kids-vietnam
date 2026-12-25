@@ -1,0 +1,190 @@
+{
+ "id": "m-g1-test1",
+ "grade": "g1",
+ "strand": "C",
+ "title": "Grade 1 Math Test",
+ "titleVi": "Kiểm tra Toán lớp 1",
+ "parts": [
+  {
+   "key": "numbers",
+   "icon": "🔢",
+   "title": "Numbers",
+   "vi": "Số và phép tính",
+   "activities": [
+    {
+     "id": "t-q1",
+     "prompt": "How many ducks?",
+     "audio": "audio/q1.mp3",
+     "type": "number",
+     "answer": 6,
+     "img": "🦆🦆🦆🦆🦆🦆"
+    },
+    {
+     "id": "t-q2",
+     "prompt": "Which number is seventy?",
+     "audio": "audio/q2.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "17"
+      },
+      {
+       "text": "70"
+      },
+      {
+       "text": "7"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-q3",
+     "prompt": "Which number is the greatest?",
+     "audio": "audio/q3.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "45"
+      },
+      {
+       "text": "54"
+      },
+      {
+       "text": "39"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-q4",
+     "prompt": "8 plus 2 equals…",
+     "audio": "audio/q4.mp3",
+     "type": "number",
+     "answer": 10,
+     "img": "8 + 2 = ?"
+    },
+    {
+     "id": "t-q5",
+     "prompt": "57 minus 23 equals…",
+     "audio": "audio/q5.mp3",
+     "type": "number",
+     "answer": 34,
+     "img": "57 − 23 = ?"
+    }
+   ]
+  },
+  {
+   "key": "measures",
+   "icon": "📐",
+   "title": "Shapes and time",
+   "vi": "Hình và đo lường",
+   "activities": [
+    {
+     "id": "t-q6",
+     "prompt": "Which one is a triangle?",
+     "audio": "audio/q6.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "🟥"
+      },
+      {
+       "text": "🔺"
+      },
+      {
+       "text": "🔵"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-q7",
+     "prompt": "What time is it?",
+     "audio": "audio/q7.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "three o'clock"
+      },
+      {
+       "text": "six o'clock"
+      },
+      {
+       "text": "nine o'clock"
+      }
+     ],
+     "answer": 0,
+     "img": "🕒"
+    },
+    {
+     "id": "t-q8",
+     "prompt": "What day comes after Monday?",
+     "audio": "audio/q8.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "Sunday"
+      },
+      {
+       "text": "Friday"
+      },
+      {
+       "text": "Tuesday"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "t-q9",
+     "prompt": "Which one is the longest?",
+     "audio": "audio/q9.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "✏️ 10 cm"
+      },
+      {
+       "text": "🖍️ 7 cm"
+      },
+      {
+       "text": "📏 20 cm"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "key": "problems",
+   "icon": "🧩",
+   "title": "Story problems",
+   "vi": "Toán có lời văn",
+   "activities": [
+    {
+     "id": "t-q10",
+     "prompt": "Nam has 5 red balls and 3 blue balls. How many balls in all?",
+     "audio": "audio/q10.mp3",
+     "type": "number",
+     "answer": 8,
+     "img": "🔴 🔵"
+    },
+    {
+     "id": "t-q11",
+     "prompt": "There are 9 birds. 4 birds fly away. How many birds are left?",
+     "audio": "audio/q11.mp3",
+     "type": "number",
+     "answer": 5,
+     "img": "🐦"
+    },
+    {
+     "id": "t-q12",
+     "prompt": "Mai has 20 stickers. She gets 10 more. How many stickers now?",
+     "audio": "audio/q12.mp3",
+     "type": "number",
+     "answer": 30,
+     "img": "⭐"
+    }
+   ]
+  }
+ ]
+}
