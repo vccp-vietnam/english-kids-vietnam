@@ -1,0 +1,374 @@
+{
+ "id": "m-g4-fraction-times-divide",
+ "strand": "C",
+ "grade": "g4",
+ "title": "Multiplying and dividing fractions",
+ "titleVi": "Nhân, chia phân số",
+ "emoji": "✖️",
+ "region": "fraction-falls",
+ "words": [
+  {
+   "word": "multiply",
+   "vi": "nhân",
+   "img": "✖️",
+   "audio": "audio/w-multiply.mp3"
+  },
+  {
+   "word": "divide",
+   "vi": "chia",
+   "img": "➗",
+   "audio": "audio/w-divide.mp3"
+  },
+  {
+   "word": "numerator",
+   "vi": "tử số",
+   "img": "⬆️",
+   "audio": "audio/w-numerator.mp3"
+  },
+  {
+   "word": "denominator",
+   "vi": "mẫu số",
+   "img": "⬇️",
+   "audio": "audio/w-denominator.mp3"
+  },
+  {
+   "word": "reciprocal",
+   "vi": "phân số đảo ngược",
+   "img": "🔄",
+   "audio": "audio/w-reciprocal.mp3"
+  }
+ ],
+ "patterns": [
+  "___ times ___ is ___.",
+  "To divide, flip the second fraction and ___."
+ ],
+ "review": "Gấp tờ giấy làm đôi rồi làm ba để con thấy một nửa của một phần ba là một phần sáu.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Multiply the top, multiply the bottom!",
+     "Numerator, denominator, now we've got them!",
+     "To divide a fraction, flip the second one!",
+     "Then multiply, and the work is done!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "multiply",
+     "vi": "nhân",
+     "img": "✖️",
+     "audio": "audio/w-multiply.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "divide",
+     "vi": "chia",
+     "img": "➗",
+     "audio": "audio/w-divide.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "numerator",
+     "vi": "tử số",
+     "img": "⬆️",
+     "audio": "audio/w-numerator.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "denominator",
+     "vi": "mẫu số",
+     "img": "⬇️",
+     "audio": "audio/w-denominator.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "reciprocal",
+     "vi": "phân số đảo ngược",
+     "img": "🔄",
+     "audio": "audio/w-reciprocal.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "✖️"
+       },
+       "right": "multiply"
+      },
+      {
+       "left": {
+        "text": "➗"
+       },
+       "right": "divide"
+      },
+      {
+       "left": {
+        "text": "🔄"
+       },
+       "right": "reciprocal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What's one half times one third?",
+     "vi": "Một phần hai nhân một phần ba bằng bao nhiêu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Multiply the tops and the bottoms. It's one sixth.",
+     "vi": "Nhân tử với tử, mẫu với mẫu. Được một phần sáu.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And one half divided by one third?",
+     "vi": "Còn một phần hai chia một phần ba?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Flip the second fraction, then multiply. Three halves!",
+     "vi": "Đảo ngược phân số thứ hai rồi nhân. Được ba phần hai!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Flip",
+      "the",
+      "second",
+      "fraction",
+      "and",
+      "multiply."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "1/2 × 3/5",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We ___ the numerators.",
+     "choices": [
+      "multiply",
+      "add"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "1/2 × 3/5 = 3/10"
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "3/4 ÷ 2/5",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "5/2 is the ___ of 2/5.",
+     "choices": [
+      "reciprocal",
+      "numerator"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-2.mp3",
+     "img": "3/4 × 5/2"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "5/6 × 1/2 = ?/12. What is the numerator?",
+     "answer": 5,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "5/6 × 1/2"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "4/9 ÷ 2/3 = 12/18 = 2/?. What is the denominator?",
+     "answer": 3,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "4/9 ÷ 2/3"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "2/3 × 4/5 = ?",
+     "choices": [
+      {
+       "text": "8/15"
+      },
+      {
+       "text": "6/8"
+      },
+      {
+       "text": "10/12"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "2/3 × 4/5"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "3/7 × 2 = ?",
+     "choices": [
+      {
+       "text": "6/7"
+      },
+      {
+       "text": "6/14"
+      },
+      {
+       "text": "5/7"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "3/7 × 2"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "The reciprocal of 3/4 is…",
+     "choices": [
+      {
+       "text": "4/3"
+      },
+      {
+       "text": "3/4"
+      },
+      {
+       "text": "1/4"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3",
+     "img": "3/4"
+    },
+    {
+     "id": "ch-4",
+     "type": "choice",
+     "prompt": "2/5 ÷ 3/4 = ?",
+     "choices": [
+      {
+       "text": "8/15"
+      },
+      {
+       "text": "6/20"
+      },
+      {
+       "text": "15/8"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-4.mp3",
+     "img": "2/5 ÷ 3/4"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A garden bed is 3/4 m long and 2/3 m wide.",
+    "vi": "Một luống rau dài 3/4 m, rộng 2/3 m.",
+    "img": "🥬 3/4 m × 2/3 m",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "What is the area of the garden bed?",
+     "choices": [
+      {
+       "text": "1/2 m²"
+      },
+      {
+       "text": "5/7 m²"
+      },
+      {
+       "text": "17/12 m²"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "1/2 × 1/3 = 1/6",
+     "say": "One half times one third is one sixth.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "1 half times 1 third is 1 sixth",
+      "one half times one third equals one sixth"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🔄 ✖️",
+     "say": "Flip the second fraction and multiply.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "flip and multiply"
+     ]
+    }
+   ]
+  }
+ ]
+}

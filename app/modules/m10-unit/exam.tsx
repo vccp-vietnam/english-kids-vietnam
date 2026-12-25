@@ -19,13 +19,14 @@ export const EXAMS = ['g2-1', 'g2-2', 'g2-3', 'g2-4', 'g3-1', 'g3-2', 'g3-3', 'g
 export const examId = (g: Grade, k: number) => `${g}-test${k}`;
 
 interface Part { key: string; icon: string; title: string; vi: string; activities: Activity[] }
-export interface Exam { id: string; units: string; parts: Part[] }
+/** Đề tiếng Anh có `units`; đề Toán có `title`, `titleVi` và strand C. */
+export interface Exam { id: string; units?: string; title?: string; titleVi?: string; strand?: 'B' | 'C'; parts: Part[] }
 export interface PartScore { right: number; total: number }
 
 export const partScore = (results: ActivityResult[], total: number): PartScore => ({ right: results.filter((r) => r.firstTry).length, total });
 export const starsOf = (s: PartScore): 1 | 2 | 3 => { const v = s.right / s.total; return v >= 0.8 ? 3 : v >= 0.6 ? 2 : 1; };
 
-export function ExamPlayer(p: { child: Child; grade: Grade; k: number; onExit: () => void }) {
+export function ExamPlayer(p: { child: Child; grade: Grade; k: number; packId?: string; onExit: () => void }) {
   const [exam, setExam] = useState<Exam | null>(null);
   const [err, setErr] = useState('');
   /** Phần đang làm (null = màn mở đầu hoặc bảng kết quả). */
@@ -41,11 +42,11 @@ export function ExamPlayer(p: { child: Child; grade: Grade; k: number; onExit: (
 
   useEffect(() => {
     listPacks().then(async (l) => {
-      const pack = l.find((x) => x.id === examId(p.grade, p.k));
+      const pack = l.find((x) => x.id === (p.packId ?? examId(p.grade, p.k)));
       if (!pack) throw new Error('chưa có đề');
       setExam(absolutize(await readJson<Exam>(pack, 'exam.json'), (m) => fileUrl(pack, m)));
     }).catch((e) => setErr(e.message));
-  }, [p.grade, p.k]);
+  }, [p.grade, p.k, p.packId]);
 
   if (err) return <div class="play"><p class="msg">Chưa tải được bài kiểm tra: {err}</p><button class="btn" onClick={p.onExit}>←</button></div>;
   if (!exam) return <div class="play"><p class="muted" style={{ textAlign: 'center' }}>Loading… 📝</p></div>;
@@ -62,11 +63,11 @@ export function ExamPlayer(p: { child: Child; grade: Grade; k: number; onExit: (
       const s = partScore(heard, part.activities.length - (results.length - heard.length));
       all[part.key] = s; kept.current[part.key] = results;
       setScores(all);
-      await saveStep(p.child.id, exam.id, 'B', part.key, s.right / s.total);
+      await saveStep(p.child.id, exam.id, exam.strand ?? 'B', part.key, s.right / s.total);
     }
     if (!redo && i + 1 < parts.length) return setAt(i + 1);
     const score = Object.values(all).reduce((a, x) => a + x.right / x.total, 0) / Object.values(all).length;
-    await finishLesson({ childId: p.child.id, lessonId: exam.id, strand: 'B', stars: score >= 0.8 ? 3 : score >= 0.6 ? 2 : 1, score, results: Object.values(kept.current).flat(), minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
+    await finishLesson({ childId: p.child.id, lessonId: exam.id, strand: exam.strand ?? 'B', stars: score >= 0.8 ? 3 : score >= 0.6 ? 2 : 1, score, results: Object.values(kept.current).flat(), minutes: Math.max(1, Math.round((Date.now() - t0.current) / 60000)) });
     t0.current = Date.now();
     setAt(null); setRedo(false); setDone(true);
   };
@@ -80,7 +81,7 @@ export function ExamPlayer(p: { child: Child; grade: Grade; k: number; onExit: (
   const weak = parts.filter((x) => scores[x.key] && starsOf(scores[x.key]) < 3).sort((a, b) => scores[a.key].right / scores[a.key].total - scores[b.key].right / scores[b.key].total)[0];
   return (
     <div class="play">
-      <div class="play-top"><button class="xbtn" aria-label="Quay lại" onClick={p.onExit}>←</button><h2 style={{ flex: 1, fontSize: '22px' }}>📝 {en ? 'Test · Units' : 'Kiểm tra Unit'} {exam.units}</h2></div>
+      <div class="play-top"><button class="xbtn" aria-label="Quay lại" onClick={p.onExit}>←</button><h2 style={{ flex: 1, fontSize: '22px' }}>📝 {exam.title ? (en ? exam.title : exam.titleVi) : <>{en ? 'Test · Units' : 'Kiểm tra Unit'} {exam.units}</>}</h2></div>
       <div class="glass" style={{ padding: '14px 16px', borderRadius: '22px' }}>
         {exam.parts.map((x) => (
           <div class="srow"><span>{x.icon} {x.title}{en ? '' : ` · ${x.vi}`}</span>
