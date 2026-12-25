@@ -1,5 +1,9 @@
 # Có gì mới
 
+## 25/12 — Trang chủ mới
+- Mở app thấy tranh thư viện trên cây đa, tên VietKids English, nút "Bắt đầu học" và chữ "Giới thiệu".
+- Màn chọn con bỏ các dòng chữ ở cuối; trang Giới thiệu gọn hơn, bỏ mục bản quyền dài, chỉ giữ một dòng bảo hộ sở hữu trí tuệ.
+
 ## 25/12 — Bỏ khăn quàng đỏ trên tranh
 - Rà các tranh bài học và truyện, bỏ khăn quàng đỏ ở cổ các bạn nhỏ trên 9 tranh (khăn mùa đông, nơ, áo đỏ giữ nguyên).
 
