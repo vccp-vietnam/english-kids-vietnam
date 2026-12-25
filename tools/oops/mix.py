@@ -27,28 +27,39 @@ def wer(a, b):
         for j, y in enumerate(b, 1): p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (x != y))
     return d[-1] / max(1, len(a))
 NAMES = {'bao', 'baos', 'bow', 'bows', 'vy', 'vee', 'v', 'khoa', 'kwah', 'quah', 'qua', 'ha', 'hah', 'ti', 'tee', 'tis', 'tees', 'mai', 'my', 'metres', 'meters'}
+def save(y, f, br):
+    r = np.clip(y, -1, 1).astype('<f4').tobytes()
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', 'alimiter=limit=0.9', '-b:a', br, f], input=r, check=True)
 if __name__ == '__main__':
+    OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
     S = {}
     for f in glob.glob('out/score-*.json'): S.update(json.load(open(f)))
     FORCE = json.load(open('out/pick.json')) if os.path.exists('out/pick.json') else {}
-    pick = {}; n = 0; out = [np.zeros(int(.3 * SR))]; marks = []
+    by = {}
+    for k, v in S.items():
+        if v['f0']: by.setdefault(k.split('-')[1], []).append(v['f0'])
+    MED = {k: float(np.median(v)) for k, v in by.items()}; MED['mai'] = 190  # giọng quen của từng người, để không câu nào lạc giọng
+    pick = {}; n = 0; out = [np.zeros(int(.3 * SR))]; pages = []
     for si, (title, ls) in enumerate(SCENES):
-        marks.append((title, sum(map(len, out)) / SR)); bits = []
+        bits = []; times = []
         for who, en, vi, ex, gap, sfx in ls:
-            c = sorted(k for k in S if k.startswith(f'{n:02d}-'))
+            c = sorted(k for k in S if k.startswith(f'{n:02d}-') and not (('Bao' in en or who == 'mai') and k[-5] in '012'))
             sc = {k: wer([w for w in norm(en) if w not in NAMES], [w for w in norm(S[k]['heard']) if w not in NAMES]) for k in c}
             if who == 'all':
+                c = [k for k in c if norm(S[k]['heard']) == ['oops']]; print(n, 'cả lớp:', c)
                 ws = [load('out/takes/' + k[:-4] + '.mp3') for k in c]; m = np.zeros(max(map(len, ws)) + 4000)
                 for j, w in enumerate(ws): m[j * 350:j * 350 + len(w)] += w * .45
                 a = m
             else:
-                best = FORCE.get(str(n)) or min(c, key=lambda k: (round(sc[k], 2), abs(S[k]['dur'] / max(.8, len(en.split()) * .36 + .3) - 1) > .6, -S[k]['var']))
+                best = FORCE.get(str(n)) or min(c, key=lambda k: (round(sc[k], 2), S[k]['dur'] < .5, S[k]['f0'] > 0 and abs(np.log2(S[k]['f0'] / MED[who])) > .3, abs(S[k]['dur'] / max(.8, len(en.split()) * .36 + .3) - 1) > .6, -S[k]['var']))
                 pick[n] = best; a = load('out/takes/' + best[:-4] + '.mp3')
                 print(n, who, best, f"sai {sc[best]:.2f} dài {S[best]['dur']} giọng {S[best]['f0']:.0f}Hz ±{S[best]['var']:.1f}", '| nghe:', S[best]['heard'] if sc[best] else 'đúng')
+            t0 = sum(map(len, bits)) / SR
             bits += [a, np.zeros(int(gap * .35 * SR) if sfx else int(gap * SR))]
             if sfx: bits += [fx(sfx), np.zeros(int(gap * SR))]
-            n += 1
-        out += bits + [np.zeros(int(.7 * SR))]
-    y = np.concatenate(out); y = np.clip(y, -1, 1); (y * 32767).astype('<i2').tofile('/tmp/ep.raw')
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '/tmp/ep.raw', '-af', 'loudnorm=I=-16:TP=-1.5', '-ar', str(SR), '-b:a', sys.argv[2], sys.argv[1]], check=True)
-    print('dài', round(len(y) / SR), 'giây', marks)
+            times.append(round(t0, 2)); n += 1
+        page = np.concatenate(bits + [np.zeros(int(.5 * SR))]); out.append(page); pages.append(dict(title=title, t=times, lines=[l[:3] for l in ls]))
+        save(page, f'{OUT}/a{si + 1}.mp3', '32k')
+    json.dump(pages, open(f'{OUT}/pages.json', 'w'), ensure_ascii=False)
+    y = np.concatenate(out); save(y, f'{OUT}/tap-1.mp3', '64k')
+    print('dài', round(len(y) / SR), 'giây')

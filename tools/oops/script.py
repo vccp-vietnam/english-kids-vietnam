@@ -58,7 +58,7 @@ SCENES = [
 ]
 # Lời đọc: tên Việt viết theo âm Mỹ cho máy đọc đúng
 SAY = [('Miss Mai', 'Miss My'), ("Khoa", 'Kwah'), ('Vy', 'Vee'), ("Ti's", "Tee's"), ('Ti ', 'Tee '), ('Ha is', 'Hah is'), ('Ha says', 'Hah says'), ('3B', 'three B'),
-       ('Um...', 'Ummm...'), ('Eeew!', 'Ewwww!'), ('?!', '?')]
+       ('Um...', 'Um,'), ('Eeew!', 'Ewwww!'), ('?!', '?')]
 LINES = [(si, *l) for si, (_, ls) in enumerate(SCENES) for l in ls]
 def say(t):
     for a, b in SAY: t = t.replace(a, b)
