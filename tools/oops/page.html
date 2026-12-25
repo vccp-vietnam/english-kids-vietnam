@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Oops Class, tập 1</title>
+<meta name="claude:search" content="A picture-book reader for one episode of The Oops Class, a funny school story in English for primary children. Swipe through full-width watercolor pages, press play to hear it read with character voices, and tap a sentence for its Vietnamese meaning.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff6dc,#15243b);--ink:light-dark(#22304a,#fbf1d8);--soft:light-dark(#5c6478,#b9c3d6);--hit:light-dark(#ffd95e,#8a5a00);--red:#d8402f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 20px/1.4 'Baloo 2',system-ui,sans-serif;overflow-x:clip}
+#book{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+#book::-webkit-scrollbar{display:none}
+.l{scroll-margin:20px 0 110px}
+section{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;padding-bottom:112px}
+section>img{display:block;width:100%;max-width:1000px;aspect-ratio:4/3;max-height:74vh;object-fit:cover;margin:auto}
+.t{max-width:720px;margin:auto;padding:14px 18px}
+h1{font-size:clamp(38px,11vw,64px);line-height:1;font-weight:800;margin:6px 0}
+h2{font-size:26px;line-height:1.1;font-weight:800;margin:4px 0 8px}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.l{display:block;width:100%;text-align:left;padding:5px 10px;min-height:44px;border-radius:12px}
+.l b{font-weight:800;color:light-dark(#b3301f,#ffb3a3)}
+.l i{display:none;font-style:normal;font-size:17px;color:var(--soft)}
+.l.vi i{display:block}.l.on{background:var(--hit)}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.who div{text-align:center;font-size:16px;line-height:1.25}.who img{width:100%;border-radius:16px;display:block}.who b{display:block;font-size:20px;font-weight:800}
+small{font-size:15px;color:var(--soft)}
+nav{position:fixed;inset:auto 0 0;display:flex;gap:12px;justify-content:center;align-items:center;padding:12px;background:var(--bg)}
+nav button{min-width:56px;height:56px;border-radius:28px;background:light-dark(#22304a,#fbf1d8);color:var(--bg);font-weight:800;font-size:22px}
+#play{background:var(--red);color:#fff;padding:0 26px}#n{min-width:52px;text-align:center;font-size:17px}
+</style></head><body>
+<main id="book"></main>
+<nav><button id="prev" aria-label="Previous page">‹</button><button id="play">Play</button><button id="next" aria-label="Next page">›</button><span id="n"></span></nav>
+<audio id="au" preload="auto"></audio>
+<script>{
+const P=/*PAGES*/[];
+const NAME={bao:'Bao',vy:'Vy',khoa:'Khoa',ha:'Ha',ti:'Ti',emma:'Emma',mai:'Miss Mai',dad:'Dad',all:'Everyone'};
+const KIDS=[['bao','always forgets'],['vy','neat and tidy'],['khoa','loves science'],['ha','shy, draws well'],['ti','the class clown'],['emma','new, from Canada']];
+const $=i=>document.getElementById(i),book=$('book'),au=$('au');
+book.innerHTML=`<section><img src="p0.webp" alt="Six friends of Class 3B in the schoolyard"><div class="t"><h1>The Oops Class</h1><h2>Episode 1: The Wrong Bag</h2><small>Tap a sentence to see it in Vietnamese.</small><div class="who">${KIDS.map(([k,d])=>`<div><img src="k-${k}.webp" alt=""><b>${NAME[k]}</b>${d}</div>`).join('')}</div></div></section>`
++P.map((p,i)=>`<section><img src="p${i+1}.webp" alt="${p.title}"><div class="t"><h2>${p.title}</h2>${p.lines.map(([w,en,vi])=>`<button class="l">${w=='nar'?'':`<b>${NAME[w]}:</b> `}${en}<i lang="vi">${vi}</i></button>`).join('')}${i==P.length-1?'<small>© VietKids English</small>':''}</div></section>`).join('');
+const S=[...book.children];let cur=0,on=false;
+const lines=i=>[...S[i].querySelectorAll('.l')];
+const clear=()=>book.querySelectorAll('.on').forEach(e=>e.classList.remove('on'));
+function show(){ $('n').textContent=cur?`${cur} / ${P.length}`:''; $('play').textContent=on?'Pause':'Play'; $('prev').disabled=!cur }
+function start(i){ if(!i)i=1; if(i!=cur)go(i); if(au.dataset.p!=i){au.src=`a${i}.mp3`;au.dataset.p=i} on=true; au.play().catch(()=>{on=false;show()}); show() }
+function stop(){on=false;au.pause();show()}
+function go(i){ i=Math.max(0,Math.min(P.length,i)); cur=i; S[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest',inline:'start'}); scrollTo(0,0); show() }
+$('play').onclick=()=>on?stop():start(cur);
+$('next').onclick=()=>on&&cur<P.length?start(cur+1):go(cur+1);
+$('prev').onclick=()=>on&&cur>1?start(cur-1):(stop(),go(cur-1));
+addEventListener('keydown',e=>{if(e.key=='ArrowRight')$('next').click();if(e.key=='ArrowLeft')$('prev').click()});
+book.addEventListener('click',e=>e.target.closest('.l')?.classList.toggle('vi'));
+au.ontimeupdate=()=>{const i=+au.dataset.p,t=P[i-1].t;let k=0;t.forEach((x,j)=>{if(au.currentTime>=x-.05)k=j});const L=lines(i);if(!L[k].classList.contains('on')){clear();L[k].classList.add('on');if(on)L[k].scrollIntoView({block:'nearest',inline:'nearest',behavior:'smooth'})}};
+au.onended=()=>{clear();cur<P.length?start(cur+1):stop()};
+let T;book.addEventListener('scroll',()=>{clearTimeout(T);T=setTimeout(()=>{const i=Math.round(book.scrollLeft/book.clientWidth);if(i!=cur){cur=i;if(on)i?start(i):stop();show();scrollTo(0,0)}},140)});
+show();
+}</script></body></html>
