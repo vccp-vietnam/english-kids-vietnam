@@ -27,7 +27,7 @@ def wer(a, b):
         p, d[0] = d[0], i
         for j, y in enumerate(b, 1): p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (x != y))
     return d[-1] / max(1, len(a))
-NAMES = {'bao', 'baos', 'bow', 'bows', 'vy', 'vee', 'v', 'khoa', 'kwah', 'quah', 'qua', 'ha', 'hah', 'ti', 'tee', 'tis', 'tees', 'mai', 'my', 'metres', 'meters'}
+NAMES = {'minh', 'min', 'mins', 'men', 'nam', 'nams', 'nahm', 'nom', 'noms', 'bao', 'bow', 'ngoc', 'nawk', 'knock', 'nock', 'hai', 'high', 'hi', 'anh', 'ahn', 'an', 'on', 'khoa', 'kwah', 'quah', 'qua', 'ti', 'tee', 'tis', 'tees', 't', 'ts', 'mai', 'my', 'metres', 'meters'}
 def save(y, f, br):
     r = np.clip(y, -1, 1).astype('<f4').tobytes()
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', 'alimiter=limit=0.9', '-b:a', br, f], input=r, check=True)
@@ -44,7 +44,7 @@ if __name__ == '__main__':
     for si, (title, ls) in enumerate(SCENES):
         bits = []; times = []
         for who, en, vi, ex, gap, sfx in ls:
-            c = sorted(k for k in S if k.startswith(f'{n:02d}-') and not (('Bao' in en or who == 'mai') and k[-5] in '012'))
+            c = sorted(k for k in S if k.startswith(f'{n:02d}-'))
             sc = {k: wer([w for w in norm(en) if w not in NAMES], [w for w in norm(S[k]['heard']) if w not in NAMES]) for k in c}
             if who == 'all':
                 c = [k for k in c if norm(S[k]['heard']) == ['oops']]; print(n, 'cả lớp:', c)
@@ -55,7 +55,7 @@ if __name__ == '__main__':
                 best = FORCE.get(str(n)) or min(c, key=lambda k: (round(sc[k], 2), S[k]['dur'] < .5, S[k]['f0'] > 0 and abs(np.log2(S[k]['f0'] / MED[who])) > .3, abs(S[k]['dur'] / max(.8, len(en.split()) * .36 + .3) - 1) > .6, -S[k]['var']))
                 pick[n] = best; a = load('out/takes/' + best[:-4] + '.mp3')
                 f = S[best]['f0']
-                if who in ('bao', 'ti', 'khoa') and 0 < f < .8 * MED[who]: a = shift(a, min(1.4, MED[who] / f))   # câu lỡ đọc trầm: nâng về giọng quen
+                if who in ('nam', 'ti', 'khoa') and 0 < f < .8 * MED[who]: a = shift(a, min(1.4, MED[who] / f))   # câu lỡ đọc trầm: nâng về giọng quen
                 print(n, who, best, f"sai {sc[best]:.2f} dài {S[best]['dur']} giọng {S[best]['f0']:.0f}Hz ±{S[best]['var']:.1f}", '| nghe:', S[best]['heard'] if sc[best] else 'đúng')
             t0 = sum(map(len, bits)) / SR
             bits += [a, np.zeros(int(gap * .35 * SR) if sfx else int(gap * SR))]
