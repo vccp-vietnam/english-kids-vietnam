@@ -4,7 +4,7 @@ from PIL import Image
 U = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CLOUDFLARE_ACCOUNT_ID'].strip()}/ai/run/@cf/black-forest-labs/flux-2-klein-4b"
 H = {'Authorization': 'Bearer ' + os.environ['CLOUDFLARE_API_TOKEN'].strip()}
 P = json.load(open('art.json')); os.makedirs('out/art', exist_ok=True)
-for p in P['pics']:
+for p in [dict(q, id=q['id'] + ('' if q.get('n', 1) == 1 else f'-{v}')) for q in P['pics'] for v in range(q.get('n', 1))]:
     path = f"out/art/{p['id']}.webp"
     if os.path.exists(path): continue
     files = {'prompt': (None, P['style'] + ' ' + p['prompt']), 'width': (None, str(p.get('w', 1024))), 'height': (None, str(p.get('h', 1024)))}

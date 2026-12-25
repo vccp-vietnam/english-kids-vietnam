@@ -1,11 +1,148 @@
-{"style": "Children's picture book illustration, soft watercolor and ink, warm light, gentle colors, funny and expressive. No writing anywhere.",
+{
+ "style": "Children's picture book illustration, soft watercolor and ink, warm light, gentle colors, funny and expressive. No writing anywhere.",
  "pics": [
- {"id": "bao", "prompt": "Full body character portrait on plain cream background: Bao, a nine-year-old Vietnamese boy, messy black hair sticking up, one shirt button in the wrong hole, white school shirt, red scarf, navy shorts, round cheeks, big embarrassed grin, scratching his head, one shoelace untied."},
- {"id": "vy", "prompt": "Full body character portrait on plain cream background: Vy, a nine-year-old Vietnamese girl, very neat black hair in two tight braids with yellow ribbons, perfectly ironed white school shirt, red scarf, navy skirt, hands on hips, one eyebrow raised, a neat row of pencils in her shirt pocket."},
- {"id": "khoa", "prompt": "Full body character portrait on plain cream background: Khoa, a nine-year-old Vietnamese boy, short black hair, large round glasses, white school shirt, red scarf, navy shorts, excited open mouth, holding up a magnifying glass, a small green leaf stuck in his hair."},
- {"id": "ha", "prompt": "Full body character portrait on plain cream background: Ha, a small shy nine-year-old Vietnamese girl, chin-length black bob with long fringe and a small blue hair clip, white school shirt, red scarf, navy skirt, hugging a purple sketchbook to her chest, shy little smile, paint spots on her fingers."},
- {"id": "ti", "prompt": "Full body character portrait on plain cream background: Ti, a short chubby nine-year-old Vietnamese boy, buzz cut black hair, green baseball cap worn sideways, white school shirt, red scarf, navy shorts, missing front tooth, laughing loudly with tongue out, striped socks."},
- {"id": "emma", "prompt": "Full body character portrait on plain cream background: Emma, a tall nine-year-old Canadian girl, curly orange hair in a ponytail, freckles, green eyes, white school shirt, red scarf, navy skirt, waving happily, curious wide eyes, orange backpack."},
- {"id": "scene-wrench", "w": 1024, "h": 768, "refs": ["bao", "ti", "vy"], "prompt": "In a sunny Vietnamese primary school classroom, the messy-haired boy from image 0 stands at his wooden desk holding up one huge steel wrench with a puzzled face, an open black bag on the desk. The boy with the green cap from image 1 laughs and points. The girl with two braids from image 2 looks shocked, hands on her cheeks. Exactly three children. Keep each child's hair, face and clothes the same as the reference images."},
- {"id": "scene-hat", "w": 1024, "h": 768, "refs": ["emma", "ha", "bao"], "prompt": "In a sunny Vietnamese primary school classroom, the orange-haired girl from image 0 proudly wears a red rubber toilet plunger upside on top of her head like a hat, its wooden stick pointing up. The small girl with black bob hair and purple sketchbook from image 1 whispers with a worried face. The messy-haired boy from image 2 covers his mouth. Exactly three children. Keep each child's hair, face and clothes the same as the reference images."}
- ]}
+  {
+   "id": "bao",
+   "prompt": "Full body character portrait on plain cream background, head to shoes visible: Bao, a nine-year-old Vietnamese boy, messy black hair sticking up in all directions, white school shirt with buttons done up wrong, red neckerchief, navy shorts, blue sneakers with one shoelace untied, big embarrassed grin showing teeth, scratching his head."
+  },
+  {
+   "id": "vy",
+   "prompt": "Full body character portrait on plain cream background, whole body small in the frame, head to shoes visible: Vy, a nine-year-old Vietnamese girl, very neat black hair in two tight braids with yellow ribbons, white school shirt, red neckerchief, navy skirt, white socks, black shoes, hands on hips, one eyebrow raised, colored pencils in her shirt pocket."
+  },
+  {
+   "id": "khoa",
+   "prompt": "Full body character portrait on plain cream background: Khoa, a nine-year-old Vietnamese boy, short black hair, large round glasses, white school shirt, red scarf, navy shorts, excited open mouth, holding up a magnifying glass, a small green leaf stuck in his hair."
+  },
+  {
+   "id": "ha",
+   "prompt": "Full body character portrait on plain cream background: Ha, a small shy nine-year-old Vietnamese girl, chin-length black bob with long fringe and a small blue hair clip, white school shirt, red scarf, navy skirt, hugging a purple sketchbook to her chest, shy little smile, paint spots on her fingers."
+  },
+  {
+   "id": "ti",
+   "prompt": "Full body character portrait on plain cream background: Ti, a short chubby nine-year-old Vietnamese boy, buzz cut black hair, green baseball cap worn sideways, white school shirt, red scarf, navy shorts, missing front tooth, laughing loudly with tongue out, striped socks."
+  },
+  {
+   "id": "emma",
+   "prompt": "Full body character portrait on plain cream background, head to shoes visible: Emma, a tall nine-year-old Canadian girl, curly orange hair in two bunches, freckles, green eyes, white short-sleeved school shirt, small red neckerchief tied in a knot at the collar, navy skirt, white socks, brown shoes, orange backpack, waving happily."
+  },
+  {
+   "id": "dad",
+   "refs": [],
+   "prompt": "Full body character portrait on plain cream background: a kind funny Vietnamese father, about 38, a plumber, short black hair, small moustache, blue work overalls, grey T-shirt, rubber boots, surprised round eyes.",
+   "n": 1
+  },
+  {
+   "id": "mai",
+   "refs": [],
+   "prompt": "Full body character portrait on plain cream background: Miss Mai, a kind young Vietnamese primary school teacher, long black hair in a low ponytail, light pink ao dai with white trousers, gentle worried smile.",
+   "n": 1
+  },
+  {
+   "id": "p0",
+   "refs": [
+    "bao",
+    "ti",
+    "emma",
+    "khoa"
+   ],
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. Six children tumble happily out of a yellow school doorway: in front the messy-haired boy from image 0 hugs a huge black bag full of tools; around him the boy with the green cap from image 1 laughing, the orange-haired girl from image 2, the boy with round glasses from image 3, a girl with two black braids, and a small girl with a black bob hugging a purple sketchbook. Papers and pencils fly in the air. Exactly six children.",
+   "n": 3,
+   "w": 1152,
+   "h": 864
+  },
+  {
+   "id": "p1",
+   "refs": [
+    "bao"
+   ],
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. Early morning in a small cosy Vietnamese house. The messy-haired boy from image 0 dashes out of the front door in a great hurry, a piece of bread in his mouth, dragging a big heavy black bag. A second, smaller black bag still stands on the floor by the door. Only one child.",
+   "n": 3,
+   "w": 1152,
+   "h": 864
+  },
+  {
+   "id": "p2",
+   "refs": [
+    "vy",
+    "khoa",
+    "ha",
+    "ti"
+   ],
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. A sunny Vietnamese primary school classroom with wooden desks, big windows and green trees outside. The girl with two braids from image 0 carefully lines up colored pencils on her desk. The boy with round glasses from image 1 talks to a tiny ant through his magnifying glass. The small girl with the black bob from image 2 draws quietly in a sketchbook. The boy with the green cap from image 3 pulls a silly face. Exactly four children.",
+   "n": 3,
+   "w": 1152,
+   "h": 864
+  },
+  {
+   "id": "p3",
+   "refs": [
+    "bao",
+    "ti",
+    "vy"
+   ],
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. A sunny Vietnamese primary school classroom with wooden desks, big windows and green trees outside. The messy-haired boy from image 0 stands behind his desk lifting one enormous shiny steel wrench out of an open black bag with both hands, puzzled face. The boy with the green cap from image 1 laughs and points. The girl with two braids from image 2 is shocked, hands on her cheeks. Exactly three children.",
+   "n": 3,
+   "w": 1152,
+   "h": 864
+  },
+  {
+   "id": "p4",
+   "refs": [
+    "bao",
+    "khoa",
+    "ti"
+   ],
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. A sunny Vietnamese primary school classroom with wooden desks, big windows and green trees outside. A very long yellow metal measuring tape stretches wildly through the whole room in big curves and out of the open door. The messy-haired boy from image 0 holds its small case. The boy with round glasses from image 1 throws his arms up in joy. The green cap flies through the air off the head of the boy from image 2, who jumps to catch it. Exactly three children.",
+   "n": 3,
+   "w": 1152,
+   "h": 864
+  },
+  {
+   "id": "p5",
+   "refs": [
+    "emma",
+    "ha",
+    "bao"
+   ],
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. A sunny Vietnamese primary school classroom with wooden desks, big windows and green trees outside. The tall orange-haired girl from image 0 stands in the middle, proudly balancing a toilet plunger on her head like a hat: the red rubber cup sits on her hair and the wooden stick points straight up. To the left the small girl with the black bob from image 1 whispers behind her hand, no hat. To the right the messy-haired boy from image 2 covers his mouth in horror, no hat. Exactly three children, only one plunger.",
+   "n": 3,
+   "w": 1152,
+   "h": 864
+  },
+  {
+   "id": "p6",
+   "refs": [
+    "dad"
+   ],
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. A flooded Vietnamese kitchen, water spraying from a pipe under the sink. The father in blue overalls from image 0 kneels in the water, staring in despair at one old brown-spotted banana in his hand. Beside him an open small black school bag with a green dinosaur lunch box. Only one person.",
+   "n": 3,
+   "w": 1152,
+   "h": 864
+  },
+  {
+   "id": "p7",
+   "refs": [
+    "bao",
+    "ti",
+    "khoa"
+   ],
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. In the corner of a sunny Vietnamese primary school classroom with wooden desks, big windows and green trees outside, a white sink overflows. The messy-haired boy from image 0 stands on a stool, heroically pulling up a red rubber plunger with a wooden stick. A big splash of water bursts up and one wet striped sock flies high through the air. The boy with the green cap from image 1 points at the sock, amazed. The boy with round glasses from image 2 cheers. Exactly three children.",
+   "n": 3,
+   "w": 1152,
+   "h": 864
+  },
+  {
+   "id": "p8",
+   "refs": [
+    "bao",
+    "vy",
+    "ti",
+    "emma"
+   ],
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. In a sunny Vietnamese schoolyard with a big red flame tree, the messy-haired boy from image 0 looks down in surprise at his own feet: on one foot a small blue sneaker, on the other foot one gigantic black rubber boot, far too big. The girl with two braids from image 1 points down at his feet. The boy with the green cap from image 2 and the orange-haired girl from image 3 laugh. Exactly four children.",
+   "n": 3,
+   "w": 1152,
+   "h": 864
+  }
+ ]
+}
