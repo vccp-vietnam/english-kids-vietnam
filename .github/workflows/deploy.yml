@@ -1,4 +1,4 @@
-# Tự build và đăng: nhánh main → bản chính (/), nhánh staging → bản thử (/beta/).
+# Tự build và đăng: nhánh main → bản chính (/), nhánh staging → bản thử (/beta/) khi BAN_THU là 'bat'.
 # Thử tự động hỏng thì không đăng.
 name: Đăng lên GitHub Pages
 
@@ -6,6 +6,9 @@ on:
   push:
     branches: [main, staging]
   workflow_dispatch:
+
+env:
+  BAN_THU: 'tat' # 'bat' = đăng bản thử; 'tat' = /beta/ chỉ còn trang chỉ sang bản chính (dành chỗ cho Thư viện)
 
 permissions:
   contents: read
@@ -39,7 +42,7 @@ jobs:
         run: |
           REPO="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           git clone --depth 1 --branch main "$REPO" main
-          git clone --depth 1 --branch staging "$REPO" staging || echo "Chưa có nhánh staging"
+          if [ "$BAN_THU" = bat ]; then git clone --depth 1 --branch staging "$REPO" staging; fi || echo "Chưa có nhánh staging"
       - name: Thử và build hai bản
         env:
           NAME: ${{ github.event.repository.name }}
@@ -57,6 +60,8 @@ jobs:
           if [ -d staging ]; then
             build staging "/$NAME/beta/"
             mkdir -p site/beta && cp -r staging/dist/. site/beta/
+          else
+            mkdir -p site/beta && cp main/tools/beta-tat.html site/beta/index.html
           fi
           # Gói nội dung ở /beta/ y hệt bản chính thì dùng chung, không chép lại (giữ trang dưới 1 GB).
           if [ -f staging/tools/dedupe-beta.mjs ]; then node staging/tools/dedupe-beta.mjs site; fi
