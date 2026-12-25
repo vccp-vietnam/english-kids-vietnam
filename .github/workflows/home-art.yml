@@ -1,0 +1,25 @@
+# Vẽ thử tranh trang chủ. Chỉ chạy trên nhánh mẫu, không đăng lên app.
+name: Mẫu tranh trang chủ
+on:
+  push:
+    branches: ['claude/project-thread-4x3f10']
+    paths: ['tools/home/art.*', '.github/workflows/home-art.yml']
+permissions:
+  contents: write
+jobs:
+  art:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - run: pip install -q pillow requests
+      - env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || secrets.CLOUDFLARE_TOKEN_ID }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        working-directory: tools/home
+        run: python art.py
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add tools/home/out
+          git commit -m "Tranh mẫu trang chủ" && git push
