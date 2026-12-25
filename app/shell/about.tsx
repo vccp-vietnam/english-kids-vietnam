@@ -22,7 +22,7 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
         {school && (
           <section class="bk-card about-school">
             <img src={school.logo} alt="" width={150} height={150} />
-            <p>Bản dành tặng thầy và trò<br /><b>{school.name}</b></p>
+            <p>Mến tặng Thầy và Trò<br /><b>{school.name}</b></p>
             <img src={school.art} alt="Tranh cô giáo đọc sách cho các bạn nhỏ" width={300} />
           </section>
         )}
