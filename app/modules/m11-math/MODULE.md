@@ -37,5 +37,5 @@ Tạo gói `content/math/m-<cấp>-<tên>/` (pack.json có `region`, lesson.json
 ## Nội dung đầy đủ (13/12)
 Đủ 69 chủ đề (63 bài mới). Sinh từ `tools/gen/math/<lớp>.txt` bằng `python3 tools/gen/math.py` (ghi `content/math/m-*` + `packs.gen.ts`, tự gắn vào `CURRICULUM` theo tên chủ đề). Câu máy đọc tự đổi dấu toán, phân số, đơn vị thành chữ.
 
-## Bài kiểm tra Toán (mẫu lớp 4)
+## Bài kiểm tra Toán (lớp 1–5)
 Soạn ở `tools/gen/math-test/<lớp>.txt`, `math.py` sinh `content/math/m-<lớp>-test1/` (`exam.json`, `pack.json`). Chạy bằng `ExamPlayer` của M10 (đường dẫn `#/math-test/<lớp>`, lưu strand C). Thêm lớp thì ghi vào `MATH_TESTS`.

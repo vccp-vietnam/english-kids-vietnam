@@ -1,0 +1,305 @@
+{
+ "id": "m-g2-add-sub-1000",
+ "strand": "C",
+ "grade": "g2",
+ "title": "Adding and subtracting within 1000",
+ "titleVi": "Cộng, trừ trong phạm vi 1000",
+ "emoji": "🧮",
+ "region": "clock-tower-town",
+ "words": [
+  {
+   "word": "hundreds",
+   "vi": "hàng trăm",
+   "img": "🟦",
+   "audio": "audio/w-hundreds.mp3"
+  },
+  {
+   "word": "tens",
+   "vi": "hàng chục",
+   "img": "🟩",
+   "audio": "audio/w-tens.mp3"
+  },
+  {
+   "word": "ones",
+   "vi": "hàng đơn vị",
+   "img": "🟨",
+   "audio": "audio/w-ones.mp3"
+  },
+  {
+   "word": "add",
+   "vi": "cộng",
+   "img": "➕",
+   "audio": "audio/w-add.mp3"
+  },
+  {
+   "word": "subtract",
+   "vi": "trừ",
+   "img": "➖",
+   "audio": "audio/w-subtract.mp3"
+  }
+ ],
+ "patterns": [
+  "___ plus ___ is ___.",
+  "___ minus ___ is ___."
+ ],
+ "review": "Cộng, trừ số trang của hai quyển sách cùng con, bắt đầu từ hàng đơn vị.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Ones and ones, we line them up!",
+     "Tens and tens, we add them up!",
+     "Hundreds, hundreds, one, two, three!",
+     "Big big numbers, easy for me!"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "hundreds",
+     "vi": "hàng trăm",
+     "img": "🟦",
+     "audio": "audio/w-hundreds.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "tens",
+     "vi": "hàng chục",
+     "img": "🟩",
+     "audio": "audio/w-tens.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "ones",
+     "vi": "hàng đơn vị",
+     "img": "🟨",
+     "audio": "audio/w-ones.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "add",
+     "vi": "cộng",
+     "img": "➕",
+     "audio": "audio/w-add.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "subtract",
+     "vi": "trừ",
+     "img": "➖",
+     "audio": "audio/w-subtract.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "➕"
+       },
+       "right": "add"
+      },
+      {
+       "left": {
+        "text": "➖"
+       },
+       "right": "subtract"
+      },
+      {
+       "left": {
+        "text": "100"
+       },
+       "right": "one hundred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "What's 245 plus 132?",
+     "vi": "245 cộng 132 bằng bao nhiêu?",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Add the ones, then the tens, then the hundreds. It's 377.",
+     "vi": "Cộng đơn vị, rồi chục, rồi trăm. Được 377.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And 563 minus 128?",
+     "vi": "Còn 563 trừ 128?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's 435. Regroup one ten first!",
+     "vi": "Được 435. Đổi một chục ra đơn vị trước nhé!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Make the sentence.",
+     "promptVi": "Xếp thành câu.",
+     "words": [
+      "Add",
+      "the",
+      "ones",
+      "first."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "300 + 400",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Three hundred plus four hundred is ___ hundred.",
+     "choices": [
+      "seven",
+      "one"
+     ],
+     "answer": 0,
+     "audio": "audio/q-fi-1.mp3",
+     "img": "300 + 400 = 700"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "245 plus 132 equals…",
+     "answer": 377,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "245 + 132 = ?"
+    },
+    {
+     "id": "nu-2",
+     "type": "number",
+     "prompt": "586 minus 243 equals…",
+     "answer": 343,
+     "audio": "audio/q-nu-2.mp3",
+     "img": "586 − 243 = ?"
+    },
+    {
+     "id": "nu-3",
+     "type": "number",
+     "prompt": "367 plus 215 equals…",
+     "answer": 582,
+     "audio": "audio/q-nu-3.mp3",
+     "img": "367 + 215 = ?"
+    },
+    {
+     "id": "nu-4",
+     "type": "number",
+     "prompt": "563 minus 128 equals…",
+     "answer": 435,
+     "audio": "audio/q-nu-4.mp3",
+     "img": "563 − 128 = ?"
+    },
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "600 minus 200 equals…",
+     "choices": [
+      {
+       "text": "400"
+      },
+      {
+       "text": "800"
+      },
+      {
+       "text": "4"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "600 − 200 = ?"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "A library has 425 story books and 213 science books.",
+    "vi": "Thư viện có 425 quyển truyện và 213 quyển sách khoa học.",
+    "img": "📚 425 📘 213",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "number",
+     "prompt": "How many books are there in all?",
+     "answer": 638,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "300 + 400 = 700",
+     "say": "Three hundred plus four hundred is seven hundred.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "300 plus 400 is 700"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🟨",
+     "say": "Add the ones first.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "add the ones"
+     ]
+    }
+   ]
+  }
+ ]
+}

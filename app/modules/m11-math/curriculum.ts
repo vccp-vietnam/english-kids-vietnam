@@ -43,7 +43,7 @@ export const CURRICULUM: Record<Grade, Topic[]> = {
   ],
   g2: [
     T('numbers', 'Numbers to 1000', 'Các số đến 1000'), T('numbers', 'Odd and even', 'Số chẵn, số lẻ'),
-    T('calc', 'Adding and subtracting to 100 with regrouping', 'Cộng, trừ có nhớ trong phạm vi 100'), T('calc', 'Multiplication: 2 and 5', 'Phép nhân: bảng 2, bảng 5'), T('calc', 'Division: 2 and 5', 'Phép chia: bảng 2, bảng 5'),
+    T('calc', 'Adding and subtracting to 100 with regrouping', 'Cộng, trừ có nhớ trong phạm vi 100'), T('calc', 'Adding and subtracting within 1000', 'Cộng, trừ trong phạm vi 1000'), T('calc', 'Multiplication: 2 and 5', 'Phép nhân: bảng 2, bảng 5'), T('calc', 'Division: 2 and 5', 'Phép chia: bảng 2, bảng 5'),
     T('shapes', 'Lines, quadrilaterals', 'Đường thẳng, tứ giác'),
     T('measures', 'Kilograms and litres', 'Ki-lô-gam, lít'), T('measures', 'Metres and money', 'Mét, tiền Việt Nam'),
     T('time', 'Telling the time', 'Xem đồng hồ', 'm-g2-time'), T('time', 'Calendar', 'Lịch: ngày, tháng'),

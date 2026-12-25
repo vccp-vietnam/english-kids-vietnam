@@ -1,7 +1,11 @@
 # Có gì mới
 
-## Bản mẫu Toán (chưa lên bản thử, bản chính)
-- Lớp 4 thêm bài "Multiplying and dividing fractions" (nhân, chia phân số) và một bài kiểm tra Toán 15 câu.
+## 25/12 — Thêm phần Toán
+- Lớp 2 thêm bài cộng, trừ trong phạm vi 1000. Lớp 4 thêm bài nhân, chia phân số.
+- Lớp 1–5 có bài kiểm tra Toán, điểm ghi vào Sổ liên lạc.
+
+## 25/12 — App nhẹ hơn
+- Giọng đọc các câu dài được nén nhẹ, tải bài và truyện nhanh hơn. Từ đơn, cụm ngắn và phần Âm chữ giữ nguyên.
 
 ## 24/12 — Địa chỉ mới
 - App chuyển sang https://vietkids-english.github.io/english-kids-vietnam/ ; mã QR và link chia sẻ theo địa chỉ mới.

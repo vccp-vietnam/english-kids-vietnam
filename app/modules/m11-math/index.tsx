@@ -11,7 +11,7 @@ export * from './curriculum';
 export const M11_VERSION = 'm11-v0.2';
 
 /** Lớp đã có đề kiểm tra Toán (gói content/math/m-<lớp>-test1). */
-export const MATH_TESTS: Grade[] = ['g4'];
+export const MATH_TESTS: Grade[] = ['g1', 'g2', 'g3', 'g4', 'g5'];
 
 export interface Region { id: string; name: string; vi: string; grade: Grade; emoji: string; color: string; lessons: { pack: string; id: string; title: string; vi: string }[] }
 

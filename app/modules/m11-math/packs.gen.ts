@@ -36,7 +36,8 @@ export const MATH_PACKS: Record<string, Record<string, string>> = {
   "Metres and money": "m-g2-metres-money",
   "Calendar": "m-g2-calendar",
   "Paths and directions": "m-g2-paths",
-  "Tally charts": "m-g2-tally"
+  "Tally charts": "m-g2-tally",
+  "Adding and subtracting within 1000": "m-g2-add-sub-1000"
  },
  "g3": {
   "Numbers to 100 000": "m-g3-numbers-100000",

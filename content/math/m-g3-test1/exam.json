@@ -1,0 +1,196 @@
+{
+ "id": "m-g3-test1",
+ "grade": "g3",
+ "strand": "C",
+ "title": "Grade 3 Math Test",
+ "titleVi": "Kiểm tra Toán lớp 3",
+ "parts": [
+  {
+   "key": "numbers",
+   "icon": "🔢",
+   "title": "Numbers",
+   "vi": "Số và phép tính",
+   "activities": [
+    {
+     "id": "t-q1",
+     "prompt": "Which number is \"forty thousand and eighty\"?",
+     "audio": "audio/q1.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "40 800"
+      },
+      {
+       "text": "40 080"
+      },
+      {
+       "text": "4 080"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-q2",
+     "prompt": "What number is IX?",
+     "audio": "audio/q2.mp3",
+     "type": "number",
+     "answer": 9,
+     "img": "IX"
+    },
+    {
+     "id": "t-q3",
+     "prompt": "7 times 8 equals…",
+     "audio": "audio/q3.mp3",
+     "type": "number",
+     "answer": 56,
+     "img": "7 × 8 = ?"
+    },
+    {
+     "id": "t-q4",
+     "prompt": "54 divided by 6 equals…",
+     "audio": "audio/q4.mp3",
+     "type": "number",
+     "answer": 9,
+     "img": "54 ÷ 6 = ?"
+    },
+    {
+     "id": "t-q5",
+     "prompt": "213 times 3 equals…",
+     "audio": "audio/q5.mp3",
+     "type": "number",
+     "answer": 639,
+     "img": "213 × 3 = ?"
+    },
+    {
+     "id": "t-q6",
+     "prompt": "29 divided by 4 equals…",
+     "audio": "audio/q6.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "6 remainder 5"
+      },
+      {
+       "text": "7 remainder 1"
+      },
+      {
+       "text": "7 remainder 3"
+      }
+     ],
+     "answer": 1,
+     "img": "29 ÷ 4 = ?"
+    }
+   ]
+  },
+  {
+   "key": "measures",
+   "icon": "📐",
+   "title": "Shapes and measures",
+   "vi": "Hình và đo lường",
+   "activities": [
+    {
+     "id": "t-q7",
+     "prompt": "A square has sides of 9 cm. What is its perimeter (cm)?",
+     "audio": "audio/q7.mp3",
+     "type": "number",
+     "answer": 36,
+     "img": "🟥 9 cm"
+    },
+    {
+     "id": "t-q8",
+     "prompt": "A rectangle is 8 cm long and 5 cm wide. What is its area (cm²)?",
+     "audio": "audio/q8.mp3",
+     "type": "number",
+     "answer": 40,
+     "img": "▭ 8 × 5"
+    },
+    {
+     "id": "t-q9",
+     "prompt": "The radius of a circle is 4 cm. How long is the diameter (cm)?",
+     "audio": "audio/q9.mp3",
+     "type": "number",
+     "answer": 8,
+     "img": "⭕ r = 4 cm"
+    },
+    {
+     "id": "t-q10",
+     "prompt": "How many grams are in 2 kilograms?",
+     "audio": "audio/q10.mp3",
+     "type": "number",
+     "answer": 2000,
+     "img": "⚖️ 2 kg"
+    },
+    {
+     "id": "t-q11",
+     "prompt": "What time is it? 8:15",
+     "audio": "audio/q11.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "a quarter past eight"
+      },
+      {
+       "text": "half past eight"
+      },
+      {
+       "text": "a quarter to eight"
+      }
+     ],
+     "answer": 0,
+     "img": "8:15"
+    }
+   ]
+  },
+  {
+   "key": "problems",
+   "icon": "🧩",
+   "title": "Story problems",
+   "vi": "Toán có lời văn",
+   "activities": [
+    {
+     "id": "t-q12",
+     "prompt": "There are 6 boxes. Each box has 24 crayons. How many crayons are there?",
+     "audio": "audio/q12.mp3",
+     "type": "number",
+     "answer": 144,
+     "img": "🖍️"
+    },
+    {
+     "id": "t-q13",
+     "prompt": "Mai has 18 candies. She gives one third to her brother. How many candies does she give?",
+     "audio": "audio/q13.mp3",
+     "type": "number",
+     "answer": 6,
+     "img": "🍬"
+    },
+    {
+     "id": "t-q14",
+     "prompt": "A rope is 16 m long. How far is the midpoint from one end, in metres?",
+     "audio": "audio/q14.mp3",
+     "type": "number",
+     "answer": 8,
+     "img": "🪢 16 m"
+    },
+    {
+     "id": "t-q15",
+     "prompt": "A bag has only red balls. Picking a blue ball is…",
+     "audio": "audio/q15.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "certain"
+      },
+      {
+       "text": "possible"
+      },
+      {
+       "text": "impossible"
+      }
+     ],
+     "answer": 2,
+     "img": "🔴🔴🔴"
+    }
+   ]
+  }
+ ]
+}
