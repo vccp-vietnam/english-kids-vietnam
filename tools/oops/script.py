@@ -9,8 +9,8 @@ SCENES = [
   ('nam', "Bye, Dad!", "Con chào bố!", .8, .5, None),
   ('nar', "But there are two black bags in this house. One is Minh Nam's. And one is Dad's.", "Nhưng nhà này có hai chiếc cặp đen. Một chiếc của Minh Nam. Và một chiếc của bố.", .5, .9, None),
   ('nar', "Oops!", "Ối!", .8, .8, 'boing')]),
- ('Class 3B', [
-  ('nar', "This is Class 3B. Everyone calls it the Oops Class. You will soon see why.", "Đây là lớp 3B. Ai cũng gọi là Lớp học Ối Giời Ơi. Lát nữa bạn sẽ hiểu vì sao.", .5, .5, None),
+ ('Class 3A8', [
+  ('nar', "This is Class 3A8. Everyone calls it the Oops Class. You will soon see why.", "Đây là lớp 3A8. Ai cũng gọi là Lớp học Ối Giời Ơi. Lát nữa bạn sẽ hiểu vì sao.", .5, .5, None),
   ('nar', "Bao Ngoc puts her pencils in a neat line. Khoa is talking to an ant.", "Bảo Ngọc xếp bút chì thành hàng ngay ngắn. Khoa đang nói chuyện với một con kiến.", .5, .3, None),
   ('nar', "Hai Anh is drawing quietly. Ti is making a funny face. And Cherry is new. She is from Canada.", "Hải Anh lặng lẽ vẽ tranh. Tí đang làm mặt hề. Còn Cherry là bạn mới. Bạn đến từ Canada.", .5, .6, None)]),
  ('A very big pencil', [
@@ -58,7 +58,7 @@ SCENES = [
 ]
 # Lời đọc: tên Việt viết theo âm Mỹ cho máy đọc đúng
 SAY = [('Miss Mai', 'Miss My'), ('Minh Nam', 'Min Nahm'), ('Bao Ngoc', 'Bao Nawk'), ('Hai Anh', 'High Ahn'), ('Khoa', 'Kwah'), ("Ti's", "Tee's"), ('Ti ', 'Tee '),
-       ('3B', 'three B'), ('Um...', 'Um,'), ('Eeew!', 'Ewwww!'), ('?!', '?')]
+       ('3A8', 'three A eight'), ('Um...', 'Um,'), ('Eeew!', 'Ewwww!'), ('?!', '?')]
 LINES = [(si, *l) for si, (_, ls) in enumerate(SCENES) for l in ls]
 def say(t):
     for a, b in SAY: t = t.replace(a, b)

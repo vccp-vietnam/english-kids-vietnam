@@ -1,4 +1,4 @@
-"""Vẽ sáu bạn lớp 3B bằng FLUX.2 klein 4B (Cloudflare), rồi dùng chính hình đó làm mẫu để vẽ cảnh: giữ nhân vật giống nhau."""
+"""Vẽ sáu bạn lớp 3A8 bằng FLUX.2 klein 4B (Cloudflare), rồi dùng chính hình đó làm mẫu để vẽ cảnh: giữ nhân vật giống nhau."""
 import base64, io, json, os, sys, time, requests
 from PIL import Image
 U = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CLOUDFLARE_ACCOUNT_ID'].strip()}/ai/run/@cf/black-forest-labs/flux-2-klein-4b"
