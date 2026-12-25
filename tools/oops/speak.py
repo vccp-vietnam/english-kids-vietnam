@@ -6,7 +6,7 @@ si, sn = map(int, os.environ['SHARD'].split('/'))
 m = ChatterboxTTS.from_pretrained(device='cpu')
 os.makedirs('takes', exist_ok=True)
 for i, (_, who, en, vi, ex, *_r) in enumerate(LINES):
-    if i % sn != si or glob.glob(f'out/takes/{i:02d}-*'): continue
+    if (i % sn != si and str(i) not in os.environ.get('REDO', '').split()) or glob.glob(f'out/takes/{i:02d}-*'): continue
     for w in (['bao', 'vy', 'khoa', 'ti', 'emma', 'ha'] if who == 'all' else [who]):
         for t in range(1 if who == 'all' else 3):
             torch.manual_seed(100 * i + t)
