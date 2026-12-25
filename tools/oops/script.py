@@ -43,7 +43,7 @@ SCENES = [
   ('nar', "Back at school, there is a new problem. The classroom sink is full. The water is coming up!", "Ở trường lại có chuyện mới. Bồn rửa của lớp bị đầy. Nước đang dâng lên!", .7, .2, 'drip'),
   ('mai', "Oh dear! Who can help?", "Ôi trời! Ai giúp được đây?", .8, .5, None),
   ('nar', "Everyone looks at Bao. Bao looks at the funny hat.", "Cả lớp nhìn Bảo. Bảo nhìn cái mũ kỳ cục.", .5, .7, None),
-  ('bao', "I can! Push, pull! Push, pull! Push...", "Con ạ! Ấn, kéo! Ấn, kéo! Ấn...", .9, .1, 'pop'),
+  ('bao', "I can! Push, pull! Push, pull! Push...", "Con làm được ạ! Ấn, kéo! Ấn, kéo! Ấn...", .9, .1, 'pop'),
   ('nar', "The water goes down. And something wet flies out.", "Nước rút xuống. Và một thứ ướt sũng bay ra.", .6, .6, None),
   ('ti', "My sock! I looked for it all week!", "Tất của tớ! Tớ tìm nó cả tuần nay!", .9, .9, None)]),
  ('Oops, again', [
@@ -51,7 +51,7 @@ SCENES = [
   ('dad', "Bao! You have my bag!", "Bảo! Con cầm cặp của bố rồi!", .9, .3, None),
   ('bao', "Dad! You have my banana!", "Bố! Bố cầm chuối của con rồi!", .9, .9, None),
   ('nar', "On Tuesday, Bao checks his bag. Pencils? Yes. Ruler? Yes. Books? Yes.", "Thứ Ba, Bảo kiểm tra cặp. Bút chì? Có. Thước? Có. Sách? Có.", .5, .4, None),
-  ('bao', "Ha! No oops today!", "Ha! Hôm nay không ối gì hết!", .9, .5, None),
+  ('bao', "Ha! No oops today!", "Ha! Hôm nay không có \"ối\" nào nhé!", .9, .5, None),
   ('vy', "Um, Bao? Look at your feet.", "Ừm, Bảo ơi? Nhìn chân cậu kìa.", .6, .6, None),
   ('nar', "One shoe is small and blue. The other shoe is very, very big.", "Một chiếc giày nhỏ màu xanh. Chiếc kia thì rất, rất to.", .5, .8, None),
   ('all', "Oops!", "Ối!", .9, .6, 'boing')]),
