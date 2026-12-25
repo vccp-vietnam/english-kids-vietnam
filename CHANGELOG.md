@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 25/12 — Bỏ khăn quàng đỏ trên tranh
+- Rà các tranh bài học và truyện, bỏ khăn quàng đỏ ở cổ các bạn nhỏ trên 9 tranh (khăn mùa đông, nơ, áo đỏ giữ nguyên).
+
 ## 25/12 — Thêm phần Toán
 - Lớp 2 thêm bài cộng, trừ trong phạm vi 1000. Lớp 4 thêm bài nhân, chia phân số.
 - Lớp 1–5 có bài kiểm tra Toán, điểm ghi vào Sổ liên lạc.
