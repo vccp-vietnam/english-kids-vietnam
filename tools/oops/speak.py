@@ -3,7 +3,7 @@ import glob, os, sys, torch, torchaudio
 from chatterbox.tts import ChatterboxTTS
 from script import LINES, say
 si, sn = map(int, os.environ['SHARD'].split('/'))
-REDO = [6]  # câu có tên lớp 3A8
+REDO = [8, 19]  # câu có tên Vũ
 m = ChatterboxTTS.from_pretrained(device='cpu')
 os.makedirs('takes', exist_ok=True)
 for i, (_, who, en, vi, ex, *_r) in enumerate(LINES):

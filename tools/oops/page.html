@@ -34,7 +34,7 @@ nav button{min-width:56px;height:56px;border-radius:28px;background:light-dark(#
 <audio id="au" preload="auto"></audio>
 <script>{
 const P=/*PAGES*/[];
-const NAME={nam:'Minh Nam',ngoc:'Bao Ngoc',khoa:'Khoa',hai:'Hai Anh',ti:'Ti',cherry:'Cherry',mai:'Miss Mai',dad:'Dad',all:'Everyone'};
+const NAME={nam:'Minh Nam',ngoc:'Bao Ngoc',khoa:'Khoa',hai:'Hai Anh',ti:'Vu',cherry:'Cherry',mai:'Miss Mai',dad:'Dad',all:'Everyone'};
 const KIDS=[['nam','always forgets'],['ngoc','neat and tidy'],['khoa','loves science'],['hai','shy, draws well'],['ti','the class clown'],['cherry','new, from Canada']];
 const $=i=>document.getElementById(i),book=$('book'),au=$('au');
 book.innerHTML=`<section><img src="p0.webp" alt="Six friends of Class 3A8 in the schoolyard"><div class="t"><h1>The Oops Class</h1><h2>Episode 1: The Wrong Bag</h2><small>Tap a sentence to see it in Vietnamese.</small><div class="who">${KIDS.map(([k,d])=>`<div><img src="k-${k}.webp" alt=""><b>${NAME[k]}</b>${d}</div>`).join('')}</div></div></section>`

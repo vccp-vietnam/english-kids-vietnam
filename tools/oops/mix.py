@@ -27,7 +27,7 @@ def wer(a, b):
         p, d[0] = d[0], i
         for j, y in enumerate(b, 1): p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (x != y))
     return d[-1] / max(1, len(a))
-NAMES = {'minh', 'min', 'mins', 'men', 'nam', 'nams', 'nahm', 'nom', 'noms', 'bao', 'bow', 'ngoc', 'nawk', 'knock', 'nock', 'hai', 'high', 'hi', 'anh', 'ahn', 'an', 'on', 'khoa', 'kwah', 'quah', 'qua', 'ti', 'tee', 'tis', 'tees', 't', 'ts', 'mai', 'my', 'metres', 'meters'}
+NAMES = {'minh', 'min', 'mins', 'men', 'nam', 'nams', 'nahm', 'nom', 'noms', 'bao', 'bow', 'ngoc', 'nawk', 'knock', 'nock', 'hai', 'high', 'hi', 'anh', 'ahn', 'an', 'on', 'khoa', 'kwah', 'quah', 'qua', 'ti', 'tee', 'tis', 'tees', 't', 'ts', 'mai', 'my', 'vu','voo','vus','voos','metres', 'meters'}
 def save(y, f, br):
     r = np.clip(y, -1, 1).astype('<f4').tobytes()
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', 'alimiter=limit=0.9', '-b:a', br, f], input=r, check=True)

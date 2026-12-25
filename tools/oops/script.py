@@ -12,7 +12,7 @@ SCENES = [
  ('Class 3A8', [
   ('nar', "This is Class 3A8. Everyone calls it the Oops Class. You will soon see why.", "Đây là lớp 3A8. Ai cũng gọi là Lớp học Ối Giời Ơi. Lát nữa bạn sẽ hiểu vì sao.", .5, .5, None),
   ('nar', "Bao Ngoc puts her pencils in a neat line. Khoa is talking to an ant.", "Bảo Ngọc xếp bút chì thành hàng ngay ngắn. Khoa đang nói chuyện với một con kiến.", .5, .3, None),
-  ('nar', "Hai Anh is drawing quietly. Ti is making a funny face. And Cherry is new. She is from Canada.", "Hải Anh lặng lẽ vẽ tranh. Tí đang làm mặt hề. Còn Cherry là bạn mới. Bạn đến từ Canada.", .5, .6, None)]),
+  ('nar', "Hai Anh is drawing quietly. Vu is making a funny face. And Cherry is new. She is from Canada.", "Hải Anh lặng lẽ vẽ tranh. Vũ đang làm mặt hề. Còn Cherry là bạn mới. Bạn đến từ Canada.", .5, .6, None)]),
  ('A very big pencil', [
   ('mai', "Good morning, class! Take out your pencils, please.", "Chào cả lớp! Các con lấy bút chì ra nhé.", .5, .4, None),
   ('nar', "Minh Nam puts his hand in the bag. It is cold. It is heavy. It is not a pencil.", "Minh Nam thò tay vào cặp. Nó lạnh. Nó nặng. Nó không phải bút chì.", .6, .9, None),
@@ -25,7 +25,7 @@ SCENES = [
   ('nar', "Minh Nam pulls out a yellow tape. He pulls, and pulls, and pulls.", "Minh Nam kéo ra một cuộn thước dây màu vàng. Bạn kéo, kéo nữa, kéo mãi.", .6, .3, None),
   ('nar', "It goes past Bao Ngoc. It goes past Khoa. It goes out of the door!", "Thước đi qua Bảo Ngọc. Đi qua Khoa. Đi ra tận ngoài cửa!", .8, .4, None),
   ('khoa', "Five metres! That is the best ruler in the world!", "Năm mét! Đây là cái thước tuyệt nhất thế giới!", .9, .5, None),
-  ('nar', "Then the tape flies back. And it takes Ti's hat!", "Rồi thước bay vụt trở lại. Và cuốn luôn cái mũ của Tí!", .7, .1, 'zip'),
+  ('nar', "Then the tape flies back. And it takes Vu's hat!", "Rồi thước bay vụt trở lại. Và cuốn luôn cái mũ của Vũ!", .7, .1, 'zip'),
   ('ti', "Hey! My hat!", "Này! Mũ của tớ!", .9, .7, None)]),
  ('A funny hat', [
   ('mai', "Minh Nam, is there anything normal in that bag?", "Minh Nam ơi, trong cặp có thứ gì bình thường không con?", .6, .6, None),
@@ -57,7 +57,7 @@ SCENES = [
   ('all', "Oops!", "Ối!", .9, .6, 'boing')]),
 ]
 # Lời đọc: tên Việt viết theo âm Mỹ cho máy đọc đúng
-SAY = [('Miss Mai', 'Miss My'), ('Minh Nam', 'Min Nahm'), ('Bao Ngoc', 'Bao Nawk'), ('Hai Anh', 'High Ahn'), ('Khoa', 'Kwah'), ("Ti's", "Tee's"), ('Ti ', 'Tee '),
+SAY = [('Miss Mai', 'Miss My'), ('Minh Nam', 'Min Nahm'), ('Bao Ngoc', 'Bao Nawk'), ('Hai Anh', 'High Ahn'), ('Khoa', 'Kwah'), ("Vu's", "Voo's"), ('Vu ', 'Voo '),
        ('3A8', 'three A eight'), ('Um...', 'Um,'), ('Eeew!', 'Ewwww!'), ('?!', '?')]
 LINES = [(si, *l) for si, (_, ls) in enumerate(SCENES) for l in ls]
 def say(t):
