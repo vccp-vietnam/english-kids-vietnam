@@ -7,10 +7,14 @@ P = json.load(open('art.json')); os.makedirs('out/art', exist_ok=True)
 for p in [dict(q, id=q['id'] + ('' if q.get('n', 1) == 1 else f'-{v}')) for q in P['pics'] for v in range(q.get('n', 1))]:
     path = f"out/art/{p['id']}.webp"
     if os.path.exists(path): continue
+    if 'sheet' in p:  # ghép nhiều nhân vật vào một hình mẫu (mỗi lượt vẽ chỉ nhận tối đa 4 hình)
+        W = Image.new('RGB', (340 * len(p['sheet']), 512), '#fbf5e6')
+        for n, r in enumerate(p['sheet']): W.paste(Image.open(f'out/art/{r}.webp').convert('RGB').resize((512, 512)).crop((86, 0, 426, 512)), (340 * n, 0))
+        W.save(path, 'WEBP', quality=92); continue
     files = {'prompt': (None, P['style'] + ' ' + p['prompt']), 'width': (None, str(p.get('w', 1024))), 'height': (None, str(p.get('h', 1024)))}
     for n, r in enumerate(p.get('refs', [])):
         b = io.BytesIO(); im = Image.open(f'out/art/{r}.webp').convert('RGB'); im.thumbnail((500, 500)); im.save(b, 'PNG')
-        files[f'input_image_{n}'] = (f'{r}.png', b.getvalue(), 'image/png')
+        files[f"input_image_{n}"] = (f'{r}.png', b.getvalue(), 'image/png')
     for a in range(3):
         r = requests.post(U, headers=H, files=files, timeout=120)
         if r.ok:

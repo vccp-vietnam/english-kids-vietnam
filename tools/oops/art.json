@@ -28,7 +28,7 @@
   {
    "id": "dad",
    "refs": [],
-   "prompt": "Full body character portrait on plain cream background: a kind funny Vietnamese father, about 38, a plumber, short black hair, small moustache, blue work overalls, grey T-shirt, rubber boots, surprised round eyes.",
+   "prompt": "Full body portrait on plain cream background of a grown-up man with realistic adult proportions, tall, long legs, small head: a friendly Vietnamese father aged 40, plumber, short black hair, moustache, wrinkles by his eyes, blue work overalls, grey T-shirt, black rubber boots, surprised round eyes, funny face.",
    "n": 1
   },
   {
@@ -38,25 +38,53 @@
    "n": 1
   },
   {
-   "id": "p0",
-   "refs": [
+   "id": "plunger",
+   "refs": [],
+   "prompt": "Single object on plain cream background: a classic toilet plunger standing up, a wide round dark red rubber dome cup at the bottom and a long plain wooden stick on top. Nothing else.",
+   "n": 1
+  },
+  {
+   "id": "bag",
+   "refs": [],
+   "prompt": "Single object on plain cream background: a big sturdy black canvas plumber's tool bag with two handles, a shoulder strap and side pockets, closed zip. Nothing else.",
+   "n": 1
+  },
+  {
+   "id": "trio1",
+   "sheet": [
     "bao",
     "ti",
+    "vy"
+   ]
+  },
+  {
+   "id": "trio2",
+   "sheet": [
+    "khoa",
     "emma",
-    "khoa"
+    "ha"
+   ]
+  },
+  {
+   "id": "p0",
+   "refs": [
+    "trio1",
+    "trio2",
+    "bag"
    ],
-   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. Six children tumble happily out of a yellow school doorway: in front the messy-haired boy from image 0 hugs a huge black bag full of tools; around him the boy with the green cap from image 1 laughing, the orange-haired girl from image 2, the boy with round glasses from image 3, a girl with two black braids, and a small girl with a black bob hugging a purple sketchbook. Papers and pencils fly in the air. Exactly six children.",
-   "n": 3,
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. Book cover: six school friends run and jump toward the viewer across a sunny schoolyard, laughing. They are exactly the three children from image 0 and the three children from image 1: messy-haired boy, boy in green cap, girl with two braids, boy with round glasses, orange-haired girl, small girl with black bob and purple sketchbook. The messy-haired boy in the middle carries the big black tool bag from image 2, with a steel wrench sticking out. Pencils fly in the air. Exactly six children.",
+   "n": 4,
    "w": 1152,
    "h": 864
   },
   {
    "id": "p1",
    "refs": [
-    "bao"
+    "bao",
+    "bag"
    ],
-   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. Early morning in a small cosy Vietnamese house. The messy-haired boy from image 0 dashes out of the front door in a great hurry, a piece of bread in his mouth, dragging a big heavy black bag. A second, smaller black bag still stands on the floor by the door. Only one child.",
-   "n": 3,
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. Early morning in a small cosy Vietnamese house. The messy-haired boy from image 0 dashes out of the open front door in a great hurry, a piece of bread in his mouth, carrying the big heavy black tool bag from image 1. A small black school backpack is left behind on the floor near the door. Only one child.",
+   "n": 4,
    "w": 1152,
    "h": 864
   },
@@ -68,8 +96,8 @@
     "ha",
     "ti"
    ],
-   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. A sunny Vietnamese primary school classroom with wooden desks, big windows and green trees outside. The girl with two braids from image 0 carefully lines up colored pencils on her desk. The boy with round glasses from image 1 talks to a tiny ant through his magnifying glass. The small girl with the black bob from image 2 draws quietly in a sketchbook. The boy with the green cap from image 3 pulls a silly face. Exactly four children.",
-   "n": 3,
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. A sunny Vietnamese primary school classroom with wooden desks, big windows and green trees outside. The girl with two braids from image 0 neatly lines up colored pencils on her desk. The boy with round glasses from image 1 bends down and talks to one tiny ant on his desk. The small girl with the black bob from image 2 draws quietly. The boy with the green cap from image 3 sticks out his tongue and pulls his ears, making a silly face. Exactly four children.",
+   "n": 4,
    "w": 1152,
    "h": 864
   },
@@ -92,8 +120,8 @@
     "khoa",
     "ti"
    ],
-   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. A sunny Vietnamese primary school classroom with wooden desks, big windows and green trees outside. A very long yellow metal measuring tape stretches wildly through the whole room in big curves and out of the open door. The messy-haired boy from image 0 holds its small case. The boy with round glasses from image 1 throws his arms up in joy. The green cap flies through the air off the head of the boy from image 2, who jumps to catch it. Exactly three children.",
-   "n": 3,
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. A sunny Vietnamese primary school classroom with wooden desks, big windows and green trees outside. A very long yellow metal measuring tape flies in big curves through the whole room and out of the open door. The messy-haired boy from image 0 holds a small round yellow tape measure case. The boy with round glasses from image 1 throws his arms up in joy. The tape has snatched the green cap, which flies high in the air; the chubby boy from image 2 is now bareheaded with very short black hair and jumps up to reach his green cap. Only one green cap. Exactly three children.",
+   "n": 4,
    "w": 1152,
    "h": 864
   },
@@ -102,10 +130,11 @@
    "refs": [
     "emma",
     "ha",
-    "bao"
+    "bao",
+    "plunger"
    ],
-   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. A sunny Vietnamese primary school classroom with wooden desks, big windows and green trees outside. The tall orange-haired girl from image 0 stands in the middle, proudly balancing a toilet plunger on her head like a hat: the red rubber cup sits on her hair and the wooden stick points straight up. To the left the small girl with the black bob from image 1 whispers behind her hand, no hat. To the right the messy-haired boy from image 2 covers his mouth in horror, no hat. Exactly three children, only one plunger.",
-   "n": 3,
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. A sunny Vietnamese primary school classroom with wooden desks, big windows and green trees outside. The orange-haired girl from image 0 stands in the middle, smiling proudly, wearing the plunger from image 3 on her head like a hat: the dark red rubber dome cup covers the top of her hair, the long wooden stick points straight up to the ceiling. Her hands are on her hips. On the left the small girl with the black bob from image 1 whispers with a shy worried face. On the right the messy-haired boy from image 2 covers his mouth. Exactly three children, only one plunger.",
+   "n": 4,
    "w": 1152,
    "h": 864
   },
@@ -114,8 +143,8 @@
    "refs": [
     "dad"
    ],
-   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. A flooded Vietnamese kitchen, water spraying from a pipe under the sink. The father in blue overalls from image 0 kneels in the water, staring in despair at one old brown-spotted banana in his hand. Beside him an open small black school bag with a green dinosaur lunch box. Only one person.",
-   "n": 3,
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. A flooded Vietnamese kitchen, water spraying from a pipe under the sink. The adult father with moustache and blue overalls from image 0 kneels in the water, a grown man, staring in funny despair at one single banana with brown spots in his hand. Beside him an open black school backpack with a school book and a green lunch box with a dinosaur picture. Only one person.",
+   "n": 4,
    "w": 1152,
    "h": 864
   },
@@ -124,10 +153,11 @@
    "refs": [
     "bao",
     "ti",
-    "khoa"
+    "khoa",
+    "plunger"
    ],
-   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. In the corner of a sunny Vietnamese primary school classroom with wooden desks, big windows and green trees outside, a white sink overflows. The messy-haired boy from image 0 stands on a stool, heroically pulling up a red rubber plunger with a wooden stick. A big splash of water bursts up and one wet striped sock flies high through the air. The boy with the green cap from image 1 points at the sock, amazed. The boy with round glasses from image 2 cheers. Exactly three children.",
-   "n": 3,
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. In the corner of a sunny Vietnamese primary school classroom with wooden desks, big windows and green trees outside, a white sink is overflowing. The messy-haired boy from image 0 leans over the sink and pulls the plunger from image 3 up out of the sink with both hands. A big splash bursts out of the sink and one wet striped sock flies high through the air above them. The boy with the green cap from image 1 points up at the sock, amazed. The boy with round glasses from image 2 cheers. Exactly three children, only one plunger.",
+   "n": 4,
    "w": 1152,
    "h": 864
   },
@@ -136,11 +166,10 @@
    "refs": [
     "bao",
     "vy",
-    "ti",
-    "emma"
+    "ti"
    ],
-   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. In a sunny Vietnamese schoolyard with a big red flame tree, the messy-haired boy from image 0 looks down in surprise at his own feet: on one foot a small blue sneaker, on the other foot one gigantic black rubber boot, far too big. The girl with two braids from image 1 points down at his feet. The boy with the green cap from image 2 and the orange-haired girl from image 3 laugh. Exactly four children.",
-   "n": 3,
+   "prompt": "Keep each child's face, hair and clothes exactly like the reference images. Big full-page scene, cinematic composition, rich detailed background, lively action, glowing sunlight. In a sunny Vietnamese schoolyard under a big shady tree, close view. The messy-haired boy from image 0 stands in front and stares down at his own two feet with a shocked face. His left foot wears a small blue sneaker. His right foot wears one gigantic tall black rubber boot, much too big for him. The girl with two braids from image 1 points down at the boot. The boy with the green cap from image 2 laughs holding his tummy. Exactly three children, only one boot.",
+   "n": 4,
    "w": 1152,
    "h": 864
   }

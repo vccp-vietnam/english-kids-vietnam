@@ -11,7 +11,7 @@ SCENES = [
   ('nar', "Oops!", "Ối!", .8, .8, 'boing')]),
  ('Class 3B', [
   ('nar', "This is Class 3B. Everyone calls it the Oops Class. You will soon see why.", "Đây là lớp 3B. Ai cũng gọi là Lớp học Ối Giời Ơi. Lát nữa bạn sẽ hiểu vì sao.", .5, .5, None),
-  ('nar', "Vy puts her six pencils in a line. Khoa is talking to an ant.", "Vy xếp sáu chiếc bút chì thành hàng. Khoa đang nói chuyện với một con kiến.", .5, .3, None),
+  ('nar', "Vy puts her pencils in a neat line. Khoa is talking to an ant.", "Vy xếp bút chì thành hàng ngay ngắn. Khoa đang nói chuyện với một con kiến.", .5, .3, None),
   ('nar', "Ha is drawing quietly. Ti is making a funny face. And Emma is new. She is from Canada.", "Hà lặng lẽ vẽ tranh. Tí đang làm mặt hề. Còn Emma là bạn mới. Bạn đến từ Canada.", .5, .6, None)]),
  ('A very big pencil', [
   ('mai', "Good morning, class! Take out your pencils, please.", "Chào cả lớp! Các con lấy bút chì ra nhé.", .5, .4, None),
