@@ -11,7 +11,7 @@ Dựng lại theo khung mạch chủ đề của bộ sách Toán – Tiếng An
 |---|---|
 | `REGIONS` | 6 vùng: Counting Cove (MN), Number Garden (L1), Clock Tower Town (L2), Multiplication Mountain (L3), Fraction Falls (L4), Decimal Space Station (L5); mỗi vùng có danh sách bài `{pack, id, title, vi}` |
 | `regionFor(grade)` | Vùng gợi ý cho mức của con |
-| `<MathIsland child onOpen(packId) onBack>` | Hàng 6 vùng (mỗi lớp một vùng, vùng của con viền vàng) → mạch chủ đề → bài; sao từng bài |
+| `<MathIsland child onOpen(packId) onTest(lớp) onBack>` | Hàng 6 vùng (mỗi lớp một vùng, vùng của con viền vàng) → mạch chủ đề → bài; sao từng bài |
 | `STRANDS`, `CURRICULUM`, `byStrand(lớp)`, `lessonsOf(lớp)` | Khung mạch chủ đề; thêm bài = gắn `pack` vào chủ đề |
 
 ## Bài mẫu (bám mạch bài Toán Kết nối tri thức, lời và đề tự soạn)
@@ -36,3 +36,6 @@ Tạo gói `content/math/m-<cấp>-<tên>/` (pack.json có `region`, lesson.json
 
 ## Nội dung đầy đủ (13/12)
 Đủ 69 chủ đề (63 bài mới). Sinh từ `tools/gen/math/<lớp>.txt` bằng `python3 tools/gen/math.py` (ghi `content/math/m-*` + `packs.gen.ts`, tự gắn vào `CURRICULUM` theo tên chủ đề). Câu máy đọc tự đổi dấu toán, phân số, đơn vị thành chữ.
+
+## Bài kiểm tra Toán (lớp 1–5)
+Soạn ở `tools/gen/math-test/<lớp>.txt`, `math.py` sinh `content/math/m-<lớp>-test1/` (`exam.json`, `pack.json`). Chạy bằng `ExamPlayer` của M10 (đường dẫn `#/math-test/<lớp>`, lưu strand C). Thêm lớp thì ghi vào `MATH_TESTS`.

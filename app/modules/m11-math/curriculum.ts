@@ -43,7 +43,7 @@ export const CURRICULUM: Record<Grade, Topic[]> = {
   ],
   g2: [
     T('numbers', 'Numbers to 1000', 'Các số đến 1000'), T('numbers', 'Odd and even', 'Số chẵn, số lẻ'),
-    T('calc', 'Adding and subtracting to 100 with regrouping', 'Cộng, trừ có nhớ trong phạm vi 100'), T('calc', 'Multiplication: 2 and 5', 'Phép nhân: bảng 2, bảng 5'), T('calc', 'Division: 2 and 5', 'Phép chia: bảng 2, bảng 5'),
+    T('calc', 'Adding and subtracting to 100 with regrouping', 'Cộng, trừ có nhớ trong phạm vi 100'), T('calc', 'Adding and subtracting within 1000', 'Cộng, trừ trong phạm vi 1000'), T('calc', 'Multiplication: 2 and 5', 'Phép nhân: bảng 2, bảng 5'), T('calc', 'Division: 2 and 5', 'Phép chia: bảng 2, bảng 5'),
     T('shapes', 'Lines, quadrilaterals', 'Đường thẳng, tứ giác'),
     T('measures', 'Kilograms and litres', 'Ki-lô-gam, lít'), T('measures', 'Metres and money', 'Mét, tiền Việt Nam'),
     T('time', 'Telling the time', 'Xem đồng hồ', 'm-g2-time'), T('time', 'Calendar', 'Lịch: ngày, tháng'),
@@ -63,7 +63,7 @@ export const CURRICULUM: Record<Grade, Topic[]> = {
   g4: [
     T('numbers', 'Big numbers to millions', 'Số có nhiều chữ số, lớp triệu'),
     T('calc', 'Four operations', 'Bốn phép tính'), T('calc', 'Average', 'Trung bình cộng'),
-    T('fractions', 'Fractions', 'Phân số', 'm-g4-fractions'), T('fractions', 'Adding and subtracting fractions', 'Cộng, trừ phân số'),
+    T('fractions', 'Fractions', 'Phân số', 'm-g4-fractions'), T('fractions', 'Adding and subtracting fractions', 'Cộng, trừ phân số'), T('fractions', 'Multiplying and dividing fractions', 'Nhân, chia phân số'),
     T('shapes', 'Angles, parallel and perpendicular lines', 'Góc, đường song song, vuông góc'), T('shapes', 'Parallelograms and rhombuses', 'Hình bình hành, hình thoi'),
     T('measures', 'Tonnes, square metres', 'Tấn, mét vuông'),
     T('time', 'Seconds and centuries', 'Giây, thế kỷ'),

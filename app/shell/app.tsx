@@ -36,7 +36,7 @@ import { OpenInBrowser, InAppBanner, IconTip } from './open-browser';
 import { usedToday, addUsed, grantExtra, overLimit } from './time';
 
 const base = import.meta.env.BASE_URL;
-const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/phonics', '/phonics/:pack/:what', '/english/:grade', '/lesson/:pack', '/review/:grade/:k', '/exam/:grade/:k', '/math', '/library', '/library/:id', '/words', '/words/review', '/gifts', '/parent', '/about', '/install', '/receive', '/share'];
+const ROUTES = ['/', '/setup', '/who', '/add', '/place/:id', '/map', '/kinder', '/kinder/:pack/:mode', '/phonics', '/phonics/:pack/:what', '/english/:grade', '/lesson/:pack', '/review/:grade/:k', '/exam/:grade/:k', '/math', '/math-test/:grade', '/library', '/library/:id', '/words', '/words/review', '/gifts', '/parent', '/about', '/install', '/receive', '/share'];
 ROUTES.forEach((r) => addRoute(r, null, 'm14'));
 
 /** Cổng PIN mở 5 phút cho mỗi lần vào Sổ liên lạc. */
@@ -178,7 +178,9 @@ function App(p: { info: CoreInfo }) {
     case '/review/:grade/:k':
       return needChild((c) => <ReviewPlayer child={c} grade={prm.grade as any} k={+prm.k} onExit={() => back(`/english/${prm.grade}`)} />);
     case '/math':
-      return needChild((c) => <MathIsland child={c} onBack={() => go('/map')} onOpen={(pack) => go(`/lesson/${pack}`)} />);
+      return needChild((c) => <MathIsland child={c} onBack={() => go('/map')} onOpen={(pack) => go(`/lesson/${pack}`)} onTest={(g) => go(`/math-test/${g}`)} />);
+    case '/math-test/:grade':
+      return needChild((c) => <ExamPlayer child={c} grade={prm.grade as any} k={1} packId={`m-${prm.grade}-test1`} onExit={() => back('/math')} />);
     case '/library':
       return needChild((c) => <Library child={c} onBack={() => go('/map')} onOpen={(id) => go(`/library/${id}`)} />);
     case '/library/:id':

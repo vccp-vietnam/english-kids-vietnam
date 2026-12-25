@@ -1,0 +1,229 @@
+{
+ "id": "m-g4-test1",
+ "grade": "g4",
+ "strand": "C",
+ "title": "Grade 4 Math Test",
+ "titleVi": "Kiểm tra Toán lớp 4",
+ "parts": [
+  {
+   "key": "numbers",
+   "icon": "🔢",
+   "title": "Numbers",
+   "vi": "Số và phép tính",
+   "activities": [
+    {
+     "id": "t-q1",
+     "prompt": "Which is \"three million, fifty thousand\"?",
+     "audio": "audio/q1.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "3 050 000"
+      },
+      {
+       "text": "3 500 000"
+      },
+      {
+       "text": "350 000"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "t-q2",
+     "prompt": "6 + 4 × 3 = ?",
+     "audio": "audio/q2.mp3",
+     "type": "number",
+     "answer": 18,
+     "img": "6 + 4 × 3"
+    },
+    {
+     "id": "t-q3",
+     "prompt": "What is the average of 12, 15 and 18?",
+     "audio": "audio/q3.mp3",
+     "type": "number",
+     "answer": 15,
+     "img": "12 15 18"
+    },
+    {
+     "id": "t-q4",
+     "prompt": "2/9 + 5/9 = ?",
+     "audio": "audio/q4.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "7/18"
+      },
+      {
+       "text": "7/9"
+      },
+      {
+       "text": "3/9"
+      }
+     ],
+     "answer": 1,
+     "img": "2/9 + 5/9"
+    },
+    {
+     "id": "t-q5",
+     "prompt": "3/5 × 2/7 = ?",
+     "audio": "audio/q5.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "5/12"
+      },
+      {
+       "text": "21/10"
+      },
+      {
+       "text": "6/35"
+      }
+     ],
+     "answer": 2,
+     "img": "3/5 × 2/7"
+    },
+    {
+     "id": "t-q6",
+     "prompt": "1/4 ÷ 2/3 = ?",
+     "audio": "audio/q6.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "3/8"
+      },
+      {
+       "text": "2/12"
+      },
+      {
+       "text": "8/3"
+      }
+     ],
+     "answer": 0,
+     "img": "1/4 ÷ 2/3"
+    }
+   ]
+  },
+  {
+   "key": "measures",
+   "icon": "📐",
+   "title": "Shapes and measures",
+   "vi": "Hình và đo lường",
+   "activities": [
+    {
+     "id": "t-q7",
+     "prompt": "An angle of 135° is…",
+     "audio": "audio/q7.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "acute"
+      },
+      {
+       "text": "obtuse"
+      },
+      {
+       "text": "right"
+      }
+     ],
+     "answer": 1,
+     "img": "135°"
+    },
+    {
+     "id": "t-q8",
+     "prompt": "A rhombus has sides of 7 cm. What is its perimeter (cm)?",
+     "audio": "audio/q8.mp3",
+     "type": "number",
+     "answer": 28,
+     "img": "🔷 7 cm"
+    },
+    {
+     "id": "t-q9",
+     "prompt": "How many kilograms in 4 tonnes?",
+     "audio": "audio/q9.mp3",
+     "type": "number",
+     "answer": 4000,
+     "img": "4 t"
+    },
+    {
+     "id": "t-q10",
+     "prompt": "How many seconds in 3 minutes?",
+     "audio": "audio/q10.mp3",
+     "type": "number",
+     "answer": 180,
+     "img": "⏱️ 3 min"
+    },
+    {
+     "id": "t-q11",
+     "prompt": "A parallelogram has sides 8 cm and 5 cm. What is its perimeter (cm)?",
+     "audio": "audio/q11.mp3",
+     "type": "number",
+     "answer": 26,
+     "img": "▱ 8, 5"
+    }
+   ]
+  },
+  {
+   "key": "problems",
+   "icon": "🧩",
+   "title": "Story problems",
+   "vi": "Toán có lời văn",
+   "activities": [
+    {
+     "id": "t-q12",
+     "prompt": "A shop has 5 boxes of 12 pencils. It sells 25 pencils. How many pencils are left?",
+     "audio": "audio/q12.mp3",
+     "type": "number",
+     "answer": 35,
+     "img": "✏️"
+    },
+    {
+     "id": "t-q13",
+     "prompt": "Lan reads 2/8 of a book on Monday and 3/8 on Tuesday. How much of the book does she read in all?",
+     "audio": "audio/q13.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "5/16"
+      },
+      {
+       "text": "6/8"
+      },
+      {
+       "text": "5/8"
+      }
+     ],
+     "answer": 2,
+     "img": "📖"
+    },
+    {
+     "id": "t-q14",
+     "prompt": "A garden is 4/5 m long and 1/2 m wide. What is its area?",
+     "audio": "audio/q14.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "2/5 m²"
+      },
+      {
+       "text": "5/7 m²"
+      },
+      {
+       "text": "13/10 m²"
+      }
+     ],
+     "answer": 0,
+     "img": "🥬"
+    },
+    {
+     "id": "t-q15",
+     "prompt": "A bar chart shows: Monday 20 books, Tuesday 35 books. How many more books on Tuesday?",
+     "audio": "audio/q15.mp3",
+     "type": "number",
+     "answer": 15,
+     "img": "📊 20 35"
+    }
+   ]
+  }
+ ]
+}

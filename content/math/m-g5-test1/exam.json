@@ -1,0 +1,218 @@
+{
+ "id": "m-g5-test1",
+ "grade": "g5",
+ "strand": "C",
+ "title": "Grade 5 Math Test",
+ "titleVi": "Kiểm tra Toán lớp 5",
+ "parts": [
+  {
+   "key": "numbers",
+   "icon": "🔢",
+   "title": "Numbers",
+   "vi": "Số và phép tính",
+   "activities": [
+    {
+     "id": "t-q1",
+     "prompt": "Which number is divisible by both 2 and 5?",
+     "audio": "audio/q1.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "125"
+      },
+      {
+       "text": "230"
+      },
+      {
+       "text": "312"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "t-q2",
+     "prompt": "3.7 + 2.5 = ?",
+     "audio": "audio/q2.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "5.2"
+      },
+      {
+       "text": "6.2"
+      },
+      {
+       "text": "6.12"
+      }
+     ],
+     "answer": 1,
+     "img": "3.7 + 2.5"
+    },
+    {
+     "id": "t-q3",
+     "prompt": "8.4 − 3.9 = ?",
+     "audio": "audio/q3.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "4.5"
+      },
+      {
+       "text": "5.5"
+      },
+      {
+       "text": "4.3"
+      }
+     ],
+     "answer": 0,
+     "img": "8.4 − 3.9"
+    },
+    {
+     "id": "t-q4",
+     "prompt": "2.4 × 3 = ?",
+     "audio": "audio/q4.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "6.12"
+      },
+      {
+       "text": "72"
+      },
+      {
+       "text": "7.2"
+      }
+     ],
+     "answer": 2,
+     "img": "2.4 × 3"
+    },
+    {
+     "id": "t-q5",
+     "prompt": "25% of 60 is…",
+     "audio": "audio/q5.mp3",
+     "type": "number",
+     "answer": 15,
+     "img": "25% × 60"
+    },
+    {
+     "id": "t-q6",
+     "prompt": "Which is the same as 0.5?",
+     "audio": "audio/q6.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "5%"
+      },
+      {
+       "text": "50%"
+      },
+      {
+       "text": "0.05"
+      }
+     ],
+     "answer": 1,
+     "img": "0.5"
+    }
+   ]
+  },
+  {
+   "key": "measures",
+   "icon": "📐",
+   "title": "Shapes and measures",
+   "vi": "Hình và đo lường",
+   "activities": [
+    {
+     "id": "t-q7",
+     "prompt": "A triangle has a base of 8 cm and a height of 5 cm. What is its area (cm²)?",
+     "audio": "audio/q7.mp3",
+     "type": "number",
+     "answer": 20,
+     "img": "🔺 8 cm, 5 cm"
+    },
+    {
+     "id": "t-q8",
+     "prompt": "A trapezium has bases 6 cm and 10 cm, and height 3 cm. What is its area (cm²)?",
+     "audio": "audio/q8.mp3",
+     "type": "number",
+     "answer": 24,
+     "img": "⏢ 6, 10, 3"
+    },
+    {
+     "id": "t-q9",
+     "prompt": "A cuboid is 5 cm long, 4 cm wide and 2 cm high. What is its volume (cm³)?",
+     "audio": "audio/q9.mp3",
+     "type": "number",
+     "answer": 40,
+     "img": "📦 5 cm, 4 cm, 2 cm"
+    },
+    {
+     "id": "t-q10",
+     "prompt": "A car travels 120 km in 2 hours. What is its speed (km/h)?",
+     "audio": "audio/q10.mp3",
+     "type": "number",
+     "answer": 60,
+     "img": "🚗"
+    },
+    {
+     "id": "t-q11",
+     "prompt": "How many faces does a cuboid have?",
+     "audio": "audio/q11.mp3",
+     "type": "number",
+     "answer": 6,
+     "img": "📦"
+    }
+   ]
+  },
+  {
+   "key": "problems",
+   "icon": "🧩",
+   "title": "Story problems",
+   "vi": "Toán có lời văn",
+   "activities": [
+    {
+     "id": "t-q12",
+     "prompt": "A class has 40 pupils. The ratio of boys to girls is 3 : 5. How many girls are there?",
+     "audio": "audio/q12.mp3",
+     "type": "number",
+     "answer": 25,
+     "img": "👦 3 : 5 👧"
+    },
+    {
+     "id": "t-q13",
+     "prompt": "A bag costs 150 thousand dong. There is a 10% discount. How many thousand dong do you pay?",
+     "audio": "audio/q13.mp3",
+     "type": "number",
+     "answer": 135,
+     "img": "👜"
+    },
+    {
+     "id": "t-q14",
+     "prompt": "A bus goes 45 km/h for 3 hours. How many kilometres does it go?",
+     "audio": "audio/q14.mp3",
+     "type": "number",
+     "answer": 135,
+     "img": "🚌"
+    },
+    {
+     "id": "t-q15",
+     "prompt": "A ribbon is 4.5 m long. Lan uses 1.8 m. How much ribbon is left?",
+     "audio": "audio/q15.mp3",
+     "type": "choice",
+     "choices": [
+      {
+       "text": "3.3 m"
+      },
+      {
+       "text": "2.7 m"
+      },
+      {
+       "text": "6.3 m"
+      }
+     ],
+     "answer": 1,
+     "img": "🎀"
+    }
+   ]
+  }
+ ]
+}
