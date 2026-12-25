@@ -58,6 +58,9 @@
 .home h1 { top: calc(36px + env(safe-area-inset-top)); left: 0; right: 0; margin: 0; text-align: center; font: 800 27px/1.2 var(--font-body); color: #1f3a5f; }
 .home h1 span { font-size: 19px; font-weight: 600; }
 .home-go { bottom: calc(46px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); min-width: 190px; height: 50px; border: 0; border-radius: 25px; background: #fff; color: #1f3a5f; font: 800 18px var(--font-body); box-shadow: 0 2px 10px rgba(0, 0, 0, .22); cursor: pointer; }
+.home.can-add .home-art { bottom: 146px; }
+.home.can-add .home-go { bottom: calc(92px + env(safe-area-inset-bottom)); }
+.home-add { bottom: calc(40px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); white-space: nowrap; min-height: 44px; padding: 0 18px; border: 2px solid #1f3a5f; border-radius: 22px; background: rgba(255, 255, 255, .8); color: #1f3a5f; font: 700 15px var(--font-body); cursor: pointer; }
 .home-about { bottom: env(safe-area-inset-bottom); right: 8px; min-height: 44px; padding: 0 12px; border: 0; background: none; color: #1f3a5f; font: 700 14px var(--font-body); cursor: pointer; }
 
 /* Bản tặng trường: logo ở trên, tên app dưới logo, tranh nằm gọn giữa tên và nút. */
@@ -66,5 +69,6 @@
 .home.school h1 { top: calc(22px + var(--logo) + env(safe-area-inset-top)); color: #0d4f56; }
 .home.school .home-art { top: calc(64px + var(--logo)); background-size: contain; -webkit-mask: none; mask: none; }
 .home.school .home-go { background: #0f6b73; color: #fff; }
+.home.school .home-add { border-color: #0f6b73; color: #0d4f56; }
 .about-school { text-align: center; }
 .about-school img { display: block; margin: 0 auto; max-width: 100%; }

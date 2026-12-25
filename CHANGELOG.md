@@ -1,5 +1,8 @@
 # Có gì mới
 
+## 25/12 — Nút "Thêm ra màn hình" ở trang chủ
+- Máy chưa cài thấy nút này dưới "Bắt đầu học"; cài rồi thì nút tự ẩn.
+
 ## 25/12 — Bản tặng Trường TH&THCS Nguyễn Tuân
 - Link riêng `?truong=nguyen-tuan`: trang chủ và Giới thiệu có logo, tên trường và tranh của trường. Link chung không đổi.
 

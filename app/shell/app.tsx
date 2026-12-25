@@ -115,7 +115,7 @@ function App(p: { info: CoreInfo }) {
 
   switch (path) {
     case '/':
-      return <Home onStart={() => go(!setUp ? '/setup' : child ? '/map' : '/who')} onAbout={() => go('/about')} />;
+      return <Home onStart={() => go(!setUp ? '/setup' : child ? '/map' : '/who')} onAbout={() => go('/about')} onInstall={() => go('/install')} />;
     case '/setup':
       return <div class="scr"><SetupWizard onDone={() => { setSetUp(true); navigate('/add', true); }} /></div>;
     case '/about':
