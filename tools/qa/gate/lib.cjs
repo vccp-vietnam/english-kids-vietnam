@@ -117,7 +117,7 @@ async function pin(p, d) { for (const c of d) await p.locator('.keypad button', 
 async function setup(p, url, { grade, name = 'Su', tap, mic = true } = {}) {
   const T = async (loc) => { await loc.click(); tap && tap(); };
   await p.goto(url); await p.waitForTimeout(900);
-  await p.getByText('Bắt đầu cho con học').click(); await p.waitForTimeout(300); await p.getByText('Bắt đầu thiết lập').click();
+  await p.getByText('Bắt đầu học').click(); await p.waitForTimeout(300); await p.getByText('Bắt đầu thiết lập').click();
   await pin(p, rules.ui.pin); await p.getByText('Tiếp tục').click(); await pin(p, rules.ui.pin); await p.getByText('Xác nhận').click();
   await p.waitForTimeout(300);
   await p.locator('input:not([type=checkbox])').first().fill('mi');

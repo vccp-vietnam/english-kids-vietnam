@@ -28,8 +28,9 @@ import { AskMia } from '../modules/m18-tutor';
 import { PhonicsCorner, PhonicsLesson, PhonicsGate } from '../modules/m19-phonics';
 import { HomeDock } from './home-dock';
 import { About } from './about';
+import { Home } from './home';
 import { SharePage } from './share';
-import { CopyrightNote, NotOriginalBanner } from './copyright';
+import { NotOriginalBanner } from './copyright';
 import { InstallScreen, InstallNudge } from './install-ui';
 import { asked as installAsked, platform, isEmbedded } from './install';
 import { OpenInBrowser, InAppBanner, IconTip } from './open-browser';
@@ -90,16 +91,15 @@ function App(p: { info: CoreInfo }) {
   // Điều hướng mặc định.
   useEffect(() => {
     if (setUp === null || child === undefined) return;
-    if (!setUp && !['/setup', '/about', '/receive', '/share'].includes(path)) return navigate('/about', true);
+    if (!setUp && !['/', '/setup', '/about', '/receive', '/share'].includes(path)) return navigate('/', true);
     if (setUp && path === '/receive') return navigate('/parent', true);
-    if (setUp && (path === '/' || path === '/setup')) return navigate(child ? '/map' : '/who', true);
-    // Mở lại app (biểu tượng, tab cũ): luôn bắt đầu từ bản đồ, không nhảy thẳng vào bài đang dở.
+    if (setUp && path === '/setup') return navigate(child ? '/map' : '/who', true);
+    // Mở lại app (biểu tượng, tab cũ): luôn bắt đầu từ trang chủ, không nhảy thẳng vào bài đang dở.
     // Riêng bấm link tới một bài thì vào đúng bài đó (bản đồ nằm sau, để nút ← quay về).
-    if (setUp && !launched && !['/about', '/install', '/parent', '/share'].includes(path)) {
+    if (setUp && !launched && !['/', '/about', '/install', '/parent', '/share'].includes(path)) {
       const to = child && path === '/lesson/:pack' && openedByLink() ? currentPath() : '';
       launched = true;
-      navigate(child ? '/map' : '/who', true);
-      if (to) navigate(to);
+      if (to) { navigate('/map', true); navigate(to); } else navigate('/', true);
     }
     launched = true;
   }, [setUp, child, path]);
@@ -110,14 +110,16 @@ function App(p: { info: CoreInfo }) {
   const go = (to: string) => navigate(to);
   const pick = (c: Child) => { selectChild(c.id); setChild(c); go('/map'); };
   const needChild = (el: (c: Child) => any) => (child ? el(child) : (navigate('/who', true), null));
-  const kidArea = !['/receive', '/install', '/about', '/share', '/setup', '/who', '/add', '/parent', '/place/:id'].includes(path);
+  const kidArea = !['/', '/receive', '/install', '/about', '/share', '/setup', '/who', '/add', '/parent', '/place/:id'].includes(path);
   if (child && kidArea && overLimit(used, s.screenLimitMin)) return <Rest child={child} onMore={() => { grantExtra(child.id, 15, p.info.beta); setUsed(usedToday(child.id, p.info.beta)); }} />;
 
   switch (path) {
+    case '/':
+      return <Home onStart={() => go(!setUp ? '/setup' : child ? '/map' : '/who')} onAbout={() => go('/about')} />;
     case '/setup':
       return <div class="scr"><SetupWizard onDone={() => { setSetUp(true); navigate('/add', true); }} /></div>;
     case '/about':
-      return setUp ? <About onBack={() => back('/who')} onShare={() => go('/share')} /> : <About onStart={() => go('/setup')} onReceive={() => go('/receive')} onShare={() => go('/share')} />;
+      return setUp ? <About onBack={() => back('/who')} onShare={() => go('/share')} /> : <About onBack={() => back('/')} onStart={() => go('/setup')} onReceive={() => go('/receive')} onShare={() => go('/share')} />;
     case '/share':
       return <SharePage onBack={() => back(setUp ? '/who' : '/about')} />;
     case '/receive':
@@ -135,9 +137,7 @@ function App(p: { info: CoreInfo }) {
           <InstallNudge onGuide={() => go('/install')} />
           <IconTip />
           <ProfilePicker onPick={pick} onParent={() => go('/parent')} onAdd={() => { parentUntil = 0; go('/add'); }} />
-          <button class="about-link" onClick={() => go('/about')}>Giới thiệu: bám sát chương trình Bộ GD&amp;ĐT</button>
-          <button class="about-link" onClick={() => go('/share')}>📤 Chia sẻ app cho bạn bè (mã QR, link)</button>
-          <CopyrightNote />
+          <button class="about-link" onClick={() => go('/about')}>Giới thiệu</button>
         </div>
       );
     case '/add':

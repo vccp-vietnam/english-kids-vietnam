@@ -1,7 +1,6 @@
 /** Trang giới thiệu cho phụ huynh và giáo viên: VietKids English bám sát chương trình của Bộ GD&ĐT. */
 import { isOn } from '../core/flags';
 import '../modules/m13-parent/book.css';
-import { COPYRIGHT, DEDICATION, LEGAL, ORIGINAL, CopyrightNote } from './copyright';
 
 const base = import.meta.env.BASE_URL;
 
@@ -23,11 +22,11 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
           <img src={`${base}img/pu.svg`} alt="" width={84} height={84} />
           <div>
             <h3>Học tiếng Anh và Toán tiếng Anh song hành cùng chương trình của Bộ GD&amp;ĐT</h3>
-            <p>Dành cho trẻ 5–11 tuổi, phụ huynh và giáo viên. Miễn phí, không cần tài khoản{isOn('anonCount') ? '.' : ', dữ liệu chỉ lưu trên máy của gia đình.'}</p>
+            <p>Dành cho trẻ 5–11 tuổi, phụ huynh và giáo viên.</p>
           </div>
         </section>
 
-        <CopyrightNote light />
+        <p class="about-legal">VietKids English được bảo hộ theo Luật Sở hữu trí tuệ.</p>
 
         <section class="bk-card">
           <h3>📚 Bám sát chương trình chính thức</h3>
@@ -54,18 +53,6 @@ export function About(p: { onStart?: () => void; onBack?: () => void; onReceive?
         <section class="bk-card bk-tip">
           <h3>ℹ️ Lưu ý</h3>
           <p>VietKids English là học liệu bổ trợ độc lập, không thay thế sách giáo khoa và không phải sản phẩm của Bộ GD&amp;ĐT hay NXB Giáo dục Việt Nam. Chúng tôi bám phạm vi kiến thức của chương trình; bài hát, hội thoại, hình và đề bài đều tự soạn, không sao chép sách. Tên sách được nêu chỉ để phụ huynh, giáo viên đối chiếu.</p>
-        </section>
-
-        <section class="bk-card">
-          <h3>©️ Bản quyền</h3>
-          <p class="vk-legal-main">{LEGAL}</p>
-          <p><b>{COPYRIGHT}.</b> {DEDICATION}</p>
-          <ul>
-            <li>Nội dung (truyện, tranh, bài học, âm thanh) theo giấy phép <b>CC BY-NC-SA 4.0</b>: được chia sẻ cho việc học nếu ghi rõ nguồn, không dùng để kinh doanh.</li>
-            <li>Mã nguồn theo giấy phép <b>PolyForm Noncommercial 1.0.0</b>: chỉ dùng phi thương mại.</li>
-            <li>Bản gốc miễn phí duy nhất: <span class="prog">{ORIGINAL}</span>. Ai thu tiền để dùng app này là bản sao trái phép.</li>
-            <li>Giọng đọc Kokoro (Apache 2.0), phông Baloo 2, Nunito và Noto Color Emoji (SIL OFL 1.1), thư viện Preact, idb, jsQR, qrcode-generator: dùng đúng giấy phép của tác giả.</li>
-          </ul>
         </section>
 
         {p.onShare && (

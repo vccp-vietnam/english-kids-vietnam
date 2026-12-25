@@ -6,7 +6,8 @@ Mã: `app/shell/` (`app.tsx` điều hướng, `time.ts` giới hạn giờ) · 
 ## Luồng màn hình
 | Đường dẫn | Màn | Module |
 |---|---|---|
-| `#/about` | Giới thiệu cho phụ huynh, giáo viên: bám chương trình Bộ GD&ĐT (hiện đầu tiên khi mở lần đầu; link ở màn chọn hồ sơ) | — |
+| `#/` | Trang chủ (hiện mỗi lần mở app; link thẳng tới bài học thì vào bài): Bắt đầu học → thiết lập / bản đồ / chọn hồ sơ; Giới thiệu. Mã `home.tsx`, tranh `public/img/home.webp` | — |
+| `#/about` | Giới thiệu cho phụ huynh, giáo viên: bám chương trình Bộ GD&ĐT, chia sẻ app, nhận dữ liệu từ máy khác (link ở trang chủ và màn chọn hồ sơ) | — |
 | `#/install` | Thêm ra màn hình chính: tự hiện một lần sau khi tạo hồ sơ đầu tiên; Android Chrome có nút cài 1 chạm, iPhone hướng dẫn Safari → Chia sẻ → Thêm vào MH chính, Zalo/Facebook hướng dẫn mở bằng trình duyệt; mở lại được từ Sổ liên lạc → Cài đặt. Máy tính: hướng dẫn theo Chrome/Edge/Safari/Firefox (`desktopBrowser()`), kéo ổ khóa ra Desktop. Thẻ nhắc `<InstallNudge>` ở `#/who` và đáy `#/map` khi chưa cài; "Để sau" lưu `later:<thời điểm>`, nhắc lại sau `SNOOZE_DAYS`=3 ngày (`shouldNudge()`, thử ở `tests/install.test.ts`) | — |
 | `#/setup` | Lần đầu: chào mừng → PIN → câu hỏi bảo mật → mã khôi phục → micro | M5 |
 | `#/add` → `#/place/:id` | Tạo hồ sơ con → trò chơi xếp trình độ (từ con thứ 2 cần PIN) | M7 |
@@ -18,7 +19,7 @@ Mã: `app/shell/` (`app.tsx` điều hướng, `time.ts` giới hạn giờ) · 
 | `#/words`, `#/words/review` | Sổ từ vựng, lượt ôn hôm nay | M12 |
 | `#/parent` | Cổng PIN → Sổ liên lạc (mở 30 phút) | M5, M13 |
 | `#/library`, `#/library/:id` | Thư viện truyện | M15 |
-| `#/share` | Chia sẻ app: mã QR (mức H, Pu ở giữa ~5%), sao chép link, Web Share API (link + ảnh `public/share/vietkids-english-qr.jpg`). Link ở `#/who`, Giới thiệu, Sổ liên lạc → Chia sẻ app. Luôn trỏ bản chính (`ORIGINAL`). Mã: `share.tsx`, thử `tests/share.test.ts`. Ảnh in/gửi: thư mục dự án design/qr | — |
+| `#/share` | Chia sẻ app: mã QR (mức H, Pu ở giữa ~5%), sao chép link, Web Share API (link + ảnh `public/share/vietkids-english-qr.jpg`). Link ở Giới thiệu, Sổ liên lạc → Chia sẻ app. Luôn trỏ bản chính (`ORIGINAL`). Mã: `share.tsx`, thử `tests/share.test.ts`. Ảnh in/gửi: thư mục dự án design/qr | — |
 
 ## Khởi động
 `initCore()` → âm hiệu ứng → `startRewards()` (M8), `startVocab()` (M12), `startLog()` (M13) → đăng ký chạy offline (M4, chỉ bản build).
@@ -36,7 +37,7 @@ Mở `/beta/` → thiết lập (PIN tự chọn) → tạo hồ sơ → chơi x
 Mỗi trình duyệt/ứng dụng có kho dữ liệu riêng, không máy chủ thì không gộp được. Vì vậy trên máy chưa có dữ liệu, nếu mở trong Zalo, Facebook, Messenger, Claude, TikTok… hoặc WebView (`isEmbedded()` trong `install.ts`), app không cho tạo dữ liệu mà hiện `<OpenInBrowser>`: Android tự mở bằng Chrome (`intent://…;package=com.android.chrome`), iPhone hướng dẫn mở Safari, có nút sao chép link. Nơi đã có dữ liệu thì để nguyên. Lỡ học ở hai trình duyệt: chuyển bằng mã sao lưu dạng chữ.
 
 ## Bản quyền + địa chỉ gốc (14/12)
-- `copyright.tsx`: dòng © (Giới thiệu, màn chọn con), `isOriginal()` so mã băm tên máy chủ với danh sách cho phép (vccp-vietnam.github.io/english-kids-vietnam/ và tên mới vietkids-english.github.io/english-kids-vietnam/, localhost, 127.0.0.1). Sai địa chỉ thì `NotOriginalBanner` hiện băng đỏ "Bản gốc miễn phí tại …". **Đổi tên repo/tài khoản hay dùng tên miền riêng thì phải thêm vào `OK_HOSTS`/`OK_PATH`**, nếu không bản chính cũng hiện băng.
+- `copyright.tsx`: `isOriginal()` so mã băm tên máy chủ với danh sách cho phép (vccp-vietnam.github.io/english-kids-vietnam/ và tên mới vietkids-english.github.io/english-kids-vietnam/, localhost, 127.0.0.1). Sai địa chỉ thì `NotOriginalBanner` hiện băng đỏ "Bản gốc miễn phí tại …". **Đổi tên repo/tài khoản hay dùng tên miền riêng thì phải thêm vào `OK_HOSTS`/`OK_PATH`**, nếu không bản chính cũng hiện băng.
 - Dấu ấn build: `tools/brand.mjs` (dòng /*! … VKE-2026-TSP */ đầu mọi file JS/CSS, sửa ở generateBundle để mã băm SRI tính đúng); `tools/pack.mjs` ghi `copyright` vào mọi manifest; SVG có chú thích ©. Giấy phép: LICENSE (code), LICENSE-CONTENT.txt (nội dung), BAN-QUYEN.md.
 
 ## Kiểm thử theo vai (14/12)

@@ -21,8 +21,8 @@ async function run(url) {
     await p.goto(url).catch(() => {}); await p.waitForTimeout(1500);
     const txt = (await p.locator('body').innerText().catch(() => '')).replace(/\s+/g, ' ');
     const sh = await L.shot(p, 'var-' + v.id);
-    const loaded = /Bắt đầu cho con học|Làng|VietKids/.test(txt);
-    L.add({ part: 'c', id: `c-load-${v.id}`, name: `${nm}: app mở được, thấy màn bắt đầu`, sev: 'nặng', pass: loaded, detail: loaded ? 'thấy "Bắt đầu cho con học"' : 'không thấy màn bắt đầu: ' + txt.slice(0, 80), shots: [sh] });
+    const loaded = /Bắt đầu học|Làng|VietKids/.test(txt);
+    L.add({ part: 'c', id: `c-load-${v.id}`, name: `${nm}: app mở được, thấy màn bắt đầu`, sev: 'nặng', pass: loaded, detail: loaded ? 'thấy "Bắt đầu học"' : 'không thấy màn bắt đầu: ' + txt.slice(0, 80), shots: [sh] });
     L.add({ part: 'c', id: `c-err-${v.id}`, name: `${nm}: không có lỗi chặn (console/JS)`, sev: 'nặng', pass: p.errs.length === 0, detail: p.errs.length ? p.errs.slice(0, 2).join(' | ') : 'sạch', shots: [sh] });
     const ov = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
     L.add({ part: 'c', id: `c-ovf-${v.id}`, name: `${nm}: không tràn ngang`, sev: 'vừa', pass: ov <= 1, detail: ov > 1 ? `thừa ${ov}px` : 'ổn', shots: [sh] });
